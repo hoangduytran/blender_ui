@@ -10,14 +10,13 @@ msgstr ""
 "POT-Creation-Date: 2025-06-03 09:10+0000\n"
 "PO-Revision-Date: 2025-06-09 13:43+0100\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@googlemail.com>\n"
-"Language-Team: Vietnamese <https://translate.blender.org/projects/blender-ui/ui/vi/>\n"
 "Language: vi\n"
+"Language-Team: Vietnamese <https://translate.blender.org/projects/blender-ui/ui/vi/>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"Generated-By: Babel 2.17.0\n"
-"X-Generator: Poedit 3.6\n"
+"Generated-By: Babel 2.18.0\n"
 
 #. :src: bpy.types.AOV
 #. :src: bpy.types.CYCLES_RENDER_PT_passes_aov
@@ -436,7 +435,8 @@ msgstr "Tên của biến số AOV"
 #. :src: bpy.types.XrActionMapItem.type
 #. :src: bpy.types.XrEventData.type
 #: scripts/addons_core/bl_pkg/bl_extension_ui.py:278
-#: scripts/addons_core/cycles/ui.py:802 scripts/addons_core/cycles/ui.py:2208
+#: scripts/addons_core/cycles/ui.py:802
+#: scripts/addons_core/cycles/ui.py:2208
 #: scripts/addons_core/cycles/ui.py:2212
 #: scripts/startup/bl_operators/wm.py:3142
 #: scripts/startup/bl_ui/properties_freestyle.py:338
@@ -624,8 +624,10 @@ msgstr "Kiểu dữ liệu của AOV"
 #. :src: bpy.types.UnifiedPaintSettings.color
 #. :src: bpy.types.View3DShading.color_type
 #. :src: bpy.types.View3DShading.single_color
-#: scripts/addons_core/cycles/ui.py:1061 scripts/addons_core/cycles/ui.py:1066
-#: scripts/addons_core/cycles/ui.py:1071 scripts/addons_core/cycles/ui.py:1555
+#: scripts/addons_core/cycles/ui.py:1061
+#: scripts/addons_core/cycles/ui.py:1066
+#: scripts/addons_core/cycles/ui.py:1071
+#: scripts/addons_core/cycles/ui.py:1555
 #: scripts/addons_core/hydra_storm/ui.py:180
 #: scripts/addons_core/io_scene_gltf2/__init__.py:1631
 #: scripts/startup/bl_ui/properties_data_light.py:111
@@ -2250,7 +2252,8 @@ msgstr "Chất Liệu"
 #. :src: bpy.types.NODE_CYCLES_MATERIAL_PT_settings_volume
 #. :src: bpy.types.NODE_CYCLES_WORLD_PT_settings_volume
 #. :src: bpy.types.SpaceOutliner.filter_id_type:'VOLUME'
-#: scripts/addons_core/cycles/ui.py:386 scripts/addons_core/cycles/ui.py:609
+#: scripts/addons_core/cycles/ui.py:386
+#: scripts/addons_core/cycles/ui.py:609
 #: scripts/addons_core/cycles/ui.py:1073
 #: scripts/startup/bl_ui/properties_view_layer.py:132
 #: scripts/startup/bl_ui/space_view3d.py:2673
@@ -3560,7 +3563,7 @@ msgstr "Phạm Vi Khung Hình của Cảnh"
 #. :src: bpy.types.OBJECT_OT_paths_calculate.range:'SCENE'
 #. :src: bpy.types.POSE_OT_paths_calculate.range:'SCENE'
 msgid "The entire Scene / Preview range"
-msgstr "Toàn bộ phạm vi Cảnh / Xem Trước"
+msgstr "Toàn bộ phạm vi Cảnh / Duyệt Trước"
 
 #. :src: bpy.types.AnimVizMotionPaths.range:'MANUAL'
 #. :src: bpy.types.OBJECT_OT_paths_calculate.range:'MANUAL'
@@ -4680,11 +4683,11 @@ msgstr "Thao tác sẽ gọi khi kích hoạt một chỉ mục có các tính c
 
 #. :src: bpy.types.AssetShelf.bl_default_preview_size
 msgid "Default Preview Size"
-msgstr "Kích Thước Xem Trước Mặc Định"
+msgstr "Kích Thước Duyệt Trước Mặc Định"
 
 #. :src: bpy.types.AssetShelf.bl_default_preview_size
 msgid "Default size of the asset preview thumbnails in pixels"
-msgstr "Kích thước mặc định của hình thu nhỏ xem trước tài sản, được tính trong số điểm ảnh"
+msgstr "Kích thước mặc định của hình thu nhỏ duyệt trước tài sản, được tính trong số điểm ảnh"
 
 #. :src: bpy.types.AssetShelf.bl_idname
 #. :src: bpy.types.BlendImportContextItem.name
@@ -4795,11 +4798,11 @@ msgstr "Không gian mà giá kệ tài sản sẽ được sử dụng ở trong
 #. :src: bpy.types.AssetShelf.preview_size
 #: scripts/startup/bl_ui/space_filebrowser.py:616
 msgid "Preview Size"
-msgstr "Kích Thước Xem Trước"
+msgstr "Kích Thước Duyệt Trước"
 
 #. :src: bpy.types.AssetShelf.preview_size
 msgid "Size of the asset preview thumbnails in pixels"
-msgstr "Kích thước của hình thu nhỏ xem trước tài sản tính bằng điểm ảnh"
+msgstr "Kích thước của hình thu nhỏ duyệt trước tài sản tính bằng điểm ảnh"
 
 #. :src: bpy.types.AssetShelf.search_filter
 #. :src: bpy.types.SpaceOutliner.filter_text
@@ -4818,7 +4821,7 @@ msgstr "Hiển Thị Tên"
 
 #. :src: bpy.types.AssetShelf.show_names
 msgid "Show the asset name together with the preview. Otherwise only the preview will be visible."
-msgstr "Hiển thị tên tài sản cùng với mẫu xem trước. Nếu không, chỉ có mẫu xem trước là sẽ hiển thị mà thôi."
+msgstr "Hiển thị tên tài sản cùng với mẫu duyệt trước. Nếu không, chỉ có mẫu duyệt trước là sẽ hiển thị mà thôi."
 
 #. :src: bpy.types.AssetTag
 msgid "Asset Tag"
@@ -7336,16 +7339,20 @@ msgstr "Phát Xạ"
 #. :src: bpy.types.BakeSettings.pass_filter:'DIRECT'
 #. :src: bpy.types.BakeSettings.use_pass_direct
 #. :src: bpy.types.OBJECT_OT_bake.pass_filter:'DIRECT'
-#: scripts/addons_core/cycles/ui.py:1059 scripts/addons_core/cycles/ui.py:1064
-#: scripts/addons_core/cycles/ui.py:1069 scripts/addons_core/cycles/ui.py:1074
+#: scripts/addons_core/cycles/ui.py:1059
+#: scripts/addons_core/cycles/ui.py:1064
+#: scripts/addons_core/cycles/ui.py:1069
+#: scripts/addons_core/cycles/ui.py:1074
 msgid "Direct"
 msgstr "Trực Tiếp"
 
 #. :src: bpy.types.BakeSettings.pass_filter:'INDIRECT'
 #. :src: bpy.types.BakeSettings.use_pass_indirect
 #. :src: bpy.types.OBJECT_OT_bake.pass_filter:'INDIRECT'
-#: scripts/addons_core/cycles/ui.py:1060 scripts/addons_core/cycles/ui.py:1065
-#: scripts/addons_core/cycles/ui.py:1070 scripts/addons_core/cycles/ui.py:1075
+#: scripts/addons_core/cycles/ui.py:1060
+#: scripts/addons_core/cycles/ui.py:1065
+#: scripts/addons_core/cycles/ui.py:1070
+#: scripts/addons_core/cycles/ui.py:1075
 msgid "Indirect"
 msgstr "Gián Tiếp"
 
@@ -7356,7 +7363,8 @@ msgstr "Gián Tiếp"
 #. :src: bpy.types.OBJECT_OT_bake.type:'DIFFUSE'
 #. :src: bpy.types.CyclesRenderSettings.bake_type:'DIFFUSE'
 #. :src: bpy.types.CyclesVisibilitySettings.diffuse
-#: scripts/addons_core/cycles/ui.py:606 scripts/addons_core/cycles/ui.py:1058
+#: scripts/addons_core/cycles/ui.py:606
+#: scripts/addons_core/cycles/ui.py:1058
 #: scripts/addons_core/cycles/ui.py:1434
 #: scripts/startup/bl_ui/properties_data_light.py:218
 #: scripts/startup/bl_ui/properties_object.py:413
@@ -7373,7 +7381,8 @@ msgstr "Khuếch Tán"
 #. :src: bpy.types.OBJECT_OT_bake.type:'GLOSSY'
 #. :src: bpy.types.CyclesRenderSettings.bake_type:'GLOSSY'
 #. :src: bpy.types.CyclesVisibilitySettings.glossy
-#: scripts/addons_core/cycles/ui.py:607 scripts/addons_core/cycles/ui.py:1063
+#: scripts/addons_core/cycles/ui.py:607
+#: scripts/addons_core/cycles/ui.py:1063
 #: scripts/addons_core/cycles/ui.py:1435
 #: scripts/startup/bl_ui/properties_data_light.py:222
 #: scripts/startup/bl_ui/properties_object.py:414
@@ -7388,7 +7397,8 @@ msgstr "Bóng Bẩy"
 #. :src: bpy.types.CyclesRenderSettings.bake_type:'TRANSMISSION'
 #. :src: bpy.types.CyclesVisibilitySettings.transmission
 #. :src: bpy.types.NWPrincipledPreferences.transmission
-#: scripts/addons_core/cycles/ui.py:608 scripts/addons_core/cycles/ui.py:1068
+#: scripts/addons_core/cycles/ui.py:608
+#: scripts/addons_core/cycles/ui.py:1068
 #: scripts/addons_core/cycles/ui.py:1436
 #: scripts/startup/bl_ui/properties_data_light.py:226
 #: scripts/startup/bl_ui/properties_object.py:415
@@ -8114,7 +8124,8 @@ msgstr "Khối dữ liệu Chú Thích (Bút Chì Dầu cũ)"
 #. :src: bpy.types.ViewLayer.use_pass_grease_pencil
 #. :src: bpy.types.XrSessionSettings.show_object_select_grease_pencil
 #. :src: bpy.types.XrSessionSettings.show_object_viewport_grease_pencil
-#: scripts/addons_core/cycles/ui.py:970 scripts/addons_core/cycles/ui.py:1031
+#: scripts/addons_core/cycles/ui.py:970
+#: scripts/addons_core/cycles/ui.py:1031
 #: scripts/startup/bl_ui/properties_object.py:426
 #: scripts/startup/bl_ui/properties_view_layer.py:87
 #: scripts/startup/bl_ui/properties_view_layer.py:106
@@ -14767,7 +14778,8 @@ msgstr "Áp suất môi trường (kPa) (kilopascals) được cân bằng lại
 #. :src: bpy.types.USERPREF_PT_viewport_quality
 #. :src: bpy.types.GlowStrip.quality
 #. :src: bpy.types.StripProxy.quality
-#: scripts/addons_core/cycles/ui.py:278 scripts/addons_core/cycles/ui.py:349
+#: scripts/addons_core/cycles/ui.py:278
+#: scripts/addons_core/cycles/ui.py:349
 #: scripts/startup/bl_ui/properties_particle.py:475
 #: scripts/startup/bl_ui/properties_physics_cloth.py:348
 #: scripts/startup/bl_ui/space_sequencer.py:2714
@@ -15144,7 +15156,8 @@ msgstr "Trạng thái tiếp nhận ánh sáng hoặc bóng tối của đối t
 #. :src: bpy.types.ObjectLineArt.usage:'INCLUDE'
 #. :src: bpy.types.OBJECT_OT_light_linking_blockers_link.link_state:'INCLUDE'
 #. :src: bpy.types.OBJECT_OT_light_linking_receivers_link.link_state:'INCLUDE'
-#: scripts/addons_core/cycles/ui.py:965 scripts/addons_core/cycles/ui.py:1021
+#: scripts/addons_core/cycles/ui.py:965
+#: scripts/addons_core/cycles/ui.py:1021
 #: scripts/addons_core/hydra_storm/ui.py:142
 #: scripts/addons_core/io_scene_fbx/__init__.py:231
 #: scripts/addons_core/io_scene_fbx/__init__.py:617
@@ -16480,7 +16493,8 @@ msgstr "Ngược Chiều Kim Đồng Hồ"
 #. :src: bpy.types.ShapeKey.interpolation
 #. :src: bpy.types.TransformStrip.interpolation
 #. :src: bpy.types.VolumeDisplay.interpolation_method
-#: scripts/addons_core/cycles/ui.py:1834 scripts/addons_core/cycles/ui.py:2010
+#: scripts/addons_core/cycles/ui.py:1834
+#: scripts/addons_core/cycles/ui.py:2010
 #: scripts/startup/bl_ui/properties_mask_common.py:158
 #: scripts/startup/bl_ui/space_sequencer.py:1684
 #: source/blender/editors/space_node/drawnode.cc:400
@@ -21279,7 +21293,8 @@ msgstr "Cho phép độ lệch để đường nét được êm ái hơn, khôn
 #. :src: bpy.types.UV_OT_unwrap.method
 #. :src: bpy.types.BatchRenameAction.set_method
 #. :src: bpy.types.SceneEEVEE.fast_gi_method
-#: scripts/addons_core/cycles/ui.py:674 scripts/startup/bl_operators/wm.py:3150
+#: scripts/addons_core/cycles/ui.py:674
+#: scripts/startup/bl_operators/wm.py:3150
 #: scripts/startup/bl_ui/properties_freestyle.py:585
 #: scripts/startup/bl_ui/properties_render.py:375
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:2640
@@ -21947,7 +21962,8 @@ msgstr "Chế Độ Tính Toán"
 #. :src: bpy.types.STORM_HYDRA_RENDER_PT_quality_viewport
 #. :src: bpy.types.STORM_HYDRA_RENDER_PT_volumes_viewport
 #. :src: bpy.types.Preferences.active_section:'VIEWPORT'
-#: scripts/addons_core/cycles/ui.py:443 scripts/addons_core/cycles/ui.py:523
+#: scripts/addons_core/cycles/ui.py:443
+#: scripts/addons_core/cycles/ui.py:523
 #: scripts/addons_core/cycles/ui.py:574
 #: scripts/startup/bl_ui/properties_object.py:278
 #: scripts/startup/bl_ui/properties_render.py:932
@@ -26294,7 +26310,8 @@ msgstr "Lượng khóm lại"
 #. :src: Socket name from node group Set Hair Curve Profile, file procedural_hair_node_assets.blend
 #. :src: Socket name from node group Smooth Hair Curves, file procedural_hair_node_assets.blend
 #. :src: Socket name from node group Straighten Hair Curves, file procedural_hair_node_assets.blend
-#: scripts/addons_core/cycles/ui.py:546 scripts/addons_core/cycles/ui.py:1573
+#: scripts/addons_core/cycles/ui.py:546
+#: scripts/addons_core/cycles/ui.py:1573
 #: scripts/addons_core/hydra_storm/ui.py:203
 #: scripts/startup/bl_ui/properties_paint_common.py:1019
 #: scripts/startup/bl_ui/properties_paint_common.py:1040
@@ -26692,8 +26709,10 @@ msgstr "Trường bắt nguồn từ toàn bộ các điểm đỉnh của đố
 #. :src: bpy.types.UDIMTile.size
 #. :src: bpy.types.UvSculpt.size
 #: scripts/addons_core/bl_pkg/bl_extension_ui.py:1451
-#: scripts/addons_core/cycles/ui.py:2202 scripts/addons_core/cycles/ui.py:2205
-#: scripts/addons_core/cycles/ui.py:2209 scripts/addons_core/cycles/ui.py:2213
+#: scripts/addons_core/cycles/ui.py:2202
+#: scripts/addons_core/cycles/ui.py:2205
+#: scripts/addons_core/cycles/ui.py:2209
+#: scripts/addons_core/cycles/ui.py:2213
 #: scripts/startup/bl_ui/asset_shelf.py:24
 #: scripts/startup/bl_ui/properties_data_camera.py:240
 #: scripts/startup/bl_ui/properties_data_camera.py:445
@@ -27347,7 +27366,7 @@ msgstr "ID của Biểu Tượng"
 
 #. :src: bpy.types.FileSelectEntry.preview_icon_id
 msgid "Unique integer identifying the preview of this file as an icon (zero means invalid)"
-msgstr "Số nguyên độc nhất vô nhị, dùng để nhận dạng bản xem trước của tập tin này trong hình biểu tượng (zero (0) có nghĩa là không hợp lệ)"
+msgstr "Số nguyên độc nhất vô nhị, dùng để nhận dạng bản duyệt trước của tập tin này trong hình biểu tượng (zero (0) có nghĩa là không hợp lệ)"
 
 #. :src: bpy.types.FileSelectEntry.relative_path
 #. :src: bpy.types.BUTTONS_OT_directory_browse.relative_path
@@ -29072,7 +29091,7 @@ msgstr "Sử dụng bộ tầng hạt cải tiến (chậm hơn, song chính xá
 #. :src: Preset from cycles/sampling
 #. :src: Preset from cycles/viewport_sampling
 msgid "Preview"
-msgstr "Xem Trước"
+msgstr "Duyệt Trước"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_generator:'UNION'
 msgid "Use union particle level set (faster but lower quality)"
@@ -33299,7 +33318,7 @@ msgstr "Dữ liệu vượt quyền thư viện"
 
 #. :src: bpy.types.ID.preview
 msgid "Preview image and icon of this data-block (always None if not supported for this type of data)"
-msgstr "Xem trước hình ảnh và biểu tượng của khối dữ liệu này (luôn luôn là Không (None) nếu không được hỗ trợ cho loại dữ liệu này)"
+msgstr "Duyệt trước hình ảnh và biểu tượng của khối dữ liệu này (luôn luôn là Không (None) nếu không được hỗ trợ cho loại dữ liệu này)"
 
 #. :src: bpy.types.ID.session_uid
 #. :src: bpy.types.GEOMETRY_OT_execute_node_group.session_uid
@@ -33671,7 +33690,8 @@ msgstr "Xác định giàn điều khiển nào sẽ viết đè lên. Nếu kh�
 #. :src: bpy.types.Armature.rigify_theme_to_add
 #. :src: bpy.types.ARMATURE_OT_rigify_color_set_add_theme.theme
 #. :src: bpy.types.View3DShading.wireframe_color_type:'THEME'
-#: scripts/addons_core/rigify/ui.py:862 scripts/startup/bl_operators/wm.py:3364
+#: scripts/addons_core/rigify/ui.py:862
+#: scripts/startup/bl_operators/wm.py:3364
 msgid "Theme"
 msgstr "Kiểu Mẫu"
 
@@ -35802,7 +35822,7 @@ msgstr "Hiển Thị Duyệt Con Trỏ"
 
 #. :src: bpy.types.Brush.show_multiplane_scrape_planes_preview
 msgid "Preview the scrape planes in the cursor during the stroke"
-msgstr "Xem trước các bề diện cạo trong con trỏ trong khi đang thi hành nét vẽ"
+msgstr "Duyệt trước các bề diện cạo trong con trỏ trong khi đang thi hành nét vẽ"
 
 #. :src: bpy.types.Brush.size
 #. :src: bpy.types.ParticleBrush.size
@@ -37912,7 +37932,7 @@ msgstr "Độ Phân Giải Kết Xuất U"
 
 #. :src: bpy.types.Curve.render_resolution_u
 msgid "Surface resolution in U direction used while rendering (zero uses preview resolution)"
-msgstr "Độ phân giải bề mặt, trong hướng U, sử dụng trong khi kết xuất (0 = dùng độ phân giải xem trước)"
+msgstr "Độ phân giải bề mặt, trong hướng U, sử dụng trong khi kết xuất (0 = dùng độ phân giải duyệt trước)"
 
 #. :src: bpy.types.Curve.render_resolution_v
 msgid "Render Resolution V"
@@ -37920,7 +37940,7 @@ msgstr "Độ Phân Giải Kết Xuất V"
 
 #. :src: bpy.types.Curve.render_resolution_v
 msgid "Surface resolution in V direction used while rendering (zero uses preview resolution)"
-msgstr "Độ phân giải bề mặt, trong hướng V, sử dụng trong khi kết xuất (0 = dùng độ phân giải xem trước)"
+msgstr "Độ phân giải bề mặt, trong hướng V, sử dụng trong khi kết xuất (0 = dùng độ phân giải duyệt trước)"
 
 #. :src: bpy.types.Curve.resolution_u
 #. :src: bpy.types.Spline.resolution_u
@@ -41388,11 +41408,11 @@ msgstr "Chỉ số lượt kết xuất cho \"Chỉ Số Nguyên Vật Liệu\""
 #. :src: bpy.types.Material.preview_render_type
 msgctxt "Material"
 msgid "Preview Render Type"
-msgstr "Kiểu Xem Trước Kết Xuất"
+msgstr "Kiểu Duyệt Trước Kết Xuất"
 
 #. :src: bpy.types.Material.preview_render_type
 msgid "Type of preview render"
-msgstr "Loại xem trước (xem trước) kết xuất"
+msgstr "Loại duyệt trước (duyệt trước) kết xuất"
 
 #. :src: bpy.types.Material.preview_render_type:'FLAT'
 msgctxt "Material"
@@ -41614,11 +41634,11 @@ msgstr "Dùng các nút tô bóng để kết xuất chất liệu"
 
 #. :src: bpy.types.Material.use_preview_world
 msgid "Preview World"
-msgstr "Xem Trước Thế Giới"
+msgstr "Duyệt Trước Thế Giới"
 
 #. :src: bpy.types.Material.use_preview_world
 msgid "Use the current world background to light the preview render"
-msgstr "Dùng nền thế giới hiện tại để chiếu sáng bản xem trước kết xuất"
+msgstr "Dùng nền thế giới hiện tại để chiếu sáng bản duyệt trước kết xuất"
 
 #. :src: bpy.types.Material.use_raytrace_refraction
 #. :src: bpy.types.Material.use_screen_refraction
@@ -42220,7 +42240,7 @@ msgstr "Dùng Đại Diện / Mã Thời Gian"
 
 #. :src: bpy.types.MovieClip.use_proxy
 msgid "Use a preview proxy and/or timecode index for this clip"
-msgstr "Sử dụng một xem trước đại diện và/hoặc chỉ số mã thời gian cho đoạn phim này"
+msgstr "Sử dụng một duyệt trước đại diện và/hoặc chỉ số mã thời gian cho đoạn phim này"
 
 #. :src: bpy.types.MovieClip.use_proxy_custom_directory
 #. :src: bpy.types.StripProxy.use_proxy_custom_directory
@@ -42377,7 +42397,8 @@ msgstr "Bộ Tô Bóng"
 
 #. :src: bpy.types.NodeTree.color_tag:'PATTERN'
 #. :src: bpy.types.Node.color_tag:'PATTERN'
-#: scripts/addons_core/cycles/ui.py:431 scripts/startup/bl_ui/space_clip.py:61
+#: scripts/addons_core/cycles/ui.py:431
+#: scripts/startup/bl_ui/space_clip.py:61
 msgid "Pattern"
 msgstr "Kiểu Hoa Văn/Mẫu Ký Tự Đại Diện"
 
@@ -45849,7 +45870,7 @@ msgstr "Số Phân Khung Hình Hiện Tại"
 
 #. :src: bpy.types.Scene.frame_preview_end
 msgid "Preview Range End Frame"
-msgstr "Khung Hình Cuối Phạm Vi Xem Trước"
+msgstr "Khung Hình Cuối Phạm Vi Duyệt Trước"
 
 #. :src: bpy.types.Scene.frame_preview_end
 msgid "Alternative end frame for UI playback"
@@ -45857,7 +45878,7 @@ msgstr "Khung hình cuối khác cho quá trình chơi lại trong Giao Diện N
 
 #. :src: bpy.types.Scene.frame_preview_start
 msgid "Preview Range Start Frame"
-msgstr "Khung Hình Đầu Phạm Vi Xem Trước"
+msgstr "Khung Hình Đầu Phạm Vi Duyệt Trước"
 
 #. :src: bpy.types.Scene.frame_preview_start
 msgid "Alternative start frame for UI playback"
@@ -46106,7 +46127,7 @@ msgstr "Cho phép sử dụng cây nút tổng hợp"
 #. :src: bpy.types.ANIM_OT_channel_view_pick.use_preview_range
 #. :src: bpy.types.ANIM_OT_channels_view_selected.use_preview_range
 msgid "Use Preview Range"
-msgstr "Sử Dụng Phạm Vi Xem Trước"
+msgstr "Sử Dụng Phạm Vi Duyệt Trước"
 
 #. :src: bpy.types.Scene.use_preview_range
 msgid "Use an alternative start/end frame range for animation playback and view renders"
@@ -46733,7 +46754,7 @@ msgstr "Hiển Thị Alpha"
 
 #. :src: bpy.types.Texture.use_preview_alpha
 msgid "Show Alpha in Preview Render"
-msgstr "Hiển Thị Alpha trong Kết Xuất Xem Trước"
+msgstr "Hiển Thị Alpha trong Kết Xuất Duyệt Trước"
 
 #. :src: bpy.types.BlendTexture
 msgid "Blend Texture"
@@ -49182,7 +49203,7 @@ msgstr "Lưu các kênh YCC (luminance-chrominance-chrominance: độ sáng/màu
 
 #. :src: bpy.types.ImageFormatSettings.use_preview
 msgid "When rendering animations, save JPG preview images in same directory"
-msgstr "Khi kết xuất các hoạt họa, lưu các ảnh xem trước JPG vào cùng một thư mục"
+msgstr "Khi kết xuất các hoạt họa, lưu các ảnh duyệt trước JPG vào cùng một thư mục"
 
 #. :src: bpy.types.ImageFormatSettings.views_format
 msgid "Format of multiview media"
@@ -49208,15 +49229,15 @@ msgstr "Chỉ Số Góc Nhìn"
 #. :src: bpy.types.ImagePreview
 #. :src: bpy.types.SpaceSequenceEditor.display_mode:'IMAGE'
 msgid "Image Preview"
-msgstr "Xem Trước Hình Ảnh"
+msgstr "Duyệt Trước Hình Ảnh"
 
 #. :src: bpy.types.ImagePreview
 msgid "Preview image and icon"
-msgstr "Xem trước hình ảnh và biểu tượng"
+msgstr "Duyệt trước hình ảnh và biểu tượng"
 
 #. :src: bpy.types.ImagePreview.icon_id
 msgid "Unique integer identifying this preview as an icon (zero means invalid)"
-msgstr "Số nguyên duy nhất dùng để nhận dạng bản xem trước này là một biểu tượng (số 0 nghĩa là không hợp lệ)"
+msgstr "Số nguyên duy nhất dùng để nhận dạng bản duyệt trước này là một biểu tượng (số 0 nghĩa là không hợp lệ)"
 
 #. :src: bpy.types.ImagePreview.icon_pixels
 msgid "Icon Pixels"
@@ -49265,7 +49286,7 @@ msgstr "Khổ Ảnh"
 
 #. :src: bpy.types.ImagePreview.is_icon_custom
 msgid "True if this preview icon has been modified by py script, and is no more auto-generated by Blender"
-msgstr "Đúng nếu biểu tượng xem trước này đã được sửa đổi bởi tập lệnh py và không còn được Blender sinh tạo tự động nữa"
+msgstr "Đúng nếu biểu tượng duyệt trước này đã được sửa đổi bởi tập lệnh py và không còn được Blender sinh tạo tự động nữa"
 
 #. :src: bpy.types.ImagePreview.is_image_custom
 msgid "Custom Image"
@@ -49273,7 +49294,7 @@ msgstr "Hình Ảnh Tùy Chọn"
 
 #. :src: bpy.types.ImagePreview.is_image_custom
 msgid "True if this preview image has been modified by py script, and is no more auto-generated by Blender"
-msgstr "Đúng nếu biểu tượng xem trước này đã được sửa đổi bởi tập lệnh py và không còn được Blender tự động sinh tạo nữa"
+msgstr "Đúng nếu biểu tượng duyệt trước này đã được sửa đổi bởi tập lệnh py và không còn được Blender tự động sinh tạo nữa"
 
 #. :src: bpy.types.ImageUser
 msgid "Parameters defining how an Image data-block is used by another data-block"
@@ -52404,7 +52425,8 @@ msgstr "Tên ID đầy đủ trong tập tin thư viện .blend (bao gồm cả 
 #. :src: bpy.types.Lightgroup
 #. :src: bpy.types.CYCLES_OBJECT_PT_lightgroup
 #. :src: bpy.types.CYCLES_WORLD_PT_settings_light_group
-#: scripts/addons_core/cycles/ui.py:1380 scripts/addons_core/cycles/ui.py:1866
+#: scripts/addons_core/cycles/ui.py:1380
+#: scripts/addons_core/cycles/ui.py:1866
 msgid "Light Group"
 msgstr "Nhóm Ánh Sáng"
 
@@ -53419,7 +53441,8 @@ msgstr "Đa Giác Hóa"
 #. :src: bpy.types.RENDER_PT_eevee_next_sampling
 #. :src: bpy.types.RENDER_PT_opengl_sampling
 #. :src: bpy.types.TEXTURE_PT_image_sampling
-#: scripts/addons_core/cycles/ui.py:1801 scripts/addons_core/cycles/ui.py:1833
+#: scripts/addons_core/cycles/ui.py:1801
+#: scripts/addons_core/cycles/ui.py:1833
 #: scripts/addons_core/cycles/ui.py:2009
 #: scripts/startup/bl_ui/properties_physics_fluid.py:505
 msgid "Sampling"
@@ -56234,7 +56257,7 @@ msgstr "Trình Phối Hình"
 
 #. :src: bpy.types.SEQUENCER_MT_preview_context_menu
 msgid "Sequencer Preview"
-msgstr "Xem Trước Trình Phối Hình"
+msgstr "Duyệt Trước Trình Phối Hình"
 
 #. :src: bpy.types.SEQUENCER_MT_retiming
 msgctxt "Operator"
@@ -56366,7 +56389,7 @@ msgstr "Tập Tin Mới"
 
 #. :src: bpy.types.TOPBAR_MT_file_previews
 msgid "Data Previews"
-msgstr "Xem Trước Dữ Liệu"
+msgstr "Duyệt Trước Dữ Liệu"
 
 #. :src: bpy.types.TOPBAR_MT_file_recover
 msgid "Recover"
@@ -56978,7 +57001,8 @@ msgstr "Độ đo chiều dày tối thiểu"
 #. :src: bpy.types.ShaderFxRim.samples
 #. :src: bpy.types.ShaderFxShadow.samples
 #. :src: bpy.types.ViewLayer.samples
-#: scripts/addons_core/cycles/ui.py:243 scripts/addons_core/cycles/ui.py:316
+#: scripts/addons_core/cycles/ui.py:243
+#: scripts/addons_core/cycles/ui.py:316
 #: scripts/startup/bl_ui/properties_render.py:620
 #: scripts/startup/bl_ui/properties_render.py:645
 #: scripts/startup/bl_ui/space_userpref.py:855
@@ -63421,7 +63445,7 @@ msgstr "Điêu Khắc: Khung Lưới Cơ Sở"
 
 #. :src: bpy.types.MultiresModifier.use_sculpt_base_mesh
 msgid "Make Sculpt Mode tools deform the base mesh while previewing the displacement of higher subdivision levels"
-msgstr "Bắt các công cụ của Chế Độ Điêu Khắc bóp méo khung lưới cơ sở trong khi xem trước sự dời hình ở các mức phân hóa cao hơn"
+msgstr "Bắt các công cụ của Chế Độ Điêu Khắc bóp méo khung lưới cơ sở trong khi duyệt trước sự dời hình ở các mức phân hóa cao hơn"
 
 #. :src: bpy.types.MultiresModifier.uv_smooth
 #. :src: bpy.types.SubsurfModifier.uv_smooth
@@ -66034,7 +66058,7 @@ msgstr "Kích Thước Kết Xuất của bản Đại Diện"
 #. :src: bpy.types.MovieClipUser.proxy_render_size
 #. :src: bpy.types.SpaceSequenceEditor.proxy_render_size
 msgid "Display preview using full resolution or different proxy resolutions"
-msgstr "Hiển thị xem trước dùng độ phân giải toàn phần hoặc các độ phân giải đại diện khác"
+msgstr "Hiển thị duyệt trước dùng độ phân giải toàn phần hoặc các độ phân giải đại diện khác"
 
 #. :src: bpy.types.MovieClipUser.proxy_render_size:'FULL'
 msgid "None, full render"
@@ -66047,7 +66071,7 @@ msgstr "Kết Xuất Không Biến Dạng"
 
 #. :src: bpy.types.MovieClipUser.use_render_undistorted
 msgid "Render preview using undistorted proxy"
-msgstr "Xem trước kết xuất dùng đại diện chưa bị biến dạng"
+msgstr "Duyệt trước kết xuất dùng đại diện chưa bị biến dạng"
 
 #. :src: bpy.types.MovieReconstructedCamera
 msgid "Movie tracking reconstructed camera data"
@@ -67226,7 +67250,7 @@ msgstr "Vùng tìm kiếm của giám sát được chọn"
 
 #. :src: bpy.types.MovieTrackingTrack.use_alpha_preview
 msgid "Apply track's mask on displaying preview"
-msgstr "Áp dụng màn chắn lọc của giám sát khi hiển thị xem trước"
+msgstr "Áp dụng màn chắn lọc của giám sát khi hiển thị duyệt trước"
 
 #. :src: bpy.types.MovieTrackingTrack.use_brute
 msgid "Use a brute-force translation only pre-track before refinement"
@@ -67244,7 +67268,7 @@ msgstr "Dùng màu tùy chọn thay vì màu chỉ định trong Bộ Màu Kiể
 
 #. :src: bpy.types.MovieTrackingTrack.use_grayscale_preview
 msgid "Display what the tracking algorithm sees in the preview"
-msgstr "Hiển thị những gì mà thuật toán giám sát thấy được trong xem trước"
+msgstr "Hiển thị những gì mà thuật toán giám sát thấy được trong duyệt trước"
 
 #. :src: bpy.types.MovieTrackingTrack.weight
 msgid "Influence of this track on a final solution"
@@ -67673,7 +67697,7 @@ msgstr "Hiển Thị các Tùy Chọn"
 
 #. :src: bpy.types.Node.show_preview
 msgid "Show Preview"
-msgstr "Hiển Thị Xem Trước"
+msgstr "Hiển Thị Duyệt Trước"
 
 #. :src: bpy.types.Node.show_texture
 msgid "Show Texture"
@@ -69136,7 +69160,7 @@ msgstr "Bật hiệu chỉnh gamma trước và sau quy trình chính. (Đã l�
 
 #. :src: bpy.types.CompositorNodeDefocus.use_preview
 msgid "Enable low quality mode, useful for preview. (Deprecated: Unused.)"
-msgstr "Bật chế độ chất lượng thấp, hữu ích cho mục đích xem trước. (Đã lỗi thời: Không sử dụng.)"
+msgstr "Bật chế độ chất lượng thấp, hữu ích cho mục đích duyệt trước. (Đã lỗi thời: Không sử dụng.)"
 
 #. :src: bpy.types.CompositorNodeDefocus.use_zbuffer
 msgid "Use Z-Buffer"
@@ -81947,21 +81971,21 @@ msgstr "Mở đường dẫn trong trình duyệt tập tin"
 
 #. :src: bpy.types.WM_OT_previews_batch_clear
 msgid "Clear selected .blend file's previews"
-msgstr "Xóa các xem trước của tập tin .blend được chọn"
+msgstr "Xóa các duyệt trước của tập tin .blend được chọn"
 
 #. :src: bpy.types.WM_OT_previews_batch_clear
 msgctxt "Operator"
 msgid "Batch-Clear Previews"
-msgstr "Xóa Đồng Loạt các Xem Trước"
+msgstr "Xóa Đồng Loạt các Duyệt Trước"
 
 #. :src: bpy.types.WM_OT_previews_batch_generate
 msgid "Generate selected .blend file's previews"
-msgstr "Tạo các xem trước cho tập tin .blend được chọn"
+msgstr "Tạo các duyệt trước cho tập tin .blend được chọn"
 
 #. :src: bpy.types.WM_OT_previews_batch_generate
 msgctxt "Operator"
 msgid "Batch-Generate Previews"
-msgstr "Sinh Tạo các Xem Trước Đồng Loạt"
+msgstr "Sinh Tạo các Duyệt Trước Đồng Loạt"
 
 #. :src: bpy.types.WM_OT_properties_add
 msgid "Add your own property to the data-block"
@@ -82753,11 +82777,11 @@ msgstr "Dán các khóa dùng thời gian nguyên gốc"
 #. :src: bpy.types.NLA_OT_previewrange_set
 msgctxt "Operator"
 msgid "Set Preview Range to Selected"
-msgstr "Đặt cái Đã Chọn làm Phạm Vi Xem Trước"
+msgstr "Đặt cái Đã Chọn làm Phạm Vi Duyệt Trước"
 
 #. :src: bpy.types.ACTION_OT_previewrange_set
 msgid "Set Preview Range based on extents of selected Keyframes"
-msgstr "Đặt khoảng của các Khung Khóa được chọn làm Phạm Vi Xem Trước"
+msgstr "Đặt khoảng của các Khung Khóa được chọn làm Phạm Vi Duyệt Trước"
 
 #. :src: bpy.types.ACTION_OT_push_down
 #. :src: bpy.types.NLA_OT_action_pushdown
@@ -83854,7 +83878,7 @@ msgstr "Đổi số khung hình hiện tại một cách tương tác"
 
 #. :src: bpy.types.ANIM_OT_change_frame.seq_solo_preview
 msgid "Strip Preview"
-msgstr "Xem Trước Dải"
+msgstr "Duyệt Trước Dải"
 
 #. :src: bpy.types.ANIM_OT_channel_select_keys
 msgctxt "Operator"
@@ -83897,7 +83921,7 @@ msgstr "Bao gồm các tay cầm của khung khóa khi tính toán phạm vi"
 #. :src: bpy.types.ANIM_OT_channel_view_pick.use_preview_range
 #. :src: bpy.types.ANIM_OT_channels_view_selected.use_preview_range
 msgid "Ignore frames outside of the preview range"
-msgstr "Bỏ qua các khung hình bên ngoài phạm vi xem trước"
+msgstr "Bỏ qua các khung hình bên ngoài phạm vi duyệt trước"
 
 #. :src: bpy.types.ANIM_OT_channels_bake
 msgctxt "Operator"
@@ -84294,7 +84318,7 @@ msgstr "Đặt Khung Hình Cuối"
 
 #. :src: bpy.types.ANIM_OT_end_frame_set
 msgid "Set the current frame as the preview or scene end frame"
-msgstr "Đặt khung hình hiện tại như khung hình cuối của cảnh hoặc xem trước"
+msgstr "Đặt khung hình hiện tại như khung hình cuối của cảnh hoặc duyệt trước"
 
 #. :src: bpy.types.ANIM_OT_keyframe_clear_button
 msgctxt "Operator"
@@ -84592,17 +84616,17 @@ msgstr "Dán trình điều khiển vào bảng nhớ tạm nội bộ vào nút
 #: scripts/startup/bl_ui/space_sequencer.py:394
 msgctxt "Operator"
 msgid "Clear Preview Range"
-msgstr "Xóa Phạm Vi Xem Trước"
+msgstr "Xóa Phạm Vi Duyệt Trước"
 
 #. :src: bpy.types.ANIM_OT_previewrange_clear
 msgid "Clear preview range"
-msgstr "Xóa phạm vi xem trước"
+msgstr "Xóa phạm vi duyệt trước"
 
 #. :src: bpy.types.ANIM_OT_previewrange_set
 #: scripts/startup/bl_ui/space_sequencer.py:392
 msgctxt "Operator"
 msgid "Set Preview Range"
-msgstr "Đặt Phạm Vi Xem Trước"
+msgstr "Đặt Phạm Vi Duyệt Trước"
 
 #. :src: bpy.types.ANIM_OT_previewrange_set
 msgid "Interactively define frame range used for playback"
@@ -84611,11 +84635,11 @@ msgstr "Xác định phạm vi khung hình sử dụng để chơi lại một c
 #. :src: bpy.types.ANIM_OT_scene_range_frame
 msgctxt "Operator"
 msgid "Frame Scene/Preview Range"
-msgstr "Khung Hình trong Phạm Vi Cảnh/Phạm Vi Xem Trước"
+msgstr "Khung Hình trong Phạm Vi Cảnh/Phạm Vi Duyệt Trước"
 
 #. :src: bpy.types.ANIM_OT_scene_range_frame
 msgid "Reset the horizontal view to the current scene frame range, taking the preview range into account if it is active"
-msgstr "Hoàn lại góc nhìn ngang về phạm vi khung cảnh hiện tại, đồng thời cân nhắc đến phạm vi xem trước nếu có và đang hoạt động"
+msgstr "Hoàn lại góc nhìn ngang về phạm vi khung cảnh hiện tại, đồng thời cân nhắc đến phạm vi duyệt trước nếu có và đang hoạt động"
 
 #. :src: bpy.types.ANIM_OT_separate_slots
 msgctxt "Operator"
@@ -84659,7 +84683,7 @@ msgstr "Đặt Khung Hình Đầu"
 
 #. :src: bpy.types.ANIM_OT_start_frame_set
 msgid "Set the current frame as the preview or scene start frame"
-msgstr "Đặt khung hình hiện tại làm khung hình bắt đầu của cảnh hoặc của xem trước"
+msgstr "Đặt khung hình hiện tại làm khung hình bắt đầu của cảnh hoặc của duyệt trước"
 
 #. :src: bpy.types.ANIM_OT_update_animated_transform_constraints.use_convert_to_radians
 msgid "Convert to Radians"
@@ -87522,7 +87546,7 @@ msgstr "Đánh Dấu làm Tài Sản"
 
 #. :src: bpy.types.ASSET_OT_mark
 msgid "Enable easier reuse of selected data-blocks through the Asset Browser, with the help of customizable metadata (like previews, descriptions and tags)"
-msgstr "Cho phép tái sử dụng khối dữ liệu được chọn dễ dàng hơn, thông qua Trình Xem Trước Tài Sản, với sự hỗ trợ giúp đỡ của siêu dữ liệu tùy chỉnh (tương tự như xem trước, miêu tả và dấu nhãn"
+msgstr "Cho phép tái sử dụng khối dữ liệu được chọn dễ dàng hơn, thông qua Trình Duyệt Trước Tài Sản, với sự hỗ trợ giúp đỡ của siêu dữ liệu tùy chỉnh (tương tự như duyệt trước, miêu tả và dấu nhãn"
 
 #. :src: bpy.types.ASSET_OT_mark_single
 msgctxt "Operator"
@@ -87531,16 +87555,16 @@ msgstr "Đánh Dấu là Đơn Tài Sản"
 
 #. :src: bpy.types.ASSET_OT_mark_single
 msgid "Enable easier reuse of a data-block through the Asset Browser, with the help of customizable metadata (like previews, descriptions and tags)"
-msgstr "Cho phép tái dụng khối dữ liệu dễ dàng hơn thông qua Trình Duyệt Tài Sản, với sự trợ giúp của siêu dữ liệu khả tùy chỉnh (như các xem trước, các miêu tả và các thẻ)"
+msgstr "Cho phép tái dụng khối dữ liệu dễ dàng hơn thông qua Trình Duyệt Tài Sản, với sự trợ giúp của siêu dữ liệu khả tùy chỉnh (như các duyệt trước, các miêu tả và các thẻ)"
 
 #. :src: bpy.types.ASSET_OT_screenshot_preview
 msgctxt "Operator"
 msgid "Capture Screenshot Preview"
-msgstr "Chụp Ảnh Màn Hình Xem Trước"
+msgstr "Chụp Ảnh Màn Hình Duyệt Trước"
 
 #. :src: bpy.types.ASSET_OT_screenshot_preview
 msgid "Capture a screenshot to use as a preview for the selected asset"
-msgstr "Chụp ảnh màn hình để sử dụng làm bản xem trước cho tài sản đã chọn"
+msgstr "Chụp ảnh màn hình để sử dụng làm bản duyệt trước cho tài sản đã chọn"
 
 #. :src: bpy.types.ASSET_OT_screenshot_preview.force_square
 msgid "Force Square"
@@ -87693,7 +87717,7 @@ msgstr "Biên Soạn Siêu Dữ Liệu"
 
 #. :src: bpy.types.BRUSH_OT_asset_edit_metadata
 msgid "Edit asset information like the catalog, preview image, tags, or author"
-msgstr "Chỉnh sửa thông tin tài sản như danh mục, hình ảnh xem trước, thẻ đánh dấu hoặc tác giả"
+msgstr "Chỉnh sửa thông tin tài sản như danh mục, hình ảnh duyệt trước, thẻ đánh dấu hoặc tác giả"
 
 #. :src: bpy.types.BRUSH_OT_asset_edit_metadata.catalog_path
 msgid "The asset's catalog path"
@@ -87702,11 +87726,11 @@ msgstr "Đường dẫn danh mục tài sản"
 #. :src: bpy.types.BRUSH_OT_asset_load_preview
 msgctxt "Operator"
 msgid "Load Preview Image"
-msgstr "Nạp Hình Ảnh Xem Trước"
+msgstr "Nạp Hình Ảnh Duyệt Trước"
 
 #. :src: bpy.types.BRUSH_OT_asset_load_preview
 msgid "Choose a preview image for the brush"
-msgstr "Chọn hình ảnh xem trước cho đầu bút"
+msgstr "Chọn hình ảnh duyệt trước cho đầu bút"
 
 #. :src: bpy.types.BRUSH_OT_asset_load_preview.show_multiview
 #. :src: bpy.types.CLIP_OT_open.show_multiview
@@ -91590,25 +91614,25 @@ msgstr "Bật/Tắt Người Dùng Giả"
 #. :src: bpy.types.ED_OT_lib_id_generate_preview
 msgctxt "Operator"
 msgid "Generate Preview"
-msgstr "Tạo Bản Xem Trước"
+msgstr "Tạo Bản Duyệt Trước"
 
 #. :src: bpy.types.ED_OT_lib_id_generate_preview
 msgid "Create an automatic preview for the selected data-block"
-msgstr "Tự động kiến tạo bản xem trước cho khối dữ liệu được chọn"
+msgstr "Tự động kiến tạo bản duyệt trước cho khối dữ liệu được chọn"
 
 #. :src: bpy.types.ED_OT_lib_id_generate_preview_from_object
 msgctxt "Operator"
 msgid "Generate Preview from Object"
-msgstr "Tạo Xem Trước từ Đối Tượng"
+msgstr "Tạo Duyệt Trước từ Đối Tượng"
 
 #. :src: bpy.types.ED_OT_lib_id_generate_preview_from_object
 msgid "Create a preview for this asset by rendering the active object"
-msgstr "Kiến Tạo bản xem trước cho nội dung này bằng cách kết xuất đối tượng đang hoạt động"
+msgstr "Kiến Tạo bản duyệt trước cho nội dung này bằng cách kết xuất đối tượng đang hoạt động"
 
 #. :src: bpy.types.ED_OT_lib_id_load_custom_preview
 msgctxt "Operator"
 msgid "Load Custom Preview"
-msgstr "Nạp Xem Trước Tùy Chỉnh"
+msgstr "Nạp Duyệt Trước Tùy Chỉnh"
 
 #. :src: bpy.types.ED_OT_lib_id_load_custom_preview
 msgid "Choose an image to help identify the data-block visually"
@@ -91626,11 +91650,11 @@ msgstr "Đặt nếu khối dữ liệu vượt quyền thư viện này có th�
 #. :src: bpy.types.ED_OT_lib_id_remove_preview
 msgctxt "Operator"
 msgid "Remove Preview"
-msgstr "Xóa Xem trước"
+msgstr "Xóa Duyệt trước"
 
 #. :src: bpy.types.ED_OT_lib_id_remove_preview
 msgid "Remove the preview of this data-block"
-msgstr "Xóa bản xem trước của khối dữ liệu này"
+msgstr "Xóa bản duyệt trước của khối dữ liệu này"
 
 #. :src: bpy.types.ED_OT_lib_id_unlink
 msgctxt "Operator"
@@ -93645,7 +93669,7 @@ msgstr "Duyệt tập tin này"
 
 #. :src: bpy.types.FILE_OT_external_operation.operation:'PREVIEW'
 msgid "Preview this file"
-msgstr "Xem trước tập tin này"
+msgstr "Duyệt trước tập tin này"
 
 #. :src: bpy.types.FILE_OT_external_operation.operation:'PRINT'
 msgid "Print"
@@ -95500,7 +95524,7 @@ msgstr "Dán các khóa có cùng giá trị như chúng đã được sao chép
 
 #. :src: bpy.types.GRAPH_OT_previewrange_set
 msgid "Set Preview Range based on range of selected keyframes"
-msgstr "Đặt Phạm Vi Xem Trước dựa trên phạm vi các khung khóa đã chọn"
+msgstr "Đặt Phạm Vi Duyệt Trước dựa trên phạm vi các khung khóa đã chọn"
 
 #. :src: bpy.types.GRAPH_OT_push_pull
 msgctxt "Operator"
@@ -103280,7 +103304,7 @@ msgstr "Giải hoạt/chặn hoặc kích hoạt các dải được chọn"
 
 #. :src: bpy.types.NLA_OT_previewrange_set
 msgid "Set Preview Range based on extends of selected strips"
-msgstr "Đặt Phạm Vi Xem Trước dựa trên diện tích của các dải đã chọn"
+msgstr "Đặt Phạm Vi Duyệt Trước dựa trên diện tích của các dải đã chọn"
 
 #. :src: bpy.types.NLA_OT_select_all
 msgid "Select or deselect all NLA-Strips"
@@ -104956,11 +104980,11 @@ msgstr "Gắn các nút được chọn vào"
 #. :src: bpy.types.NODE_OT_preview_toggle
 msgctxt "Operator"
 msgid "Toggle Node Preview"
-msgstr "Bật/Tắt Xem Trước Nút"
+msgstr "Bật/Tắt Duyệt Trước Nút"
 
 #. :src: bpy.types.NODE_OT_preview_toggle
 msgid "Toggle preview display for selected nodes"
-msgstr "Bật/Tắt hiển thị xem trước cho các nút đã chọn"
+msgstr "Bật/Tắt hiển thị duyệt trước cho các nút đã chọn"
 
 #. :src: bpy.types.NODE_OT_read_viewlayers
 msgctxt "Operator"
@@ -113867,7 +113891,7 @@ msgstr "Đảo ngược các phần tử nới ra/mở rộng đang hoạt độ
 
 #. :src: bpy.types.SCULPT_OT_expand.max_geodesic_move_preview
 msgid "Max Vertex Count for Geodesic Move Preview"
-msgstr "Số Điểm Đỉnh Tối Đa cho quá trình Xem Trước Di Chuyển Trắc Địa"
+msgstr "Số Điểm Đỉnh Tối Đa cho quá trình Duyệt Trước Di Chuyển Trắc Địa"
 
 #. :src: bpy.types.SCULPT_OT_expand.max_geodesic_move_preview
 msgid "Maximum number of vertices in the mesh for using geodesic falloff when moving the origin of expand. If the total number of vertices is greater than this value, the falloff will be set to spherical when moving"
@@ -115195,7 +115219,7 @@ msgstr "Sao chép các dải đã chọn vào bảng nhớ tạm nội bộ"
 
 #. :src: bpy.types.SEQUENCER_OT_cursor_set.location
 msgid "Cursor location in normalized preview coordinates"
-msgstr "Vị trí con trỏ trong tọa độ bình thường hóa của xem trước"
+msgstr "Vị trí con trỏ trong tọa độ bình thường hóa của duyệt trước"
 
 #. :src: bpy.types.SEQUENCER_OT_delete
 msgid "Delete selected strips from the sequencer"
@@ -116137,7 +116161,7 @@ msgstr "Đặt phạm vi khung hình cho các điểm đầu và cuối của c�
 
 #. :src: bpy.types.SEQUENCER_OT_set_range_to_strips.preview
 msgid "Set the preview range instead"
-msgstr "Đặt phạm vi xem trước thay vì"
+msgstr "Đặt phạm vi duyệt trước thay vì"
 
 #. :src: bpy.types.SEQUENCER_OT_slip
 msgctxt "Operator"
@@ -116388,15 +116412,15 @@ msgstr "Đổi tỷ lệ để khít vừa dùng phương pháp fit_method"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_transform_fit.fit_method:'FIT'
 msgid "Scale image so fits in preview"
-msgstr "Đổi tỷ lệ hình ảnh hầu cho nó khít vừa khung xem trước"
+msgstr "Đổi tỷ lệ hình ảnh hầu cho nó khít vừa khung duyệt trước"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_transform_fit.fit_method:'FILL'
 msgid "Scale image so it fills preview completely"
-msgstr "Đổi tỷ lệ hình ảnh hầu cho nó hoàn toàn lấp đầy khung xem trước"
+msgstr "Đổi tỷ lệ hình ảnh hầu cho nó hoàn toàn lấp đầy khung duyệt trước"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_transform_fit.fit_method:'STRETCH'
 msgid "Stretch image so it fills preview"
-msgstr "Kéo giãn hình ảnh hầu cho nó lấp đầy khung xem trước"
+msgstr "Kéo giãn hình ảnh hầu cho nó lấp đầy khung duyệt trước"
 
 #. :src: bpy.types.SEQUENCER_OT_swap
 msgctxt "Operator"
@@ -116530,7 +116554,7 @@ msgstr "Hiển thị toàn bộ các dải trong trình phối hình"
 
 #. :src: bpy.types.SEQUENCER_OT_view_all_preview
 msgid "Zoom preview to fit in the area"
-msgstr "Thu-phóng vùng xem trước cho khít vừa diện tích"
+msgstr "Thu-phóng vùng duyệt trước cho khít vừa diện tích"
 
 #. :src: bpy.types.SEQUENCER_OT_view_ghost_border
 msgctxt "Operator"
@@ -116552,7 +116576,7 @@ msgstr "Tỷ Lệ Thu-Phóng Cổng Nhìn của Trình Phối Hình"
 
 #. :src: bpy.types.SEQUENCER_OT_view_zoom_ratio
 msgid "Change zoom ratio of sequencer preview"
-msgstr "Đổi tỷ lệ thu-phóng xem trước trình phối hình"
+msgstr "Đổi tỷ lệ thu-phóng duyệt trước trình phối hình"
 
 #. :src: bpy.types.SOUND_OT_bake_animation
 msgctxt "Operator"
@@ -120388,11 +120412,11 @@ msgstr "Bật/Tắt tô bóng đặc (lập thể)"
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview:'MATERIAL'
 #. :src: bpy.types.View3DShading.type:'MATERIAL'
 msgid "Material Preview"
-msgstr "Xem Trước Nguyên Vật Liệu"
+msgstr "Duyệt Trước Nguyên Vật Liệu"
 
 #. :src: bpy.types.VIEW3D_OT_toggle_shading.type:'MATERIAL'
 msgid "Toggle material preview shading"
-msgstr "Bật/Tắt xem trước tô bóng của nguyên vật liệu"
+msgstr "Bật/Tắt duyệt trước tô bóng của nguyên vật liệu"
 
 #. :src: bpy.types.VIEW3D_OT_toggle_shading.type:'RENDERED'
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview:'RENDERED'
@@ -122511,11 +122535,11 @@ msgstr "Lưu Bản Dự Phòng"
 
 #. :src: bpy.types.WM_OT_previews_batch_clear.use_backups
 msgid "Keep a backup (.blend1) version of the files when saving with cleared previews"
-msgstr "Giữ một phiên bản dự phòng (.blend1) của tập tin khi lưu với các xem trước bị xóa đi"
+msgstr "Giữ một phiên bản dự phòng (.blend1) của tập tin khi lưu với các duyệt trước bị xóa đi"
 
 #. :src: bpy.types.WM_OT_previews_batch_clear.use_collections
 msgid "Clear collections' previews"
-msgstr "Xóa những xem trước của các bộ sưu tập"
+msgstr "Xóa những duyệt trước của các bộ sưu tập"
 
 #. :src: bpy.types.WM_OT_previews_batch_clear.use_intern_data
 #. :src: bpy.types.WM_OT_previews_batch_generate.use_intern_data
@@ -122524,15 +122548,15 @@ msgstr "Nguyên Vật Liệu & Chất Liệu"
 
 #. :src: bpy.types.WM_OT_previews_batch_clear.use_intern_data
 msgid "Clear 'internal' previews (materials, textures, images, etc.)"
-msgstr "Xóa các xem trước 'nội bộ' (nguyên vật liệu, chất liệu, hình ảnh, v.v.)"
+msgstr "Xóa các duyệt trước 'nội bộ' (nguyên vật liệu, chất liệu, hình ảnh, v.v.)"
 
 #. :src: bpy.types.WM_OT_previews_batch_clear.use_objects
 msgid "Clear objects' previews"
-msgstr "Xóa các xem trước của đối tượng"
+msgstr "Xóa các duyệt trước của đối tượng"
 
 #. :src: bpy.types.WM_OT_previews_batch_clear.use_scenes
 msgid "Clear scenes' previews"
-msgstr "Xóa các xem trước của cảnh"
+msgstr "Xóa các duyệt trước của cảnh"
 
 #. :src: bpy.types.WM_OT_previews_batch_clear.use_trusted
 #. :src: bpy.types.WM_OT_previews_batch_generate.use_trusted
@@ -122562,32 +122586,32 @@ msgstr "Hiển thị các thư mục trong Trình Duyệt Tập Tin"
 
 #. :src: bpy.types.WM_OT_previews_batch_generate.use_backups
 msgid "Keep a backup (.blend1) version of the files when saving with generated previews"
-msgstr "Giữ một phiên bản dự phòng (.blend1) của các tập tin khi lưu, với các xem trước được sinh tạo"
+msgstr "Giữ một phiên bản dự phòng (.blend1) của các tập tin khi lưu, với các duyệt trước được sinh tạo"
 
 #. :src: bpy.types.WM_OT_previews_batch_generate.use_collections
 msgid "Generate collections' previews"
-msgstr "Tạo xem trước của các bộ sưu tập"
+msgstr "Tạo duyệt trước của các bộ sưu tập"
 
 #. :src: bpy.types.WM_OT_previews_batch_generate.use_intern_data
 msgid "Generate 'internal' previews (materials, textures, images, etc.)"
-msgstr "Tạo xem trước 'nội bộ' (nguyên vật liệu, chất liệu, hình ảnh, v.v.)"
+msgstr "Tạo duyệt trước 'nội bộ' (nguyên vật liệu, chất liệu, hình ảnh, v.v.)"
 
 #. :src: bpy.types.WM_OT_previews_batch_generate.use_objects
 msgid "Generate objects' previews"
-msgstr "Tạo xem trước đối tượng"
+msgstr "Tạo duyệt trước đối tượng"
 
 #. :src: bpy.types.WM_OT_previews_batch_generate.use_scenes
 msgid "Generate scenes' previews"
-msgstr "Tạo xem trước cảnh"
+msgstr "Tạo duyệt trước cảnh"
 
 #. :src: bpy.types.WM_OT_previews_clear
 msgctxt "Operator"
 msgid "Clear Data-Block Previews"
-msgstr "Xóa Xem Trước Khối Dữ Liệu"
+msgstr "Xóa Duyệt Trước Khối Dữ Liệu"
 
 #. :src: bpy.types.WM_OT_previews_clear
 msgid "Clear data-block previews (only for some types like objects, materials, textures, etc.)"
-msgstr "Xóa những xem trước khối dữ liệu (chỉ dành cho một số thể loại như đối tượng, nguyên vật liệu, chất liệu, v.v. mà thôi)"
+msgstr "Xóa những duyệt trước khối dữ liệu (chỉ dành cho một số thể loại như đối tượng, nguyên vật liệu, chất liệu, v.v. mà thôi)"
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type
 msgid "Data-Block Type"
@@ -122595,7 +122619,7 @@ msgstr "Kiểu Khối Dữ Liệu"
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type
 msgid "Which data-block previews to clear"
-msgstr "Những xem trước khối dữ liệu nào sẽ phải xóa đi"
+msgstr "Những duyệt trước khối dữ liệu nào sẽ phải xóa đi"
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type:'ALL'
 msgid "All Types"
@@ -122607,7 +122631,7 @@ msgstr "Toàn Bộ các Kiểu Hình Học"
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type:'GEOMETRY'
 msgid "Clear previews for scenes, collections and objects"
-msgstr "Xóa sạch các xem trước về cảnh, bộ sưu tập và đối tượng"
+msgstr "Xóa sạch các duyệt trước về cảnh, bộ sưu tập và đối tượng"
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type:'SHADING'
 msgid "All Shading Types"
@@ -122615,16 +122639,16 @@ msgstr "Toàn Bộ các Kiểu Tô Bóng"
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type:'SHADING'
 msgid "Clear previews for materials, lights, worlds, textures and images"
-msgstr "Xóa các xem trước về nguyên vật liệu, nguồn sáng, thế giới, chất liệu và các hình ảnh"
+msgstr "Xóa các duyệt trước về nguyên vật liệu, nguồn sáng, thế giới, chất liệu và các hình ảnh"
 
 #. :src: bpy.types.WM_OT_previews_ensure
 msgctxt "Operator"
 msgid "Refresh Data-Block Previews"
-msgstr "Làm Tươi Lại Xem Trước về Khối Dữ Liệu"
+msgstr "Làm Tươi Lại Duyệt Trước về Khối Dữ Liệu"
 
 #. :src: bpy.types.WM_OT_previews_ensure
 msgid "Ensure data-block previews are available and up-to-date (to be saved in .blend file, only for some types like materials, textures, etc.)"
-msgstr "Đảm bảo các trường hợp xem trước dữ liệu là sẵn có để sử dụng và được cập nhật với những thay đổi mới nhất (sẽ được lưu trong tập tin .blend, song chỉ dành cho một số thể loại như nguyên vật liệu, chất liệu, v.v. mà thôi)"
+msgstr "Đảm bảo các trường hợp duyệt trước dữ liệu là sẵn có để sử dụng và được cập nhật với những thay đổi mới nhất (sẽ được lưu trong tập tin .blend, song chỉ dành cho một số thể loại như nguyên vật liệu, chất liệu, v.v. mà thôi)"
 
 #. :src: bpy.types.WM_OT_properties_add.data_path
 #. :src: bpy.types.WM_OT_properties_edit.data_path
@@ -123552,7 +123576,7 @@ msgstr "Xuất toàn bộ các nguồn sáng"
 
 #. :src: bpy.types.WM_OT_usd_export.export_materials
 msgid "Export viewport settings of materials as USD preview materials, and export material assignments as geometry subsets"
-msgstr "Xuất khẩu các cài đặt cổng nhìn của nguyên vật liệu dưới dạng nguyên vật liệu xem trước USD và các ấn định nguyên vật liệu xuất khẩu dưới dạng tập con hình học"
+msgstr "Xuất khẩu các cài đặt cổng nhìn của nguyên vật liệu dưới dạng nguyên vật liệu duyệt trước USD và các ấn định nguyên vật liệu xuất khẩu dưới dạng tập con hình học"
 
 #. :src: bpy.types.WM_OT_usd_export.export_mesh_colors
 msgid "Include mesh color attributes in the export"
@@ -123678,7 +123702,7 @@ msgstr "Mạng Lưới USD Preview Surface"
 
 #. :src: bpy.types.WM_OT_usd_export.generate_preview_surface
 msgid "Generate an approximate USD Preview Surface shader representation of a Principled BSDF node network"
-msgstr "Sinh tạo tô bóng đại diện xấp xỉ với Bề Mặt Xem Trước USD của mạng nút BSDF Nguyên tắc"
+msgstr "Sinh tạo tô bóng đại diện xấp xỉ với Bề Mặt Duyệt Trước USD của mạng nút BSDF Nguyên tắc"
 
 #. :src: bpy.types.WM_OT_usd_export.merge_parent_xform
 #. :src: bpy.types.WM_OT_usd_import.merge_parent_xform
@@ -123952,7 +123976,7 @@ msgstr "Sao chép các tập tin vào thư mục chất liệu"
 
 #. :src: bpy.types.WM_OT_usd_import.import_usd_preview
 msgid "Import USD Preview"
-msgstr "Nhập Khẩu Xem Trước USD"
+msgstr "Nhập Khẩu Duyệt Trước USD"
 
 #. :src: bpy.types.WM_OT_usd_import.import_usd_preview
 msgid "Convert UsdPreviewSurface shaders to Principled BSDF shader networks"
@@ -124021,11 +124045,11 @@ msgstr "Cố gắng nhập khẩu nguyên vật liệu 'các kiểu mục đích
 
 #. :src: bpy.types.WM_OT_usd_import.mtl_purpose:'MTL_PREVIEW'
 msgid "Attempt to import 'preview' materials. Load 'allPurpose' materials as a fallback"
-msgstr "Cố gắng nhập khẩu nguyên vật liệu 'xem trước'. Nạp nguyên vật liệu Toàn Bộ Mục Đích 'allPurpose' làm phương án dự phòng"
+msgstr "Cố gắng nhập khẩu nguyên vật liệu 'duyệt trước'. Nạp nguyên vật liệu Toàn Bộ Mục Đích 'allPurpose' làm phương án dự phòng"
 
 #. :src: bpy.types.WM_OT_usd_import.mtl_purpose:'MTL_FULL'
 msgid "Attempt to import 'full' materials. Load 'allPurpose' or 'preview' materials, in that order, as a fallback"
-msgstr "Cố gắng nhập khẩu nguyên vật liệu 'toàn phần' (full). Nạp nguyên vật liệu 'allPurpose' (toàn bộ mục đích) hoặc 'preview' (xem trước), theo thứ tự ấy, như một phương án dự phòng"
+msgstr "Cố gắng nhập khẩu nguyên vật liệu 'toàn phần' (full). Nạp nguyên vật liệu 'allPurpose' (toàn bộ mục đích) hoặc 'preview' (duyệt trước), theo thứ tự ấy, như một phương án dự phòng"
 
 #. :src: bpy.types.WM_OT_usd_import.prim_path_mask
 msgid "Path Mask"
@@ -124061,7 +124085,7 @@ msgstr "Bật tính năng Pha Trộn Nguyên Vật Liệu"
 
 #. :src: bpy.types.WM_OT_usd_import.set_material_blend
 msgid "If the Import USD Preview option is enabled, the material blend method will automatically be set based on the shader's opacity and opacityThreshold inputs"
-msgstr "Nếu tùy chọn Nhập Khẩu Xem Trước USD được bật lên thì phương pháp pha trộn nguyên vật liệu sẽ tự động được kích hoạt và hoạt động dựa trên độ đục của bộ tô bóng và độ opacityThreshold (ngưỡng về độ đục) cung cấp ở đầu vào"
+msgstr "Nếu tùy chọn Nhập Khẩu Duyệt Trước USD được bật lên thì phương pháp pha trộn nguyên vật liệu sẽ tự động được kích hoạt và hoạt động dựa trên độ đục của bộ tô bóng và độ opacityThreshold (ngưỡng về độ đục) cung cấp ở đầu vào"
 
 #. :src: bpy.types.WM_OT_usd_import.support_scene_instancing
 msgid "Scene Instancing"
@@ -125600,7 +125624,8 @@ msgstr "Đường Cong của Cửa Chập"
 #. :src: bpy.types.CYCLES_RENDER_PT_passes
 #. :src: bpy.types.STORM_HYDRA_RENDER_PT_passes
 #. :src: bpy.types.VIEWLAYER_PT_layer_passes
-#: scripts/addons_core/cycles/ui.py:272 scripts/addons_core/cycles/ui.py:346
+#: scripts/addons_core/cycles/ui.py:272
+#: scripts/addons_core/cycles/ui.py:346
 msgid "Passes"
 msgstr "Các Lượt"
 
@@ -126619,11 +126644,11 @@ msgstr "Hiển Thị Dải của Cảnh"
 
 #. :src: bpy.types.SEQUENCER_PT_preview_overlay
 msgid "Preview Overlays"
-msgstr "Xem Trước các Lớp Vẽ Lồng"
+msgstr "Duyệt Trước các Lớp Vẽ Lồng"
 
 #. :src: bpy.types.SEQUENCER_PT_preview_snapping
 msgid "Preview Snapping"
-msgstr "Bám Dính Bản Xem Trước"
+msgstr "Bám Dính Bản Duyệt Trước"
 
 #. :src: bpy.types.SEQUENCER_PT_proxy_settings
 msgid "Proxy Settings"
@@ -127967,7 +127992,8 @@ msgid "Active Particle Target Index"
 msgstr "Chỉ Số của Mục Tiêu Hạt đang Hoạt Động"
 
 #. :src: bpy.types.ParticleSystem.child_particles
-#: scripts/addons_core/cycles/ui.py:2299 scripts/addons_core/cycles/ui.py:2325
+#: scripts/addons_core/cycles/ui.py:2299
+#: scripts/addons_core/cycles/ui.py:2325
 msgid "Child Particles"
 msgstr "Số Hạt Con Cái"
 
@@ -129081,11 +129107,11 @@ msgstr "Khoảng cách tối thiểu giữa các nút, dành cho quá trình T�
 
 #. :src: bpy.types.PreferencesEdit.node_preview_resolution
 msgid "Node Preview Resolution"
-msgstr "Độ Phân Giải Xem Trước của Nút"
+msgstr "Độ Phân Giải Duyệt Trước của Nút"
 
 #. :src: bpy.types.PreferencesEdit.node_preview_resolution
 msgid "Resolution used for Shader node previews (should be changed for performance convenience)"
-msgstr "Độ phân giải sử dụng để xem trước nút Tô Bóng (nên thay đổi để thuận tiện cho việc thực hiện với hiệu suất hoạt động tốt hơn)"
+msgstr "Độ phân giải sử dụng để duyệt trước nút Tô Bóng (nên thay đổi để thuận tiện cho việc thực hiện với hiệu suất hoạt động tốt hơn)"
 
 #. :src: bpy.types.PreferencesEdit.node_use_insert_offset
 msgid "Auto-offset"
@@ -129534,11 +129560,11 @@ msgstr "Sử dụng sơn chất liệu trong Chế Độ Điêu Khắc"
 
 #. :src: bpy.types.PreferencesExperimental.use_shader_node_previews
 msgid "Shader Node Previews"
-msgstr "Xem Trước Nút Tô Bóng"
+msgstr "Duyệt Trước Nút Tô Bóng"
 
 #. :src: bpy.types.PreferencesExperimental.use_shader_node_previews
 msgid "Enables previews in the shader node editor"
-msgstr "Cho phép xem trước trong trình chỉnh sửa nút tô bóng"
+msgstr "Cho phép duyệt trước trong trình chỉnh sửa nút tô bóng"
 
 #. :src: bpy.types.PreferencesExperimental.use_socket_structure_type
 msgid "Node Structure Types"
@@ -129661,19 +129687,19 @@ msgstr "Thời gian chờ đợi (trong số phút) giữa các lần tự độ
 
 #. :src: bpy.types.PreferencesFilePaths.file_preview_type
 msgid "File Preview Type"
-msgstr "Kiểu Xem Trước Tập Tin"
+msgstr "Kiểu Duyệt Trước Tập Tin"
 
 #. :src: bpy.types.PreferencesFilePaths.file_preview_type
 msgid "What type of blend preview to create"
-msgstr "Kiểu xem trước blend để kiến tạo"
+msgstr "Kiểu duyệt trước blend để kiến tạo"
 
 #. :src: bpy.types.PreferencesFilePaths.file_preview_type:'NONE'
 msgid "Do not create blend previews"
-msgstr "Không kiến tạo các bản xem trước blend"
+msgstr "Không kiến tạo các bản duyệt trước blend"
 
 #. :src: bpy.types.PreferencesFilePaths.file_preview_type:'AUTO'
 msgid "Automatically select best preview type"
-msgstr "Tự động chọn kiểu xem trước tốt nhất"
+msgstr "Tự động chọn kiểu duyệt trước tốt nhất"
 
 #. :src: bpy.types.PreferencesFilePaths.file_preview_type:'SCREENSHOT'
 msgid "Screenshot"
@@ -130744,7 +130770,7 @@ msgstr "Thiết lập các bản đại diện một cách thủ công"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_proxy_setup:'AUTOMATIC'
 msgid "Build proxies for added movie and image strips in each preview size"
-msgstr "Xây dựng bản đại diện cho các đoạn phim và hình ảnh được thêm vào, trong mỗi kích thước xem trước đã định"
+msgstr "Xây dựng bản đại diện cho các đoạn phim và hình ảnh được thêm vào, trong mỗi kích thước duyệt trước đã định"
 
 #. :src: bpy.types.PreferencesSystem.solid_lights
 #. :src: bpy.types.StudioLight.solid_lights
@@ -131135,11 +131161,11 @@ msgstr "Tự động chọn ngôn ngữ mà hệ thống xác định, nếu có
 
 #. :src: bpy.types.PreferencesView.lookdev_sphere_size
 msgid "HDRI Preview Size"
-msgstr "Kích Thước Xem Trước HDRI"
+msgstr "Kích Thước Duyệt Trước HDRI"
 
 #. :src: bpy.types.PreferencesView.lookdev_sphere_size
 msgid "Diameter of the HDRI preview spheres"
-msgstr "Đường kính của những hình cầu xem trước HDRI"
+msgstr "Đường kính của những hình cầu duyệt trước HDRI"
 
 #. :src: bpy.types.PreferencesView.mini_axis_brightness
 msgid "Mini Axes Brightness"
@@ -132400,7 +132426,8 @@ msgstr ""
 
 #. :src: bpy.types.CyclesLightSettings.is_caustics_light
 #. :src: bpy.types.CyclesWorldSettings.is_caustics_light
-#: scripts/addons_core/cycles/ui.py:1611 scripts/addons_core/cycles/ui.py:1809
+#: scripts/addons_core/cycles/ui.py:1611
+#: scripts/addons_core/cycles/ui.py:1809
 msgid "Shadow Caustics"
 msgstr "Tụ Quang Bóng Tối"
 
@@ -132864,7 +132891,8 @@ msgid "Use BVH spatial splits: longer builder time, faster render"
 msgstr "Sử dụng phân tách không gian BVH (Bounding Volume Hierarchy = phân ranh giới thể tích theo thứ bậc): thời gian dựng sẽ lâu hơn, kết xuất nhanh hơn"
 
 #. :src: bpy.types.CyclesRenderSettings.denoiser
-#: scripts/addons_core/cycles/ui.py:270 scripts/addons_core/cycles/ui.py:344
+#: scripts/addons_core/cycles/ui.py:270
+#: scripts/addons_core/cycles/ui.py:344
 msgid "Denoiser"
 msgstr "Bộ Khử Nhiễu"
 
@@ -133255,7 +133283,7 @@ msgstr "Khử Nhiễu Cổng Nhìn"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_denoiser
 msgid "Denoise the image after each preview update with the selected denoiser"
-msgstr "Khử nhiễu hình ảnh sau mỗi lần cập nhật xem trước dùng máy khử nhiễu đã chọn"
+msgstr "Khử nhiễu hình ảnh sau mỗi lần cập nhật duyệt trước dùng máy khử nhiễu đã chọn"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_denoising_input_passes
 msgid "Viewport Denoising Input Passes"
@@ -133275,11 +133303,11 @@ msgstr "Khởi Đầu Khử Nhiễu"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_denoising_start_sample
 msgid "Sample to start denoising the preview at"
-msgstr "Mức mẫu vật khởi đầu khử nhiễu bản xem trước"
+msgstr "Mức mẫu vật khởi đầu khử nhiễu bản duyệt trước"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_denoising_use_gpu
 msgid "Denoise Preview on GPU"
-msgstr "Xem Trước Khử Nhiễu trên GPU"
+msgstr "Duyệt Trước Khử Nhiễu trên GPU"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_dicing_rate
 msgid "Viewport Dicing Rate"
@@ -133287,15 +133315,15 @@ msgstr "Tần Số Phân Hóa trong Cổng Nhìn"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_dicing_rate
 msgid "Size of a micropolygon in pixels during preview render"
-msgstr "Kích thước của một vi đa giác trong đơn vị điểm ảnh trong khi xem trước kết xuất"
+msgstr "Kích thước của một vi đa giác trong đơn vị điểm ảnh trong khi duyệt trước kết xuất"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_pause
 msgid "Pause Preview"
-msgstr "Ngưng Xem Trước"
+msgstr "Ngưng Duyệt Trước"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_pause
 msgid "Pause all viewport preview renders"
-msgstr "Tạm dừng toàn bộ các kết xuất xem trước trong cổng nhìn"
+msgstr "Tạm dừng toàn bộ các kết xuất duyệt trước trong cổng nhìn"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_samples
 #. :src: bpy.types.SceneEEVEE.taa_samples
@@ -135649,7 +135677,7 @@ msgstr "Chất lượng sẽ sử dụng bởi các nút khử nhiễu trong qu�
 
 #. :src: bpy.types.RenderSettings.compositor_denoise_preview_quality
 msgid "Compositor Preview Denoise Quality"
-msgstr "Chất Lượng Xem Trước Khử Nhiễu của Trình Tổng Hợp"
+msgstr "Chất Lượng Duyệt Trước Khử Nhiễu của Trình Tổng Hợp"
 
 #. :src: bpy.types.RenderSettings.compositor_denoise_preview_quality
 msgid "The quality used by denoise nodes during viewport and interactive compositing if the nodes' quality option is set to Follow Scene"
@@ -135952,7 +135980,7 @@ msgstr "Số lượng điểm ảnh theo chiều dọc của hình ảnh kết x
 
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview
 msgid "Sequencer Preview Shading"
-msgstr "Tô Bóng trong Xem Trước của Trình Phối Hình"
+msgstr "Tô Bóng trong Duyệt Trước của Trình Phối Hình"
 
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview
 msgid "Display method used in the sequencer view"
@@ -135971,12 +135999,12 @@ msgstr "Hiển thị các vật thể với ánh sáng phẳng và tô bóng b�
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview:'MATERIAL'
 #. :src: bpy.types.View3DShading.type:'MATERIAL'
 msgid "Preview materials using predefined environment lights"
-msgstr "Xem trước nguyên vật liệu bằng cách sử dụng đèn môi trường vốn được xác định trước"
+msgstr "Duyệt trước nguyên vật liệu bằng cách sử dụng đèn môi trường vốn được xác định trước"
 
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview:'RENDERED'
 #. :src: bpy.types.View3DShading.type:'RENDERED'
 msgid "Preview the final scene using the active render engine"
-msgstr "Xem trước cảnh kết thúc bằng cách sử dụng máy kết xuất đang hoạt động"
+msgstr "Duyệt trước cảnh kết thúc bằng cách sử dụng máy kết xuất đang hoạt động"
 
 #. :src: bpy.types.RenderSettings.simplify_child_particles
 #. :src: bpy.types.RenderSettings.simplify_child_particles_render
@@ -136237,7 +136265,7 @@ msgstr "Đơn Giản Hóa"
 
 #. :src: bpy.types.RenderSettings.use_simplify
 msgid "Enable simplification of scene for quicker preview renders"
-msgstr "Cho phép đơn giản hóa cảnh để xem trước các bản kết xuất nhanh hơn"
+msgstr "Cho phép đơn giản hóa cảnh để duyệt trước các bản kết xuất nhanh hơn"
 
 #. :src: bpy.types.RenderSettings.use_simplify_normals
 msgid "Mesh Normals"
@@ -138112,7 +138140,7 @@ msgstr "Trực quan hóa các hình ảnh thô/gốc lưu trong bộ nhớ đệ
 #. :src: bpy.types.SequencerPreviewOverlay
 #. :src: bpy.types.SpaceSequenceEditor.preview_overlay
 msgid "Preview Overlay Settings"
-msgstr "Cài Đặt Vẽ Lồng Xem Trước"
+msgstr "Cài Đặt Vẽ Lồng Duyệt Trước"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_annotation
 #. :src: bpy.types.SpaceClipEditor.show_annotation
@@ -138148,7 +138176,7 @@ msgstr "Hiển thị siêu dữ liệu của dải đầu tiên nhìn thấy đ�
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_safe_areas
 msgid "Show TV title safe and action safe areas in preview"
-msgstr "Hiển thị vùng đảm bảo cho đầu đề và hành động của TV trong xem trước"
+msgstr "Hiển thị vùng đảm bảo cho đầu đề và hành động của TV trong duyệt trước"
 
 #. :src: bpy.types.SequencerTimelineOverlay
 #. :src: bpy.types.SpaceSequenceEditor.timeline_overlay
@@ -138345,11 +138373,11 @@ msgstr "Đường Viền"
 
 #. :src: bpy.types.SequencerToolSettings.snap_to_borders
 msgid "Snap to preview borders"
-msgstr "Bám dính vào đường viền xem trước"
+msgstr "Bám dính vào đường viền duyệt trước"
 
 #. :src: bpy.types.SequencerToolSettings.snap_to_center
 msgid "Snap to preview center"
-msgstr "Bám dính vào trung tâm xem trước"
+msgstr "Bám dính vào trung tâm duyệt trước"
 
 #. :src: bpy.types.SequencerToolSettings.snap_to_current_frame
 msgid "Snap to current frame"
@@ -138357,7 +138385,7 @@ msgstr "Bám dính vào khung hình hiện tại"
 
 #. :src: bpy.types.SequencerToolSettings.snap_to_frame_range
 msgid "Snap to preview or scene start and end frame"
-msgstr "Bám dính vào bản xem trước hoặc khung hình bắt đầu và kết thúc của cảnh"
+msgstr "Bám dính vào bản duyệt trước hoặc khung hình bắt đầu và kết thúc của cảnh"
 
 #. :src: bpy.types.SequencerToolSettings.snap_to_hold_offset
 msgid "Hold Offset"
@@ -140381,11 +140409,11 @@ msgstr "Gizmo mẫn cảm với ngữ cảnh cho nút đang hoạt động"
 
 #. :src: bpy.types.SpaceNodeEditor.supports_previews
 msgid "Supports Previews"
-msgstr "Hỗ Trợ Xem Trước"
+msgstr "Hỗ Trợ Duyệt Trước"
 
 #. :src: bpy.types.SpaceNodeEditor.supports_previews
 msgid "Whether the node editor's type supports displaying node previews"
-msgstr "Thể loại trình biên soạn nút có hỗ trợ hiển thị bản xem trước nút hay không"
+msgstr "Thể loại trình biên soạn nút có hỗ trợ hiển thị bản duyệt trước nút hay không"
 
 #. :src: bpy.types.SpaceNodeEditor.texture_type
 msgctxt "ID"
@@ -140914,7 +140942,7 @@ msgstr "Hiển Thị Kênh"
 
 #. :src: bpy.types.SpaceSequenceEditor.display_channel
 msgid "The channel number shown in the image preview. 0 is the result of all strips combined"
-msgstr "Số kênh được hiển thị trong hình ảnh xem trước. Số 0 là kết quả kết hợp của toàn bộ các dải"
+msgstr "Số kênh được hiển thị trong hình ảnh duyệt trước. Số 0 là kết quả kết hợp của toàn bộ các dải"
 
 #. :src: bpy.types.SpaceSequenceEditor.display_mode
 msgid "View mode to use for displaying sequencer output"
@@ -140934,7 +140962,7 @@ msgstr "Véctơ Kế về Màu Sắc"
 
 #. :src: bpy.types.SpaceSequenceEditor.grease_pencil
 msgid "Grease Pencil data for this Preview region"
-msgstr "Dữ liệu Bút Chì Dầu cho vùng Xem Trước này"
+msgstr "Dữ liệu Bút Chì Dầu cho vùng Duyệt Trước này"
 
 #. :src: bpy.types.SpaceSequenceEditor.overlay_frame_type
 msgid "Overlay Type"
@@ -140958,7 +140986,7 @@ msgstr "Chỉ hiển thị khung hình hiện tại mà thôi"
 
 #. :src: bpy.types.SpaceSequenceEditor.preview_channels
 msgid "Channels of the preview to display"
-msgstr "Những kênh của bản xem trước để hiển thị"
+msgstr "Những kênh của bản duyệt trước để hiển thị"
 
 #. :src: bpy.types.SpaceSequenceEditor.proxy_render_size:'NONE'
 msgid "No display"
@@ -141013,11 +141041,11 @@ msgstr "Hiển Thị Lớp Vẽ Lồng"
 
 #. :src: bpy.types.SpaceSequenceEditor.show_transform_preview
 msgid "Transform Preview"
-msgstr "Xem Trước Biến Hóa"
+msgstr "Duyệt Trước Biến Hóa"
 
 #. :src: bpy.types.SpaceSequenceEditor.show_transform_preview
 msgid "Show a preview of the start or end frame of a strip while transforming its respective handle"
-msgstr "Hiển thị bản xem trước của khung bắt đầu hoặc kết thúc của một dải trong khi biến hóa tay cầm tương ứng của nó"
+msgstr "Hiển thị bản duyệt trước của khung bắt đầu hoặc kết thúc của một dải trong khi biến hóa tay cầm tương ứng của nó"
 
 #. :src: bpy.types.SpaceSequenceEditor.use_clamp_view
 msgid "Limit View to Contents"
@@ -141045,7 +141073,7 @@ msgstr "Thu-Phóng để Khít Vừa"
 
 #. :src: bpy.types.SpaceSequenceEditor.use_zoom_to_fit
 msgid "Automatically zoom preview image to make it fully fit the region"
-msgstr "Tự động thu-phóng hình ảnh xem trước để làm cho nó khít vừa vùng"
+msgstr "Tự động thu-phóng hình ảnh duyệt trước để làm cho nó khít vừa vùng"
 
 #. :src: bpy.types.SpaceSequenceEditor.view_type
 msgid "View Type"
@@ -141053,11 +141081,11 @@ msgstr "Kiểu Góc Nhìn"
 
 #. :src: bpy.types.SpaceSequenceEditor.view_type
 msgid "Type of the Sequencer view (sequencer, preview or both)"
-msgstr "Góc nhìn của Trình Phối Hình (trình phối hình, xem trước hay cả hai)"
+msgstr "Góc nhìn của Trình Phối Hình (trình phối hình, duyệt trước hay cả hai)"
 
 #. :src: bpy.types.SpaceSequenceEditor.view_type:'SEQUENCER_PREVIEW'
 msgid "Sequencer & Preview"
-msgstr "Xem Trước & Trình Phối Hình"
+msgstr "Duyệt Trước & Trình Phối Hình"
 
 #. :src: bpy.types.SpaceSpreadsheet
 msgid "Space Spreadsheet"
@@ -141789,19 +141817,19 @@ msgstr "Lấy đường dẫn cây nút như một chuỗi ký tự"
 
 #. :src: bpy.types.SpaceNodeOverlay.preview_shape
 msgid "Preview Shape"
-msgstr "Xem Trước Hình Dạng"
+msgstr "Duyệt Trước Hình Dạng"
 
 #. :src: bpy.types.SpaceNodeOverlay.preview_shape
 msgid "Preview shape used by the node previews"
-msgstr "Hình dạng xem trước được sử dụng bởi các bản xem trước của nút"
+msgstr "Hình dạng duyệt trước được sử dụng bởi các bản duyệt trước của nút"
 
 #. :src: bpy.types.SpaceNodeOverlay.preview_shape:'FLAT'
 msgid "Use the default flat previews"
-msgstr "Sử dụng bản xem trước phẳng mặc định"
+msgstr "Sử dụng bản duyệt trước phẳng mặc định"
 
 #. :src: bpy.types.SpaceNodeOverlay.preview_shape:'3D'
 msgid "Use the material preview scene for the node previews"
-msgstr "Sử dụng cảnh xem trước nguyên vật liệu để xem trước nút"
+msgstr "Sử dụng cảnh duyệt trước nguyên vật liệu để duyệt trước nút"
 
 #. :src: bpy.types.SpaceNodeOverlay.show_context_path
 msgid "Show Tree Path"
@@ -141825,11 +141853,11 @@ msgstr "Hiển thị các lớp vẽ lồng, như các dây tô màu hoặc các
 
 #. :src: bpy.types.SpaceNodeOverlay.show_previews
 msgid "Show Node Previews"
-msgstr "Hiển Thị Xem Trước Nút"
+msgstr "Hiển Thị Duyệt Trước Nút"
 
 #. :src: bpy.types.SpaceNodeOverlay.show_previews
 msgid "Display each node's preview if node is toggled"
-msgstr "Hiển thị bản xem trước của mỗi nút nếu nút được bật"
+msgstr "Hiển thị bản duyệt trước của mỗi nút nếu nút được bật"
 
 #. :src: bpy.types.SpaceNodeOverlay.show_reroute_auto_labels
 msgid "Show Reroute Auto Labels"
@@ -142669,7 +142697,7 @@ msgstr "Đổi dữ liệu cung cấp thành dữ liệu số thực (float)"
 #. :src: bpy.types.MovieStrip.use_proxy
 #. :src: bpy.types.SceneStrip.use_proxy
 msgid "Use a preview proxy and/or time-code index for this strip"
-msgstr "Dùng đại diện xem trước và/hoặc chỉ số mã thời gian cho đoạn phim này"
+msgstr "Dùng đại diện duyệt trước và/hoặc chỉ số mã thời gian cho đoạn phim này"
 
 #. :src: bpy.types.EffectStrip.use_reverse_frames
 #. :src: bpy.types.ImageStrip.use_reverse_frames
@@ -143353,7 +143381,7 @@ msgstr "Sử dụng Chú thích"
 
 #. :src: bpy.types.SceneStrip.use_annotations
 msgid "Show Annotations in OpenGL previews"
-msgstr "Hiển thị Chú Thích trong các xem trước OpenGL"
+msgstr "Hiển thị Chú Thích trong các duyệt trước OpenGL"
 
 #. :src: bpy.types.SceneStrip.volume
 #. :src: bpy.types.SoundStrip.volume
@@ -144625,7 +144653,7 @@ msgstr "Màu của các khung khóa trên đường dẫn trước khung hình h
 #. :src: bpy.types.ThemeNLAEditor.preview_range
 #. :src: bpy.types.ThemeSequenceEditor.preview_range
 msgid "Preview Range"
-msgstr "Phạm Vi Xem Trước"
+msgstr "Phạm Vi Duyệt Trước"
 
 #. :src: bpy.types.ThemeClipEditor.preview_range
 #. :src: bpy.types.ThemeDopeSheet.preview_range
@@ -144633,7 +144661,7 @@ msgstr "Phạm Vi Xem Trước"
 #. :src: bpy.types.ThemeNLAEditor.preview_range
 #. :src: bpy.types.ThemeSequenceEditor.preview_range
 msgid "Color of preview range overlay"
-msgstr "Màu vẽ lồng phân khoảng xem trước"
+msgstr "Màu vẽ lồng phân khoảng duyệt trước"
 
 #. :src: bpy.types.ThemeClipEditor.selected_marker
 msgid "Selected Marker"
@@ -145202,27 +145230,27 @@ msgstr "Điểm Tựa của Đường Cong Sơn"
 
 #. :src: bpy.types.ThemeImageEditor.preview_stitch_active
 msgid "Stitch Preview Active Island"
-msgstr "Đính Vá: Xem Trước Hải Đảo đang Hoạt Động"
+msgstr "Đính Vá: Duyệt Trước Hải Đảo đang Hoạt Động"
 
 #. :src: bpy.types.ThemeImageEditor.preview_stitch_edge
 msgid "Stitch Preview Edge"
-msgstr "Đính Vá: Xem Trước Cạnh"
+msgstr "Đính Vá: Duyệt Trước Cạnh"
 
 #. :src: bpy.types.ThemeImageEditor.preview_stitch_face
 msgid "Stitch Preview Face"
-msgstr "Đính Vá: Xem Trước Mặt"
+msgstr "Đính Vá: Duyệt Trước Mặt"
 
 #. :src: bpy.types.ThemeImageEditor.preview_stitch_stitchable
 msgid "Stitch Preview Stitchable"
-msgstr "Đính Vá: Xem Trước những chỗ Đính Vá Được"
+msgstr "Đính Vá: Duyệt Trước những chỗ Đính Vá Được"
 
 #. :src: bpy.types.ThemeImageEditor.preview_stitch_unstitchable
 msgid "Stitch Preview Unstitchable"
-msgstr "Đính Vá: Xem Trước những chỗ Không Thể Đính Vá Được"
+msgstr "Đính Vá: Duyệt Trước những chỗ Không Thể Đính Vá Được"
 
 #. :src: bpy.types.ThemeImageEditor.preview_stitch_vert
 msgid "Stitch Preview Vertex"
-msgstr "Đính Vá: Xem Trước Điểm Đỉnh"
+msgstr "Đính Vá: Duyệt Trước Điểm Đỉnh"
 
 #. :src: bpy.types.ThemeImageEditor.scope_back
 msgid "Scope Region Background"
@@ -145653,7 +145681,7 @@ msgstr "Dải Đoạn Phim"
 
 #. :src: bpy.types.ThemeSequenceEditor.preview_back
 msgid "Preview Background"
-msgstr "Nền Xem Trước"
+msgstr "Nền Duyệt Trước"
 
 #. :src: bpy.types.ThemeSequenceEditor.selected_strip
 msgid "Selected Strips"
@@ -146809,7 +146837,8 @@ msgstr "Tại khoảng thời gian nào để bám dính vào số giây"
 
 #. :src: bpy.types.ToolSettings.snap_target
 #: scripts/startup/bl_ui/space_image.py:1055
-#: scripts/startup/bl_ui/space_view3d.py:7652 scripts/startup/bl_ui/utils.py:60
+#: scripts/startup/bl_ui/space_view3d.py:7652
+#: scripts/startup/bl_ui/utils.py:60
 msgid "Snap Target"
 msgstr "Mục Tiêu Bám Dính"
 
@@ -148209,11 +148238,11 @@ msgstr "Hiển thị màu của ánh sáng"
 
 #. :src: bpy.types.View3DOverlay.show_look_dev
 msgid "HDRI Preview"
-msgstr "Xem Trước HDRI"
+msgstr "Duyệt Trước HDRI"
 
 #. :src: bpy.types.View3DOverlay.show_look_dev
 msgid "Show HDRI preview spheres"
-msgstr "Hiển thị các hình cầu xem trước HDRI"
+msgstr "Hiển thị các hình cầu duyệt trước HDRI"
 
 #. :src: bpy.types.View3DOverlay.show_motion_paths
 msgid "Show the Motion Paths Overlay"
@@ -148888,7 +148917,7 @@ msgstr "Phương pháp để hiển thị/tô bóng đối tượng trong Khung 
 
 #. :src: bpy.types.View3DShading.use_compositor
 msgid "When to preview the compositor output inside the viewport"
-msgstr "Khi xem trước đầu ra của trình tổng hợp bên trong khung nhìn"
+msgstr "Khi duyệt trước đầu ra của trình tổng hợp bên trong khung nhìn"
 
 #. :src: bpy.types.View3DShading.use_compositor:'DISABLED'
 msgid "The compositor is disabled"
@@ -152665,77 +152694,77 @@ msgstr "Công Cụ Phối Hình: Lưỡi Dao Cắt (dự bị)"
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview"
-msgstr "Xem Trước"
+msgstr "Duyệt Trước"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Tweak"
-msgstr "Công Cụ Xem Trước: Hiệu Chỉnh"
+msgstr "Công Cụ Duyệt Trước: Hiệu Chỉnh"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Tweak (fallback)"
-msgstr "Công Cụ Xem Trước: Hiệu Chỉnh (dự phòng)"
+msgstr "Công Cụ Duyệt Trước: Hiệu Chỉnh (dự phòng)"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Select Box"
-msgstr "Công Cụ Xem Trước: Chọn Hình Hộp"
+msgstr "Công Cụ Duyệt Trước: Chọn Hình Hộp"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Select Box (fallback)"
-msgstr "Công Cụ Xem Trước: Chọn Hình Hộp (dự phòng)"
+msgstr "Công Cụ Duyệt Trước: Chọn Hình Hộp (dự phòng)"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Cursor"
-msgstr "Công Cụ Xem Trước: Con Trỏ"
+msgstr "Công Cụ Duyệt Trước: Con Trỏ"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Cursor (fallback)"
-msgstr "Công Cụ Xem Trước: Con Trỏ (dự phòng)"
+msgstr "Công Cụ Duyệt Trước: Con Trỏ (dự phòng)"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Move"
-msgstr "Công Cụ Xem Trước: Di Chuyển"
+msgstr "Công Cụ Duyệt Trước: Di Chuyển"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Move (fallback)"
-msgstr "Công Cụ Xem Trước: Di Chuyển (dự phòng)"
+msgstr "Công Cụ Duyệt Trước: Di Chuyển (dự phòng)"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Rotate"
-msgstr "Công Cụ Xem Trước: Xoay Chiều"
+msgstr "Công Cụ Duyệt Trước: Xoay Chiều"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Rotate (fallback)"
-msgstr "Công Cụ Xem Trước: Xoay Chiều (dự phòng)"
+msgstr "Công Cụ Duyệt Trước: Xoay Chiều (dự phòng)"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Scale"
-msgstr "Công Cụ Xem Trước: Đổi Tỷ lệ"
+msgstr "Công Cụ Duyệt Trước: Đổi Tỷ lệ"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Scale (fallback)"
-msgstr "Công Cụ Xem Trước: Đổi Tỷ Lệ (dự phòng)"
+msgstr "Công Cụ Duyệt Trước: Đổi Tỷ Lệ (dự phòng)"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Sample"
-msgstr "Công Cụ Xem Trước: Lấy Mẫu"
+msgstr "Công Cụ Duyệt Trước: Lấy Mẫu"
 
 #. :src: KM_HIERARCHY.SEQUENCE_EDITOR.SEQUENCE_EDITOR.SEQUENCE_EDITOR
 msgctxt "WindowManager"
 msgid "Preview Tool: Sample (fallback)"
-msgstr "Công Cụ Xem Trước: Lấy Mẫu (dự phòng)"
+msgstr "Công Cụ Duyệt Trước: Lấy Mẫu (dự phòng)"
 
 #. :src: KM_HIERARCHY.FILE_BROWSER
 msgctxt "WindowManager"
@@ -153857,7 +153886,7 @@ msgstr "Không tìm thấy khung hình đã chọn nào cả"
 
 #: scripts/addons_core/copy_global_transform.py:700
 msgid "No selected keys, pasting over preview range"
-msgstr "Không có khung khóa nào được chọn cả, dán trên phạm vi xem trước"
+msgstr "Không có khung khóa nào được chọn cả, dán trên phạm vi duyệt trước"
 
 #: scripts/addons_core/copy_global_transform.py:875
 msgid "Switch to Pose or Object mode"
@@ -153928,11 +153957,13 @@ msgstr "Sự biên dịch tập lệnh bộ tô bóng OSL bị thất bại. Xin
 msgid "Custom Camera shader compilation failed, see console for errors"
 msgstr "Biên dịch bộ tô bóng Máy Quay Phim tùy chỉnh không thành công, xin hãy xem bảng điều khiển để biết chi tiết lỗi"
 
-#: scripts/addons_core/cycles/osl.py:260 scripts/addons_core/cycles/osl.py:313
+#: scripts/addons_core/cycles/osl.py:260
+#: scripts/addons_core/cycles/osl.py:313
 msgid "No text or file specified in node, nothing to compile"
 msgstr "Không có văn bản hoặc tập tin nào được xác định trong nút cả. Chẳng có gì để biên dịch"
 
-#: scripts/addons_core/cycles/osl.py:278 scripts/addons_core/cycles/osl.py:330
+#: scripts/addons_core/cycles/osl.py:278
+#: scripts/addons_core/cycles/osl.py:330
 #, python-format
 msgid "OSL query failed to open %s"
 msgstr "Truy vấn OSL không mở %s được"
@@ -154032,7 +154063,8 @@ msgstr "Đòi hỏi Apple Silicon với macOS %s trở lên"
 msgid "    %s or newer"
 msgstr "    %s hoặc mới hơn"
 
-#: scripts/addons_core/cycles/ui.py:231 scripts/addons_core/cycles/ui.py:304
+#: scripts/addons_core/cycles/ui.py:231
+#: scripts/addons_core/cycles/ui.py:304
 msgid "Noise Threshold"
 msgstr "Ngưỡng của Nhiễu"
 
@@ -154148,7 +154180,8 @@ msgstr "Không có nút xuất"
 msgid "Cast Shadow"
 msgstr "Bóng Tối Ngả Xuống"
 
-#: scripts/addons_core/cycles/ui.py:1835 scripts/addons_core/cycles/ui.py:2011
+#: scripts/addons_core/cycles/ui.py:1835
+#: scripts/addons_core/cycles/ui.py:2011
 msgid "Homogeneous"
 msgstr "Đồng Đều"
 
@@ -154160,13 +154193,15 @@ msgstr ""
 msgid "Viewport BVH"
 msgstr "BVH Cổng Nhìn"
 
-#: scripts/addons_core/cycles/ui.py:2298 scripts/addons_core/cycles/ui.py:2324
+#: scripts/addons_core/cycles/ui.py:2298
+#: scripts/addons_core/cycles/ui.py:2324
 #: scripts/startup/bl_ui/properties_render.py:1026
 #: scripts/startup/bl_ui/properties_render.py:1058
 msgid "Max Subdivision"
 msgstr "Mức Phân Hóa Tối Đa"
 
-#: scripts/addons_core/cycles/ui.py:2300 scripts/addons_core/cycles/ui.py:2326
+#: scripts/addons_core/cycles/ui.py:2300
+#: scripts/addons_core/cycles/ui.py:2326
 msgid "Texture Limit"
 msgstr "Giới Hạn của Chất Liệu"
 
@@ -154183,19 +154218,23 @@ msgstr "Loại Trừ trong Máy Quay Phim"
 msgid "Distance Culling"
 msgstr "Loại Trừ theo Khoảng Cách"
 
-#: scripts/addons_core/cycles/ui.py:240 scripts/addons_core/cycles/ui.py:313
+#: scripts/addons_core/cycles/ui.py:240
+#: scripts/addons_core/cycles/ui.py:313
 msgid "Max Samples"
 msgstr "Số Mẫu Tối Đa"
 
-#: scripts/addons_core/cycles/ui.py:241 scripts/addons_core/cycles/ui.py:314
+#: scripts/addons_core/cycles/ui.py:241
+#: scripts/addons_core/cycles/ui.py:314
 msgid "Min Samples"
 msgstr "Lượng Mẫu Vật Tối Thiểu"
 
-#: scripts/addons_core/cycles/ui.py:277 scripts/addons_core/cycles/ui.py:348
+#: scripts/addons_core/cycles/ui.py:277
+#: scripts/addons_core/cycles/ui.py:348
 msgid "Prefilter"
 msgstr "Lọc Trước"
 
-#: scripts/addons_core/cycles/ui.py:285 scripts/addons_core/cycles/ui.py:354
+#: scripts/addons_core/cycles/ui.py:285
+#: scripts/addons_core/cycles/ui.py:354
 msgid "Use GPU"
 msgstr "Sử Dụng GPU"
 
@@ -154234,7 +154273,8 @@ msgstr "Đảo R"
 msgid "Extrusion"
 msgstr "Đẩy Trồi/Kéo Ra"
 
-#: scripts/addons_core/cycles/ui.py:2169 scripts/addons_core/cycles/ui.py:2175
+#: scripts/addons_core/cycles/ui.py:2169
+#: scripts/addons_core/cycles/ui.py:2175
 msgid "Clear Image"
 msgstr "Xóa Hình Ảnh"
 
@@ -154274,7 +154314,8 @@ msgctxt "Operator"
 msgid "Deselect"
 msgstr "Hủy Chọn"
 
-#: scripts/addons_core/cycles/ui.py:2094 scripts/addons_core/cycles/ui.py:2102
+#: scripts/addons_core/cycles/ui.py:2094
+#: scripts/addons_core/cycles/ui.py:2102
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:248
 msgid "Contributions"
 msgstr "Đóng Góp"
@@ -155434,7 +155475,8 @@ msgstr "Thể Loại Giàn Điều Khiển"
 msgid "This metarig requires upgrading to Bone Collections"
 msgstr "Giàn siêu này đòi hỏi phải được nâng cấp lên dùng Các Bộ Sưu Tập Xương (Bone Collections)"
 
-#: scripts/addons_core/rigify/ui.py:104 scripts/addons_core/rigify/ui.py:156
+#: scripts/addons_core/rigify/ui.py:104
+#: scripts/addons_core/rigify/ui.py:156
 msgctxt "Operator"
 msgid "Upgrade Metarig"
 msgstr "Nâng Cấp Giàn Siêu"
@@ -155443,12 +155485,14 @@ msgstr "Nâng Cấp Giàn Siêu"
 msgid "WARNING: This metarig contains deprecated Rigify rig-types and cannot be upgraded automatically."
 msgstr "CẢNH BÁO: Giàn siêu này chứa các loại giàn điều khiển Rigify đã lỗi thời, và không thể tự động nâng cấp được."
 
-#: scripts/addons_core/rigify/ui.py:169 scripts/addons_core/rigify/ui.py:1269
+#: scripts/addons_core/rigify/ui.py:169
+#: scripts/addons_core/rigify/ui.py:1269
 msgctxt "Operator"
 msgid "Re-Generate Rig"
 msgstr "Tái Tạo Giàn Điều Khiển"
 
-#: scripts/addons_core/rigify/ui.py:170 scripts/addons_core/rigify/ui.py:1270
+#: scripts/addons_core/rigify/ui.py:170
+#: scripts/addons_core/rigify/ui.py:1270
 msgctxt "Operator"
 msgid "Generate Rig"
 msgstr "Tạo Giàn Điều Khiển"
@@ -155560,7 +155604,8 @@ msgstr "Giàn siêu đã được viết thành khối dữ liệu văn bản {:
 msgid "Metarig Sample written to text datablock {:s}"
 msgstr "Mẫu Giàn Siêu đã được viết thành khối dữ liệu văn bản {:s}"
 
-#: scripts/addons_core/rigify/ui.py:149 scripts/addons_core/rigify/ui.py:154
+#: scripts/addons_core/rigify/ui.py:149
+#: scripts/addons_core/rigify/ui.py:154
 #, python-brace-format
 msgid "({:s} on bone {:s})"
 msgstr "({:s} trên xương {:s})"
@@ -155818,7 +155863,8 @@ msgstr "Xuất Khẩu..."
 msgid "Search by Name"
 msgstr "Tìm Kiếm theo Tên"
 
-#: scripts/modules/rna_keymap_ui.py:79 scripts/modules/rna_keymap_ui.py:403
+#: scripts/modules/rna_keymap_ui.py:79
+#: scripts/modules/rna_keymap_ui.py:403
 msgctxt "Operator"
 msgid "Restore"
 msgstr "Khôi Phục"
@@ -156051,12 +156097,12 @@ msgstr "Một số chuỗi văn bản đã được sửa chữa, chớ quên l�
 #: scripts/startup/bl_operators/file.py:128
 #, python-brace-format
 msgid "Previews generation process failed for file '{:s}'!"
-msgstr "Quá trình tạo bản xem trước cho tập tin '{:s}' đã thất bại!"
+msgstr "Quá trình tạo bản duyệt trước cho tập tin '{:s}' đã thất bại!"
 
 #: scripts/startup/bl_operators/file.py:238
 #, python-brace-format
 msgid "Previews clear process failed for file '{:s}'!"
-msgstr "Quá trình xóa bản xem trước cho tập tin '{:s}' bị thất bại!"
+msgstr "Quá trình xóa bản duyệt trước cho tập tin '{:s}' bị thất bại!"
 
 #: scripts/startup/bl_operators/freestyle.py:60
 msgid "No active camera in the scene"
@@ -157013,7 +157059,8 @@ msgstr "(Các) Cảnh"
 msgid "Brush(es)"
 msgstr "(Các) Đầu Bút"
 
-#: scripts/startup/bl_ui/anim.py:42 scripts/startup/bl_ui/space_clip.py:1795
+#: scripts/startup/bl_ui/anim.py:42
+#: scripts/startup/bl_ui/space_clip.py:1795
 msgctxt "Operator"
 msgid "Location"
 msgstr "Vị Trí"
@@ -157405,7 +157452,7 @@ msgstr "Chiều Cao Tối Thiểu"
 
 #: scripts/startup/bl_ui/properties_data_curve.py:86
 msgid "Resolution Preview U"
-msgstr "Độ Phân Giải Xem Trước U"
+msgstr "Độ Phân Giải Duyệt Trước U"
 
 #: scripts/startup/bl_ui/properties_data_curve.py:91
 msgid "Render U"
@@ -158261,7 +158308,7 @@ msgstr "Kiến Tạo Màn Chắn Lọc"
 
 #: scripts/startup/bl_ui/properties_paint_common.py:1419
 msgid "Brush icons have moved to the asset preview image"
-msgstr "Biểu tượng đầu bút đã được di chuyển đến hình ảnh xem trước của tài sản"
+msgstr "Biểu tượng đầu bút đã được di chuyển đến hình ảnh duyệt trước của tài sản"
 
 #: scripts/startup/bl_ui/properties_paint_common.py:1729
 #: scripts/startup/bl_ui/properties_paint_common.py:1808
@@ -159131,7 +159178,7 @@ msgstr "Thiết Bị Khử Nhiễu"
 
 #: scripts/startup/bl_ui/properties_render.py:782
 msgid "Preview Quality"
-msgstr "Chất Lượng Xem Trước"
+msgstr "Chất Lượng Duyệt Trước"
 
 #: scripts/startup/bl_ui/properties_render.py:783
 msgid "Final Quality"
@@ -159801,7 +159848,7 @@ msgstr "Đối Tượng Bút Chì Dầu"
 #: scripts/startup/bl_ui/space_time.py:133
 msgctxt "Operator"
 msgid "Frame Preview Range"
-msgstr "Phạm Vi Xem Trước Khung Hình"
+msgstr "Phạm Vi Duyệt Trước Khung Hình"
 
 #: scripts/startup/bl_ui/space_dopesheet.py:413
 #: scripts/startup/bl_ui/space_dopesheet.py:464
@@ -160783,7 +160830,7 @@ msgstr "Chèn Vào Nhóm"
 #: scripts/startup/bl_ui/space_node.py:589
 msgctxt "Operator"
 msgid "Node Preview"
-msgstr "Xem Trước Nút"
+msgstr "Duyệt Trước Nút"
 
 #: scripts/startup/bl_ui/space_node.py:606
 msgctxt "Operator"
@@ -160808,7 +160855,7 @@ msgstr "Hướng Dẫn Sử Dụng Trực Tuyến"
 
 #: scripts/startup/bl_ui/space_node.py:929
 msgid "Previews"
-msgstr "Xem Trước"
+msgstr "Duyệt Trước"
 
 #: scripts/startup/bl_ui/space_node.py:937
 #: scripts/startup/bl_ui/space_node.py:941
@@ -161047,7 +161094,7 @@ msgstr "Kết Xuất Phân Đoạn Hoạt Họa trong Trình Tự"
 #: scripts/startup/bl_ui/space_sequencer.py:537
 msgctxt "Operator"
 msgid "Toggle Sequencer/Preview"
-msgstr "Bật/Tắt Trình Phối Hình/Xem Trước"
+msgstr "Bật/Tắt Trình Phối Hình/Duyệt Trước"
 
 #: scripts/startup/bl_ui/space_sequencer.py:664
 msgctxt "Operator"
@@ -161161,16 +161208,16 @@ msgstr "Dải đã Giải Hoạt"
 #: scripts/startup/bl_ui/space_sequencer.py:1303
 msgctxt "Operator"
 msgid "Set Preview Range to Strips"
-msgstr "Đặt Phạm Vi Xem Trước theo Dải"
+msgstr "Đặt Phạm Vi Duyệt Trước theo Dải"
 
 #: scripts/startup/bl_ui/space_sequencer.py:473
 msgid "Preview During Transform"
-msgstr "Xem Trước Trong Quá Trình Biến Hóa"
+msgstr "Duyệt Trước Trong Quá Trình Biến Hóa"
 
 #: scripts/startup/bl_ui/space_sequencer.py:500
 msgctxt "Operator"
 msgid "Fit Preview in Window"
-msgstr "Đặt Khung Hình Xem Trước khít vừa Cửa Sổ"
+msgstr "Đặt Khung Hình Duyệt Trước khít vừa Cửa Sổ"
 
 #: scripts/startup/bl_ui/space_sequencer.py:505
 msgid "Auto Zoom"
@@ -161412,7 +161459,7 @@ msgstr "Bộ Điều Chỉnh Tuyến Tính"
 
 #: scripts/startup/bl_ui/space_sequencer.py:502
 msgid "Preview Zoom"
-msgstr "Thu-Phóng Xem Trước"
+msgstr "Thu-Phóng Duyệt Trước"
 
 #: scripts/startup/bl_ui/space_sequencer.py:656
 msgctxt "Operator"
@@ -161870,17 +161917,17 @@ msgstr "Tìm Tập Tin Thiếu Vắng..."
 #: scripts/startup/bl_ui/space_topbar.py:450
 msgctxt "Operator"
 msgid "Batch-Generate Previews..."
-msgstr "Sinh Tạo Hàng Loạt các Bản Xem Trước..."
+msgstr "Sinh Tạo Hàng Loạt các Bản Duyệt Trước..."
 
 #: scripts/startup/bl_ui/space_topbar.py:454
 msgctxt "Operator"
 msgid "Clear Data-Block Previews..."
-msgstr "Xóa Bản Xem Trước Khối Dữ Liệu..."
+msgstr "Xóa Bản Duyệt Trước Khối Dữ Liệu..."
 
 #: scripts/startup/bl_ui/space_topbar.py:455
 msgctxt "Operator"
 msgid "Batch-Clear Previews..."
-msgstr "Xóa Hàng Loạt các Bản Xem Trước..."
+msgstr "Xóa Hàng Loạt các Bản Duyệt Trước..."
 
 #: scripts/startup/bl_ui/space_topbar.py:467
 msgctxt "Operator"
@@ -162209,7 +162256,7 @@ msgstr "Tự Động Dịch Chuyển"
 
 #: scripts/startup/bl_ui/space_userpref.py:535
 msgid "Preview Resolution"
-msgstr "Xem Trước Độ Phân Giải"
+msgstr "Duyệt Trước Độ Phân Giải"
 
 #: scripts/startup/bl_ui/space_userpref.py:559
 msgid "Sculpt Overlay Color"
@@ -164901,7 +164948,7 @@ msgstr "Biên Soạn Siêu Dữ Liệu..."
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:60
 msgctxt "Operator"
 msgid "Edit Preview Image..."
-msgstr "Biên Soạn Hình Ảnh Xem Trước..."
+msgstr "Biên Soạn Hình Ảnh Duyệt Trước..."
 
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:61
 msgctxt "Operator"
@@ -167265,7 +167312,7 @@ msgstr "Bật/Tắt Bám Dính"
 #: source/blender/editors/animation/anim_ops.cc:799
 msgctxt "Operator"
 msgid "Set Frame (Strip Preview)"
-msgstr "Đặt Khung Hình (Xem Trước Dải)"
+msgstr "Đặt Khung Hình (Duyệt Trước Dải)"
 
 #: source/blender/editors/animation/anim_ops.cc:882
 msgid "Start frame clamped to valid rendering range"
@@ -172344,19 +172391,19 @@ msgstr "Bỏ qua khung hình hiện tại \"%s\""
 
 #: source/blender/editors/render/render_preview.cc:1956
 msgid "Node groups do not support automatic previews"
-msgstr "Nhóm nút không hỗ trợ xem trước tự động"
+msgstr "Nhóm nút không hỗ trợ duyệt trước tự động"
 
 #: source/blender/editors/render/render_preview.cc:1959
 msgid "Object type does not support automatic previews"
-msgstr "Kiểu đối tượng không hỗ trợ xem trước tự động"
+msgstr "Kiểu đối tượng không hỗ trợ duyệt trước tự động"
 
 #: source/blender/editors/render/render_preview.cc:1963
 msgid "Collection does not contain object types that can be rendered for the automatic preview"
-msgstr "Bộ sưu tập không chứa thể loại đối tượng có thể kết xuất xem trước tự động được"
+msgstr "Bộ sưu tập không chứa thể loại đối tượng có thể kết xuất duyệt trước tự động được"
 
 #: source/blender/editors/render/render_preview.cc:1967
 msgid "Data-block type does not support automatic previews"
-msgstr "Kiểu khối dữ liệu không hỗ trợ xem trước tự động được"
+msgstr "Kiểu khối dữ liệu không hỗ trợ duyệt trước tự động được"
 
 #: source/blender/editors/render/render_shading.cc:244
 #: source/blender/editors/render/render_shading.cc:681
@@ -177051,7 +177098,7 @@ msgstr "Viết Đè Lên %s"
 
 #: source/blender/editors/util/ed_util_ops.cc:139
 msgid "Failed to set preview: no ID in context (incorrect context?)"
-msgstr "Không thể đặt xem trước: không có ID trong ngữ cảnh (có phải ngữ cảnh là không chính xác chăng?)"
+msgstr "Không thể đặt duyệt trước: không có ID trong ngữ cảnh (có phải ngữ cảnh là không chính xác chăng?)"
 
 #: source/blender/editors/util/ed_util_ops.cc:420
 #: source/blender/editors/util/ed_util_ops.cc:470
@@ -177068,11 +177115,11 @@ msgstr "Không có khối dữ liệu nào được chọn hoặc đang hoạt �
 
 #: source/blender/editors/util/ed_util_ops.cc:245
 msgid "None of the selected data-blocks supports previews"
-msgstr "Không có khối dữ liệu nào được chọn hỗ trợ xem trước hết"
+msgstr "Không có khối dữ liệu nào được chọn hỗ trợ duyệt trước hết"
 
 #: source/blender/editors/util/ed_util_ops.cc:371
 msgid "No preview available to remove"
-msgstr "Không có bản xem trước nào có thể xóa cả"
+msgstr "Không có bản duyệt trước nào có thể xóa cả"
 
 #: source/blender/editors/util/numinput.cc:589
 msgid "Numeric input evaluation"
@@ -188965,3 +189012,4 @@ msgstr "Góc mặt tối đa cho các cạnh mịn"
 #. :src: Socket name from node group Smooth by Angle, file smooth_by_angle.blend
 msgid "Ignore Sharpness"
 msgstr "Bỏ Qua Độ Sắc Nét"
+
