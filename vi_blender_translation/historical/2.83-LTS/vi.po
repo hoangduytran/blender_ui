@@ -18,7 +18,7 @@ msgid "Action F-Curves"
 msgstr "Đường Cong-F của Hành Động"
 
 msgid "Collection of action F-Curves"
-msgstr "Nhóm các Đường Cong-F của hành động"
+msgstr "Bộ sưu tập các Đường Cong-F của hành động"
 
 msgid "Action Group"
 msgstr "Nhóm Hành Động"
@@ -183,7 +183,7 @@ msgid "Add-on Preferences"
 msgstr "Cài Đặt Sở Thích Trình Bổ Sung"
 
 msgid "Password"
-msgstr "Mật Mã"
+msgstr "Mật Khẩu"
 
 msgid "E-mail address"
 msgstr "Địa chỉ thư điện tử"
@@ -204,7 +204,7 @@ msgid "Fribidi Library"
 msgstr "Thư Viện Fribidi"
 
 msgid "The FriBidi C compiled library (.so under Linux, .dll under windows...), you’ll likely have to edit it if you’re under Windows, e.g. using the one included in svn's libraries repository"
-msgstr "Thư viện đã biên dịch C Fribidi (.so cho linux, .dll cho windows…), nếu sử dụng Windows, bạn có thể sẽ phải chỉnh sửa cái này, chẳng hạn dùng cái nằm trong kho chứa (respository) thư viện của svn"
+msgstr "Thư viện đã biên dịch C FriBidi (.so cho linux, .dll cho windows…), nếu sử dụng Windows, bạn có thể sẽ phải chỉnh sửa cái này, chẳng hạn dùng cái nằm trong kho chứa (repository) thư viện của svn"
 
 msgid "Gettext 'msgfmt' executable"
 msgstr "Tập tin thực hiện 'msgfmt' của gettext"
@@ -222,7 +222,7 @@ msgid "Import Paths"
 msgstr "Đường Dẫn Nhập Khẩu"
 
 msgid "Additional paths to add to sys.path (';' separated)"
-msgstr "Các đường dẫn khác để kèm vào sys.path (dùng dấu ';' để tách biệt chúng)"
+msgstr "Các đường dẫn khác để kèm vào sys.path (phân cách bằng dấu ';')"
 
 msgid "Source Root"
 msgstr "Gốc Mã Nguồn"
@@ -288,7 +288,7 @@ msgid "Action Blending"
 msgstr "Pha Trộn Hành Động"
 
 msgid "Method used for combining Active Action's result with result of NLA stack"
-msgstr "Phương pháp kết hợp kết quả của các Hành Động đang Hoạt Động với kết quả của ngăn xếp NLA"
+msgstr "Phương pháp kết hợp kết quả của Hành Động đang Hoạt Động với kết quả của ngăn xếp NLA"
 
 msgid "Replace"
 msgstr "Thay Thế"
@@ -321,10 +321,10 @@ msgid "Weighted result of strip is multiplied with the accumulated results"
 msgstr "Kết quả cân trọng của dải phim sẽ được nhân với các kết quả đã tích tụ"
 
 msgid "Action Extrapolation"
-msgstr "Ngoại Suy"
+msgstr "Ngoại Suy Hành Động"
 
 msgid "Action to take for gaps past the Active Action's range (when evaluating with NLA)"
-msgstr "Hành động để thi hành tại các khoảng trống bên ngoài phạm vi của Hành Động đang hoạt động (khi ước tính bằng NLA)"
+msgstr "Hành động để thi hành tại các khoảng trống bên ngoài phạm vi của Hành Động đang hoạt động (khi tính toán bằng NLA)"
 
 msgid "Nothing"
 msgstr "Không"
@@ -339,7 +339,7 @@ msgid "Hold the first frame if no previous strips in track, and always hold last
 msgstr "Giữ khung hình đầu tiên, nếu không có dải nào nằm trước trên rãnh, và luôn luôn giữ khung hình cuối"
 
 msgid "Hold Forward"
-msgstr "Giữ Phía Trước"
+msgstr "Giữ Tiếp Về Sau"
 
 msgid "Only hold last frame"
 msgstr "Chỉ giữ khung hình cuối mà thôi"
@@ -348,7 +348,7 @@ msgid "Action Influence"
 msgstr "Ảnh Hưởng của Hành Động"
 
 msgid "Amount the Active Action contributes to the result of the NLA stack"
-msgstr "Mức đóng góp của Hành Động đang Hoạt Động vào kết quả của ngăn xếp NLA"
+msgstr "Lượng đóng góp của Hành Động đang Hoạt Động vào kết quả của ngăn xếp NLA"
 
 msgid "Drivers"
 msgstr "Điều Vận"
@@ -360,13 +360,13 @@ msgid "NLA Tracks"
 msgstr "Rãnh NLA"
 
 msgid "NLA Tracks (i.e. Animation Layers)"
-msgstr "Những rãnh NLA (ví dụ: các Tầng Lớp Hoạt Họa)"
+msgstr "Những rãnh NLA (tức là các Tầng Hoạt Họa)"
 
 msgid "NLA Evaluation Enabled"
-msgstr "Sử Dụng Ước Tính NLA"
+msgstr "Sử Dụng Tính Toán NLA"
 
 msgid "NLA stack is evaluated when evaluating this block"
-msgstr "Ngăn xếp NLA được ước tính khi đánh giá khối này"
+msgstr "Ngăn xếp NLA được tính toán khi tính toán khối này"
 
 msgid "Use NLA Tweak Mode"
 msgstr "Dùng Chế Độ Hiệu Chỉnh NLA"
@@ -399,7 +399,7 @@ msgid "Bake Location"
 msgstr "Vị Trí Nướng"
 
 msgid "When calculating Bone Paths, use Head or Tips"
-msgstr "Khi tính toán Đường Chuyển Động của Xương, dùng Đầu hoặc các Đỉnh"
+msgstr "Khi tính toán Đường Chuyển Động của Xương, dùng Đầu hoặc Đuôi"
 
 msgid "Heads"
 msgstr "Đầu"
@@ -423,7 +423,7 @@ msgid "Before Current"
 msgstr "Trước Khung Hiện Tại"
 
 msgid "Number of frames to show before the current frame (only for 'Around Current Frame' Onion-skinning method)"
-msgstr "Số khung phim sẽ hiển thị trước khung hiện tại (chỉ dành cho phương pháp Bóc Vỏ Hành 'Quanh Khung Hình Hiện Tại' mà thôi)"
+msgstr "Số khung hình sẽ hiển thị trước khung hiện tại (chỉ dành cho phương pháp Bóc Vỏ Hành 'Quanh Khung Hình Hiện Tại' mà thôi)"
 
 msgid "End Frame"
 msgstr "Khung Hình Cuối"
@@ -510,7 +510,7 @@ msgid "Regions"
 msgstr "Các Vùng"
 
 msgid "Regions this area is subdivided in"
-msgstr "Những vùng mà diện tích này được phân chia ra"
+msgstr "Những vùng mà khu vực này được phân chia ra"
 
 msgid "Show Menus"
 msgstr "Hiển Thị Trình Đơn"
@@ -549,7 +549,7 @@ msgid "Node Editor"
 msgstr "Trình Biên Soạn Nút"
 
 msgid "Editor for node-based shading and compositing tools"
-msgstr "Bộ biên soạn cho các công cụ cơ sở nút về tô bóng và tổng hợp"
+msgstr "Trình biên soạn cho các công cụ cơ sở nút về tô bóng và tổng hợp"
 
 msgid "Video Sequencer"
 msgstr "Trình Phối Hình"
@@ -609,7 +609,7 @@ msgid "Status Bar"
 msgstr "Thanh Trạng Thái"
 
 msgid "Global bar at the bottom of the screen for general status information"
-msgstr "Thanh chứa thông tin thống kê chung nằm ở đáy của màn hình, hiện diện toàn cầu"
+msgstr "Thanh toàn cầu nằm ở đáy của màn hình, chứa thông tin trạng thái chung"
 
 msgid "Outliner"
 msgstr "Mục Lục"
@@ -621,7 +621,7 @@ msgid "Properties"
 msgstr "Tính Chất"
 
 msgid "Edit properties of active object and related data-blocks"
-msgstr "Biên soạn tính chất của đối tượng hoạt động và các khối dữ liệu liên quan"
+msgstr "Biên soạn tính chất của đối tượng đang hoạt động và các khối dữ liệu liên quan"
 
 msgid "File Browser"
 msgstr "Trình Duyệt Tập Tin"
@@ -639,7 +639,7 @@ msgid "Width"
 msgstr "Chiều Rộng"
 
 msgid "Area width"
-msgstr "Chiều rộng diện tích"
+msgstr "Chiều rộng của khu vực"
 
 msgid "X Position"
 msgstr "Vị Trí X"
@@ -654,7 +654,7 @@ msgid "The window relative horizontal location of the area"
 msgstr "Vị trí ngang của khu vực, tương đối với cửa sổ"
 
 msgid "Area Spaces"
-msgstr "Các Không Gian của Diện Tích"
+msgstr "Các Không Gian của Khu Vực"
 
 msgid "Collection of spaces"
 msgstr "Bộ sưu tập các không gian"
@@ -663,7 +663,7 @@ msgid "Active Space"
 msgstr "Không Gian đang Hoạt Động"
 
 msgid "Space currently being displayed in this area"
-msgstr "Không gian đang được hiển thị trong diện tích này"
+msgstr "Không gian đang được hiển thị trong khu vực này"
 
 msgid "Armature Bones"
 msgstr "Xương của Khung Rối"
@@ -684,7 +684,7 @@ msgid "Collection of target bones and weights"
 msgstr "Bộ sưu tập các xương và trọng lượng đích"
 
 msgid "Armature EditBones"
-msgstr "Xương Soạn Khung Rối"
+msgstr "Xương Biên Soạn của Khung Rối"
 
 msgid "Collection of armature edit bones"
 msgstr "Bộ sưu tập các xương biên soạn của khung rối"
@@ -699,7 +699,7 @@ msgid "Bake Pixel"
 msgstr "Nướng Điểm Ảnh"
 
 msgid "Bake Data"
-msgstr "Nướng Dữ Liệu"
+msgstr "Dữ Liệu Nướng"
 
 msgid "Bake data for a Scene data-block"
 msgstr "Dữ liệu nướng cho một khối dữ liệu Cảnh"
@@ -708,7 +708,7 @@ msgid "Cage Extrusion"
 msgstr "Đẩy Trồi Khung Lồng"
 
 msgid "Distance to use for the inward ray cast when using selected to active"
-msgstr "Khoảng cách dùng cho tia phát bên trong khi sử dụng từ được chọn sang đang hoạt động"
+msgstr "Khoảng cách dùng cho việc phóng tia vào phía trong khi sử dụng chế độ Cái được Chọn Sang cái đang Hoạt Động"
 
 msgid "Cage Object"
 msgstr "Đối Tượng Khung Lồng"
@@ -822,7 +822,7 @@ msgid "Internal"
 msgstr "Nội Bộ"
 
 msgid "Save the baking map in an internal image data-block"
-msgstr "Lưu ánh xạ nướng ở trong khối dữ liệu của hình ảnh"
+msgstr "Lưu ánh xạ nướng vào một khối dữ liệu hình ảnh nội bộ"
 
 msgid "External"
 msgstr "Bên Ngoài"
@@ -834,7 +834,7 @@ msgid "Automatic Name"
 msgstr "Đặt Tên Tự Động"
 
 msgid "Automatically name the output file with the pass type (external only)"
-msgstr "Tự động đặt tên cho tập tin lưu bằng tên của thể loại lượt thi hành (chỉ bên ngoài thôi)"
+msgstr "Tự động đặt tên cho tập tin đầu ra bằng tên của thể loại lượt thi hành (chỉ bên ngoài thôi)"
 
 msgid "Cage"
 msgstr "Khung Lồng"
@@ -882,7 +882,7 @@ msgid "Split Materials"
 msgstr "Phân Tách Nguyên Vật Liệu"
 
 msgid "Split external images per material (external only)"
-msgstr "Tách phân các hình ảnh từ bên ngoài ra tùy theo nguyên vật liệu (chỉ ngoại biên thôi)"
+msgstr "Tách phân các hình ảnh bên ngoài ra theo từng nguyên vật liệu (chỉ áp dụng cho chế độ lưu bên ngoài)"
 
 msgid "Horizontal dimension of the baking map"
 msgstr "Kích thước chiều ngang của ánh xạ nướng"
@@ -930,13 +930,13 @@ msgid "Coordinates of the second handle"
 msgstr "Tọa độ của tay cầm thứ hai"
 
 msgid "Handle 2 Type"
-msgstr "Loại Tay Cầm 2"
+msgstr "Kiểu Tay Cầm 2"
 
 msgid "Hide"
 msgstr "Ẩn Giấu"
 
 msgid "Visibility status"
-msgstr "Trạng thái của tầm nhìn"
+msgstr "Trạng thái hiển thị"
 
 msgid "Bevel Radius"
 msgstr "Bán Kính Bo Tròn"
@@ -966,7 +966,7 @@ msgid "Tilt"
 msgstr "Xoay Nghiêng"
 
 msgid "Tilt in 3D View"
-msgstr "Độ xoay nghiêng trong Khung Nhìn 3D"
+msgstr "Độ xoay nghiêng trong Góc Nhìn 3D"
 
 msgid "Weight"
 msgstr "Trọng Lượng"
@@ -1071,10 +1071,10 @@ msgid "Library data-blocks"
 msgstr "Khối dữ liệu của thư viện"
 
 msgid "LightProbes"
-msgstr "Ánh Sáng Kế"
+msgstr "Đầu Dò Ánh Sáng"
 
 msgid "LightProbe data-blocks"
-msgstr "Các cục dữ liệu Quang Kế"
+msgstr "Khối dữ liệu Đầu Dò Ánh Sáng"
 
 msgid "Lights"
 msgstr "Nguồn Ánh Sáng"
@@ -1260,7 +1260,7 @@ msgid "Main Collections"
 msgstr "Bộ Sưu Tập Chính"
 
 msgid "Collection of collections"
-msgstr "Bộ sưu tập của các tổ hợp"
+msgstr "Bộ sưu tập của các bộ sưu tập"
 
 msgid "Main Curves"
 msgstr "Đường Cong Chính"
@@ -1308,10 +1308,10 @@ msgid "Main Line Styles"
 msgstr "Phong Cách Đường Nét Chính"
 
 msgid "Collection of line styles"
-msgstr "Bộ sưu tập các phong cách nét"
+msgstr "Bộ sưu tập các phong cách đường nét"
 
 msgid "Main Masks"
-msgstr "Màn Chắn Lọc Chủ Yếu"
+msgstr "Màn Chắn Lọc Chính"
 
 msgid "Collection of masks"
 msgstr "Bộ sưu tập các màn chắn lọc"
@@ -1371,10 +1371,10 @@ msgid "Collection of particle settings"
 msgstr "Bộ sưu tập các sắp đặt của hạt"
 
 msgid "Main Light Probes"
-msgstr "Bộ Thăm Dò Ánh Sáng Chính"
+msgstr "Đầu Dò Ánh Sáng Chính"
 
 msgid "Collection of light probes"
-msgstr "Bộ sưu tập của phần tử thăm dò ánh sáng"
+msgstr "Bộ sưu tập các đầu dò ánh sáng"
 
 msgid "Main Scenes"
 msgstr "Cảnh Chính"
@@ -1419,10 +1419,10 @@ msgid "Collection of volumes"
 msgstr "Bộ sưu tập các thể tích"
 
 msgid "Main Window Managers"
-msgstr "Quản Lý Cửa Sổ Chính"
+msgstr "Trình Quản Lý Cửa Sổ Chính"
 
 msgid "Collection of window managers"
-msgstr "Bộ sưu tập các quản lý cửa sổ"
+msgstr "Bộ sưu tập các trình quản lý cửa sổ"
 
 msgid "Main Workspaces"
 msgstr "Không Gian Làm Việc Chính"
@@ -1473,7 +1473,7 @@ msgid "Maneuver to avoid collisions with other boids and deflector objects in ne
 msgstr "Chuyển hướng để tránh né va đập với quần thể khác và các đối tượng làm lệch hướng trong tương lai gần đây"
 
 msgid "Separate"
-msgstr "Tách Phân"
+msgstr "Tách Riêng"
 
 msgid "Keep from going through other boids"
 msgstr "Giữ không cho đi xuyên qua các quần thể khác"
@@ -1533,7 +1533,7 @@ msgid "How fast velocity's direction is randomized"
 msgstr "Tốc độ mà hướng của vận tốc thay đổi ngẫu nhiên nhanh là bao nhiêu"
 
 msgid "Fear Factor"
-msgstr "Hệ số sợ hãi"
+msgstr "Hệ Số Sợ Hãi"
 
 msgid "Avoid object if danger from it is above this threshold"
 msgstr "Né tránh đối tượng nếu sự nguy hiểm từ đó ra cao hơn giới hạn này"
@@ -1548,7 +1548,7 @@ msgid "Predict target movement"
 msgstr "Dự đoán chuyển động của mục tiêu"
 
 msgid "Look Ahead"
-msgstr "Nhìn xa trước"
+msgstr "Nhìn Xa Trước"
 
 msgid "Time to look ahead in seconds"
 msgstr "Thời gian nhìn xa trước trong đơn vị giây"
@@ -1665,7 +1665,7 @@ msgid "Health"
 msgstr "Sức Khỏe"
 
 msgid "Initial boid health when born"
-msgstr "Sức lực khởi đầu của quần thể khi được sinh tạo"
+msgstr "Sức khỏe khởi đầu của quần thể khi được sinh tạo"
 
 msgid "Boid height relative to particle size"
 msgstr "Chiều cao quần thể tương đối với cỡ của hạt"
@@ -1722,7 +1722,7 @@ msgid "Range"
 msgstr "Phạm Vi"
 
 msgid "Maximum distance from which a boid can attack"
-msgstr "Khoảng cách tối đa khi quần thể có thể tấn công"
+msgstr "Khoảng cách tối đa mà từ đó một phần tử quần thể có thể tấn công"
 
 msgid "Boid States"
 msgstr "Trạng Thái Quần Thể"
@@ -1731,7 +1731,7 @@ msgid "Strength"
 msgstr "Cường Độ"
 
 msgid "Maximum caused damage on attack per second"
-msgstr "Tổn thất tối đa khi tấn công mỗi giây"
+msgstr "Thiệt hại tối đa gây ra mỗi giây khi tấn công"
 
 msgid "Allow Climbing"
 msgstr "Cho Phép Trèo"
@@ -1755,7 +1755,7 @@ msgid "Boid State"
 msgstr "Trạng Thái Quần Thể"
 
 msgid "Boid state for boid physics"
-msgstr "Trạng thái các vật lý quần thể"
+msgstr "Trạng thái quần thể dùng cho vật lý quần thể"
 
 msgid "Active Boid Rule Index"
 msgstr "Chỉ Số Quy Tắc Quần Thể đang Hoạt Động"
@@ -1782,7 +1782,7 @@ msgid "Fuzzy"
 msgstr "Mơ Hồ"
 
 msgid "Rules are gone through top to bottom (only the first rule which effect is above fuzziness threshold is evaluated)"
-msgstr "Các quy tắc được đánh giá từ trên xuống dưới (chỉ quy tắc đầu tiên với hiệu quả cao hơn giới hạn mơ hồ là được đánh giá)"
+msgstr "Các quy tắc được duyệt từ trên xuống dưới (chỉ quy tắc đầu tiên có tác dụng cao hơn ngưỡng mơ hồ mới được đánh giá)"
 
 msgid "Random"
 msgstr "Ngẫu Nhiên"
@@ -1803,16 +1803,16 @@ msgid "Bone in an Armature data-block"
 msgstr "Xương ở trong khối dữ liệu Khung Rối"
 
 msgid "In X"
-msgstr "X Vào"
+msgstr "X ở Đầu"
 
 msgid "X-axis handle offset for start of the B-Bone's curve, adjusts curvature"
 msgstr "Dịch chuyển của tay cầm trục X cho đầu của đường cong Xương-Dẻo, điều chỉnh độ cong"
 
 msgid "In Y"
-msgstr "Vào Y"
+msgstr "Y ở Đầu"
 
 msgid "Y-axis handle offset for start of the B-Bone's curve, adjusts curvature"
-msgstr "Dịch chuyển của tay cầm trục Y cho đầu của đường cong Xương-B, điều chỉnh độ cong"
+msgstr "Dịch chuyển của tay cầm trục Y cho đầu của đường cong Xương-Dẻo, điều chỉnh độ cong"
 
 msgid "Out X"
 msgstr "X Ra"
@@ -1824,7 +1824,7 @@ msgid "Out Y"
 msgstr "Ra Y"
 
 msgid "Y-axis handle offset for end of the B-Bone's curve, adjusts curvature"
-msgstr "Dịch chuyển của tay cầm trục Y cho đầu cuối của đường cong Xương-B, điều chỉnh độ cong"
+msgstr "Dịch chuyển của tay cầm trục Y cho đầu cuối của đường cong Xương-Dẻo, điều chỉnh độ cong"
 
 msgid "B-Bone End Handle"
 msgstr "Tay Cầm Kết Thúc của Xương-Dẻo"
@@ -1842,13 +1842,13 @@ msgid "Ease In"
 msgstr "Chậm Rãi Vào"
 
 msgid "Length of first Bezier Handle (for B-Bones only)"
-msgstr "Độ dài của Tay Cầm Bezier thứ nhất (chỉ dành cho Xương-B)"
+msgstr "Độ dài của Tay Cầm Bezier thứ nhất (chỉ dành cho Xương-Dẻo)"
 
 msgid "Ease Out"
 msgstr "Chậm Rãi Ra"
 
 msgid "Length of second Bezier Handle (for B-Bones only)"
-msgstr "Độ dài của Tay Cầm Bezier thứ nhì (chỉ dành cho Xương-B thôi)"
+msgstr "Độ dài của Tay Cầm Bezier thứ nhì (chỉ dành cho Xương-Dẻo thôi)"
 
 msgid "B-Bone End Handle Type"
 msgstr "Kiểu Tay Cầm Cuối của Xương-Dẻo"
@@ -1875,7 +1875,7 @@ msgid "Use the offset of the specified bone from rest pose to compute the handle
 msgstr "Dùng dịch chuyển của xương chỉ định từ tư thế nghỉ để tính toán tay cầm"
 
 msgid "Use the orientation of the specified bone to compute the handle, ignoring the location"
-msgstr "Dùng định hướng của xương chỉ định để tính toán tay cầm, bỏ qua địa điểm"
+msgstr "Dùng định hướng của xương chỉ định để tính toán tay cầm, bỏ qua vị trí"
 
 msgid "B-Bone Start Handle Type"
 msgstr "Kiểu Tay Cầm cho Đầu của Xương-Dẻo"
@@ -1896,28 +1896,28 @@ msgid "Roll offset for the end of the B-Bone, adjusts twist"
 msgstr "Dịch chuyển về độ lăn cho đoạn cuối của Xương-Dẻo, chỉnh độ xoắn vặn"
 
 msgid "Scale In X"
-msgstr "Phóng Vào X"
+msgstr "Tỷ Lệ X ở Đầu"
 
 msgid "X-axis scale factor for start of the B-Bone, adjusts thickness (for tapering effects)"
-msgstr "Hệ số phóng to cho đầu của Xương-B, để chỉnh bề dày (cho hiệu ứng nến)"
+msgstr "Hệ số tỷ lệ trục X cho đầu của Xương-Dẻo, để chỉnh độ dày (cho hiệu ứng vuốt thon)"
 
 msgid "Scale In Y"
-msgstr "Phóng Vào Y"
+msgstr "Tỷ Lệ Y ở Đầu"
 
 msgid "Y-axis scale factor for start of the B-Bone, adjusts thickness (for tapering effects)"
-msgstr "Hệ số phóng to Y cho đầu của Xương-B, để chỉnh bề dày (cho hiệu ứng nến)"
+msgstr "Hệ số tỷ lệ trục Y cho đầu của Xương-Dẻo, để chỉnh độ dày (cho hiệu ứng vuốt thon)"
 
 msgid "Scale Out X"
-msgstr "Phóng Ra X"
+msgstr "Tỷ Lệ X ở Cuối"
 
 msgid "X-axis scale factor for end of the B-Bone, adjusts thickness (for tapering effects)"
-msgstr "Hệ số phóng to cho đuôi của Xương-B, để chỉnh độ dày (cho hiệu ứng nến)"
+msgstr "Hệ số tỷ lệ trục X cho đầu cuối của Xương-Dẻo, để chỉnh độ dày (cho hiệu ứng vuốt thon)"
 
 msgid "Scale Out Y"
-msgstr "Phóng Ra Y"
+msgstr "Tỷ Lệ Y ở Cuối"
 
 msgid "Y-axis scale factor for end of the B-Bone, adjusts thickness (for tapering effects)"
-msgstr "Hệ số phóng to Y cho duôi của Xương-B, để chỉnh bề dày (cho hiệu ứng nến)"
+msgstr "Hệ số tỷ lệ trục Y cho đầu cuối của Xương-Dẻo, để chỉnh độ dày (cho hiệu ứng vuốt thon)"
 
 msgid "B-Bone Segments"
 msgstr "Số Phân Đoạn Xương-Dẻo"
@@ -1974,7 +1974,7 @@ msgid "Radius of head of bone (for Envelope deform only)"
 msgstr "Bán kính của đầu xương (chỉ dành cho biến dạng Phong Bao mà thôi)"
 
 msgid "Bone is not visible when it is not in Edit Mode (i.e. in Object or Pose Modes)"
-msgstr "Xương vô hình khi không ở trong Chế Độ Biên Soạn (tức là trong Chế Độ Vật Thể hay Chế Độ Tư Thế)"
+msgstr "Xương bị ẩn giấu đi khi ở ngoài Chế Độ Biên Soạn (tức là trong Chế Độ Đối Tượng hoặc Chế Độ Tư Thế)"
 
 msgid "Selectable"
 msgstr "Có Thể Chọn"
@@ -1998,7 +1998,7 @@ msgid "Fix Shear"
 msgstr "Sửa Xô Lệch"
 
 msgid "Inherit scaling, but remove shearing of the child in the rest orientation"
-msgstr "Thừa kế tỷ lệ, song xóa các xô lệch của con cái trong định hướng của trạng thái nghỉ"
+msgstr "Thừa kế tỷ lệ, song loại bỏ các xô lệch của con cái trong định hướng của trạng thái nghỉ"
 
 msgid "Rotate non-uniform parent scaling to align with the child, applying parent X scale to child X axis, and so forth"
 msgstr "Xoay chiều đổi tỷ lệ bất đồng đều của phụ huynh để căn chỉnh với con cái, áp dụng tỷ lệ X của phụ huynh sang trục X của con cái, và cứ thế tiếp tục"
@@ -2013,7 +2013,7 @@ msgid "None (Legacy)"
 msgstr "Không Có (Cũ)"
 
 msgid "Ignore parent scaling without compensating for parent shear. Replicates the effect of disabling the original Inherit Scale checkbox"
-msgstr "Không quan tâm phóng to của phụ huynh và không bù cho méo mó của phụ huynh. Nó bắt trước hiệu ứng tắt hộp đắng ký Thừa Hưởng Phóng To ban đầu"
+msgstr "Bỏ qua tỷ lệ của phụ huynh mà không bù trừ cho xô lệch của phụ huynh. Tái tạo ảnh hưởng của việc tắt hộp kiểm Thừa Kế Tỷ Lệ ban đầu"
 
 msgid "Layers"
 msgstr "Tầng Lớp"
@@ -2073,7 +2073,7 @@ msgid "Envelope Tail Radius"
 msgstr "Bán Kính Đuôi của Phong Bao"
 
 msgid "Radius of tail of bone (for Envelope deform only)"
-msgstr "Bán kính đuôi của phong bao (chỉ dành cho biến dạng Phong Bao)"
+msgstr "Bán kính của đuôi xương (chỉ dành cho biến dạng Phong Bao)"
 
 msgid "Connected"
 msgstr "Kết Nối"
@@ -2091,7 +2091,7 @@ msgid "Deform"
 msgstr "Biến Dạng"
 
 msgid "Enable Bone to deform geometry"
-msgstr "Cho phép Xương được biến dạng hình học"
+msgstr "Cho phép Xương biến dạng hình học"
 
 msgid "Inherit End Roll"
 msgstr "Thừa Kế Độ Lăn ở Đuôi"
@@ -2112,13 +2112,13 @@ msgid "Bone inherits rotation or scale from parent bone"
 msgstr "Xương thừa kế độ xoay hoặc tỷ lệ từ xương phụ huynh"
 
 msgid "DEPRECATED: Bone inherits scaling from parent bone"
-msgstr "LỖI THỜI: Xương được thừa hưởng phóng to từ xương phụ huynh"
+msgstr "LỖI THỜI: Xương thừa kế tỷ lệ từ xương phụ huynh"
 
 msgid "Local Location"
 msgstr "Vị Trí Cục Bộ"
 
 msgid "Bone location is set in local space"
-msgstr "Vị trí xương được đặt trong không gian địa phương"
+msgstr "Vị trí xương được đặt trong không gian cục bộ"
 
 msgid "Relative Parenting"
 msgstr "Phụ Huynh Hóa Tương Đối"
@@ -2163,7 +2163,7 @@ msgid "Has Random Texture Angle"
 msgstr "Có Góc Chất Liệu Ngẫu Nhiên"
 
 msgid "Has Smooth Stroke"
-msgstr "Có Nét Mượt"
+msgstr "Có Nắn Mượt Nét Vẽ"
 
 msgid "Has Spacing"
 msgstr "Có Tính Phân Khoảng"
@@ -2181,13 +2181,13 @@ msgid "Has Radius"
 msgstr "Có Bán Kính"
 
 msgid "Has Space Attenuation"
-msgstr "Có khả năng Suy Giảm Dần theo Khoảng Trống"
+msgstr "Có Khả Năng Suy Giảm Dần theo Phân Khoảng"
 
 msgid "Sculpt Capabilities"
-msgstr "Điêu Khắc: Tiềm Năng"
+msgstr "Tiềm Năng Điêu Khắc"
 
 msgid "Read-only indications of which brush operations are supported by the current sculpt tool"
-msgstr "Dấu hiệu biểu thị những thao tác nào đầu bút điêu khắc hiện tại hỗ trợ"
+msgstr "Dấu hiệu biểu thị duy-đọc (Read-only) những thao tác nào của đầu bút được công cụ điêu khắc hiện tại hỗ trợ"
 
 msgid "Has Auto Smooth"
 msgstr "Có Tự Động Làm Mịn"
@@ -2229,13 +2229,13 @@ msgid "Has Strength Pressure"
 msgstr "Có Áp Lực làm Cường Độ"
 
 msgid "Has Topology Rake"
-msgstr "Có Cấu Trúc Liên Kết Nghiêng Góc"
+msgstr "Hỗ Trợ Cào Chỉnh Cấu Trúc Liên Kết"
 
 msgid "Vertex Paint Capabilities"
-msgstr "Những Công Năng về Sơn Điểm Đỉnh"
+msgstr "Tiềm Năng Sơn Điểm Đỉnh"
 
 msgid "Weight Paint Capabilities"
-msgstr "Những Công Năng về Sơn Trọng Lượng"
+msgstr "Tiềm Năng Sơn Trọng Lượng"
 
 msgid "Has Weight"
 msgstr "Có Trọng Lượng"
@@ -2244,10 +2244,10 @@ msgid "Grease Pencil Brush Settings"
 msgstr "Cài Đặt về Đầu Bút Chì Dầu"
 
 msgid "Settings for grease pencil brush"
-msgstr "Cài đặt cho bút sáp"
+msgstr "Các cài đặt cho đầu bút chì dầu"
 
 msgid "Active Smooth"
-msgstr "Năng Động Làm Mịn"
+msgstr "Làm Mịn khi Vẽ"
 
 msgid "Amount of smoothing while drawing"
 msgstr "Lượng làm mịn trong khi đang vẽ"
@@ -2307,7 +2307,7 @@ msgid "Erase strokes, fading their points strength and thickness"
 msgstr "Xóa các nét vẽ, làm nhòe mờ đi độ đậm của các điểm và độ dày của chúng"
 
 msgid "Point"
-msgstr "Điểm/Chấm"
+msgstr "Điểm"
 
 msgid "Erase stroke points"
 msgstr "Xóa các điểm của nét vẽ"
@@ -2322,13 +2322,13 @@ msgid "Affect Stroke Strength"
 msgstr "Tác Động Độ Đậm của Nét Vẽ"
 
 msgid "Amount of erasing for strength"
-msgstr "Lượng xóa cho độ đậm"
+msgstr "Lượng tẩy giảm độ đậm của nét vẽ"
 
 msgid "Affect Stroke Thickness"
 msgstr "Tác Động Độ Dày của Nét Vẽ"
 
 msgid "Amount of erasing for thickness"
-msgstr "Lượng xóa cho chiều dày"
+msgstr "Lượng tẩy giảm độ dày của nét vẽ"
 
 msgid "Mode to draw boundary limits"
 msgstr "Chế độ vẽ vùng giới hạn của diện tích"
@@ -2346,22 +2346,22 @@ msgid "Use visible strokes as fill boundary limits"
 msgstr "Dùng các nét vẽ nhìn thấy được làm giới hạn cho diện tích tô kín"
 
 msgid "Edit Lines"
-msgstr "Nét Biên Soạn"
+msgstr "Đường Biên Soạn"
 
 msgid "Use edit lines as fill boundary limits"
-msgstr "Sử dụng các nét biên soạn làm giới hạn khoanh vùng tô kín"
+msgstr "Sử dụng các đường biên soạn làm giới hạn khoanh vùng tô kín"
 
 msgid "Resolution"
 msgstr "Độ Phân Giải"
 
 msgid "Multiplier for fill resolution, higher resolution is more accurate but slower"
-msgstr "Hệ số nhân cho độ phân giải tô đầy, càng cao càng chính xác nhưng chậm hơn"
+msgstr "Hệ số nhân cho độ phân giải tô phủ kín, càng cao càng thì càng chính xác nhưng chậm hơn"
 
 msgid "Leak Size"
 msgstr "Kích Cỡ Khe Hở"
 
 msgid "Size in pixels to consider the leak closed"
-msgstr "Kích cỡ (điểm ảnh) cho chấp nhận khe hở được đóng lại"
+msgstr "Kích cỡ (tính bằng điểm ảnh) mà dưới mức đó khe hở được coi là đã đóng kín"
 
 msgid "Simplify"
 msgstr "Đơn Giản Hóa"
@@ -2376,10 +2376,10 @@ msgid "Threshold to consider color transparent for filling"
 msgstr "Ngưỡng dùng để tính độ trong suốt của màu khi tô kín"
 
 msgid "Grease Pencil Icon"
-msgstr "Biểu Tượng Bút Sáp"
+msgstr "Biểu Tượng Bút Chì Dầu"
 
 msgid "Pencil"
-msgstr "Bút Sáp"
+msgstr "Bút Chì"
 
 msgid "Pen"
 msgstr "Bút"
@@ -2388,7 +2388,7 @@ msgid "Ink"
 msgstr "Mực"
 
 msgid "Ink Noise"
-msgstr "Huyên Náo Mực"
+msgstr "Mực Sần Sùi"
 
 msgid "Block"
 msgstr "Cục"
@@ -2406,13 +2406,13 @@ msgid "Fill"
 msgstr "Vùng/Tô Phủ Kín/Lấp Đầy"
 
 msgid "Eraser Soft"
-msgstr "Cục Gôm Mềm"
+msgstr "Tẩy Mềm"
 
 msgid "Eraser Hard"
-msgstr "Cục Gôm Cứng"
+msgstr "Tẩy Cứng"
 
 msgid "Eraser Stroke"
-msgstr "Nét Cục Gôm"
+msgstr "Tẩy Toàn Bộ Nét"
 
 msgid "Smooth"
 msgstr "Làm Mịn"
@@ -2469,7 +2469,7 @@ msgid "Jitter"
 msgstr "Rung Nhẹ"
 
 msgid "Jitter factor for new strokes"
-msgstr "Hệ số biến động cho những nét mới"
+msgstr "Hệ số rung nhẹ cho các nét mới"
 
 msgid "Amount of smoothing to apply after finish newly created strokes, to reduce jitter/noise"
 msgstr "Lượng làm mịn/trơn tru áp dụng sau khi hoàn thành các nét vẽ mới kiến tạo, để thuyên giảm rung nhẹ/nhiễu"
@@ -2481,7 +2481,7 @@ msgid "Number of times to smooth newly created strokes"
 msgstr "Số lần làm mịn/trơn tru những nét vẽ mới"
 
 msgid "Color strength for new strokes (affect alpha factor of color)"
-msgstr "Độ đậm của màu cho những nét vẽ mới (tác động hệ số alpha - độ trong - của màu)"
+msgstr "Độ đậm của màu cho những nét vẽ mới (tác động hệ số alpha - độ đục - của màu)"
 
 msgid "Subdivision Steps"
 msgstr "Số Phân Đoạn"
@@ -2496,7 +2496,7 @@ msgid "Randomness factor for pressure in new strokes"
 msgstr "Hệ số ngẫu nhiên cho áp lực trong các nét vẽ mới"
 
 msgid "Strength Randomness"
-msgstr "Sức Mạnh Ngẫu Nhiên"
+msgstr "Cường Độ Ngẫu Nhiên"
 
 msgid "Randomness factor strength in new strokes"
 msgstr "Hệ số ngẫu nhiên cho độ đậm của các nét vẽ mới"
@@ -2511,13 +2511,13 @@ msgid "Show Lines"
 msgstr "Hiển Thị Đường Phụ Trợ"
 
 msgid "Show help lines for filling to see boundaries"
-msgstr "Hiển thị các đường viền trợ giúp để quá trình tô kín trông thấy ranh giới của mình"
+msgstr "Hiển thị các đường phụ trợ cho việc tô kín để nhìn thấy ranh giới"
 
 msgid "Show Lasso"
 msgstr "Hiển Thị Dây Thòng Lọng"
 
 msgid "Do not draw fill color while drawing the stroke"
-msgstr "Đừng vẽ màu tô đầy khi vẽ nét"
+msgstr "Đừng vẽ màu tô phủ kín khi vẽ nét"
 
 msgid "Factor of Simplify using adaptive algorithm"
 msgstr "Hệ số cho quá trình Đơn Giản Hóa dùng thuật toán tùy ứng (adaptive algorithm)"
@@ -2529,10 +2529,10 @@ msgid "Trim intersecting stroke ends"
 msgstr "Cắt gọn các đầu của nét vẽ giao cắt"
 
 msgid "Default Eraser"
-msgstr "Cục Gôm Mặc Định"
+msgstr "Đầu Tẩy Mặc Định"
 
 msgid "Use this brush when enable eraser with fast switch key"
-msgstr "Sử dụng bút này khi bật cục gôm với phím trao đổi nhanh"
+msgstr "Sử dụng đầu bút này khi bật chế độ tẩy bằng phím chuyển đổi nhanh"
 
 msgid "Affect Position"
 msgstr "Tác Động Vị Trí"
@@ -2595,7 +2595,7 @@ msgid "Additional post processing options for new strokes"
 msgstr "Những tùy chọn xử lý hậu kỳ bổ sung cho các nét vẽ mới"
 
 msgid "Random Settings"
-msgstr "Sắp Đặt về Ngẫu nhiên"
+msgstr "Sắp Đặt về Ngẫu Nhiên"
 
 msgid "Random brush settings"
 msgstr "Cài đặt về sự ngẫu nhiên hóa của đầu bút"
@@ -2604,10 +2604,10 @@ msgid "Use Stabilizer"
 msgstr "Sử Dụng Trình Ổn Định Hóa"
 
 msgid "Draw lines with a delay to allow smooth strokes. Press Shift key to override while drawing"
-msgstr "Vẽ nét mà chờ đợi một lác để vẽ nét mịn hơn. Bấm phím Shift để tắt khi vẽ"
+msgstr "Vẽ nét với độ trễ để cho phép tạo các nét vẽ mượt. Bấm phím Shift để vượt quyền (tạm bỏ qua trình ổn định) khi vẽ"
 
 msgid "Use Pressure Strength"
-msgstr "Dùng Sức Mạnh của Áp Lực"
+msgstr "Dùng Áp Lực cho Cường Độ"
 
 msgid "Use tablet pressure for color strength"
 msgstr "Dùng áp lực của bảng vẽ làm cường độ màu"
@@ -2616,7 +2616,7 @@ msgid "UV Random"
 msgstr "UV Ngẫu Nhiên"
 
 msgid "Random factor for autogenerated UV rotation"
-msgstr "Hệ số cho xoay UV tự động chế tạo"
+msgstr "Hệ số ngẫu nhiên cho góc xoay UV tự động tạo"
 
 msgid "Vertex Color Factor"
 msgstr "Hệ Số Màu Điểm Đỉnh"
@@ -2631,16 +2631,16 @@ msgid "Defines how vertex color affect to the strokes"
 msgstr "Xác định ảnh hưởng của màu điểm đỉnh đến nét vẽ thế nào"
 
 msgid "Vertex Color affects to Stroke only"
-msgstr "Màu Đỉnh chỉ được ảnh hưởng Nét"
+msgstr "Màu Điểm Đỉnh chỉ tác động tới Nét Vẽ"
 
 msgid "Vertex Color affects to Fill only"
-msgstr "Màu Đỉnh chỉ được ảnh hưởng Tô Đầy"
+msgstr "Màu Điểm Đỉnh chỉ tác động tới Tô Phủ Kín"
 
 msgid "Stroke and Fill"
 msgstr "Nét Vẽ và Vùng Tô Kín"
 
 msgid "Vertex Color affects to Stroke and Fill"
-msgstr "Màu Đỉh chỉ được ảnh hưởng Nét và Tô Đầy"
+msgstr "Màu Điểm Đỉnh tác động tới cả Nét Vẽ và Vùng Tô Kín"
 
 msgid "Background Image"
 msgstr "Hình Ảnh Nền"
@@ -2658,7 +2658,7 @@ msgid "MovieClip"
 msgstr "Đoạn Phim"
 
 msgid "Movie clip displayed and edited in this space"
-msgstr "Đoạn phim đã được hiển thị và biên soạn trong vùng này"
+msgstr "Đoạn phim đã được hiển thị và biên soạn trong không gian này"
 
 msgid "Clip User"
 msgstr "Người Dùng của Đoạn Phim"
@@ -2748,10 +2748,10 @@ msgid "Movie Clip"
 msgstr "Đoạn Phim"
 
 msgid "Camera Clip"
-msgstr "Đoạn Phim của Máy Quay"
+msgstr "Đoạn Phim của Máy Quay Phim"
 
 msgid "Use movie clip from active scene camera"
-msgstr "Dùng đoạn phim từ máy quay cảnh hoạt động"
+msgstr "Dùng đoạn phim từ máy quay phim của cảnh đang hoạt động"
 
 msgid "Flip Horizontally"
 msgstr "Lật Ngang"
@@ -2871,7 +2871,7 @@ msgid "Pole Merge End Angle"
 msgstr "Góc Kết Thúc Hợp Nhất Cực"
 
 msgid "Angle at which interocular distance is 0"
-msgstr "Góc nhìn khi khoảng cách giữa hai mắt bằng 0"
+msgstr "Góc độ mà khoảng cách giữa hai mắt bằng 0"
 
 msgid "Use Pole Merge"
 msgstr "Hợp Nhất Cực"
@@ -2907,13 +2907,13 @@ msgid "Collision Collection"
 msgstr "Bộ Sưu Tập Va Đập"
 
 msgid "Limit colliders to this Collection"
-msgstr "Hạn định các phần tử va đập chỉ hoạt động trong Bộ Sưu Tập này mà thôi"
+msgstr "Giới hạn hoạt động của các phần tử va đập trong Bộ Sưu Tập này mà thôi"
 
 msgid "Collision Quality"
 msgstr "Chất Lượng Va Đập"
 
 msgid "How many collision iterations should be done. (higher is better quality but slower)"
-msgstr "Số lần nhắc lại sự va đập đáng ra cần phải làm (giá trị cao hơn cho chất lượng tốt hơn, nhưng sẽ chậm hơn)"
+msgstr "Số lần lặp lại quá trình tính toán va đập cần thực hiện (giá trị cao hơn cho chất lượng tốt hơn, nhưng sẽ chậm hơn)"
 
 msgid "Restitution"
 msgstr "Hồi Phục"
@@ -2982,10 +2982,10 @@ msgid "Air has normally some thickness which slows falling things down"
 msgstr "Không khí thường có một độ đặc nhất định và nó làm cho các vật rơi xuống bị chậm lại"
 
 msgid "Bending Spring Damping"
-msgstr "Kiềm Chế Lực Đàn Hồi khi Uốn Cong"
+msgstr "Giảm Chấn Lực Đàn Hồi khi Uốn Cong"
 
 msgid "Amount of damping in bending behavior"
-msgstr "Lượng hạn định trong trạng thái uốn cong"
+msgstr "Lượng giảm chấn khi uốn cong"
 
 msgid "Bending Model"
 msgstr "Mô Hình Uốn Cong"
@@ -3021,10 +3021,10 @@ msgid "Collider Friction"
 msgstr "Ma Sát của Phần Tử Va Đập"
 
 msgid "Compression Spring Damping"
-msgstr "Hạn Định Lực Đàn Hồi Nén"
+msgstr "Giảm Chấn Lực Đàn Hồi Khi Nén"
 
 msgid "Amount of damping in compression behavior"
-msgstr "Lượng hạn định trong trạng thái nén"
+msgstr "Lượng giảm chấn khi nén"
 
 msgid "Compression Stiffness"
 msgstr "Độ Cưỡng Chống Lực Nén"
@@ -3036,7 +3036,7 @@ msgid "Compression Stiffness Maximum"
 msgstr "Độ Cưỡng Chống Lực Nén Tối Đa"
 
 msgid "Maximum compression stiffness value"
-msgstr "Giá trị tối đa của độ cưỡng lực nén"
+msgstr "Giá trị tối đa của độ cứng chống biến dạng nén"
 
 msgid "Target Density Strength"
 msgstr "Cường Độ Mật Độ Mục Tiêu"
@@ -3102,7 +3102,7 @@ msgid "Internal Spring Max Length"
 msgstr "Chiều Dài Lực Đàn Hồi Bên Trong Tối Đa"
 
 msgid "The maximum length an internal spring can have during creation. If the distance between internal points is greater than this, no internal spring will be created between these points. A length of zero means that there is no length limit"
-msgstr "Bề dài cực đại của lò xo nội bộ khi chế tạo nó. Nếu khoảng cách giữa điểm nội bộ xa hơn giá trị này, không chế tạo lò xo nội bộ giữa các điểm này. Bề dài bằng không nghĩa là bề dài không có giới hạn"
+msgstr "Chiều dài tối đa mà một liên kết đàn hồi nội bộ có thể có khi được tạo. Nếu khoảng cách giữa các điểm nội bộ lớn hơn giá trị này thì sẽ không có liên kết đàn hồi nội bộ nào được tạo giữa các điểm đó. Chiều dài bằng không có nghĩa là không có giới hạn chiều dài"
 
 msgid "Check Internal Spring Normals"
 msgstr "Kiểm Tra Pháp Tuyến của Lực Đàn Hồi Bên Trong"
@@ -3111,22 +3111,22 @@ msgid "Require the points the internal springs connect to have opposite normal d
 msgstr "Đòi hỏi rằng các điểm kết nối của lực đàn hồi (lò xo) bên trong phải có hướng pháp tuyến đối lập"
 
 msgid "Tension Stiffness"
-msgstr "Mức Ứng Suất Căng Thẳng"
+msgstr "Độ Cứng Chống Kéo Giãn"
 
 msgid "How much the material resists stretching"
-msgstr "Mức ứng suất tình trạng kéo giãn của nguyên vật liệu"
+msgstr "Mức độ cưỡng chống sự kéo giãn của nguyên vật liệu"
 
 msgid "Tension Stiffness Maximum"
-msgstr "Mức Ứng Suất Căng Thẳng Tối Đa"
+msgstr "Độ Cứng Chống Kéo Giãn Tối Đa"
 
 msgid "Maximum tension stiffness value"
-msgstr "Giá trị ứng suất tình trạng căng thẳng tối đa"
+msgstr "Giá trị độ cứng chống kéo giãn tối đa"
 
 msgid "Vertex Mass"
 msgstr "Khối Lượng của Điểm Đỉnh"
 
 msgid "The mass of each vertex on the cloth material"
-msgstr "Khối lượng của mỗi điểm đỉnh trên chất liệu vải"
+msgstr "Khối lượng của mỗi điểm đỉnh trên nguyên vật liệu vải vóc"
 
 msgid "Pin Stiffness"
 msgstr "Độ Cứng của Ghim Đính"
@@ -3138,7 +3138,7 @@ msgid "Pressure Scale"
 msgstr "Tỷ Lệ Áp Lực"
 
 msgid "Air pressure scaling factor"
-msgstr "Hệ số phóng tô áp suất"
+msgstr "Hệ số đổi tỷ lệ áp lực không khí"
 
 msgid "Quality"
 msgstr "Chất Lượng"
@@ -3150,7 +3150,7 @@ msgid "Rest Shape Key"
 msgstr "Hình Mẫu Tĩnh Tại"
 
 msgid "Shape key to use the rest spring lengths from"
-msgstr "Hình mẫu để sử dụng cho những đoạn ở vị trí tĩnh tại của lực đàn hồi"
+msgstr "Hình mẫu dùng để lấy chiều dài tĩnh tại của các lực đàn hồi"
 
 msgid "Sewing Force Max"
 msgstr "Lực May Vá Tối Đa"
@@ -3159,19 +3159,19 @@ msgid "Maximum sewing force"
 msgstr "Lực may vá tối đa"
 
 msgid "Shear Spring Damping"
-msgstr "Hạn Định Đàn Hồi khi Xô Nghiêng"
+msgstr "Giảm Chấn Lực Đàn Hồi khi Xô Nghiêng"
 
 msgid "Amount of damping in shearing behavior"
-msgstr "Lượng hạn định tình trạng trượt/xô lệch"
+msgstr "Lượng giảm chấn trong biến dạng trượt"
 
 msgid "Shear Stiffness"
-msgstr "Ứng Suất Trượt"
+msgstr "Độ Cứng Chống Biến Dạng Trượt"
 
 msgid "How much the material resists shearing"
-msgstr "Khả năng ứng suất tính trượt (cắt/xô nghiêng/xô ngang) của nguyên vật liệu"
+msgstr "Mức độ nguyên vật liệu chống lại biến dạng trượt"
 
 msgid "Shear Stiffness Maximum"
-msgstr "Lượng Ứng Suất Trượt Tối đa"
+msgstr "Độ Cứng Chống Trượt Tối Đa"
 
 msgid "Maximum shear scaling value"
 msgstr "Giá trị tỷ lệ hóa tính trượt (cắt/xô nghiêng/xô ngang) tối đa"
@@ -3192,7 +3192,7 @@ msgid "Target Volume"
 msgstr "Thể Tích Mục Tiêu"
 
 msgid "The mesh volume where the inner/outer pressure will be the same. If set to zero the volume will not contribute to the total pressure"
-msgstr "Thể tích mạng lưới có áp suất ở ngaòi và ở trong bằng nhau. Nếu nó đã đặt bằng, thể tích này sẽ không góp phần cho áp suất tổng quát"
+msgstr "Thể tích khung lưới mà tại đó áp suất bên trong và bên ngoài sẽ bằng nhau. Nếu đặt thành 0 thì thể tích sẽ không đóng góp vào tổng áp suất"
 
 msgid "Tension Spring Damping"
 msgstr "Giảm Chấn Lực Đàn Hồi Căng Giãn"
@@ -3207,7 +3207,7 @@ msgid "Pressure"
 msgstr "Áp Lực"
 
 msgid "The uniform pressure that is constantly applied to the mesh. Can be negative"
-msgstr "Áp suất đều đặn được tác dụng trên mạng lưới. Có thể có giá trị âm"
+msgstr "Áp lực đồng đều được áp dụng liên tục vào khung lưới. Có thể có giá trị âm"
 
 msgid "Dynamic Base Mesh"
 msgstr "Khung Lưới Cơ Sở Năng Động"
@@ -3228,7 +3228,7 @@ msgid "Use Custom Volume"
 msgstr "Sử Dụng Thể Tích Tùy Chỉnh"
 
 msgid "Use the Volume parameter as the initial volume"
-msgstr "Dùng tham số Thế Tích để làm thể tích khởi động"
+msgstr "Dùng tham số Thể Tích làm thể tích ban đầu"
 
 msgid "Sew Cloth"
 msgstr "May Vá Vải Vóc"
@@ -3258,13 +3258,13 @@ msgid "Pressure Vertex Group"
 msgstr "Nhóm Điểm Đỉnh về Áp Lực"
 
 msgid "Vertex Group for where to apply pressure. Zero weight means no pressure while a weight of one means full pressure. Faces with a vertex that has zero weight will be excluded from the volume calculation"
-msgstr "Nhóm cho áp suất tác dụng. Quyền lượng bằng không nghĩa là không có áp suất, quyền lượng bằng một nghĩa là áp suất toàn bộ. Mặt nào không có đỉnh không có quyền lượng sẽ bị trừ loại từ tính toán thể tích"
+msgstr "Nhóm Điểm Đỉnh xác định nơi áp dụng áp suất. Trọng số bằng 0 nghĩa là không có áp suất, trong khi trọng số bằng 1 nghĩa là áp dụng toàn bộ áp suất. Các mặt có một điểm đỉnh mang trọng số bằng 0 sẽ bị loại khỏi phép tính thể tích"
 
 msgid "Shear Stiffness Vertex Group"
-msgstr "Nhóm Điểm Đỉnh Ứng Suất Trượt"
+msgstr "Nhóm Điểm Đỉnh Độ Cứng Chống Biến Dạng Trượt"
 
 msgid "Vertex group for fine control over shear stiffness"
-msgstr "Nhóm điểm đỉnh để tinh chỉnh ứng suất trượt (cắt/xô nghiêng/xô ngang)"
+msgstr "Nhóm điểm đỉnh để tinh chỉnh độ cứng chống trượt (cắt/xô nghiêng/xô ngang)"
 
 msgid "Shrink Vertex Group"
 msgstr "Nhóm Điểm Đỉnh Co Rút"
@@ -3309,10 +3309,10 @@ msgid "Maximum error during substeps"
 msgstr "Sai số tối đa trong khi phân bước"
 
 msgid "Maximum Iterations"
-msgstr "Số Lần Nhắc Lại Tối Đa"
+msgstr "Số Lần Lặp Lại Tối Đa"
 
 msgid "Maximum iterations during substeps"
-msgstr "Số lần nhắc lại tối đa trong khi phân bước"
+msgstr "Số lần lặp lại tối đa trong khi phân bước"
 
 msgid "Minimum Error"
 msgstr "Sai Số Tối Thiểu"
@@ -3321,10 +3321,10 @@ msgid "Minimum error during substeps"
 msgstr "Sai số tối thiểu trong khi phân bước"
 
 msgid "Minimum Iterations"
-msgstr "Số Lần Nhắc Lại Tối Thiểu"
+msgstr "Số Lần Lặp Lại Tối Thiểu"
 
 msgid "Minimum iterations during substeps"
-msgstr "Số lần nhắc lại tối thiểu trong khi phân bước"
+msgstr "Số lần lặp lại tối thiểu trong khi phân bước"
 
 msgid "Status"
 msgstr "Trạng Thái"
@@ -3345,10 +3345,10 @@ msgid "The provided data did not satisfy the prerequisites"
 msgstr "Dữ liệu cung cấp không phù hợp với điều kiện tiên quyết"
 
 msgid "No Convergence"
-msgstr "Không Đồng Quy"
+msgstr "Không Hội Tụ"
 
 msgid "Iterative procedure did not converge"
-msgstr "Thủ tục lặp lại không đồng quy"
+msgstr "Quy trình lặp đã không hội tụ"
 
 msgid "Invalid Input"
 msgstr "Nhập Liệu Không Hợp Lệ"
@@ -3372,7 +3372,7 @@ msgid "Collision Settings"
 msgstr "Sắp Đặt về Va Đập"
 
 msgid "Collision settings for object in physics simulation"
-msgstr "Các sắp đặt về ảnh hưởng va đập đối với mô phỏng vật lý"
+msgstr "Các sắp đặt về va đập cho đối tượng trong mô phỏng vật lý"
 
 msgid "Absorption"
 msgstr "Độ Hấp Thụ"
@@ -3441,13 +3441,13 @@ msgid "Enabled"
 msgstr "Bật"
 
 msgid "Enable this objects as a collider for physics systems"
-msgstr "Cho phép vật thể này va đập trong các hệ thống vật lý"
+msgstr "Cho phép đối tượng này va đập trong các hệ thống vật lý"
 
 msgid "Single Sided"
 msgstr "Đơn Bên"
 
 msgid "Cloth collision acts with respect to the collider normals (improves penetration recovery)"
-msgstr "Sự va đập của vải tôn trọng hướng pháp tuyến của những vật va đập (cải thiện tình trạng xuyên qua nhau)"
+msgstr "Sự va đập của vải vóc tác động theo hướng pháp tuyến của những vật va đập (cải thiện khả năng phục hồi khi bị xuyên thấu)"
 
 msgid "Override Normals"
 msgstr "Vượt Quyền Pháp Tuyến"
@@ -3465,7 +3465,7 @@ msgid "Color management specific to display device"
 msgstr "Quản lý màu sắc theo đặc thù của thiết bị hiển thị"
 
 msgid "Display Device"
-msgstr "Thiết bị Hiển Thị"
+msgstr "Thiết Bị Hiển Thị"
 
 msgid "Display device name"
 msgstr "Tên của thiết bị hiển thị"
@@ -3516,13 +3516,13 @@ msgid "Curve"
 msgstr "Đường Cong"
 
 msgid "Color curve mapping applied before display transform"
-msgstr "Ánh xạ đường cong màu sắc được áp dụng trước khi hiển thị biến hóa"
+msgstr "Ánh xạ đường cong màu sắc sẽ được áp dụng trước biến hóa hiển thị"
 
 msgid "Exposure"
 msgstr "Độ Phơi Sáng"
 
 msgid "Exposure (stops) applied before display transform"
-msgstr "Độ phơi sáng (khẩu độ) được áp dụng trước biến hóa hiển thị"
+msgstr "Độ phơi sáng (tính theo stop) được áp dụng trước biến hóa hiển thị"
 
 msgid "Gamma"
 msgstr "Gama"
@@ -3561,7 +3561,7 @@ msgid "Color mapping settings"
 msgstr "Sắp đặt ánh xạ màu sắc"
 
 msgid "Blend color to mix with texture output color"
-msgstr "Hòa trộn màu với màu xuất chất liệu"
+msgstr "Màu pha trộn dùng để hòa với màu xuất của chất liệu"
 
 msgid "Blend Factor"
 msgstr "Hệ Số Pha Trộn"
@@ -3600,7 +3600,7 @@ msgid "Divide"
 msgstr "Chia"
 
 msgid "Hue"
-msgstr "Sắc Màu"
+msgstr "Sắc Thái"
 
 msgid "Saturation"
 msgstr "Độ Bão Hòa"
@@ -3633,7 +3633,7 @@ msgid "Toggle color ramp operations"
 msgstr "Bật/Tắt các thao tác dốc màu"
 
 msgid "Color ramp mapping a scalar value to a color"
-msgstr "Dốc màu giúp ánh xạ giá trị thành màu sắc"
+msgstr "Dốc màu ánh xạ một giá trị vô hướng thành màu sắc"
 
 msgid "Color Mode"
 msgstr "Chế Độ Màu"
@@ -3696,13 +3696,13 @@ msgid "Position"
 msgstr "Vị Trí"
 
 msgid "Set position of selected color stop"
-msgstr "Đặt vị trí của mốc dừng màu"
+msgstr "Đặt vị trí của mốc dừng màu đã chọn"
 
 msgid "Color Ramp Elements"
 msgstr "Phần Tử của Dốc Màu"
 
 msgid "Collection of Color Ramp Elements"
-msgstr "Bộ Sưu Tập các Yếu Tố Dốc Màu"
+msgstr "Bộ Sưu Tập các Phần Tử Dốc Màu"
 
 msgid "File Output Slots"
 msgstr "Khe Xuất Tập Tin"
@@ -3805,13 +3805,13 @@ msgid "Local With Parent"
 msgstr "Cục Bộ Với Phụ Huynh"
 
 msgid "The constraint is applied relative to the rest pose local coordinate system of the bone, thus including the parent-induced transformation"
-msgstr "Ràng buộc được áp dụng tương đối với hệ thống tọa độ địa phương cho tư thế nghỉ của xương, và do đó bao gồm cả biến hóa do phụ huynh gây ra nữa"
+msgstr "Ràng buộc được áp dụng tương đối với hệ thống tọa độ cục bộ cho tư thế nghỉ của xương, và do đó bao gồm cả biến hóa do phụ huynh gây ra nữa"
 
 msgid "Local Space"
 msgstr "Không Gian Cục Bộ"
 
 msgid "The constraint is applied relative to the local coordinate system of the object"
-msgstr "Áp dụng ràng buộc tương đối với hệ thống tọa độ của đối tượng"
+msgstr "Áp dụng ràng buộc tương đối với hệ thống tọa độ cục bộ của đối tượng"
 
 msgid "Constraint's panel is expanded in UI"
 msgstr "Bảng ràng buộc được mở rộng trong Giao Diện"
@@ -3826,13 +3826,13 @@ msgid "The transformation of the target is evaluated relative to the world coord
 msgstr "Biến hóa của mục tiêu sẽ được tính toán tương đối với hệ tọa độ thế giới"
 
 msgid "The transformation of the target is only evaluated in the Pose Space, the target armature object transformation is ignored"
-msgstr "Biến hóa của mục tiêu chỉ được tính toán trong Không Gian Tư Thế. biến hóa của đối tượng khung rối của mục tiêu sẽ bị bỏ qua"
+msgstr "Biến hóa của mục tiêu chỉ được đánh giá trong Không Gian Tư Thế, biến hóa của đối tượng Khung Rối mục tiêu sẽ bị bỏ qua"
 
 msgid "The transformation of the target bone is evaluated relative to its rest pose local coordinate system, thus including the parent-induced transformation"
-msgstr "Biến hóa của xương mục tiêu được tính toán tương đối với hệ thống tọa độ địa phương cho tư thế nghỉ của nó, và do đó bao gồm cả biến hóa do phụ huynh gây ra nữa"
+msgstr "Biến hóa của xương mục tiêu được tính toán tương đối với hệ thống tọa độ cục bộ cho tư thế nghỉ của nó, và do đó bao gồm cả biến hóa do phụ huynh gây ra nữa"
 
 msgid "The transformation of the target is evaluated relative to its local coordinate system"
-msgstr "Biến hóa của mục tiêu được tính toán tương đối với hệ tọa độ địa phương của nó"
+msgstr "Biến hóa của mục tiêu được tính toán tương đối với hệ tọa độ cục bộ của nó"
 
 msgid "Camera Solver"
 msgstr "Giải Nghiệm Máy Quay Phim"
@@ -3916,7 +3916,7 @@ msgid "Restrict movements to lie along a curve by remapping location along curve
 msgstr "Hạn chế chuyển động trên một đường cong bằng cách ánh xạ lại vị trí dọc theo trục dài nhất của đường cong"
 
 msgid "Damped Track"
-msgstr "Theo Dõi có Kiềm Chế"
+msgstr "Giám Sát có Kiềm Chế"
 
 msgid "Point towards a target by performing the smallest rotation necessary"
 msgstr "Hướng về phía mục tiêu bằng cách xoay quanh với góc độ nhỏ nhất cần thiết"
@@ -3949,7 +3949,7 @@ msgid "Track To"
 msgstr "Giám Sát Theo"
 
 msgid "Legacy tracking constraint prone to twisting artifacts"
-msgstr "Ràng buộc theo dõi cũ trước đây rất hay bị giả tượng xoắn vặn"
+msgstr "Ràng Buộc Theo Dõi cũ trước đây rất hay bị giả tượng xoắn vặn"
 
 msgid "Use transform property of target to look up pose for owner from an Action"
 msgstr "Dùng tính chất biến hóa của mục tiêu để tìm tư thế cho chủ nhân từ một Hành Động"
@@ -3976,7 +3976,7 @@ msgid "Follow Path"
 msgstr "Đi theo Đường Dẫn"
 
 msgid "Use to animate an object/bone following a path"
-msgstr "Dùng để hoạt họa đối tượng/xương đi theo một đường di chuyển"
+msgstr "Dùng để hoạt họa đối tượng/xương đi theo một đường dẫn"
 
 msgid "Change pivot point for transforms (buggy)"
 msgstr "Đổi điểm tựa cho biến hóa (có nhiều lỗi trong phần mềm)"
@@ -4024,19 +4024,19 @@ msgid "Before Original"
 msgstr "Trước Bản Gốc"
 
 msgid "Apply the action channels before the original transformation, as if applied to an imaginary parent with Aligned Inherit Scale"
-msgstr "Áp dụng các kênh hành động trước biến hóa ban đầu, ý hệt áp dụng nó với một con cái ảo có Phóng To Thừa Hưởng Được Sắp Xếp"
+msgstr "Áp dụng các kênh hành động trước biến hóa ban đầu, như thể áp dụng cho một phụ huynh ảo trong chế độ Thừa Kế Tỷ Lệ Căn Chỉnh"
 
 msgid "After Original"
 msgstr "Sau Bản Gốc"
 
 msgid "Apply the action channels after the original transformation, as if applied to an imaginary child with Aligned Inherit Scale"
-msgstr "Áp dụng các kênh hành động sau biến hóa ban đầu, ý hệt áp dụng nó với một con cái ảo có Phóng To Thừa Hưởng Được Sắp Xếp"
+msgstr "Áp dụng các kênh hành động sau biến hóa ban đầu, như thể áp dụng cho một con cái ảo trong chế độ Thừa Kế Tỷ Lệ Căn Chỉnh"
 
 msgid "After Original (Full Scale)"
-msgstr "Sau Ban Đầu (Kích Thước Toàn Bộ)"
+msgstr "Sau Bản Gốc (Tỷ Lệ Toàn Phần)"
 
 msgid "Apply the action channels after the original transformation, as if applied to an imaginary child with Full Inherit Scale. This mode can create shear and is provided only for backward compatibility"
-msgstr "Áp dụng các kênh hành động sao biến hóa ban đầu, như nó được áp dụng với một con cái ảo được Phóng To Thừu Hưởng Toàn Bộ. Chế độ này có thể chế tạo méo hóa và chỉ được cung cấp vì phụ hợp với đồ cũ"
+msgstr "Áp dụng các kênh hành động sau biến hóa ban đầu, như thể áp dụng cho một con cái ảo trong chế độ Hoàn Toàn Thừa Kế Tỷ Lệ. Chế độ này có thể kiến tạo xô lệch và chỉ được cung cấp để tương thích ngược"
 
 msgid "Sub-Target"
 msgstr "Mục Tiêu Phụ"
@@ -4066,13 +4066,13 @@ msgid "Z Location"
 msgstr "Vị Trí Z"
 
 msgid "X Rotation"
-msgstr "Xoay chiều X"
+msgstr "Xoay Chiều X"
 
 msgid "Y Rotation"
-msgstr "Xoay chiều Y"
+msgstr "Xoay Chiều Y"
 
 msgid "Z Rotation"
-msgstr "Xoay chiều Z"
+msgstr "Xoay Chiều Z"
 
 msgid "X Scale"
 msgstr "Tỷ Lệ X"
@@ -4105,13 +4105,13 @@ msgid "Use Envelopes"
 msgstr "Dùng Phong Bao"
 
 msgid "Multiply weights by envelope for all bones, instead of acting like Vertex Group based blending. The specified weights are still used, and only the listed bones are considered"
-msgstr "Nhân quyền lượng với bao bì cho tất cả xương, thay thế làm như uốn cong cơ sở Nhóm Đỉnh. Quyển lượng xác định vẫn được sử dụng, nhưng chỉ áp dụng cho xương trong danh sách"
+msgstr "Nhân trọng lượng với phong bao cho tất cả các xương, thay vì hoạt động như sự pha trộn dựa trên Nhóm Điểm Đỉnh. Các trọng lượng đã chỉ định vẫn được sử dụng, và chỉ những xương trong danh sách mới được xét đến"
 
 msgid "Use Current Location"
-msgstr "Sử Dụng Địa Điểm Hiện Tại"
+msgstr "Sử Dụng Vị Trí Hiện Tại"
 
 msgid "Use the current bone location for envelopes and choosing B-Bone segments instead of rest position"
-msgstr "Dùng địa điểm xương hiện tại cho các phong bao và lựa chọn các phân đoạn của Xương-Dẻo thay vì vị trí nghỉ"
+msgstr "Dùng vị trí xương hiện tại cho các phong bao và lựa chọn các phân đoạn của Xương-Dẻo thay vì vị trí nghỉ"
 
 msgid "Preserve Volume"
 msgstr "Bảo Tồn Thể Tích"
@@ -4138,7 +4138,7 @@ msgid "Child Of Constraint"
 msgstr "Ràng Buộc Làm Con Cái"
 
 msgid "Create constraint-based parent-child relationship"
-msgstr "Kiến Tạo quan hệ phụ huynh cơ sở ràng buộc"
+msgstr "Kiến tạo quan hệ phụ huynh-con cái dựa trên ràng buộc"
 
 msgid "Inverse Matrix"
 msgstr "Ma Trận Đảo Nghịch"
@@ -4147,10 +4147,10 @@ msgid "Transformation matrix to apply before"
 msgstr "Ma trận biến hóa cho áp dụng trước"
 
 msgid "Set Inverse Pending"
-msgstr "Đặt Chờ Đảo Ngược"
+msgstr "Yêu Cầu Đặt Nghịch Đảo"
 
 msgid "Set to true to request recalculation of the inverse matrix"
-msgstr "Đặt là ĐÚNG để yêu cầu tái tính toán ma trận đảo ngược (phải chờ đợi để yêu cầu được thi hành)"
+msgstr "Đặt là ĐÚNG để yêu cầu tái tính toán ma trận đảo nghịch (phải chờ đợi để yêu cầu được thi hành)"
 
 msgid "Location X"
 msgstr "Vị Trí X"
@@ -4210,7 +4210,7 @@ msgid "Clamp To Constraint"
 msgstr "Ràng Buộc Siết Vào"
 
 msgid "Constrain an object's location to the nearest point along the target path"
-msgstr "Ràng buộc một vị trí đối tượng đến điểm gần nhất trên đường mục tiêu"
+msgstr "Ràng buộc vị trí của một đối tượng vào điểm gần nhất dọc theo đường dẫn mục tiêu"
 
 msgid "Main Axis"
 msgstr "Trục Chính"
@@ -4363,28 +4363,28 @@ msgid "Add euler component values together"
 msgstr "Cộng các giá trị phần tử của euler lại"
 
 msgid "Apply copied rotation before original, as if the constraint target is a parent"
-msgstr "Áp dụng sự xoay chiều sao chép trước, trước sự xoay chiều gốc, tương tự như ràng buộc mục tiêu là phụ huynh vậy"
+msgstr "Áp dụng xoay chiều sao chép trước khi thực hiện xoay chiều gốc, tương tự như mục tiêu ràng buộc là phụ huynh vậy"
 
 msgid "Apply copied rotation after original, as if the constraint target is a child"
-msgstr "Áp dụng sự xoay chiều sao chép sau, sau sự xoay chiều gốc, tương tự như ràng buộc mục tiêu là con cái vậy"
+msgstr "Áp dụng xoay chiều sao chép sau khi thực hiện xoay chiều gốc, tương tự như mục tiêu ràng buộc là con cái vậy"
 
 msgid "Offset (Legacy)"
-msgstr "Dịch chuyển (Cũ)"
+msgstr "Dịch Chuyển (Cũ)"
 
 msgid "Combine rotations like the original Offset checkbox. Does not work well for multiple axis rotations"
-msgstr "Gồm các xoay giống như hộp đắng ký ban đầu. Không tốt cho xoay quanh nhiều trục"
+msgstr "Kết hợp các xoay chiều giống như hộp kiểm Dịch Chuyển cũ. Không làm việc hiệu quả lắm đối với những xoay chiều đa trục"
 
 msgid "DEPRECATED: Add original rotation into copied rotation"
-msgstr "ĐÃ Lỗi THỜI: thêm sự xoay chiều gốc vào sự xoay chiều sao chép"
+msgstr "ĐÃ LỖI THỜI: thêm xoay chiều gốc vào xoay chiều sao chép"
 
 msgid "Copy the target's X rotation"
-msgstr "Sao chép độ xoay X của mục tiêu"
+msgstr "Sao chép xoay chiều X của mục tiêu"
 
 msgid "Copy the target's Y rotation"
-msgstr "Sao chép độ xoay Y của mục tiêu"
+msgstr "Sao chép xoay chiều Y của mục tiêu"
 
 msgid "Copy the target's Z rotation"
-msgstr "Sao chép độ xoay Z của mục tiêu"
+msgstr "Sao chép xoay chiều Z của mục tiêu"
 
 msgid "Copy Scale Constraint"
 msgstr "Ràng Buộc Sao Chép Tỷ Lệ"
@@ -4396,7 +4396,7 @@ msgid "Power"
 msgstr "Lũy Thừa"
 
 msgid "Raise the target's scale to the specified power"
-msgstr "Nâng tỷ lệ đích lên một lũy thừa chỉ định"
+msgstr "Nâng tỷ lệ của mục tiêu lên một lũy thừa chỉ định"
 
 msgid "Additive"
 msgstr "Cộng/Cộng Thêm"
@@ -4435,10 +4435,10 @@ msgid "Replace the original transformation with copied"
 msgstr "Thay thế biến hóa gốc với biến hóa sao chép"
 
 msgid "Apply copied transformation before original, as if the constraint target is a parent. Scale is handled specially to avoid creating shear"
-msgstr "Áp dụng biến hóa chép trước biến hóa ban đầu, như rành buộc là một phụ huynh. Xử lý phóng to đặc biệt để trán bị méo mó"
+msgstr "Áp dụng biến hóa sao chép trước khi thực hiện biến hóa gốc, tương tự như mục tiêu ràng buộc là phụ huynh vậy. Tỷ lệ được xử lý đặc biệt để tránh gây ra biến dạng xô nghiêng"
 
 msgid "Apply copied transformation after original, as if the constraint target is a child. Scale is handled specially to avoid creating shear"
-msgstr "Áp dụng biến hóa chép sau biến hóa ban đầu, như rành buộc là một con cái. Xử lý phóng to đặc biệt để trán bị méo mó"
+msgstr "Áp dụng biến hóa sao chép sau khi thực hiện biến hóa gốc, tương tự như mục tiêu ràng buộc là con cái vậy. Tỷ lệ được xử lý đặc biệt để tránh gây ra biến dạng xô nghiêng"
 
 msgid "Damped Track Constraint"
 msgstr "Ràng Buộc Giám Sát có Kiềm Chế"
@@ -4465,13 +4465,13 @@ msgid "Location of target that object will not pass through"
 msgstr "Vị trí của mục tiêu mà đối tượng sẽ không thể xuyên qua được"
 
 msgid "Offset of floor from object origin"
-msgstr "Dịch chuyển của đáy từ tọa độ gốc của đối tượng"
+msgstr "Dịch chuyển của nền sàn từ tọa độ gốc của đối tượng"
 
 msgid "Use Rotation"
 msgstr "Dùng Độ Xoay"
 
 msgid "Use the target's rotation to determine floor"
-msgstr "Dùng độ xoay của mục tiêu để xác định đáy"
+msgstr "Dùng xoay chiều của mục tiêu để xác định nền sàn"
 
 msgid "Follow Path Constraint"
 msgstr "Ràng Buộc Đi theo Đường Dẫn"
@@ -4483,7 +4483,7 @@ msgid "Forward Axis"
 msgstr "Trục Hướng Trước"
 
 msgid "Axis that points forward along the path"
-msgstr "Trục hướng về phía trước, dọc theo đường đi"
+msgstr "Trục chỉ hướng về phía trước dọc theo đường dẫn"
 
 msgid "Offset from the position corresponding to the time frame"
 msgstr "Dịch chuyển từ vị trí tương ứng với thời gian của khung hình"
@@ -4531,7 +4531,7 @@ msgid "Camera"
 msgstr "Máy Quay Phim"
 
 msgid "Camera to which motion is parented (if empty active scene camera is used)"
-msgstr "Máy quay phim với chuyển động đã được phụ huynh hóa (nếu bỏ trống thì sẽ sử dụng máy quay phim đang hoạt động trong cảnh)"
+msgstr "Máy quay phim mà chuyển động được phụ huynh hóa theo (nếu để trống thì sẽ sử dụng máy quay phim đang hoạt động trong cảnh)"
 
 msgid "Depth Object"
 msgstr "Đối Tượng định Độ Sâu"
@@ -4612,34 +4612,34 @@ msgid "Lock X Pos"
 msgstr "Khóa Vị Trí X"
 
 msgid "Constraint position along X axis"
-msgstr "Vị trí ràng buộc dọc theo trục X"
+msgstr "Ràng buộc vị trí dọc theo trục X"
 
 msgid "Lock Y Pos"
 msgstr "Khóa Vị Trí Y"
 
 msgid "Constraint position along Y axis"
-msgstr "Vị trí ràng buộc dọc theo trục Y"
+msgstr "Ràng buộc vị trí dọc theo trục Y"
 
 msgid "Lock Z Pos"
 msgstr "Khóa Vị Trí Z"
 
 msgid "Constraint position along Z axis"
-msgstr "Vị trí ràng buộc dọc theo trục Z"
+msgstr "Ràng buộc vị trí dọc theo trục Z"
 
 msgid "Lock X Rot"
-msgstr "Khóa Độ Xoay X"
+msgstr "Khóa Xoay Chiều X"
 
 msgid "Constraint rotation along X axis"
 msgstr "Ràng buộc sự xoay chiều dọc theo trục X"
 
 msgid "Lock Y Rot"
-msgstr "Khóa Độ Xoay Y"
+msgstr "Khóa Xoay Chiều Y"
 
 msgid "Constraint rotation along Y axis"
 msgstr "Ràng buộc sự xoay chiều dọc theo trục Y"
 
 msgid "Lock Z Rot"
-msgstr "Khóa Độ Xoay Z"
+msgstr "Khóa Xoay Chiều Z"
 
 msgid "Constraint rotation along Z axis"
 msgstr "Ràng buộc sự xoay chiều dọc theo trục Z"
@@ -4663,13 +4663,13 @@ msgid "Pole Target"
 msgstr "Cực Mục Tiêu"
 
 msgid "Object for pole rotation"
-msgstr "Đối tượng cực xoay chiều"
+msgstr "Đối tượng dùng cho sự xoay chiều của cực"
 
 msgid "Axis Reference"
 msgstr "Trục theo Tham Chiếu"
 
 msgid "Constraint axis Lock options relative to Bone or Target reference"
-msgstr "Ràng buộc tùy chọn Khóa trục vào tham chiếu Xương hay Mục Tiêu"
+msgstr "Các tùy chọn Khóa trục của ràng buộc, tương đối với tham chiếu Xương hay Mục Tiêu"
 
 msgid "Bone"
 msgstr "Xương"
@@ -4696,7 +4696,7 @@ msgid "Limit Distance Constraint"
 msgstr "Ràng Buộc Khoảng Cách Giới Hạn"
 
 msgid "Limit the distance from target object"
-msgstr "Khoảng cách giới hạn từ đối tượng mục tiêu"
+msgstr "Giới hạn khoảng cách từ đối tượng mục tiêu"
 
 msgid "For Transform"
 msgstr "Cho Biến Hóa"
@@ -4804,7 +4804,7 @@ msgid "Free Axis"
 msgstr "Trục Tự Do"
 
 msgid "The free scaling axis of the object"
-msgstr "Trục không đổi tỷ lệ của đối tượng"
+msgstr "Trục đổi tỷ lệ tự do của đối tượng"
 
 msgid "The way the constraint treats original non-free axis scaling"
 msgstr "Phương pháp mà ràng buộc đối xử với tỷ lệ gốc của trục bị ràng buộc (không tự do)"
@@ -4819,19 +4819,19 @@ msgid "Uniform"
 msgstr "Đồng Đều"
 
 msgid "Volume is preserved when the object is scaled uniformly. Deviations from uniform scale on non-free axes are passed through"
-msgstr "Thể tích được giữ nguyên khi vật thể được phóng to đều. Sự chênh lệch từ phóng to đều của trục không tứ do được đưa qua"
+msgstr "Thể tích sẽ được bảo toàn khi đối tượng được đổi tỷ lệ một cách đồng đều. Các sai lệch khỏi tỷ lệ đồng đều trên những trục không tự do sẽ được cho qua mà không bị hiệu chỉnh"
 
 msgid "Single Axis"
 msgstr "Đơn Trục"
 
 msgid "Volume is preserved when the object is scaled only on the free axis. Non-free axis scaling is passed through"
-msgstr "Thể tích được giữ nguyên khi vật thể chỉ được phóng to hướng trục tự do. Phóng to trục không tứ do được đưa qua"
+msgstr "Thể tích sẽ được bảo toàn khi đối tượng chỉ được đổi tỷ lệ trên trục tự do. Việc đổi tỷ lệ trên các trục không tự do sẽ được cho qua mà không bị hiệu chỉnh"
 
 msgid "Volume of the bone at rest"
 msgstr "Thể tích xương khi ở trạng thái nghỉ"
 
 msgid "Object Solver Constraint"
-msgstr "Ràng Buộc Giải Nghiệm của Đối Tượng (Object Solver Constraint)"
+msgstr "Ràng Buộc Giải Nghiệm của Đối Tượng"
 
 msgid "Lock motion to the reconstructed object movement"
 msgstr "Khóa chuyển động vào chuyển động đã tái dựng của đối tượng"
@@ -4858,7 +4858,7 @@ msgid "Always"
 msgstr "Luôn Luôn"
 
 msgid "Use the pivot point in every rotation"
-msgstr "Dùng điểm tựa trong mỗi vòng quay"
+msgstr "Sử dụng điểm tựa trong mọi xoay chiều"
 
 msgid "-X Rot"
 msgstr "Xoay Chiều -X"
@@ -4924,13 +4924,13 @@ msgid "Usually only 1-3 are needed"
 msgstr "Thường chỉ cần 1-3 cái"
 
 msgid "Target Objects"
-msgstr "Vật Thể Mục Tiêu"
+msgstr "Đối Tượng Mục Tiêu"
 
 msgid "Script"
 msgstr "Tập Lệnh"
 
 msgid "The text object that contains the Python script"
-msgstr "Vật thể văn bản có chứa tập lệnh Python"
+msgstr "Đối tượng văn bản có chứa tập lệnh Python"
 
 msgid "Use Targets"
 msgstr "Sử Dụng Mục Tiêu"
@@ -4954,7 +4954,7 @@ msgid "Off"
 msgstr "Tắt"
 
 msgid "No culling"
-msgstr "Không loại trừ"
+msgstr "Không loại bỏ"
 
 msgid "No projection when in front of the face"
 msgstr "Không dự phóng khi đứng trước mặt"
@@ -5002,7 +5002,7 @@ msgid "Shrink the location to the nearest target surface along a given axis"
 msgstr "Thu nhỏ vị trí về bề mặt mục tiêu gần nhất dọc theo trục đã cho"
 
 msgid "Nearest Vertex"
-msgstr "Đỉnh Gần Nhất"
+msgstr "Điểm Đỉnh Gần Nhất"
 
 msgid "Shrink the location to the nearest target vertex"
 msgstr "Thu Nhỏ vị trí về điểm đỉnh mục tiêu gần nhất"
@@ -5062,7 +5062,7 @@ msgid "Above Surface"
 msgstr "Trên Bề Mặt"
 
 msgid "The point is constrained to the surface of the target object, with distance offset applied exactly along the target normal"
-msgstr "Điểm được ràng buộc với bề mặt của đối tượng, với khoảng cách dịch chuyển được áp dụng chính xác dọc theo pháp tuyến của mục tiêu"
+msgstr "Điểm được ràng buộc vào bề mặt của đối tượng mục tiêu, với khoảng cách dịch chuyển được áp dụng chính xác dọc theo pháp tuyến của mục tiêu"
 
 msgid "Spline IK Constraint"
 msgstr "Ràng Buộc IK Chốt Trục"
@@ -5107,13 +5107,13 @@ msgid "Curve that controls this relationship"
 msgstr "Đường cong điều khiển mối quan hệ này"
 
 msgid "Use Volume Variation Maximum"
-msgstr "Dao Động Thể Tích Tối Đa"
+msgstr "Dùng Dao Động Thể Tích Tối Đa"
 
 msgid "Use upper limit for volume variation"
 msgstr "Sử dụng giới hạn trên đối với dao động thể tích"
 
 msgid "Use Volume Variation Minimum"
-msgstr "Dao Động Thể Tích Tối Thiểu"
+msgstr "Dùng Dao Động Thể Tích Tối Thiểu"
 
 msgid "Use lower limit for volume variation"
 msgstr "Dùng giới hạn dưới đối với dao động thể tích"
@@ -5158,7 +5158,7 @@ msgid "Use the original scaling of the bones"
 msgstr "Dùng tỷ lệ gốc của các xương"
 
 msgid "Inverse Scale"
-msgstr "Đảo Nghịch Tỷ Lệ"
+msgstr "Tỷ Lệ Đảo Nghịch"
 
 msgid "Scale of the X and Z axes is the inverse of the Y-Scale"
 msgstr "Tỷ lệ của trục X và Z là đảo nghịch của Tỷ Lệ-Y"
@@ -5203,19 +5203,19 @@ msgid "XZ"
 msgstr "XZ"
 
 msgid "Rotate around local X, then Z"
-msgstr "Xoay quanh trục X địa phương, sau đó Z"
+msgstr "Xoay quanh trục X cục bộ, sau đó Z"
 
 msgid "ZX"
 msgstr "ZX"
 
 msgid "Rotate around local Z, then X"
-msgstr "Xoay quanh trục Z địa phương, sau đó X"
+msgstr "Xoay quanh trục Z cục bộ, sau đó X"
 
 msgid "Swing"
 msgstr "Đung Đưa"
 
 msgid "Use the smallest single axis rotation, similar to Damped Track"
-msgstr "Sử dụng sự xoay chiều nhỏ nhất trên một đơn trục, tương tự như Theo Dõi có Kiềm Chế (Damped Track)"
+msgstr "Sử dụng xoay chiều nhỏ nhất trên một đơn trục, tương tự như Giám Sát có Kiềm Chế (Damped Track)"
 
 msgid "Original Length"
 msgstr "Chiều Dài Gốc"
@@ -5227,7 +5227,7 @@ msgid "Maintain the object's volume as it stretches"
 msgstr "Duy trì thể tích trong khi đối tượng bị kéo giãn"
 
 msgid "Track To Constraint"
-msgstr "Ràng Buộc Giám Sát Theo (Track To Constraint)"
+msgstr "Ràng Buộc Theo Dõi"
 
 msgid "Aim the constrained object toward the target"
 msgstr "Nhắm đối tượng bị ràng buộc vào mục tiêu"
@@ -5296,7 +5296,7 @@ msgid "From Mode"
 msgstr "Từ Chế Độ"
 
 msgid "Specify the type of rotation channels to use"
-msgstr "Xác định thể loại kênh xoay chiều sử dụng"
+msgstr "Xác định kiểu kênh xoay chiều sử dụng"
 
 msgid "Auto Euler"
 msgstr "Euler Tự Động"
@@ -5344,7 +5344,7 @@ msgid "Map To"
 msgstr "Ánh Xạ Tới"
 
 msgid "The transformation type to affect of the constrained object"
-msgstr "Thể loại biến hóa để tác động lên vật thể bị ràng buộc"
+msgstr "Thể loại biến hóa để tác động lên đối tượng bị ràng buộc"
 
 msgid "Map To X From"
 msgstr "Ánh Xạ Tới X Từ"
@@ -5383,10 +5383,10 @@ msgid "Specify how to combine the new rotation with original"
 msgstr "Xác định phương pháp để kết hợp góc độ xoay chiều mới với xoay chiều ban đầu"
 
 msgid "Apply new rotation before original, as if it was on a parent"
-msgstr "Áp dụng độ xoay chiều mới trước, trước giá trị gốc, giống như làm trên một phụ huynh vậy"
+msgstr "Áp dụng độ xoay chiều mới trước giá trị gốc, giống như làm trên một phụ huynh vậy"
 
 msgid "Apply new rotation after original, as if it was on a child"
-msgstr "Áp dụng độ xoay chiều mới sau, sau giá trị gốc, giống như làm trên một phần tử con cái vậy"
+msgstr "Áp dụng độ xoay chiều mới sau giá trị gốc, giống như làm trên một con cái vậy"
 
 msgid "Scale Mix Mode"
 msgstr "Chế Độ Hòa Trộn Tỷ Lệ"
@@ -5584,7 +5584,7 @@ msgid "Bezier"
 msgstr "Bezier"
 
 msgid "Method of projecting depth"
-msgstr "Phương pháp biểu thị độ sâu"
+msgstr "Phương pháp phóng chiếu độ sâu"
 
 msgid "Cursor"
 msgstr "Con Trỏ"
@@ -5614,7 +5614,7 @@ msgid "Split"
 msgstr "Tách Phân"
 
 msgid "Split the curve until the tolerance is met (fast)"
-msgstr "Tách phân đường cong cho đến khi thỏa mãn mức sai số thì thôi (nhanh)"
+msgstr "Tách phân đường cong cho đến khi thỏa mãn mức dung sai thì thôi (nhanh)"
 
 msgid "Radius Max"
 msgstr "Bán Kính Tối Đa"
@@ -5650,13 +5650,13 @@ msgid "Normal/Surface"
 msgstr "Pháp Tuyến/Bề Mặt"
 
 msgid "Display aligned to the surface"
-msgstr "Hiển thị sắp xếp với bề mặt"
+msgstr "Hiển thị thẳng hàng với bề mặt"
 
 msgid "View"
 msgstr "Góc Nhìn"
 
 msgid "Display aligned to the viewport"
-msgstr "Hiển thị được sắp xếp với màn chiếu"
+msgstr "Hiển thị thẳng hàng với cổng nhìn"
 
 msgid "Detect Corners"
 msgstr "Phát Hiện Góc"
@@ -5689,16 +5689,16 @@ msgid "Preset"
 msgstr "Sắp Đặt Trước"
 
 msgid "Support Loops"
-msgstr "Lặp Vòng Đỡ"
+msgstr "Vòng Cạnh Hỗ Trợ"
 
 msgid "Loops on each side of the profile"
-msgstr "Đường vòng ở mỗi bên của mặt cắt ngang"
+msgstr "Các vòng cạnh ở mỗi bên của mặt cắt ngang"
 
 msgid "Cornice Molding"
-msgstr "Vật Đúc Vách"
+msgstr "Phào Chỉ Trang Trí"
 
 msgid "Crown Molding"
-msgstr "Vật Đúc Ngọn"
+msgstr "Phào Trần Trang Trí"
 
 msgid "Steps"
 msgstr "Số Phân Bước"
@@ -5734,7 +5734,7 @@ msgid "First Handle Type"
 msgstr "Kiểu Tay Cầm Thứ Nhất"
 
 msgid "Path interpolation at this point: Bezier or vector"
-msgstr "Suy nội đường tại điểm này: Bezier hay vectơ"
+msgstr "Nội suy đường dẫn tại điểm này: Bezier hay vectơ"
 
 msgid "Second Handle Type"
 msgstr "Kiểu Tay Cầm Thứ Hai"
@@ -5770,7 +5770,7 @@ msgid "IDs"
 msgstr "Các Chỉ Danh/ID"
 
 msgid "All evaluated datablocks"
-msgstr "Tất cả cục dữ liệu được tính toán"
+msgstr "Toàn bộ các khối dữ liệu đã được tính toán"
 
 msgid "Evaluation mode"
 msgstr "Chế Độ Tính Toán"
@@ -5785,10 +5785,10 @@ msgid "Render"
 msgstr "Kết Xuất"
 
 msgid "Object Instances"
-msgstr "Các Thực Thể"
+msgstr "Các Thực Thể Đối Tượng"
 
 msgid "All object instances to display or render (WARNING: only use this as an iterator, never as a sequence, and do not keep any references to its items)"
-msgstr "Hết thực thể vật thể để hiển thị hay kết xuất (CẢNH BÁO: chỉ dùng để làm bộ lặp lại, đừng dùng làm trình tự, và đừng giữ lại tham chiếu đến mặt hàng của nó)"
+msgstr "Toàn bộ các thực thể đối tượng để hiển thị hoặc kết xuất (CẢNH BÁO: chỉ dùng cái này làm biến tuần (iterator), không bao giờ dùng làm chuỗi tuần tự, và đừng giữ lại bất kỳ tham chiếu nào đến các phần tử của nó)"
 
 msgid "Evaluated objects in the dependency graph"
 msgstr "Các đối tượng được tính toán trong đồ thị phụ thuộc"
@@ -5803,7 +5803,7 @@ msgid "Updates"
 msgstr "Những Cập Nhật"
 
 msgid "Updates to datablocks"
-msgstr "Các nâng cấp cho cục dữ liệu"
+msgstr "Các cập nhật cho các khối dữ liệu"
 
 msgid "View Layer"
 msgstr "Tầng Góc Nhìn"
@@ -5815,16 +5815,16 @@ msgid "Dependency Graph Object Instance"
 msgstr "Thực Thể trong Đồ Thị Phụ Thuộc"
 
 msgid "Extended information about dependency graph object iterator (WARNING: all data here is *evaluated* one, not original .blend IDs...)"
-msgstr "Thông tin thêm về đồ lặp lại của vật thể biểu đồ nhờ (CẢNH BÁO: tất cả dữ liệu đây là vật thể được *tính toán*, không phải ID .blend ban đầu...)"
+msgstr "Thông tin mở rộng về biến tuần đối tượng của đồ thị phụ thuộc (CẢNH BÁO: toàn bộ dữ liệu ở đây là dữ liệu đã được *tính toán*, không phải các ID .blend gốc...)"
 
 msgid "Instance Object"
 msgstr "Đối Tượng Thực Thể"
 
 msgid "Evaluated object which is being instanced by this iterator"
-msgstr "Đối tượng được tuần hoàn viên này thực thể hóa thành sau khi đã ước tính"
+msgstr "Đối tượng đã được tính toán mà biến tuần này đang thực thể hóa"
 
 msgid "Is Instance"
-msgstr "Là Bản Sao"
+msgstr "Là Thực Thể"
 
 msgid "Denotes if the object is generated by another object"
 msgstr "Biểu thị rằng đối tượng có phải đã được sinh tạo bởi một đối tượng khác hay không"
@@ -5857,10 +5857,10 @@ msgid "Persistent ID"
 msgstr "ID Bất Biến"
 
 msgid "Persistent identifier for inter-frame matching of objects with motion blur"
-msgstr "Định danh bất biến để so sánh các đối tượng có chuyển động mờ nhòe ở khoảng giữa các khung hình"
+msgstr "Định danh bất biến để so sánh các đối tượng có nhòe mờ chuyển động ở khoảng giữa các khung hình"
 
 msgid "Dupli random id"
-msgstr "ID ngẫu nhiên của vật thể sao chép"
+msgstr "ID ngẫu nhiên của đối tượng sao chép"
 
 msgid "Random id for this instance, typically for randomized shading"
 msgstr "Chỉ danh (id) ngẫu nhiên cho thực thể này, điển hình là sử dụng trong việc tô bóng ngẫu nhiên"
@@ -5881,7 +5881,7 @@ msgid "UV Coordinates"
 msgstr "Tọa Độ UV"
 
 msgid "UV coordinates in parent object space"
-msgstr "Tọa độ UV trong không gian của phụ huynh"
+msgstr "Tọa độ UV trong không gian của đối tượng phụ huynh"
 
 msgid "Dependency Graph Update"
 msgstr "Cập Nhật của Đồ Thị Phụ Thuộc"
@@ -5893,7 +5893,7 @@ msgid "ID"
 msgstr "ID"
 
 msgid "Updated datablock"
-msgstr "Cục dữ liệu được nâng cấp"
+msgstr "Khối dữ liệu đã được cập nhật"
 
 msgid "Geometry"
 msgstr "Hình Học"
@@ -5950,7 +5950,7 @@ msgid "Filtering Collection"
 msgstr "Thanh Lọc Bộ Sưu Tập"
 
 msgid "Collection that included object should be a member of"
-msgstr "Bộ sưu tập chứa đối tượng đáng phải là một thành viên của nó"
+msgstr "Bộ sưu tập mà đối tượng được bao gồm phải là một thành viên của nó"
 
 msgid "F-Curve Name Filter"
 msgstr "Thanh Lọc Tên Đường Cong-F"
@@ -5971,10 +5971,10 @@ msgid "Include visualization of armature related animation data"
 msgstr "Bao gồm sự diễn họa dữ liệu hoạt họa liên quan đến khung rối"
 
 msgid "Display Cache Files"
-msgstr "Hiển Thị Tập Tin Bộ Đệm Nhớ"
+msgstr "Hiển Thị Tập Tin Bộ Nhớ Đệm"
 
 msgid "Include visualization of cache file related animation data"
-msgstr "Bao gồm sự diễn họa trực quan dữ liệu hoạt họa liên quan trong tập tin bộ đệm nhớ"
+msgstr "Bao gồm sự diễn họa trực quan dữ liệu hoạt họa liên quan đến tập tin bộ nhớ đệm"
 
 msgid "Display Camera"
 msgstr "Hiển Thị Máy Quay Phim"
@@ -5992,13 +5992,13 @@ msgid "Show Datablock Filters"
 msgstr "Hiển Thị các Bộ Lọc Khối Dữ Liệu"
 
 msgid "Show options for whether channels related to certain types of data are included"
-msgstr "Hiển thị các tùy chọn để giúp quyết định xem những kênh liên quan đến các dữ liệu nhất định nào đó có được bao gồm hay không"
+msgstr "Hiển thị các tùy chọn để giúp quyết định xem những kênh liên quan đến các kiểu dữ liệu nhất định nào đó có được bao gồm hay không"
 
 msgid "Collapse Summary"
-msgstr "Thu Tóm Tắt Lại"
+msgstr "Thu Gọn Dòng Tóm Tắt"
 
 msgid "Collapse summary when shown, so all other channels get hidden (Dope Sheet editors only)"
-msgstr "Thu tóm tắt lại khi hiển thị, hầu cho toàn bộ các kênh khác đều được ẩn giấu đi (chỉ dành cho Bảng Hành Động)"
+msgstr "Thu gọn dòng tóm tắt khi hiển thị, hầu cho toàn bộ các kênh khác đều được ẩn giấu đi (chỉ dành cho Bảng Hành Động)"
 
 msgid "Display Grease Pencil"
 msgstr "Hiển Thị Bút Chì Dầu"
@@ -6136,7 +6136,7 @@ msgid "Source"
 msgstr "Nguồn"
 
 msgid "ID-Block representing source data, usually ID_SCE (i.e. Scene)"
-msgstr "Khối-ID đại diện cho dữ liệu nguồn, thường là ID_SCE (chẳng hạn Cảnh)"
+msgstr "Khối-ID đại diện cho dữ liệu nguồn, thường là ID_SCE (tức là Cảnh)"
 
 msgid "Sort Data-Blocks"
 msgstr "Sắp Tuần Tự các Khối Dữ Liệu"
@@ -6163,7 +6163,7 @@ msgid "Simple Expression"
 msgstr "Biểu Thức Đơn Giản"
 
 msgid "The scripted expression can be evaluated without using the full python interpreter"
-msgstr "Có thể tính toán biểu thức mà không cần sử dụng toàn bộ biến dịch Python"
+msgstr "Có thể tính toán biểu thức tập lệnh mà không cần sử dụng toàn bộ trình thông dịch Python"
 
 msgid "Invalid"
 msgstr "Không Hợp Lệ"
@@ -6391,7 +6391,7 @@ msgid "Transforms include effects of constraints but not parenting/restpose"
 msgstr "Biến hóa bao gồm những hiệu ứng của các ràng buộc, song không có phụ huynh/tư thế nghỉ"
 
 msgid "Driver variable type"
-msgstr "Thể biến số của điều vận"
+msgstr "Thể loại biến số của điều vận"
 
 msgid "W Rotation"
 msgstr "Xoay Chiều W"
@@ -6409,7 +6409,7 @@ msgid "Is Name Valid"
 msgstr "Tên có Hợp Lệ Không"
 
 msgid "Is this a valid name for a driver variable"
-msgstr "Tên này có hợp lệ để làm ẩn số của điều vận không"
+msgstr "Tên này có hợp lệ để làm tên biến số của điều vận không"
 
 msgid "Name to use in scripted expressions/functions (no spaces or dots are allowed, and must start with a letter)"
 msgstr "Tên để dùng trong các biểu thức của tập lệnh/hàm số (không được dùng dấu chấm hay dấu cách, và phải bắt đầu bằng một chữ cái)"
@@ -6490,7 +6490,7 @@ msgid "Paint Wetness"
 msgstr "Độ Ướt của Nước Sơn"
 
 msgid "Paint wetness, visible in wetmap (some effects only affect wet paint)"
-msgstr "Độ ướt của nước sơn, hữu hình trong biểu đồ độ ướt (một số hiệu ứng chỉ có tác động với sơn ướt mà thôi)"
+msgstr "Độ ướt của nước sơn, hữu hình trong ánh xạ độ ướt (một số hiệu ứng chỉ có tác động với sơn ướt mà thôi)"
 
 msgid "Particle Systems"
 msgstr "Hệ Thống Hạt"
@@ -6499,7 +6499,7 @@ msgid "The particle system to paint with"
 msgstr "Hệ thống hạt dùng để sơn"
 
 msgid "Proximity falloff type"
-msgstr "Thể suy giảm dần độ tiếp cận"
+msgstr "Kiểu suy giảm dần theo mức cận độ"
 
 msgid "Ray Direction"
 msgstr "Hướng Tia Xạ"
@@ -6601,7 +6601,7 @@ msgid "Velocity Color Ramp"
 msgstr "Dốc Màu Vận Tốc"
 
 msgid "Color ramp used to define brush velocity effect"
-msgstr "Dốc màu dùng để xác định hiệu ứng vận tốc của bút sơn"
+msgstr "Dốc màu dùng để xác định hiệu ứng vận tốc của đầu bút sơn"
 
 msgid "Clamp Waves"
 msgstr "Hạn Định Sóng"
@@ -6664,7 +6664,7 @@ msgid "Radius Scale"
 msgstr "Tỷ Lệ Bán Kính"
 
 msgid "Adjust radius of proximity brushes or particles for this surface"
-msgstr "Điều chỉnh bán kính của các hạt hoặc các đầu bút lân cận đối với bề mặt này"
+msgstr "Điều chỉnh bán kính của các hạt hoặc các đầu bút theo mức cận độ đối với bề mặt này"
 
 msgid "Color Dry"
 msgstr "Độ Khô của Màu"
@@ -6757,7 +6757,7 @@ msgid "Directory to save the textures"
 msgstr "Thư mục để lưu các chất liệu"
 
 msgid "Output image resolution"
-msgstr "Độ phân giải của hình ảnh cho xuất"
+msgstr "Độ phân giải của hình ảnh đầu ra"
 
 msgid "Initial color of the surface"
 msgstr "Màu khởi đầu của bề mặt"
@@ -6832,7 +6832,7 @@ msgid "Anti-Aliasing"
 msgstr "Khử Răng Cưa"
 
 msgid "Use 5x multisampling to smooth paint edges"
-msgstr "Dùng phương pháp lấy nhiều mẫu vật 5x để làm mịn các cạnh sơn"
+msgstr "Dùng phương pháp lấy nhiều mẫu 5x để làm mịn các cạnh sơn"
 
 msgid "Enable to make surface changes disappear over time"
 msgstr "Cho phép sự thay đổi bề mặt biến mất sau một khoảng thời gian"
@@ -6841,7 +6841,7 @@ msgid "Slow"
 msgstr "Chậm"
 
 msgid "Use logarithmic dissolve (makes high values to fade faster than low values)"
-msgstr "Sử dụng lôgarit hòa tan (khiến các giá trị cao phai nhạt nhanh hơn các giá trị thấp)"
+msgstr "Sử dụng hòa tan theo hàm lôgarit (khiến các giá trị cao phai nhạt nhanh hơn các giá trị thấp)"
 
 msgid "Use Drip"
 msgstr "Chảy Nhỏ Giọt"
@@ -6850,7 +6850,7 @@ msgid "Process drip effect (drip wet paint to gravity direction)"
 msgstr "Xử lý hiệu ứng chảy nhỏ giọt (nhỏ giọt sơn ướt theo chiều hướng của trọng lực)"
 
 msgid "Use logarithmic drying (makes high values to dry faster than low values)"
-msgstr "Sử dụng lôgarit làm khô (khiến các giá trị cao khô nhanh hơn các giá trị thấp)"
+msgstr "Sử dụng làm khô theo hàm lôgarit (khiến các giá trị cao khô nhanh hơn các giá trị thấp)"
 
 msgid "Dry"
 msgstr "Khô"
@@ -6889,10 +6889,10 @@ msgid "Process spread effect (spread wet paint around surface)"
 msgstr "Xử lý hiệu ứng lan tỏa (lan tỏa sơn ướt trên bề mặt)"
 
 msgid "Open Borders"
-msgstr "Mở Ranh Giới"
+msgstr "Ranh Giới Mở"
 
 msgid "Pass waves through mesh edges"
-msgstr "Trào sóng qua các cạnh của khung lưới"
+msgstr "Cho sóng đi xuyên qua các cạnh của khung lưới"
 
 msgid "UV Map"
 msgstr "Ánh Xạ UV"
@@ -6922,7 +6922,7 @@ msgid "Timescale"
 msgstr "Tỷ Lệ Thời Gian"
 
 msgid "Wave time scaling factor"
-msgstr "Hệ số thời gian mô phỏng làn sóng"
+msgstr "Hệ số tỷ lệ thời gian của sóng"
 
 msgid "Canvas Surfaces"
 msgstr "Các Bề Mặt Khung Vẽ"
@@ -6943,7 +6943,7 @@ msgid "Edit Bone"
 msgstr "Xương Biên Soạn"
 
 msgid "Editmode bone in an Armature data-block"
-msgstr "Xương ở chế độ biên soạn trong một khối dữ liệu Cốt"
+msgstr "Xương ở chế độ biên soạn trong một khối dữ liệu Khung Rối"
 
 msgid "Location of head end of the bone"
 msgstr "Vị trí của đầu xương"
@@ -6952,7 +6952,7 @@ msgid "Bone is not visible when in Edit Mode"
 msgstr "Xương sẽ vô hình trong Chế Độ Biên Soạn"
 
 msgid "Length of the bone. Changing moves the tail end"
-msgstr "Bề dài của xương. Đổi giá trị này sẽ di chuyển đuôi của nó"
+msgstr "Chiều dài của xương. Đổi giá trị này sẽ di chuyển đuôi của nó"
 
 msgid "Bone is not able to be transformed when in Edit Mode"
 msgstr "Xương sẽ không thể biến hóa trong Chế Độ Biên Soạn"
@@ -6961,7 +6961,7 @@ msgid "Editbone Matrix"
 msgstr "Ma Trận Biên Soạn của Xương"
 
 msgid "Matrix combining loc/rot of the bone (head position, direction and roll), in armature space (WARNING: does not include/support bone's length/size)"
-msgstr "Ma trận kết hợp vị trí/xoay chiều của xương (vị trí, hướng và độ xoáy của đầu), trong không gian khung rối (CẢNH BÁO: không bao gồm/hỗ trợ chiều dài/kích thước của xương)"
+msgstr "Ma trận kết hợp vị trí/xoay chiều của xương (vị trí của đầu, hướng và độ lăn), trong không gian khung rối (CẢNH BÁO: không bao gồm/hỗ trợ chiều dài/kích thước của xương)"
 
 msgid "Parent edit bone (in same Armature)"
 msgstr "Xương phụ huynh biên soạn (trong cùng một Khung Rối)"
@@ -7033,7 +7033,7 @@ msgid "Global gravity weight"
 msgstr "Trọng lượng của trọng lực toàn cầu"
 
 msgid "Harmonic"
-msgstr "Giao Động Điều Hòa"
+msgstr "Dao Động Điều Hòa"
 
 msgid "Harmonic effector weight"
 msgstr "Trọng lượng của hiệu ứng viên điều hòa"
@@ -7081,7 +7081,7 @@ msgid "Enum Item Definition"
 msgstr "Định Nghĩa Phần Tử Liệt Kê"
 
 msgid "Definition of a choice in an RNA enum property"
-msgstr "Định nghĩa lựa chọn trong tính chất của liệt kê RNA"
+msgstr "Định nghĩa một lựa chọn trong tính chất liệt kê RNA"
 
 msgid "Description"
 msgstr "Miêu Tả"
@@ -7132,7 +7132,7 @@ msgid "Continuous Acceleration"
 msgstr "Tăng Tốc Liên Tục"
 
 msgid "Automatic handles are adjusted to avoid jumps in acceleration, resulting in smoother curves. However, key changes may affect interpolation over a larger stretch of the curve"
-msgstr "Tay cằm tự động được chỉnh để tránh làm gia tốc nhảy, kết qủa là đường cong mịn hơn. Nhưng, đổi bức mẫu có thể mở rộng sự ảnh hưởng của suy nội trên một khúc đường cong"
+msgstr "Các tay cầm tự động được điều chỉnh để tránh những bước nhảy trong gia tốc, kết quả là đường cong mịn hơn. Tuy nhiên, việc thay đổi khung khóa có thể ảnh hưởng đến sự nội suy trên một đoạn dài hơn của đường cong"
 
 msgid "Color of the F-Curve in the Graph Editor"
 msgstr "Màu của Đường Cong-F trong Trình Biên Soạn Đồ Thị"
@@ -7162,7 +7162,7 @@ msgid "User Defined"
 msgstr "Người Dùng Định Nghĩa"
 
 msgid "Use custom hand-picked color for F-Curve"
-msgstr "Dùng màu tùy chọn cho Đường Cong-F"
+msgstr "Dùng màu tùy chỉnh do tự tay chọn cho Đường Cong-F"
 
 msgid "RNA Path to property affected by F-Curve"
 msgstr "Đường dẫn RNA tới tính chất bị ảnh hưởng bởi Đường Cong-F"
@@ -7177,7 +7177,7 @@ msgid "Extrapolation"
 msgstr "Ngoại Suy"
 
 msgid "Method used for evaluating value of F-Curve outside first and last keyframes"
-msgstr "Phương pháp sử dụng để ước tính giá trị của Đường Cong-F ở khoảng ngoài các khung khóa đầu tiên và cuối cùng"
+msgstr "Phương pháp sử dụng để tính toán giá trị của Đường Cong-F ở khoảng ngoài các khung khóa đầu tiên và cuối cùng"
 
 msgid "Hold values of endpoint keyframes"
 msgstr "Giữ nguyên các giá trị của khung khóa tại điểm đầu/cuối"
@@ -7219,7 +7219,7 @@ msgid "Muted"
 msgstr "Đã Giải Hoạt"
 
 msgid "Disable F-Curve Modifier evaluation"
-msgstr "Tắt tính toán Cụ Sửa Đổi Cong-F"
+msgstr "Tắt tính toán bộ điều chỉnh Đường Cong-F"
 
 msgid "Sampled Points"
 msgstr "Điểm Đã Lấy Mẫu"
@@ -7340,10 +7340,10 @@ msgid "Rate control: buffer size (kb)"
 msgstr "Khống chế tần số: cỡ bộ đệm (kb)"
 
 msgid "Video Codec"
-msgstr "Bộ Mã/Giải Hóa Video"
+msgstr "Bộ Hóa Giải Mã Video"
 
 msgid "FFmpeg codec to use for video output"
-msgstr "Bộ mã/giải hóa FFmpeg để sản xuất video"
+msgstr "Bộ hóa giải mã FFmpeg để sản xuất video"
 
 msgid "No Video"
 msgstr "Không Có Video"
@@ -7514,13 +7514,13 @@ msgid "Use lossless output for video streams"
 msgstr "Xuất các dòng video không mất chất lượng"
 
 msgid "Use Max B-Frames"
-msgstr "Dùng Bước Ảnh-B Tối Đa"
+msgstr "Dùng Khung-B Tối Đa"
 
 msgid "Set a maximum number of B-frames"
-msgstr "Đặt số lượng bước ảnh B tối đa"
+msgstr "Đặt số lượng khung-B tối đa"
 
 msgid "Video bitrate (kb/s)"
-msgstr "Tần suất bit video (kb/s)"
+msgstr "Tần số bit video (kb/giây)"
 
 msgid "F-Modifier"
 msgstr "Bộ Điều Chỉnh-F"
@@ -7535,7 +7535,7 @@ msgid "Blend In"
 msgstr "Khởi Đầu Pha Trộn"
 
 msgid "Number of frames from start frame for influence to take effect"
-msgstr "Số lượng khung hình từ khung hình đầu để hiệu ứng có tác động"
+msgstr "Số lượng khung hình từ khung hình đầu để ảnh hưởng có tác động"
 
 msgid "Blend Out"
 msgstr "Kết Thúc Pha Trộn"
@@ -7556,7 +7556,7 @@ msgid "Disabled"
 msgstr "Tắt"
 
 msgid "F-Curve Modifier has invalid settings and will not be evaluated"
-msgstr "Bộ điều chỉnh Đường Cong-F có một số sắp đặt không hợp lý, do đó sẽ không được tính toán"
+msgstr "Bộ điều chỉnh Đường Cong-F có một số sắp đặt không hợp lệ, do đó sẽ không được tính toán"
 
 msgid "F-Curve Modifier's panel is expanded in UI"
 msgstr "Bảng bộ điều chỉnh Đường Cong-F đã được mở rộng trong Giao Diện"
@@ -7605,7 +7605,7 @@ msgid "Noise"
 msgstr "Nhiễu"
 
 msgid "Add pseudo-random noise on top of F-Curves"
-msgstr "Thêm nhiễu nhân tạo trên các Đường Cong-F"
+msgstr "Thêm nhiễu giả ngẫu nhiên lên trên các Đường Cong-F"
 
 msgctxt "Action"
 msgid "Limits"
@@ -7652,7 +7652,7 @@ msgid "Maximum number of cycles to allow before first keyframe (0 = infinite)"
 msgstr "Số lượng chu trình tối đa cho phép trước khung khóa đầu tiên (0 = vô cực)"
 
 msgid "After Mode"
-msgstr "Chế Độ Hậu Kỳ"
+msgstr "Chế Độ Sau"
 
 msgid "Cycling mode to use after last keyframe"
 msgstr "Chế độ tuần hoàn sử dụng sau khung khóa cuối cùng"
@@ -7679,10 +7679,10 @@ msgid "Repeat Mirrored"
 msgstr "Nhắc Lại Phản Chiếu Đối Xứng"
 
 msgid "Alternate between forward and reverse playback of keyframe range"
-msgstr "Lật đổi chế độ chơi lại phạm vi các khung khóa hóa giữa thuận chiều và nghịch chiều"
+msgstr "Lật đổi chế độ chơi lại phạm vi các khung khóa giữa thuận chiều và nghịch chiều"
 
 msgid "Before Mode"
-msgstr "Chế Độ Tiền Kỳ"
+msgstr "Chế Độ Trước"
 
 msgid "Cycling mode to use before first keyframe"
 msgstr "Chế độ tuần hoàn sử dụng trước khung khóa đầu tiên"
@@ -7781,22 +7781,22 @@ msgid "Coefficients"
 msgstr "Hệ Số"
 
 msgid "Coefficients for 'x' (starting from lowest power of x^0)"
-msgstr "Các hệ số cho 'X' (bắt đầu từ mũ thấp nhất X^0)"
+msgstr "Các hệ số cho 'x' (bắt đầu từ mũ thấp nhất x^0)"
 
 msgid "Type of generator to use"
 msgstr "Loại hàm phát sinh để dùng"
 
 msgid "Expanded Polynomial"
-msgstr "Đa Thức được Mở Rộng"
+msgstr "Đa Thức Khai Triển"
 
 msgid "Factorized Polynomial"
 msgstr "Đa Thức Phân Tích Thành Nhân Tử"
 
 msgid "Polynomial Order"
-msgstr "Bậc Phương Trình"
+msgstr "Bậc Đa Thức"
 
 msgid "The highest power of 'x' for this polynomial (number of coefficients - 1)"
-msgstr "Mũ cao nhất của 'X' cho đa thức này (số lượng hệ số - 1)"
+msgstr "Mũ cao nhất của 'x' cho đa thức này (số lượng hệ số - 1)"
 
 msgid "Limit F-Modifier"
 msgstr "Bộ Điều Chỉnh-F Hạn Chế"
@@ -7805,7 +7805,7 @@ msgid "Limit the time/value ranges of the modified F-Curve"
 msgstr "Hạn chế phạm vi thời gian/giá trị sửa đổi của Đường Cong-F"
 
 msgid "Noise F-Modifier"
-msgstr "Bộ Điều Chỉnh-F Gây Nhiễu Loạn"
+msgstr "Bộ Điều Chỉnh-F Nhiễu"
 
 msgid "Give randomness to the modified F-Curve"
 msgstr "Gây cho Đường Cong-F bị thay đổi một cách ngẫu nhiên"
@@ -7826,7 +7826,7 @@ msgid "A random seed for the noise effect"
 msgstr "Mầm của hàm số ngẫu nhiên cho hiệu ứng nhiễu"
 
 msgid "Scaling (in time) of the noise"
-msgstr "Đổi tỷ lệ nhiễu (trong thời gian)"
+msgstr "Tỷ lệ (theo thời gian) của nhiễu"
 
 msgid "Amplitude of the noise - the amount that it modifies the underlying curve"
 msgstr "Biên độ của nhiễu - lượng sửa đổi đường cong nền tảng"
@@ -7844,13 +7844,13 @@ msgid "Hold each interpolated value from the F-Curve for several frames without 
 msgstr "Giữ nguyên các giá trị nội suy từ Đường Cong-F cho vài khung hình song không thay đổi nhịp điệu"
 
 msgid "Frame that modifier's influence ends (if applicable)"
-msgstr "Khung hình mà sự chi phối của bộ điều chỉnh chấm dứt (nếu sử dụng)"
+msgstr "Khung hình mà ảnh hưởng của bộ điều chỉnh kết thúc (nếu sử dụng)"
 
 msgid "Reference number of frames before frames get held (use to get hold for '1-3' vs '5-7' holding patterns)"
-msgstr "Số khung hình tham chiếu trước khi các khung hình ngưng lại (dùng để đạt được nhịp điệu ngưng lại '1-3' thay vì '5-7')"
+msgstr "Số khung hình tham chiếu trước khi các khung hình ngưng lại (dùng để chọn giữa các kiểu ngưng lại '1-3' hoặc '5-7')"
 
 msgid "Frame that modifier's influence starts (if applicable)"
-msgstr "Khung hình nơi sẽ khởi đầu tác động của bộ điều chỉnh (nếu sử dụng)"
+msgstr "Khung hình mà ảnh hưởng của bộ điều chỉnh khởi đầu (nếu sử dụng)"
 
 msgid "Step Size"
 msgstr "Kích Thước Bước"
@@ -7889,7 +7889,7 @@ msgid "Lower bound of envelope at this control-point"
 msgstr "Giới hạn dưới cho phong bao tại điểm điều khiển này"
 
 msgid "Face Map"
-msgstr "Bản Đồ Mặt"
+msgstr "Ánh Xạ Mặt"
 
 msgid "Group of faces, each face can only be part of one map"
 msgstr "Nhóm mặt, mỗi mặt chỉ được làm thành phần của một bản đồ"
@@ -7898,31 +7898,31 @@ msgid "Index"
 msgstr "Chỉ Số"
 
 msgid "Index number of the face map"
-msgstr "Chỉ số của bản đồ mặt"
+msgstr "Chỉ số của ánh xạ mặt"
 
 msgid "Face map name"
-msgstr "Tên bản đồ mặt"
+msgstr "Tên ánh xạ mặt"
 
 msgid "Face-map selection state (for tools to use)"
-msgstr "Trạng thái sự lừa chọn của bản đồ mặt (cho dụng cụ sử dụng)"
+msgstr "Trạng thái lựa chọn của ánh xạ mặt (cho các dụng cụ sử dụng)"
 
 msgid "Face Maps"
-msgstr "Các Bản Đồ Mặt"
+msgstr "Các Ánh Xạ Mặt"
 
 msgid "Collection of face maps"
-msgstr "Sưu tập bản đồ mặt"
+msgstr "Bộ sưu tập các ánh xạ mặt"
 
 msgid "Active Face Map"
-msgstr "Bản Đồ Mặt Hoạt Động"
+msgstr "Ánh Xạ Mặt Hoạt Động"
 
 msgid "Face maps of the object"
-msgstr "Bản đồ mặt của vật thể"
+msgstr "Các ánh xạ mặt của đối tượng"
 
 msgid "Active Face Map Index"
-msgstr "Chi Số Bản Đồ Mặt Hoạt Động"
+msgstr "Chỉ Số Ánh Xạ Mặt đang Hoạt Động"
 
 msgid "Active index in face map array"
-msgstr "Chỉ số hoạt động trong mảng bản đồ"
+msgstr "Chỉ số đang hoạt động trong mảng ánh xạ mặt"
 
 msgid "Field Settings"
 msgstr "Sắp Đặt Trường"
@@ -7967,7 +7967,7 @@ msgid "Flow"
 msgstr "Lưu Luồng/Lượng"
 
 msgid "Convert effector force into air flow velocity"
-msgstr "Chuyển đổi hiệu ứng viên lực đẩy thành vận tốc gió thổi"
+msgstr "Chuyển đổi lực của hiệu ứng viên thành vận tốc của luồng không khí"
 
 msgid "Amount"
 msgstr "Số Lượng"
@@ -7982,7 +7982,7 @@ msgid "Shape of clumping"
 msgstr "Hình dạng khóm"
 
 msgid "Guide-free time from particle life's end"
-msgstr "Thời điểm không phụ thuộc vào sự dẫn dắt của đường cong tại điểm kết của hạt"
+msgstr "Khoảng thời gian không phụ thuộc vào sự dẫn dắt của đường cong, tính từ cuối vòng đời của hạt"
 
 msgid "The amplitude of the offset"
 msgstr "Biên độ của dịch chuyển"
@@ -8006,7 +8006,7 @@ msgid "Kink"
 msgstr "Xoắn Vặn"
 
 msgid "Type of periodic offset on the curve"
-msgstr "Thể loại dịch chuyển chu kỳ trên đường cong"
+msgstr "Kiểu dịch chuyển chu kỳ trên đường cong"
 
 msgid "Curl"
 msgstr "Uốn Quăn"
@@ -8018,7 +8018,7 @@ msgid "Wave"
 msgstr "Sóng"
 
 msgid "Braid"
-msgstr "Tết"
+msgstr "Bím Tóc"
 
 msgid "The distance from which particles are affected fully"
 msgstr "Khoảng cách các hạt bị ảnh hưởng toàn phần"
@@ -8033,13 +8033,13 @@ msgid "Inflow"
 msgstr "Luồng Chảy Vào"
 
 msgid "Inwards component of the vortex force"
-msgstr "Thành phần hướng nội của lực xoáy lốc"
+msgstr "Thành phần hướng vào trong của lực lốc xoáy"
 
 msgid "Linear Drag"
 msgstr "Lực Cản Tuyến Tính"
 
 msgid "Drag component proportional to velocity"
-msgstr "Lực cản tương ứng với vận tốc"
+msgstr "Thành phần lực cản tỷ lệ thuận với vận tốc"
 
 msgid "Noise"
 msgstr "Nhiễu"
@@ -8048,10 +8048,10 @@ msgid "Amount of noise for the force strength"
 msgstr "Lượng nhiễu cho sức mạnh của lực"
 
 msgid "Quadratic Drag"
-msgstr "Trở Lực Bình Phương"
+msgstr "Lực Cản Bình Phương"
 
 msgid "Drag component proportional to the square of velocity"
-msgstr "Trở lực tương ứng với bình phương của vận tốc"
+msgstr "Thành phần lực cản tỷ lệ thuận với bình phương của vận tốc"
 
 msgid "Radial Falloff Power"
 msgstr "Lũy Thừa Suy Giảm Tỏa Tròn"
@@ -8075,7 +8075,7 @@ msgid "Rest Length"
 msgstr "Chiều Dài Nghỉ"
 
 msgid "Rest length of the harmonic force"
-msgstr "Khoảng tĩnh tại của lực điều hòa"
+msgstr "Chiều dài nghỉ của lực điều hòa"
 
 msgid "Seed"
 msgstr "Mầm"
@@ -8135,7 +8135,7 @@ msgid "Nabla"
 msgstr "Nabla"
 
 msgid "Defines size of derivative offset used for calculating gradient and curl"
-msgstr "Xác định kích thước của dịch chuyển dẫn xuất được dùng để tính toán dốc màu và độ uốn quăn"
+msgstr "Xác định kích thước của dịch chuyển đạo hàm được dùng để tính toán độ dốc và độ uốn quăn"
 
 msgid "Type of field"
 msgstr "Thể loại trường"
@@ -8159,7 +8159,7 @@ msgid "Spherical forcefield based on the charge of particles, only influences ot
 msgstr "Trường lực hình cầu dựa trên điện tích của các hạt, chỉ tác động đến các trường lực điện tích khác mà thôi"
 
 msgid "Forcefield based on the Lennard-Jones potential"
-msgstr "Trường lực dựa trên cơ sở lý thuyết tiềm năng của Lennard-Jones"
+msgstr "Trường lực dựa trên thế năng Lennard-Jones"
 
 msgid "Force field based on a texture"
 msgstr "Trường lực dựa trên một chất liệu"
@@ -8177,7 +8177,7 @@ msgid "Create a force that dampens motion"
 msgstr "Kiến Tạo một lực để hãm chuyển động"
 
 msgid "Create a force based on smoke simulation air flow"
-msgstr "Tạo lực dựa trên dòng không khí mô phỏng khói"
+msgstr "Kiến tạo lực dựa trên dòng không khí của mô phỏng khói"
 
 msgid "2D"
 msgstr "2D"
@@ -8276,7 +8276,7 @@ msgid "File Select ID Filter"
 msgstr "Thanh Lọc ID trong Lựa Chọn Tập Tin"
 
 msgid "Which ID types to show/hide, when browsing a library"
-msgstr "Loại ID nào để hiện/ẩn khi duyệt trình một thư viện"
+msgstr "Loại ID nào để hiện/ẩn khi duyệt một thư viện"
 
 msgid "Animations"
 msgstr "Hoạt Họa"
@@ -8315,7 +8315,7 @@ msgid "Show scenes"
 msgstr "Hiển thị các cảnh"
 
 msgid "Show materials, nodetrees, textures and Freestyle's linestyles"
-msgstr "Hiện vật liệu, cây giao điểm, họa tiết, và phong cách nét của Phong Cạch Tự Do"
+msgstr "Hiển thị nguyên vật liệu, cây nút, chất liệu và phong cách đường nét của Freestyle"
 
 msgid "Show Action data-blocks"
 msgstr "Hiển thị các khối dữ liệu về Hành Động"
@@ -8327,7 +8327,7 @@ msgid "Show Brushes data-blocks"
 msgstr "Hiển thị các khối dữ liệu về Đầu Bút"
 
 msgid "Show Cache File data-blocks"
-msgstr "Hiển thị các khối dữ liệu về Tập Tin Bộ Đệm Nhớ"
+msgstr "Hiển thị các khối dữ liệu về Tập Tin Bộ Nhớ Đệm"
 
 msgid "Show Camera data-blocks"
 msgstr "Hiển thị các khối dữ liệu về Máy Quay Phim"
@@ -8342,7 +8342,7 @@ msgid "Show Font data-blocks"
 msgstr "Hiển thị các khối dữ liệu về Phông Chữ"
 
 msgid "Show Grease pencil data-blocks"
-msgstr "Hiện các cục dữ liệu Bút Sáp"
+msgstr "Hiển thị các khối dữ liệu về Bút Chì Dầu"
 
 msgid "Show Collection data-blocks"
 msgstr "Hiển thị các khối dữ liệu về Bộ Sưu Tập"
@@ -8354,19 +8354,19 @@ msgid "Show Lattice data-blocks"
 msgstr "Hiển thị các khối dữ liệu về Lưới Rào"
 
 msgid "Show Light data-blocks"
-msgstr "Hiển thị các khối dữ liệu về Ánh Sáng"
+msgstr "Hiển thị các khối dữ liệu về Đèn"
 
 msgid "Light Probes"
-msgstr "Bộ Thăm Dò Ánh Sáng"
+msgstr "Đầu Dò Ánh Sáng"
 
 msgid "Show Light Probe data-blocks"
-msgstr "Hiển thị các khối dữ liệu về Bộ Thăm Dò Ánh Sáng"
+msgstr "Hiển thị các khối dữ liệu về Đầu Dò Ánh Sáng"
 
 msgid "Freestyle Linestyles"
 msgstr "Phong Cách Đường Nét Freestyle"
 
 msgid "Show Freestyle's Line Style data-blocks"
-msgstr "Hiển thị các khối dữ liệu về Phong Cách Nét Vẽ Freestyle"
+msgstr "Hiển thị các khối dữ liệu về Phong Cách Đường Nét của Freestyle"
 
 msgid "Show Mask data-blocks"
 msgstr "Hiển thị các khối dữ liệu về Màn Chắn Lọc"
@@ -8438,7 +8438,7 @@ msgid "Display Size"
 msgstr "Kích Thước Hiển Thị"
 
 msgid "Change the size of the display (width of columns or thumbnails size)"
-msgstr "Thay đổi kích thước của hiển thị (chiều rộng cột hay khổ ảnh tem)"
+msgstr "Thay đổi kích thước của hiển thị (chiều rộng cột hay kích thước hình thu nhỏ)"
 
 msgid "Tiny"
 msgstr "Tí Tẹo"
@@ -8531,13 +8531,13 @@ msgid "File Modification Date"
 msgstr "Ngày Tập Tin Thay Đổi"
 
 msgid "Draw a column listing the date and time of modification for each file"
-msgstr "Vẽ một cột để chiếu ngày tháng chỉnh sửa của mỗi tệp"
+msgstr "Vẽ một cột liệt kê ngày giờ chỉnh sửa của mỗi tập tin"
 
 msgid "File Size"
 msgstr "Cỡ Tập Tin"
 
 msgid "Draw a column listing the size of each file"
-msgstr "Vẽ một cột để chiếu kích cữ của mỗi tệp"
+msgstr "Vẽ một cột liệt kê kích thước của mỗi tập tin"
 
 msgid "Show hidden dot files"
 msgstr "Hiển thị tập tin ẩn bắt đầu với dấu chấm (.*)"
@@ -8663,7 +8663,7 @@ msgid "Margin added around fluid to minimize boundary interference"
 msgstr "Mép lề bao quanh chất lưu chảy để tối giảm sự giao thoa của ranh giới"
 
 msgid "Minimum amount of fluid a cell can contain before it is considered empty"
-msgstr "Mức chât lỏng cực tiểu một tế bào được chứa trước nó được chấp nhận là trống rỗng"
+msgstr "Lượng chất lỏng tối thiểu mà một tế bào có thể chứa trước khi nó được coi là trống rỗng"
 
 msgid "Additional"
 msgstr "Gia Lượng"
@@ -8678,7 +8678,7 @@ msgid "Buoyant force based on smoke density (higher value results in faster risi
 msgstr "Lực nổi dựa trên độ dày đặc của khói (giá trị cao hơn sẽ làm cho khói bay lên nhanh hơn)"
 
 msgid "Slice the whole domain object"
-msgstr "Cắt lát toàn bộ vật thể định phạm vi"
+msgstr "Cắt lát toàn bộ đối tượng định phạm vi"
 
 msgid "Single"
 msgstr "Đơn/Một"
@@ -8711,7 +8711,7 @@ msgid "Frame on which the simulation stops"
 msgstr "Khung hình nơi mô phỏng kết thúc"
 
 msgid "Start"
-msgstr "Khởi/Đầu"
+msgstr "Bắt Đầu"
 
 msgid "Frame on which the simulation starts"
 msgstr "Khung hình nơi mô phỏng bắt đầu"
@@ -8732,19 +8732,19 @@ msgid "Replay"
 msgstr "Chơi Lại"
 
 msgid "Use the timeline to bake the scene. Pausing and resuming possible"
-msgstr "Dùng thời lịch để nướng cảnh. Có thể dừng lại và khởi động lại"
+msgstr "Dùng thời lịch để nướng cảnh. Có thể tạm dừng và tiếp tục"
 
 msgid "Modular"
 msgstr "Mô-Đun-Hóa"
 
 msgid "Bake every stage of the simulation separately. Pausing and resuming possible"
-msgstr "Nướng mỗi bước của mô phỏng riêng. Có thể dừng lại và khởi động lại"
+msgstr "Nướng riêng rẽ từng giai đoạn của mô phỏng. Có thể tạm dừng và tiếp tục"
 
 msgid "Final"
 msgstr "Kết Thúc"
 
 msgid "Bake the entire simulation at once. Only generates the most essential cache files. Pausing and resuming not possible"
-msgstr "Nướng toàn bộ mô phỏng một lượt. Chỉ chế tạo các tệp đệm chứa cần thiết. Không thể dừng lại và khởi động lại"
+msgstr "Nướng toàn bộ mô phỏng trong một lượt. Chỉ sinh tạo các tập tin bộ nhớ đệm thiết yếu nhất. Không thể tạm dừng và tiếp tục"
 
 msgid "Cell Size"
 msgstr "Kích Thước Ô"
@@ -8852,7 +8852,7 @@ msgid "Full float (32 bit data)"
 msgstr "Float toàn phần (dữ liệu 32 bit)"
 
 msgid "Clear In Obstacle"
-msgstr "Xóa Bên Trong Trướng Ngại Vật"
+msgstr "Xóa Bên Trong Chướng Ngại Vật"
 
 msgid "Delete fluid inside obstacles"
 msgstr "Xóa chất lỏng bên trong chướng ngại vật"
@@ -8912,7 +8912,7 @@ msgid "Export Mantaflow Script"
 msgstr "Xuất Khẩu Tập Lệnh Mantaflow"
 
 msgid "Generate and export Mantaflow script from current domain settings during bake. This is only needed if you plan to analyze the cache (e.g. view grids, velocity vectors, particles) in Mantaflow directly (outside of Blender) after baking the simulation"
-msgstr "Chễ tạo và xuất văn thảo Mantaflow từ cài đặt của phạm vi hiện tại khi đang nướng. Cái này chỉ cần khi bạn nghĩ phân tích đệm chứa (ví dụ xem đồ thị, vectơ vận tốc, hạt) trong Mantaflow trực tiếp (ngoài Blender) sau được nướng mô phỏng"
+msgstr "Sinh tạo và xuất khẩu tập lệnh Mantaflow từ các sắp đặt của phạm vi hiện tại trong khi nướng. Điều này chỉ cần thiết nếu bạn dự định phân tích bộ nhớ đệm (ví dụ: xem các khung lưới đồ thị, các vectơ vận tốc, các hạt) trực tiếp trong Mantaflow (bên ngoài Blender) sau khi nướng mô phỏng"
 
 msgid "Flame Grid"
 msgstr "Khung Lưới Đồ Thị Lửa"
@@ -8939,7 +8939,7 @@ msgid "Color of smoke emitted from burning fuel"
 msgstr "Màu khói phát ra từ nhiên liệu cháy"
 
 msgid "Vorticity"
-msgstr "Lốc Xoáy"
+msgstr "Độ Xoáy"
 
 msgid "Additional vorticity for the flames"
 msgstr "Thêm lốc xoáy cho lửa"
@@ -8948,13 +8948,13 @@ msgid "FLIP Ratio"
 msgstr "Tỷ Số FLIP"
 
 msgid "PIC/FLIP Ratio. A value of 1.0 will result in a completely FLIP based simulation. Use a lower value for simulations which should produce smaller splashes"
-msgstr "Tỉ Số PIC/FLIP. Dùng giá trị bằng 1.0 để được mô phỏng cơ sở FLIP. Dùng một gía trị nhỏ hơn cho mô phỏng nên dăn nước ít hơn"
+msgstr "Tỷ lệ PIC [Particle-In-Cell: Hạt Trong Ô] / FLIP [FLuid Implicit Particle: Hạt Ngầm Định Chất Lỏng]. Giá trị 1.0 sẽ tạo ra một mô phỏng hoàn toàn dựa trên FLIP. Sử dụng giá trị thấp hơn cho những mô phỏng cần tạo ra các tia bắn tóe nhỏ hơn"
 
 msgid "Fluid Collection"
 msgstr "Bộ Sưu Tập Chất Lỏng"
 
 msgid "Limit fluid objects to this collection"
-msgstr "Chỉ cho phép các đối tượng chất lỏng hoạt động trong nhóm này mà thôi"
+msgstr "Chỉ cho phép các đối tượng chất lỏng hoạt động trong bộ sưu tập này mà thôi"
 
 msgid "Force Collection"
 msgstr "Bộ Sưu Tập Lực"
@@ -8963,7 +8963,7 @@ msgid "Limit forces to this collection"
 msgstr "Giới hạn các lực hoạt động trong bộ sưu tập này mà thôi"
 
 msgid "Obstacle-Fluid Threshold "
-msgstr "Ngưỡng Trở Ngại-Chất Lỏng"
+msgstr "Ngưỡng Chướng Ngại Vật-Chất Lỏng "
 
 msgid "Determines how much fluid is allowed in an obstacle cell (higher values will tag a boundary cell as an obstacle easier and reduce the boundary smoothening effect)"
 msgstr "Xác định lượng chất lỏng cho phép trong một tế bào chướng ngại vật (giá trị cao sẽ đánh dấu một tế bào ranh giới là một chướng ngại vật dễ hơn và thuyên giảm hiệu ứng làm mịn ở đường biên)"
@@ -8990,7 +8990,7 @@ msgid "Domain"
 msgstr "Phạm Vi"
 
 msgid "Use a fluid domain for guiding (domain needs to be baked already so that velocities can be extracted). Guiding domain can be of any type (i.e. gas or liquid)"
-msgstr "Dùng một phạm vi chất lỏng cho dẫn (cần nướng phạm vi trước để được rút các vận tốc). Phạm vi dẫn có thể là bắt cứ loại nào (ví dụ: chất khí hay chất lỏng)"
+msgstr "Dùng một phạm vi chất lỏng để hướng dẫn (phạm vi cần phải được nướng trước để có thể trích xuất các vận tốc). Phạm vi hướng dẫn có thể thuộc bất cứ loại nào (ví dụ: thể khí hay chất lỏng)"
 
 msgid "Effector"
 msgstr "Hiệu Ứng Viên"
@@ -9038,28 +9038,28 @@ msgid "Mesh generator"
 msgstr "Máy Sinh Tạo Khung Lưới"
 
 msgid "Which particle level set generator to use"
-msgstr "Sử dụng máy sinh tạo bộ tầng hạt nào"
+msgstr "Chọn bộ máy tạo bề mặt chất lỏng từ các hạt để sử dụng"
 
 msgid "Use improved particle level set (slower but more precise and with mesh smoothening options)"
-msgstr "Sử dụng bộ tầng hạt cải tiến (chậm hơn, song chính xác hơn, và cho phép một số lựa chọn để làm mịn khung lưới)"
+msgstr "Sử dụng bộ máy tạo bề mặt chất lỏng từ các hạt cải tiến (chậm hơn nhưng chính xác hơn và có các tùy chọn làm mịn lưới)"
 
 msgid "Preview"
 msgstr "Xem Trước"
 
 msgid "Use union particle level set (faster but lower quality)"
-msgstr "Sử dụng bộ tầng hạt hợp nhất (nhanh hơn song chất lượng kém hơn)"
+msgstr "Sử dụng bộ máy tạo bề mặt chất lỏng từ các hạt theo phương pháp hợp nhất (nhanh hơn nhưng chất lượng thấp hơn)"
 
 msgid "Radius"
 msgstr "Bán Kính"
 
 msgid "Particle radius factor (higher value results in larger (meshed) particles). Needs to be adjusted after changing the mesh scale"
-msgstr "Hệ số bán kính hạt (giá trị càng cao có hạt (mạng lưới) càng lớn). Vẫn cần chỉnh sửa sau đổi phóng to của mạng lưới"
+msgstr "Hệ số bán kính hạt (giá trị cao hơn sẽ tạo ra các hạt lớn hơn khi dựng thành khung lưới). Cần điều chỉnh lại sau khi thay đổi tỷ lệ khung lưới"
 
 msgid "Mesh scale"
 msgstr "Tỷ Lệ Khung Lưới"
 
 msgid "The mesh simulation is scaled up by this factor (compared to the base resolution of the domain). For best meshing, it is recommended to adjust the mesh particle radius alongside this value"
-msgstr "Mô phỏng mạng lưới được phóng to bằng hệ số này (so với độ phân giải của phạm vi). Cho được chế tạo mạng lưới tốt nhất, khuyến khích nên chỉnh bán kính của hạt mạng lưới với giá trị này"
+msgstr "Mô phỏng khung lưới được tăng tỷ lệ theo hệ số này (so với độ phân giải cơ sở của phạm vi). Để đạt kết quả tạo khung lưới tốt nhất, nên điều chỉnh bán kính của các hạt dùng để tạo khung lưới chiểu theo giá trị này"
 
 msgid "Smoothen Neg"
 msgstr "Làm Mịn Âm"
@@ -9101,7 +9101,7 @@ msgid "Noise Method"
 msgstr "Phương Pháp Sinh Nhiễu"
 
 msgid "Noise method which is used during the high-res simulation"
-msgstr "Phương pháp huyên náo được dùng cho mô phỏng độ phân giải cao"
+msgstr "Phương pháp sinh nhiễu sử dụng trong khi mô phỏng độ phân giải cao"
 
 msgid "Wavelet"
 msgstr "Sóng Con (Wavelet)"
@@ -9143,13 +9143,13 @@ msgid "Particle number factor (higher value results in more particles)"
 msgstr "Hệ số chỉ số lượng hạt (giá trị cao sẽ làm tăng số lượng hạt)"
 
 msgid "Particle radius factor. Increase this value if the simulation appears to leak volume, decrease it if the simulation seems to gain volume"
-msgstr "Hệ số bán kính hạt. Tăng giá trị này nếu mô phỏng coi như mất thể tích, giảm nếu mô phỏng thu thể tích"
+msgstr "Hệ số bán kính hạt. Tăng giá trị này nếu mô phỏng có vẻ bị rò rỉ, gây mất thể tích, giảm nếu mô phỏng có vẻ tăng thêm thể tích"
 
 msgid "Randomness"
 msgstr "Độ Ngẫu Nhiên"
 
 msgid "Randomness factor for particle sampling"
-msgstr "Ngẫu số dành cho việc lấy mẫu vật hạt"
+msgstr "Hệ số ngẫu nhiên dành cho việc lấy mẫu vật hạt"
 
 msgid "Particle scale"
 msgstr "Tỷ Lệ của Hạt"
@@ -9173,13 +9173,13 @@ msgid "Maximum Resolution"
 msgstr "Độ Phân Giải Tối Đa"
 
 msgid "Resolution used for the fluid domain. Value corresponds to the longest domain side (resolution for other domain sides is calculated automatically)"
-msgstr "Độ phân giải của phạm vi chất lỏng. Giá trị tùy cạnh bề dài nhất của của phạm vi (độ phân giải cho các cạnh khác của phạm vi được tính tự động)"
+msgstr "Độ phân giải dùng cho phạm vi chất lỏng. Giá trị tương ứng với cạnh dài nhất của phạm vi (độ phân giải cho các cạnh khác của phạm vi được tính tự động)"
 
 msgid "Display Velocity"
 msgstr "Hiển Thị Vận Tốc"
 
 msgid "Toggle visualization of the velocity field as needles"
-msgstr "Bật/tắt sự diễn họa vận tốc trường bằng các hình tháp nhọn"
+msgstr "Bật/tắt sự diễn họa trường vận tốc bằng các hình tháp nhọn"
 
 msgid "Simulation Method"
 msgstr "Phương Pháp Mô Phỏng"
@@ -9299,7 +9299,7 @@ msgid "Lowest possible particle lifetime"
 msgstr "Tuổi thọ thấp nhất có thể của hạt"
 
 msgid "Maximum Kinetic Energy Potential"
-msgstr "Ngưỡng Năng Lượng Động Học Tối Đa"
+msgstr "Ngưỡng Trên của Động Năng"
 
 msgid "Upper clamping threshold that indicates the fluid speed where cells no longer emit more particles (higher value results in generally less particles)"
 msgstr "Ngưỡng hạn định trên, biểu thị tốc độ chất lỏng, mà tại đó các tế bào sẽ không phát ra hạt nữa (giá trị cao hơn thì thường dẫn đến lượng hạt ít hơn)"
@@ -9317,7 +9317,7 @@ msgid "Upper clamping threshold for marking fluid cells as wave crests (higher v
 msgstr "Ngưỡng hạn định trên để đánh dấu các tế bào chất lỏng là các đỉnh ngọn sóng (giá trị cao hơn dẫn đến lượng các tế bào được đánh dấu ít hơn)"
 
 msgid "Minimum Kinetic Energy Potential"
-msgstr "Ngưỡng Năng Lượng Động Học Tối Thiểu"
+msgstr "Ngưỡng Dưới của Động Năng"
 
 msgid "Lower clamping threshold that indicates the fluid speed where cells start to emit particles (lower values result in generally more particles)"
 msgstr "Ngưỡng hạn định dưới để ám chỉ tốc độ của chất lỏng mà tại đó các tế bào khởi công phát ra hạt (giá trị thấp hơn sẽ làm cho số lượng hạt, nói chung, nhiều hơn)"
@@ -9341,16 +9341,16 @@ msgid "Radius to compute potential for each cell (higher values are slower but c
 msgstr "Bán kính để tính toán tiềm năng cho mỗi tế bào (giá trị cao hơn sẽ làm chậm hơn, song sẽ kiến tạo khung lưới đồ thị tiềm năng mịn màng hơn)"
 
 msgid "Trapped Air Sampling"
-msgstr "Mẫu Vật cho Bọt Nước"
+msgstr "Lấy Mẫu Túi Khí"
 
 msgid "Maximum number of particles generated per trapped air cell per frame"
-msgstr "Số lượng hạt tối đa sinh tạo cho mỗi tế bào bọt nước trên mỗi khung hình"
+msgstr "Số lượng hạt tối đa sinh tạo cho mỗi tế bào túi khí trên mỗi khung hình"
 
 msgid "Wave Crest Sampling"
-msgstr "Mẫu Vật cho Ngọn Sóng"
+msgstr "Lấy Mẫu Vật Đỉnh Sóng"
 
 msgid "Maximum number of particles generated per wave crest cell per frame"
-msgstr "Số lượng hạt tối đa cho mỗi ngọn sóng trên mỗi khung hình"
+msgstr "Số lượng hạt tối đa sinh tạo cho mỗi tế bào đỉnh sóng trên mỗi khung hình"
 
 msgid "Update Radius"
 msgstr "Bán Kính Cập Nhật"
@@ -9368,13 +9368,13 @@ msgid "Tension"
 msgstr "Sức Căng"
 
 msgid "Surface tension of liquid (higher value results in greater hydrophobic behaviour)"
-msgstr "Lực căng bề mặt cùa chất lỏng (giá trị cao hơn tăng hành vi giảm độ ướt)"
+msgstr "Sức căng bề mặt của chất lỏng (giá trị cao hơn sẽ làm chất lỏng ít lan rộng và dễ co tụ thành giọt hơn)"
 
 msgid "Temperature Grid"
 msgstr "Khung Lưới Đồ Thị Nhiệt Độ"
 
 msgid "Smoke temperature grid, range 0..1 represents 0..1000K"
-msgstr "Đồ thị nhiệt độ khói, pham vị 0..1 được biểu diễn 0..1000K "
+msgstr "Khung lưới đồ thị nhiệt độ khói, khoảng 0..1 biểu thị 0..1000K"
 
 msgid "Time Scale"
 msgstr "Tỷ Lệ Thời Gian"
@@ -9395,7 +9395,7 @@ msgid "Adapt simulation resolution and size to fluid"
 msgstr "Tùy ứng độ phân giải và kích thước mô phỏng với lượng dòng lưu"
 
 msgid "Use Adaptive Time Steps"
-msgstr "Dùng Bước Thời Gian Ứng Dụng"
+msgstr "Dùng Bước Thời Gian Tùy Ứng"
 
 msgid "Bubble"
 msgstr "Bong Bóng"
@@ -9443,10 +9443,10 @@ msgid "Let smoke disappear over time"
 msgstr "Để cho khói tan biến mất theo thời gian"
 
 msgid "Logarithmic Dissolve"
-msgstr "Tiêu tan dùng thuật toán Loga"
+msgstr "Tiêu Tán Theo Logarit"
 
 msgid "Dissolve smoke in a logarithmic fashion. Dissolves quickly at first, but lingers longer"
-msgstr "Hóa tan khói kiểu log. Bắt đầu hòa tan nhanh, nhưng sau ở lại lâu hơn"
+msgstr "Tiêu tán khói theo phương pháp lôgarit. Ban đầu tiêu tán nhanh, song lảng vảng lâu hơn"
 
 msgid "FLIP"
 msgstr "FLIP"
@@ -9488,7 +9488,7 @@ msgid "Speed Vectors"
 msgstr "Véctơ Tốc Độ"
 
 msgid "Caches velocities of mesh vertices. These will be used (automatically) when rendering with motion blur enabled"
-msgstr "Chứa các vận tốc của đỉnh mạng lưới. Các vận tốc sẽ được sử dụng (tự động) khi bật kết xuất mờ hóa chuyển động"
+msgstr "Lưu các vận tốc điểm đỉnh khung lưới vào bộ nhớ đệm. Các vận tốc này sẽ được sử dụng (tự động) trong kết xuất khi tính năng làm nhòe mờ chuyển động được bật lên"
 
 msgid "Spray"
 msgstr "Bụi Nước"
@@ -9593,7 +9593,7 @@ msgid "Override"
 msgstr "Vượt Quyền"
 
 msgid "Always write new guide velocities for every frame (each frame only contains current velocities from guiding objects)"
-msgstr "Luôn luôn ghi lại các vận tốc hướng dẫn (guide velocities) mới đối với mỗi một khung hình (mỗi khung hình chỉ chứa vận tốc hiện tại của các vật hướng dẫn (guiding objects))"
+msgstr "Luôn luôn ghi các vận tốc dẫn hướng mới cho mỗi khung hình (mỗi khung hình chỉ chứa các vận tốc hiện tại từ những đối tượng dẫn hướng)"
 
 msgid "Averaged"
 msgstr "Trung Bình Hóa"
@@ -9608,16 +9608,16 @@ msgid "Number of additional samples to take between frames to improve quality of
 msgstr "Số mẫu vật lấy bổ sung giữa các khung hình để cải thiện chất lượng hình ảnh của các đối tượng hiệu ứng viên di chuyển nhanh"
 
 msgid "Additional distance around mesh surface to consider as effector"
-msgstr "Khoảng cách thêm quanh bề mặt khung lưới được cân nhắc là trực thuộc khoảng cách của hiệu ứng viên"
+msgstr "Khoảng cách bổ sung quanh bề mặt khung lưới được coi là vùng tác động của hiệu ứng viên"
 
 msgid "Control when to apply the effector"
 msgstr "Khống chế thời điểm áp dụng hiệu ứng viên"
 
 msgid "Is Planar"
-msgstr "Là Bề Diện"
+msgstr "Là Mặt Phẳng"
 
 msgid "Treat this object as a planar, unclosed mesh"
-msgstr "Coi đối tượng này như một bề diện, khung lưới mở (không đóng kín)"
+msgstr "Coi đối tượng này như một khung lưới phẳng, mở (không đóng kín)"
 
 msgid "Multiplier of obstacle velocity"
 msgstr "Số nhân cho tốc độ của chướng ngại vật"
@@ -9695,13 +9695,13 @@ msgid "Color of smoke"
 msgstr "Màu khói"
 
 msgid "Number of additional samples to take between frames to improve quality of fast moving flows"
-msgstr "Lượng mẫu vật gia tăng phải lấy thêm giữa các khung hình để cải tiến chất lượng của luồng khói đang di chuyển nhanh"
+msgstr "Lượng mẫu vật gia tăng phải lấy thêm giữa các khung hình để cải tiến chất lượng của luồng chảy đang di chuyển nhanh"
 
 msgid "Surface Emission"
 msgstr "Phát Trên Bề Mặt"
 
 msgid "Controls fluid emission from the mesh surface (higher value results in emission further away from the mesh surface"
-msgstr "Cho điều khiển phát chất lỏng từ bề mặt mạng lưới (giá trị càng cao được phát xạ càng xa từ bề mặt của mạng lưới"
+msgstr "Điều khiển sự phát chất lỏng từ bề mặt khung lưới (giá trị càng cao thì vị trí phát càng xa bề mặt khung lưới)"
 
 msgid "Temp. Diff."
 msgstr "Nhiệt Độ Chênh Lệch."
@@ -9752,10 +9752,10 @@ msgid "Set particle size in simulation cells or use nearest cell"
 msgstr "Đặt kích thước hạt trong các ô mô phỏng hoặc dùng ô gần nhất"
 
 msgid "Treat this object as a planar and unclosed mesh. Fluid will only be emitted from the mesh surface and based on the surface emission value"
-msgstr "Cở xở với vật thể này như nó là một mạng lưới không đóng và mặt phẳng. Chỉ phát chất lỏng từ bề mặt mạng lưới tùy giá trị phát xạ của bề mặt"
+msgstr "Coi đối tượng này như một khung lưới phẳng và không khép kín. Chất lỏng sẽ chỉ được phát ra từ bề mặt khung lưới và dựa trên giá trị phát ra của bề mặt"
 
 msgid "Use Texture"
-msgstr "Chất Liệu"
+msgstr "Dùng Chất Liệu"
 
 msgid "Use a texture to control emission strength"
 msgstr "Dùng chất liệu để điều khiển cường độ phát"
@@ -9764,7 +9764,7 @@ msgid "Initial"
 msgstr "Khởi Đầu"
 
 msgid "Multiplier of source velocity passed to fluid (source velocity is non-zero only if object is moving)"
-msgstr "Số nhân của tốc độ nguồn được đưa sang cho chất lỏng (tốc độ nguồn sẽ khác 0 nếu đối tượng chuyển động)"
+msgstr "Số nhân của tốc độ nguồn được đưa sang cho chất lỏng (tốc độ nguồn chỉ khác 0 nếu đối tượng đang chuyển động)"
 
 msgid "Normal"
 msgstr "Pháp Tuyến/B.Thg"
@@ -9776,7 +9776,7 @@ msgid "Amount of random velocity"
 msgstr "Lượng vận tốc ngẫu nhiên"
 
 msgid "Volume Emission"
-msgstr "Thể Tích Phát Sinh"
+msgstr "Phát Sinh trong Thể Tích"
 
 msgid "Controls fluid emission from within the mesh (higher value results in greater emissions from inside the mesh)"
 msgstr "Điều khiển sự phát sinh chất lỏng từ bên trong khung lưới ra (giá trị cao hơn dẫn đến phát sinh từ bên trong khung lưới ra nhiều hơn)"
@@ -9785,7 +9785,7 @@ msgid "Freestyle Line Set"
 msgstr "Bộ Đường Nét Freestyle"
 
 msgid "Line set for associating lines and style parameters"
-msgstr "Bộ đường nét liên quan đến các tham số về đường nét và phong cách"
+msgstr "Bộ đường nét dùng để liên kết các đường nét với các tham số phong cách"
 
 msgid "Collection"
 msgstr "Bộ Sưu Tập"
@@ -9803,7 +9803,7 @@ msgid "Inclusive"
 msgstr "Bao Gồm"
 
 msgid "Select feature edges belonging to some object in the group"
-msgstr "Chọn các nét viền hình thể trực thuộc một nhóm đối tượng nào đó"
+msgstr "Chọn các nét viền hình thể trực thuộc một đối tượng nào đó trong nhóm"
 
 msgid "Exclusive"
 msgstr "Ngoại Trừ"
@@ -9839,7 +9839,7 @@ msgid "Select feature edges satisfying the given edge type conditions"
 msgstr "Chọn nét viền hình thể thỏa mãn những điều kiện kiểu nét cạnh đã cho"
 
 msgid "Select feature edges not satisfying the given edge type conditions"
-msgstr "Chọn nét viền hình thể không thỏa mãn tính chất loại nét cạnh đã cho"
+msgstr "Chọn nét viền hình thể không thỏa mãn những điều kiện kiểu nét cạnh đã cho"
 
 msgid "Border"
 msgstr "Đường Ranh Giới"
@@ -9950,7 +9950,7 @@ msgid "Selection by Collection"
 msgstr "Lựa Chọn theo Bộ Sưu Tập"
 
 msgid "Select feature edges based on a collection of objects"
-msgstr "Chọn các cạnh viền hình thể dựa trên bộ sưu tập của đối tượng"
+msgstr "Chọn các cạnh viền hình thể dựa trên một bộ sưu tập các đối tượng"
 
 msgid "Selection by Edge Types"
 msgstr "Lựa Chọn theo Thể Loại Cạnh"
@@ -9983,7 +9983,7 @@ msgid "Select crease edges (those between two faces making an angle smaller than
 msgstr "Chọn cạnh đã miết (những cạnh nằm giữa hai mặt, tạo nên một góc độ nhỏ hơn Góc Độ Nếp Gấp)"
 
 msgid "Select edge marks (edges annotated by Freestyle edge marks)"
-msgstr "Chọn các dấu mốc cạnh (các cạnh đã được chú thích bởi các chỉ dấu cạnh Freestyle)"
+msgstr "Chọn các chỉ dấu cạnh (các cạnh đã được chú thích bởi các chỉ dấu cạnh Freestyle)"
 
 msgid "Select external contours (outer silhouettes of occluding and occluded objects)"
 msgstr "Chọn đường viền ngoài (đường viền bóng hình của đối tượng che khuất và đối tượng bị che khuất)"
@@ -10031,7 +10031,7 @@ msgid "Freestyle Module"
 msgstr "Mô-Đun Freestyle"
 
 msgid "Style module configuration for specifying a style module"
-msgstr "Cấu hình mô-đun Phong Cách Tự Do (PCTD) để xác định một mô-đun phong cách"
+msgstr "Cấu hình mô-đun phong cách để xác định một mô-đun phong cách"
 
 msgid "Style Module"
 msgstr "Mô-Đun Phong Cách"
@@ -10166,7 +10166,7 @@ msgid "Frame is selected for editing in the Dope Sheet"
 msgstr "Khung hình đã được chọn để biên soạn trong Bảng Hành Động"
 
 msgid "Freehand curves defining the sketch on this frame"
-msgstr "Đồ thị nét vẽ tự do xác định bản phác họa trên khung hình này"
+msgstr "Các đường cong nét vẽ tự do xác định bản phác họa trên khung hình này"
 
 msgid "Grease Pencil Frames"
 msgstr "Khung Hình Bút Chì Dầu"
@@ -10181,7 +10181,7 @@ msgid "Settings for Grease Pencil interpolation tools"
 msgstr "Cấu hình cho các công cụ nội suy Bút Chì Dầu"
 
 msgid "Amount to boost elastic bounces for 'elastic' easing"
-msgstr "Lượng tăng độ kéo giãn đàn hồi cho quá trình làm chậm rãi 'đàn hồi' lại"
+msgstr "Lượng tăng cường độ bật nẩy đàn hồi cho kiểu chuyển tiếp 'Đàn Hồi'"
 
 msgid "Amount of overshoot for 'back' easing"
 msgstr "Lượng cường điệu hóa để làm chậm rãi khi 'quay lại'"
@@ -10196,7 +10196,7 @@ msgid "Automatic Easing"
 msgstr "Tự Động Chậm Rãi"
 
 msgid "Easing type is chosen automatically based on what the type of interpolation used (e.g. 'Ease In' for transitional types, and 'Ease Out' for dynamic effects)"
-msgstr "Tự động chọn loại làm dịu tùy theo kiểu nội suy đang sử dụng (ví dụ 'Chậm Rãi Vào' cho các loại biến điệu và 'Chậm Rãi Ra' cho các hiệu ứng động)"
+msgstr "Kiểu chuyển tiếp được chọn tự động dựa trên loại nội suy đang sử dụng (ví dụ: 'Chậm Rãi Vào' cho các kiểu chuyển tiếp, và 'Chậm Rãi Ra' cho các hiệu ứng động)"
 
 msgid "Only on the end closest to the next keyframe"
 msgstr "Chỉ ở đầu gần nhất với khung khóa tiếp tới"
@@ -10289,7 +10289,7 @@ msgid "Cubic easing with overshoot and settle"
 msgstr "Chậm rãi lập phương với sự cường điệu hóa và ổn định lại"
 
 msgid "Bounce"
-msgstr "Ngược Trở Lại"
+msgstr "Bật Nẩy"
 
 msgid "Exponentially decaying parabolic bounce, like when objects collide"
 msgstr "Suy giảm bật nẩy hình pa-ra-bôn mức lũy thừa, giống như khi các đối tượng va đập nhau"
@@ -10349,19 +10349,19 @@ msgid "Hard Light"
 msgstr "Ánh Sáng Mạnh"
 
 msgid "Custom Channel Color"
-msgstr "Kênh Màu Tùy Chọn"
+msgstr "Màu Kênh Tùy Chỉnh"
 
 msgid "Custom color for animation channel in Dopesheet"
-msgstr "Màu tùy chọn cho kênh hoạt hình trong bảng hoạt hình"
+msgstr "Màu tùy chỉnh cho kênh hoạt họa trong Bảng Hành Động"
 
 msgid "Color for all strokes in this layer"
-msgstr "Màu sắc cho toàn bộ các đường nét trong tầng lớp này"
+msgstr "Màu sắc cho toàn bộ các nét vẽ trong tầng lớp này"
 
 msgid "Frames"
 msgstr "Số/Khung Hình"
 
 msgid "Sketches for this layer on different frames"
-msgstr "Phác họa cho tầng này trên các khung hình khác"
+msgstr "Các bản phác họa của tầng lớp này trên các khung hình khác nhau"
 
 msgid "Set layer Visibility"
 msgstr "Đặt Tầm Nhìn của tầng"
@@ -10373,7 +10373,7 @@ msgid "Is Parented"
 msgstr "Có Phụ Huynh Không"
 
 msgid "True when the layer parent object is set"
-msgstr "Giá trị 'Đúng' khi vật thể phụ huynh của tầng đã được sắp đặt"
+msgstr "Giá trị 'Đúng' khi đối tượng phụ huynh của tầng lớp đã được sắp đặt"
 
 msgid "Ruler"
 msgstr "Thước Đo"
@@ -10385,13 +10385,13 @@ msgid "Thickness Change"
 msgstr "Đổi Độ Dày"
 
 msgid "Thickness change to apply to current strokes (in pixels)"
-msgstr "Sự thay đổi chiều rộng để áp dụng cho nét hiện tại (điểm ảnh)"
+msgstr "Sự thay đổi độ dày để áp dụng cho các nét vẽ hiện tại (tính bằng điểm ảnh)"
 
 msgid "Locked"
 msgstr "Bị Khóa"
 
 msgid "Protect layer from further editing and/or frame changes"
-msgstr "Bảo vệ tầng/khung hình khỏi bị chỉnh sửa hay thay đổi"
+msgstr "Bảo vệ tầng lớp khỏi bị biên soạn thêm và/hoặc bị thay đổi khung hình"
 
 msgid "Frame Locked"
 msgstr "Khung Hình bị Khóa"
@@ -10400,10 +10400,10 @@ msgid "Lock current frame displayed by layer"
 msgstr "Khóa khung hình hiện tại được hiển thị bởi tầng"
 
 msgid "Disallow Locked Materials Editing"
-msgstr "Tắt Biên Tập Vật Liệu Được Khóa"
+msgstr "Không Cho Biên Tập Nguyên Vật Liệu Bị Khóa"
 
 msgid "Avoids editing locked materials in the layer"
-msgstr "Tránh biên tập các vật liệu được khóa trong lớp này"
+msgstr "Tránh biên tập các nguyên vật liệu bị khóa trong tầng lớp này"
 
 msgid "List of Masking Layers"
 msgstr "Danh sách các Tầng Lớp Chắn Lọc"
@@ -10433,7 +10433,7 @@ msgid "Type of parent relation"
 msgstr "Loại quan hệ phụ huynh"
 
 msgid "The layer is parented to an object"
-msgstr "Tầng có một vật thể làm phụ huynh"
+msgstr "Tầng lớp được phụ huynh hóa theo một đối tượng"
 
 msgid "The layer is parented to a bone"
 msgstr "Tầng có một xương làm phụ huynh"
@@ -10442,7 +10442,7 @@ msgid "Pass Index"
 msgstr "Chỉ Số Lượt"
 
 msgid "Index number for the \"Layer Index\" pass"
-msgstr "Chỉ số cho vòng kết xuất \"Chỉ Số Lớp\""
+msgstr "Chỉ số cho lượt \"Chỉ Số Tầng Lớp\""
 
 msgid "Layer is selected for editing in the Dope Sheet"
 msgstr "Tầng được chọn để biên soạn trong Bảng Hành Động"
@@ -10451,7 +10451,7 @@ msgid "In Front"
 msgstr "Ở Đằng Trước"
 
 msgid "Make the layer draw in front of objects"
-msgstr "Khiến tầng lớp được vẽ nằm trước các vật thể"
+msgstr "Khiến tầng lớp được vẽ nằm trước các đối tượng"
 
 msgid "Show Points"
 msgstr "Hiển Thị các Điểm"
@@ -10481,7 +10481,7 @@ msgid "Display annotation onion skins before and after the current frame"
 msgstr "Hiển thị các ảo ảnh vỏ hành chú thích trước và sau khung hình hiện tại"
 
 msgid "Use Lights"
-msgstr "Sử Dụng Ánh Sáng"
+msgstr "Sử Dụng Nguồn Sáng"
 
 msgid "Enable the use of lights on stroke and fill materials"
 msgstr "Cho phép sử dụng tác động của ánh sáng trên nguyên vật liệu của nét vẽ và vùng tô kín"
@@ -10490,16 +10490,16 @@ msgid "Mask Layer"
 msgstr "Tầng Màn Chắn Lọc"
 
 msgid "Mask pixels from underlying layers drawing"
-msgstr "Xóa điểm ảnh từ các lớp ở phía dưới"
+msgstr "Chắn lọc các điểm ảnh theo phần hình vẽ của những tầng lớp bên dưới"
 
 msgid "Display onion skins before and after the current frame"
 msgstr "Hiển thị các ảo ảnh vỏ hành trước và sau khung hình hiện tại"
 
 msgid "Solo Mode"
-msgstr "Chế Đồ Cô Đơn"
+msgstr "Chế Độ Đơn Lập"
 
 msgid "In Paint mode display only layers with keyframe in current frame"
-msgstr "Trong chế độ Sơn, chỉ hiển thị lớp có bức mẫu trong bức hiện tại"
+msgstr "Trong chế độ Sơn, chỉ hiển thị các tầng lớp có khung khóa tại khung hình hiện tại"
 
 msgid "Vertex Paint Opacity"
 msgstr "Độ Đục Sơn Đỉnh"
@@ -11948,7 +11948,7 @@ msgid "Library override data"
 msgstr "Dữ liệu vượt quyền thư viện"
 
 msgid "Preview image and icon of this data-block (None if not supported for this type of data)"
-msgstr "Hình ảnh duyệt thảo và biểu tượng của khối dữ liệu này (Không có nếu kiểu dữ liệu này chưa được hỗ trợ)"
+msgstr "Hình ảnh duyệt trước và biểu tượng của khối dữ liệu này (Không có nếu kiểu dữ liệu này chưa được hỗ trợ)"
 
 msgid "Tag"
 msgstr "Nhãn"
@@ -15873,7 +15873,7 @@ msgid "Use Proxy / Timecode"
 msgstr "Dùng Đại Diện/Mã Thời Gian"
 
 msgid "Use a preview proxy and/or timecode index for this clip"
-msgstr "Sử dụng một duyệt thảo đại diện và/hoặc chỉ số mã thời gian cho đoạn phim này"
+msgstr "Sử dụng một duyệt trước đại diện và/hoặc chỉ số mã thời gian cho đoạn phim này"
 
 msgid "Proxy Custom Directory"
 msgstr "Thư Mục Đại Diện Tùy Chọn"
@@ -16248,7 +16248,7 @@ msgid "Both"
 msgstr "Cả Hai"
 
 msgid "Maps of faces of the object"
-msgstr "Bản đồ mặt của vật thể"
+msgstr "Ánh Xạ Mặt của vật thể"
 
 msgid "Settings for using the object as a field in physics simulation"
 msgstr "Sắp đặt cho đối tượng được sử dụng làm trường lực trong mô phỏng vật lý"
@@ -19367,13 +19367,13 @@ msgid "Image Size"
 msgstr "Khổ Ảnh"
 
 msgid "True if this preview icon has been modified by py script,and is no more auto-generated by Blender"
-msgstr "Giá trị 'Đúng' nếu biểu tượng duyệt thảo này đã bị sửa đổi bởi văn bản Python, và không còn được Blender tự động sinh tạo nữa"
+msgstr "Giá trị 'Đúng' nếu biểu tượng duyệt trước này đã bị sửa đổi bởi văn bản Python, và không còn được Blender tự động sinh tạo nữa"
 
 msgid "Custom Image"
 msgstr "Hình Ảnh Tùy Chọn"
 
 msgid "True if this preview image has been modified by py script,and is no more auto-generated by Blender"
-msgstr "Giá trị 'Đúng' nếu hình ảnh duyệt thảo này đã bị sửa đổi bởi văn bản Python, và không còn được Blender tự động sinh tạo nữa"
+msgstr "Giá trị 'Đúng' nếu hình ảnh duyệt trước này đã bị sửa đổi bởi văn bản Python, và không còn được Blender tự động sinh tạo nữa"
 
 msgid "Parameters defining how an Image data-block is used by another data-block"
 msgstr "Tham số định nghĩa phương pháp một khối dữ liệu khác sẽ sử dụng khối dữ liệu Hình Ảnh như thế nào"
@@ -22411,22 +22411,22 @@ msgid "Int Property"
 msgstr "Đặc Trừng Số Nguyên"
 
 msgid "Mesh Face Map Layer"
-msgstr "Lớp Bản Đồ Mặt Mạng Lưới"
+msgstr "Lớp Ánh Xạ Mặt Mạng Lưới"
 
 msgid "Per-face map index"
 msgstr "Chỉ số bản đồ từng mặt"
 
 msgid "Name of face-map layer"
-msgstr "Tên của lớp bản đồ mặt"
+msgstr "Tên của lớp ánh xạ mặt"
 
 msgid "Mesh FaceMaps"
-msgstr "Bản Đồ Mặt Mạng Lưới "
+msgstr "Ánh Xạ Mặt Mạng Lưới "
 
 msgid "Collection of mesh face-maps"
-msgstr "Sưu tập của bản đồ mặt mạng lưới"
+msgstr "Sưu tập của ánh xạ mặt mạng lưới"
 
 msgid "Active FaceMap Layer"
-msgstr "Lớp Bản Đồ Mặt Hoạt Động"
+msgstr "Lớp Ánh Xạ Mặt Hoạt Động"
 
 msgid "Mesh Loop"
 msgstr "Mạch Lưới"
@@ -26027,7 +26027,7 @@ msgid "Proxy Render Size"
 msgstr "Kích Thước Kết Xuất của bản Đại Diện"
 
 msgid "Draw preview using full resolution or different proxy resolutions"
-msgstr "Hiển thị bản duyệt thảo dùng độ phân giải toàn phần hay những độ phân giải đại diện khác"
+msgstr "Hiển thị bản duyệt trước dùng độ phân giải toàn phần hay những độ phân giải đại diện khác"
 
 msgid "None, full render"
 msgstr "Không dùng, kết xuất toàn phần"
@@ -27713,7 +27713,7 @@ msgid "Enable gamma correction before and after main process"
 msgstr "Cho phép chỉnh sửa gamma trước và sau quá trình xử lý chính"
 
 msgid "Enable low quality mode, useful for preview"
-msgstr "Bật chế độ chất lượng thấp. Có ích trong việc duyệt thảo"
+msgstr "Bật chế độ chất lượng thấp. Có ích trong việc duyệt trước"
 
 msgid "Use Z-Buffer"
 msgstr "Dùng Bộ Đệm Z"
@@ -30183,7 +30183,7 @@ msgstr "Dán các khóa dùng thời gian nguyên gốc"
 
 msgctxt "Operator"
 msgid "Auto-Set Preview Range"
-msgstr "Tự Động Đặt Phạm Vi Duyệt Thảo"
+msgstr "Tự Động Đặt Phạm Vi Duyệt Trước"
 
 msgid "Set Preview Range based on extents of selected Keyframes"
 msgstr "Đặt khoảng của các Khung Khóa được chọn làm Phạm Vi Xem Trước"
@@ -30803,7 +30803,7 @@ msgid "Clear Preview Range"
 msgstr "Xóa Phạm Vi Xem Trước"
 
 msgid "Clear Preview Range"
-msgstr "Xóa Phạm Vi Duyệt Thảo"
+msgstr "Xóa Phạm Vi Duyệt Trước"
 
 msgctxt "Operator"
 msgid "Set Preview Range"
@@ -36315,7 +36315,7 @@ msgid "Flip times of selected keyframes, effectively reversing the order they ap
 msgstr "Lật đảo thời gian của các khung khóa được chọn, tương tự như việc đảo ngược thứ tự xuất hiện của chúng"
 
 msgid "Automatically set Preview Range based on range of keyframes"
-msgstr "Tự động đặt Phạm Vi Duyệt Thảo dựa trên phạm vị của khung khóa"
+msgstr "Tự động đặt Phạm Vi Duyệt Trước dựa trên phạm vị của khung khóa"
 
 msgctxt "Operator"
 msgid "Reveal Curves"
@@ -39553,7 +39553,7 @@ msgid "Flat/Smooth"
 msgstr "Bằng Thẳng/Mịn"
 
 msgid "Face-Map"
-msgstr "Bản Đồ Mặt"
+msgstr "Ánh Xạ Mặt"
 
 msgid "Freestyle Face Marks"
 msgstr "Dấu Chỉ Bề Mặt PCTD"
@@ -41168,55 +41168,55 @@ msgstr "Cập nhật dữ liệu trong Bộ Điều Chỉnh Nổ Tung"
 
 msgctxt "Operator"
 msgid "Add Face Map"
-msgstr "Thêm Bản Đồ Mặt"
+msgstr "Thêm Ánh Xạ Mặt"
 
 msgid "Add a new face map to the active object"
-msgstr "Thêm một bản đồ mặt cho vật thể hoạt động"
+msgstr "Thêm một ánh xạ mặt cho vật thể hoạt động"
 
 msgctxt "Operator"
 msgid "Assign Face Map"
-msgstr "Chỉ Định Bản Đồ Mặt"
+msgstr "Chỉ Định Ánh Xạ Mặt"
 
 msgid "Assign faces to a face map"
-msgstr "Chỉ định các mặt đến một bản đồ mặt"
+msgstr "Chỉ định các mặt đến một ánh xạ mặt"
 
 msgctxt "Operator"
 msgid "Deselect Face Map Faces"
-msgstr "Thả Mặt Bản Đồ Mặt"
+msgstr "Thả Mặt Ánh Xạ Mặt"
 
 msgid "Deselect faces belonging to a face map"
-msgstr "Thả mặt của một bản đồ mặt"
+msgstr "Thả mặt của một ánh xạ mặt"
 
 msgctxt "Operator"
 msgid "Move Face Map"
-msgstr "Di Chuyển Bản Đồ Mặt"
+msgstr "Di Chuyển Ánh Xạ Mặt"
 
 msgid "Move the active face map up/down in the list"
-msgstr "Di chuyển bản đồ mặt hoạt động lên/xuống trong danh sách"
+msgstr "Di chuyển ánh xạ mặt hoạt động lên/xuống trong danh sách"
 
 msgid "Direction to move, UP or DOWN"
 msgstr "Hướng di chuyển, LÊN hay XUỐNG"
 
 msgctxt "Operator"
 msgid "Remove Face Map"
-msgstr "Xoá Bản Đồ Mặt"
+msgstr "Xoá Ánh Xạ Mặt"
 
 msgid "Remove a face map from the active object"
-msgstr "Xóa một bản đồ mặt từ vật thể hoạt động"
+msgstr "Xóa một ánh xạ mặt từ vật thể hoạt động"
 
 msgctxt "Operator"
 msgid "Remove From Face Map"
-msgstr "Xóa Từ Bản Đồ Mặt"
+msgstr "Xóa Từ Ánh Xạ Mặt"
 
 msgid "Remove faces from a face map"
-msgstr "Xóa mặt từ một bản đồ mặt"
+msgstr "Xóa mặt từ một ánh xạ mặt"
 
 msgctxt "Operator"
 msgid "Select Face Map Faces"
-msgstr "Chọn Mặt Bản Đồ Mặt"
+msgstr "Chọn Mặt Ánh Xạ Mặt"
 
 msgid "Select faces belonging to a face map"
-msgstr "Chọn mặt của một bản đồ mặt"
+msgstr "Chọn mặt của một ánh xạ mặt"
 
 msgctxt "Operator"
 msgid "Toggle Force Field"
@@ -46051,10 +46051,10 @@ msgid "Create Face Sets using Sharp Edges as boundaries"
 msgstr "Chế tạo Tập Hợp Mặt dùng các cạnh bén làm ranh giới"
 
 msgid "Face Sets From Face Maps"
-msgstr "Tập Hợp Mặt Từ Bản Đồ Mặt"
+msgstr "Tập Hợp Mặt Từ Ánh Xạ Mặt"
 
 msgid "Create a Face Set per Face Map"
-msgstr "Chế tạo một Tập Hợp Mặt từng Bản Đồ Mặt"
+msgstr "Chế tạo một Tập Hợp Mặt từng Ánh Xạ Mặt"
 
 msgid "Minimum value to consider a certain attribute a boundary when creating the Face Sets"
 msgstr "Gía trị cực tiểu đề chấp nhận một đặc trưng nhất định là ranh giới khi đang chế tạo Tập Hợp Mặt"
@@ -47085,7 +47085,7 @@ msgid "View Toggle"
 msgstr "Đảo Góc Nhìn"
 
 msgid "Toggle between sequencer views (sequence, preview, both)"
-msgstr "Chuyển đổi giữa các khung nhìn của bộ phối hình (trình tự, duyệt thảo, cả hai)"
+msgstr "Chuyển đổi giữa các khung nhìn của bộ phối hình (trình tự, duyệt trước, cả hai)"
 
 msgctxt "Operator"
 msgid "Sequencer View Zoom Ratio"
@@ -52247,7 +52247,7 @@ msgid "Frame Overlay"
 msgstr "Vẽ Lồng Khung Hình"
 
 msgid "Scene Preview/Render"
-msgstr "Kết Xuất/Duyệt Thảo Cảnh"
+msgstr "Kết Xuất/Duyệt Trước Cảnh"
 
 msgid "Proxy Settings"
 msgstr "Sắp Đặt về Đại Diện"
@@ -54209,10 +54209,10 @@ msgid "Default relative path option for the file selector"
 msgstr "Tùy chọn về đường dẫn tương đối mặc định trong công cụ lựa chọn tập tin"
 
 msgid "Save Preview Images"
-msgstr "Lưu Hình Ảnh Duyệt Thảo"
+msgstr "Lưu Hình Ảnh Duyệt Trước"
 
 msgid "Enables automatic saving of preview images in the .blend file"
-msgstr "Cho phép tự động lưu các hình ảnh duyệt thảo trong tập tin .blend"
+msgstr "Cho phép tự động lưu các hình ảnh duyệt trước trong tập tin .blend"
 
 msgid "Allow any .blend file to run scripts automatically (unsafe with blend files from an untrusted source)"
 msgstr "Cho phép toàn bộ các tập tin .blend thi hành tập lệnh tự động (không an toàn nếu tập tin blend là bản từ nguồn không đáng tin cậy)"
@@ -56225,19 +56225,19 @@ msgid "Sample to start denoising the preview at"
 msgstr "Mức mẫu vật khởi đầu khử nhiễu bản xem trước"
 
 msgid "Preview Dicing Rate"
-msgstr "Tần Số Phân Hóa trong Duyệt Thảo"
+msgstr "Tần Số Phân Hóa trong Duyệt Trước"
 
 msgid "Size of a micropolygon in pixels during preview render"
-msgstr "Kích thước của một vi đa giác trong đơn vị điểm ảnh trong khi duyệt thảo kết xuất"
+msgstr "Kích thước của một vi đa giác trong đơn vị điểm ảnh trong khi duyệt trước kết xuất"
 
 msgid "Pause Preview"
 msgstr "Ngưng Xem Trước"
 
 msgid "Pause all viewport preview renders"
-msgstr "Tạm dừng tất cả các kết xuất duyệt thảo trong cổng nhìn"
+msgstr "Tạm dừng tất cả các kết xuất duyệt trước trong cổng nhìn"
 
 msgid "Preview Samples"
-msgstr "Số Mẫu Vật Duyệt Thảo"
+msgstr "Số Mẫu Vật Duyệt Trước"
 
 msgid "Number of samples to render in the viewport, unlimited if 0"
 msgstr "Lượng mẫu vật để kết xuất trong cổng nhìn, vô hạn nếu = 0"
@@ -56246,7 +56246,7 @@ msgid "Start Resolution"
 msgstr "Độ Phân Giải Khởi Đầu"
 
 msgid "Resolution to start rendering preview at, progressively increasing it to the full viewport size"
-msgstr "Độ phân giải khởi đầu để kết xuất bản duyệt thảo, tăng dần lên thành cỡ cổng nhìn toàn phần"
+msgstr "Độ phân giải khởi đầu để kết xuất bản duyệt trước, tăng dần lên thành cỡ cổng nhìn toàn phần"
 
 msgid "Integrator"
 msgstr "Tích Phân"
@@ -57371,7 +57371,7 @@ msgid "Display in Material Preview mode"
 msgstr "Hiển thị trong chế độ Dự Khán Vật Liệu"
 
 msgid "Display render preview"
-msgstr "Hiển thị duyệt thảo kết xuất"
+msgstr "Hiển thị duyệt trước kết xuất"
 
 msgid "Simplify Child Particles"
 msgstr "Đơn Giản Hóa Con Cái Hạt"
@@ -58966,7 +58966,7 @@ msgid "Convert input to float data"
 msgstr "Đổi dữ liệu cung cấp thành dữ liệu số thực (float)"
 
 msgid "Use a preview proxy and/or timecode index for this strip"
-msgstr "Dùng chỉ số của đại diện duyệt thảo và/hoặc chỉ số mã thời gian cho dải phim này"
+msgstr "Dùng chỉ số của đại diện duyệt trước và/hoặc chỉ số mã thời gian cho dải phim này"
 
 msgid "Reverse Frames"
 msgstr "Đảo Ngược các Khung Hình"
@@ -59346,7 +59346,7 @@ msgid "Use Grease Pencil"
 msgstr "Dùng Bút Chì Dầu"
 
 msgid "Show Grease Pencil strokes in OpenGL previews"
-msgstr "Hiển thị nét Bút Chì Dầu trong khi duyệt thảo dùng OpenGL"
+msgstr "Hiển thị nét Bút Chì Dầu trong khi duyệt trước dùng OpenGL"
 
 msgid "Sound Sequence"
 msgstr "Dãy Âm Thanh"
@@ -61347,7 +61347,7 @@ msgid "Display Channel"
 msgstr "Hiển Thị Kênh"
 
 msgid "The channel number shown in the image preview. 0 is the result of all strips combined"
-msgstr "Số kênh được hiển thị trong hình ảnh duyệt thảo. Số 0 là kết quả kết hợp của tất cả các dải"
+msgstr "Số kênh được hiển thị trong hình ảnh duyệt trước. Số 0 là kết quả kết hợp của tất cả các dải"
 
 msgid "View mode to use for displaying sequencer output"
 msgstr "Chế độ góc nhìn dùng để hiển thị kết quả của trình phối hình"
@@ -61383,7 +61383,7 @@ msgid "Show current frame only"
 msgstr "Chỉ hiển thị khung hình hiện tại mà thôi"
 
 msgid "Channels of the preview to draw"
-msgstr "Những kênh duyệt thảo để hiển thị"
+msgstr "Những kênh duyệt trước để hiển thị"
 
 msgid "Display preview using full resolution or different proxy resolutions"
 msgstr "Hiển thị xem trước dùng độ phân giải toàn phần hoặc các độ phân giải đại diện khác"
@@ -61443,7 +61443,7 @@ msgid "Separate Colors"
 msgstr "Phân Tách Màu Sắc"
 
 msgid "Separate color channels in preview"
-msgstr "Tách phân các kênh màu trong duyệt thảo"
+msgstr "Tách phân các kênh màu trong duyệt trước"
 
 msgid "Show Offsets"
 msgstr "Hiển Thị Dịch Chuyển"
@@ -63714,7 +63714,7 @@ msgid "Stick stroke to surfaces"
 msgstr "Gắn nét vẽ vào bề mặt"
 
 msgid "Stroke Placement (Sequencer Preview)"
-msgstr "Phương Pháp Đặt Nét Vẽ (Duyệt Thảo của Bộ Phối Hình)"
+msgstr "Phương Pháp Đặt Nét Vẽ (Duyệt Trước của Bộ Phối Hình)"
 
 msgid "Stroke Placement (2D View)"
 msgstr "Phương Pháp Đặt Nét Vẽ (Khung Nhìn 2D)"
@@ -66046,7 +66046,7 @@ msgstr "Bộ Phối Hình Phổ Thông"
 
 msgctxt "WindowManager"
 msgid "SequencerPreview"
-msgstr "Duyệt Thảo Phối Hình"
+msgstr "Duyệt Trước Phối Hình"
 
 msgctxt "WindowManager"
 msgid "File Browser"
@@ -71047,7 +71047,7 @@ msgstr "Theo Cạnh Sắc Nhọn"
 
 msgctxt "Operator"
 msgid "By Face Maps"
-msgstr "Bằng Bản Đồ Mặt"
+msgstr "Bằng Ánh Xạ Mặt"
 
 msgctxt "Operator"
 msgid "Change Armature Layers..."
@@ -72238,7 +72238,7 @@ msgid "Col"
 msgstr "Màu"
 
 msgid "PreviewCol"
-msgstr "Màu Duyệt Thảo"
+msgstr "Màu Duyệt Trước"
 
 msgid "TexturedCol"
 msgstr "Màu Chất Liệu"
@@ -72265,7 +72265,7 @@ msgid "OS Loop"
 msgstr "Vòng Mạch Không Gian Gốc"
 
 msgid "PreviewLoopCol"
-msgstr "Duyệt Thảo Màu của Mạch Lưới"
+msgstr "Duyệt Trước Màu của Mạch Lưới"
 
 msgid "Source and destination meshes do not have the same amount of vertices, 'Topology' mapping cannot be used in this case"
 msgstr "Khung lưới nguồn và đích không có cùng số lượng điểm đỉnh. Không thể sử dụng ánh xạ 'Cấu Trúc Liên Kết' trong trường hợp này"
@@ -73262,7 +73262,7 @@ msgid "Pose lib had no active pose"
 msgstr "Thư viện tư thế không có tư thế nào đang hoạt động cả"
 
 msgid "Pose lib has no poses to preview/apply"
-msgstr "Thư viện tư thế không có tư thế nào để có thể duyệt thảo/áp dụng cả"
+msgstr "Thư viện tư thế không có tư thế nào để có thể duyệt trước/áp dụng cả"
 
 #, python-format
 msgid "Invalid pose specified %d"
@@ -78193,13 +78193,13 @@ msgid "Index %d is invalid"
 msgstr "Chỉ số %d không hợp lệ"
 
 msgid "Currently only single face-map layers are supported"
-msgstr "Hiện tại chỉ hỗ trợ lớp bản đồ mặt đơn"
+msgstr "Hiện tại chỉ hỗ trợ lớp ánh xạ mặt đơn"
 
 msgid "FaceMap not in mesh"
 msgstr "BảnĐồMặt không ở trong mạng lưới"
 
 msgid "Error removing face-map"
-msgstr "Sai lầm xóa bản đồ mặt"
+msgstr "Sai lầm xóa ánh xạ mặt"
 
 #, python-format
 msgid "Vertex color '%s' not found"
