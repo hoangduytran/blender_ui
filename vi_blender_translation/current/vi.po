@@ -29375,7 +29375,7 @@ msgstr "Mầm của hàm số ngẫu nhiên cho hiệu ứng nhiễu"
 #: source/blender/nodes/shader/nodes/node_shader_tex_noise.cc:63
 #: source/blender/nodes/shader/nodes/node_shader_tex_voronoi.cc:61
 msgid "Roughness"
-msgstr "Độ Nhám"
+msgstr "Độ Thô Ráp"
 
 #. :src: bpy.types.FModifierNoise.roughness
 msgid "Amount of high frequency detail. Depth needs to be greater than 0 for this to have an effect"
@@ -45746,7 +45746,7 @@ msgstr "Ước tính xấp xỉ độ dày của đối tượng để tính to�
 
 #. :src: bpy.types.Material.roughness
 msgid "Roughness of the material"
-msgstr "Độ nhám của nguyên vật liệu"
+msgstr "Độ thô ráp của nguyên vật liệu"
 
 #. :src: bpy.types.Material.show_transparent_back
 #. :src: bpy.types.IMAGE_OT_convert_to_mesh_plane.show_transparent_back
@@ -49383,11 +49383,11 @@ msgstr "Z của Đối Tượng"
 #. :src: bpy.types.ParticleSettings.roughness_1
 #: scripts/startup/bl_ui/properties_particle.py:2117
 msgid "Roughness 1"
-msgstr "Độ Rối 1"
+msgstr "Độ Thô Ráp 1"
 
 #. :src: bpy.types.ParticleSettings.roughness_1
 msgid "Amount of location dependent roughness"
-msgstr "Lượng rối phụ thuộc vào vị trí"
+msgstr "Lượng thô ráp phụ thuộc vào vị trí"
 
 #. :src: bpy.types.ParticleSettings.roughness_1_size
 msgid "Size 1"
@@ -49395,16 +49395,16 @@ msgstr "Cỡ 1"
 
 #. :src: bpy.types.ParticleSettings.roughness_1_size
 msgid "Size of location dependent roughness"
-msgstr "Cỡ rối phụ thuộc vào vị trí"
+msgstr "Cỡ thô ráp phụ thuộc vào vị trí"
 
 #. :src: bpy.types.ParticleSettings.roughness_2
 #: scripts/startup/bl_ui/properties_particle.py:2123
 msgid "Roughness 2"
-msgstr "Độ Rối 2"
+msgstr "Độ Thô Ráp 2"
 
 #. :src: bpy.types.ParticleSettings.roughness_2
 msgid "Amount of random roughness"
-msgstr "Lượng rối ngẫu nhiên"
+msgstr "Lượng thô ráp ngẫu nhiên"
 
 #. :src: bpy.types.ParticleSettings.roughness_2_size
 msgid "Size 2"
@@ -49412,31 +49412,31 @@ msgstr "Cỡ 2"
 
 #. :src: bpy.types.ParticleSettings.roughness_2_size
 msgid "Size of random roughness"
-msgstr "Cỡ rối ngẫu nhiên"
+msgstr "Cỡ thô ráp ngẫu nhiên"
 
 #. :src: bpy.types.ParticleSettings.roughness_2_threshold
 msgid "Amount of particles left untouched by random roughness"
-msgstr "Lượng hạt không bị ảnh hưởng bởi độ rối ngẫu nhiên"
+msgstr "Lượng hạt không bị ảnh hưởng bởi độ thô ráp ngẫu nhiên"
 
 #. :src: bpy.types.ParticleSettings.roughness_curve
 msgid "Roughness Curve"
-msgstr "Đường Cong của Độ Rối"
+msgstr "Đường Cong của Độ Thô Ráp"
 
 #. :src: bpy.types.ParticleSettings.roughness_curve
 msgid "Curve defining roughness"
-msgstr "Đường cong định nghĩa độ rối"
+msgstr "Đường cong định nghĩa độ thô ráp"
 
 #. :src: bpy.types.ParticleSettings.roughness_end_shape
 msgid "Shape of endpoint roughness"
-msgstr "Hình dạng rối của đầu cuối"
+msgstr "Hình dạng thô ráp của đầu cuối"
 
 #. :src: bpy.types.ParticleSettings.roughness_endpoint
 msgid "Roughness Endpoint"
-msgstr "Lượng Rối Đầu Cuối"
+msgstr "Lượng Thô Ráp Đầu Cuối"
 
 #. :src: bpy.types.ParticleSettings.roughness_endpoint
 msgid "Amount of endpoint roughness"
-msgstr "Lượng rối của đầu cuối"
+msgstr "Lượng thô ráp của đầu cuối"
 
 #. :src: bpy.types.ParticleSettings.shape
 msgid "Strand shape parameter"
@@ -49784,11 +49784,11 @@ msgstr "Tính toán sự xoay chiều của hạt"
 
 #. :src: bpy.types.ParticleSettings.use_roughness_curve
 msgid "Use Roughness Curve"
-msgstr "Dùng Đường Cong cho Độ Rối"
+msgstr "Dùng Đường Cong cho Độ Thô Ráp"
 
 #. :src: bpy.types.ParticleSettings.use_roughness_curve
 msgid "Use a curve to define roughness"
-msgstr "Dùng một đường cong để định nghĩa độ rối"
+msgstr "Dùng một đường cong để định nghĩa độ thô ráp"
 
 #. :src: bpy.types.ParticleSettings.use_scale_instance
 msgid "Use object's scale for duplication"
@@ -78698,7 +78698,7 @@ msgstr "GGX Đa Tán Xạ"
 #. :src: bpy.types.ShaderNodeBsdfMetallic.distribution:'MULTI_GGX'
 #. :src: bpy.types.ShaderNodeBsdfPrincipled.distribution:'MULTI_GGX'
 msgid "GGX with additional correction to account for multiple scattering, preserve energy and prevent unexpected darkening at high roughness"
-msgstr "GGX với khả năng hiệu chỉnh bổ sung để giải quyết hiện tượng tán xạ nhiều lần, bảo toàn năng lượng và ngăn ngừa hiện tượng tối đi bất ngờ ở độ nhám cao"
+msgstr "GGX với khả năng hiệu chỉnh bổ sung để giải quyết hiện tượng tán xạ nhiều lần, bảo toàn năng lượng và ngăn ngừa hiện tượng tối đi bất ngờ ở độ thô ráp cao"
 
 #. :src: bpy.types.ShaderNodeBsdfDiffuse
 msgid "Diffuse BSDF"
@@ -80522,7 +80522,7 @@ msgstr "Kiến Tạo các đỉnh sắc nhọn"
 
 #. :src: bpy.types.ShaderNodeTexNoise.noise_type:'HYBRID_MULTIFRACTAL'
 msgid "Create peaks and valleys with different roughness values"
-msgstr "Kiến Tạo các đỉnh núi và thung lũng với các giá trị độ gồ ghề khác nhau"
+msgstr "Kiến tạo các đỉnh núi và thung lũng với các giá trị độ thô ráp khác nhau"
 
 #. :src: bpy.types.ShaderNodeTexNoise.noise_type:'FBM'
 msgid "The standard fractal Perlin noise"
@@ -129220,7 +129220,7 @@ msgstr "Xuất Khẩu Nguyên Vật Liệu với các Mở Rộng PBR"
 
 #. :src: bpy.types.WM_OT_obj_export.export_pbr_extensions
 msgid "Export MTL library using PBR extensions (roughness, metallic, sheen, coat, anisotropy, transmission)"
-msgstr "Xuất khẩu thư viện MTL bằng cách sử dụng các mở rộng PBR (độ nhám, tính kim loại, độ bóng, lớp tráng, dị hướng, truyền xạ)"
+msgstr "Xuất khẩu thư viện MTL bằng cách sử dụng các mở rộng PBR (độ thô ráp, tính kim loại, độ bóng, lớp tráng, dị hướng, truyền xạ)"
 
 #. :src: bpy.types.WM_OT_obj_export.export_selected_objects
 #. :src: bpy.types.WM_OT_ply_export.export_selected_objects
@@ -133509,7 +133509,7 @@ msgstr "Chia Ngôi"
 #: scripts/startup/bl_ui/properties_particle.py:1868
 msgctxt "ParticleSettings"
 msgid "Roughness"
-msgstr "Độ Rối"
+msgstr "Độ Thô Ráp"
 
 #. :src: bpy.types.PARTICLE_PT_emission
 msgctxt "ParticleSettings"
@@ -135339,27 +135339,27 @@ msgstr "Đảo nghịch hiệu ứng của nhóm điểm đỉnh về sự xoay 
 
 #. :src: bpy.types.ParticleSystem.invert_vertex_group_roughness_1
 msgid "Vertex Group Roughness 1 Negate"
-msgstr "Đảo Nghịch Nhóm Điểm Đỉnh về Độ Ráp 1"
+msgstr "Đảo Nghịch Nhóm Điểm Đỉnh về Độ Thô Ráp 1"
 
 #. :src: bpy.types.ParticleSystem.invert_vertex_group_roughness_1
 msgid "Negate the effect of the roughness 1 vertex group"
-msgstr "Đảo nghịch hiệu ứng của nhóm điểm đỉnh về độ ráp 1"
+msgstr "Đảo nghịch hiệu ứng của nhóm điểm đỉnh về độ thô ráp 1"
 
 #. :src: bpy.types.ParticleSystem.invert_vertex_group_roughness_2
 msgid "Vertex Group Roughness 2 Negate"
-msgstr "Đảo Nghịch Nhóm Điểm Đỉnh về Độ Ráp 2"
+msgstr "Đảo Nghịch Nhóm Điểm Đỉnh về Độ Thô Ráp 2"
 
 #. :src: bpy.types.ParticleSystem.invert_vertex_group_roughness_2
 msgid "Negate the effect of the roughness 2 vertex group"
-msgstr "Đảo nghịch hiệu ứng của nhóm điểm đỉnh về độ ráp 2"
+msgstr "Đảo nghịch hiệu ứng của nhóm điểm đỉnh về độ thô ráp 2"
 
 #. :src: bpy.types.ParticleSystem.invert_vertex_group_roughness_end
 msgid "Vertex Group Roughness End Negate"
-msgstr "Đảo Nghịch Nhóm Điểm Đỉnh về Độ Gồ Ghề ở Đỉnh"
+msgstr "Đảo Nghịch Nhóm Điểm Đỉnh về Độ Thô Ráp ở Đỉnh"
 
 #. :src: bpy.types.ParticleSystem.invert_vertex_group_roughness_end
 msgid "Negate the effect of the roughness end vertex group"
-msgstr "Đảo nghịch hiệu ứng của nhóm điểm đỉnh về độ gồ ghề ở đỉnh"
+msgstr "Đảo nghịch hiệu ứng của nhóm điểm đỉnh về độ thô ráp ở đỉnh"
 
 #. :src: bpy.types.ParticleSystem.invert_vertex_group_size
 msgid "Vertex Group Size Negate"
@@ -135515,27 +135515,27 @@ msgstr "Nhóm điểm đỉnh để quản lý sự xoay chiều"
 
 #. :src: bpy.types.ParticleSystem.vertex_group_roughness_1
 msgid "Vertex Group Roughness 1"
-msgstr "Nhóm Điểm Đỉnh cho Độ Rối 1"
+msgstr "Nhóm Điểm Đỉnh cho Độ Thô Ráp 1"
 
 #. :src: bpy.types.ParticleSystem.vertex_group_roughness_1
 msgid "Vertex group to control roughness 1"
-msgstr "Nhóm điểm đỉnh để điều khiển độ rối 1"
+msgstr "Nhóm điểm đỉnh để điều khiển độ thô ráp 1"
 
 #. :src: bpy.types.ParticleSystem.vertex_group_roughness_2
 msgid "Vertex Group Roughness 2"
-msgstr "Nhóm Điểm Đỉnh cho Độ Rối 2"
+msgstr "Nhóm Điểm Đỉnh cho Độ Thô Ráp 2"
 
 #. :src: bpy.types.ParticleSystem.vertex_group_roughness_2
 msgid "Vertex group to control roughness 2"
-msgstr "Nhóm điểm đỉnh để điều khiển độ rối 2"
+msgstr "Nhóm điểm đỉnh để điều khiển độ thô ráp 2"
 
 #. :src: bpy.types.ParticleSystem.vertex_group_roughness_end
 msgid "Vertex Group Roughness End"
-msgstr "Nhóm Điểm Đỉnh cho Độ Rối ở Đỉnh"
+msgstr "Nhóm Điểm Đỉnh cho Độ Thô Ráp ở Đỉnh"
 
 #. :src: bpy.types.ParticleSystem.vertex_group_roughness_end
 msgid "Vertex group to control roughness end"
-msgstr "Nhóm điểm đỉnh khống chế độ rối ở đỉnh"
+msgstr "Nhóm điểm đỉnh khống chế độ thô ráp ở đỉnh"
 
 #. :src: bpy.types.ParticleSystem.vertex_group_size
 msgid "Vertex Group Size"
@@ -140739,12 +140739,12 @@ msgstr "Đi theo các phản xạ cho các lượt nét đặc trưng khử nhi�
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_pass_use_albedo_roughness_weighting
 #. :src: bpy.types.ViewLayerEEVEE.denoising_pass_use_albedo_roughness_weighting
 msgid "Denoising Pass Albedo Roughness Weighting"
-msgstr "Trọng Số Hệ Số Phản Xạ theo Độ Nhám cho Lượt Khử Nhiễu"
+msgstr "Trọng Số Hệ Số Phản Xạ theo Độ Thô Ráp cho Lượt Khử Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_pass_use_albedo_roughness_weighting
 #. :src: bpy.types.ViewLayerEEVEE.denoising_pass_use_albedo_roughness_weighting
 msgid "Use roughness-based weighting of the albedo for the denoising feature passes"
-msgstr "Sử dụng phương pháp đánh trọng số cho suất phản chiếu dựa trên độ nhám đối với các lượt kết xuất nét đặc trưng dùng để khử nhiễu"
+msgstr "Sử dụng phương pháp đánh trọng số cho suất phản chiếu dựa trên độ thô ráp đối với các lượt kết xuất nét đặc trưng dùng để khử nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_store_passes
 msgid "Store Denoising Passes"
@@ -141249,11 +141249,11 @@ msgstr "Kết xuất các bề mặt có khả năng truyền xạ như là tron
 
 #. :src: bpy.types.CyclesRenderSettings.film_transparent_roughness
 msgid "Transparent Roughness Threshold"
-msgstr "Giới Hạn của Độ Ráp Trong Suốt"
+msgstr "Giới Hạn của Độ Thô Ráp Trong Suốt"
 
 #. :src: bpy.types.CyclesRenderSettings.film_transparent_roughness
 msgid "For transparent transmission, keep surfaces with roughness above the threshold opaque"
-msgstr "Dành cho sự truyền xạ trong suốt, duy trì độ đục của các bề mặt có độ ráp cao hơn giá trị giới hạn"
+msgstr "Dành cho sự truyền xạ trong suốt, duy trì độ đục của các bề mặt có độ thô ráp cao hơn giá trị giới hạn"
 
 #. :src: bpy.types.CyclesRenderSettings.filter_width
 msgid "Pixel filter width"
@@ -141294,11 +141294,11 @@ msgstr "Thực hiện lấy mẫu RIS theo hướng dẫn dựa trên tích củ
 
 #. :src: bpy.types.CyclesRenderSettings.guiding_directional_sampling_type:'ROUGHNESS'
 msgid "Roughness-based"
-msgstr "Dựa Trên Độ Nhám"
+msgstr "Dựa Trên Độ Thô Ráp"
 
 #. :src: bpy.types.CyclesRenderSettings.guiding_directional_sampling_type:'ROUGHNESS'
 msgid "Adjust the guiding probability based on the roughness of the material components"
-msgstr "Điều chỉnh xác suất dẫn hướng dựa trên độ nhám của các thành phần nguyên vật liệu"
+msgstr "Điều chỉnh xác suất dẫn hướng dựa trên độ thô ráp của các thành phần nguyên vật liệu"
 
 #. :src: bpy.types.CyclesRenderSettings.guiding_distribution_type
 msgid "Guiding Distribution Type"
@@ -141334,11 +141334,11 @@ msgstr "Sử dụng các mô hình của von Mises-Fisher làm phân phối hữ
 
 #. :src: bpy.types.CyclesRenderSettings.guiding_roughness_threshold
 msgid "Guiding Roughness Threshold"
-msgstr "Ngưỡng Độ Nhám Hướng Dẫn"
+msgstr "Ngưỡng Độ Thô Ráp Hướng Dẫn"
 
 #. :src: bpy.types.CyclesRenderSettings.guiding_roughness_threshold
 msgid "The minimal roughness value of a material to apply guiding"
-msgstr "Giá trị độ nhám tối thiểu của nguyên vật liệu để áp dụng hướng dẫn"
+msgstr "Giá trị độ thô ráp tối thiểu của nguyên vật liệu để áp dụng hướng dẫn"
 
 #. :src: bpy.types.CyclesRenderSettings.guiding_training_samples
 msgid "Training Samples"
@@ -142059,11 +142059,11 @@ msgstr "Lượt pháp tuyến sử dụng bởi trình khử nhiễu"
 #. :src: bpy.types.CyclesView3DShadingSettings.render_pass:'DENOISING_ROUGHNESS'
 #: scripts/addons_core/cycles/engine.py:258
 msgid "Denoising Roughness"
-msgstr "Khử Nhiễu Độ Nhám"
+msgstr "Khử Nhiễu Độ Thô Ráp"
 
 #. :src: bpy.types.CyclesView3DShadingSettings.render_pass:'DENOISING_ROUGHNESS'
 msgid "Roughness pass used by denoiser"
-msgstr "Lượt xử lý độ nhám được bộ lọc khử nhiễu sử dụng"
+msgstr "Lượt xử lý độ thô ráp được bộ lọc khử nhiễu sử dụng"
 
 #. :src: bpy.types.CyclesView3DShadingSettings.render_pass:'DENOISING_DEPTH'
 #: scripts/addons_core/cycles/engine.py:259
@@ -142296,7 +142296,7 @@ msgstr "Đặt tên các thành phần cho ánh xạ pháp tuyến"
 
 #. :src: bpy.types.NWPrincipledPreferences.rough
 msgid "Naming components for roughness maps"
-msgstr "Đặt tên các thành phần cho bản đồ độ nhám"
+msgstr "Đặt tên các thành phần cho bản đồ độ thô ráp"
 
 #. :src: bpy.types.NWPrincipledPreferences.specular
 msgid "Naming components for specular maps"
@@ -143440,11 +143440,11 @@ msgstr "Độ dày bề mặt được sử dụng để phát hiện sự giao 
 
 #. :src: bpy.types.RaytraceEEVEE.trace_max_roughness
 msgid "Raytrace Max Roughness"
-msgstr "Độ Nhám Tối Đa của Raytrace"
+msgstr "Độ Thô Ráp Tối Đa của Raytrace"
 
 #. :src: bpy.types.RaytraceEEVEE.trace_max_roughness
 msgid "Maximum roughness to use the tracing pipeline for. Higher roughness surfaces will use fast GI approximation. A value of 1 will disable fast GI approximation."
-msgstr "Độ nhám tối đa để sử dụng cho quy trình dò tia. Các bề mặt có độ nhám cao hơn sẽ sử dụng phép xấp xỉ GI nhanh. Giá trị 1 sẽ tắt tính xấp xỉ GI nhanh đi."
+msgstr "Độ thô ráp tối đa để sử dụng cho quy trình dò tia. Các bề mặt có độ thô ráp cao hơn sẽ sử dụng phép xấp xỉ GI nhanh. Giá trị 1 sẽ tắt tính xấp xỉ GI nhanh đi."
 
 #. :src: bpy.types.RaytraceEEVEE.use_backface_hit
 msgid "Hit Backfaces"
@@ -146142,7 +146142,7 @@ msgstr "Rung lắc vị trí máy quay phim để tạo hiệu ứng làm mờ c
 
 #. :src: bpy.types.SceneEEVEE.use_fast_gi
 msgid "Use faster global illumination technique for high roughness surfaces"
-msgstr "Sử dụng kỹ thuật chiếu sáng toàn cầu nhanh hơn cho các bề mặt có độ nhám cao"
+msgstr "Sử dụng kỹ thuật chiếu sáng toàn cầu nhanh hơn cho các bề mặt có độ thô ráp cao"
 
 #. :src: bpy.types.SceneEEVEE.use_overscan
 msgid "Internally render past the image border to avoid screen-space effects disappearing"
@@ -153430,7 +153430,7 @@ msgstr "Hệ Số Ráp"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.rough_factor
 msgid "Amount texture affects child roughness"
-msgstr "Lượng chất liệu ảnh hưởng độ ráp của con cái"
+msgstr "Lượng chất liệu ảnh hưởng độ thô ráp của con cái"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.size_factor
 msgid "Size Factor"
@@ -157951,7 +157951,7 @@ msgstr "Khử Nhiễu Pháp Tuyến"
 #. :src: bpy.types.View3DShading.render_pass:'DENOISING_ROUGHNESS'
 msgctxt "Render Layer"
 msgid "Denoising Roughness"
-msgstr "Loại bỏ nhiễu độ nhám"
+msgstr "Loại bỏ nhiễu độ thô ráp"
 
 #. :src: bpy.types.View3DShading.render_pass:'DIFFUSE_ALBEDO'
 msgctxt "Render Layer"
@@ -163947,7 +163947,7 @@ msgstr "Xác Suất Hướng Dẫn"
 
 #: scripts/addons_core/cycles/engine.py:281
 msgid "Guiding Average Roughness"
-msgstr "Độ Nhám Trung Bình của Hướng Dẫn"
+msgstr "Độ Thô Ráp Trung Bình của Hướng Dẫn"
 
 #: scripts/addons_core/cycles/engine.py:253
 msgid "Noisy Shadow Catcher"
@@ -164258,7 +164258,7 @@ msgstr "Cửa Chập Quét Mành"
 
 #: scripts/addons_core/cycles/ui.py:825
 msgid "Roughness Threshold"
-msgstr "Giới Hạn của Độ Ráp"
+msgstr "Giới Hạn của Độ Thô Ráp"
 
 #: scripts/addons_core/cycles/ui.py:920
 msgid "Auto Generate"
@@ -164432,7 +164432,7 @@ msgstr "Đi Theo Phản Xạ"
 #: scripts/addons_core/cycles/ui.py:1098
 #: scripts/startup/bl_ui/properties_view_layer.py:147
 msgid "Albedo Roughness Weighting"
-msgstr "Cân Trọng Albedo theo Độ Nhám"
+msgstr "Cân Trọng Albedo theo Độ Thô Ráp"
 
 #: scripts/addons_core/cycles/ui.py:1154
 #: source/blender/nodes/shader/nodes/node_shader_volume_coefficients.cc:42
@@ -169272,7 +169272,7 @@ msgstr "Số Lượng Hiệu Ứng Viên"
 
 #: scripts/startup/bl_ui/properties_particle.py:2129
 msgid "Roughness End"
-msgstr "Độ Ráp/Rối ở Đỉnh"
+msgstr "Độ Thô Ráp ở Đỉnh"
 
 #: scripts/startup/bl_ui/properties_particle.py:2219
 msgid "Strand Shape"
@@ -201668,11 +201668,11 @@ msgstr "Màng Mỏng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair.cc:28
 msgid "RoughnessU"
-msgstr "Độ Nhám U"
+msgstr "Độ Thô Ráp U"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair.cc:33
 msgid "RoughnessV"
-msgstr "Độ Nhám V"
+msgstr "Độ Thô Ráp V"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:49
 msgid "Melanin"
@@ -201684,7 +201684,7 @@ msgstr "Độ Đỏ của Mêlanin"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:94
 msgid "Radial Roughness"
-msgstr "Độ Nhám Tỏa Tròn"
+msgstr "Độ Thô Ráp Tỏa Tròn"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:100
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:242
@@ -201697,7 +201697,7 @@ msgstr "Ngẫu Nhiên Hóa Màu Sắc"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:135
 msgid "Random Roughness"
-msgstr "Ngẫu Nhiên Hóa Độ Nhám"
+msgstr "Ngẫu Nhiên Hóa Độ Thô Ráp"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:161
 msgid "Secondary Reflection"
@@ -201733,7 +201733,7 @@ msgstr "Độ thô ráp của tóc. Giá trị thấp dẫn đến diện mạo 
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:105
 msgid "Simulate a shiny coat by reducing the roughness to the given factor only for the first light bounce (diffuse). Range [0, 1] is equivalent to a reduction of [0%, 100%] of the original roughness"
-msgstr "Mô phỏng một lớp sơn tráng bóng bằng cách giảm độ nhám xuống thành hệ số đã cho duy trong lần bật nẩy ánh sáng đầu tiên (khuếch tán). Phạm vi [0, 1] tương đương với mức giảm [0%, 100%] độ nhám ban đầu"
+msgstr "Mô phỏng một lớp sơn tráng bóng bằng cách giảm độ thô ráp xuống thành hệ số đã cho duy trong lần bật nẩy ánh sáng đầu tiên (khuếch tán). Phạm vi [0, 1] tương đương với mức giảm [0%, 100%] độ thô ráp ban đầu"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:114
 msgid "Index of refraction determines how much the ray is bent. At 1.0 rays pass straight through like in a transparent material; higher values cause larger deflection in angle. Default value is 1.55 (the IOR of keratin)"
@@ -201749,7 +201749,7 @@ msgstr "Thay đổi nồng độ melanin cho từng sợi một"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:140
 msgid "Vary roughness values for each strand"
-msgstr "Thay đổi giá trị độ nhám cho từng sợi một"
+msgstr "Thay đổi giá trị độ thô ráp cho từng sợi một"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:148
 msgid "Optional factor for modulating the first light bounce off the hair surface. The color of this component is always white. Keep this 1.0 for physical correctness"
@@ -201789,7 +201789,7 @@ msgstr "Phần ảo trong chỉ số khúc xạ của chất dẫn điện, thư
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_metallic.cc:53
 msgid "Microfacet roughness of the surface (0.0 is a perfect mirror reflection, 1.0 is completely rough)"
-msgstr "Độ nhám của mặt vi mô (0.0 là phản chiếu gương hoàn hảo, 1.0 là hoàn toàn nhám)"
+msgstr "Độ thô ráp của mặt vi mô (0.0 là phản chiếu gương hoàn hảo, 1.0 là hoàn toàn nhám)"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_metallic.cc:61
 msgid "Amount of anisotropy for reflection. Higher values give elongated highlights along the tangent direction"
@@ -201801,7 +201801,7 @@ msgstr "Tường mỏng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:93
 msgid "Diffuse Roughness"
-msgstr "Độ Nhám của Khuếch Tán"
+msgstr "Độ Thô Ráp của Khuếch Tán"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:115
 msgid "Subsurface Weight"
@@ -201845,7 +201845,7 @@ msgstr "Trọng Lượng của Lớp Tráng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:253
 msgid "Coat Roughness"
-msgstr "Độ Nhám của Lớp Tráng"
+msgstr "Độ Thô Ráp của Lớp Tráng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:261
 msgid "Coat IOR"
@@ -201861,7 +201861,7 @@ msgstr "Trọng Lượng của Ánh Bóng Loáng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:293
 msgid "Sheen Roughness"
-msgstr "Độ Nhám của Ánh Bóng Loáng"
+msgstr "Độ Thô Ráp của Ánh Bóng Loáng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:312
 #: source/blender/nodes/shader/nodes/node_shader_volume_principled.cc:39
@@ -201898,7 +201898,7 @@ msgstr "Pha trộn giữa mô hình vật liệu điện môi và kim loại. �
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:60
 msgid "Specifies microfacet roughness of the surface for specular reflection and transmission (0.0 is a perfect mirror reflection, 1.0 is completely rough)"
-msgstr "Chỉ định độ nhám mặt vi mô của bề mặt cho phản chiếu đều và truyền xạ (0.0 là phản quang đối xứng hoàn hảo (gương), 1.0 là hoàn toàn thô nhám)"
+msgstr "Chỉ định độ thô ráp mặt vi mô của bề mặt cho phản chiếu đều và truyền xạ (0.0 là phản quang đối xứng hoàn hảo (gương), 1.0 là hoàn toàn thô nhám)"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:68
 msgid "Index of Refraction (IOR) for specular reflection and transmission. For most materials, the IOR is between 1.0 (vacuum and air) and 4.0 (germanium). The default value of 1.5 is a good approximation for glass"
@@ -201914,7 +201914,7 @@ msgstr "Một cấu trúc mỏng có cùng vật liệu ở cả hai mặt, hữ
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:98
 msgid "Specifies microfacet roughness of the diffuse base (0.0 is perfect lambertian reflection, 1.0 is completely rough)"
-msgstr "Chỉ định độ nhám của mặt vi mô của nền khuếch tán (0.0 là phản xạ Lambertian hoàn hảo, 1.0 là hoàn toàn nhám)"
+msgstr "Chỉ định độ thô ráp của mặt vi mô của nền khuếch tán (0.0 là phản xạ Lambertian hoàn hảo, 1.0 là hoàn toàn nhám)"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:121
 msgid "Blend between diffuse surface and subsurface scattering. Typically should be zero or one (either fully diffuse or subsurface)"
@@ -201973,7 +201973,7 @@ msgstr "Điều khiển cường độ của lớp tráng, cả độ phản chi
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:259
 msgid "The roughness of the coat layer"
-msgstr "Độ nhám của lớp tráng"
+msgstr "Độ thô ráp của lớp tráng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:266
 msgid "The Index of Refraction (IOR) of the coat layer (affects its reflectivity as well as the falloff of coat tinting)"
@@ -201989,7 +201989,7 @@ msgstr "Cường độ của tầng lớp nước láng bóng, mô phỏng các 
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:299
 msgid "Roughness of the sheen layer. Low and high roughness values produce fuzzy or dusty appearance, respectively"
-msgstr "Độ nhám của nước láng bóng. Giá trị độ nhám thấp tạo ra diện mạo có lông tơ mịn, còn giá trị cao tạo ra diện mạo bám bụi"
+msgstr "Độ thô ráp của nước láng bóng. Giá trị độ thô ráp thấp tạo ra diện mạo có lông tơ mịn, còn giá trị cao tạo ra diện mạo bám bụi"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:307
 msgid "Color of the sheen reflection"
@@ -202097,7 +202097,7 @@ msgstr "Lớp Tráng Bóng Trong"
 
 #: source/blender/nodes/shader/nodes/node_shader_eevee_specular.cc:40
 msgid "Clear Coat Roughness"
-msgstr "Độ Nhám của Lớp Tráng Bóng Trong"
+msgstr "Độ Thô Ráp của Lớp Tráng Bóng Trong"
 
 #: source/blender/nodes/shader/nodes/node_shader_eevee_specular.cc:45
 msgid "Clear Coat Normal"
@@ -202193,7 +202193,7 @@ msgstr "Pháp tuyến dùng để tính toán. Theo mặc định là pháp tuy�
 
 #: source/blender/nodes/shader/nodes/node_shader_light_evaluation.cc:34
 msgid "Evaluation roughness. Used for reflection factor"
-msgstr "Đánh giá độ nhám. Được sử dụng để xác định hệ số phản xạ"
+msgstr "Đánh giá độ thô ráp. Được sử dụng để xác định hệ số phản xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_evaluation.cc:37
 msgid "Shading reflection factor, scaled by PI"
@@ -202654,7 +202654,7 @@ msgstr "Tỷ Lệ Chi Tiết"
 
 #: source/blender/nodes/shader/nodes/node_shader_tex_wave.cc:57
 msgid "Detail Roughness"
-msgstr "Mức Rối của Chi Tiết"
+msgstr "Mức Thô Ráp của Chi Tiết"
 
 #: source/blender/nodes/shader/nodes/node_shader_tex_wave.cc:41
 msgid "Overall texture scale"
@@ -205561,7 +205561,7 @@ msgstr "Độ thô"
 
 #. :src: Socket description from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "Emulsion roughness, also adds grain clamping"
-msgstr "Độ nhám của lớp nhũ tương, đồng thời bổ sung giới hạn hạt"
+msgstr "Độ thô ráp của lớp nhũ tương, đồng thời bổ sung giới hạn hạt"
 
 #. :src: Socket name from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "Custom Controls"
