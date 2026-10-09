@@ -62581,7 +62581,7 @@ msgstr "Cộng thêm Bộ Tô Bóng"
 #: scripts/startup/bl_ui/properties_view_layer.py:119
 #: source/blender/nodes/shader/nodes/node_shader_eevee_specular.c:43
 msgid "Ambient Occlusion"
-msgstr "Tính Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Độ Che Khuất Ánh Sáng Môi Trường"
 
 #. :src: bpy.types.ShaderNodeAmbientOcclusion.inside
 msgid "Trace rays towards the inside of the object"
@@ -109102,11 +109102,11 @@ msgstr "Phương pháp ước tính GI nhanh"
 
 #. :src: bpy.types.CyclesRenderSettings.fast_gi_method:'REPLACE'
 msgid "Replace global illumination with ambient occlusion after a specified number of bounces"
-msgstr "Thay thế ánh sáng toàn cầu bằng tính hấp thụ quang xạ môi trường sau một số lần bật nảy chỉ định nào đó"
+msgstr "Thay thế ánh sáng toàn cầu bằng độ che khuất ánh sáng môi trường sau một số lần bật nảy chỉ định nào đó"
 
 #. :src: bpy.types.CyclesRenderSettings.fast_gi_method:'ADD'
 msgid "Add ambient occlusion to diffuse surfaces"
-msgstr "Thêm tính hấp thụ quang xạ môi trường (THTQXMT) vào các bề mặt khuếch tán"
+msgstr "Thêm độ che khuất ánh sáng môi trường (THTQXMT) vào các bề mặt khuếch tán"
 
 #. :src: bpy.types.CyclesRenderSettings.feature_set
 msgid "Feature Set"
@@ -109545,7 +109545,7 @@ msgstr "Cho phép các vật thể bị loại trừ tùy theo khoảng cách t�
 
 #. :src: bpy.types.CyclesRenderSettings.use_fast_gi
 msgid "Approximate diffuse indirect light with background tinted ambient occlusion. This provides fast alternative to full global illumination, for interactive viewport rendering or final renders with reduced quality"
-msgstr "Ước chừng ánh sáng gián tiếp khuếch tán với màu nền nhuốm tính hấp thụ quang xạ môi trường (AO). Phương pháp này cung cấp một phong cách thay thế cho sự chiếu sáng toàn cầu đầy đủ. Dành cho quá trình kết xuất cổng chiếu tương tác hoặc kết xuất cuối cùng với chất lượng thấp"
+msgstr "Ước chừng ánh sáng gián tiếp khuếch tán với màu nền nhuốm độ che khuất ánh sáng môi trường (AO). Phương pháp này cung cấp một phong cách thay thế cho sự chiếu sáng toàn cầu đầy đủ. Dành cho quá trình kết xuất cổng chiếu tương tác hoặc kết xuất cuối cùng với chất lượng thấp"
 
 #. :src: bpy.types.CyclesRenderSettings.use_layer_samples
 msgid "Layer Samples"
@@ -110646,7 +110646,7 @@ msgstr "Thiên lệch về phía các bề mặt nằm xa hơn vật thể (tron
 
 #. :src: bpy.types.RenderSettings.bake_samples
 msgid "Number of samples used for ambient occlusion baking from multires"
-msgstr "Số mẫu vật sử dụng cho quá trình nướng tính hấp thụ quang xạ môi trường từ đa phân giải"
+msgstr "Số mẫu vật sử dụng cho quá trình nướng độ che khuất ánh sáng môi trường từ đa phân giải"
 
 #. :src: bpy.types.RenderSettings.bake_type
 msgid "Choose shading information to bake into the image"
@@ -112446,12 +112446,12 @@ msgstr "32 điểm ảnh"
 
 #. :src: bpy.types.SceneEEVEE.gtao_distance
 msgid "Distance of object that contribute to the ambient occlusion effect"
-msgstr "Khoảng cách của vật thể đóng góp vào hiệu ứng tính hấp thụ quang xạ môi trường"
+msgstr "Khoảng cách của vật thể đóng góp vào hiệu ứng độ che khuất ánh sáng môi trường"
 
 #. :src: bpy.types.SceneEEVEE.gtao_factor
 #. :src: bpy.types.WorldLighting.ao_factor
 msgid "Factor for ambient occlusion blending"
-msgstr "Hệ số pha trộn tính hấp thụ quang xạ môi trường"
+msgstr "Hệ số pha trộn độ che khuất ánh sáng môi trường"
 
 #. :src: bpy.types.SceneEEVEE.gtao_quality
 #. :src: bpy.types.SceneEEVEE.ssr_quality
@@ -123010,11 +123010,11 @@ msgstr "Chiều dài của các tia xạ, xác định khoảng cách các bề 
 
 #. :src: bpy.types.WorldLighting.use_ambient_occlusion
 msgid "Use Ambient Occlusion"
-msgstr "Dùng Tính Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường"
 
 #. :src: bpy.types.WorldLighting.use_ambient_occlusion
 msgid "Use Ambient Occlusion to add shadowing based on distance between objects"
-msgstr "Dùng Tính Hấp Thụ Quang Xạ Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các vật thể"
+msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các vật thể"
 
 #. :src: bpy.types.WorldMistSettings
 msgid "World Mist"

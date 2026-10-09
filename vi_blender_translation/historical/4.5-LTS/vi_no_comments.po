@@ -37901,7 +37901,7 @@ msgid "Add two Shaders together"
 msgstr "Thêm hai Bộ Tô Bóng cùng với nhau"
 
 msgid "Ambient Occlusion"
-msgstr "Tính Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Độ Che Khuất Ánh Sáng Môi Trường"
 
 msgid ""
 "Compute how much the hemisphere above the shading point is occluded, for example to add weathering effects to corners.\n"
@@ -74310,10 +74310,10 @@ msgid "Fast GI approximation method"
 msgstr "Phương pháp ước tính GI nhanh"
 
 msgid "Replace global illumination with ambient occlusion after a specified number of bounces"
-msgstr "Thay thế ánh sáng toàn cầu bằng tính hấp thụ quang xạ môi trường sau một số lần bật nảy chỉ định nào đó"
+msgstr "Thay thế ánh sáng toàn cầu bằng độ che khuất ánh sáng môi trường sau một số lần bật nảy chỉ định nào đó"
 
 msgid "Add ambient occlusion to diffuse surfaces"
-msgstr "Thêm tính hấp thụ quang xạ môi trường (THTQXMT) vào các bề mặt khuếch tán"
+msgstr "Thêm độ che khuất ánh sáng môi trường (THTQXMT) vào các bề mặt khuếch tán"
 
 msgid "Feature set to use for rendering"
 msgstr "Sử dụng bộ chức năng nào khi kết xuất"
@@ -74658,7 +74658,7 @@ msgid "Allow objects to be culled based on the distance from camera"
 msgstr "Cho phép các đối tượng bị loại trừ ra dựa trên khoảng cách từ máy quay phim đến"
 
 msgid "Approximate diffuse indirect light with background tinted ambient occlusion. This provides fast alternative to full global illumination, for interactive viewport rendering or final renders with reduced quality"
-msgstr "Ước tính ánh sáng gián tiếp khuếch tán với nền nhuốm tính hấp thụ quang xạ môi trường. Phương pháp này cung cấp một phương cách thay thế nhanh chóng so với sự chiếu sáng toàn cầu đầy đủ, dành cho quá trình kết xuất cổng nhìn tương tác hoặc kết xuất cuối cùng với chất lượng thấp"
+msgstr "Ước tính ánh sáng gián tiếp khuếch tán với nền nhuốm độ che khuất ánh sáng môi trường. Phương pháp này cung cấp một phương cách thay thế nhanh chóng so với sự chiếu sáng toàn cầu đầy đủ, dành cho quá trình kết xuất cổng nhìn tương tác hoặc kết xuất cuối cùng với chất lượng thấp"
 
 msgid "Guiding"
 msgstr "Hướng Dẫn"
@@ -76078,7 +76078,7 @@ msgid "Algorithm to generate the margin"
 msgstr "Thuật toán sinh tạo lề"
 
 msgid "Number of samples used for ambient occlusion baking from multires"
-msgstr "Số mẫu vật sử dụng cho quá trình nướng tính hấp thụ quang xạ môi trường từ đa phân giải"
+msgstr "Số mẫu vật sử dụng cho quá trình nướng độ che khuất ánh sáng môi trường từ đa phân giải"
 
 msgid "Choose shading information to bake into the image"
 msgstr "Chọn thông tin về tô bóng để nướng thành hình ảnh"
@@ -77389,7 +77389,7 @@ msgid "If non-zero, the maximum distance at which other surfaces will contribute
 msgstr "Nếu khác 0 thì là khoảng cách tối đa mà các bề mặt khác sẽ đóng góp vào phép tính xấp xỉ GI nhanh"
 
 msgid "Use ambient occlusion instead of full global illumination"
-msgstr "Sử dụng tính hấp thụ quang xạ môi trường thay vì sự chiếu sáng toàn cầu ở mức toàn phần"
+msgstr "Sử dụng độ che khuất ánh sáng môi trường thay vì sự chiếu sáng toàn cầu ở mức toàn phần"
 
 msgid "Global Illumination"
 msgstr "Chiếu Sáng Toàn Cầu"
@@ -77422,13 +77422,13 @@ msgid "Far Thickness"
 msgstr "Độ Dày Xa"
 
 msgid "Angular thickness of the surfaces when computing fast GI and ambient occlusion. Reduces energy loss and missing occlusion of far geometry."
-msgstr "Độ dày góc của bề mặt khi tính toán GI nhanh và tính hấp thụ quang xạ môi trường. Giảm thiểu sự mất mát năng lượng và tính hấp thụ quang xạ môi trường bị mất mát của các hình học ở xa."
+msgstr "Độ dày góc của bề mặt khi tính toán GI nhanh và độ che khuất ánh sáng môi trường. Giảm thiểu sự mất mát năng lượng và độ che khuất ánh sáng môi trường bị mất mát của các hình học ở xa."
 
 msgid "Near Thickness"
 msgstr "Độ Dày Gần"
 
 msgid "Geometric thickness of the surfaces when computing fast GI and ambient occlusion. Reduces light leaking and missing contact occlusion."
-msgstr "Độ dày hình học của bề mặt khi tính toán GI nhanh và tính hấp thụ quang xạ môi trường. Giảm thiểu rò rỉ ánh sáng và sự mất mát tính hấp thụ quang xạ môi trường tiếp xúc."
+msgstr "Độ dày hình học của bề mặt khi tính toán GI nhanh và độ che khuất ánh sáng môi trường. Giảm thiểu rò rỉ ánh sáng và sự mất mát độ che khuất ánh sáng môi trường tiếp xúc."
 
 msgid "Cubemap Size"
 msgstr "Kích Thước Bản Đồ Lập Phương"
@@ -77488,7 +77488,7 @@ msgid "64 px"
 msgstr "64 điểm ảnh"
 
 msgid "Distance of object that contribute to the ambient occlusion effect"
-msgstr "Khoảng cách của đối tượng đóng góp vào hiệu ứng tính hấp thụ quang xạ môi trường"
+msgstr "Khoảng cách của đối tượng đóng góp vào hiệu ứng độ che khuất ánh sáng môi trường"
 
 msgid "Precision of the horizon search"
 msgstr "Độ chính xác của quá trình lùng tìm đường chân trời"
@@ -85882,7 +85882,7 @@ msgid "Lighting for a World data-block"
 msgstr "Ánh sáng cho khối dữ liệu Thế Giới"
 
 msgid "Factor for ambient occlusion blending"
-msgstr "Hệ số pha trộn tính hấp thụ quang xạ môi trường"
+msgstr "Hệ số pha trộn độ che khuất ánh sáng môi trường"
 
 msgid "Length of rays, defines how far away other faces give occlusion effect"
 msgstr "Chiều dài của các tia xạ, xác định khoảng cách các mặt khác cách xa là bao nhiêu, trước khi có hiệu ứng mờ khuất đi"

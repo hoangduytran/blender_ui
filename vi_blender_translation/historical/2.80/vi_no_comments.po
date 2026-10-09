@@ -786,7 +786,7 @@ msgid "None"
 msgstr "Không Có"
 
 msgid "Ambient Occlusion"
-msgstr "Tính Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Độ Che Khuất Ánh Sáng Môi Trường"
 
 msgid "Emit"
 msgstr "Phát Xạ"
@@ -849,7 +849,7 @@ msgid "Clear Images before baking (internal only)"
 msgstr "Xóa các Hình Ảnh trước khi nướng (chỉ dùng cho chế độ nội bộ)"
 
 msgid "Add ambient occlusion contribution"
-msgstr "Thêm sự đóng góp của Tính Hấp Thụ Quang Xạ Môi Trường (THTQXMT)"
+msgstr "Thêm sự đóng góp của Độ Che Khuất Ánh Sáng Môi Trường (THTQXMT)"
 
 msgid "Color the pass"
 msgstr "Tô màu cho lượt"
@@ -8938,19 +8938,19 @@ msgid "Settings for GPU based compositing"
 msgstr "Những sắp đặt đối với quá trình tổng hợp dùng GPU"
 
 msgid "Screen Space Ambient Occlusion settings"
-msgstr "Sắp đặt về Tính Hấp Thụ Quang Xạ Môi Trường của Không Gian Màn Hình"
+msgstr "Sắp đặt về Độ Che Khuất Ánh Sáng Môi Trường của Không Gian Màn Hình"
 
 msgid "SSAO"
 msgstr "THTQXMT"
 
 msgid "Use screen space ambient occlusion of field on viewport"
-msgstr "Dùng tính hấp thụ quang xạ môi trường của không gian màn hình trên cổng nhìn"
+msgstr "Dùng độ che khuất ánh sáng môi trường của không gian màn hình trên cổng nhìn"
 
 msgid "GPU SSAO"
 msgstr "THTQXMT Dùng GPU"
 
 msgid "Settings for GPU based screen space ambient occlusion"
-msgstr "Sắp đặt về tính hấp thụ quang xạ môi trường của không gian màn hình dùng GPU"
+msgstr "Sắp đặt về độ che khuất ánh sáng môi trường của không gian màn hình dùng GPU"
 
 msgid "Attenuation"
 msgstr "Độ Suy Yếu"
@@ -8959,7 +8959,7 @@ msgid "Attenuation constant"
 msgstr "Hằng số suy yếu"
 
 msgid "Color for screen space ambient occlusion effect"
-msgstr "Màu cho hiệu ứng Tính Hấp Thụ Quang Xạ Môi Trường của Không Gian Màn Hình"
+msgstr "Màu cho hiệu ứng Độ Che Khuất Ánh Sáng Môi Trường của Không Gian Màn Hình"
 
 msgid "Distance of object that contribute to the SSAO effect"
 msgstr "Khoảng cách của vật thể đóng góp vào hiệu ứng THTQXMT"
@@ -51902,7 +51902,7 @@ msgid "AO Bounces"
 msgstr "Sự Bật Nẩy của THTMT"
 
 msgid "Approximate indirect light with background tinted ambient occlusion at the specified bounce, 0 disables this feature"
-msgstr "Ước tính ánh sáng gián tiếp bằng tính hấp thụ quang xạ môi trường (ambient occlusion) được nhuộm sắc thái theo màu nền tại lần bật nẩy nhất định, đặt bằng 0 để tắt tính năng này"
+msgstr "Ước tính ánh sáng gián tiếp bằng độ che khuất ánh sáng môi trường (ambient occlusion) được nhuộm sắc thái theo màu nền tại lần bật nẩy nhất định, đặt bằng 0 để tắt tính năng này"
 
 msgid "AO Bounces Render"
 msgstr "Kết Xuất sự Bật Nẩy của THTMT"
@@ -51911,7 +51911,7 @@ msgid "Ambient Occlusion Samples"
 msgstr "Lượng Mẫu Vật THTQXMT"
 
 msgid "Number of ambient occlusion samples to render for each AA sample"
-msgstr "Lượng mẫu vật của tính hấp thụ quang xạ môi trường để kết xuất dành cho mỗi mẫu vật Khử Răng Cưa"
+msgstr "Lượng mẫu vật của độ che khuất ánh sáng môi trường để kết xuất dành cho mỗi mẫu vật Khử Răng Cưa"
 
 msgid "Bake Type"
 msgstr "Thể Loại Nướng"
@@ -53015,7 +53015,7 @@ msgid "Bias towards faces further away from the object (in blender units)"
 msgstr "Thiên lệch về phía các bề mặt nằm xa hơn vật thể (trong đơn vị Blender)"
 
 msgid "Number of samples used for ambient occlusion baking from multires"
-msgstr "Số mẫu vật sử dụng cho quá trình nướng tính hấp thụ quang xạ môi trường từ đa phân giải"
+msgstr "Số mẫu vật sử dụng cho quá trình nướng độ che khuất ánh sáng môi trường từ đa phân giải"
 
 msgid "Choose shading information to bake into the image"
 msgstr "Chọn thông tin về tô bóng để nướng thành hình ảnh"
@@ -54335,10 +54335,10 @@ msgid "32px"
 msgstr "32 điểm ảnh"
 
 msgid "Distance of object that contribute to the ambient occlusion effect"
-msgstr "Khoảng cách của đối tượng đóng góp vào hiệu ứng tính hấp thụ quang xạ môi trường"
+msgstr "Khoảng cách của đối tượng đóng góp vào hiệu ứng độ che khuất ánh sáng môi trường"
 
 msgid "Factor for ambient occlusion blending"
-msgstr "Hệ số pha trộn tính hấp thụ quang xạ môi trường"
+msgstr "Hệ số pha trộn độ che khuất ánh sáng môi trường"
 
 msgid "Trace Precision"
 msgstr "Độ Chính Xác trong Dò Tìm"
@@ -61246,10 +61246,10 @@ msgid "Length of rays, defines how far away other faces give occlusion effect"
 msgstr "Chiều dài của các tia xạ, xác định khoảng cách các mặt khác cách xa là bao nhiêu, trước khi có hiệu ứng mờ khuất đi"
 
 msgid "Use Ambient Occlusion"
-msgstr "Dùng Tính Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường"
 
 msgid "Use Ambient Occlusion to add shadowing based on distance between objects"
-msgstr "Dùng Tính Hấp Thụ Quang Xạ Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các vật thể"
+msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các vật thể"
 
 msgid "World Mist"
 msgstr "Sương Mù Thế Giới"
@@ -70045,7 +70045,7 @@ msgid "No objects found to bake from"
 msgstr "Không tìm thấy đối tượng nào để dùng cho quá trình nướng"
 
 msgid "Combined bake pass Ambient Occlusion contribution requires an enabled light pass (bake the Ambient Occlusion pass type instead)"
-msgstr "Lượt nướng kết hợp có sự đóng góp của Tính Hấp Thụ Quang Xạ Môi Trường đòi hỏi một lượt về ánh sáng (hãy nướng lượt về thể loại Tính Hấp Thụ Quang Xạ Môi Trường thay vì vậy)"
+msgstr "Lượt nướng kết hợp có sự đóng góp của Độ Che Khuất Ánh Sáng Môi Trường đòi hỏi một lượt về ánh sáng (hãy nướng lượt về thể loại Độ Che Khuất Ánh Sáng Môi Trường thay vì vậy)"
 
 msgid "Combined bake pass requires Emit, or a light pass with Direct or Indirect contributions enabled"
 msgstr "Lượt nướng kết hợp đòi hỏi sự đóng góp của Phát Xạ, hoặc sự đóng góp của một lượt về ánh sáng với Trực Tiếp hoặc Gián Tiếp"

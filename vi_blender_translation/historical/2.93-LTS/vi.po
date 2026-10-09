@@ -378,14 +378,14 @@ msgstr "Tên của biến số AOV"
 #: scripts/startup/bl_ui/properties_physics_rigidbody.py:69
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:379
 #: scripts/startup/bl_ui/properties_physics_softbody.py:256
+#: scripts/startup/bl_ui/properties_texture.py:149
 #: scripts/startup/bl_ui/properties_texture.py:199
 #: scripts/startup/bl_ui/properties_texture.py:240
 #: scripts/startup/bl_ui/properties_texture.py:274
 #: scripts/startup/bl_ui/properties_texture.py:348
-#: scripts/startup/bl_ui/properties_texture.py:149
 #: scripts/startup/bl_ui/space_clip.py:588
-#: scripts/startup/bl_ui/space_view3d.py:6341
 #: scripts/startup/bl_ui/space_view3d.py:5922
+#: scripts/startup/bl_ui/space_view3d.py:6341
 #: source/blender/editors/space_image/image_buttons.c:903
 #: source/blender/editors/space_node/drawnode.c:724
 #: source/blender/gpencil_modifiers/intern/MOD_gpencilhook.c:394
@@ -3981,7 +3981,7 @@ msgstr "Không Có"
 #: scripts/startup/bl_ui/properties_view_layer.py:119
 #: source/blender/nodes/shader/nodes/node_shader_eevee_specular.c:43
 msgid "Ambient Occlusion"
-msgstr "Tính Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Độ Che Khuất Ánh Sáng Môi Trường"
 
 #. :src: bpy.types.BakeSettings.pass_filter:'EMIT'
 #. :src: bpy.types.BakeSettings.use_pass_emit
@@ -4248,7 +4248,7 @@ msgstr "Xóa các Hình Ảnh trước khi nướng (chỉ dùng cho chế độ
 
 #. :src: bpy.types.BakeSettings.use_pass_ambient_occlusion
 msgid "Add ambient occlusion contribution"
-msgstr "Thêm sự đóng góp của Tính Hấp Thụ Quang Xạ Môi Trường (THTQXMT)"
+msgstr "Thêm sự đóng góp của Độ Che Khuất Ánh Sáng Môi Trường (THTQXMT)"
 
 #. :src: bpy.types.BakeSettings.use_pass_color
 msgid "Color the pass"
@@ -4563,10 +4563,10 @@ msgstr "Độ xoay nghiêng trong Khung Nhìn 3D"
 #. :src: bpy.types.SplinePoint.weight_softbody
 #. :src: bpy.types.UnifiedPaintSettings.weight
 #. :src: bpy.types.VertexGroupElement.weight
-#: scripts/startup/bl_ui/properties_constraint.py:1073
 #: scripts/startup/bl_ui/properties_constraint.py:907
 #: scripts/startup/bl_ui/properties_constraint.py:923
 #: scripts/startup/bl_ui/properties_constraint.py:938
+#: scripts/startup/bl_ui/properties_constraint.py:1073
 #: scripts/startup/bl_ui/properties_data_gpencil.py:355
 #: scripts/startup/bl_ui/properties_data_mesh.py:284
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1133
@@ -5708,8 +5708,8 @@ msgstr "Chạy trốn tới khoảng cách này"
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:725
 #: scripts/startup/bl_ui/properties_texture.py:491
 #: scripts/startup/bl_ui/space_userpref.py:443
-#: scripts/startup/bl_ui/space_view3d.py:7480
 #: scripts/startup/bl_ui/space_view3d.py:489
+#: scripts/startup/bl_ui/space_view3d.py:7480
 #: source/blender/gpencil_modifiers/intern/MOD_gpencilarray.c:392
 #: source/blender/modifiers/intern/MOD_array.c:900
 #: source/blender/modifiers/intern/MOD_array.c:948
@@ -6105,16 +6105,16 @@ msgstr "Các quy tắc được đánh giá từ trên xuống dưới (chỉ qu
 #. :src: bpy.types.BrushTextureSlot.use_random
 #. :src: bpy.types.View3DShading.color_type:'RANDOM'
 #. :src: bpy.types.View3DShading.wireframe_color_type:'RANDOM'
-#: scripts/startup/bl_ui/properties_paint_common.py:1096
 #: scripts/startup/bl_ui/properties_paint_common.py:303
-#: scripts/startup/bl_ui/properties_paint_common.py:1059
 #: scripts/startup/bl_ui/properties_paint_common.py:1055
+#: scripts/startup/bl_ui/properties_paint_common.py:1059
+#: scripts/startup/bl_ui/properties_paint_common.py:1096
+#: scripts/startup/bl_ui/properties_particle.py:334
 #: scripts/startup/bl_ui/properties_particle.py:473
 #: scripts/startup/bl_ui/properties_particle.py:1359
 #: scripts/startup/bl_ui/properties_particle.py:1702
-#: scripts/startup/bl_ui/properties_particle.py:334
-#: scripts/startup/bl_ui/space_view3d.py:1944
 #: scripts/startup/bl_ui/space_view3d.py:1942
+#: scripts/startup/bl_ui/space_view3d.py:1944
 #: source/blender/modifiers/intern/MOD_particleinstance.c:626
 #: source/blender/modifiers/intern/MOD_particleinstance.c:629
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.c:45
@@ -6174,8 +6174,8 @@ msgstr "Toàn bộ các quy tắc đều được tính trung bình"
 #: scripts/startup/bl_ui/properties_data_light.py:105
 #: scripts/startup/bl_ui/properties_data_mesh.py:523
 #: scripts/startup/bl_ui/properties_view_layer.py:111
-#: scripts/startup/bl_ui/space_sequencer.py:1672
 #: scripts/startup/bl_ui/space_sequencer.py:1450
+#: scripts/startup/bl_ui/space_sequencer.py:1672
 #: scripts/startup/bl_ui/space_userpref.py:420
 #: scripts/startup/bl_ui/space_view3d.py:2150
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:838
@@ -7145,9 +7145,9 @@ msgstr "Lượng làm mịn trong khi đang vẽ"
 #. :src: bpy.types.SpaceUVEditor.display_stretch_type:'ANGLE'
 #. :src: bpy.types.BrushTextureSlot.angle
 #: scripts/addons/viewport_vr_preview.py:283
+#: scripts/startup/bl_ui/properties_paint_common.py:298
 #: scripts/startup/bl_ui/properties_paint_common.py:1048
 #: scripts/startup/bl_ui/properties_paint_common.py:1091
-#: scripts/startup/bl_ui/properties_paint_common.py:298
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:725
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:754
 #: source/blender/nodes/composite/nodes/node_composite_movieclip.c:34
@@ -7313,8 +7313,8 @@ msgstr "Tỷ Lệ Tương Quan"
 #: scripts/startup/bl_ui/properties_data_volume.py:76
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:653
 #: scripts/startup/bl_ui/properties_object.py:90
-#: scripts/startup/bl_ui/properties_paint_common.py:1343
 #: scripts/startup/bl_ui/properties_paint_common.py:1254
+#: scripts/startup/bl_ui/properties_paint_common.py:1343
 #: scripts/startup/bl_ui/properties_workspace.py:49
 #: scripts/startup/bl_ui/space_view3d.py:7258
 #: scripts/startup/bl_ui/space_view3d.py:7295
@@ -8785,8 +8785,8 @@ msgstr "Hình Ảnh và các sắp đặt hiển thị trong nền của Cổng 
 #. :src: bpy.types.View3DOverlay.gpencil_vertex_paint_opacity
 #. :src: bpy.types.View3DOverlay.xray_alpha_bone
 #: scripts/startup/bl_ui/properties_data_empty.py:62
-#: scripts/startup/bl_ui/properties_data_gpencil.py:230
 #: scripts/startup/bl_ui/properties_data_gpencil.py:183
+#: scripts/startup/bl_ui/properties_data_gpencil.py:230
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:472
 #: scripts/startup/bl_ui/space_clip.py:796
 #: scripts/startup/bl_ui/space_dopesheet.py:729
@@ -9284,17 +9284,17 @@ msgstr "Dịch Chuyển"
 #: scripts/startup/bl_ui/properties_material_gpencil.py:213
 #: scripts/startup/bl_ui/properties_material_gpencil.py:226
 #: scripts/startup/bl_ui/properties_object.py:69
-#: scripts/startup/bl_ui/properties_object.py:116
 #: scripts/startup/bl_ui/properties_object.py:77
 #: scripts/startup/bl_ui/properties_object.py:86
+#: scripts/startup/bl_ui/properties_object.py:116
 #: scripts/startup/bl_ui/properties_object.py:120
 #: scripts/startup/bl_ui/properties_physics_common.py:318
 #: scripts/startup/bl_ui/properties_physics_field.py:136
 #: scripts/startup/bl_ui/properties_physics_rigidbody.py:258
 #: scripts/startup/bl_ui/properties_scene.py:89
 #: scripts/startup/bl_ui/space_clip.py:1012
-#: scripts/startup/bl_ui/space_sequencer.py:1747
 #: scripts/startup/bl_ui/space_sequencer.py:1182
+#: scripts/startup/bl_ui/space_sequencer.py:1747
 #: scripts/startup/bl_ui/space_userpref.py:1676
 #: scripts/startup/bl_ui/space_view3d.py:2597
 #: scripts/startup/bl_ui/space_view3d.py:5543
@@ -9437,8 +9437,8 @@ msgstr "Góc xoay hình ảnh nền (chỉ cho góc nhìn trực giao thôi)"
 #: scripts/startup/bl_ui/space_sequencer.py:1175
 #: scripts/startup/bl_ui/space_view3d.py:2600
 #: scripts/startup/bl_ui/space_view3d.py:6042
-#: scripts/startup/bl_ui/space_view3d.py:6668
 #: scripts/startup/bl_ui/space_view3d.py:6109
+#: scripts/startup/bl_ui/space_view3d.py:6668
 #: source/blender/gpencil_modifiers/intern/MOD_gpencilarray.c:431
 #: source/blender/gpencil_modifiers/intern/MOD_gpenciltexture.c:173
 #: source/blender/gpencil_modifiers/intern/MOD_gpenciltexture.c:184
@@ -12287,13 +12287,13 @@ msgstr "Giá trị tối đa cho phạm vi của kênh mục tiêu"
 #. :src: bpy.types.TexMapping.min
 #. :src: bpy.types.WorldMistSettings.intensity
 #: scripts/startup/bl_ui/properties_output.py:381
+#: scripts/startup/bl_ui/properties_physics_fluid.py:184
 #: scripts/startup/bl_ui/properties_physics_fluid.py:448
 #: scripts/startup/bl_ui/properties_physics_fluid.py:500
 #: scripts/startup/bl_ui/properties_physics_fluid.py:927
 #: scripts/startup/bl_ui/properties_physics_fluid.py:932
 #: scripts/startup/bl_ui/properties_physics_fluid.py:937
 #: scripts/startup/bl_ui/properties_physics_fluid.py:952
-#: scripts/startup/bl_ui/properties_physics_fluid.py:184
 #: scripts/startup/bl_ui/space_view3d.py:6347
 #: scripts/startup/bl_ui/space_view3d.py:6352
 #: scripts/startup/bl_ui/space_view3d.py:6359
@@ -12602,8 +12602,8 @@ msgstr "Dùng Xoay Chiều Z của Phụ Huynh"
 #. :src: bpy.types.UVProjectModifier.scale_x
 #. :src: bpy.types.TransformSequence.scale_start_x
 #. :src: bpy.types.SequenceTransform.scale_x
-#: scripts/startup/bl_ui/space_sequencer.py:1743
 #: scripts/startup/bl_ui/space_sequencer.py:1177
+#: scripts/startup/bl_ui/space_sequencer.py:1743
 msgid "Scale X"
 msgstr "Tỷ Lệ X"
 
@@ -12701,10 +12701,10 @@ msgstr "Trục chính cho chuyển động"
 #: scripts/startup/bl_ui/properties_data_camera.py:363
 #: scripts/startup/bl_ui/space_image.py:1247
 #: scripts/startup/bl_ui/space_sequencer.py:1751
-#: scripts/startup/bl_ui/space_view3d.py:6119
 #: scripts/startup/bl_ui/space_view3d.py:157
 #: scripts/startup/bl_ui/space_view3d.py:160
 #: scripts/startup/bl_ui/space_view3d.py:164
+#: scripts/startup/bl_ui/space_view3d.py:6119
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:129
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:216
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:927
@@ -12783,24 +12783,24 @@ msgstr "X"
 #: scripts/startup/bl_ui/properties_data_metaball.py:128
 #: scripts/startup/bl_ui/properties_output.py:121
 #: scripts/startup/bl_ui/properties_output.py:126
-#: scripts/startup/bl_ui/properties_texture.py:517
-#: scripts/startup/bl_ui/properties_texture.py:521
 #: scripts/startup/bl_ui/properties_texture.py:476
 #: scripts/startup/bl_ui/properties_texture.py:485
+#: scripts/startup/bl_ui/properties_texture.py:517
+#: scripts/startup/bl_ui/properties_texture.py:521
 #: scripts/startup/bl_ui/properties_texture.py:716
 #: scripts/startup/bl_ui/space_image.py:1248
 #: scripts/startup/bl_ui/space_node.py:598
+#: scripts/startup/bl_ui/space_sequencer.py:1167
+#: scripts/startup/bl_ui/space_sequencer.py:1178
+#: scripts/startup/bl_ui/space_sequencer.py:1239
 #: scripts/startup/bl_ui/space_sequencer.py:1263
 #: scripts/startup/bl_ui/space_sequencer.py:1740
 #: scripts/startup/bl_ui/space_sequencer.py:1744
 #: scripts/startup/bl_ui/space_sequencer.py:1752
-#: scripts/startup/bl_ui/space_sequencer.py:1239
-#: scripts/startup/bl_ui/space_sequencer.py:1167
-#: scripts/startup/bl_ui/space_sequencer.py:1178
 #: scripts/startup/bl_ui/space_userpref.py:939
 #: scripts/startup/bl_ui/space_userpref.py:988
-#: scripts/startup/bl_ui/space_view3d.py:6120
 #: scripts/startup/bl_ui/space_view3d.py:165
+#: scripts/startup/bl_ui/space_view3d.py:6120
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:130
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:217
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:928
@@ -12858,8 +12858,8 @@ msgstr "Y"
 #: scripts/startup/bl_ui/properties_texture.py:717
 #: scripts/startup/bl_ui/space_node.py:599
 #: scripts/startup/bl_ui/space_userpref.py:940
-#: scripts/startup/bl_ui/space_view3d.py:6121
 #: scripts/startup/bl_ui/space_view3d.py:166
+#: scripts/startup/bl_ui/space_view3d.py:6121
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:131
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:218
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:929
@@ -13770,10 +13770,10 @@ msgstr "Ràng buộc tùy chọn Khóa trục vào tham chiếu Xương hay Mụ
 #. :src: bpy.types.OBJECT_OT_parent_set.type:'BONE'
 #. :src: bpy.types.PoseBone.bone
 #. :src: bpy.types.SpaceProperties.context:'BONE'
+#: scripts/startup/bl_ui/properties_constraint.py:101
 #: scripts/startup/bl_ui/properties_constraint.py:112
 #: scripts/startup/bl_ui/properties_constraint.py:889
 #: scripts/startup/bl_ui/properties_constraint.py:946
-#: scripts/startup/bl_ui/properties_constraint.py:101
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:844
 #: scripts/startup/bl_ui/space_view3d.py:5520
 #: source/blender/editors/armature/armature_naming.c:92
@@ -16018,11 +16018,11 @@ msgstr "Chế Độ Tính Toán"
 #. :src: bpy.types.RENDER_PT_simplify_viewport
 #. :src: bpy.types.Preferences.active_section:'VIEWPORT'
 #. :src: bpy.types.View3DShading.background_type:'VIEWPORT'
+#: scripts/addons/cycles/ui.py:185
+#: scripts/addons/cycles/ui.py:189
 #: scripts/addons/cycles/ui.py:280
 #: scripts/addons/cycles/ui.py:412
 #: scripts/addons/cycles/ui.py:454
-#: scripts/addons/cycles/ui.py:185
-#: scripts/addons/cycles/ui.py:189
 #: scripts/startup/bl_ui/properties_object.py:284
 #: scripts/startup/bl_ui/properties_render.py:406
 #: scripts/startup/bl_ui/properties_render.py:579
@@ -16052,9 +16052,9 @@ msgstr "Chế độ phi kết xuất của cổng nhìn"
 #. :src: bpy.types.ShaderFx.show_render
 #. :src: bpy.types.SpaceProperties.context:'RENDER'
 #. :src: Add-ons' categories
-#: scripts/addons/cycles/ui.py:266
 #: scripts/addons/cycles/ui.py:184
 #: scripts/addons/cycles/ui.py:188
+#: scripts/addons/cycles/ui.py:266
 #: scripts/startup/bl_ui/properties_data_metaball.py:63
 #: scripts/startup/bl_ui/properties_object.py:285
 #: scripts/startup/bl_ui/properties_render.py:405
@@ -16101,8 +16101,8 @@ msgstr "Các đối tượng được tính toán trong đồ thị phụ thuộ
 #. :src: bpy.types.ThemeUserInterface.icon_scene
 #. :src: bpy.types.UnifiedPaintSettings.use_locked_size:'SCENE'
 #: scripts/startup/bl_ui/properties_output.py:204
-#: scripts/startup/bl_ui/space_sequencer.py:1438
 #: scripts/startup/bl_ui/space_sequencer.py:600
+#: scripts/startup/bl_ui/space_sequencer.py:1438
 #: source/blender/editors/scene/scene_edit.c:58
 msgid "Scene"
 msgstr "Cảnh"
@@ -17852,8 +17852,8 @@ msgstr "Mức tối đa sự giao cắt bề mặt sử dụng để tác độn
 #: scripts/startup/bl_ui/properties_physics_softbody.py:259
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:216
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:900
-#: scripts/startup/bl_ui/space_view3d_toolbar.py:1542
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1440
+#: scripts/startup/bl_ui/space_view3d_toolbar.py:1542
 #: source/blender/gpencil_modifiers/intern/MOD_gpencilarray.c:369
 #: source/blender/modifiers/intern/MOD_array.c:877
 #: source/blender/modifiers/intern/MOD_correctivesmooth.c:788
@@ -20217,8 +20217,8 @@ msgstr "Lượng khóm lại"
 #: scripts/addons/cycles/ui.py:435
 #: scripts/addons/cycles/ui.py:1398
 #: scripts/startup/bl_ui/properties_particle.py:1746
-#: scripts/startup/bl_ui/properties_physics_field.py:222
 #: scripts/startup/bl_ui/properties_physics_field.py:87
+#: scripts/startup/bl_ui/properties_physics_field.py:222
 #: scripts/startup/bl_ui/properties_physics_rigidbody.py:124
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:841
 #: source/blender/editors/mesh/editmesh_bevel.c:946
@@ -20558,13 +20558,13 @@ msgstr "Trường bắt nguồn từ toàn bộ các điểm đỉnh của đố
 #. :src: bpy.types.ShaderFxPixel.size
 #. :src: bpy.types.TextureSlot.scale
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_size
-#: scripts/startup/bl_ui/properties_data_camera.py:380
 #: scripts/startup/bl_ui/properties_data_camera.py:200
+#: scripts/startup/bl_ui/properties_data_camera.py:380
 #: scripts/startup/bl_ui/properties_data_curve.py:392
 #: scripts/startup/bl_ui/properties_data_empty.py:44
 #: scripts/startup/bl_ui/properties_data_light.py:293
-#: scripts/startup/bl_ui/properties_data_lightprobe.py:152
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:86
+#: scripts/startup/bl_ui/properties_data_lightprobe.py:152
 #: scripts/startup/bl_ui/properties_data_mesh.py:228
 #: scripts/startup/bl_ui/properties_particle.py:1505
 #: scripts/startup/bl_ui/properties_particle.py:1567
@@ -20572,11 +20572,11 @@ msgstr "Trường bắt nguồn từ toàn bộ các điểm đỉnh của đố
 #: scripts/startup/bl_ui/properties_particle.py:1695
 #: scripts/startup/bl_ui/properties_particle.py:1703
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1134
-#: scripts/startup/bl_ui/properties_texture.py:391
 #: scripts/startup/bl_ui/properties_texture.py:209
 #: scripts/startup/bl_ui/properties_texture.py:246
 #: scripts/startup/bl_ui/properties_texture.py:279
 #: scripts/startup/bl_ui/properties_texture.py:353
+#: scripts/startup/bl_ui/properties_texture.py:391
 #: scripts/startup/bl_ui/properties_texture.py:545
 #: scripts/startup/bl_ui/properties_texture.py:597
 #: scripts/startup/bl_ui/properties_texture.py:646
@@ -20585,8 +20585,8 @@ msgstr "Trường bắt nguồn từ toàn bộ các điểm đỉnh của đố
 #: scripts/startup/bl_ui/space_userpref.py:695
 #: scripts/startup/bl_ui/space_userpref.py:699
 #: scripts/startup/bl_ui/space_view3d.py:6053
-#: scripts/startup/bl_ui/space_view3d.py:6425
 #: scripts/startup/bl_ui/space_view3d.py:6246
+#: scripts/startup/bl_ui/space_view3d.py:6425
 #: source/blender/editors/space_file/filesel.c:934
 #: source/blender/nodes/composite/nodes/node_composite_blur.c:29
 #: source/blender/nodes/composite/nodes/node_composite_bokehblur.c:30
@@ -21744,8 +21744,8 @@ msgstr "Thư mục chứa các tập tin bộ nhớ đệm về chất lỏng"
 #: scripts/startup/bl_ui/properties_data_curve.py:243
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:98
 #: scripts/startup/bl_ui/properties_output.py:136
-#: scripts/startup/bl_ui/properties_particle.py:1358
 #: scripts/startup/bl_ui/properties_particle.py:293
+#: scripts/startup/bl_ui/properties_particle.py:1358
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:178
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1225
 #: scripts/startup/bl_ui/space_sequencer.py:1581
@@ -21753,9 +21753,9 @@ msgstr "Thư mục chứa các tập tin bộ nhớ đệm về chất lỏng"
 #: scripts/startup/bl_ui/space_sequencer.py:1612
 #: scripts/startup/bl_ui/space_time.py:81
 #: scripts/startup/bl_ui/space_time.py:84
-#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1133
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:204
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:208
+#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1133
 #: scripts/startup/bl_ui/space_view3d.py:5473
 #: source/blender/editors/animation/fmodifier_ui.c:306
 #: source/blender/editors/io/io_alembic.c:178
@@ -22256,8 +22256,8 @@ msgstr "Sử dụng các đối tượng hướng dẫn (hiệu ứng viên) đ�
 
 #. :src: bpy.types.FluidDomainSettings.guide_vel_factor
 #. :src: bpy.types.ParticleSettingsTextureSlot.velocity_factor
-#: scripts/startup/bl_ui/properties_physics_fluid.py:1135
 #: scripts/startup/bl_ui/properties_physics_fluid.py:294
+#: scripts/startup/bl_ui/properties_physics_fluid.py:1135
 msgid "Velocity Factor"
 msgstr "Hệ Số Vận Tốc"
 
@@ -22418,17 +22418,17 @@ msgstr "Sử dụng bộ tầng hạt hợp nhất (nhanh hơn song chất lư�
 #: scripts/addons/cycles/ui.py:1394
 #: scripts/startup/bl_ui/properties_data_curve.py:338
 #: scripts/startup/bl_ui/properties_data_light.py:110
-#: scripts/startup/bl_ui/properties_data_lightprobe.py:150
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:84
+#: scripts/startup/bl_ui/properties_data_lightprobe.py:150
 #: scripts/startup/bl_ui/properties_data_metaball.py:112
-#: scripts/startup/bl_ui/properties_paint_common.py:1333
 #: scripts/startup/bl_ui/properties_paint_common.py:409
 #: scripts/startup/bl_ui/properties_paint_common.py:1195
 #: scripts/startup/bl_ui/properties_paint_common.py:1235
+#: scripts/startup/bl_ui/properties_paint_common.py:1333
 #: scripts/startup/bl_ui/properties_particle.py:1572
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:265
-#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:256
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:215
+#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:256
 #: scripts/startup/bl_ui/space_view3d.py:7299
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1541
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1634
@@ -22535,9 +22535,9 @@ msgstr "Sóng Con (Wavelet)"
 #. :src: bpy.types.ImageFormatSettings.compression
 #. :src: bpy.types.ImageFormatSettings.tiff_codec
 #. :src: bpy.types.GLTF_PT_export_geometry_compression
-#: scripts/startup/bl_ui/properties_physics_cloth.py:196
 #: scripts/startup/bl_ui/properties_physics_cloth.py:123
 #: scripts/startup/bl_ui/properties_physics_cloth.py:154
+#: scripts/startup/bl_ui/properties_physics_cloth.py:196
 #: scripts/startup/bl_ui/properties_physics_common.py:206
 #: scripts/startup/bl_ui/space_userpref.py:656
 msgid "Compression"
@@ -22906,9 +22906,9 @@ msgid "Start point"
 msgstr "Điểm bắt đầu"
 
 #. :src: bpy.types.FluidDomainSettings.surface_tension
-#: scripts/startup/bl_ui/properties_physics_cloth.py:194
 #: scripts/startup/bl_ui/properties_physics_cloth.py:121
 #: scripts/startup/bl_ui/properties_physics_cloth.py:152
+#: scripts/startup/bl_ui/properties_physics_cloth.py:194
 msgid "Tension"
 msgstr "Sức Căng"
 
@@ -23422,8 +23422,8 @@ msgstr "Khống chế thời điểm áp dụng hiệu ứng viên"
 
 #. :src: bpy.types.FluidEffectorSettings.use_plane_init
 #. :src: bpy.types.FluidFlowSettings.use_plane_init
-#: scripts/startup/bl_ui/properties_physics_fluid.py:544
 #: scripts/startup/bl_ui/properties_physics_fluid.py:291
+#: scripts/startup/bl_ui/properties_physics_fluid.py:544
 msgid "Is Planar"
 msgstr "Là Bề Diện"
 
@@ -23507,8 +23507,8 @@ msgstr "Mật Độ"
 #. :src: bpy.types.MESH_OT_decimate.use_vertex_group
 #. :src: bpy.types.ShapeKey.vertex_group
 #. :src: bpy.types.VertexGroup
-#: scripts/startup/bl_ui/properties_constraint.py:123
 #: scripts/startup/bl_ui/properties_constraint.py:103
+#: scripts/startup/bl_ui/properties_constraint.py:123
 #: scripts/startup/bl_ui/properties_data_mesh.py:415
 #: scripts/startup/bl_ui/properties_physics_cloth.py:199
 #: scripts/startup/bl_ui/properties_physics_cloth.py:246
@@ -29838,9 +29838,9 @@ msgstr "Số lần lặp lại được áp dụng sau khi tính toán hệ số
 
 #. :src: bpy.types.Brush.rake_factor
 #. :src: bpy.types.BrushTextureSlot.use_rake
+#: scripts/startup/bl_ui/properties_paint_common.py:300
 #: scripts/startup/bl_ui/properties_paint_common.py:1050
 #: scripts/startup/bl_ui/properties_paint_common.py:1093
-#: scripts/startup/bl_ui/properties_paint_common.py:300
 #: scripts/startup/bl_ui/space_view3d.py:1937
 msgid "Rake"
 msgstr "Nghiêng Góc"
@@ -32375,8 +32375,8 @@ msgstr "Giá trị tính cho trình tự là giá trị tối thiểu các đi�
 #: scripts/startup/bl_ui/properties_constraint.py:1032
 #: scripts/startup/bl_ui/properties_constraint.py:1037
 #: scripts/startup/bl_ui/properties_constraint.py:1042
-#: scripts/startup/bl_ui/properties_constraint.py:1133
 #: scripts/startup/bl_ui/properties_constraint.py:1110
+#: scripts/startup/bl_ui/properties_constraint.py:1133
 #: scripts/startup/bl_ui/properties_data_armature.py:263
 #: scripts/startup/bl_ui/properties_data_bone.py:355
 #: scripts/startup/bl_ui/properties_data_bone.py:366
@@ -33902,10 +33902,10 @@ msgstr "Điểm ở hướng U (không thể thay đổi khi có các hình mẫ
 #: scripts/startup/bl_ui/properties_data_curve.py:102
 #: scripts/startup/bl_ui/properties_data_curve.py:107
 #: scripts/startup/bl_ui/properties_data_curve.py:299
-#: scripts/startup/bl_ui/properties_data_curve.py:328
 #: scripts/startup/bl_ui/properties_data_curve.py:309
 #: scripts/startup/bl_ui/properties_data_curve.py:317
 #: scripts/startup/bl_ui/properties_data_curve.py:323
+#: scripts/startup/bl_ui/properties_data_curve.py:328
 #: scripts/startup/bl_ui/properties_data_lattice.py:65
 #: scripts/startup/bl_ui/properties_data_lattice.py:72
 msgid "V"
@@ -37166,8 +37166,8 @@ msgstr "Đường cong định nghĩa vuốt thon thành khóm"
 
 #. :src: bpy.types.ParticleSettings.clump_factor
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_clump
-#: scripts/startup/bl_ui/properties_particle.py:1891
 #: scripts/startup/bl_ui/properties_particle.py:1752
+#: scripts/startup/bl_ui/properties_particle.py:1891
 msgid "Clump"
 msgstr "Khóm Lại"
 
@@ -46908,9 +46908,9 @@ msgstr "Blender"
 #. :src: bpy.types.FILEBROWSER_PT_bookmarks_system
 #. :src: bpy.types.Preferences.active_section:'SYSTEM'
 #. :src: Add-ons' categories
-#: scripts/startup/bl_ui/properties_particle.py:1052
 #: scripts/startup/bl_ui/properties_particle.py:1000
 #: scripts/startup/bl_ui/properties_particle.py:1010
+#: scripts/startup/bl_ui/properties_particle.py:1052
 msgid "System"
 msgstr "Hệ Thống"
 
@@ -48006,8 +48006,8 @@ msgstr "Lựa chọn phần tử"
 #. :src: bpy.types.GaussianBlurSequence.size_x
 #: scripts/addons/cycles/ui.py:1404
 #: scripts/startup/bl_ui/properties_data_curve.py:476
-#: scripts/startup/bl_ui/properties_data_light.py:270
 #: scripts/startup/bl_ui/properties_data_light.py:121
+#: scripts/startup/bl_ui/properties_data_light.py:270
 #: scripts/startup/bl_ui/properties_data_metaball.py:119
 #: scripts/startup/bl_ui/properties_data_metaball.py:124
 #: scripts/startup/bl_ui/properties_data_metaball.py:127
@@ -63487,11 +63487,11 @@ msgstr "Tách rời xương được chọn khỏi các xương kết nối chư
 #. :src: bpy.types.CURVE_OT_subdivide
 #. :src: bpy.types.MESH_OT_subdivide
 #. :src: bpy.types.PARTICLE_OT_subdivide
-#: scripts/startup/bl_ui/space_view3d.py:4782
-#: scripts/startup/bl_ui/space_view3d.py:4821
 #: scripts/startup/bl_ui/space_view3d.py:3752
 #: scripts/startup/bl_ui/space_view3d.py:3799
 #: scripts/startup/bl_ui/space_view3d.py:3867
+#: scripts/startup/bl_ui/space_view3d.py:4782
+#: scripts/startup/bl_ui/space_view3d.py:4821
 #: scripts/startup/bl_ui/space_view3d.py:5033
 #: scripts/startup/bl_ui/space_view3d.py:7074
 #: scripts/startup/bl_ui/space_view3d.py:7124
@@ -66691,9 +66691,9 @@ msgstr "Sao chép nội dung bàn giao tiếp để sử dụng trong một tậ
 #: scripts/startup/bl_ui/space_sequencer.py:903
 #: scripts/startup/bl_ui/space_topbar.py:744
 #: scripts/startup/bl_ui/space_view3d.py:2029
-#: scripts/startup/bl_ui/space_view3d.py:4715
 #: scripts/startup/bl_ui/space_view3d.py:2298
 #: scripts/startup/bl_ui/space_view3d.py:2575
+#: scripts/startup/bl_ui/space_view3d.py:4715
 #: scripts/startup/bl_ui/space_view3d.py:7112
 #: scripts/startup/bl_ui/space_view3d.py:7164
 msgctxt "Operator"
@@ -68152,8 +68152,8 @@ msgstr "Chọn đường dẫn ngắn nhất giữa hai lựa chọn"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'SCULPT_GPENCIL', 'builtin_brush.Smooth'
 #: scripts/startup/bl_ui/space_view3d.py:2584
 #: scripts/startup/bl_ui/space_view3d.py:2991
-#: scripts/startup/bl_ui/space_view3d.py:5098
 #: scripts/startup/bl_ui/space_view3d.py:5073
+#: scripts/startup/bl_ui/space_view3d.py:5098
 #: scripts/startup/bl_ui/space_view3d.py:7083
 #: scripts/startup/bl_ui/space_view3d.py:7130
 msgctxt "Operator"
@@ -70542,10 +70542,10 @@ msgstr "Thường/Dưới"
 
 #. :src: bpy.types.FONT_OT_case_set.case:'UPPER'
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:175
-#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:232
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:184
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:192
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:200
+#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:232
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:241
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:250
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:258
@@ -70711,8 +70711,8 @@ msgstr "Xóa bỏ kiểu cách, thay vì đặt nó"
 #. :src: bpy.types.FONT_OT_style_toggle.style
 #. :src: bpy.types.SEQUENCER_PT_effect_text_style
 #. :src: bpy.types.ThemeStyle
-#: scripts/startup/bl_ui/properties_material_gpencil.py:194
 #: scripts/startup/bl_ui/properties_material_gpencil.py:149
+#: scripts/startup/bl_ui/properties_material_gpencil.py:194
 msgid "Style"
 msgstr "Kiểu"
 
@@ -76261,9 +76261,9 @@ msgid "Extrude Only Edges"
 msgstr "Duy Đẩy Trồi các Cạnh"
 
 #. :src: bpy.types.MESH_OT_extrude_faces_indiv
-#: scripts/startup/bl_ui/space_view3d.py:4144
 #: scripts/startup/bl_ui/space_view3d.py:3873
 #: scripts/startup/bl_ui/space_view3d.py:3932
+#: scripts/startup/bl_ui/space_view3d.py:4144
 msgctxt "Operator"
 msgid "Extrude Individual Faces"
 msgstr "Đẩy Trồi Từng Cá Nhân Các Mặt"
@@ -78821,9 +78821,9 @@ msgid "Remove Vertex Color"
 msgstr "Loại Bỏ Màu Điểm Đỉnh"
 
 #. :src: bpy.types.MESH_OT_vertices_smooth
-#: scripts/startup/bl_ui/space_view3d.py:4283
-#: scripts/startup/bl_ui/space_view3d.py:3997
 #: scripts/startup/bl_ui/space_view3d.py:3774
+#: scripts/startup/bl_ui/space_view3d.py:3997
+#: scripts/startup/bl_ui/space_view3d.py:4283
 msgctxt "Operator"
 msgid "Smooth Vertices"
 msgstr "Làm Mịn Điểm Đỉnh"
@@ -91243,8 +91243,8 @@ msgstr "Trượt Đẩy Trình Tự"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_LATTICE', 'builtin.shear'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_GPENCIL', 'builtin.shear'
 #: scripts/startup/bl_ui/space_view3d.py:937
-#: scripts/startup/bl_ui/space_view3d.py:5143
 #: scripts/startup/bl_ui/space_view3d.py:3770
+#: scripts/startup/bl_ui/space_view3d.py:5143
 #: scripts/startup/bl_ui/space_view3d.py:7085
 msgctxt "Operator"
 msgid "Shear"
@@ -97715,9 +97715,9 @@ msgstr "Định vị con trỏ, kéo rê để biến hóa"
 #: scripts/startup/bl_ui/space_graph.py:320
 #: scripts/startup/bl_ui/space_nla.py:234
 #: scripts/startup/bl_ui/space_view3d.py:932
+#: scripts/startup/bl_ui/space_view3d.py:2353
 #: scripts/startup/bl_ui/space_view3d.py:3420
 #: scripts/startup/bl_ui/space_view3d.py:5138
-#: scripts/startup/bl_ui/space_view3d.py:2353
 #: scripts/startup/bl_ui/space_view3d.py:5197
 msgctxt "Operator"
 msgid "Scale"
@@ -98075,8 +98075,8 @@ msgstr "Nguồn Phát"
 #. :src: bpy.types.PHYSICS_PT_guide
 #. :src: bpy.types.VIEW3D_PT_gpencil_guide
 #. :src: bpy.types.VIEW3D_PT_overlay_guides
-#: scripts/startup/bl_ui/space_view3d.py:6771
 #: scripts/startup/bl_ui/space_view3d.py:753
+#: scripts/startup/bl_ui/space_view3d.py:6771
 msgid "Guides"
 msgstr "Hướng Dẫn"
 
@@ -98904,8 +98904,8 @@ msgstr "Phân Xé Cạnh"
 
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_CURVE', 'builtin.radius'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_GPENCIL', 'builtin.radius'
-#: scripts/startup/bl_ui/space_view3d.py:4511
 #: scripts/startup/bl_ui/space_view3d.py:961
+#: scripts/startup/bl_ui/space_view3d.py:4511
 msgctxt "Operator"
 msgid "Radius"
 msgstr "Bán Kính"
@@ -103562,7 +103562,7 @@ msgstr "Lượng Mẫu Vật THTQXMT"
 
 #. :src: bpy.types.CyclesRenderSettings.ao_samples
 msgid "Number of ambient occlusion samples to render for each AA sample"
-msgstr "Lượng mẫu vật của tính hấp thụ quang xạ môi trường để kết xuất dành cho mỗi mẫu vật Khử Răng Cưa"
+msgstr "Lượng mẫu vật của độ che khuất ánh sáng môi trường để kết xuất dành cho mỗi mẫu vật Khử Răng Cưa"
 
 #. :src: bpy.types.CyclesRenderSettings.bake_type
 #. :src: bpy.types.RenderSettings.bake_type
@@ -104345,7 +104345,7 @@ msgstr "Cho phép các đối tượng bị loại trừ ra dựa trên khoảng
 
 #. :src: bpy.types.CyclesRenderSettings.use_fast_gi
 msgid "Approximate diffuse indirect light with background tinted ambient occlusion. This provides fast alternative to full global illumination, for interactive viewport rendering or final renders with reduced quality"
-msgstr "Ước tính ánh sáng gián tiếp khuếch tán với nền nhuốm tính hấp thụ quang xạ môi trường. Phương pháp này cung cấp một phương cách thay thế nhanh chóng so với sự chiếu sáng toàn cầu đầy đủ, dành cho quá trình kết xuất cổng nhìn tương tác hoặc kết xuất cuối cùng với chất lượng thấp"
+msgstr "Ước tính ánh sáng gián tiếp khuếch tán với nền nhuốm độ che khuất ánh sáng môi trường. Phương pháp này cung cấp một phương cách thay thế nhanh chóng so với sự chiếu sáng toàn cầu đầy đủ, dành cho quá trình kết xuất cổng nhìn tương tác hoặc kết xuất cuối cùng với chất lượng thấp"
 
 #. :src: bpy.types.CyclesRenderSettings.use_layer_samples
 msgid "Layer Samples"
@@ -105386,7 +105386,7 @@ msgstr "Thiên lệch về phía các bề mặt nằm xa hơn vật thể (tron
 
 #. :src: bpy.types.RenderSettings.bake_samples
 msgid "Number of samples used for ambient occlusion baking from multires"
-msgstr "Số mẫu vật sử dụng cho quá trình nướng tính hấp thụ quang xạ môi trường từ đa phân giải"
+msgstr "Số mẫu vật sử dụng cho quá trình nướng độ che khuất ánh sáng môi trường từ đa phân giải"
 
 #. :src: bpy.types.RenderSettings.bake_type
 msgid "Choose shading information to bake into the image"
@@ -107204,12 +107204,12 @@ msgstr "32 điểm ảnh"
 
 #. :src: bpy.types.SceneEEVEE.gtao_distance
 msgid "Distance of object that contribute to the ambient occlusion effect"
-msgstr "Khoảng cách của đối tượng đóng góp vào hiệu ứng tính hấp thụ quang xạ môi trường"
+msgstr "Khoảng cách của đối tượng đóng góp vào hiệu ứng độ che khuất ánh sáng môi trường"
 
 #. :src: bpy.types.SceneEEVEE.gtao_factor
 #. :src: bpy.types.WorldLighting.ao_factor
 msgid "Factor for ambient occlusion blending"
-msgstr "Hệ số pha trộn tính hấp thụ quang xạ môi trường"
+msgstr "Hệ số pha trộn độ che khuất ánh sáng môi trường"
 
 #. :src: bpy.types.SceneEEVEE.gtao_quality
 #. :src: bpy.types.SceneEEVEE.ssr_quality
@@ -112907,10 +112907,10 @@ msgid "Stencil"
 msgstr "Khuôn In"
 
 #. :src: bpy.types.BrushTextureSlot.random_angle
-#: scripts/startup/bl_ui/properties_paint_common.py:1098
 #: scripts/startup/bl_ui/properties_paint_common.py:305
-#: scripts/startup/bl_ui/properties_paint_common.py:1061
 #: scripts/startup/bl_ui/properties_paint_common.py:1057
+#: scripts/startup/bl_ui/properties_paint_common.py:1061
+#: scripts/startup/bl_ui/properties_paint_common.py:1098
 msgid "Random Angle"
 msgstr "Góc Ngẫu Nhiên"
 
@@ -117437,11 +117437,11 @@ msgstr "Chiều dài của các tia xạ, xác định khoảng cách các mặt
 
 #. :src: bpy.types.WorldLighting.use_ambient_occlusion
 msgid "Use Ambient Occlusion"
-msgstr "Dùng Tính Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường"
 
 #. :src: bpy.types.WorldLighting.use_ambient_occlusion
 msgid "Use Ambient Occlusion to add shadowing based on distance between objects"
-msgstr "Dùng Tính Hấp Thụ Quang Xạ Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các vật thể"
+msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các vật thể"
 
 #. :src: bpy.types.WorldMistSettings
 msgid "World Mist"
@@ -118807,8 +118807,8 @@ msgstr "Kết Xuất"
 
 #: scripts/addons/cycles/ui.py:1341
 #: scripts/startup/bl_ui/properties_material.py:162
-#: scripts/startup/bl_ui/properties_world.py:156
 #: scripts/startup/bl_ui/properties_world.py:124
+#: scripts/startup/bl_ui/properties_world.py:156
 msgid "No output node"
 msgstr "Không có nút xuất"
 
@@ -118890,8 +118890,8 @@ msgstr "Khoảng Cách AO"
 
 #: scripts/addons/cycles/ui.py:1339
 #: scripts/startup/bl_ui/properties_material.py:160
-#: scripts/startup/bl_ui/properties_world.py:154
 #: scripts/startup/bl_ui/properties_world.py:122
+#: scripts/startup/bl_ui/properties_world.py:154
 msgid "Incompatible output node"
 msgstr "Nút đầu ra không tương thích"
 
@@ -119584,9 +119584,9 @@ msgid "No objects with bound-box selected"
 msgstr "Không có đối tượng nào có khung hộp viền được chọn cả"
 
 #: scripts/startup/bl_operators/object_quick_effects.py:89
+#: scripts/startup/bl_operators/object_quick_effects.py:191
 #: scripts/startup/bl_operators/object_quick_effects.py:362
 #: scripts/startup/bl_operators/object_quick_effects.py:467
-#: scripts/startup/bl_operators/object_quick_effects.py:191
 msgid "Select at least one mesh object"
 msgstr "Chọn ít nhất một đối tượng khung lưới"
 
@@ -119740,8 +119740,8 @@ msgid "This script was written Blender version %d.%d.%d and might not function (
 msgstr "Văn thảo được ghi bởi phiên bản Blender %d.%d.%d và có thể không hoạt động (đúng), nhưng nó được bật"
 
 #: scripts/startup/bl_operators/userpref.py:533
-#: scripts/startup/bl_operators/userpref.py:679
 #: scripts/startup/bl_operators/userpref.py:664
+#: scripts/startup/bl_operators/userpref.py:679
 #: scripts/startup/bl_operators/userpref.py:908
 #, python-format
 msgid "File already installed to %r"
@@ -119905,8 +119905,8 @@ msgctxt "Operator"
 msgid "Development Fund"
 msgstr "Qũy Đóng Góp Phát Triển"
 
-#: scripts/startup/bl_operators/wm.py:2773
 #: scripts/startup/bl_operators/wm.py:2727
+#: scripts/startup/bl_operators/wm.py:2773
 msgctxt "Operator"
 msgid "Credits"
 msgstr "Bảng Công Trạng"
@@ -119916,8 +119916,8 @@ msgctxt "Operator"
 msgid "License"
 msgstr "Giấy Phép"
 
-#: scripts/startup/bl_operators/wm.py:2775
 #: scripts/startup/bl_operators/wm.py:2726
+#: scripts/startup/bl_operators/wm.py:2775
 msgctxt "Operator"
 msgid "Blender Website"
 msgstr "Trang Mạng Blender"
@@ -120398,8 +120398,8 @@ msgid "Hide Others"
 msgstr "Ẩn Giấu những cái Khác"
 
 #: scripts/startup/bl_ui/properties_data_gpencil.py:131
-#: scripts/startup/bl_ui/properties_grease_pencil_common.py:319
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:293
+#: scripts/startup/bl_ui/properties_grease_pencil_common.py:319
 #: scripts/startup/bl_ui/space_topbar.py:149
 msgctxt "Operator"
 msgid "New Layer"
@@ -120852,8 +120852,8 @@ msgstr "Màu kênh đã bị tắt trong tùy chọn Hoạt Hình"
 
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:150
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:175
-#: scripts/startup/bl_ui/properties_paint_common.py:1212
 #: scripts/startup/bl_ui/properties_paint_common.py:480
+#: scripts/startup/bl_ui/properties_paint_common.py:1212
 #: scripts/startup/bl_ui/space_image.py:1308
 msgid "Display Cursor"
 msgstr "Hiển Thị Con Trỏ"
@@ -120981,22 +120981,22 @@ msgstr "Ẩn Giấu cái Không được Chọn"
 #: scripts/startup/bl_ui/space_sequencer.py:481
 #: scripts/startup/bl_ui/space_sequencer.py:492
 #: scripts/startup/bl_ui/space_text.py:321
-#: scripts/startup/bl_ui/space_view3d.py:1677
-#: scripts/startup/bl_ui/space_view3d.py:3414
 #: scripts/startup/bl_ui/space_view3d.py:1357
 #: scripts/startup/bl_ui/space_view3d.py:1417
 #: scripts/startup/bl_ui/space_view3d.py:1451
 #: scripts/startup/bl_ui/space_view3d.py:1557
 #: scripts/startup/bl_ui/space_view3d.py:1610
 #: scripts/startup/bl_ui/space_view3d.py:1645
+#: scripts/startup/bl_ui/space_view3d.py:1677
 #: scripts/startup/bl_ui/space_view3d.py:1706
 #: scripts/startup/bl_ui/space_view3d.py:1747
 #: scripts/startup/bl_ui/space_view3d.py:1777
 #: scripts/startup/bl_ui/space_view3d.py:1844
 #: scripts/startup/bl_ui/space_view3d.py:1879
 #: scripts/startup/bl_ui/space_view3d.py:1899
-#: scripts/startup/bl_ui/space_view3d.py:5201
 #: scripts/startup/bl_ui/space_view3d.py:3324
+#: scripts/startup/bl_ui/space_view3d.py:3414
+#: scripts/startup/bl_ui/space_view3d.py:5201
 msgctxt "Operator"
 msgid "All"
 msgstr "Toàn Bộ"
@@ -121032,10 +121032,6 @@ msgstr "Không Có"
 #: scripts/startup/bl_ui/space_nla.py:128
 #: scripts/startup/bl_ui/space_node.py:295
 #: scripts/startup/bl_ui/space_sequencer.py:494
-#: scripts/startup/bl_ui/space_view3d.py:1832
-#: scripts/startup/bl_ui/space_view3d.py:2860
-#: scripts/startup/bl_ui/space_view3d.py:2984
-#: scripts/startup/bl_ui/space_view3d.py:5097
 #: scripts/startup/bl_ui/space_view3d.py:1359
 #: scripts/startup/bl_ui/space_view3d.py:1419
 #: scripts/startup/bl_ui/space_view3d.py:1453
@@ -121045,10 +121041,14 @@ msgstr "Không Có"
 #: scripts/startup/bl_ui/space_view3d.py:1708
 #: scripts/startup/bl_ui/space_view3d.py:1749
 #: scripts/startup/bl_ui/space_view3d.py:1779
+#: scripts/startup/bl_ui/space_view3d.py:1832
 #: scripts/startup/bl_ui/space_view3d.py:1846
 #: scripts/startup/bl_ui/space_view3d.py:1881
 #: scripts/startup/bl_ui/space_view3d.py:1901
+#: scripts/startup/bl_ui/space_view3d.py:2860
+#: scripts/startup/bl_ui/space_view3d.py:2984
 #: scripts/startup/bl_ui/space_view3d.py:3326
+#: scripts/startup/bl_ui/space_view3d.py:5097
 msgctxt "Operator"
 msgid "Invert"
 msgstr "Đảo Nghịch"
@@ -121151,13 +121151,13 @@ msgstr "Tùy Chọn (%.4g bức/giây)"
 msgid "%.4g fps"
 msgstr "%.4g bức/giây"
 
-#: scripts/startup/bl_ui/properties_paint_common.py:1079
 #: scripts/startup/bl_ui/properties_paint_common.py:286
+#: scripts/startup/bl_ui/properties_paint_common.py:1079
 msgid "Mask Mapping"
 msgstr "Ánh Xạ Màn Chắn Lọc"
 
-#: scripts/startup/bl_ui/properties_paint_common.py:1087
 #: scripts/startup/bl_ui/properties_paint_common.py:294
+#: scripts/startup/bl_ui/properties_paint_common.py:1087
 msgid "Pressure Masking"
 msgstr "Chắn Lọc bằng Áp Lực"
 
@@ -121828,22 +121828,22 @@ msgstr "Không Gian Trống"
 msgid "Sampling Substeps"
 msgstr "Số Lần Lấy Mẫu Vật"
 
+#: scripts/startup/bl_ui/properties_physics_fluid.py:232
 #: scripts/startup/bl_ui/properties_physics_fluid.py:771
 #: scripts/startup/bl_ui/properties_physics_fluid.py:866
 #: scripts/startup/bl_ui/properties_physics_fluid.py:997
-#: scripts/startup/bl_ui/properties_physics_fluid.py:1256
-#: scripts/startup/bl_ui/properties_physics_fluid.py:232
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1150
+#: scripts/startup/bl_ui/properties_physics_fluid.py:1256
 msgctxt "Operator"
 msgid "Resume"
 msgstr "Phục Hồi và Tiếp Tục"
 
+#: scripts/startup/bl_ui/properties_physics_fluid.py:234
 #: scripts/startup/bl_ui/properties_physics_fluid.py:773
 #: scripts/startup/bl_ui/properties_physics_fluid.py:868
 #: scripts/startup/bl_ui/properties_physics_fluid.py:999
-#: scripts/startup/bl_ui/properties_physics_fluid.py:1258
-#: scripts/startup/bl_ui/properties_physics_fluid.py:234
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1152
+#: scripts/startup/bl_ui/properties_physics_fluid.py:1258
 msgctxt "Operator"
 msgid "Free"
 msgstr "Phóng Thích"
@@ -121942,8 +121942,8 @@ msgstr "Độ Cứng Z"
 msgid "X Lower"
 msgstr "X Bên Dưới"
 
-#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:231
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:199
+#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:231
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:265
 msgid "Z Lower"
 msgstr "Z Bên Dưới"
@@ -122297,8 +122297,8 @@ msgid "Apply Default Settings"
 msgstr "Áp Dụng các Sắp Đặt Mặc Định"
 
 #: scripts/startup/bl_ui/space_clip.py:1697
-#: scripts/startup/bl_ui/space_view3d.py:3418
 #: scripts/startup/bl_ui/space_view3d.py:2351
+#: scripts/startup/bl_ui/space_view3d.py:3418
 msgctxt "Operator"
 msgid "Location"
 msgstr "Vị Trí"
@@ -122313,8 +122313,8 @@ msgctxt "Operator"
 msgid "Set Viewport Background"
 msgstr "Đặt Nền cho Cổng Nhìn"
 
-#: scripts/startup/bl_ui/space_clip.py:1819
 #: scripts/startup/bl_ui/space_clip.py:1521
+#: scripts/startup/bl_ui/space_clip.py:1819
 msgctxt "Operator"
 msgid "Set Floor"
 msgstr "Đặt Sàn Nhà"
@@ -122760,8 +122760,8 @@ msgid "Cleanup"
 msgstr "Dọn Dẹp"
 
 #: scripts/startup/bl_ui/space_filebrowser.py:532
-#: scripts/startup/bl_ui/space_view3d.py:1289
 #: scripts/startup/bl_ui/space_view3d.py:1203
+#: scripts/startup/bl_ui/space_view3d.py:1289
 msgctxt "Operator"
 msgid "Back"
 msgstr "Sau"
@@ -123099,9 +123099,9 @@ msgstr "Tháo Ghim"
 
 #: scripts/startup/bl_ui/space_image.py:433
 #: scripts/startup/bl_ui/space_view3d.py:1100
+#: scripts/startup/bl_ui/space_view3d.py:3839
 #: scripts/startup/bl_ui/space_view3d.py:4030
 #: scripts/startup/bl_ui/space_view3d.py:4089
-#: scripts/startup/bl_ui/space_view3d.py:3839
 #: source/blender/editors/uvedit/uvedit_ops.c:1980
 msgctxt "Operator"
 msgid "Clear Seam"
@@ -123578,8 +123578,8 @@ msgstr "Neo Chốt X"
 msgid "%14s"
 msgstr "%14s"
 
-#: scripts/startup/bl_ui/space_sequencer.py:1739
 #: scripts/startup/bl_ui/space_sequencer.py:1166
+#: scripts/startup/bl_ui/space_sequencer.py:1739
 msgid "Position X"
 msgstr "Vị Trí X"
 
@@ -123648,16 +123648,16 @@ msgstr "Cả Hai"
 
 #: scripts/startup/bl_ui/space_sequencer.py:454
 #: scripts/startup/bl_ui/space_sequencer.py:469
-#: scripts/startup/bl_ui/space_view3d.py:1299
 #: scripts/startup/bl_ui/space_view3d.py:1208
+#: scripts/startup/bl_ui/space_view3d.py:1299
 msgctxt "Operator"
 msgid "Left"
 msgstr "Trái"
 
 #: scripts/startup/bl_ui/space_sequencer.py:455
 #: scripts/startup/bl_ui/space_sequencer.py:470
-#: scripts/startup/bl_ui/space_view3d.py:1295
 #: scripts/startup/bl_ui/space_view3d.py:1207
+#: scripts/startup/bl_ui/space_view3d.py:1295
 msgctxt "Operator"
 msgid "Right"
 msgstr "Phải"
@@ -123868,10 +123868,10 @@ msgctxt "Operator"
 msgid "Copy Modifiers to Selection"
 msgstr "Chép Cụ Sửa _ổi đến Sự Lựa Chọn"
 
-#: scripts/startup/bl_ui/space_sequencer.py:876
-#: scripts/startup/bl_ui/space_sequencer.py:972
 #: scripts/startup/bl_ui/space_sequencer.py:872
+#: scripts/startup/bl_ui/space_sequencer.py:876
 #: scripts/startup/bl_ui/space_sequencer.py:968
+#: scripts/startup/bl_ui/space_sequencer.py:972
 msgctxt "Operator"
 msgid "Toggle Meta"
 msgstr "Bật/Tắt Siêu Dải"
@@ -123965,16 +123965,16 @@ msgstr "Thay Thế Toàn Bộ"
 
 #: scripts/startup/bl_ui/space_text.py:199
 #: scripts/startup/bl_ui/space_text.py:327
-#: scripts/startup/bl_ui/space_view3d.py:1275
 #: scripts/startup/bl_ui/space_view3d.py:1197
+#: scripts/startup/bl_ui/space_view3d.py:1275
 msgctxt "Operator"
 msgid "Top"
 msgstr "Đỉnh"
 
 #: scripts/startup/bl_ui/space_text.py:200
 #: scripts/startup/bl_ui/space_text.py:328
-#: scripts/startup/bl_ui/space_view3d.py:1279
 #: scripts/startup/bl_ui/space_view3d.py:1198
+#: scripts/startup/bl_ui/space_view3d.py:1279
 msgctxt "Operator"
 msgid "Bottom"
 msgstr "Đáy"
@@ -124343,14 +124343,14 @@ msgctxt "Operator"
 msgid "Reorder to Back"
 msgstr "Đổi Trật Tự về Phía Sau"
 
-#: scripts/startup/bl_ui/space_topbar.py:757
 #: scripts/startup/bl_ui/space_topbar.py:640
+#: scripts/startup/bl_ui/space_topbar.py:757
 msgctxt "Operator"
 msgid "Previous Workspace"
 msgstr "Không Gian Làm Việc Trước Đây"
 
-#: scripts/startup/bl_ui/space_topbar.py:760
 #: scripts/startup/bl_ui/space_topbar.py:638
+#: scripts/startup/bl_ui/space_topbar.py:760
 msgctxt "Operator"
 msgid "Next Workspace"
 msgstr "Không Gian Làm Việc Tiếp Theo"
@@ -124648,9 +124648,9 @@ msgstr "Giới Hạn Kích Thước"
 
 #: scripts/startup/bl_ui/space_userpref.py:782
 #: scripts/startup/bl_ui/space_userpref.py:1840
-#: scripts/startup/bl_ui/space_userpref.py:2122
 #: scripts/startup/bl_ui/space_userpref.py:2102
 #: scripts/startup/bl_ui/space_userpref.py:2112
+#: scripts/startup/bl_ui/space_userpref.py:2122
 msgctxt "Operator"
 msgid "Install..."
 msgstr "Cài Đặt..."
@@ -124916,8 +124916,8 @@ msgctxt "Operator"
 msgid "Align Active Camera to Selected"
 msgstr "Căn Chỉnh Máy Quay Phim đang Hoạt Động vào cái Được Chọn"
 
-#: scripts/startup/bl_ui/space_view3d.py:1285
 #: scripts/startup/bl_ui/space_view3d.py:1202
+#: scripts/startup/bl_ui/space_view3d.py:1285
 msgctxt "Operator"
 msgid "Front"
 msgstr "Trước"
@@ -125636,8 +125636,8 @@ msgstr "Đổi Tầng Xương..."
 msgid "Bone Settings"
 msgstr "Sắp Đặt của Xương"
 
-#: scripts/startup/bl_ui/space_view3d.py:3419
 #: scripts/startup/bl_ui/space_view3d.py:2352
+#: scripts/startup/bl_ui/space_view3d.py:3419
 msgctxt "Operator"
 msgid "Rotation"
 msgstr "Xoay Chiều"
@@ -125697,27 +125697,27 @@ msgctxt "Operator"
 msgid "Sort Elements..."
 msgstr "Sắp Thứ Tự Yếu Tố..."
 
-#: scripts/startup/bl_ui/space_view3d.py:3976
 #: scripts/startup/bl_ui/space_view3d.py:3756
 #: scripts/startup/bl_ui/space_view3d.py:3924
+#: scripts/startup/bl_ui/space_view3d.py:3976
 msgctxt "Operator"
 msgid "Extrude Vertices"
 msgstr "Đẩy Trồi các Điểm Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:3981
 #: scripts/startup/bl_ui/space_view3d.py:3761
+#: scripts/startup/bl_ui/space_view3d.py:3981
 msgctxt "Operator"
 msgid "New Edge/Face from Vertices"
 msgstr "Cạnh/Mặt Mới từ các Điểm Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:3982
 #: scripts/startup/bl_ui/space_view3d.py:3762
+#: scripts/startup/bl_ui/space_view3d.py:3982
 msgctxt "Operator"
 msgid "Connect Vertex Path"
 msgstr "Kết Nối Đường Dẫn Điểm Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:3983
 #: scripts/startup/bl_ui/space_view3d.py:3763
+#: scripts/startup/bl_ui/space_view3d.py:3983
 msgctxt "Operator"
 msgid "Connect Vertex Pairs"
 msgstr "Kết Nối các Đôi Điểm Đỉnh"
@@ -125737,8 +125737,8 @@ msgctxt "Operator"
 msgid "Rip Vertices and Extend"
 msgstr "Xé Điểm Đỉnh và Kéo Dài"
 
-#: scripts/startup/bl_ui/space_view3d.py:3995
 #: scripts/startup/bl_ui/space_view3d.py:3771
+#: scripts/startup/bl_ui/space_view3d.py:3995
 msgctxt "Operator"
 msgid "Slide Vertices"
 msgstr "Đẩy Trượt Điểm Đỉnh"
@@ -125759,23 +125759,23 @@ msgctxt "Operator"
 msgid "Clear Sharp from Vertices"
 msgstr "Xóa Dấu Sắc Nhọn khỏi Điểm Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4058
 #: scripts/startup/bl_ui/space_view3d.py:3803
 #: scripts/startup/bl_ui/space_view3d.py:3926
+#: scripts/startup/bl_ui/space_view3d.py:4058
 msgctxt "Operator"
 msgid "Extrude Edges"
 msgstr "Đẩy Trồi Cạnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4142
 #: scripts/startup/bl_ui/space_view3d.py:3871
 #: scripts/startup/bl_ui/space_view3d.py:3928
+#: scripts/startup/bl_ui/space_view3d.py:4142
 msgctxt "Operator"
 msgid "Extrude Faces"
 msgstr "Đẩy Trồi các Mặt"
 
-#: scripts/startup/bl_ui/space_view3d.py:4143
 #: scripts/startup/bl_ui/space_view3d.py:3872
 #: scripts/startup/bl_ui/space_view3d.py:3930
+#: scripts/startup/bl_ui/space_view3d.py:4143
 msgctxt "Operator"
 msgid "Extrude Faces Along Normals"
 msgstr "Đẩy Trồi Các Mặt Dọc Theo Pháp Tuyến"
@@ -125843,8 +125843,8 @@ msgctxt "Operator"
 msgid "Sharp Edges"
 msgstr "Cạnh Sắc"
 
-#: scripts/startup/bl_ui/space_view3d.py:4341
 #: scripts/startup/bl_ui/space_view3d.py:1541
+#: scripts/startup/bl_ui/space_view3d.py:4341
 msgctxt "Operator"
 msgid "Edge Loops"
 msgstr "Vòng Cạnh"
@@ -126019,8 +126019,8 @@ msgstr "Góc Mặt"
 msgid "Edge Marks"
 msgstr "Dấu Chỉ Cạnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:6617
 #: scripts/startup/bl_ui/space_view3d.py:6322
+#: scripts/startup/bl_ui/space_view3d.py:6617
 msgid "Zero Weights"
 msgstr "Không Trọng Lượng"
 
@@ -126271,15 +126271,15 @@ msgstr "Trình Đơn Ngữ Cảnh Mặt"
 msgid "UV Unwrap Faces"
 msgstr "Mở Gói UV cho Các Mặt"
 
-#: scripts/startup/bl_ui/space_view3d.py:3977
 #: scripts/startup/bl_ui/space_view3d.py:3757
+#: scripts/startup/bl_ui/space_view3d.py:3977
 msgctxt "Operator"
 msgid "Bevel Vertices"
 msgstr "Bo Tròn Điểm Đỉnh"
 
+#: scripts/startup/bl_ui/space_view3d.py:3844
 #: scripts/startup/bl_ui/space_view3d.py:4035
 #: scripts/startup/bl_ui/space_view3d.py:4094
-#: scripts/startup/bl_ui/space_view3d.py:3844
 msgctxt "Operator"
 msgid "Clear Sharp"
 msgstr "Xóa Sắc Nhọn"
@@ -126290,21 +126290,21 @@ msgctxt "Operator"
 msgid "Mark Sharp from Vertices"
 msgstr "Đánh Dấu Sắc Nhọn từ các Điểm Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4045
 #: scripts/startup/bl_ui/space_view3d.py:3849
+#: scripts/startup/bl_ui/space_view3d.py:4045
 #: scripts/startup/bl_ui/space_view3d.py:4105
 msgctxt "Operator"
 msgid "Clear Freestyle Edge"
 msgstr "Xóa Cạnh Freestyle"
 
-#: scripts/startup/bl_ui/space_view3d.py:4059
 #: scripts/startup/bl_ui/space_view3d.py:3804
+#: scripts/startup/bl_ui/space_view3d.py:4059
 msgctxt "Operator"
 msgid "Bevel Edges"
 msgstr "Bo Tròn Cạnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4071
 #: scripts/startup/bl_ui/space_view3d.py:3826
+#: scripts/startup/bl_ui/space_view3d.py:4071
 msgctxt "Operator"
 msgid "Rotate Edge CW"
 msgstr "Xoay Chiều Cạnh Thuận CKĐH"
@@ -130698,7 +130698,7 @@ msgstr "Không tìm thấy đối tượng nào để dùng cho quá trình nư�
 
 #: source/blender/editors/object/object_bake_api.c:558
 msgid "Combined bake pass Ambient Occlusion contribution requires an enabled light pass (bake the Ambient Occlusion pass type instead)"
-msgstr "Lượt nướng kết hợp có sự đóng góp của Tính Hấp Thụ Quang Xạ Môi Trường đòi hỏi một lượt về ánh sáng (hãy nướng lượt về thể loại Tính Hấp Thụ Quang Xạ Môi Trường thay vì vậy)"
+msgstr "Lượt nướng kết hợp có sự đóng góp của Độ Che Khuất Ánh Sáng Môi Trường đòi hỏi một lượt về ánh sáng (hãy nướng lượt về thể loại Độ Che Khuất Ánh Sáng Môi Trường thay vì vậy)"
 
 #: source/blender/editors/object/object_bake_api.c:565
 #: source/blender/editors/object/object_bake_api.c:573
@@ -132158,9 +132158,9 @@ msgstr "Chưa đặt máy quay phim nào hoạt động cả"
 msgid "Could not get valid evaluated mesh"
 msgstr "Không thể đạt được khung lưới tính toán hợp lệ"
 
+#: source/blender/editors/sculpt_paint/paint_image_proj.c:6179
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6205
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6211
-#: source/blender/editors/sculpt_paint/paint_image_proj.c:6179
 msgid "No 3D viewport found to create image from"
 msgstr "Không tìm thấy cổng nhìn 3D nào để sử dụng nó kiến tạo hình ảnh được cả"
 
@@ -138031,3 +138031,4 @@ msgstr "Đang Xúc Tiến"
 #. :src: Language categories’ labels from bl_i18n_utils/settings.py
 msgid "Starting"
 msgstr "Đang Khởi Đầu"
+

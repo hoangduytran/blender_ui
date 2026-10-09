@@ -411,15 +411,15 @@ msgstr "Tên của biến số AOV"
 #: scripts/startup/bl_ui/properties_physics_rigidbody.py:56
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:416
 #: scripts/startup/bl_ui/properties_physics_softbody.py:287
+#: scripts/startup/bl_ui/properties_texture.py:141
 #: scripts/startup/bl_ui/properties_texture.py:201
 #: scripts/startup/bl_ui/properties_texture.py:247
 #: scripts/startup/bl_ui/properties_texture.py:286
 #: scripts/startup/bl_ui/properties_texture.py:375
-#: scripts/startup/bl_ui/properties_texture.py:141
 #: scripts/startup/bl_ui/space_clip.py:604
 #: scripts/startup/bl_ui/space_node.py:883
-#: scripts/startup/bl_ui/space_view3d.py:6663
 #: scripts/startup/bl_ui/space_view3d.py:6199
+#: scripts/startup/bl_ui/space_view3d.py:6663
 #: source/blender/editors/space_image/image_buttons.c:872
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_hook.c:362
 #: source/blender/modifiers/intern/MOD_hook.cc:501
@@ -786,23 +786,22 @@ msgstr "Màu"
 #: source/blender/nodes/composite/nodes/node_composite_texture.cc:30
 #: source/blender/nodes/composite/nodes/node_composite_value.cc:17
 #: source/blender/nodes/function/nodes/node_fn_input_bool.cc:19
-#: source/blender/nodes/function/nodes/node_fn_random_value.cc:128
 #: source/blender/nodes/function/nodes/node_fn_random_value.cc:38
 #: source/blender/nodes/function/nodes/node_fn_random_value.cc:39
 #: source/blender/nodes/function/nodes/node_fn_random_value.cc:40
 #: source/blender/nodes/function/nodes/node_fn_random_value.cc:41
+#: source/blender/nodes/function/nodes/node_fn_random_value.cc:128
 #: source/blender/nodes/function/nodes/node_fn_value_to_string.cc:9
-#: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:179
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:29
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:33
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:37
-#: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:99
+#: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:179
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:18
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:19
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:20
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:21
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:22
-#: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:101
+#: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:99
 #: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:31
 #: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:35
 #: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:39
@@ -811,7 +810,7 @@ msgstr "Màu"
 #: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:61
 #: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:62
 #: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:65
-#: source/blender/nodes/geometry/nodes/node_geo_curve_sample.cc:120
+#: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:101
 #: source/blender/nodes/geometry/nodes/node_geo_curve_sample.cc:23
 #: source/blender/nodes/geometry/nodes/node_geo_curve_sample.cc:24
 #: source/blender/nodes/geometry/nodes/node_geo_curve_sample.cc:25
@@ -822,7 +821,7 @@ msgstr "Màu"
 #: source/blender/nodes/geometry/nodes/node_geo_curve_sample.cc:46
 #: source/blender/nodes/geometry/nodes/node_geo_curve_sample.cc:47
 #: source/blender/nodes/geometry/nodes/node_geo_curve_sample.cc:48
-#: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:119
+#: source/blender/nodes/geometry/nodes/node_geo_curve_sample.cc:120
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:58
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:59
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:60
@@ -833,7 +832,7 @@ msgstr "Màu"
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:66
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:67
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:68
-#: source/blender/nodes/geometry/nodes/node_geo_evaluate_on_domain.cc:77
+#: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:119
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_on_domain.cc:17
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_on_domain.cc:18
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_on_domain.cc:19
@@ -844,7 +843,7 @@ msgstr "Màu"
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_on_domain.cc:25
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_on_domain.cc:26
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_on_domain.cc:27
-#: source/blender/nodes/geometry/nodes/node_geo_sample_index.cc:133
+#: source/blender/nodes/geometry/nodes/node_geo_evaluate_on_domain.cc:77
 #: source/blender/nodes/geometry/nodes/node_geo_sample_index.cc:62
 #: source/blender/nodes/geometry/nodes/node_geo_sample_index.cc:63
 #: source/blender/nodes/geometry/nodes/node_geo_sample_index.cc:64
@@ -855,7 +854,7 @@ msgstr "Màu"
 #: source/blender/nodes/geometry/nodes/node_geo_sample_index.cc:72
 #: source/blender/nodes/geometry/nodes/node_geo_sample_index.cc:73
 #: source/blender/nodes/geometry/nodes/node_geo_sample_index.cc:74
-#: source/blender/nodes/geometry/nodes/node_geo_sample_nearest_surface.cc:90
+#: source/blender/nodes/geometry/nodes/node_geo_sample_index.cc:133
 #: source/blender/nodes/geometry/nodes/node_geo_sample_nearest_surface.cc:25
 #: source/blender/nodes/geometry/nodes/node_geo_sample_nearest_surface.cc:26
 #: source/blender/nodes/geometry/nodes/node_geo_sample_nearest_surface.cc:27
@@ -866,7 +865,7 @@ msgstr "Màu"
 #: source/blender/nodes/geometry/nodes/node_geo_sample_nearest_surface.cc:35
 #: source/blender/nodes/geometry/nodes/node_geo_sample_nearest_surface.cc:36
 #: source/blender/nodes/geometry/nodes/node_geo_sample_nearest_surface.cc:37
-#: source/blender/nodes/geometry/nodes/node_geo_sample_uv_surface.cc:100
+#: source/blender/nodes/geometry/nodes/node_geo_sample_nearest_surface.cc:90
 #: source/blender/nodes/geometry/nodes/node_geo_sample_uv_surface.cc:24
 #: source/blender/nodes/geometry/nodes/node_geo_sample_uv_surface.cc:25
 #: source/blender/nodes/geometry/nodes/node_geo_sample_uv_surface.cc:26
@@ -877,28 +876,29 @@ msgstr "Màu"
 #: source/blender/nodes/geometry/nodes/node_geo_sample_uv_surface.cc:40
 #: source/blender/nodes/geometry/nodes/node_geo_sample_uv_surface.cc:41
 #: source/blender/nodes/geometry/nodes/node_geo_sample_uv_surface.cc:42
+#: source/blender/nodes/geometry/nodes/node_geo_sample_uv_surface.cc:100
 #: source/blender/nodes/geometry/nodes/node_geo_sample_volume.cc:54
 #: source/blender/nodes/geometry/nodes/node_geo_sample_volume.cc:55
 #: source/blender/nodes/geometry/nodes/node_geo_sample_volume.cc:56
 #: source/blender/nodes/geometry/nodes/node_geo_sample_volume.cc:57
-#: source/blender/nodes/geometry/nodes/node_geo_store_named_attribute.cc:82
 #: source/blender/nodes/geometry/nodes/node_geo_store_named_attribute.cc:24
 #: source/blender/nodes/geometry/nodes/node_geo_store_named_attribute.cc:25
 #: source/blender/nodes/geometry/nodes/node_geo_store_named_attribute.cc:26
 #: source/blender/nodes/geometry/nodes/node_geo_store_named_attribute.cc:27
 #: source/blender/nodes/geometry/nodes/node_geo_store_named_attribute.cc:28
-#: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:105
+#: source/blender/nodes/geometry/nodes/node_geo_store_named_attribute.cc:82
 #: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:21
 #: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:22
 #: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:23
 #: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:24
 #: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:25
+#: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:105
 #: source/blender/nodes/intern/node_util.cc:264
 #: source/blender/nodes/shader/nodes/node_shader_clamp.cc:17
 #: source/blender/nodes/shader/nodes/node_shader_curves.cc:276
 #: source/blender/nodes/shader/nodes/node_shader_curves.cc:277
-#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:150
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:25
+#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:150
 #: source/blender/nodes/shader/nodes/node_shader_math.cc:21
 #: source/blender/nodes/shader/nodes/node_shader_math.cc:22
 #: source/blender/nodes/shader/nodes/node_shader_math.cc:23
@@ -2457,8 +2457,8 @@ msgstr "Khu vực trong màn hình được chia nhỏ, có chứa một trình 
 #: scripts/startup/bl_ui/properties_paint_common.py:610
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:533
 #: scripts/startup/bl_ui/space_view3d.py:8002
-#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:145
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:21
+#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:145
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_spiral.cc:28
 #: source/blender/nodes/geometry/nodes/node_geo_image_info.cc:25
 #: source/blender/nodes/shader/nodes/node_shader_bump.cc:24
@@ -2995,8 +2995,8 @@ msgstr "Biên soạn các cài đặt cấu hình ổn định"
 #. :src: bpy.types.Window.width
 #: scripts/addons/cycles/ui.py:729
 #: scripts/startup/bl_ui/properties_data_camera.py:226
-#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:143
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:16
+#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:143
 #: source/blender/nodes/geometry/nodes/node_geo_image_info.cc:24
 #: source/blender/nodes/geometry/nodes/node_geo_mean_filter_sdf_volume.cc:28
 #: source/blender/nodes/shader/nodes/node_shader_squeeze.cc:14
@@ -3446,10 +3446,10 @@ msgstr "Số nguyên 32-bit"
 #: source/blender/nodes/shader/nodes/node_shader_curves.cc:16
 #: source/blender/nodes/shader/nodes/node_shader_curves.cc:17
 #: source/blender/nodes/shader/nodes/node_shader_ies_light.cc:12
-#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:147
-#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:160
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:31
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:38
+#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:147
+#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:160
 #: source/blender/nodes/shader/nodes/node_shader_mapping.cc:16
 #: source/blender/nodes/shader/nodes/node_shader_mapping.cc:32
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_xyz.cc:14
@@ -3463,8 +3463,8 @@ msgstr "Số nguyên 32-bit"
 #: source/blender/nodes/shader/nodes/node_shader_tex_musgrave.cc:17
 #: source/blender/nodes/shader/nodes/node_shader_tex_noise.cc:17
 #: source/blender/nodes/shader/nodes/node_shader_tex_pointdensity.cc:14
-#: source/blender/nodes/shader/nodes/node_shader_tex_sky.cc:290
 #: source/blender/nodes/shader/nodes/node_shader_tex_sky.cc:20
+#: source/blender/nodes/shader/nodes/node_shader_tex_sky.cc:290
 #: source/blender/nodes/shader/nodes/node_shader_tex_voronoi.cc:17
 #: source/blender/nodes/shader/nodes/node_shader_tex_wave.cc:15
 #: source/blender/nodes/shader/nodes/node_shader_tex_white_noise.cc:15
@@ -5703,10 +5703,10 @@ msgstr "Độ xoay nghiêng trong Khung Nhìn 3D"
 #. :src: bpy.types.SplinePoint.weight_softbody
 #. :src: bpy.types.UnifiedPaintSettings.weight
 #. :src: bpy.types.VertexGroupElement.weight
-#: scripts/startup/bl_ui/properties_constraint.py:1057
 #: scripts/startup/bl_ui/properties_constraint.py:892
 #: scripts/startup/bl_ui/properties_constraint.py:908
 #: scripts/startup/bl_ui/properties_constraint.py:923
+#: scripts/startup/bl_ui/properties_constraint.py:1057
 #: scripts/startup/bl_ui/properties_data_gpencil.py:344
 #: scripts/startup/bl_ui/properties_data_mesh.py:285
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1195
@@ -6906,8 +6906,8 @@ msgstr "Chạy trốn tới khoảng cách này"
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:787
 #: scripts/startup/bl_ui/properties_texture.py:528
 #: scripts/startup/bl_ui/space_userpref.py:444
-#: scripts/startup/bl_ui/space_view3d.py:7999
 #: scripts/startup/bl_ui/space_view3d.py:485
+#: scripts/startup/bl_ui/space_view3d.py:7999
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_array.c:415
 #: source/blender/modifiers/intern/MOD_array.cc:942
 #: source/blender/modifiers/intern/MOD_array.cc:990
@@ -7321,14 +7321,14 @@ msgstr "Các quy tắc được đánh giá từ trên xuống dưới (chỉ qu
 #. :src: bpy.types.BrushTextureSlot.use_random
 #. :src: bpy.types.View3DShading.color_type:'RANDOM'
 #. :src: bpy.types.View3DShading.wireframe_color_type:'RANDOM'
-#: scripts/startup/bl_ui/properties_paint_common.py:1175
 #: scripts/startup/bl_ui/properties_paint_common.py:287
-#: scripts/startup/bl_ui/properties_paint_common.py:1133
 #: scripts/startup/bl_ui/properties_paint_common.py:1129
+#: scripts/startup/bl_ui/properties_paint_common.py:1133
+#: scripts/startup/bl_ui/properties_paint_common.py:1175
+#: scripts/startup/bl_ui/properties_particle.py:350
 #: scripts/startup/bl_ui/properties_particle.py:507
 #: scripts/startup/bl_ui/properties_particle.py:1508
 #: scripts/startup/bl_ui/properties_particle.py:1897
-#: scripts/startup/bl_ui/properties_particle.py:350
 #: source/blender/modifiers/intern/MOD_particleinstance.cc:598
 #: source/blender/modifiers/intern/MOD_particleinstance.cc:601
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:52
@@ -8372,8 +8372,8 @@ msgstr "Điêu Khắc Đường Cong: Cài Đặt Đầu Bút"
 #: source/blender/nodes/geometry/nodes/node_geo_curve_fillet.cc:16
 #: source/blender/nodes/geometry/nodes/node_geo_curve_resample.cc:19
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_points.cc:25
-#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:99
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:24
+#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:99
 #: source/blender/nodes/geometry/nodes/node_geo_points.cc:13
 msgid "Count"
 msgstr "Số Lượng"
@@ -8546,15 +8546,15 @@ msgstr "Lượng làm mịn trong khi đang vẽ"
 #. :src: bpy.types.ShaderFxSwirl.angle
 #. :src: bpy.types.BrushTextureSlot.angle
 #: scripts/addons/viewport_vr_preview/gui.py:172
+#: scripts/startup/bl_ui/properties_paint_common.py:282
 #: scripts/startup/bl_ui/properties_paint_common.py:1122
 #: scripts/startup/bl_ui/properties_paint_common.py:1170
-#: scripts/startup/bl_ui/properties_paint_common.py:282
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:812
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:842
 #: source/blender/nodes/composite/nodes/node_composite_movieclip.cc:38
 #: source/blender/nodes/composite/nodes/node_composite_transform.cc:37
-#: source/blender/nodes/function/nodes/node_fn_compare.cc:176
 #: source/blender/nodes/function/nodes/node_fn_compare.cc:45
+#: source/blender/nodes/function/nodes/node_fn_compare.cc:176
 #: source/blender/nodes/function/nodes/node_fn_rotate_euler.cc:30
 #: source/blender/nodes/shader/nodes/node_shader_vector_rotate.cc:24
 msgid "Angle"
@@ -8753,8 +8753,8 @@ msgstr "Tỷ Lệ Tương Quan"
 #: scripts/startup/bl_ui/properties_data_volume.py:68
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:617
 #: scripts/startup/bl_ui/properties_object.py:72
-#: scripts/startup/bl_ui/properties_paint_common.py:1439
 #: scripts/startup/bl_ui/properties_paint_common.py:1336
+#: scripts/startup/bl_ui/properties_paint_common.py:1439
 #: scripts/startup/bl_ui/properties_workspace.py:34
 #: scripts/startup/bl_ui/space_view3d.py:7698
 #: scripts/startup/bl_ui/space_view3d.py:7735
@@ -9417,18 +9417,18 @@ msgstr ""
 #: scripts/addons/cycles/ui.py:1476
 #: scripts/startup/bl_ui/properties_data_curve.py:323
 #: scripts/startup/bl_ui/properties_data_light.py:98
-#: scripts/startup/bl_ui/properties_data_lightprobe.py:132
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:66
+#: scripts/startup/bl_ui/properties_data_lightprobe.py:132
 #: scripts/startup/bl_ui/properties_data_metaball.py:99
-#: scripts/startup/bl_ui/properties_paint_common.py:1429
 #: scripts/startup/bl_ui/properties_paint_common.py:395
 #: scripts/startup/bl_ui/properties_paint_common.py:1280
 #: scripts/startup/bl_ui/properties_paint_common.py:1317
+#: scripts/startup/bl_ui/properties_paint_common.py:1429
 #: scripts/startup/bl_ui/properties_particle.py:1746
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:262
-#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:272
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:222
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:228
+#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:272
 #: scripts/startup/bl_ui/space_view3d.py:7739
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1658
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1751
@@ -10584,8 +10584,8 @@ msgstr "Hình Ảnh và các sắp đặt hiển thị trong nền của Cổng 
 #. :src: bpy.types.View3DOverlay.gpencil_vertex_paint_opacity
 #. :src: bpy.types.View3DOverlay.xray_alpha_bone
 #: scripts/startup/bl_ui/properties_data_empty.py:46
-#: scripts/startup/bl_ui/properties_data_gpencil.py:214
 #: scripts/startup/bl_ui/properties_data_gpencil.py:167
+#: scripts/startup/bl_ui/properties_data_gpencil.py:214
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:431
 #: scripts/startup/bl_ui/space_clip.py:814
 #: scripts/startup/bl_ui/space_dopesheet.py:809
@@ -10850,8 +10850,8 @@ msgstr "Cắt Xén"
 #: source/blender/nodes/composite/nodes/node_composite_transform.cc:48
 #: source/blender/nodes/composite/nodes/node_composite_translate.cc:24
 #: source/blender/nodes/composite/nodes/node_composite_translate.cc:37
-#: source/blender/nodes/composite/nodes/node_composite_val_to_rgb.cc:153
 #: source/blender/nodes/composite/nodes/node_composite_val_to_rgb.cc:33
+#: source/blender/nodes/composite/nodes/node_composite_val_to_rgb.cc:153
 #: source/blender/nodes/composite/nodes/node_composite_vec_blur.cc:20
 #: source/blender/nodes/composite/nodes/node_composite_vec_blur.cc:27
 #: source/blender/nodes/composite/nodes/node_composite_viewer.cc:32
@@ -10988,12 +10988,12 @@ msgstr "Trong máy quay phim vượt quyền cục bộ, cho dù hình nền nà
 #: source/blender/modifiers/intern/MOD_particleinstance.cc:564
 #: source/blender/modifiers/intern/MOD_wave.cc:412
 #: source/blender/nodes/composite/nodes/node_composite_texture.cc:19
-#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:151
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:36
+#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:151
 #: source/blender/nodes/geometry/nodes/node_geo_extrude_mesh.cc:28
-#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:114
-#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:77
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:34
+#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:77
+#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:114
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_offset_corner_in_face.cc:16
 #: source/blender/nodes/geometry/nodes/node_geo_offset_point_in_curve.cc:31
 #: source/blender/nodes/geometry/nodes/node_geo_set_curve_handles.cc:28
@@ -11106,24 +11106,24 @@ msgstr "Dịch Chuyển"
 #: scripts/startup/bl_ui/properties_constraint.py:136
 #: scripts/startup/bl_ui/properties_constraint.py:594
 #: scripts/startup/bl_ui/properties_constraint.py:948
-#: scripts/startup/bl_ui/properties_data_bone.py:307
 #: scripts/startup/bl_ui/properties_data_bone.py:69
 #: scripts/startup/bl_ui/properties_data_bone.py:77
 #: scripts/startup/bl_ui/properties_data_bone.py:86
+#: scripts/startup/bl_ui/properties_data_bone.py:307
 #: scripts/startup/bl_ui/properties_material_gpencil.py:201
 #: scripts/startup/bl_ui/properties_material_gpencil.py:214
 #: scripts/startup/bl_ui/properties_object.py:51
-#: scripts/startup/bl_ui/properties_object.py:98
 #: scripts/startup/bl_ui/properties_object.py:59
 #: scripts/startup/bl_ui/properties_object.py:68
+#: scripts/startup/bl_ui/properties_object.py:98
 #: scripts/startup/bl_ui/properties_object.py:102
 #: scripts/startup/bl_ui/properties_physics_common.py:306
 #: scripts/startup/bl_ui/properties_physics_field.py:136
 #: scripts/startup/bl_ui/properties_physics_rigidbody.py:287
 #: scripts/startup/bl_ui/properties_scene.py:73
 #: scripts/startup/bl_ui/space_clip.py:1030
-#: scripts/startup/bl_ui/space_sequencer.py:2092
 #: scripts/startup/bl_ui/space_sequencer.py:1472
+#: scripts/startup/bl_ui/space_sequencer.py:2092
 #: scripts/startup/bl_ui/space_userpref.py:1813
 #: scripts/startup/bl_ui/space_view3d.py:2781
 #: scripts/startup/bl_ui/space_view3d.py:5813
@@ -11296,8 +11296,8 @@ msgstr "Góc xoay hình ảnh nền (chỉ cho góc nhìn trực giao thôi)"
 #: scripts/startup/bl_ui/space_sequencer.py:1465
 #: scripts/startup/bl_ui/space_view3d.py:2784
 #: scripts/startup/bl_ui/space_view3d.py:6344
-#: scripts/startup/bl_ui/space_view3d.py:7081
 #: scripts/startup/bl_ui/space_view3d.py:6411
+#: scripts/startup/bl_ui/space_view3d.py:7081
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_array.c:454
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_offset.c:273
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_texture.c:150
@@ -13604,8 +13604,8 @@ msgstr "Phần tử chỉ định màu tại một vị trí trong dốc màu"
 #: source/blender/nodes/composite/nodes/node_composite_id_mask.cc:31
 #: source/blender/nodes/composite/nodes/node_composite_image.cc:44
 #: source/blender/nodes/composite/nodes/node_composite_movieclip.cc:34
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:174
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:74
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:174
 #: source/blender/nodes/composite/nodes/node_composite_setalpha.cc:27
 #: source/blender/nodes/composite/nodes/node_composite_val_to_rgb.cc:34
 #: source/blender/nodes/composite/nodes/node_composite_viewer.cc:33
@@ -13744,7 +13744,6 @@ msgstr "Loại dòng của bàn giao tiếp sử dụng khi cuộn trở lại"
 #. :src: bpy.types.SpaceConsole.scrollback
 #: source/blender/editors/space_node/node_edit.cc:2182
 #: source/blender/nodes/composite/node_composite_tree.cc:50
-#: source/blender/nodes/geometry/nodes/node_geo_switch.cc:105
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:51
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:52
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:53
@@ -13757,6 +13756,7 @@ msgstr "Loại dòng của bàn giao tiếp sử dụng khi cuộn trở lại"
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:60
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:61
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:62
+#: source/blender/nodes/geometry/nodes/node_geo_switch.cc:105
 #: source/blender/nodes/shader/node_shader_tree.cc:111
 #: source/blender/nodes/texture/node_texture_tree.cc:83
 msgid "Output"
@@ -14563,13 +14563,13 @@ msgstr "Giá trị tối đa cho phạm vi của kênh mục tiêu"
 #. :src: bpy.types.TexMapping.min
 #. :src: bpy.types.WorldMistSettings.intensity
 #: scripts/startup/bl_ui/properties_output.py:486
+#: scripts/startup/bl_ui/properties_physics_fluid.py:174
 #: scripts/startup/bl_ui/properties_physics_fluid.py:457
 #: scripts/startup/bl_ui/properties_physics_fluid.py:514
 #: scripts/startup/bl_ui/properties_physics_fluid.py:974
 #: scripts/startup/bl_ui/properties_physics_fluid.py:979
 #: scripts/startup/bl_ui/properties_physics_fluid.py:984
 #: scripts/startup/bl_ui/properties_physics_fluid.py:999
-#: scripts/startup/bl_ui/properties_physics_fluid.py:174
 #: scripts/startup/bl_ui/space_view3d.py:6669
 #: scripts/startup/bl_ui/space_view3d.py:6674
 #: scripts/startup/bl_ui/space_view3d.py:6681
@@ -14903,8 +14903,8 @@ msgstr "Dùng Xoay Chiều Z của Phụ Huynh"
 #. :src: bpy.types.TransformSequence.scale_start_x
 #. :src: bpy.types.SequenceTransform.scale_x
 #: scripts/startup/bl_ui/properties_freestyle.py:1140
-#: scripts/startup/bl_ui/space_sequencer.py:2088
 #: scripts/startup/bl_ui/space_sequencer.py:1467
+#: scripts/startup/bl_ui/space_sequencer.py:2088
 msgid "Scale X"
 msgstr "Tỷ Lệ X"
 
@@ -15042,11 +15042,11 @@ msgstr "Trục chính cho chuyển động"
 #: scripts/startup/bl_ui/properties_data_camera.py:392
 #: scripts/startup/bl_ui/space_image.py:1295
 #: scripts/startup/bl_ui/space_sequencer.py:2098
-#: scripts/startup/bl_ui/space_view3d.py:6421
 #: scripts/startup/bl_ui/space_view3d.py:140
 #: scripts/startup/bl_ui/space_view3d.py:143
 #: scripts/startup/bl_ui/space_view3d.py:147
 #: scripts/startup/bl_ui/space_view3d.py:161
+#: scripts/startup/bl_ui/space_view3d.py:6421
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:97
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:184
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1005
@@ -15061,13 +15061,13 @@ msgstr "Trục chính cho chuyển động"
 #: source/blender/nodes/composite/nodes/node_composite_blur.cc:89
 #: source/blender/nodes/composite/nodes/node_composite_directionalblur.cc:49
 #: source/blender/nodes/composite/nodes/node_composite_scale.cc:30
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_xyz.cc:66
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_xyz.cc:20
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_xyz.cc:66
 #: source/blender/nodes/composite/nodes/node_composite_trackpos.cc:35
 #: source/blender/nodes/composite/nodes/node_composite_transform.cc:27
 #: source/blender/nodes/composite/nodes/node_composite_translate.cc:27
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_xyz.cc:108
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_xyz.cc:15
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_xyz.cc:108
 msgid "X"
 msgstr "X"
 
@@ -15177,29 +15177,29 @@ msgstr "X"
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:54
 #: scripts/startup/bl_ui/properties_data_metaball.py:107
 #: scripts/startup/bl_ui/properties_data_metaball.py:115
-#: scripts/startup/bl_ui/properties_freestyle.py:1141
 #: scripts/startup/bl_ui/properties_freestyle.py:1138
+#: scripts/startup/bl_ui/properties_freestyle.py:1141
 #: scripts/startup/bl_ui/properties_output.py:109
 #: scripts/startup/bl_ui/properties_output.py:114
-#: scripts/startup/bl_ui/properties_texture.py:554
-#: scripts/startup/bl_ui/properties_texture.py:558
 #: scripts/startup/bl_ui/properties_texture.py:513
 #: scripts/startup/bl_ui/properties_texture.py:522
+#: scripts/startup/bl_ui/properties_texture.py:554
+#: scripts/startup/bl_ui/properties_texture.py:558
 #: scripts/startup/bl_ui/properties_texture.py:783
 #: scripts/startup/bl_ui/space_image.py:1296
 #: scripts/startup/bl_ui/space_node.py:700
+#: scripts/startup/bl_ui/space_sequencer.py:1457
+#: scripts/startup/bl_ui/space_sequencer.py:1468
+#: scripts/startup/bl_ui/space_sequencer.py:1525
 #: scripts/startup/bl_ui/space_sequencer.py:1549
 #: scripts/startup/bl_ui/space_sequencer.py:2085
 #: scripts/startup/bl_ui/space_sequencer.py:2089
 #: scripts/startup/bl_ui/space_sequencer.py:2099
-#: scripts/startup/bl_ui/space_sequencer.py:1525
-#: scripts/startup/bl_ui/space_sequencer.py:1457
-#: scripts/startup/bl_ui/space_sequencer.py:1468
 #: scripts/startup/bl_ui/space_userpref.py:991
 #: scripts/startup/bl_ui/space_userpref.py:1039
-#: scripts/startup/bl_ui/space_view3d.py:6422
 #: scripts/startup/bl_ui/space_view3d.py:148
 #: scripts/startup/bl_ui/space_view3d.py:162
+#: scripts/startup/bl_ui/space_view3d.py:6422
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:98
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:185
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1006
@@ -15222,17 +15222,17 @@ msgstr "X"
 #: source/blender/nodes/composite/nodes/node_composite_scale.cc:35
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:45
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:50
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_xyz.cc:67
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_xyz.cc:21
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:100
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_xyz.cc:67
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:24
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:72
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:100
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:22
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:72
 #: source/blender/nodes/composite/nodes/node_composite_trackpos.cc:36
 #: source/blender/nodes/composite/nodes/node_composite_transform.cc:32
 #: source/blender/nodes/composite/nodes/node_composite_translate.cc:32
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_xyz.cc:109
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_xyz.cc:16
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_xyz.cc:109
 #: source/blender/shader_fx/intern/FX_shader_pixel.c:51
 #: source/blender/shader_fx/intern/FX_shader_rim.c:61
 #: source/blender/shader_fx/intern/FX_shader_rim.c:79
@@ -15329,9 +15329,9 @@ msgstr "Y"
 #: scripts/startup/bl_ui/properties_texture.py:784
 #: scripts/startup/bl_ui/space_node.py:701
 #: scripts/startup/bl_ui/space_userpref.py:992
-#: scripts/startup/bl_ui/space_view3d.py:6423
 #: scripts/startup/bl_ui/space_view3d.py:149
 #: scripts/startup/bl_ui/space_view3d.py:163
+#: scripts/startup/bl_ui/space_view3d.py:6423
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:99
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:186
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1007
@@ -15344,15 +15344,15 @@ msgstr "Y"
 #: source/blender/modifiers/intern/MOD_mirror.cc:165
 #: source/blender/nodes/composite/nodes/node_composite_composite.cc:29
 #: source/blender/nodes/composite/nodes/node_composite_defocus.cc:25
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_xyz.cc:68
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_xyz.cc:22
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_xyz.cc:68
 #: source/blender/nodes/composite/nodes/node_composite_vec_blur.cc:21
 #: source/blender/nodes/composite/nodes/node_composite_viewer.cc:34
 #: source/blender/nodes/composite/nodes/node_composite_zcombine.cc:31
 #: source/blender/nodes/composite/nodes/node_composite_zcombine.cc:39
 #: source/blender/nodes/composite/nodes/node_composite_zcombine.cc:45
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_xyz.cc:110
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_xyz.cc:17
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_xyz.cc:110
 msgid "Z"
 msgstr "Z"
 
@@ -16357,10 +16357,10 @@ msgstr "Ràng buộc tùy chọn Khóa trục vào tham chiếu Xương hay Mụ
 #. :src: bpy.types.PoseBone.bone
 #: scripts/addons/copy_global_transform.py:558
 #: scripts/addons/copy_global_transform.py:563
+#: scripts/startup/bl_ui/properties_constraint.py:84
 #: scripts/startup/bl_ui/properties_constraint.py:95
 #: scripts/startup/bl_ui/properties_constraint.py:874
 #: scripts/startup/bl_ui/properties_constraint.py:931
-#: scripts/startup/bl_ui/properties_constraint.py:84
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:814
 #: scripts/startup/bl_ui/space_view3d.py:5790
 #: source/blender/editors/armature/armature_naming.c:76
@@ -18486,8 +18486,8 @@ msgstr "Điểm kiểm soát đường cong"
 #: source/blender/functions/tests/FN_field_test.cc:30
 #: source/blender/modifiers/intern/MOD_particleinstance.cc:620
 #: source/blender/nodes/geometry/nodes/node_geo_curve_spline_parameter.cc:18
-#: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:125
 #: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:56
+#: source/blender/nodes/geometry/nodes/node_geo_evaluate_at_index.cc:125
 #: source/blender/nodes/geometry/nodes/node_geo_index_of_nearest.cc:16
 #: source/blender/nodes/geometry/nodes/node_geo_input_index.cc:8
 #: source/blender/nodes/geometry/nodes/node_geo_sample_index.cc:67
@@ -19157,8 +19157,8 @@ msgstr "Khối dữ liệu đã cập nhật"
 #: source/blender/nodes/geometry/nodes/node_geo_store_named_attribute.cc:30
 #: source/blender/nodes/geometry/nodes/node_geo_transform_geometry.cc:265
 #: source/blender/nodes/geometry/nodes/node_geo_transform_geometry.cc:269
-#: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:97
 #: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:20
+#: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:97
 msgid "Geometry"
 msgstr "Hình Học"
 
@@ -20854,8 +20854,8 @@ msgstr "Mức tối đa sự giao cắt bề mặt sử dụng để tác độn
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:229
 #: scripts/startup/bl_ui/space_view3d.py:7908
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:978
-#: scripts/startup/bl_ui/space_view3d_toolbar.py:1659
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1562
+#: scripts/startup/bl_ui/space_view3d_toolbar.py:1659
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_array.c:392
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_build.c:986
 #: source/blender/modifiers/intern/MOD_array.cc:919
@@ -20866,9 +20866,9 @@ msgstr "Mức tối đa sự giao cắt bề mặt sử dụng để tác độn
 #: source/blender/nodes/geometry/nodes/node_geo_curve_sample.cc:29
 #: source/blender/nodes/geometry/nodes/node_geo_curve_spline_parameter.cc:12
 #: source/blender/nodes/shader/nodes/node_shader_curves.cc:270
-#: source/blender/nodes/shader/nodes/node_shader_mix.cc:212
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:29
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:35
+#: source/blender/nodes/shader/nodes/node_shader_mix.cc:212
 #: source/blender/nodes/texture/nodes/node_texture_hueSatVal.cc:14
 #: source/blender/nodes/texture/nodes/node_texture_mixRgb.cc:12
 msgid "Factor"
@@ -21143,8 +21143,8 @@ msgstr "Thư mục để lưu các chất liệu"
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_spiral.cc:10
 #: source/blender/nodes/geometry/nodes/node_geo_input_spline_resolution.cc:10
 #: source/blender/nodes/geometry/nodes/node_geo_input_spline_resolution.cc:15
-#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:104
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:26
+#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:104
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_to_sdf_volume.cc:62
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_to_volume.cc:47
 #: source/blender/nodes/geometry/nodes/node_geo_points_to_sdf_volume.cc:62
@@ -23295,8 +23295,8 @@ msgstr "Lượng khóm lại"
 #: scripts/addons/cycles/ui.py:1480
 #: scripts/startup/bl_ui/properties_paint_common.py:789
 #: scripts/startup/bl_ui/properties_particle.py:1946
-#: scripts/startup/bl_ui/properties_physics_field.py:237
 #: scripts/startup/bl_ui/properties_physics_field.py:79
+#: scripts/startup/bl_ui/properties_physics_field.py:237
 #: scripts/startup/bl_ui/properties_physics_rigidbody.py:125
 #: scripts/startup/bl_ui/properties_render.py:658
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:867
@@ -23662,16 +23662,16 @@ msgstr "Trường bắt nguồn từ toàn bộ các điểm đỉnh của đố
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_size
 #. :src: bpy.types.UDIMTile.size
 #: scripts/addons/cycles/ui.py:2088
-#: scripts/addons/cycles/ui.py:2095
 #: scripts/addons/cycles/ui.py:2091
+#: scripts/addons/cycles/ui.py:2095
 #: scripts/addons/cycles/ui.py:2099
-#: scripts/startup/bl_ui/properties_data_camera.py:414
 #: scripts/startup/bl_ui/properties_data_camera.py:222
+#: scripts/startup/bl_ui/properties_data_camera.py:414
 #: scripts/startup/bl_ui/properties_data_curve.py:403
 #: scripts/startup/bl_ui/properties_data_empty.py:28
 #: scripts/startup/bl_ui/properties_data_light.py:261
-#: scripts/startup/bl_ui/properties_data_lightprobe.py:134
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:68
+#: scripts/startup/bl_ui/properties_data_lightprobe.py:134
 #: scripts/startup/bl_ui/properties_data_mesh.py:229
 #: scripts/startup/bl_ui/properties_particle.py:1674
 #: scripts/startup/bl_ui/properties_particle.py:1741
@@ -23679,11 +23679,11 @@ msgstr "Trường bắt nguồn từ toàn bộ các điểm đỉnh của đố
 #: scripts/startup/bl_ui/properties_particle.py:1890
 #: scripts/startup/bl_ui/properties_particle.py:1898
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1196
-#: scripts/startup/bl_ui/properties_texture.py:428
 #: scripts/startup/bl_ui/properties_texture.py:211
 #: scripts/startup/bl_ui/properties_texture.py:253
 #: scripts/startup/bl_ui/properties_texture.py:291
 #: scripts/startup/bl_ui/properties_texture.py:380
+#: scripts/startup/bl_ui/properties_texture.py:428
 #: scripts/startup/bl_ui/properties_texture.py:587
 #: scripts/startup/bl_ui/properties_texture.py:644
 #: scripts/startup/bl_ui/properties_texture.py:703
@@ -25083,8 +25083,8 @@ msgstr "Thư mục chứa các tập tin bộ nhớ đệm về chất lỏng"
 #: scripts/startup/bl_ui/properties_data_curve.py:229
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:80
 #: scripts/startup/bl_ui/properties_output.py:144
-#: scripts/startup/bl_ui/properties_particle.py:1507
 #: scripts/startup/bl_ui/properties_particle.py:304
+#: scripts/startup/bl_ui/properties_particle.py:1507
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:170
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1297
 #: scripts/startup/bl_ui/space_dopesheet.py:569
@@ -25093,9 +25093,9 @@ msgstr "Thư mục chứa các tập tin bộ nhớ đệm về chất lỏng"
 #: scripts/startup/bl_ui/space_sequencer.py:1931
 #: scripts/startup/bl_ui/space_time.py:64
 #: scripts/startup/bl_ui/space_time.py:67
-#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1177
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:210
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:214
+#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1177
 #: scripts/startup/bl_ui/space_view3d.py:5743
 #: source/blender/editors/animation/fmodifier_ui.c:286
 #: source/blender/editors/io/io_alembic.c:167
@@ -25413,8 +25413,8 @@ msgstr "Lượng khói mà nhiên liệu cháy sẽ sản xuất"
 
 #. :src: bpy.types.FluidDomainSettings.flame_smoke_color
 #. :src: bpy.types.FluidFlowSettings.smoke_color
-#: scripts/startup/bl_ui/properties_physics_fluid.py:459
 #: scripts/startup/bl_ui/properties_physics_fluid.py:256
+#: scripts/startup/bl_ui/properties_physics_fluid.py:459
 msgid "Smoke Color"
 msgstr "Màu Khói"
 
@@ -25610,8 +25610,8 @@ msgstr "Sử dụng các đối tượng hướng dẫn (hiệu ứng viên) đ�
 
 #. :src: bpy.types.FluidDomainSettings.guide_vel_factor
 #. :src: bpy.types.ParticleSettingsTextureSlot.velocity_factor
-#: scripts/startup/bl_ui/properties_physics_fluid.py:1197
 #: scripts/startup/bl_ui/properties_physics_fluid.py:289
+#: scripts/startup/bl_ui/properties_physics_fluid.py:1197
 msgid "Velocity Factor"
 msgstr "Hệ Số Vận Tốc"
 
@@ -25793,9 +25793,9 @@ msgstr "Thời gian hoạt họa nhiễu"
 #. :src: bpy.types.ImageFormatSettings.compression
 #. :src: bpy.types.ImageFormatSettings.tiff_codec
 #. :src: bpy.types.GLTF_PT_export_data_compression
-#: scripts/startup/bl_ui/properties_physics_cloth.py:203
 #: scripts/startup/bl_ui/properties_physics_cloth.py:120
 #: scripts/startup/bl_ui/properties_physics_cloth.py:156
+#: scripts/startup/bl_ui/properties_physics_cloth.py:203
 #: scripts/startup/bl_ui/properties_physics_common.py:194
 #: scripts/startup/bl_ui/space_userpref.py:696
 msgid "Compression"
@@ -26176,9 +26176,9 @@ msgid "Start point"
 msgstr "Điểm bắt đầu"
 
 #. :src: bpy.types.FluidDomainSettings.surface_tension
-#: scripts/startup/bl_ui/properties_physics_cloth.py:201
 #: scripts/startup/bl_ui/properties_physics_cloth.py:118
 #: scripts/startup/bl_ui/properties_physics_cloth.py:154
+#: scripts/startup/bl_ui/properties_physics_cloth.py:201
 msgid "Tension"
 msgstr "Sức Căng"
 
@@ -26709,8 +26709,8 @@ msgstr "Khống chế thời điểm áp dụng hiệu ứng viên"
 
 #. :src: bpy.types.FluidEffectorSettings.use_plane_init
 #. :src: bpy.types.FluidFlowSettings.use_plane_init
-#: scripts/startup/bl_ui/properties_physics_fluid.py:563
 #: scripts/startup/bl_ui/properties_physics_fluid.py:286
+#: scripts/startup/bl_ui/properties_physics_fluid.py:563
 msgid "Is Planar"
 msgstr "Là Bề Diện"
 
@@ -26813,8 +26813,8 @@ msgstr "Mật Độ"
 #. :src: bpy.types.MESH_OT_decimate.use_vertex_group
 #. :src: bpy.types.ShapeKey.vertex_group
 #. :src: bpy.types.VertexGroup
-#: scripts/startup/bl_ui/properties_constraint.py:106
 #: scripts/startup/bl_ui/properties_constraint.py:86
+#: scripts/startup/bl_ui/properties_constraint.py:106
 #: scripts/startup/bl_ui/properties_data_mesh.py:416
 #: scripts/startup/bl_ui/properties_physics_cloth.py:206
 #: scripts/startup/bl_ui/properties_physics_cloth.py:258
@@ -28581,11 +28581,11 @@ msgstr "Các đường song song"
 #: scripts/startup/bl_ui/space_image.py:1546
 #: scripts/startup/bl_ui/space_sequencer.py:317
 #: scripts/startup/bl_ui/space_view3d.py:6397
-#: source/blender/nodes/geometry/nodes/node_geo_sample_volume.cc:81
 #: source/blender/nodes/geometry/nodes/node_geo_sample_volume.cc:35
 #: source/blender/nodes/geometry/nodes/node_geo_sample_volume.cc:39
 #: source/blender/nodes/geometry/nodes/node_geo_sample_volume.cc:43
 #: source/blender/nodes/geometry/nodes/node_geo_sample_volume.cc:47
+#: source/blender/nodes/geometry/nodes/node_geo_sample_volume.cc:81
 msgid "Grid"
 msgstr "Khung Lưới Đồ Thị"
 
@@ -31900,9 +31900,9 @@ msgstr "Nơi thực hiện sự ngẫu nhiên hóa"
 #: scripts/startup/bl_ui/properties_render.py:201
 #: source/blender/editors/interface/interface_templates.cc:5068
 #: source/blender/nodes/composite/nodes/node_composite_posterize.cc:22
-#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:156
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:30
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:36
+#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:156
 msgid "Steps"
 msgstr "Số Phân Bước"
 
@@ -32866,10 +32866,10 @@ msgstr "Đỏ Lục Lam"
 #: scripts/startup/bl_ui/space_clip.py:89
 #: scripts/startup/bl_ui/space_clip.py:434
 #: scripts/startup/bl_ui/space_clip.py:752
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:72
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:22
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_rgb.cc:92
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:72
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_rgb.cc:15
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_rgb.cc:92
 msgid "R"
 msgstr "R"
 
@@ -32888,14 +32888,14 @@ msgstr "R"
 #: source/blender/editors/gpencil_legacy/gpencil_add_stroke.c:166
 #: source/blender/editors/interface/interface_region_color_picker.cc:628
 #: source/blender/makesrna/intern/rna_fluid.c:738
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:156
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:71
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:30
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:71
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:156
 #: source/blender/nodes/function/nodes/node_fn_combine_color.cc:14
 #: source/blender/nodes/function/nodes/node_fn_separate_color.cc:15
 #: source/blender/nodes/intern/node_util.cc:252
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_color.cc:95
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_color.cc:28
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_color.cc:95
 #: source/blender/nodes/texture/nodes/node_texture_combine_color.cc:12
 #: source/blender/nodes/texture/nodes/node_texture_compose.cc:11
 #: source/blender/nodes/texture/nodes/node_texture_decompose.cc:16
@@ -32915,10 +32915,10 @@ msgstr "Đỏ"
 #: scripts/startup/bl_ui/space_clip.py:90
 #: scripts/startup/bl_ui/space_clip.py:436
 #: scripts/startup/bl_ui/space_clip.py:753
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:73
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:23
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_rgb.cc:93
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:73
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_rgb.cc:16
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_rgb.cc:93
 msgid "G"
 msgstr "G"
 
@@ -32937,14 +32937,14 @@ msgstr "G"
 #: source/blender/editors/gpencil_legacy/gpencil_add_stroke.c:172
 #: source/blender/editors/interface/interface_region_color_picker.cc:646
 #: source/blender/makesrna/intern/rna_fluid.c:745
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:162
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:72
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:31
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:72
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:162
 #: source/blender/nodes/function/nodes/node_fn_combine_color.cc:15
 #: source/blender/nodes/function/nodes/node_fn_separate_color.cc:16
 #: source/blender/nodes/intern/node_util.cc:253
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_color.cc:96
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_color.cc:29
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_color.cc:96
 #: source/blender/nodes/texture/nodes/node_texture_combine_color.cc:13
 #: source/blender/nodes/texture/nodes/node_texture_compose.cc:12
 #: source/blender/nodes/texture/nodes/node_texture_decompose.cc:17
@@ -32966,10 +32966,10 @@ msgstr "Lục"
 #: scripts/startup/bl_ui/space_clip.py:754
 #: source/blender/modifiers/intern/MOD_weightvgmix.cc:456
 #: source/blender/modifiers/intern/MOD_weightvgmix.cc:461
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:74
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:24
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_rgb.cc:94
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:74
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_rgb.cc:17
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_rgb.cc:94
 msgid "B"
 msgstr "B"
 
@@ -32988,14 +32988,14 @@ msgstr "B"
 #: source/blender/editors/gpencil_legacy/gpencil_add_stroke.c:178
 #: source/blender/editors/interface/interface_region_color_picker.cc:664
 #: source/blender/makesrna/intern/rna_fluid.c:752
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:168
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:73
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:32
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:73
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:168
 #: source/blender/nodes/function/nodes/node_fn_combine_color.cc:16
 #: source/blender/nodes/function/nodes/node_fn_separate_color.cc:17
 #: source/blender/nodes/intern/node_util.cc:254
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_color.cc:97
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_color.cc:30
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_color.cc:97
 #: source/blender/nodes/texture/nodes/node_texture_combine_color.cc:14
 #: source/blender/nodes/texture/nodes/node_texture_compose.cc:13
 #: source/blender/nodes/texture/nodes/node_texture_decompose.cc:18
@@ -33004,14 +33004,14 @@ msgid "Blue"
 msgstr "Lam"
 
 #. :src: bpy.types.Histogram.mode:'A'
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:75
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:25
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:75
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:75
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:25
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:111
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_rgba.cc:75
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:27
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:75
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:111
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:25
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:75
 msgid "A"
 msgstr "A"
 
@@ -34926,9 +34926,9 @@ msgstr "Số lần lặp lại được áp dụng sau khi tính toán hệ số
 
 #. :src: bpy.types.Brush.rake_factor
 #. :src: bpy.types.BrushTextureSlot.use_rake
+#: scripts/startup/bl_ui/properties_paint_common.py:284
 #: scripts/startup/bl_ui/properties_paint_common.py:1124
 #: scripts/startup/bl_ui/properties_paint_common.py:1172
-#: scripts/startup/bl_ui/properties_paint_common.py:284
 msgid "Rake"
 msgstr "Nghiêng Góc"
 
@@ -37836,10 +37836,10 @@ msgstr "Giá trị tính cho trình tự là giá trị trung bình các điểm
 #: source/blender/editors/space_node/drawnode.cc:1445
 #: source/blender/editors/space_node/drawnode.cc:1452
 #: source/blender/nodes/composite/nodes/node_composite_vec_blur.cc:49
-#: source/blender/nodes/function/nodes/node_fn_random_value.cc:114
 #: source/blender/nodes/function/nodes/node_fn_random_value.cc:18
 #: source/blender/nodes/function/nodes/node_fn_random_value.cc:20
 #: source/blender/nodes/function/nodes/node_fn_random_value.cc:22
+#: source/blender/nodes/function/nodes/node_fn_random_value.cc:114
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_statistic.cc:26
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_statistic.cc:35
 #: source/blender/nodes/geometry/nodes/node_geo_bounding_box.cc:12
@@ -37871,8 +37871,8 @@ msgstr "Giá trị tính cho trình tự là giá trị tối thiểu các đi�
 #: scripts/startup/bl_ui/properties_constraint.py:1016
 #: scripts/startup/bl_ui/properties_constraint.py:1021
 #: scripts/startup/bl_ui/properties_constraint.py:1026
-#: scripts/startup/bl_ui/properties_constraint.py:1117
 #: scripts/startup/bl_ui/properties_constraint.py:1094
+#: scripts/startup/bl_ui/properties_constraint.py:1117
 #: scripts/startup/bl_ui/properties_data_armature.py:210
 #: scripts/startup/bl_ui/properties_data_bone.py:369
 #: scripts/startup/bl_ui/properties_data_bone.py:380
@@ -37884,12 +37884,12 @@ msgstr "Giá trị tính cho trình tự là giá trị tối thiểu các đi�
 #: scripts/startup/bl_ui/properties_freestyle.py:467
 #: scripts/startup/bl_ui/properties_freestyle.py:478
 #: scripts/startup/bl_ui/properties_freestyle.py:482
+#: scripts/startup/bl_ui/properties_freestyle.py:780
+#: scripts/startup/bl_ui/properties_freestyle.py:786
+#: scripts/startup/bl_ui/properties_freestyle.py:872
+#: scripts/startup/bl_ui/properties_freestyle.py:880
 #: scripts/startup/bl_ui/properties_freestyle.py:955
 #: scripts/startup/bl_ui/properties_freestyle.py:961
-#: scripts/startup/bl_ui/properties_freestyle.py:780
-#: scripts/startup/bl_ui/properties_freestyle.py:872
-#: scripts/startup/bl_ui/properties_freestyle.py:786
-#: scripts/startup/bl_ui/properties_freestyle.py:880
 #: scripts/startup/bl_ui/properties_freestyle.py:977
 #: scripts/startup/bl_ui/properties_freestyle.py:981
 #: scripts/startup/bl_ui/properties_freestyle.py:988
@@ -37904,10 +37904,10 @@ msgstr "Giá trị tính cho trình tự là giá trị tối thiểu các đi�
 #: source/blender/editors/space_node/drawnode.cc:1446
 #: source/blender/editors/space_node/drawnode.cc:1453
 #: source/blender/nodes/composite/nodes/node_composite_vec_blur.cc:50
-#: source/blender/nodes/function/nodes/node_fn_random_value.cc:119
 #: source/blender/nodes/function/nodes/node_fn_random_value.cc:19
 #: source/blender/nodes/function/nodes/node_fn_random_value.cc:21
 #: source/blender/nodes/function/nodes/node_fn_random_value.cc:23
+#: source/blender/nodes/function/nodes/node_fn_random_value.cc:119
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_statistic.cc:27
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_statistic.cc:36
 #: source/blender/nodes/geometry/nodes/node_geo_bounding_box.cc:13
@@ -39459,8 +39459,8 @@ msgstr "Các điểm của lưới rào"
 #: scripts/startup/bl_ui/properties_data_curve.py:298
 #: source/blender/modifiers/intern/MOD_screw.cc:1087
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:51
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:73
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:23
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:73
 msgid "U"
 msgstr "U"
 
@@ -39475,10 +39475,10 @@ msgstr "Điểm hướng U (không thể đổi khi có dạng mẫu)"
 #: scripts/startup/bl_ui/properties_data_curve.py:84
 #: scripts/startup/bl_ui/properties_data_curve.py:89
 #: scripts/startup/bl_ui/properties_data_curve.py:286
-#: scripts/startup/bl_ui/properties_data_curve.py:313
 #: scripts/startup/bl_ui/properties_data_curve.py:295
 #: scripts/startup/bl_ui/properties_data_curve.py:302
 #: scripts/startup/bl_ui/properties_data_curve.py:308
+#: scripts/startup/bl_ui/properties_data_curve.py:313
 #: scripts/startup/bl_ui/properties_data_lattice.py:47
 #: scripts/startup/bl_ui/properties_data_lattice.py:54
 #: source/blender/modifiers/intern/MOD_array.cc:1005
@@ -39487,12 +39487,12 @@ msgstr "Điểm hướng U (không thể đổi khi có dạng mẫu)"
 #: source/blender/modifiers/intern/MOD_screw.cc:1088
 #: source/blender/modifiers/intern/MOD_uvwarp.cc:260
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:52
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:74
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:24
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:74
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:74
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:24
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_hsv.cc:55
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_yuva.cc:74
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_hsv.cc:18
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_hsv.cc:55
 msgid "V"
 msgstr "V"
 
@@ -41666,8 +41666,8 @@ msgstr "Khối dữ liệu đối tượng định nghĩa một đối tượng 
 #. :src: bpy.types.Object.active_material
 #. :src: bpy.types.GPENCIL_OT_stroke_outline.material_mode:'ACTIVE'
 #: scripts/startup/bl_ui/space_view3d.py:5636
-#: scripts/startup/bl_ui/space_view3d.py:7633
 #: scripts/startup/bl_ui/space_view3d.py:7608
+#: scripts/startup/bl_ui/space_view3d.py:7633
 msgid "Active Material"
 msgstr "Nguyên Vật Liệu đang Hoạt Động"
 
@@ -43058,8 +43058,8 @@ msgstr "Đường cong định nghĩa vuốt thon thành khóm"
 
 #. :src: bpy.types.ParticleSettings.clump_factor
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_clump
-#: scripts/startup/bl_ui/properties_particle.py:2130
 #: scripts/startup/bl_ui/properties_particle.py:1952
+#: scripts/startup/bl_ui/properties_particle.py:2130
 msgid "Clump"
 msgstr "Khóm Lại"
 
@@ -52955,8 +52955,8 @@ msgstr "Vượt quyền giá trị ưu tiên của đối tượng và giao cắ
 #: source/blender/nodes/composite/nodes/node_composite_double_edge_mask.cc:22
 #: source/blender/nodes/composite/nodes/node_composite_ellipsemask.cc:29
 #: source/blender/nodes/composite/nodes/node_composite_ellipsemask.cc:39
-#: source/blender/nodes/composite/nodes/node_composite_mask.cc:46
 #: source/blender/nodes/composite/nodes/node_composite_mask.cc:28
+#: source/blender/nodes/composite/nodes/node_composite_mask.cc:46
 #: source/blender/sequencer/intern/utils.c:121
 msgid "Mask"
 msgstr "Màn Chắn Lọc"
@@ -53024,8 +53024,8 @@ msgstr "Sắp Đặt về Dấu Mốc"
 #: scripts/startup/bl_ui/properties_constraint.py:720
 #: scripts/startup/bl_ui/properties_constraint.py:722
 #: source/blender/nodes/geometry/nodes/node_geo_rotate_instances.cc:17
-#: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:66
 #: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:46
+#: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:66
 msgid "Pivot Point"
 msgstr "Điểm Tựa"
 
@@ -53165,9 +53165,9 @@ msgstr "Những Đặc Biệt của Nhóm Xương"
 #. :src: bpy.types.SequenceTimelineChannel
 #. :src: bpy.types.ThemeNLAEditor.dopesheet_channel
 #: scripts/startup/bl_ui/properties_constraint.py:1112
+#: scripts/startup/bl_ui/space_sequencer.py:578
 #: scripts/startup/bl_ui/space_sequencer.py:1876
 #: scripts/startup/bl_ui/space_sequencer.py:2373
-#: scripts/startup/bl_ui/space_sequencer.py:578
 #: source/blender/modifiers/intern/MOD_weightvg_util.cc:340
 msgid "Channel"
 msgstr "Kênh"
@@ -53504,22 +53504,21 @@ msgstr "Trình Đơn Ngữ Cảnh Nút"
 #. :src: bpy.types.View3DShading.wireframe_color_type:'VERTEX'
 #: source/blender/blenkernel/intern/attribute.cc:260
 #: source/blender/nodes/geometry/node_geometry_tree.cc:70
-#: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:92
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:25
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:26
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:27
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:28
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:29
-#: source/blender/nodes/geometry/nodes/node_geo_attribute_statistic.cc:129
+#: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:92
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_statistic.cc:20
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_statistic.cc:21
-#: source/blender/nodes/geometry/nodes/node_geo_input_named_attribute.cc:67
+#: source/blender/nodes/geometry/nodes/node_geo_attribute_statistic.cc:129
 #: source/blender/nodes/geometry/nodes/node_geo_input_named_attribute.cc:17
 #: source/blender/nodes/geometry/nodes/node_geo_input_named_attribute.cc:18
 #: source/blender/nodes/geometry/nodes/node_geo_input_named_attribute.cc:19
 #: source/blender/nodes/geometry/nodes/node_geo_input_named_attribute.cc:20
 #: source/blender/nodes/geometry/nodes/node_geo_input_named_attribute.cc:21
-#: source/blender/nodes/geometry/nodes/node_geo_raycast.cc:110
+#: source/blender/nodes/geometry/nodes/node_geo_input_named_attribute.cc:67
 #: source/blender/nodes/geometry/nodes/node_geo_raycast.cc:29
 #: source/blender/nodes/geometry/nodes/node_geo_raycast.cc:30
 #: source/blender/nodes/geometry/nodes/node_geo_raycast.cc:31
@@ -53530,6 +53529,7 @@ msgstr "Trình Đơn Ngữ Cảnh Nút"
 #: source/blender/nodes/geometry/nodes/node_geo_raycast.cc:50
 #: source/blender/nodes/geometry/nodes/node_geo_raycast.cc:51
 #: source/blender/nodes/geometry/nodes/node_geo_raycast.cc:52
+#: source/blender/nodes/geometry/nodes/node_geo_raycast.cc:110
 msgid "Attribute"
 msgstr "Thuộc Tính"
 
@@ -53817,9 +53817,9 @@ msgstr "Blender"
 #. :src: bpy.types.FILEBROWSER_PT_bookmarks_system
 #. :src: bpy.types.Preferences.active_section:'SYSTEM'
 #. :src: Add-ons' categories
-#: scripts/startup/bl_ui/properties_particle.py:1161
 #: scripts/startup/bl_ui/properties_particle.py:1104
 #: scripts/startup/bl_ui/properties_particle.py:1114
+#: scripts/startup/bl_ui/properties_particle.py:1161
 #: scripts/startup/bl_ui/space_userpref.py:1570
 msgid "System"
 msgstr "Hệ Thống"
@@ -56955,8 +56955,8 @@ msgstr "Sao chép từ các góc nội suy của đa giác nguồn mà dự phó
 #: scripts/startup/bl_ui/properties_data_light.py:199
 #: scripts/startup/bl_ui/properties_data_speaker.py:92
 #: scripts/startup/bl_ui/properties_physics_common.py:346
-#: scripts/startup/bl_ui/properties_physics_field.py:327
 #: scripts/startup/bl_ui/properties_physics_field.py:103
+#: scripts/startup/bl_ui/properties_physics_field.py:327
 #: source/blender/modifiers/intern/MOD_datatransfer.cc:433
 msgid "Max Distance"
 msgstr "Khoảng Cách Tối Đa"
@@ -61076,10 +61076,10 @@ msgstr "Sắp thứ tự kênh bằng đoạn giám sát dài nhất"
 
 #. :src: bpy.types.MovieTrackingDopesheet.sort_method:'TOTAL'
 #: scripts/addons/cycles/ui.py:528
-#: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:169
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:65
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:68
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:71
+#: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:169
 #: source/blender/nodes/geometry/nodes/node_geo_curve_topology_points_of_curve.cc:24
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_corners_of_face.cc:24
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_corners_of_vertex.cc:25
@@ -63001,10 +63001,10 @@ msgid "Color Key"
 msgstr "Khóa Màu"
 
 #. :src: bpy.types.CompositorNodeColorMatte.color_hue
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:72
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:22
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_hsv.cc:53
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:72
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_hsv.cc:16
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_hsv.cc:53
 #: source/blender/nodes/texture/nodes/node_texture_proc.cc:197
 msgid "H"
 msgstr "H"
@@ -63014,10 +63014,10 @@ msgid "Hue tolerance for colors to be considered a keying color"
 msgstr "Sai số cho phép về sắc thể cho các màu được chấp nhận là màu khóa"
 
 #. :src: bpy.types.CompositorNodeColorMatte.color_saturation
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:73
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:23
-#: source/blender/nodes/shader/nodes/node_shader_sepcomb_hsv.cc:54
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_hsva.cc:73
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_hsv.cc:17
+#: source/blender/nodes/shader/nodes/node_shader_sepcomb_hsv.cc:54
 msgid "S"
 msgstr "S"
 
@@ -64925,9 +64925,9 @@ msgstr "Điểm nguồn của tia là phân số của bề rộng và bề cao 
 #. :src: bpy.types.CompositorNodeSwitch
 #. :src: bpy.types.CompositorNodeSwitch.check
 #. :src: bpy.types.GeometryNodeSwitch
-#: source/blender/nodes/geometry/nodes/node_geo_switch.cc:115
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:17
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:18
+#: source/blender/nodes/geometry/nodes/node_geo_switch.cc:115
 msgid "Switch"
 msgstr "Chuyển Đổi"
 
@@ -67547,8 +67547,8 @@ msgid "Shrink the frame to minimal bounding box"
 msgstr "Thu nhỏ khung hình lại về khung hộp viền tối thiểu"
 
 #. :src: bpy.types.NodeGroupInput
-#: scripts/startup/bl_operators/geometry_nodes.py:132
 #: scripts/startup/bl_operators/geometry_nodes.py:32
+#: scripts/startup/bl_operators/geometry_nodes.py:132
 #: source/blender/editors/space_node/link_drag_search.cc:308
 #: source/blender/editors/space_node/link_drag_search.cc:318
 msgid "Group Input"
@@ -67559,8 +67559,8 @@ msgid "Expose connected data from inside a node group as inputs to its interface
 msgstr "Hiển thị dữ liệu kết nối từ bên trong một nhóm nút làm đầu vào cho giao diện của nó"
 
 #. :src: bpy.types.NodeGroupOutput
-#: scripts/startup/bl_operators/geometry_nodes.py:133
 #: scripts/startup/bl_operators/geometry_nodes.py:32
+#: scripts/startup/bl_operators/geometry_nodes.py:133
 msgid "Group Output"
 msgstr "Đầu Ra Nhóm"
 
@@ -67613,7 +67613,7 @@ msgstr "Thêm hai Bộ Tô Bóng cùng với nhau"
 #: scripts/startup/bl_ui/properties_view_layer.py:127
 #: source/blender/nodes/shader/nodes/node_shader_eevee_specular.cc:34
 msgid "Ambient Occlusion"
-msgstr "Tính Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Độ Che Khuất Ánh Sáng Môi Trường"
 
 #. :src: bpy.types.ShaderNodeAmbientOcclusion
 msgid ""
@@ -73595,11 +73595,11 @@ msgstr "Tách rời xương được chọn khỏi các xương kết nối chư
 #. :src: bpy.types.CURVE_OT_subdivide
 #. :src: bpy.types.MESH_OT_subdivide
 #. :src: bpy.types.PARTICLE_OT_subdivide
-#: scripts/startup/bl_ui/space_view3d.py:5041
-#: scripts/startup/bl_ui/space_view3d.py:5080
 #: scripts/startup/bl_ui/space_view3d.py:4032
 #: scripts/startup/bl_ui/space_view3d.py:4079
 #: scripts/startup/bl_ui/space_view3d.py:4148
+#: scripts/startup/bl_ui/space_view3d.py:5041
+#: scripts/startup/bl_ui/space_view3d.py:5080
 #: scripts/startup/bl_ui/space_view3d.py:5270
 #: scripts/startup/bl_ui/space_view3d.py:7494
 #: scripts/startup/bl_ui/space_view3d.py:7545
@@ -77454,9 +77454,9 @@ msgstr "Sao chép nội dung bàn giao tiếp để sử dụng trong một tậ
 #: scripts/startup/bl_ui/space_sequencer.py:1071
 #: scripts/startup/bl_ui/space_topbar.py:772
 #: scripts/startup/bl_ui/space_view3d.py:2194
-#: scripts/startup/bl_ui/space_view3d.py:4973
 #: scripts/startup/bl_ui/space_view3d.py:2478
 #: scripts/startup/bl_ui/space_view3d.py:2756
+#: scripts/startup/bl_ui/space_view3d.py:4973
 #: scripts/startup/bl_ui/space_view3d.py:7533
 #: scripts/startup/bl_ui/space_view3d.py:7585
 msgctxt "Operator"
@@ -79339,8 +79339,8 @@ msgstr "Chọn đường dẫn ngắn nhất giữa hai lựa chọn"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'SCULPT_CURVES', 'builtin_brush.Smooth'
 #: scripts/startup/bl_ui/space_view3d.py:2765
 #: scripts/startup/bl_ui/space_view3d.py:3211
-#: scripts/startup/bl_ui/space_view3d.py:5341
 #: scripts/startup/bl_ui/space_view3d.py:5316
+#: scripts/startup/bl_ui/space_view3d.py:5341
 #: scripts/startup/bl_ui/space_view3d.py:7503
 #: scripts/startup/bl_ui/space_view3d.py:7551
 msgctxt "Operator"
@@ -82357,8 +82357,8 @@ msgstr "Xóa bỏ kiểu cách, thay vì đặt nó"
 #. :src: bpy.types.FONT_OT_style_toggle.style
 #. :src: bpy.types.SEQUENCER_PT_effect_text_style
 #. :src: bpy.types.ThemeStyle
-#: scripts/startup/bl_ui/properties_material_gpencil.py:182
 #: scripts/startup/bl_ui/properties_material_gpencil.py:137
+#: scripts/startup/bl_ui/properties_material_gpencil.py:182
 msgid "Style"
 msgstr "Kiểu"
 
@@ -88765,9 +88765,9 @@ msgid "Extrude Only Edges"
 msgstr "Duy Đẩy Trồi các Cạnh"
 
 #. :src: bpy.types.MESH_OT_extrude_faces_indiv
-#: scripts/startup/bl_ui/space_view3d.py:4401
 #: scripts/startup/bl_ui/space_view3d.py:4154
 #: scripts/startup/bl_ui/space_view3d.py:4213
+#: scripts/startup/bl_ui/space_view3d.py:4401
 msgctxt "Operator"
 msgid "Extrude Individual Faces"
 msgstr "Đẩy Trồi Từng Cá Nhân Các Mặt"
@@ -91493,9 +91493,9 @@ msgid "Connect vertices by their selection order, creating edges, splitting face
 msgstr "Kết nối các điểm đỉnh theo thứ tự được chọn, kiến tạo các cạnh, tách phân các mặt"
 
 #. :src: bpy.types.MESH_OT_vertices_smooth
-#: scripts/startup/bl_ui/space_view3d.py:4540
-#: scripts/startup/bl_ui/space_view3d.py:4279
 #: scripts/startup/bl_ui/space_view3d.py:4054
+#: scripts/startup/bl_ui/space_view3d.py:4279
+#: scripts/startup/bl_ui/space_view3d.py:4540
 msgctxt "Operator"
 msgid "Smooth Vertices"
 msgstr "Làm Mịn Điểm Đỉnh"
@@ -93822,8 +93822,8 @@ msgstr "Dùng các đèn cho vật thể bút sáp này"
 #: scripts/startup/bl_ui/properties_freestyle.py:913
 #: scripts/startup/bl_ui/properties_freestyle.py:1037
 #: scripts/startup/bl_ui/properties_freestyle.py:1171
-#: scripts/startup/bl_ui/space_sequencer.py:1102
 #: scripts/startup/bl_ui/space_sequencer.py:961
+#: scripts/startup/bl_ui/space_sequencer.py:1102
 msgctxt "Operator"
 msgid "Add Modifier"
 msgstr "Thêm Bộ Điều Chỉnh"
@@ -102643,8 +102643,8 @@ msgstr "Thay đổi Cảnh được ấn định cho Dải"
 #: scripts/startup/bl_ui/space_node.py:531
 #: scripts/startup/bl_ui/space_outliner.py:226
 #: scripts/startup/bl_ui/space_outliner.py:294
-#: scripts/startup/bl_ui/space_sequencer.py:1065
 #: scripts/startup/bl_ui/space_sequencer.py:943
+#: scripts/startup/bl_ui/space_sequencer.py:1065
 #: scripts/startup/bl_ui/space_view3d.py:4903
 #: scripts/startup/bl_ui/space_view3d.py:4942
 #: scripts/startup/bl_ui/space_view3d.py:5242
@@ -103131,12 +103131,12 @@ msgstr "Xóa các dịch chuyển của dải khỏi khung hình đầu và cu�
 #: scripts/startup/bl_ui/space_graph.py:410
 #: scripts/startup/bl_ui/space_image.py:214
 #: scripts/startup/bl_ui/space_node.py:323
-#: scripts/startup/bl_ui/space_node.py:532
 #: scripts/startup/bl_ui/space_node.py:503
+#: scripts/startup/bl_ui/space_node.py:532
 #: scripts/startup/bl_ui/space_outliner.py:227
 #: scripts/startup/bl_ui/space_outliner.py:295
-#: scripts/startup/bl_ui/space_sequencer.py:1066
 #: scripts/startup/bl_ui/space_sequencer.py:944
+#: scripts/startup/bl_ui/space_sequencer.py:1066
 #: scripts/startup/bl_ui/space_view3d.py:4904
 #: scripts/startup/bl_ui/space_view3d.py:4943
 #: scripts/startup/bl_ui/space_view3d.py:5243
@@ -105040,8 +105040,8 @@ msgstr "Bật/tắt khả năng lia ở cạnh (edge panning) trong khung nhìn 
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_LATTICE', 'builtin.shear'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_GPENCIL', 'builtin.shear'
 #: scripts/startup/bl_ui/space_view3d.py:1049
-#: scripts/startup/bl_ui/space_view3d.py:5386
 #: scripts/startup/bl_ui/space_view3d.py:4050
+#: scripts/startup/bl_ui/space_view3d.py:5386
 #: scripts/startup/bl_ui/space_view3d.py:7505
 msgctxt "Operator"
 msgid "Shear"
@@ -107806,8 +107806,8 @@ msgid "View"
 msgstr "Góc Nhìn"
 
 #. :src: bpy.types.VIEW3D_OT_view_axis.type:'LEFT'
-#: scripts/startup/bl_ui/space_view3d.py:1424
 #: scripts/startup/bl_ui/space_view3d.py:1332
+#: scripts/startup/bl_ui/space_view3d.py:1424
 msgctxt "View3D"
 msgid "Left"
 msgstr "Trái"
@@ -107817,8 +107817,8 @@ msgid "View from the left"
 msgstr "Quan sát từ bên trái"
 
 #. :src: bpy.types.VIEW3D_OT_view_axis.type:'RIGHT'
-#: scripts/startup/bl_ui/space_view3d.py:1420
 #: scripts/startup/bl_ui/space_view3d.py:1331
+#: scripts/startup/bl_ui/space_view3d.py:1420
 msgctxt "View3D"
 msgid "Right"
 msgstr "Phải"
@@ -107828,8 +107828,8 @@ msgid "View from the right"
 msgstr "Quan sát từ bên phải"
 
 #. :src: bpy.types.VIEW3D_OT_view_axis.type:'BOTTOM'
-#: scripts/startup/bl_ui/space_view3d.py:1404
 #: scripts/startup/bl_ui/space_view3d.py:1322
+#: scripts/startup/bl_ui/space_view3d.py:1404
 msgctxt "View3D"
 msgid "Bottom"
 msgstr "Đáy"
@@ -107839,8 +107839,8 @@ msgid "View from the bottom"
 msgstr "Quan sát từ dưới lên"
 
 #. :src: bpy.types.VIEW3D_OT_view_axis.type:'TOP'
-#: scripts/startup/bl_ui/space_view3d.py:1400
 #: scripts/startup/bl_ui/space_view3d.py:1321
+#: scripts/startup/bl_ui/space_view3d.py:1400
 msgctxt "View3D"
 msgid "Top"
 msgstr "Đỉnh"
@@ -107850,8 +107850,8 @@ msgid "View from the top"
 msgstr "Quan sát từ trên xuống"
 
 #. :src: bpy.types.VIEW3D_OT_view_axis.type:'FRONT'
-#: scripts/startup/bl_ui/space_view3d.py:1410
 #: scripts/startup/bl_ui/space_view3d.py:1326
+#: scripts/startup/bl_ui/space_view3d.py:1410
 msgctxt "View3D"
 msgid "Front"
 msgstr "Trước"
@@ -107861,8 +107861,8 @@ msgid "View from the front"
 msgstr "Quan sát từ đằng trước"
 
 #. :src: bpy.types.VIEW3D_OT_view_axis.type:'BACK'
-#: scripts/startup/bl_ui/space_view3d.py:1414
 #: scripts/startup/bl_ui/space_view3d.py:1327
+#: scripts/startup/bl_ui/space_view3d.py:1414
 msgctxt "View3D"
 msgid "Back"
 msgstr "Sau"
@@ -112630,8 +112630,8 @@ msgstr "Lớp Vẽ Lồng"
 #. :src: bpy.types.VIEW3D_PT_gpencil_guide
 #. :src: bpy.types.VIEW3D_PT_overlay_guides
 #. :src: Asset catalog from blender_assets.cats.txt
-#: scripts/startup/bl_ui/space_view3d.py:7187
 #: scripts/startup/bl_ui/space_view3d.py:852
+#: scripts/startup/bl_ui/space_view3d.py:7187
 msgid "Guides"
 msgstr "Hướng Dẫn"
 
@@ -112935,14 +112935,14 @@ msgstr "Định vị con trỏ, kéo rê để biến hóa"
 #: scripts/startup/bl_ui/space_dopesheet.py:551
 #: scripts/startup/bl_ui/space_graph.py:354
 #: scripts/startup/bl_ui/space_nla.py:253
-#: scripts/startup/bl_ui/space_sequencer.py:1027
 #: scripts/startup/bl_ui/space_sequencer.py:835
+#: scripts/startup/bl_ui/space_sequencer.py:1027
 #: scripts/startup/bl_ui/space_sequencer.py:1037
 #: scripts/startup/bl_ui/space_view3d.py:1044
+#: scripts/startup/bl_ui/space_view3d.py:2534
 #: scripts/startup/bl_ui/space_view3d.py:3239
 #: scripts/startup/bl_ui/space_view3d.py:3711
 #: scripts/startup/bl_ui/space_view3d.py:5381
-#: scripts/startup/bl_ui/space_view3d.py:2534
 #: scripts/startup/bl_ui/space_view3d.py:5451
 msgctxt "Operator"
 msgid "Scale"
@@ -114125,8 +114125,8 @@ msgstr "Phân Xé Cạnh"
 
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_CURVE', 'builtin.radius'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_GPENCIL', 'builtin.radius'
-#: scripts/startup/bl_ui/space_view3d.py:4769
 #: scripts/startup/bl_ui/space_view3d.py:1073
+#: scripts/startup/bl_ui/space_view3d.py:4769
 msgctxt "Operator"
 msgid "Radius"
 msgstr "Bán Kính"
@@ -114666,8 +114666,8 @@ msgid "Die Time"
 msgstr "Thời Điểm Chết"
 
 #. :src: bpy.types.Particle.is_exist
-#: source/blender/nodes/geometry/nodes/node_geo_input_named_attribute.cc:73
 #: source/blender/nodes/geometry/nodes/node_geo_input_named_attribute.cc:23
+#: source/blender/nodes/geometry/nodes/node_geo_input_named_attribute.cc:73
 msgid "Exists"
 msgstr "Tồn Tại"
 
@@ -119042,8 +119042,8 @@ msgstr "Đèn được phát bóng tối"
 
 #. :src: bpy.types.CyclesLightSettings.is_caustics_light
 #. :src: bpy.types.CyclesWorldSettings.is_caustics_light
-#: scripts/addons/cycles/ui.py:1696
 #: scripts/addons/cycles/ui.py:1498
+#: scripts/addons/cycles/ui.py:1696
 msgid "Shadow Caustics"
 msgstr "Tụ Quang Bóng Tối"
 
@@ -119688,11 +119688,11 @@ msgstr "Phương pháp ước tính GI nhanh"
 
 #. :src: bpy.types.CyclesRenderSettings.fast_gi_method:'REPLACE'
 msgid "Replace global illumination with ambient occlusion after a specified number of bounces"
-msgstr "Thay thế ánh sáng toàn cầu bằng tính hấp thụ quang xạ môi trường sau một số lần bật nảy chỉ định nào đó"
+msgstr "Thay thế ánh sáng toàn cầu bằng độ che khuất ánh sáng môi trường sau một số lần bật nảy chỉ định nào đó"
 
 #. :src: bpy.types.CyclesRenderSettings.fast_gi_method:'ADD'
 msgid "Add ambient occlusion to diffuse surfaces"
-msgstr "Thêm tính hấp thụ quang xạ môi trường (THTQXMT) vào các bề mặt khuếch tán"
+msgstr "Thêm độ che khuất ánh sáng môi trường (THTQXMT) vào các bề mặt khuếch tán"
 
 #. :src: bpy.types.CyclesRenderSettings.feature_set
 msgid "Feature Set"
@@ -120190,7 +120190,7 @@ msgstr "Cho phép các đối tượng bị loại trừ ra dựa trên khoảng
 
 #. :src: bpy.types.CyclesRenderSettings.use_fast_gi
 msgid "Approximate diffuse indirect light with background tinted ambient occlusion. This provides fast alternative to full global illumination, for interactive viewport rendering or final renders with reduced quality"
-msgstr "Ước tính ánh sáng gián tiếp khuếch tán với nền nhuốm tính hấp thụ quang xạ môi trường. Phương pháp này cung cấp một phương cách thay thế nhanh chóng so với sự chiếu sáng toàn cầu đầy đủ, dành cho quá trình kết xuất cổng nhìn tương tác hoặc kết xuất cuối cùng với chất lượng thấp"
+msgstr "Ước tính ánh sáng gián tiếp khuếch tán với nền nhuốm độ che khuất ánh sáng môi trường. Phương pháp này cung cấp một phương cách thay thế nhanh chóng so với sự chiếu sáng toàn cầu đầy đủ, dành cho quá trình kết xuất cổng nhìn tương tác hoặc kết xuất cuối cùng với chất lượng thấp"
 
 #. :src: bpy.types.CyclesRenderSettings.use_guiding
 #, fuzzy
@@ -121351,8 +121351,8 @@ msgid "Rendering settings for a Scene data-block"
 msgstr "Sắp đặt kết xuất cho một khối dữ liệu Cảnh"
 
 #. :src: bpy.types.RenderSettings.bake_bias
-#: scripts/startup/bl_ui/properties_data_light.py:233
 #: scripts/startup/bl_ui/properties_data_light.py:173
+#: scripts/startup/bl_ui/properties_data_light.py:233
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:97
 #: source/blender/nodes/shader/nodes/node_shader_tex_brick.cc:35
 #: source/blender/nodes/texture/nodes/node_texture_bricks.cc:17
@@ -121370,7 +121370,7 @@ msgstr "Giải thuật cho chế tạo lề"
 
 #. :src: bpy.types.RenderSettings.bake_samples
 msgid "Number of samples used for ambient occlusion baking from multires"
-msgstr "Số mẫu vật sử dụng cho quá trình nướng tính hấp thụ quang xạ môi trường từ đa phân giải"
+msgstr "Số mẫu vật sử dụng cho quá trình nướng độ che khuất ánh sáng môi trường từ đa phân giải"
 
 #. :src: bpy.types.RenderSettings.bake_type
 msgid "Choose shading information to bake into the image"
@@ -123203,12 +123203,12 @@ msgstr "32 điểm ảnh"
 
 #. :src: bpy.types.SceneEEVEE.gtao_distance
 msgid "Distance of object that contribute to the ambient occlusion effect"
-msgstr "Khoảng cách của đối tượng đóng góp vào hiệu ứng tính hấp thụ quang xạ môi trường"
+msgstr "Khoảng cách của đối tượng đóng góp vào hiệu ứng độ che khuất ánh sáng môi trường"
 
 #. :src: bpy.types.SceneEEVEE.gtao_factor
 #. :src: bpy.types.WorldLighting.ao_factor
 msgid "Factor for ambient occlusion blending"
-msgstr "Hệ số pha trộn tính hấp thụ quang xạ môi trường"
+msgstr "Hệ số pha trộn độ che khuất ánh sáng môi trường"
 
 #. :src: bpy.types.SceneEEVEE.gtao_quality
 #. :src: bpy.types.SceneEEVEE.ssr_quality
@@ -129521,10 +129521,10 @@ msgid "Stencil"
 msgstr "Khuôn In"
 
 #. :src: bpy.types.BrushTextureSlot.random_angle
-#: scripts/startup/bl_ui/properties_paint_common.py:1177
 #: scripts/startup/bl_ui/properties_paint_common.py:289
-#: scripts/startup/bl_ui/properties_paint_common.py:1135
 #: scripts/startup/bl_ui/properties_paint_common.py:1131
+#: scripts/startup/bl_ui/properties_paint_common.py:1135
+#: scripts/startup/bl_ui/properties_paint_common.py:1177
 msgid "Random Angle"
 msgstr "Góc Ngẫu Nhiên"
 
@@ -133542,8 +133542,8 @@ msgid "Keep size of normals constant in relation to 3D view"
 msgstr "Giữ kích thước pháp tuyến bất biến, tương đối với góc nhìn 3D"
 
 #. :src: bpy.types.View3DOverlay.vertex_opacity
-#: scripts/startup/bl_ui/space_view3d.py:7288
 #: scripts/startup/bl_ui/space_view3d.py:7282
+#: scripts/startup/bl_ui/space_view3d.py:7288
 msgid "Vertex Opacity"
 msgstr "Độ Đục của Điểm Đỉnh"
 
@@ -134583,11 +134583,11 @@ msgstr "Chiều dài của các tia xạ, xác định khoảng cách các mặt
 
 #. :src: bpy.types.WorldLighting.use_ambient_occlusion
 msgid "Use Ambient Occlusion"
-msgstr "Dùng Tính Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường"
 
 #. :src: bpy.types.WorldLighting.use_ambient_occlusion
 msgid "Use Ambient Occlusion to add shadowing based on distance between objects"
-msgstr "Dùng Tính Hấp Thụ Quang Xạ Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các vật thể"
+msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các vật thể"
 
 #. :src: bpy.types.WorldMistSettings
 msgid "World Mist"
@@ -137366,30 +137366,37 @@ msgid "Your login has expired! Log out and log in again to refresh it"
 msgstr ""
 
 #: scripts/addons/blender_id/__init__.py:232
+#, python-format
 msgid "Your token will expire %s. Please log out and log in again to refresh it"
 msgstr ""
 
 #: scripts/addons/blender_id/__init__.py:235
+#, python-format
 msgid "Your authentication token expires %s"
 msgstr ""
 
 #: scripts/addons/blender_id/__init__.py:225
+#, python-format
 msgid "You are logged in as %s"
 msgstr ""
 
 #: scripts/addons/blender_id/__init__.py:227
+#, python-format
 msgid "You are logged in as %s at %s"
 msgstr ""
 
 #: scripts/addons/blender_id/__init__.py:213
+#, python-brace-format
 msgid "on {:%Y-%m-%d}"
 msgstr ""
 
 #: scripts/addons/blender_id/__init__.py:215
+#, python-format
 msgid "in %i days"
 msgstr ""
 
 #: scripts/addons/blender_id/__init__.py:217
+#, python-format
 msgid "in %i hours"
 msgstr ""
 
@@ -137398,6 +137405,7 @@ msgid "within seconds"
 msgstr ""
 
 #: scripts/addons/blender_id/__init__.py:219
+#, python-format
 msgid "in %i minutes"
 msgstr ""
 
@@ -137473,6 +137481,7 @@ msgid "No text or file specified in node, nothing to compile"
 msgstr "Không có văn bản hoặc tập tin nào được xác định trong nút cả. Chẳng có gì để biên dịch"
 
 #: scripts/addons/cycles/osl.py:108
+#, python-format
 msgid "OSL query failed to open %s"
 msgstr ""
 
@@ -137495,6 +137504,7 @@ msgstr "Không tìm thấy GPU nào tương thích với Cycles cả"
 
 #: scripts/addons/cycles/properties.py:1682
 #: scripts/addons/cycles/properties.py:1687
+#, python-format
 msgid "Requires NVIDIA GPU with compute capability %s"
 msgstr ""
 
@@ -137505,6 +137515,7 @@ msgid "Requires AMD GPU with Vega or RDNA architecture"
 msgstr "Yêu cầu GPU AMD có kiến trúc Vega hay RDNA"
 
 #: scripts/addons/cycles/properties.py:1689
+#, python-format
 msgid "and NVIDIA driver version %s or newer"
 msgstr ""
 
@@ -137522,26 +137533,32 @@ msgid "  - oneAPI Level-Zero Loader"
 msgstr ""
 
 #: scripts/addons/cycles/properties.py:1696
+#, python-format
 msgid "and AMD Radeon Pro %s driver or newer"
 msgstr ""
 
 #: scripts/addons/cycles/properties.py:1701
+#, python-format
 msgid "and AMD driver version %s or newer"
 msgstr ""
 
 #: scripts/addons/cycles/properties.py:1708
+#, python-format
 msgid "and Windows driver version %s or newer"
 msgstr ""
 
 #: scripts/addons/cycles/properties.py:1719
+#, python-format
 msgid "Requires Apple Silicon with macOS %s or newer"
 msgstr ""
 
 #: scripts/addons/cycles/properties.py:1721
+#, python-format
 msgid "or AMD with macOS %s or newer"
 msgstr ""
 
 #: scripts/addons/cycles/properties.py:1713
+#, python-format
 msgid "  - intel-level-zero-gpu version %s or newer"
 msgstr ""
 
@@ -137649,8 +137666,8 @@ msgstr "Kết Xuất"
 
 #: scripts/addons/cycles/ui.py:1423
 #: scripts/startup/bl_ui/properties_material.py:151
-#: scripts/startup/bl_ui/properties_world.py:145
 #: scripts/startup/bl_ui/properties_world.py:112
+#: scripts/startup/bl_ui/properties_world.py:145
 msgid "No output node"
 msgstr "Không có nút xuất"
 
@@ -137730,8 +137747,8 @@ msgstr "Lượng Bật Nẩy khi Kết Xuất"
 
 #: scripts/addons/cycles/ui.py:1421
 #: scripts/startup/bl_ui/properties_material.py:149
-#: scripts/startup/bl_ui/properties_world.py:143
 #: scripts/startup/bl_ui/properties_world.py:110
+#: scripts/startup/bl_ui/properties_world.py:143
 msgid "Incompatible output node"
 msgstr "Nút đầu ra không tương thích"
 
@@ -137925,6 +137942,7 @@ msgid "Limit to"
 msgstr "Phương Pháp Hạn Chế"
 
 #: scripts/addons/io_scene_fbx/export_fbx_bin.py:3513
+#, python-format
 msgid "%s could not be set out of Edit Mode, so cannot be exported"
 msgstr ""
 
@@ -137934,6 +137952,7 @@ msgid "Mesh '%s' has polygons with more than 4 vertices, cannot compute/export t
 msgstr "Khung lưới '%s' có một hoặc nhiều đa giác hơn 4 điểm đỉnh. Không thể tính toán/xuất khẩu không gian tiếp tuyến cho nó được"
 
 #: scripts/addons/io_scene_fbx/export_fbx_bin.py:3553
+#, python-format
 msgid "%s in %s could not be set out of Edit Mode, so cannot be exported"
 msgstr ""
 
@@ -138112,6 +138131,7 @@ msgid "untitled"
 msgstr "Vô Tựa"
 
 #: scripts/addons/object_print3d_utils/export.py:161
+#, python-brace-format
 msgid "Exported: {!r}"
 msgstr ""
 
@@ -138120,22 +138140,22 @@ msgid "Multiple selected objects. Only the active one will be evaluated"
 msgstr "Nhiều vật thể được chọn. Chỉ cái đang hoạt động sẽ được tính toán mà thôi"
 
 #: scripts/addons/object_print3d_utils/operators.py:399
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "Triangulated {} faces"
 msgstr "Các mặt được tam giác hóa"
 
 #: scripts/addons/object_print3d_utils/operators.py:450
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "Modified: {:+} vertices, {:+} edges, {:+} faces"
 msgstr "Được Sửa Đổi: + đỉnh, + cạnh, + mặt"
 
 #: scripts/addons/object_print3d_utils/operators.py:625
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "Scaled by {}{}"
 msgstr "Đã Phong to "
 
 #: scripts/addons/object_print3d_utils/operators.py:647
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "Scaled by {}"
 msgstr "Đã Phong to "
 
@@ -138152,7 +138172,7 @@ msgid "Report is out of date, re-run check"
 msgstr "Báo cáo đã lỗi thời, xin kiểm tra lại"
 
 #: scripts/addons/object_print3d_utils/operators.py:791
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "Skipping object {}. No faces selected"
 msgstr "Bỏ qua vật thể. Không có mặt nào được chọn"
 
@@ -138161,56 +138181,67 @@ msgid "Skipping some objects. No faces selected. See terminal"
 msgstr "Bỏ qua vài vật thể. Không có mặt nào được chọn. Xem diện điều khiển"
 
 #: scripts/addons/object_print3d_utils/operators.py:92
+#, python-brace-format
 msgid "Volume: {}³"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:123
+#, python-brace-format
 msgid "Area: {}²"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:167
+#, python-brace-format
 msgid "Non Manifold Edges: {}"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:171
+#, python-brace-format
 msgid "Bad Contiguous Edges: {}"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:189
+#, python-brace-format
 msgid "Intersect Face: {}"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:217
+#, python-brace-format
 msgid "Zero Faces: {}"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:218
+#, python-brace-format
 msgid "Zero Edges: {}"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:248
+#, python-brace-format
 msgid "Non-Flat Faces: {}"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:272
+#, python-brace-format
 msgid "Thin Faces: {}"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:299
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "Sharp Edge: {}"
 msgstr "Cạnh Bén"
 
 #: scripts/addons/object_print3d_utils/operators.py:336
+#, python-brace-format
 msgid "Overhang Face: {}"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:698
+#, python-brace-format
 msgid ", Clamping {}-Axis"
 msgstr ""
 
 #: scripts/addons/object_print3d_utils/operators.py:789
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "Align to XY: Skipping object {}. No faces selected"
 msgstr "Bỏ qua vật thể. Không có mặt nào được chọn"
 
@@ -138297,12 +138328,12 @@ msgstr "Xuất Khẩu"
 #: scripts/addons/object_print3d_utils/ui.py:39
 #: source/blender/nodes/function/nodes/node_fn_compare.cc:48
 #: source/blender/nodes/shader/nodes/node_shader_clamp.cc:20
-#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:163
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:37
-#: source/blender/nodes/shader/nodes/node_shader_mix.cc:174
+#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:163
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:63
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:64
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:65
+#: source/blender/nodes/shader/nodes/node_shader_mix.cc:174
 msgid "Result"
 msgstr "Kết Quả"
 
@@ -138373,10 +138404,12 @@ msgid "Did not find any assets on clipboard"
 msgstr "Không tìm thấy bất kỳ tài sản nào trong bảng nháp hệ thống cả"
 
 #: scripts/addons/pose_library/operators.py:338
+#, python-format
 msgid "Selected asset %s could not be located inside the asset library"
 msgstr ""
 
 #: scripts/addons/pose_library/operators.py:344
+#, python-format
 msgid "Selected asset %s is not an Action"
 msgstr ""
 
@@ -138386,15 +138419,18 @@ msgid "Unable to convert to pose assets"
 msgstr "Không thể biến đổi tích sản dạng đứng"
 
 #: scripts/addons/pose_library/operators.py:369
+#, python-format
 msgid "Selected bones from %s"
 msgstr ""
 
 #: scripts/addons/pose_library/operators.py:371
+#, python-format
 msgid "Deselected bones from %s"
 msgstr ""
 
 #: scripts/addons/pose_library/operators.py:395
 #: scripts/addons/pose_library/operators.py:429
+#, python-format
 msgid "Action %r is not a legacy pose library"
 msgstr ""
 
@@ -138716,6 +138752,7 @@ msgid "Add New"
 msgstr "Thêm Mới"
 
 #: scripts/modules/rna_keymap_ui.py:78
+#, python-format
 msgid "%s (Global)"
 msgstr ""
 
@@ -138918,6 +138955,7 @@ msgid "%d duplicates found in %d mesh(es), mirror may be incomplete"
 msgstr "%d bản sao trùng lặp tìm thấy trong %d khung lưới, phản chiếu đối xứng có thể chưa hoàn chỉnh"
 
 #: scripts/startup/bl_operators/node.py:93
+#, python-format
 msgid "Node has no attribute %s"
 msgstr ""
 
@@ -138985,9 +139023,9 @@ msgid "No objects with bound-box selected"
 msgstr "Không có đối tượng nào có khung hộp viền được chọn cả"
 
 #: scripts/startup/bl_operators/object_quick_effects.py:93
+#: scripts/startup/bl_operators/object_quick_effects.py:275
 #: scripts/startup/bl_operators/object_quick_effects.py:446
 #: scripts/startup/bl_operators/object_quick_effects.py:551
-#: scripts/startup/bl_operators/object_quick_effects.py:275
 msgid "Select at least one mesh object"
 msgstr "Chọn ít nhất một đối tượng khung lưới"
 
@@ -139185,8 +139223,8 @@ msgid "This script was written Blender version %d.%d.%d and might not function (
 msgstr "Văn thảo được ghi bởi phiên bản Blender %d.%d.%d và có thể không hoạt động (đúng), nhưng nó được bật"
 
 #: scripts/startup/bl_operators/userpref.py:543
-#: scripts/startup/bl_operators/userpref.py:697
 #: scripts/startup/bl_operators/userpref.py:682
+#: scripts/startup/bl_operators/userpref.py:697
 #: scripts/startup/bl_operators/userpref.py:927
 #, python-format
 msgid "File already installed to %r"
@@ -139348,8 +139386,8 @@ msgctxt "Operator"
 msgid "Development Fund"
 msgstr "Qũy Đóng Góp Phát Triển"
 
-#: scripts/startup/bl_operators/wm.py:3294
 #: scripts/startup/bl_operators/wm.py:3239
+#: scripts/startup/bl_operators/wm.py:3294
 msgctxt "Operator"
 msgid "Credits"
 msgstr "Bảng Công Trạng"
@@ -139359,8 +139397,8 @@ msgctxt "Operator"
 msgid "License"
 msgstr "Giấy Phép"
 
-#: scripts/startup/bl_operators/wm.py:3296
 #: scripts/startup/bl_operators/wm.py:3238
+#: scripts/startup/bl_operators/wm.py:3296
 msgctxt "Operator"
 msgid "Blender Website"
 msgstr "Trang Mạng Blender"
@@ -139575,8 +139613,8 @@ msgstr ""
 msgid "Node(s)"
 msgstr "Các Nút"
 
-#: scripts/startup/bl_operators/wm.py:2784
 #: scripts/startup/bl_operators/wm.py:2709
+#: scripts/startup/bl_operators/wm.py:2784
 msgid "Collection(s)"
 msgstr "Các Bộ Sưu Tập"
 
@@ -139591,6 +139629,7 @@ msgid "Load %d.%d Settings"
 msgstr "Nhập %d.%d Cài Đặt"
 
 #: scripts/startup/bl_operators/wm.py:3284
+#, python-format
 msgid "Windowing Environment: %s"
 msgstr ""
 
@@ -140619,14 +140658,13 @@ msgstr "Ẩn Giấu cái Không được Chọn"
 #: scripts/startup/bl_ui/space_sequencer.py:549
 #: scripts/startup/bl_ui/space_sequencer.py:562
 #: scripts/startup/bl_ui/space_text.py:307
-#: scripts/startup/bl_ui/space_view3d.py:1805
-#: scripts/startup/bl_ui/space_view3d.py:3705
 #: scripts/startup/bl_ui/space_view3d.py:1480
 #: scripts/startup/bl_ui/space_view3d.py:1539
 #: scripts/startup/bl_ui/space_view3d.py:1574
 #: scripts/startup/bl_ui/space_view3d.py:1682
 #: scripts/startup/bl_ui/space_view3d.py:1736
 #: scripts/startup/bl_ui/space_view3d.py:1772
+#: scripts/startup/bl_ui/space_view3d.py:1805
 #: scripts/startup/bl_ui/space_view3d.py:1839
 #: scripts/startup/bl_ui/space_view3d.py:1879
 #: scripts/startup/bl_ui/space_view3d.py:1910
@@ -140635,8 +140673,9 @@ msgstr "Ẩn Giấu cái Không được Chọn"
 #: scripts/startup/bl_ui/space_view3d.py:2039
 #: scripts/startup/bl_ui/space_view3d.py:2074
 #: scripts/startup/bl_ui/space_view3d.py:2095
-#: scripts/startup/bl_ui/space_view3d.py:5455
 #: scripts/startup/bl_ui/space_view3d.py:3616
+#: scripts/startup/bl_ui/space_view3d.py:3705
+#: scripts/startup/bl_ui/space_view3d.py:5455
 msgctxt "Operator"
 msgid "All"
 msgstr "Toàn Bộ"
@@ -140677,10 +140716,6 @@ msgstr "Không Có"
 #: scripts/startup/bl_ui/space_nla.py:160
 #: scripts/startup/bl_ui/space_node.py:293
 #: scripts/startup/bl_ui/space_sequencer.py:564
-#: scripts/startup/bl_ui/space_view3d.py:1966
-#: scripts/startup/bl_ui/space_view3d.py:3068
-#: scripts/startup/bl_ui/space_view3d.py:3204
-#: scripts/startup/bl_ui/space_view3d.py:5340
 #: scripts/startup/bl_ui/space_view3d.py:1482
 #: scripts/startup/bl_ui/space_view3d.py:1541
 #: scripts/startup/bl_ui/space_view3d.py:1576
@@ -140690,12 +140725,16 @@ msgstr "Không Có"
 #: scripts/startup/bl_ui/space_view3d.py:1841
 #: scripts/startup/bl_ui/space_view3d.py:1881
 #: scripts/startup/bl_ui/space_view3d.py:1912
+#: scripts/startup/bl_ui/space_view3d.py:1966
 #: scripts/startup/bl_ui/space_view3d.py:1980
 #: scripts/startup/bl_ui/space_view3d.py:2017
 #: scripts/startup/bl_ui/space_view3d.py:2041
 #: scripts/startup/bl_ui/space_view3d.py:2076
 #: scripts/startup/bl_ui/space_view3d.py:2097
+#: scripts/startup/bl_ui/space_view3d.py:3068
+#: scripts/startup/bl_ui/space_view3d.py:3204
 #: scripts/startup/bl_ui/space_view3d.py:3618
+#: scripts/startup/bl_ui/space_view3d.py:5340
 msgctxt "Operator"
 msgid "Invert"
 msgstr "Đảo Nghịch"
@@ -140825,13 +140864,13 @@ msgstr "Tùy Chọn (%.4g bức ảnh/giây)"
 msgid "%.4g fps"
 msgstr "%.4g bức ảnh/giây"
 
-#: scripts/startup/bl_ui/properties_paint_common.py:1158
 #: scripts/startup/bl_ui/properties_paint_common.py:270
+#: scripts/startup/bl_ui/properties_paint_common.py:1158
 msgid "Mask Mapping"
 msgstr "Ánh Xạ Màn Chắn Lọc"
 
-#: scripts/startup/bl_ui/properties_paint_common.py:1166
 #: scripts/startup/bl_ui/properties_paint_common.py:278
+#: scripts/startup/bl_ui/properties_paint_common.py:1166
 msgid "Pressure Masking"
 msgstr "Chắn Lọc bằng Áp Lực"
 
@@ -141222,8 +141261,8 @@ msgid "Noise Amount"
 msgstr "Lượng Nhiễu Loạn"
 
 #: scripts/startup/bl_ui/properties_physics_common.py:336
-#: scripts/startup/bl_ui/properties_physics_field.py:320
 #: scripts/startup/bl_ui/properties_physics_field.py:101
+#: scripts/startup/bl_ui/properties_physics_field.py:320
 msgid "Min Distance"
 msgstr "Khoảng Cách Tối Thiểu"
 
@@ -141526,22 +141565,22 @@ msgstr "Không Gian Trống"
 msgid "Sampling Substeps"
 msgstr "Số Lần Lấy Mẫu Vật"
 
+#: scripts/startup/bl_ui/properties_physics_fluid.py:227
 #: scripts/startup/bl_ui/properties_physics_fluid.py:808
 #: scripts/startup/bl_ui/properties_physics_fluid.py:908
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1044
-#: scripts/startup/bl_ui/properties_physics_fluid.py:1333
-#: scripts/startup/bl_ui/properties_physics_fluid.py:227
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1212
+#: scripts/startup/bl_ui/properties_physics_fluid.py:1333
 msgctxt "Operator"
 msgid "Resume"
 msgstr "Phục Hồi và Tiếp Tục"
 
+#: scripts/startup/bl_ui/properties_physics_fluid.py:229
 #: scripts/startup/bl_ui/properties_physics_fluid.py:810
 #: scripts/startup/bl_ui/properties_physics_fluid.py:910
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1046
-#: scripts/startup/bl_ui/properties_physics_fluid.py:1335
-#: scripts/startup/bl_ui/properties_physics_fluid.py:229
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1214
+#: scripts/startup/bl_ui/properties_physics_fluid.py:1335
 msgctxt "Operator"
 msgid "Free"
 msgstr "Phóng Thích"
@@ -141658,10 +141697,10 @@ msgid "X Lower"
 msgstr "X Bên Dưới"
 
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:187
-#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:249
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:196
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:204
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:212
+#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:249
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:258
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:267
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:275
@@ -141669,8 +141708,8 @@ msgstr "X Bên Dưới"
 msgid "Upper"
 msgstr "Chữ Hoa/Bên Trên"
 
-#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:248
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:211
+#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:248
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:282
 msgid "Z Lower"
 msgstr "Z Bên Dưới"
@@ -141872,15 +141911,15 @@ msgid "Unknown add-ons"
 msgstr "Trình Bổ Sung Chưa Biết Đến"
 
 #: scripts/startup/bl_ui/properties_workspace.py:71
-#: scripts/startup/bl_ui/space_userpref.py:2059
 #: scripts/startup/bl_ui/space_userpref.py:2035
+#: scripts/startup/bl_ui/space_userpref.py:2059
 #, fuzzy
 msgid "category"
 msgstr "Thể Loại"
 
 #: scripts/startup/bl_ui/properties_workspace.py:71
-#: scripts/startup/bl_ui/space_userpref.py:2059
 #: scripts/startup/bl_ui/space_userpref.py:2032
+#: scripts/startup/bl_ui/space_userpref.py:2059
 #, fuzzy
 msgid "name"
 msgstr "Đổi Tên"
@@ -142032,8 +142071,8 @@ msgid "Apply Default Settings"
 msgstr "Áp Dụng các Sắp Đặt Mặc Định"
 
 #: scripts/startup/bl_ui/space_clip.py:1758
-#: scripts/startup/bl_ui/space_view3d.py:3709
 #: scripts/startup/bl_ui/space_view3d.py:2532
+#: scripts/startup/bl_ui/space_view3d.py:3709
 msgctxt "Operator"
 msgid "Location"
 msgstr "Vị Trí"
@@ -142048,8 +142087,8 @@ msgctxt "Operator"
 msgid "Set Viewport Background"
 msgstr "Đặt Nền cho Cổng Nhìn"
 
-#: scripts/startup/bl_ui/space_clip.py:1881
 #: scripts/startup/bl_ui/space_clip.py:1571
+#: scripts/startup/bl_ui/space_clip.py:1881
 msgctxt "Operator"
 msgid "Set Floor"
 msgstr "Đặt Sàn Nhà"
@@ -142171,7 +142210,7 @@ msgid "Set Keyframe B"
 msgstr "Đặt Khung Khóa B"
 
 #: scripts/startup/bl_ui/space_clip.py:770
-#, fuzzy
+#, fuzzy, python-format
 msgid "Average Error: %.2f px"
 msgstr "Sai lầm: %.2f điểm ảnh"
 
@@ -142886,8 +142925,8 @@ msgstr "Tháo Ghim"
 
 #: scripts/startup/bl_ui/space_image.py:433
 #: scripts/startup/bl_ui/space_view3d.py:1214
-#: scripts/startup/bl_ui/space_view3d.py:4343
 #: scripts/startup/bl_ui/space_view3d.py:4119
+#: scripts/startup/bl_ui/space_view3d.py:4343
 #: source/blender/editors/uvedit/uvedit_ops.c:2002
 msgctxt "Operator"
 msgid "Clear Seam"
@@ -143188,8 +143227,8 @@ msgctxt "Operator"
 msgid "Link to Viewer"
 msgstr "Liên Kết Màn Chiếu"
 
-#: scripts/startup/bl_ui/space_node.py:560
 #: scripts/startup/bl_ui/space_node.py:521
+#: scripts/startup/bl_ui/space_node.py:560
 #, fuzzy
 msgctxt "Operator"
 msgid "Exit Group"
@@ -143504,8 +143543,8 @@ msgctxt "Operator"
 msgid "Swap Data"
 msgstr "Tráo Đổi Dữ Liệu"
 
-#: scripts/startup/bl_ui/space_sequencer.py:1080
 #: scripts/startup/bl_ui/space_sequencer.py:839
+#: scripts/startup/bl_ui/space_sequencer.py:1080
 msgctxt "Operator"
 msgid "Slip Strip Contents"
 msgstr "Xê Dịch Nội Dung Đoạn Phim"
@@ -143520,8 +143559,8 @@ msgstr "Neo Chốt X"
 msgid "%14s"
 msgstr "%14s"
 
-#: scripts/startup/bl_ui/space_sequencer.py:2084
 #: scripts/startup/bl_ui/space_sequencer.py:1456
+#: scripts/startup/bl_ui/space_sequencer.py:2084
 msgid "Position X"
 msgstr "Vị Trí X"
 
@@ -143764,8 +143803,8 @@ msgid "Position"
 msgstr "Vị Trí"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1038
-#: scripts/startup/bl_ui/space_view3d.py:3710
 #: scripts/startup/bl_ui/space_view3d.py:2533
+#: scripts/startup/bl_ui/space_view3d.py:3710
 msgctxt "Operator"
 msgid "Rotation"
 msgstr "Xoay Chiều"
@@ -143839,8 +143878,8 @@ msgctxt "Operator"
 msgid "Delete Strip & Data"
 msgstr "Xóa Dải & Dữ Liệu"
 
-#: scripts/startup/bl_ui/space_sequencer.py:1103
 #: scripts/startup/bl_ui/space_sequencer.py:962
+#: scripts/startup/bl_ui/space_sequencer.py:1103
 msgctxt "Operator"
 msgid "Copy Modifiers to Selection"
 msgstr "Chép Cụ Sửa _ổi đến Sự Lựa Chọn"
@@ -143850,10 +143889,10 @@ msgctxt "Operator"
 msgid "Clear Fade"
 msgstr "Xóa Phai Mờ Dần"
 
-#: scripts/startup/bl_ui/space_sequencer.py:1145
+#: scripts/startup/bl_ui/space_sequencer.py:986
 #: scripts/startup/bl_ui/space_sequencer.py:990
 #: scripts/startup/bl_ui/space_sequencer.py:1141
-#: scripts/startup/bl_ui/space_sequencer.py:986
+#: scripts/startup/bl_ui/space_sequencer.py:1145
 msgctxt "Operator"
 msgid "Toggle Meta"
 msgstr "Bật/Tắt Siêu Dải"
@@ -144332,14 +144371,14 @@ msgctxt "Operator"
 msgid "Reorder to Back"
 msgstr "Đổi Trật Tự về Phía Sau"
 
-#: scripts/startup/bl_ui/space_topbar.py:785
 #: scripts/startup/bl_ui/space_topbar.py:661
+#: scripts/startup/bl_ui/space_topbar.py:785
 msgctxt "Operator"
 msgid "Previous Workspace"
 msgstr "Không Gian Làm Việc Trước Đây"
 
-#: scripts/startup/bl_ui/space_topbar.py:788
 #: scripts/startup/bl_ui/space_topbar.py:659
+#: scripts/startup/bl_ui/space_topbar.py:788
 msgctxt "Operator"
 msgid "Next Workspace"
 msgstr "Không Gian Làm Việc Tiếp Theo"
@@ -144488,6 +144527,7 @@ msgid "NLA Strip Name"
 msgstr "Tên Dải NLA"
 
 #: scripts/startup/bl_ui/space_topbar.py:421
+#, python-format
 msgctxt "Operator"
 msgid "Load Factory %s Settings"
 msgstr ""
@@ -144692,9 +144732,9 @@ msgstr "Giới Hạn Kích Thước"
 
 #: scripts/startup/bl_ui/space_userpref.py:833
 #: scripts/startup/bl_ui/space_userpref.py:1973
-#: scripts/startup/bl_ui/space_userpref.py:2252
 #: scripts/startup/bl_ui/space_userpref.py:2226
 #: scripts/startup/bl_ui/space_userpref.py:2239
+#: scripts/startup/bl_ui/space_userpref.py:2252
 msgctxt "Operator"
 msgid "Install..."
 msgstr "Cài Đặt..."
@@ -144840,6 +144880,7 @@ msgid ":"
 msgstr ":"
 
 #: scripts/startup/bl_ui/space_userpref.py:118
+#, python-format
 msgid "Load Factory %s Preferences"
 msgstr ""
 
@@ -145826,27 +145867,27 @@ msgctxt "Operator"
 msgid "Sort Elements..."
 msgstr "Sắp Thứ Tự Yếu Tố..."
 
-#: scripts/startup/bl_ui/space_view3d.py:4257
 #: scripts/startup/bl_ui/space_view3d.py:4036
 #: scripts/startup/bl_ui/space_view3d.py:4205
+#: scripts/startup/bl_ui/space_view3d.py:4257
 msgctxt "Operator"
 msgid "Extrude Vertices"
 msgstr "Đẩy Trồi các Điểm Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4263
 #: scripts/startup/bl_ui/space_view3d.py:4041
+#: scripts/startup/bl_ui/space_view3d.py:4263
 msgctxt "Operator"
 msgid "New Edge/Face from Vertices"
 msgstr "Cạnh/Mặt Mới từ các Điểm Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4264
 #: scripts/startup/bl_ui/space_view3d.py:4042
+#: scripts/startup/bl_ui/space_view3d.py:4264
 msgctxt "Operator"
 msgid "Connect Vertex Path"
 msgstr "Kết Nối Đường Dẫn Điểm Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4265
 #: scripts/startup/bl_ui/space_view3d.py:4043
+#: scripts/startup/bl_ui/space_view3d.py:4265
 msgctxt "Operator"
 msgid "Connect Vertex Pairs"
 msgstr "Kết Nối các Đôi Điểm Đỉnh"
@@ -145866,8 +145907,8 @@ msgctxt "Operator"
 msgid "Rip Vertices and Extend"
 msgstr "Xé Điểm Đỉnh và Kéo Dài"
 
-#: scripts/startup/bl_ui/space_view3d.py:4277
 #: scripts/startup/bl_ui/space_view3d.py:4051
+#: scripts/startup/bl_ui/space_view3d.py:4277
 msgctxt "Operator"
 msgid "Slide Vertices"
 msgstr "Đẩy Trượt Điểm Đỉnh"
@@ -145882,9 +145923,9 @@ msgctxt "Operator"
 msgid "Propagate to Shapes"
 msgstr "Truyền Lan tới các Hình Dạng"
 
-#: scripts/startup/bl_ui/space_view3d.py:4312
 #: scripts/startup/bl_ui/space_view3d.py:4083
 #: scripts/startup/bl_ui/space_view3d.py:4207
+#: scripts/startup/bl_ui/space_view3d.py:4312
 msgctxt "Operator"
 msgid "Extrude Edges"
 msgstr "Đẩy Trồi Cạnh"
@@ -145894,16 +145935,16 @@ msgctxt "Operator"
 msgid "Clear Sharp from Vertices"
 msgstr "Xóa Dấu Sắc Nhọn khỏi Điểm Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4399
 #: scripts/startup/bl_ui/space_view3d.py:4152
 #: scripts/startup/bl_ui/space_view3d.py:4209
+#: scripts/startup/bl_ui/space_view3d.py:4399
 msgctxt "Operator"
 msgid "Extrude Faces"
 msgstr "Đẩy Trồi các Mặt"
 
-#: scripts/startup/bl_ui/space_view3d.py:4400
 #: scripts/startup/bl_ui/space_view3d.py:4153
 #: scripts/startup/bl_ui/space_view3d.py:4211
+#: scripts/startup/bl_ui/space_view3d.py:4400
 msgctxt "Operator"
 msgid "Extrude Faces Along Normals"
 msgstr "Đẩy Trồi Các Mặt Dọc Theo Pháp Tuyến"
@@ -145971,8 +146012,8 @@ msgctxt "Operator"
 msgid "Sharp Edges"
 msgstr "Cạnh Sắc"
 
-#: scripts/startup/bl_ui/space_view3d.py:4598
 #: scripts/startup/bl_ui/space_view3d.py:1666
+#: scripts/startup/bl_ui/space_view3d.py:4598
 msgctxt "Operator"
 msgid "Edge Loops"
 msgstr "Vòng Cạnh"
@@ -146146,8 +146187,8 @@ msgstr "Độ Đục của Lựa Chọn"
 msgid "Cage Opacity"
 msgstr "Độ Đục Ảnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:6995
 #: scripts/startup/bl_ui/space_view3d.py:6644
+#: scripts/startup/bl_ui/space_view3d.py:6995
 msgid "Zero Weights"
 msgstr "Không Trọng Lượng"
 
@@ -146169,14 +146210,14 @@ msgstr "Dùng Sự Giảm"
 msgid "Curve Falloff"
 msgstr "Sự Giảm Lực"
 
-#: scripts/startup/bl_ui/space_view3d.py:1092
 #: scripts/startup/bl_ui/space_view3d.py:1077
+#: scripts/startup/bl_ui/space_view3d.py:1092
 msgctxt "Operator"
 msgid "Move Texture Space"
 msgstr "Di Chuyển Không Gian Chất Liệu"
 
-#: scripts/startup/bl_ui/space_view3d.py:1093
 #: scripts/startup/bl_ui/space_view3d.py:1078
+#: scripts/startup/bl_ui/space_view3d.py:1093
 msgctxt "Operator"
 msgid "Scale Texture Space"
 msgstr "Đổi Tỷ Lệ Không Gian Chất Liệu"
@@ -146430,20 +146471,20 @@ msgstr "Trình Đơn Ngữ Cảnh Mặt"
 msgid "UV Unwrap Faces"
 msgstr "Mở Gói UV cho Các Mặt"
 
-#: scripts/startup/bl_ui/space_view3d.py:4259
 #: scripts/startup/bl_ui/space_view3d.py:4037
+#: scripts/startup/bl_ui/space_view3d.py:4259
 msgctxt "Operator"
 msgid "Bevel Vertices"
 msgstr "Bo Tròn Điểm Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4313
 #: scripts/startup/bl_ui/space_view3d.py:4084
+#: scripts/startup/bl_ui/space_view3d.py:4313
 msgctxt "Operator"
 msgid "Bevel Edges"
 msgstr "Bo Tròn Cạnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4325
 #: scripts/startup/bl_ui/space_view3d.py:4106
+#: scripts/startup/bl_ui/space_view3d.py:4325
 msgctxt "Operator"
 msgid "Rotate Edge CW"
 msgstr "Xoay Chiều Cạnh Thuận CKĐH"
@@ -146453,8 +146494,8 @@ msgctxt "Operator"
 msgid "Rotate Edge CCW"
 msgstr "Xoay Chiều Cạnh Ngược CKĐH"
 
-#: scripts/startup/bl_ui/space_view3d.py:4348
 #: scripts/startup/bl_ui/space_view3d.py:4124
+#: scripts/startup/bl_ui/space_view3d.py:4348
 msgctxt "Operator"
 msgid "Clear Sharp"
 msgstr "Xóa Sắc Nhọn"
@@ -146822,8 +146863,8 @@ msgctxt "Operator"
 msgid "Delete Faces"
 msgstr "Xóa Các Mặt"
 
-#: scripts/startup/bl_ui/space_view3d.py:4359
 #: scripts/startup/bl_ui/space_view3d.py:4130
+#: scripts/startup/bl_ui/space_view3d.py:4359
 msgctxt "Operator"
 msgid "Clear Freestyle Edge"
 msgstr "Xóa Cạnh Freestyle"
@@ -146883,6 +146924,7 @@ msgid "Camera Lens Scale"
 msgstr "Tỷ Lệ Thấu Kính Máy Quay Phim"
 
 #: scripts/startup/bl_ui/space_view3d.py:2590
+#, python-format
 msgid "Camera Lens Scale: %.3f"
 msgstr ""
 
@@ -146892,6 +146934,7 @@ msgid "Adjust Extrusion"
 msgstr "Điều Chỉnh Đẩy Trồi"
 
 #: scripts/startup/bl_ui/space_view3d.py:2611
+#, python-format
 msgid "Extrude: %.3f"
 msgstr ""
 
@@ -146901,6 +146944,7 @@ msgid "Adjust Offset"
 msgstr "Điều Chỉnh Dịch Chuyển"
 
 #: scripts/startup/bl_ui/space_view3d.py:2617
+#, python-format
 msgid "Offset: %.3f"
 msgstr ""
 
@@ -146958,6 +147002,7 @@ msgid "Adjust Focus Distance"
 msgstr "Điều Chỉnh Khoảng Cách Hội Tụ"
 
 #: scripts/startup/bl_ui/space_view3d.py:2600
+#, python-format
 msgid "Focus Distance: %.3f"
 msgstr ""
 
@@ -146967,6 +147012,7 @@ msgid "Adjust Empty Display Size"
 msgstr "Điều Chỉnh Kích Thước Hiển Thị Trống Rỗng"
 
 #: scripts/startup/bl_ui/space_view3d.py:2628
+#, python-format
 msgid "Empty Display Size: %.3f"
 msgstr ""
 
@@ -147010,6 +147056,7 @@ msgid "Adjust Light Power"
 msgstr "Điều Chỉnh Công Suất Ánh Sáng"
 
 #: scripts/startup/bl_ui/space_view3d.py:2646
+#, python-format
 msgid "Light Power: %.3f"
 msgstr ""
 
@@ -147019,6 +147066,7 @@ msgid "Adjust Spot Light Size"
 msgstr "Chỉnh Cỡ Thước Đèn Rơi"
 
 #: scripts/startup/bl_ui/space_view3d.py:2684
+#, python-format
 msgid "Spot Size: %.2f"
 msgstr ""
 
@@ -147028,6 +147076,7 @@ msgid "Adjust Spot Light Blend"
 msgstr "Điều Chỉnh Độ Pha Trộn Đèn Pha"
 
 #: scripts/startup/bl_ui/space_view3d.py:2690
+#, python-format
 msgid "Spot Blend: %.2f"
 msgstr ""
 
@@ -147037,6 +147086,7 @@ msgid "Adjust Area Light X Size"
 msgstr "Chỉnh Cỡ Thước X của Đèn Diện Tích"
 
 #: scripts/startup/bl_ui/space_view3d.py:2653
+#, python-format
 msgid "Light Size X: %.3f"
 msgstr ""
 
@@ -147046,6 +147096,7 @@ msgid "Adjust Area Light Y Size"
 msgstr "Chỉnh Cỡ Thước Y của Đèn Diện Tích"
 
 #: scripts/startup/bl_ui/space_view3d.py:2658
+#, python-format
 msgid "Light Size Y: %.3f"
 msgstr ""
 
@@ -147055,6 +147106,7 @@ msgid "Adjust Area Light Size"
 msgstr "Điều Chỉnh Kích Thước Đèn Diện Tích"
 
 #: scripts/startup/bl_ui/space_view3d.py:2663
+#, python-format
 msgid "Light Size: %.3f"
 msgstr ""
 
@@ -147064,6 +147116,7 @@ msgid "Adjust Light Radius"
 msgstr "Điều Chỉnh Bán Kính Ánh Sáng"
 
 #: scripts/startup/bl_ui/space_view3d.py:2669
+#, python-format
 msgid "Light Radius: %.3f"
 msgstr ""
 
@@ -147073,6 +147126,7 @@ msgid "Adjust Sun Light Angle"
 msgstr "Điều Chỉnh Góc Độ của Ánh Sáng Mặt Trời"
 
 #: scripts/startup/bl_ui/space_view3d.py:2675
+#, python-format
 msgid "Light Angle: %.3f"
 msgstr ""
 
@@ -147318,7 +147372,7 @@ msgid "Loading failed: "
 msgstr "Quá trình nạp bị thất bại: "
 
 #: source/blender/blenkernel/intern/blendfile.cc:600
-#, fuzzy
+#, fuzzy, python-format
 msgid "Loading \"%s\" failed: "
 msgstr "Nhập '%s' bị thất bại: "
 
@@ -147332,7 +147386,7 @@ msgstr "Dữ Liệu Bổ Sung"
 
 #: source/blender/blenkernel/intern/blendfile_link_append.c:1020
 #: source/blender/windowmanager/intern/wm_files.cc:959
-#, fuzzy
+#, fuzzy, python-format
 msgid "Proxies have been removed from Blender (%d proxies were automatically converted to library overrides, %d proxies could not be converted and were cleared). Consider re-saving any library .blend file with the newest Blender version"
 msgstr "Đại lý đã bị bỏ khỏi Blender (%d đại lý đã biến hóa tự động sang đồ vượt quyền thư viện, %d đại lý không thể biến đổi đã bị xóa). Làm ơn lưu lại bất cứ tập tin .blend thư viện nào bằng phiên bản Blender mới nhất"
 
@@ -147377,10 +147431,12 @@ msgid "Total files %d | Changed %d | Failed %d"
 msgstr "Tổng số tập tin %d | Thay đổi %d | Thất bại %d"
 
 #: source/blender/blenkernel/intern/bpath.c:517
+#, python-format
 msgid "Path '%s' cannot be made relative for %s '%s'"
 msgstr ""
 
 #: source/blender/blenkernel/intern/bpath.c:548
+#, python-format
 msgid "Path '%s' cannot be made absolute for %s '%s'"
 msgstr ""
 
@@ -147630,7 +147686,7 @@ msgid "Spline Length node"
 msgstr "Chiều Dài Mẫu Cong"
 
 #: source/blender/blenkernel/intern/geometry_fields.cc:269
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "\"{}\" attribute from geometry"
 msgstr " đặc điểm từ hình dạng"
 
@@ -147639,6 +147695,7 @@ msgid "ID / Index"
 msgstr "ID / Chỉ số"
 
 #: source/blender/blenkernel/intern/geometry_fields.cc:351
+#, python-brace-format
 msgid "\"{}\" from {}"
 msgstr ""
 
@@ -147764,12 +147821,12 @@ msgid "Non-Empty object '%s' cannot duplicate collection '%s' anymore in Blender
 msgstr "Vật Thể không phải Vật Thể Rỗng '%s' không thể sao chép nữa sưu tập '%s' trong Blender 2.80"
 
 #: source/blender/blenkernel/intern/object.cc:910
-#, fuzzy
+#, fuzzy, python-format
 msgid "Proxy lost from object %s lib %s"
 msgstr "Đại lý bị mật từ vật thể %s thư viện %s"
 
 #: source/blender/blenkernel/intern/object.cc:916
-#, fuzzy
+#, fuzzy, python-format
 msgid "Proxy lost from object %s lib <NONE>"
 msgstr "Đại lý bị mật từ vật thể %s thư <KHÔNG CÓ>"
 
@@ -148386,7 +148443,7 @@ msgid "Library ID %s in library %s, this should not happen!"
 msgstr "Chỉ số ID thư viện %s trong thư viện %s, điều này không đúng!"
 
 #: source/blender/blenloader/intern/blend_validate.cc:105
-#, fuzzy
+#, fuzzy, python-format
 msgid "ID %s has null lib pointer while being in library %s!"
 msgstr "ID %s có con chỉ thư viện NUL khi đang ở trong thư viện %s!"
 
@@ -148643,10 +148700,12 @@ msgid "Basic"
 msgstr "Cơ Bản"
 
 #: source/blender/draw/engines/eevee/eevee_engine.c:181
+#, python-format
 msgid "Compiling Shaders (%d remaining)"
 msgstr ""
 
 #: source/blender/draw/engines/eevee/eevee_engine.c:185
+#, python-format
 msgid "Optimizing Shaders (%d remaining)"
 msgstr ""
 
@@ -148996,7 +149055,7 @@ msgid "No active Keying Set"
 msgstr "Không có Bộ Khóa nào đang hoạt động cả"
 
 #: source/blender/editors/animation/keyframing.c:288
-#, fuzzy
+#, fuzzy, python-format
 msgid "Could not update flags for this F-curve, as RNA path is invalid for the given ID (ID = %s, path = %s)"
 msgstr "Không nâng cấp được các cờ của Cong-F này, vì đường dẫn RNA không hợp lệ cho ID (ID = %s, đường dẫn = %s)"
 
@@ -149926,6 +149985,7 @@ msgid "Too many strokes selected, only joined first %d strokes"
 msgstr "Qúa nhiều nét được chọn, chỉ được kết nối %d nét đầu"
 
 #: source/blender/editors/gpencil_legacy/gpencil_fill.c:2294
+#, python-format
 msgid "Fill: ESC/RMB cancel, LMB Fill, Shift Draw on Back, MMB Adjust Extend, S: Switch Mode, D: Stroke Collision | %s %s (%.3f)"
 msgstr ""
 
@@ -150425,7 +150485,7 @@ msgid "Can't edit driven number value, see driver editor for the driver setup"
 msgstr ""
 
 #: source/blender/editors/interface/interface_handlers.cc:3544
-#, fuzzy
+#, fuzzy, python-format
 msgid "Failed to find '%s'"
 msgstr "Mở tập tin '%s' bị thất bại"
 
@@ -151032,6 +151092,7 @@ msgid "Browse ID data to be linked"
 msgstr "Duyệt dữ liệu ID sẽ được kết nối"
 
 #: source/blender/editors/interface/interface_templates.cc:696
+#, python-format
 msgid "The data-block %s is not overridable"
 msgstr ""
 
@@ -151039,10 +151100,12 @@ msgstr ""
 #: source/blender/editors/interface/interface_templates.cc:886
 #: source/blender/editors/interface/interface_templates.cc:889
 #: source/blender/editors/interface/interface_templates.cc:892
+#, python-format
 msgid "The type of data-block %s is not yet implemented"
 msgstr ""
 
 #: source/blender/editors/interface/interface_templates.cc:939
+#, python-format
 msgid "The data-block %s could not be overridden"
 msgstr ""
 
@@ -151324,6 +151387,7 @@ msgid "Unable to export PDF"
 msgstr "Không thể xuất khẩu PDF được"
 
 #: source/blender/editors/io/io_gpencil_import.c:123
+#, python-format
 msgid "Unable to import '%s'"
 msgstr ""
 
@@ -151424,7 +151488,7 @@ msgid "Intersection Type"
 msgstr "Kiểu Giao Cắt"
 
 #: source/blender/editors/mesh/editmesh_bevel.c:169
-#, fuzzy
+#, fuzzy, python-format
 msgid "%s: Confirm, %s: Cancel, %s: Width Type (%s), %s: Width (%s), %s: Segments (%d), %s: Profile (%.3f), %s: Clamp Overlap (%s), %s: Affect (%s), %s: Outer Miter (%s), %s: Inner Miter (%s), %s: Harden Normals (%s), %s: Mark Seam (%s), %s: Mark Sharp (%s), %s: Profile Type (%s), %s: Intersection (%s)"
 msgstr "%s: Chấp Nhận, %s: Hủy, %s: Chế Độ (%s), %s: Bề Rộng (%s), %s: Số Khúc (%d), %s: Mặt Cắt (%.3f), %s: Kẹp Lấn Trên (%s), %s: Ảnh Hưởng (%s), %s: Mũ Tế Ngoại (%s), %s: Mũ Tế Nội (%s), %s: Pháp Tuyến Cứng Hóa (%s), %s: Ký Dấu Vết Sẹo (%s), %s: Ký Dấu Bén (%s), %s: Loại Trình Bày (%s), %s: Giao Cắt (%s)"
 
@@ -151965,7 +152029,7 @@ msgid "Object '%s' has no evaluated curves data"
 msgstr "Đối tượng '%s' không có dữ liệu đường cong nào đã được tính toán cả"
 
 #: source/blender/editors/object/object_add.cc:3430
-#, fuzzy
+#, fuzzy, python-format
 msgid "Object '%s' has no evaluated mesh or curves data"
 msgstr "Vật thể '%s' không có dữ liệu mạng lưới được tính toán"
 
@@ -152151,14 +152215,17 @@ msgid "Problem baking object \"%s\""
 msgstr "Có vấn đề xảy ra trong khi nướng đối tượng \"%s\""
 
 #: source/blender/editors/object/object_bake_simulation.cc:462
+#, python-format
 msgid "Bake directory of object %s, modifier %s is empty, setting default path"
 msgstr ""
 
 #: source/blender/editors/object/object_bake_simulation.cc:535
+#, python-format
 msgid "Path conflict: %d caches set to path %s"
 msgstr ""
 
 #: source/blender/editors/object/object_bake_simulation.cc:602
+#, python-format
 msgid "Failed to remove bake directory %s"
 msgstr ""
 
@@ -152355,18 +152422,22 @@ msgid "%s already in %s"
 msgstr "%s đã có trong %s"
 
 #: source/blender/editors/object/object_edit.cc:1971
+#, python-format
 msgid "%s linked to %s"
 msgstr ""
 
 #: source/blender/editors/object/object_edit.cc:1978
+#, python-format
 msgid "Objects linked to %s"
 msgstr ""
 
 #: source/blender/editors/object/object_edit.cc:1984
+#, python-format
 msgid "%s moved to %s"
 msgstr ""
 
 #: source/blender/editors/object/object_edit.cc:1991
+#, python-format
 msgid "Objects moved to %s"
 msgstr ""
 
@@ -152651,6 +152722,7 @@ msgid "Drop %s on %s (slot %d)"
 msgstr "Thả %s trên %s (khe %d)"
 
 #: source/blender/editors/object/object_relations.c:2902
+#, python-format
 msgid "Add modifier with node group \"%s\" on object \"%s\""
 msgstr ""
 
@@ -152881,7 +152953,7 @@ msgid "Point cloud object does not support this set origin operation"
 msgstr "Vật Thể Đường Cong không hỗ trợ tương tác cho đặt gốc tọa độ này"
 
 #: source/blender/editors/object/object_transform.cc:766
-#, fuzzy
+#, fuzzy, python-format
 msgid "Text objects can only have their scale applied: \"%s\""
 msgstr "Phông chỉ được áp dụng phóng to: \"%s\""
 
@@ -153066,10 +153138,12 @@ msgid "Baking canceled!"
 msgstr ""
 
 #: source/blender/editors/physics/dynamicpaint_ops.c:327
+#, python-format
 msgid "DynamicPaint: Bake complete! (%.2f)"
 msgstr ""
 
 #: source/blender/editors/physics/dynamicpaint_ops.c:332
+#, python-format
 msgid "DynamicPaint: Bake failed: %s"
 msgstr ""
 
@@ -153126,16 +153200,19 @@ msgstr "Chất Lỏng: Không thể sử dụng thư mục bộ nhớ đệm m�
 
 #: source/blender/editors/physics/physics_fluid.c:338
 #: source/blender/editors/physics/physics_fluid.c:450
+#, python-format
 msgid "Fluid: %s complete! (%.2f)"
 msgstr ""
 
 #: source/blender/editors/physics/physics_fluid.c:343
 #: source/blender/editors/physics/physics_fluid.c:455
+#, python-format
 msgid "Fluid: %s failed: %s"
 msgstr ""
 
 #: source/blender/editors/physics/physics_fluid.c:346
 #: source/blender/editors/physics/physics_fluid.c:458
+#, python-format
 msgid "Fluid: %s canceled!"
 msgstr ""
 
@@ -153439,6 +153516,7 @@ msgid "No active object, unable to apply the Action before rendering"
 msgstr ""
 
 #: source/blender/editors/render/render_preview.cc:951
+#, python-format
 msgid "Object %s has no pose, unable to apply the Action before rendering"
 msgstr ""
 
@@ -153818,9 +153896,9 @@ msgstr "Chưa đặt máy quay phim nào hoạt động cả"
 msgid "Could not get valid evaluated mesh"
 msgstr "Không thể đạt được khung lưới tính toán hợp lệ"
 
+#: source/blender/editors/sculpt_paint/paint_image_proj.cc:6271
 #: source/blender/editors/sculpt_paint/paint_image_proj.cc:6297
 #: source/blender/editors/sculpt_paint/paint_image_proj.cc:6303
-#: source/blender/editors/sculpt_paint/paint_image_proj.cc:6271
 msgid "No 3D viewport found to create image from"
 msgstr "Không tìm thấy cổng nhìn 3D nào để sử dụng nó kiến tạo hình ảnh được cả"
 
@@ -153907,6 +153985,7 @@ msgid "Texture mapping not set to 3D, results may be unpredictable"
 msgstr "Ánh xạ chất liệu không được đặt là 3D. Kết quả có thể là bất định"
 
 #: source/blender/editors/sculpt_paint/sculpt_filter_mesh.cc:748
+#, python-format
 msgid "%s: Confirm, %s: Cancel"
 msgstr ""
 
@@ -154305,6 +154384,7 @@ msgid "Catalog is already placed inside this catalog"
 msgstr ""
 
 #: source/blender/editors/space_file/asset_catalog_tree_view.cc:407
+#, python-brace-format
 msgid "Move catalog {} into {}"
 msgstr ""
 
@@ -154329,7 +154409,7 @@ msgid "Catalog is already placed at the highest level"
 msgstr ""
 
 #: source/blender/editors/space_file/asset_catalog_tree_view.cc:620
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "Move catalog {} to the top level of the tree"
 msgstr "đến tầng cao nhất của cây"
 
@@ -154368,7 +154448,7 @@ msgid "Yesterday"
 msgstr "Hôm Qua"
 
 #: source/blender/editors/space_file/file_draw.cc:607
-#, fuzzy
+#, fuzzy, python-format
 msgid "Could not rename: %s"
 msgstr "'%s' đọc không được"
 
@@ -154389,10 +154469,12 @@ msgid "Could not create new folder name"
 msgstr "Không kiến tạo được tên thư mục mới"
 
 #: source/blender/editors/space_file/file_ops.c:393
+#, python-format
 msgid "Unable to open or write bookmark file \"%s\""
 msgstr ""
 
 #: source/blender/editors/space_file/file_ops.c:1844
+#, python-format
 msgid "Failure to perform external file operation on \"%s\""
 msgstr ""
 
@@ -154772,6 +154854,7 @@ msgid "No drivers deleted"
 msgstr ""
 
 #: source/blender/editors/space_graph/graph_edit.c:3273
+#, python-format
 msgid "Deleted %u drivers"
 msgstr ""
 
@@ -154855,6 +154938,7 @@ msgid " + Z"
 msgstr "+ Z"
 
 #: source/blender/editors/space_image/image_buttons.c:1232
+#, python-format
 msgid ",  %s"
 msgstr ""
 
@@ -155049,6 +155133,7 @@ msgid " | Objects:%s/%s"
 msgstr " | Đối tượng:%s/%s"
 
 #: source/blender/editors/space_info/info_stats.cc:633
+#, python-format
 msgid "Duration: %s (Frame %i/%i)"
 msgstr ""
 
@@ -155187,7 +155272,7 @@ msgid "Some nodes references could not be restored, will be left empty"
 msgstr "Một số tham chiếu của các nút không thể khôi phục lại được, sẽ để trống"
 
 #: source/blender/editors/space_node/clipboard.cc:258
-#, fuzzy
+#, fuzzy, python-format
 msgid "Cannot add node %s into node tree %s: %s"
 msgstr ""
 "Không thể thêm giao điểm %s vào cây giao điểm %s:\n"
@@ -155286,36 +155371,37 @@ msgid "Adding node groups isn't supported for custom (Python defined) node trees
 msgstr ""
 
 #: source/blender/editors/space_node/node_draw.cc:861
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "{} (String)"
 msgstr " (Xâu)"
 
 #: source/blender/editors/space_node/node_draw.cc:878
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "{} (Integer)"
 msgstr " (Số Nguyên)"
 
 #: source/blender/editors/space_node/node_draw.cc:881
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "{} (Float)"
 msgstr " (Số Thật)"
 
 #: source/blender/editors/space_node/node_draw.cc:885
+#, python-brace-format
 msgid "({}, {}, {}) (Vector)"
 msgstr ""
 
 #: source/blender/editors/space_node/node_draw.cc:889
+#, python-brace-format
 msgid "({}, {}, {}, {}) (Color)"
 msgstr ""
 
 #: source/blender/editors/space_node/node_draw.cc:892
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "{} (Boolean)"
 msgstr " (Bool)"
 
 #: source/blender/editors/space_node/node_draw.cc:893
 #: source/blender/editors/space_spreadsheet/spreadsheet_row_filter_ui.cc:90
-#: source/blender/nodes/geometry/nodes/node_geo_switch.cc:131
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:21
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:23
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:25
@@ -155328,12 +155414,12 @@ msgstr " (Bool)"
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:45
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:47
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:49
+#: source/blender/nodes/geometry/nodes/node_geo_switch.cc:131
 msgid "True"
 msgstr "Đúng"
 
 #: source/blender/editors/space_node/node_draw.cc:893
 #: source/blender/editors/space_spreadsheet/spreadsheet_row_filter_ui.cc:91
-#: source/blender/nodes/geometry/nodes/node_geo_switch.cc:123
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:20
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:22
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:24
@@ -155346,6 +155432,7 @@ msgstr "Đúng"
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:44
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:46
 #: source/blender/nodes/geometry/nodes/node_geo_switch.cc:48
+#: source/blender/nodes/geometry/nodes/node_geo_switch.cc:123
 msgid "False"
 msgstr "Sai"
 
@@ -155396,6 +155483,7 @@ msgid "• Point Cloud: %s points"
 msgstr "• Mây Điểm: %s điểm"
 
 #: source/blender/editors/space_node/node_draw.cc:983
+#, python-format
 msgid "• Curve: %s points, %s splines"
 msgstr ""
 
@@ -155507,15 +155595,17 @@ msgid "Can not add node '%s' in a group"
 msgstr "Không thể cộng thêm nút '%s' trong một nhóm"
 
 #: source/blender/editors/space_node/node_group.cc:756
+#, python-format
 msgid "Can not add simulation input node '%s' to a group without its paired output '%s'"
 msgstr ""
 
 #: source/blender/editors/space_node/node_group.cc:765
+#, python-format
 msgid "Can not add simulation output node '%s' to a group without its paired input '%s'"
 msgstr ""
 
 #: source/blender/editors/space_node/node_group.cc:1210
-#, fuzzy
+#, fuzzy, python-format
 msgid "Can not insert group '%s' in '%s'"
 msgstr "Không thể thêm nhóm giao điểm '%s' đến '%s'"
 
@@ -155782,6 +155872,7 @@ msgid "Library path '%s' is now valid, please reload the library"
 msgstr "Đường dẫn thư viện '%s' đã hợp lệ rồi, xin tái nạp thư viện"
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:2140
+#, python-format
 msgid "Purging %d unused data-blocks ("
 msgstr ""
 
@@ -155903,7 +155994,7 @@ msgid "Not yet implemented"
 msgstr "Chưa thực hiện"
 
 #: source/blender/editors/space_outliner/outliner_tools.cc:228
-#, fuzzy
+#, fuzzy, python-format
 msgid "Cannot unlink action '%s'. It's not clear which object or object-data it should be unlinked from, there's no object or object-data as parent in the Outliner tree"
 msgstr "Không thể gỡ vật liệu '%s'. Không rõ vặt thể nào hoặc dữ liệu vật thể nào nên được gỡ từ nó, không có vật thể nào hoặc dữ liệu vật thể nào là phụ huynh trong cây Mục Lục"
 
@@ -155913,29 +156004,32 @@ msgid "Cannot unlink material '%s'. It's not clear which object or object-data i
 msgstr "Không thể ngắt kết nối nguyên vật liệu '%s' được. Không rõ đối tượng hoặc dữ liệu đối tượng nào là cái nên được ngắt liên kết cả, vì không có đối tượng hoặc dữ liệu đối tượng nào là phụ huynh trong cây Mục Lục (Outliner) cả"
 
 #: source/blender/editors/space_outliner/outliner_tools.cc:341
-#, fuzzy
+#, fuzzy, python-format
 msgid "Cannot unlink texture '%s'. It's not clear which freestyle line style it should be unlinked from, there's no freestyle line style as parent in the Outliner tree"
 msgstr "Không thể gỡ vật liệu '%s'. Không rõ vặt thể nào hoặc dữ liệu vật thể nào nên được gỡ từ nó, không có vật thể nào hoặc dữ liệu vật thể nào là phụ huynh trong cây Mục Lục"
 
 #: source/blender/editors/space_outliner/outliner_tools.cc:384
-#, fuzzy
+#, fuzzy, python-format
 msgid "Cannot unlink collection '%s'. It's not clear which scene, collection or instance empties it should be unlinked from, there's no scene, collection or instance empties as parent in the Outliner tree"
 msgstr "Không thể gỡ vật liệu '%s'. Không rõ vặt thể nào hoặc dữ liệu vật thể nào nên được gỡ từ nó, không có vật thể nào hoặc dữ liệu vật thể nào là phụ huynh trong cây Mục Lục"
 
 #: source/blender/editors/space_outliner/outliner_tools.cc:435
+#, python-format
 msgid "Cannot unlink object '%s' parented to another linked object '%s'"
 msgstr ""
 
 #: source/blender/editors/space_outliner/outliner_tools.cc:449
+#, python-format
 msgid "Cannot unlink object '%s' from linked collection or scene '%s'"
 msgstr ""
 
 #: source/blender/editors/space_outliner/outliner_tools.cc:484
-#, fuzzy
+#, fuzzy, python-format
 msgid "Cannot unlink world '%s'. It's not clear which scene it should be unlinked from, there's no scene as parent in the Outliner tree"
 msgstr "Không thể gỡ vật liệu '%s'. Không rõ vặt thể nào hoặc dữ liệu vật thể nào nên được gỡ từ nó, không có vật thể nào hoặc dữ liệu vật thể nào là phụ huynh trong cây Mục Lục"
 
 #: source/blender/editors/space_outliner/outliner_tools.cc:1103
+#, python-format
 msgid "Could not create library override from data-block '%s', as it is not overridable"
 msgstr ""
 
@@ -157128,10 +157222,12 @@ msgid "left"
 msgstr "trái"
 
 #: source/blender/editors/transform/transform_mode_translate.c:309
+#, python-format
 msgid "%s: Toggle auto-offset direction (%s)"
 msgstr ""
 
 #: source/blender/editors/transform/transform_mode_translate.c:318
+#, python-format
 msgid ", %s: Toggle auto-attach"
 msgstr ""
 
@@ -157336,6 +157432,7 @@ msgid "UV Vertex"
 msgstr "Điểm Đỉnh UV"
 
 #: source/blender/editors/uvedit/uvedit_clipboard.cc:367
+#, python-format
 msgid "Skipped %d of %d island(s), geometry was too complicated to detect a match"
 msgstr ""
 
@@ -157357,6 +157454,7 @@ msgid "Could not initialize stitching on any selected object"
 msgstr ""
 
 #: source/blender/editors/uvedit/uvedit_smart_stitch.c:2188
+#, python-format
 msgid "Stitching only works with less than %i objects selected (%u selected)"
 msgstr ""
 
@@ -157694,99 +157792,123 @@ msgid "PLY Importer: failed importing, no vertices"
 msgstr ""
 
 #: source/blender/io/ply/importer/ply_import.cc:182
+#, python-format
 msgid "PLY Importer: %s: %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:60
+#, python-format
 msgid "%s: Couldn't determine package-relative file name from path %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:91
+#, python-format
 msgid "%s: Couldn't copy file %s to %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:105
 #: source/blender/io/usd/intern/usd_asset_utils.cc:132
+#, python-format
 msgid "%s: Couldn't split UDIM pattern %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:150
+#, python-format
 msgid "%s: Will not overwrite existing asset %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:158
+#, python-format
 msgid "%s: Can't resolve path %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:165
+#, python-format
 msgid "%s: Can't resolve path %s for writing"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:170
+#, python-format
 msgid "%s: Can't copy %s. The source and destination paths are the same"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:179
+#, python-format
 msgid "%s: Can't write to asset %s:  %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:189
+#, python-format
 msgid "%s: Can't open source asset %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:197
+#, python-format
 msgid "%s: Will not copy zero size source asset %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:207
+#, python-format
 msgid "%s: Null buffer for source asset %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:217
+#, python-format
 msgid "%s: Can't open destination asset %s for writing"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:227
+#, python-format
 msgid "%s: Error writing to destination asset %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:234
+#, python-format
 msgid "%s: Couldn't close destination asset %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:254
+#, python-format
 msgid "%s: Texture import directory path empty, couldn't import %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:268
+#, python-format
 msgid "%s: import directory is relative but the blend file path is empty.  Please save the blend file before importing the USD or provide an absolute import directory path.  Can't import %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:284
+#, python-format
 msgid "%s: Couldn't create texture import directory %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_capi_export.cc:84
+#, python-format
 msgid "USD Export: invalid path string '%s': %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_capi_export.cc:93
+#, python-format
 msgid "USD Export: path '%s' is not an absolute path"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_capi_export.cc:98
+#, python-format
 msgid "USD Export: path string '%s' is not a prim path"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_capi_export.cc:181
+#, python-format
 msgid "USD Export: Unable to delete existing usdz file %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_capi_export.cc:188
+#, python-format
 msgid "USD Export: Couldn't move new usdz file from temporary location %s to %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_capi_export.cc:236
+#, python-format
 msgid "USD Export: unable to find suitable USD plugin to write %s"
 msgstr ""
 
@@ -157795,27 +157917,33 @@ msgid "Could not open USD archive for reading, see console for detail"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_capi_import.cc:221
+#, python-format
 msgid "USD Import: unable to open stage to read %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_reader_mesh.cc:487
+#, python-format
 msgid "USD Import: couldn't compute values for color attribute '%s'"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_reader_mesh.cc:501
+#, python-format
 msgid "USD Import: color attribute value '%s' count inconsistent with interpolation type"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_reader_mesh.cc:524
+#, python-format
 msgid "USD Import: couldn't add color attribute '%s'"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_reader_shape.cc:119
 #: source/blender/io/usd/intern/usd_reader_shape.cc:231
+#, python-format
 msgid "Unhandled Gprim type: %s (%s)"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_writer_abstract.cc:176
+#, python-format
 msgid "USD Export: no bounds could be computed for %s"
 msgstr ""
 
@@ -157832,22 +157960,27 @@ msgid "Cannot export mixed cyclic and non-cyclic curves in the same Curves objec
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_writer_curves.cc:441
+#, python-format
 msgid "USD does not support animating curve types. The curve type changes from %s to %s on frame %f"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_writer_material.cc:463
+#, python-format
 msgid "USD export: couldn't export in-memory texture to %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_writer_material.cc:730
+#, python-format
 msgid "USD export:  couldn't copy texture tile from %s to %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_writer_material.cc:764
+#, python-format
 msgid "USD export:  couldn't copy texture from %s to %s"
 msgstr ""
 
 #: source/blender/io/usd/intern/usd_writer_volume.cc:47
+#, python-format
 msgid "USD Export: failed to resolve .vdb file for object: %s"
 msgstr ""
 
@@ -158044,6 +158177,7 @@ msgstr "Không tìm thấy điều vận nào trong dữ liệu hoạt họa nà
 #: source/blender/makesrna/intern/rna_wm.c:1162
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:454
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:838
+#, python-format
 msgid "%s '%s' is too long, maximum length is %d"
 msgstr ""
 
@@ -158058,6 +158192,7 @@ msgstr ""
 #: source/blender/makesrna/intern/rna_wm.c:1704
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:469
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:865
+#, python-format
 msgid "%s '%s', bl_idname '%s' %s"
 msgstr ""
 
@@ -158556,6 +158691,7 @@ msgid "ViewLayer '%s' does not contain object '%s'"
 msgstr "Tầng góc nhìn '%s' không có chứa đối tượng '%s' (đối tượng không nằm trong tầng góc nhìn)"
 
 #: source/blender/makesrna/intern/rna_layer.c:208
+#, python-format
 msgid "AOV not found in view-layer '%s'"
 msgstr ""
 
@@ -158682,7 +158818,7 @@ msgid "Error removing face map"
 msgstr "Sai lầm xóa bản đồ mặt"
 
 #: source/blender/makesrna/intern/rna_mesh.c:2643
-#, fuzzy
+#, fuzzy, python-format
 msgid "UV map '%s' not found"
 msgstr "Không được tìm đường dẫn '%s'"
 
@@ -158805,6 +158941,7 @@ msgstr ""
 #: source/blender/makesrna/intern/rna_nodetree.c:1110
 #: source/blender/makesrna/intern/rna_nodetree.c:1973
 #: source/blender/makesrna/intern/rna_ui.c:313
+#, python-format
 msgid "%s '%s', bl_idname '%s' could not be unregistered"
 msgstr ""
 
@@ -158849,11 +158986,12 @@ msgid "Registering node socket class: '%s' is too long, maximum length is %d"
 msgstr "Lớp ổ cắm của nút (node socket) đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_nodetree.c:4158
+#, python-format
 msgid "Failed to pair simulation input node %s with output node %s"
 msgstr ""
 
 #: source/blender/makesrna/intern/rna_nodetree.c:4198
-#, fuzzy
+#, fuzzy, python-format
 msgid "Unable to locate item '%s' in node"
 msgstr "Không tìm được ổ cắm '%s' trong giao điểm"
 
@@ -158904,6 +159042,7 @@ msgid "Could not move constraint from index '%d' to '%d'"
 msgstr "Không thể di chuyển ràng buộc từ chỉ số '%d' sang '%d'"
 
 #: source/blender/makesrna/intern/rna_object.c:1772
+#, python-format
 msgid "Invalid original modifier index '%d'"
 msgstr ""
 
@@ -159196,11 +159335,13 @@ msgstr "Chức năng 'show_locked_time' (hiển thị thời gian khóa) không 
 
 #: source/blender/makesrna/intern/rna_tracking.c:164
 #: source/blender/makesrna/intern/rna_tracking.c:222
+#, python-format
 msgid "Track '%s' is not found in the tracking object %s"
 msgstr ""
 
 #: source/blender/makesrna/intern/rna_tracking.c:194
 #: source/blender/makesrna/intern/rna_tracking.c:250
+#, python-format
 msgid "Plane track '%s' is not found in the tracking object %s"
 msgstr ""
 
@@ -159214,10 +159355,12 @@ msgid "Region not found in space type"
 msgstr "Vùng không tìm thấy trong thể loại không gian"
 
 #: source/blender/makesrna/intern/rna_ui.c:291
+#, python-format
 msgid "%s '%s' has category '%s'"
 msgstr ""
 
 #: source/blender/makesrna/intern/rna_ui.c:350
+#, python-format
 msgid "%s parent '%s' for '%s' not found"
 msgstr ""
 
@@ -159238,6 +159381,7 @@ msgid "Font not packed"
 msgstr "Phông chưa được đóng gói"
 
 #: source/blender/makesrna/intern/rna_volume.c:86
+#, python-format
 msgid "Could not find grid with name %s"
 msgstr ""
 
@@ -159322,6 +159466,7 @@ msgid "GizmoType '%s' is for a 3D gizmo-group. The 'draw_select' callback is set
 msgstr "LoạiĐồĐạc '%s' được dùng cho một nhóm đồ đạc 3D. Kêu lại 'draw_select' được đặt khi chỉ được dùng 'test_select'"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:855
+#, python-format
 msgid "%s area type does not support gizmos"
 msgstr ""
 
@@ -160041,8 +160186,8 @@ msgstr "Không phải là cây nút tổng hợp"
 #: source/blender/nodes/composite/nodes/node_composite_alpha_over.cc:24
 #: source/blender/nodes/composite/nodes/node_composite_color_spill.cc:29
 #: source/blender/nodes/composite/nodes/node_composite_colorbalance.cc:54
-#: source/blender/nodes/composite/nodes/node_composite_curves.cc:210
 #: source/blender/nodes/composite/nodes/node_composite_curves.cc:27
+#: source/blender/nodes/composite/nodes/node_composite_curves.cc:210
 #: source/blender/nodes/composite/nodes/node_composite_despeckle.cc:23
 #: source/blender/nodes/composite/nodes/node_composite_filter.cc:23
 #: source/blender/nodes/composite/nodes/node_composite_hue_sat_val.cc:41
@@ -160225,30 +160370,30 @@ msgid "Std Dev"
 msgstr "Độ Lệch Chuẩn"
 
 #: source/blender/nodes/composite/nodes/node_composite_map_range.cc:27
-#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:152
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:26
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:32
+#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:152
 msgid "From Min"
 msgstr "Từ Tối Thiểu"
 
 #: source/blender/nodes/composite/nodes/node_composite_map_range.cc:32
-#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:153
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:27
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:33
+#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:153
 msgid "From Max"
 msgstr "Từ Tối Đa"
 
 #: source/blender/nodes/composite/nodes/node_composite_map_range.cc:37
-#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:154
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:28
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:34
+#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:154
 msgid "To Min"
 msgstr "Đến Tối Thiểu"
 
 #: source/blender/nodes/composite/nodes/node_composite_map_range.cc:42
-#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:155
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:29
 #: source/blender/nodes/shader/nodes/node_shader_map_range.cc:35
+#: source/blender/nodes/shader/nodes/node_shader_map_range.cc:155
 msgid "To Max"
 msgstr "Đến Tối Đa"
 
@@ -160290,14 +160435,14 @@ msgid "Degr"
 msgstr "Góc Độ"
 
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:46
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:101
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:25
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:101
 msgid "Cb"
 msgstr "Kênh Cb"
 
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_color.cc:47
-#: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:106
 #: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:26
+#: source/blender/nodes/composite/nodes/node_composite_sepcomb_ycca.cc:106
 msgid "Cr"
 msgstr "Kênh Cr"
 
@@ -160331,10 +160476,10 @@ msgstr "C"
 #: source/blender/nodes/function/nodes/node_fn_compare.cc:35
 #: source/blender/nodes/function/nodes/node_fn_compare.cc:38
 #: source/blender/nodes/function/nodes/node_fn_compare.cc:41
-#: source/blender/nodes/shader/nodes/node_shader_mix.cc:182
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:40
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:50
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:55
+#: source/blender/nodes/shader/nodes/node_shader_mix.cc:182
 #, fuzzy
 msgctxt "NodeTree"
 msgid "A"
@@ -160345,10 +160490,10 @@ msgstr "A"
 #: source/blender/nodes/function/nodes/node_fn_compare.cc:36
 #: source/blender/nodes/function/nodes/node_fn_compare.cc:39
 #: source/blender/nodes/function/nodes/node_fn_compare.cc:42
-#: source/blender/nodes/shader/nodes/node_shader_mix.cc:191
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:45
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:53
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:59
+#: source/blender/nodes/shader/nodes/node_shader_mix.cc:191
 #, fuzzy
 msgctxt "NodeTree"
 msgid "B"
@@ -160384,22 +160529,22 @@ msgstr "Số Thập Phân"
 msgid "Geometry Node Editor"
 msgstr "Trình Biên Soạn Nút Hình Học"
 
-#: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:153
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:45
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:48
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:51
+#: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:153
 msgid "Leading"
 msgstr "Tiền Dẫn"
 
-#: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:161
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:55
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:58
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:61
+#: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:161
 msgid "Trailing"
 msgstr "Hậu Dẫn"
 
-#: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:188
 #: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:41
+#: source/blender/nodes/geometry/nodes/node_geo_accumulate_field.cc:188
 #: source/blender/nodes/geometry/nodes/node_geo_index_of_nearest.cc:14
 #, fuzzy
 msgid "Group ID"
@@ -160646,8 +160791,8 @@ msgid "Position of the end control point of the curve"
 msgstr "Vị trí của điểm điều khiển cuối của đường cong"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_circle.cc:27
-#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:153
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:51
+#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:153
 msgid "Point 1"
 msgstr "Điểm 1"
 
@@ -160687,13 +160832,13 @@ msgstr "Khoảng cách giữa hai điểm"
 msgid "The number of edges on the curve"
 msgstr "Số cạnh trên đường cong"
 
-#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:147
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:26
+#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:147
 msgid "Bottom Width"
 msgstr "Chiều Rộng Đáy"
 
-#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:149
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:31
+#: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_quadrilateral.cc:149
 msgid "Top Width"
 msgstr "Chiều Rộng Đỉnh"
 
@@ -161569,13 +161714,13 @@ msgstr "Khoảng cách từ các điểm sinh tạo đến tọa độ gốc"
 msgid "Number of subdivisions on top of the basic icosahedron"
 msgstr "Số lần phân chia bổ sung thêm vào khối nhị thập diện cơ bản"
 
-#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:110
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:31
+#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:110
 msgid "Start Location"
 msgstr "Vị Trí Khởi Đầu"
 
-#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:119
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:76
+#: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:119
 msgid "End Location"
 msgstr "Vị Trí Kết Thúc"
 
@@ -161870,10 +162015,12 @@ msgid "This node uses legacy behavior with regards to attributes on instances. T
 msgstr "Giao điểm này dùng hành vi lỗi thời cho các đặc điểm của thực thể. Hành vi có thể đổi trong thanh hong của đặc tính giao điểm. Đa số trường hợp hành vi mới giống hệt cho tập tin được chế tạo trong Blender 3.0"
 
 #: source/blender/nodes/geometry/nodes/node_geo_remove_attribute.cc:62
+#, python-format
 msgid "Attribute does not exist: \"%s\""
 msgstr ""
 
 #: source/blender/nodes/geometry/nodes/node_geo_remove_attribute.cc:67
+#, python-format
 msgid "Cannot delete built-in attribute with name \"%s\""
 msgstr ""
 
@@ -162110,15 +162257,17 @@ msgid "Values larger than the threshold are inside the generated mesh"
 msgstr "Các giá trị lớn hơn ngưỡng sẽ nằm trong khung lưới sinh tạo"
 
 #: source/blender/nodes/intern/geometry_nodes_lazy_function.cc:323
-#, fuzzy
+#, fuzzy, python-brace-format
 msgid "{} node"
 msgstr " giao điểm"
 
 #: source/blender/nodes/intern/geometry_nodes_lazy_function.cc:999
+#, python-brace-format
 msgid "Group '{}' ({})"
 msgstr ""
 
 #: source/blender/nodes/intern/geometry_nodes_lazy_function.cc:1036
+#, python-brace-format
 msgid "'{}' input is used"
 msgstr ""
 
@@ -162651,11 +162800,12 @@ msgid "No frames rendered, skipped to not overwrite"
 msgstr "Không có khung hình nào được kết xuất cả, đã bỏ qua để không viết đè"
 
 #: source/blender/render/intern/pipeline.cc:1404
+#, python-format
 msgid "No camera found in scene \"%s\" (used in compositing of scene \"%s\")"
 msgstr ""
 
 #: source/blender/render/intern/pipeline.cc:1419
-#, fuzzy
+#, fuzzy, python-format
 msgid "No camera found in scene \"%s\""
 msgstr "Không có màn hoạt động trong cảnh \"%s\""
 
@@ -162691,14 +162841,17 @@ msgid "%s: failed to load '%s'"
 msgstr "%s: không nạp được '%s'"
 
 #: source/blender/render/intern/render_result.cc:807
+#, python-format
 msgid "reading render result: dimensions don't match, expected %dx%d"
 msgstr ""
 
 #: source/blender/render/intern/render_result.cc:842
+#, python-format
 msgid "reading render result: expected channel \"%s.%s\" or \"%s\" not found"
 msgstr ""
 
 #: source/blender/render/intern/render_result.cc:851
+#, python-format
 msgid "reading render result: expected channel \"%s.%s\" not found"
 msgstr ""
 
@@ -162906,7 +163059,7 @@ msgid "Engine '%s' not available for scene '%s' (an add-on may need to be instal
 msgstr "Không có động cơ/máy '%s' để dùng cho cảnh '%s' (có thể cần phải cài đặt hoặc cho bật một trình bổ sung nào đó)"
 
 #: source/blender/windowmanager/intern/wm_files.cc:919
-#, fuzzy
+#, fuzzy, python-format
 msgid "Library \"%s\" needs overrides resync"
 msgstr "Thư viện %s cần đồng bộ hóa những đồ vượt quyền"
 
@@ -162926,37 +163079,37 @@ msgid "%d sequence strips were not read because they were in a channel larger th
 msgstr "%d dải trình tự không được đọc, vì chúng ở trong một kênh lớn hơn %d"
 
 #: source/blender/windowmanager/intern/wm_files.cc:1069
-#, fuzzy
+#, fuzzy, python-format
 msgid "Cannot read file \"%s\": %s"
 msgstr "Tập tin '%s': %s đọc không được"
 
 #: source/blender/windowmanager/intern/wm_files.cc:1076
-#, fuzzy
+#, fuzzy, python-format
 msgid "File format is not supported in file \"%s\""
 msgstr "Không hỗ trợ định dạng tập tin trong tập tin '%s'"
 
 #: source/blender/windowmanager/intern/wm_files.cc:1079
-#, fuzzy
+#, fuzzy, python-format
 msgid "File path \"%s\" invalid"
 msgstr "Đường dẫn tập tin '%s' không hợp lệ"
 
 #: source/blender/windowmanager/intern/wm_files.cc:1082
-#, fuzzy
+#, fuzzy, python-format
 msgid "Unknown error loading \"%s\""
 msgstr "Sai lầm lạ khi nhập '%s'"
 
 #: source/blender/windowmanager/intern/wm_files.cc:1294
-#, fuzzy
+#, fuzzy, python-format
 msgid "Application Template \"%s\" not found"
 msgstr "Bố Cục Mẫu Ứng Dụng '%s' tìm không được"
 
 #: source/blender/windowmanager/intern/wm_files.cc:1354
-#, fuzzy
+#, fuzzy, python-format
 msgid "Could not read \"%s\""
 msgstr "'%s' đọc không được"
 
 #: source/blender/windowmanager/intern/wm_files.cc:1853
-#, fuzzy
+#, fuzzy, python-format
 msgid "Cannot save blend file, path \"%s\" is not writable"
 msgstr "Không thể lưu tập tin blend, không thể ghi vào đường dẫn '%s'"
 
@@ -162971,7 +163124,7 @@ msgid "Saved \"%s\""
 msgstr "Đã Lưu \"%s\""
 
 #: source/blender/windowmanager/intern/wm_files.cc:2513
-#, fuzzy
+#, fuzzy, python-format
 msgid "Can't read alternative start-up file: \"%s\""
 msgstr "Không đọc được têp khởi động thay phiên: '%s'"
 
@@ -164466,3 +164619,4 @@ msgstr "Đường Cong Tóc"
 #. :src: Asset description from file procedural_hair_node_assets.blend
 msgid "Trims or scales hair curves to a certain length"
 msgstr ""
+
