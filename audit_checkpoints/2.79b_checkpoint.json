@@ -1,0 +1,719 @@
+{
+  "checkpoint_date": "2026-09-26T16:25:57.207343",
+  "version": "2.79b",
+  "phase": "deterministic_analysis_complete",
+  "source_po": {
+    "path": "/Volumes/1TB_BK/hoangduytran/Dev/github/blender_ui/vi_blender_translation/historical/2.79b/vi.po",
+    "size": 4702268,
+    "mtime": "2026-09-26T14:43:45.501427",
+    "sha256": "2a4c848c635fd7b75059f71ed5cc5d767bd03bf23c0c0490e6db7c59a2b161b7"
+  },
+  "statistics": {
+    "total_entries": 23759,
+    "empty_entries": 130,
+    "genuinely_missing_userface": 28,
+    "unknown_empty": 101,
+    "safe_technical_blank": 1,
+    "placeholder_mismatches": 12,
+    "semantic_conflicts": 4,
+    "capitalization_candidates": 14787
+  },
+  "completed_work": [
+    "PO parsing and identity validation",
+    "Empty entry classification (130 entries)",
+    "Placeholder candidate analysis (12 cases)",
+    "Identified 28 missing user-facing translations",
+    "Identified 69 safe technical identifiers",
+    "Identified 33 unknown entries for manual review",
+    "Identified 4 semantic conflicts requiring research"
+  ],
+  "pending_work": [
+    "Research 4 semantic conflicts",
+    "Classify 33 unknown empty entries",
+    "Classify 14,787 capitalization candidates using context",
+    "Whole-file terminology/linguistic screening",
+    "Technical name review",
+    "Residual semantic analysis",
+    "Final translation suggestions",
+    "Audit Review JSON generation",
+    "Final validation"
+  ],
+  "genuinely_missing_userface_entries": [
+    {
+      "msgid": "Bitangent vector of this vertex for this polygon (must be computed beforehand using calc_tangents, *use it only if really needed*, slower access than bitangent_sign)",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Control playback using a value between [0, 1]",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Current Frame, to update animation data from python frame_set() instead",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Current perspective matrix (``window_matrix * view_matrix``)",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "CurveMap table not initialized, call initialize() on CurveMapping owner of the CurveMap",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Export this mesh as an animated one (slower and enforces No Slip, only use if really necessary [e.g. armatures or parented objects], animated pos/rot/scale F-Curves do not require it)",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "F-Curve '%s[%d]' already exists in action '%s'",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "F-Curve with path '%s[%d]' cannot be keyframed, ensure that it is not locked or sampled, and try removing F-Modifiers",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Flat array describing the X,Y position of each cube face in the output image, where 1 is the size of a face - order is [+Z -Z +Y -X -Y +X] (use -1 to skip a face)",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "GPencilStrokePoints.pop: index out of range",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Game property name conflict in object '%s': text objects reserve the ['Text'] game property to change their content through logic bricks",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Image to use for Material Capture, active objects only",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Initialize the strip with this color (only used when type='COLOR')",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Local space unit length split normals vectors of the vertices of this face (must be computed beforehand using calc_normals_split or calc_tangents, and then calc_tessface)",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Module name and function to run, e.g. \"someModule.main\" (internal texts and external python files can be used)",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Name filter using '*', '?' and '[abc]' unix style wildcards",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Out of memory on allocating clmd->clothObject",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "PoseLib Previewing Pose: Filter - [%s] | Current Pose - \"%s\"  | Use ScrollWheel or PageUp/Down to change",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "PoseLib Previewing Pose: [Showing Original Pose] | Use Tab to start previewing poses again",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Property 'layer' has no values set",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "SequenceElements.pop: cannot pop the last element",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "SequenceElements.pop: index out of range",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Sequences.new_effect: effect expects more than 3 inputs (%d, should never happen!)",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Sequences.new_movie: unable to open movie file",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Sequences.new_sound: unable to open sound file",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Sign of the bitangent vector of this vertex for this polygon (must be computed beforehand using calc_tangents, bitangent = bitangent_sign * cross(normal, tangent))",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Skipping path in keying set, as it has no ID (KS = '%s', path = '%s[%d]')",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    },
+    {
+      "msgid": "Trusted Source [Untrusted Path]",
+      "msgctxt": null,
+      "reason": "user_facing_description"
+    }
+  ],
+  "unknown_empty_entries": [
+    {
+      "msgid": " %s    X",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": " %s    Y",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": " %s    Z",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": " + Z",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "\"",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": ",",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "16x",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "2x",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "4x",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "8x",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": ";",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "=",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": ">/||",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": ">>|",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "A -> B",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "A -> C",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "AVI JPEG",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "AVX",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "AaBbCc",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Ascii",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "B -> C",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "BMesh",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Bezier",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Bezier",
+      "msgctxt": "Operator",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Bindcode",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Blender_id:",
+      "msgctxt": "Operator",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "CLIP_MT_clip",
+      "msgctxt": "MovieClip",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "CLIP_PT_tools_clip",
+      "msgctxt": "MovieClip",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "CLIP_PT_tools_scenesetup",
+      "msgctxt": "MovieClip",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Carve",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Cineon",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Context missing 'constraint'",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Cycles:",
+      "msgctxt": "Operator",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "D",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "D1",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "D2",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "D3",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "DPI",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Djv",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Esc",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "G1",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "G2",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "G3",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Home",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "JPEG 2000",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Jpeg",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "K1, K2",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "L",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Lambda:",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Mega",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NDOF Alt",
+      "msgctxt": "UI_Events_KeyMaps",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NDOF Alt",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NDOF Ctrl",
+      "msgctxt": "UI_Events_KeyMaps",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NDOF Ctrl",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NDOF Esc",
+      "msgctxt": "UI_Events_KeyMaps",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NDOF Esc",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NDOF Shift",
+      "msgctxt": "UI_Events_KeyMaps",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NDOF Shift",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NdofAlt",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NdofCtrl",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NdofEsc",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "NdofShift",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Ogawa",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "OpenCL",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "OpenMP",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Python: %s",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Python: %s.%s",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Quicktime",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Radiance HDR",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Return",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "SSE2",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "SSE3",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "SSE41",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Sobol",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Tab",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Targa",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Uv:",
+      "msgctxt": "Operator",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "VRML2",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "X 1",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "X 2",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "X1",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "X2",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Y 1",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Y 2",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Y1",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "Y2",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "YCbCr (Jpeg)",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "[",
+      "msgctxt": "UI_Events_KeyMaps",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "[",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "[Action Stash]",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "[{}]: \"{}\" ({})",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "]",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "`",
+      "msgctxt": "WindowManager",
+      "reason": "unknown"
+    },
+    {
+      "msgid": "ac3",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "flac",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "mp2",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "mp3",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "ogg",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "rv",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "wav",
+      "msgctxt": null,
+      "reason": "unknown"
+    },
+    {
+      "msgid": "|<<",
+      "msgctxt": null,
+      "reason": "unknown"
+    }
+  ],
+  "safe_technical_blank_entries": [
+    {
+      "msgid": "G",
+      "msgctxt": null,
+      "reason": "technical_identifier"
+    }
+  ],
+  "semantic_conflicts_pending": [
+    {
+      "msgid": "Undo Push",
+      "msgctxt": "Operator",
+      "current_msgstr": "Hoàn Tác Đẩy"
+    },
+    {
+      "msgid": "The length of the contents of this strip after the handles are applied",
+      "msgctxt": null,
+      "current_msgstr": "(NOT FOUND)"
+    },
+    {
+      "msgid": "Selected meshes must have equal numbers of vertices",
+      "msgctxt": null,
+      "current_msgstr": "(NOT FOUND)"
+    },
+    {
+      "msgid": "W:",
+      "msgctxt": null,
+      "current_msgstr": "(NOT FOUND)"
+    }
+  ]
+}
