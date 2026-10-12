@@ -86024,7 +86024,7 @@ msgstr "Ngoại Trừ AO"
 #. :src: bpy.types.RenderLayer.exclude_ambient_occlusion
 #. :src: bpy.types.SceneRenderLayer.exclude_ambient_occlusion
 msgid "Exclude AO pass from combined"
-msgstr "Loại trừ lượt về AO (tính hấp thụ quang xạ môi trường) ra khỏi lượt tổng hợp"
+msgstr "Loại trừ lượt về AO (độ che khuất ánh sáng môi trường) ra khỏi lượt tổng hợp"
 
 #. :src: bpy.types.RenderLayer.exclude_emit
 #. :src: bpy.types.SceneRenderLayer.exclude_emit
@@ -86174,7 +86174,7 @@ msgstr "Điền các giá trị Z cho những bề mặt đặc trong tầng kh�
 #. :src: bpy.types.RenderLayer.use_ao
 #. :src: bpy.types.SceneRenderLayer.use_ao
 msgid "Render AO in this Layer"
-msgstr "Kết xuất AO (tính hấp thụ quang xạ môi trường) trong Tầng này"
+msgstr "Kết xuất AO (độ che khuất ánh sáng môi trường) trong Tầng này"
 
 #. :src: bpy.types.RenderLayer.use_edge_enhance
 #. :src: bpy.types.SceneRenderLayer.use_edge_enhance
@@ -86194,7 +86194,7 @@ msgstr "Kết Xuất Hào Quang trong Tầng này (chồng lên trên Khối Đ�
 #. :src: bpy.types.RenderLayer.use_pass_ambient_occlusion
 #. :src: bpy.types.SceneRenderLayer.use_pass_ambient_occlusion
 msgid "Deliver AO pass"
-msgstr "Thực hiện lượt về AO (tính hấp thụ quang xạ môi trường)"
+msgstr "Thực hiện lượt về AO (độ che khuất ánh sáng môi trường)"
 
 #. :src: bpy.types.RenderLayer.use_pass_color
 #. :src: bpy.types.SceneRenderLayer.use_pass_color
@@ -86991,7 +86991,7 @@ msgstr "Đơn Giản Hóa AO và SSS"
 
 #. :src: bpy.types.RenderSettings.simplify_ao_sss
 msgid "Global approximate AO and SSS quality factor"
-msgstr "Hệ số chất lượng SSS (tán xạ dưới bề mặt) và AO (tính hấp thụ quang xạ môi trường) ước tính toàn cầu"
+msgstr "Hệ số chất lượng SSS (tán xạ dưới bề mặt) và AO (độ che khuất ánh sáng môi trường) ước tính toàn cầu"
 
 #. :src: bpy.types.RenderSettings.simplify_child_particles
 #. :src: bpy.types.RenderSettings.simplify_child_particles_render
@@ -101178,11 +101178,11 @@ msgstr "Tùy Ứng theo Tốc Độ"
 
 #. :src: bpy.types.WorldLighting.adapt_to_speed
 msgid "Use the speed vector pass to reduce AO samples in fast moving pixels - higher values result in more aggressive sample reduction (requires Vec pass enabled, for Raytrace Adaptive QMC)"
-msgstr "Dùng vòng vectơ về vận tốc thuyên giảm số lượng mẫu vật tính hấp thụ quang xạ môi trường đối với những điểm ảnh di chuyển nhanh - giá trị càng cao thì sự cắt giảm mẫu vật càng khốc liệt (đòi hỏi lượt về vectơ phải được bật lên, dành cho Dò Tia Tùy Ứng QMC (Quasi‐Monte Carlo))"
+msgstr "Dùng vòng vectơ về vận tốc thuyên giảm số lượng mẫu vật độ che khuất ánh sáng môi trường đối với những điểm ảnh di chuyển nhanh - giá trị càng cao thì sự cắt giảm mẫu vật càng khốc liệt (đòi hỏi lượt về vectơ phải được bật lên, dành cho Dò Tia Tùy Ứng QMC (Quasi‐Monte Carlo))"
 
 #. :src: bpy.types.WorldLighting.ao_blend_type
 msgid "Defines how AO mixes with material shading"
-msgstr "Xác định phương thức tính hấp thụ quang xạ môi trường pha trộn với sự tô bóng của nguyên vật liệu"
+msgstr "Xác định phương thức độ che khuất ánh sáng môi trường pha trộn với sự tô bóng của nguyên vật liệu"
 
 #. :src: bpy.types.WorldLighting.ao_blend_type:'MULTIPLY'
 msgid "Multiply direct lighting with ambient occlusion, darkening the result"
