@@ -7,15 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-01-01 00:00:00\n"
+"POT-Creation-Date: 2020-01-01 00:00+0000\n"
 "PO-Revision-Date: 2021-01-17 14:04+0700\n"
 "Last-Translator: HỒ NHỰT CHÂU <su_huynh@yahoo.com>\n"
-"Language-Team: Tỉnh An Giang, Đình Bình Phú\n"
 "Language: vi\n"
+"Language-Team: Tỉnh An Giang, Đình Bình Phú\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 1.6.9"
+"Generated-By: Babel 2.18.0\n"
 
 #. :src: bpy.types.AOV
 #. :src: bpy.types.CYCLES_RENDER_PT_passes_aov
@@ -377,14 +378,14 @@ msgstr "Tên của AOV"
 #: scripts/startup/bl_ui/properties_physics_rigidbody.py:69
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:379
 #: scripts/startup/bl_ui/properties_physics_softbody.py:256
+#: scripts/startup/bl_ui/properties_texture.py:149
 #: scripts/startup/bl_ui/properties_texture.py:199
 #: scripts/startup/bl_ui/properties_texture.py:240
 #: scripts/startup/bl_ui/properties_texture.py:274
 #: scripts/startup/bl_ui/properties_texture.py:348
-#: scripts/startup/bl_ui/properties_texture.py:149
 #: scripts/startup/bl_ui/space_clip.py:588
-#: scripts/startup/bl_ui/space_view3d.py:6341
 #: scripts/startup/bl_ui/space_view3d.py:5922
+#: scripts/startup/bl_ui/space_view3d.py:6341
 #: source/blender/editors/space_image/image_buttons.c:903
 #: source/blender/editors/space_node/drawnode.c:724
 #: source/blender/gpencil_modifiers/intern/MOD_gpencilhook.c:394
@@ -4562,10 +4563,10 @@ msgstr "Nghiêng ở trong Màn 3D"
 #. :src: bpy.types.SplinePoint.weight_softbody
 #. :src: bpy.types.UnifiedPaintSettings.weight
 #. :src: bpy.types.VertexGroupElement.weight
-#: scripts/startup/bl_ui/properties_constraint.py:1073
 #: scripts/startup/bl_ui/properties_constraint.py:907
 #: scripts/startup/bl_ui/properties_constraint.py:923
 #: scripts/startup/bl_ui/properties_constraint.py:938
+#: scripts/startup/bl_ui/properties_constraint.py:1073
 #: scripts/startup/bl_ui/properties_data_gpencil.py:355
 #: scripts/startup/bl_ui/properties_data_mesh.py:284
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1133
@@ -5707,8 +5708,8 @@ msgstr "Chạy né đến tầm xa này"
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:725
 #: scripts/startup/bl_ui/properties_texture.py:491
 #: scripts/startup/bl_ui/space_userpref.py:443
-#: scripts/startup/bl_ui/space_view3d.py:7480
 #: scripts/startup/bl_ui/space_view3d.py:489
+#: scripts/startup/bl_ui/space_view3d.py:7480
 #: source/blender/gpencil_modifiers/intern/MOD_gpencilarray.c:392
 #: source/blender/modifiers/intern/MOD_array.c:900
 #: source/blender/modifiers/intern/MOD_array.c:948
@@ -6104,16 +6105,16 @@ msgstr "Áp dụng quy tắc từ trên đến dưới (chỉ tính toán quy t�
 #. :src: bpy.types.BrushTextureSlot.use_random
 #. :src: bpy.types.View3DShading.color_type:'RANDOM'
 #. :src: bpy.types.View3DShading.wireframe_color_type:'RANDOM'
-#: scripts/startup/bl_ui/properties_paint_common.py:1096
 #: scripts/startup/bl_ui/properties_paint_common.py:303
-#: scripts/startup/bl_ui/properties_paint_common.py:1059
 #: scripts/startup/bl_ui/properties_paint_common.py:1055
+#: scripts/startup/bl_ui/properties_paint_common.py:1059
+#: scripts/startup/bl_ui/properties_paint_common.py:1096
+#: scripts/startup/bl_ui/properties_particle.py:334
 #: scripts/startup/bl_ui/properties_particle.py:473
 #: scripts/startup/bl_ui/properties_particle.py:1359
 #: scripts/startup/bl_ui/properties_particle.py:1702
-#: scripts/startup/bl_ui/properties_particle.py:334
-#: scripts/startup/bl_ui/space_view3d.py:1944
 #: scripts/startup/bl_ui/space_view3d.py:1942
+#: scripts/startup/bl_ui/space_view3d.py:1944
 #: source/blender/modifiers/intern/MOD_particleinstance.c:626
 #: source/blender/modifiers/intern/MOD_particleinstance.c:629
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.c:45
@@ -6173,8 +6174,8 @@ msgstr "Áp dụng trung bình của tất cả quy tắc"
 #: scripts/startup/bl_ui/properties_data_light.py:105
 #: scripts/startup/bl_ui/properties_data_mesh.py:523
 #: scripts/startup/bl_ui/properties_view_layer.py:111
-#: scripts/startup/bl_ui/space_sequencer.py:1672
 #: scripts/startup/bl_ui/space_sequencer.py:1450
+#: scripts/startup/bl_ui/space_sequencer.py:1672
 #: scripts/startup/bl_ui/space_userpref.py:420
 #: scripts/startup/bl_ui/space_view3d.py:2150
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:838
@@ -7144,9 +7145,9 @@ msgstr "Mức mịn hóa khi vẽ"
 #. :src: bpy.types.SpaceUVEditor.display_stretch_type:'ANGLE'
 #. :src: bpy.types.BrushTextureSlot.angle
 #: scripts/addons/viewport_vr_preview.py:283
+#: scripts/startup/bl_ui/properties_paint_common.py:298
 #: scripts/startup/bl_ui/properties_paint_common.py:1048
 #: scripts/startup/bl_ui/properties_paint_common.py:1091
-#: scripts/startup/bl_ui/properties_paint_common.py:298
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:725
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:754
 #: source/blender/nodes/composite/nodes/node_composite_movieclip.c:34
@@ -7312,8 +7313,8 @@ msgstr "Tỉ Cạnh"
 #: scripts/startup/bl_ui/properties_data_volume.py:76
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:653
 #: scripts/startup/bl_ui/properties_object.py:90
-#: scripts/startup/bl_ui/properties_paint_common.py:1343
 #: scripts/startup/bl_ui/properties_paint_common.py:1254
+#: scripts/startup/bl_ui/properties_paint_common.py:1343
 #: scripts/startup/bl_ui/properties_workspace.py:49
 #: scripts/startup/bl_ui/space_view3d.py:7258
 #: scripts/startup/bl_ui/space_view3d.py:7295
@@ -8784,8 +8785,8 @@ msgstr "Ảnh và cài đặt cho chiếu ảnh trong nền của Màn 3D"
 #. :src: bpy.types.View3DOverlay.gpencil_vertex_paint_opacity
 #. :src: bpy.types.View3DOverlay.xray_alpha_bone
 #: scripts/startup/bl_ui/properties_data_empty.py:62
-#: scripts/startup/bl_ui/properties_data_gpencil.py:230
 #: scripts/startup/bl_ui/properties_data_gpencil.py:183
+#: scripts/startup/bl_ui/properties_data_gpencil.py:230
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:472
 #: scripts/startup/bl_ui/space_clip.py:796
 #: scripts/startup/bl_ui/space_dopesheet.py:729
@@ -9283,17 +9284,17 @@ msgstr "Dịch"
 #: scripts/startup/bl_ui/properties_material_gpencil.py:213
 #: scripts/startup/bl_ui/properties_material_gpencil.py:226
 #: scripts/startup/bl_ui/properties_object.py:69
-#: scripts/startup/bl_ui/properties_object.py:116
 #: scripts/startup/bl_ui/properties_object.py:77
 #: scripts/startup/bl_ui/properties_object.py:86
+#: scripts/startup/bl_ui/properties_object.py:116
 #: scripts/startup/bl_ui/properties_object.py:120
 #: scripts/startup/bl_ui/properties_physics_common.py:318
 #: scripts/startup/bl_ui/properties_physics_field.py:136
 #: scripts/startup/bl_ui/properties_physics_rigidbody.py:258
 #: scripts/startup/bl_ui/properties_scene.py:89
 #: scripts/startup/bl_ui/space_clip.py:1012
-#: scripts/startup/bl_ui/space_sequencer.py:1747
 #: scripts/startup/bl_ui/space_sequencer.py:1182
+#: scripts/startup/bl_ui/space_sequencer.py:1747
 #: scripts/startup/bl_ui/space_userpref.py:1676
 #: scripts/startup/bl_ui/space_view3d.py:2597
 #: scripts/startup/bl_ui/space_view3d.py:5543
@@ -9436,8 +9437,8 @@ msgstr "Xoay cho ảnh nền (chỉ cho màn trực giao)"
 #: scripts/startup/bl_ui/space_sequencer.py:1175
 #: scripts/startup/bl_ui/space_view3d.py:2600
 #: scripts/startup/bl_ui/space_view3d.py:6042
-#: scripts/startup/bl_ui/space_view3d.py:6668
 #: scripts/startup/bl_ui/space_view3d.py:6109
+#: scripts/startup/bl_ui/space_view3d.py:6668
 #: source/blender/gpencil_modifiers/intern/MOD_gpencilarray.c:431
 #: source/blender/gpencil_modifiers/intern/MOD_gpenciltexture.c:173
 #: source/blender/gpencil_modifiers/intern/MOD_gpenciltexture.c:184
@@ -12286,13 +12287,13 @@ msgstr "Giá trị cực đại cho phạm vi của kênh mục tiêu"
 #. :src: bpy.types.TexMapping.min
 #. :src: bpy.types.WorldMistSettings.intensity
 #: scripts/startup/bl_ui/properties_output.py:381
+#: scripts/startup/bl_ui/properties_physics_fluid.py:184
 #: scripts/startup/bl_ui/properties_physics_fluid.py:448
 #: scripts/startup/bl_ui/properties_physics_fluid.py:500
 #: scripts/startup/bl_ui/properties_physics_fluid.py:927
 #: scripts/startup/bl_ui/properties_physics_fluid.py:932
 #: scripts/startup/bl_ui/properties_physics_fluid.py:937
 #: scripts/startup/bl_ui/properties_physics_fluid.py:952
-#: scripts/startup/bl_ui/properties_physics_fluid.py:184
 #: scripts/startup/bl_ui/space_view3d.py:6347
 #: scripts/startup/bl_ui/space_view3d.py:6352
 #: scripts/startup/bl_ui/space_view3d.py:6359
@@ -12601,8 +12602,8 @@ msgstr "Dùng Xoay Z Của Phụ Huynh"
 #. :src: bpy.types.UVProjectModifier.scale_x
 #. :src: bpy.types.TransformSequence.scale_start_x
 #. :src: bpy.types.SequenceTransform.scale_x
-#: scripts/startup/bl_ui/space_sequencer.py:1743
 #: scripts/startup/bl_ui/space_sequencer.py:1177
+#: scripts/startup/bl_ui/space_sequencer.py:1743
 msgid "Scale X"
 msgstr "Phóng To X"
 
@@ -12700,10 +12701,10 @@ msgstr "Trục chánh của chuyển động"
 #: scripts/startup/bl_ui/properties_data_camera.py:363
 #: scripts/startup/bl_ui/space_image.py:1247
 #: scripts/startup/bl_ui/space_sequencer.py:1751
-#: scripts/startup/bl_ui/space_view3d.py:6119
 #: scripts/startup/bl_ui/space_view3d.py:157
 #: scripts/startup/bl_ui/space_view3d.py:160
 #: scripts/startup/bl_ui/space_view3d.py:164
+#: scripts/startup/bl_ui/space_view3d.py:6119
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:129
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:216
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:927
@@ -12782,24 +12783,24 @@ msgstr "X"
 #: scripts/startup/bl_ui/properties_data_metaball.py:128
 #: scripts/startup/bl_ui/properties_output.py:121
 #: scripts/startup/bl_ui/properties_output.py:126
-#: scripts/startup/bl_ui/properties_texture.py:517
-#: scripts/startup/bl_ui/properties_texture.py:521
 #: scripts/startup/bl_ui/properties_texture.py:476
 #: scripts/startup/bl_ui/properties_texture.py:485
+#: scripts/startup/bl_ui/properties_texture.py:517
+#: scripts/startup/bl_ui/properties_texture.py:521
 #: scripts/startup/bl_ui/properties_texture.py:716
 #: scripts/startup/bl_ui/space_image.py:1248
 #: scripts/startup/bl_ui/space_node.py:598
+#: scripts/startup/bl_ui/space_sequencer.py:1167
+#: scripts/startup/bl_ui/space_sequencer.py:1178
+#: scripts/startup/bl_ui/space_sequencer.py:1239
 #: scripts/startup/bl_ui/space_sequencer.py:1263
 #: scripts/startup/bl_ui/space_sequencer.py:1740
 #: scripts/startup/bl_ui/space_sequencer.py:1744
 #: scripts/startup/bl_ui/space_sequencer.py:1752
-#: scripts/startup/bl_ui/space_sequencer.py:1239
-#: scripts/startup/bl_ui/space_sequencer.py:1167
-#: scripts/startup/bl_ui/space_sequencer.py:1178
 #: scripts/startup/bl_ui/space_userpref.py:939
 #: scripts/startup/bl_ui/space_userpref.py:988
-#: scripts/startup/bl_ui/space_view3d.py:6120
 #: scripts/startup/bl_ui/space_view3d.py:165
+#: scripts/startup/bl_ui/space_view3d.py:6120
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:130
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:217
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:928
@@ -12857,8 +12858,8 @@ msgstr "Y"
 #: scripts/startup/bl_ui/properties_texture.py:717
 #: scripts/startup/bl_ui/space_node.py:599
 #: scripts/startup/bl_ui/space_userpref.py:940
-#: scripts/startup/bl_ui/space_view3d.py:6121
 #: scripts/startup/bl_ui/space_view3d.py:166
+#: scripts/startup/bl_ui/space_view3d.py:6121
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:131
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:218
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:929
@@ -13769,10 +13770,10 @@ msgstr "Các tùy chọn Khóa trục của ràng buộc tương đối với X�
 #. :src: bpy.types.OBJECT_OT_parent_set.type:'BONE'
 #. :src: bpy.types.PoseBone.bone
 #. :src: bpy.types.SpaceProperties.context:'BONE'
+#: scripts/startup/bl_ui/properties_constraint.py:101
 #: scripts/startup/bl_ui/properties_constraint.py:112
 #: scripts/startup/bl_ui/properties_constraint.py:889
 #: scripts/startup/bl_ui/properties_constraint.py:946
-#: scripts/startup/bl_ui/properties_constraint.py:101
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:844
 #: scripts/startup/bl_ui/space_view3d.py:5520
 #: source/blender/editors/armature/armature_naming.c:92
@@ -16017,11 +16018,11 @@ msgstr "Chế Độ Tính Toán"
 #. :src: bpy.types.RENDER_PT_simplify_viewport
 #. :src: bpy.types.Preferences.active_section:'VIEWPORT'
 #. :src: bpy.types.View3DShading.background_type:'VIEWPORT'
+#: scripts/addons/cycles/ui.py:185
+#: scripts/addons/cycles/ui.py:189
 #: scripts/addons/cycles/ui.py:280
 #: scripts/addons/cycles/ui.py:412
 #: scripts/addons/cycles/ui.py:454
-#: scripts/addons/cycles/ui.py:185
-#: scripts/addons/cycles/ui.py:189
 #: scripts/startup/bl_ui/properties_object.py:284
 #: scripts/startup/bl_ui/properties_render.py:406
 #: scripts/startup/bl_ui/properties_render.py:579
@@ -16051,9 +16052,9 @@ msgstr "Chế độ không kết xuất màn chiếu"
 #. :src: bpy.types.ShaderFx.show_render
 #. :src: bpy.types.SpaceProperties.context:'RENDER'
 #. :src: Add-ons' categories
-#: scripts/addons/cycles/ui.py:266
 #: scripts/addons/cycles/ui.py:184
 #: scripts/addons/cycles/ui.py:188
+#: scripts/addons/cycles/ui.py:266
 #: scripts/startup/bl_ui/properties_data_metaball.py:63
 #: scripts/startup/bl_ui/properties_object.py:285
 #: scripts/startup/bl_ui/properties_render.py:405
@@ -16100,8 +16101,8 @@ msgstr "Vật thể được tính toán trong biểu đồ nhờ"
 #. :src: bpy.types.ThemeUserInterface.icon_scene
 #. :src: bpy.types.UnifiedPaintSettings.use_locked_size:'SCENE'
 #: scripts/startup/bl_ui/properties_output.py:204
-#: scripts/startup/bl_ui/space_sequencer.py:1438
 #: scripts/startup/bl_ui/space_sequencer.py:600
+#: scripts/startup/bl_ui/space_sequencer.py:1438
 #: source/blender/editors/scene/scene_edit.c:58
 msgid "Scene"
 msgstr "Cảnh"
@@ -17851,8 +17852,8 @@ msgstr "Mức cực đại cho cắt bề mặt để ảnh hưởng làn sóng 
 #: scripts/startup/bl_ui/properties_physics_softbody.py:259
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:216
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:900
-#: scripts/startup/bl_ui/space_view3d_toolbar.py:1542
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1440
+#: scripts/startup/bl_ui/space_view3d_toolbar.py:1542
 #: source/blender/gpencil_modifiers/intern/MOD_gpencilarray.c:369
 #: source/blender/modifiers/intern/MOD_array.c:877
 #: source/blender/modifiers/intern/MOD_correctivesmooth.c:788
@@ -20216,8 +20217,8 @@ msgstr "Mức dính bó"
 #: scripts/addons/cycles/ui.py:435
 #: scripts/addons/cycles/ui.py:1398
 #: scripts/startup/bl_ui/properties_particle.py:1746
-#: scripts/startup/bl_ui/properties_physics_field.py:222
 #: scripts/startup/bl_ui/properties_physics_field.py:87
+#: scripts/startup/bl_ui/properties_physics_field.py:222
 #: scripts/startup/bl_ui/properties_physics_rigidbody.py:124
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:841
 #: source/blender/editors/mesh/editmesh_bevel.c:946
@@ -20557,13 +20558,13 @@ msgstr "Trường được phát sinh từ tất cả đỉnh của vật thể"
 #. :src: bpy.types.ShaderFxPixel.size
 #. :src: bpy.types.TextureSlot.scale
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_size
-#: scripts/startup/bl_ui/properties_data_camera.py:380
 #: scripts/startup/bl_ui/properties_data_camera.py:200
+#: scripts/startup/bl_ui/properties_data_camera.py:380
 #: scripts/startup/bl_ui/properties_data_curve.py:392
 #: scripts/startup/bl_ui/properties_data_empty.py:44
 #: scripts/startup/bl_ui/properties_data_light.py:293
-#: scripts/startup/bl_ui/properties_data_lightprobe.py:152
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:86
+#: scripts/startup/bl_ui/properties_data_lightprobe.py:152
 #: scripts/startup/bl_ui/properties_data_mesh.py:228
 #: scripts/startup/bl_ui/properties_particle.py:1505
 #: scripts/startup/bl_ui/properties_particle.py:1567
@@ -20571,11 +20572,11 @@ msgstr "Trường được phát sinh từ tất cả đỉnh của vật thể"
 #: scripts/startup/bl_ui/properties_particle.py:1695
 #: scripts/startup/bl_ui/properties_particle.py:1703
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1134
-#: scripts/startup/bl_ui/properties_texture.py:391
 #: scripts/startup/bl_ui/properties_texture.py:209
 #: scripts/startup/bl_ui/properties_texture.py:246
 #: scripts/startup/bl_ui/properties_texture.py:279
 #: scripts/startup/bl_ui/properties_texture.py:353
+#: scripts/startup/bl_ui/properties_texture.py:391
 #: scripts/startup/bl_ui/properties_texture.py:545
 #: scripts/startup/bl_ui/properties_texture.py:597
 #: scripts/startup/bl_ui/properties_texture.py:646
@@ -20584,8 +20585,8 @@ msgstr "Trường được phát sinh từ tất cả đỉnh của vật thể"
 #: scripts/startup/bl_ui/space_userpref.py:695
 #: scripts/startup/bl_ui/space_userpref.py:699
 #: scripts/startup/bl_ui/space_view3d.py:6053
-#: scripts/startup/bl_ui/space_view3d.py:6425
 #: scripts/startup/bl_ui/space_view3d.py:6246
+#: scripts/startup/bl_ui/space_view3d.py:6425
 #: source/blender/editors/space_file/filesel.c:934
 #: source/blender/nodes/composite/nodes/node_composite_blur.c:29
 #: source/blender/nodes/composite/nodes/node_composite_bokehblur.c:30
@@ -21743,8 +21744,8 @@ msgstr "Mục lục có các tệp đệm chứa chất lỏng"
 #: scripts/startup/bl_ui/properties_data_curve.py:243
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:98
 #: scripts/startup/bl_ui/properties_output.py:136
-#: scripts/startup/bl_ui/properties_particle.py:1358
 #: scripts/startup/bl_ui/properties_particle.py:293
+#: scripts/startup/bl_ui/properties_particle.py:1358
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:178
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1225
 #: scripts/startup/bl_ui/space_sequencer.py:1581
@@ -21752,9 +21753,9 @@ msgstr "Mục lục có các tệp đệm chứa chất lỏng"
 #: scripts/startup/bl_ui/space_sequencer.py:1612
 #: scripts/startup/bl_ui/space_time.py:81
 #: scripts/startup/bl_ui/space_time.py:84
-#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1133
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:204
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:208
+#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1133
 #: scripts/startup/bl_ui/space_view3d.py:5473
 #: source/blender/editors/animation/fmodifier_ui.c:306
 #: source/blender/editors/io/io_alembic.c:178
@@ -22255,8 +22256,8 @@ msgstr "Dùng vật thể (đồ hiệu ứng) để chế tạo dẫn chất l�
 
 #. :src: bpy.types.FluidDomainSettings.guide_vel_factor
 #. :src: bpy.types.ParticleSettingsTextureSlot.velocity_factor
-#: scripts/startup/bl_ui/properties_physics_fluid.py:1135
 #: scripts/startup/bl_ui/properties_physics_fluid.py:294
+#: scripts/startup/bl_ui/properties_physics_fluid.py:1135
 msgid "Velocity Factor"
 msgstr "Hệ Số Vận Tốc"
 
@@ -22417,17 +22418,17 @@ msgstr "Dùng bộ chế tạo đặt mức hạt liên đoạn (nhanh hơn như
 #: scripts/addons/cycles/ui.py:1394
 #: scripts/startup/bl_ui/properties_data_curve.py:338
 #: scripts/startup/bl_ui/properties_data_light.py:110
-#: scripts/startup/bl_ui/properties_data_lightprobe.py:150
 #: scripts/startup/bl_ui/properties_data_lightprobe.py:84
+#: scripts/startup/bl_ui/properties_data_lightprobe.py:150
 #: scripts/startup/bl_ui/properties_data_metaball.py:112
-#: scripts/startup/bl_ui/properties_paint_common.py:1333
 #: scripts/startup/bl_ui/properties_paint_common.py:409
 #: scripts/startup/bl_ui/properties_paint_common.py:1195
 #: scripts/startup/bl_ui/properties_paint_common.py:1235
+#: scripts/startup/bl_ui/properties_paint_common.py:1333
 #: scripts/startup/bl_ui/properties_particle.py:1572
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:265
-#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:256
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:215
+#: scripts/startup/bl_ui/space_toolsystem_toolbar.py:256
 #: scripts/startup/bl_ui/space_view3d.py:7299
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1541
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1634
@@ -22534,9 +22535,9 @@ msgstr "Sóng Tử"
 #. :src: bpy.types.ImageFormatSettings.compression
 #. :src: bpy.types.ImageFormatSettings.tiff_codec
 #. :src: bpy.types.GLTF_PT_export_geometry_compression
-#: scripts/startup/bl_ui/properties_physics_cloth.py:196
 #: scripts/startup/bl_ui/properties_physics_cloth.py:123
 #: scripts/startup/bl_ui/properties_physics_cloth.py:154
+#: scripts/startup/bl_ui/properties_physics_cloth.py:196
 #: scripts/startup/bl_ui/properties_physics_common.py:206
 #: scripts/startup/bl_ui/space_userpref.py:656
 msgid "Compression"
@@ -22905,9 +22906,9 @@ msgid "Start point"
 msgstr "Điểm bắt đầu"
 
 #. :src: bpy.types.FluidDomainSettings.surface_tension
-#: scripts/startup/bl_ui/properties_physics_cloth.py:194
 #: scripts/startup/bl_ui/properties_physics_cloth.py:121
 #: scripts/startup/bl_ui/properties_physics_cloth.py:152
+#: scripts/startup/bl_ui/properties_physics_cloth.py:194
 msgid "Tension"
 msgstr "Lực Căng"
 
@@ -23421,8 +23422,8 @@ msgstr "Kiểm soát khi áp dụng bộ hiệu ứng"
 
 #. :src: bpy.types.FluidEffectorSettings.use_plane_init
 #. :src: bpy.types.FluidFlowSettings.use_plane_init
-#: scripts/startup/bl_ui/properties_physics_fluid.py:544
 #: scripts/startup/bl_ui/properties_physics_fluid.py:291
+#: scripts/startup/bl_ui/properties_physics_fluid.py:544
 msgid "Is Planar"
 msgstr "Là Mặt Phẳng"
 
@@ -23506,8 +23507,8 @@ msgstr "Tỉ Trọng"
 #. :src: bpy.types.MESH_OT_decimate.use_vertex_group
 #. :src: bpy.types.ShapeKey.vertex_group
 #. :src: bpy.types.VertexGroup
-#: scripts/startup/bl_ui/properties_constraint.py:123
 #: scripts/startup/bl_ui/properties_constraint.py:103
+#: scripts/startup/bl_ui/properties_constraint.py:123
 #: scripts/startup/bl_ui/properties_data_mesh.py:415
 #: scripts/startup/bl_ui/properties_physics_cloth.py:199
 #: scripts/startup/bl_ui/properties_physics_cloth.py:246
@@ -29837,9 +29838,9 @@ msgstr "Lặp lại mịn hóa được áp dụng sau tính hệ số dạng đ
 
 #. :src: bpy.types.Brush.rake_factor
 #. :src: bpy.types.BrushTextureSlot.use_rake
+#: scripts/startup/bl_ui/properties_paint_common.py:300
 #: scripts/startup/bl_ui/properties_paint_common.py:1050
 #: scripts/startup/bl_ui/properties_paint_common.py:1093
-#: scripts/startup/bl_ui/properties_paint_common.py:300
 #: scripts/startup/bl_ui/space_view3d.py:1937
 msgid "Rake"
 msgstr "Càu"
@@ -32374,8 +32375,8 @@ msgstr "Giá trị được tính cho chuỗi là giá trị cực tiểu của 
 #: scripts/startup/bl_ui/properties_constraint.py:1032
 #: scripts/startup/bl_ui/properties_constraint.py:1037
 #: scripts/startup/bl_ui/properties_constraint.py:1042
-#: scripts/startup/bl_ui/properties_constraint.py:1133
 #: scripts/startup/bl_ui/properties_constraint.py:1110
+#: scripts/startup/bl_ui/properties_constraint.py:1133
 #: scripts/startup/bl_ui/properties_data_armature.py:263
 #: scripts/startup/bl_ui/properties_data_bone.py:355
 #: scripts/startup/bl_ui/properties_data_bone.py:366
@@ -33901,10 +33902,10 @@ msgstr "Điểm hướng U (không thể đổi khi có dạng mẫu)"
 #: scripts/startup/bl_ui/properties_data_curve.py:102
 #: scripts/startup/bl_ui/properties_data_curve.py:107
 #: scripts/startup/bl_ui/properties_data_curve.py:299
-#: scripts/startup/bl_ui/properties_data_curve.py:328
 #: scripts/startup/bl_ui/properties_data_curve.py:309
 #: scripts/startup/bl_ui/properties_data_curve.py:317
 #: scripts/startup/bl_ui/properties_data_curve.py:323
+#: scripts/startup/bl_ui/properties_data_curve.py:328
 #: scripts/startup/bl_ui/properties_data_lattice.py:65
 #: scripts/startup/bl_ui/properties_data_lattice.py:72
 msgid "V"
@@ -37165,8 +37166,8 @@ msgstr "Đường cong chỉ định nến kết"
 
 #. :src: bpy.types.ParticleSettings.clump_factor
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_clump
-#: scripts/startup/bl_ui/properties_particle.py:1891
 #: scripts/startup/bl_ui/properties_particle.py:1752
+#: scripts/startup/bl_ui/properties_particle.py:1891
 msgid "Clump"
 msgstr "Kết Lại"
 
@@ -46907,9 +46908,9 @@ msgstr "Blender"
 #. :src: bpy.types.FILEBROWSER_PT_bookmarks_system
 #. :src: bpy.types.Preferences.active_section:'SYSTEM'
 #. :src: Add-ons' categories
-#: scripts/startup/bl_ui/properties_particle.py:1052
 #: scripts/startup/bl_ui/properties_particle.py:1000
 #: scripts/startup/bl_ui/properties_particle.py:1010
+#: scripts/startup/bl_ui/properties_particle.py:1052
 msgid "System"
 msgstr "Hệ Thống"
 
@@ -48005,8 +48006,8 @@ msgstr "Chọn phần tử"
 #. :src: bpy.types.GaussianBlurSequence.size_x
 #: scripts/addons/cycles/ui.py:1404
 #: scripts/startup/bl_ui/properties_data_curve.py:476
-#: scripts/startup/bl_ui/properties_data_light.py:270
 #: scripts/startup/bl_ui/properties_data_light.py:121
+#: scripts/startup/bl_ui/properties_data_light.py:270
 #: scripts/startup/bl_ui/properties_data_metaball.py:119
 #: scripts/startup/bl_ui/properties_data_metaball.py:124
 #: scripts/startup/bl_ui/properties_data_metaball.py:127
@@ -63486,11 +63487,11 @@ msgstr "Chẻ các xương được chọn từ xương kết nối mà chưa đ
 #. :src: bpy.types.CURVE_OT_subdivide
 #. :src: bpy.types.MESH_OT_subdivide
 #. :src: bpy.types.PARTICLE_OT_subdivide
-#: scripts/startup/bl_ui/space_view3d.py:4782
-#: scripts/startup/bl_ui/space_view3d.py:4821
 #: scripts/startup/bl_ui/space_view3d.py:3752
 #: scripts/startup/bl_ui/space_view3d.py:3799
 #: scripts/startup/bl_ui/space_view3d.py:3867
+#: scripts/startup/bl_ui/space_view3d.py:4782
+#: scripts/startup/bl_ui/space_view3d.py:4821
 #: scripts/startup/bl_ui/space_view3d.py:5033
 #: scripts/startup/bl_ui/space_view3d.py:7074
 #: scripts/startup/bl_ui/space_view3d.py:7124
@@ -66690,9 +66691,9 @@ msgstr "Chép nội dung diện điều khiển để sử dụng trong một v�
 #: scripts/startup/bl_ui/space_sequencer.py:903
 #: scripts/startup/bl_ui/space_topbar.py:744
 #: scripts/startup/bl_ui/space_view3d.py:2029
-#: scripts/startup/bl_ui/space_view3d.py:4715
 #: scripts/startup/bl_ui/space_view3d.py:2298
 #: scripts/startup/bl_ui/space_view3d.py:2575
+#: scripts/startup/bl_ui/space_view3d.py:4715
 #: scripts/startup/bl_ui/space_view3d.py:7112
 #: scripts/startup/bl_ui/space_view3d.py:7164
 msgctxt "Operator"
@@ -68151,8 +68152,8 @@ msgstr "Chọn đường ngăn nhất giữa hai sự lựa chọn"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'SCULPT_GPENCIL', 'builtin_brush.Smooth'
 #: scripts/startup/bl_ui/space_view3d.py:2584
 #: scripts/startup/bl_ui/space_view3d.py:2991
-#: scripts/startup/bl_ui/space_view3d.py:5098
 #: scripts/startup/bl_ui/space_view3d.py:5073
+#: scripts/startup/bl_ui/space_view3d.py:5098
 #: scripts/startup/bl_ui/space_view3d.py:7083
 #: scripts/startup/bl_ui/space_view3d.py:7130
 msgctxt "Operator"
@@ -70541,10 +70542,10 @@ msgstr "Chữ Nhỏ"
 
 #. :src: bpy.types.FONT_OT_case_set.case:'UPPER'
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:175
-#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:232
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:184
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:192
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:200
+#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:232
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:241
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:250
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:258
@@ -70710,8 +70711,8 @@ msgstr "Xóa kiểu thay thế đặt nó"
 #. :src: bpy.types.FONT_OT_style_toggle.style
 #. :src: bpy.types.SEQUENCER_PT_effect_text_style
 #. :src: bpy.types.ThemeStyle
-#: scripts/startup/bl_ui/properties_material_gpencil.py:194
 #: scripts/startup/bl_ui/properties_material_gpencil.py:149
+#: scripts/startup/bl_ui/properties_material_gpencil.py:194
 msgid "Style"
 msgstr "Kiểu"
 
@@ -76260,9 +76261,9 @@ msgid "Extrude Only Edges"
 msgstr "Chỉ Kéo Ra Cạnh"
 
 #. :src: bpy.types.MESH_OT_extrude_faces_indiv
-#: scripts/startup/bl_ui/space_view3d.py:4144
 #: scripts/startup/bl_ui/space_view3d.py:3873
 #: scripts/startup/bl_ui/space_view3d.py:3932
+#: scripts/startup/bl_ui/space_view3d.py:4144
 msgctxt "Operator"
 msgid "Extrude Individual Faces"
 msgstr "Kéo Ra Mặt Riêng"
@@ -78820,9 +78821,9 @@ msgid "Remove Vertex Color"
 msgstr "Xóa Màu Đỉnh"
 
 #. :src: bpy.types.MESH_OT_vertices_smooth
-#: scripts/startup/bl_ui/space_view3d.py:4283
-#: scripts/startup/bl_ui/space_view3d.py:3997
 #: scripts/startup/bl_ui/space_view3d.py:3774
+#: scripts/startup/bl_ui/space_view3d.py:3997
+#: scripts/startup/bl_ui/space_view3d.py:4283
 msgctxt "Operator"
 msgid "Smooth Vertices"
 msgstr "Mịn Hóa Đỉnh"
@@ -91242,8 +91243,8 @@ msgstr "Trượt Trình Tự"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_LATTICE', 'builtin.shear'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_GPENCIL', 'builtin.shear'
 #: scripts/startup/bl_ui/space_view3d.py:937
-#: scripts/startup/bl_ui/space_view3d.py:5143
 #: scripts/startup/bl_ui/space_view3d.py:3770
+#: scripts/startup/bl_ui/space_view3d.py:5143
 #: scripts/startup/bl_ui/space_view3d.py:7085
 msgctxt "Operator"
 msgid "Shear"
@@ -97714,9 +97715,9 @@ msgstr "Đặt vị trí con trỏ, kéo để biến hóa"
 #: scripts/startup/bl_ui/space_graph.py:320
 #: scripts/startup/bl_ui/space_nla.py:234
 #: scripts/startup/bl_ui/space_view3d.py:932
+#: scripts/startup/bl_ui/space_view3d.py:2353
 #: scripts/startup/bl_ui/space_view3d.py:3420
 #: scripts/startup/bl_ui/space_view3d.py:5138
-#: scripts/startup/bl_ui/space_view3d.py:2353
 #: scripts/startup/bl_ui/space_view3d.py:5197
 msgctxt "Operator"
 msgid "Scale"
@@ -98074,8 +98075,8 @@ msgstr "Nguồn Lưu"
 #. :src: bpy.types.PHYSICS_PT_guide
 #. :src: bpy.types.VIEW3D_PT_gpencil_guide
 #. :src: bpy.types.VIEW3D_PT_overlay_guides
-#: scripts/startup/bl_ui/space_view3d.py:6771
 #: scripts/startup/bl_ui/space_view3d.py:753
+#: scripts/startup/bl_ui/space_view3d.py:6771
 msgid "Guides"
 msgstr "Đường Hướng Dẫn"
 
@@ -98903,8 +98904,8 @@ msgstr "Xé Cạnh"
 
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_CURVE', 'builtin.radius'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_GPENCIL', 'builtin.radius'
-#: scripts/startup/bl_ui/space_view3d.py:4511
 #: scripts/startup/bl_ui/space_view3d.py:961
+#: scripts/startup/bl_ui/space_view3d.py:4511
 msgctxt "Operator"
 msgid "Radius"
 msgstr "Bán Kính"
@@ -112906,10 +112907,10 @@ msgid "Stencil"
 msgstr "Khuôn Tô"
 
 #. :src: bpy.types.BrushTextureSlot.random_angle
-#: scripts/startup/bl_ui/properties_paint_common.py:1098
 #: scripts/startup/bl_ui/properties_paint_common.py:305
-#: scripts/startup/bl_ui/properties_paint_common.py:1061
 #: scripts/startup/bl_ui/properties_paint_common.py:1057
+#: scripts/startup/bl_ui/properties_paint_common.py:1061
+#: scripts/startup/bl_ui/properties_paint_common.py:1098
 msgid "Random Angle"
 msgstr "Góc Ngẫu Nhiên"
 
@@ -118629,6 +118630,7 @@ msgid "Denoising completed"
 msgstr "Giảm huyên náo hoàn thành"
 
 #: scripts/addons/cycles/operators.py:104
+#, python-format
 msgid "Frame '%s' not found, animation must be complete"
 msgstr "Không tìm được bức '%s', hoạt hình phải có toàn bộ"
 
@@ -118653,6 +118655,7 @@ msgid "External shader script must have .osl or .oso extension, or be a module n
 msgstr "Văn thảo bộ tô sắc ngoại phải có đuôi .osl hay .oso, hay là một mô khối "
 
 #: scripts/addons/cycles/osl.py:108
+#, python-format
 msgid "Can't read OSO bytecode to store in node at %r"
 msgstr "Không đọc được mã byte OSO để chứa trong giao điểm tại %r"
 
@@ -118804,8 +118807,8 @@ msgstr "Các Kết Xuất"
 
 #: scripts/addons/cycles/ui.py:1341
 #: scripts/startup/bl_ui/properties_material.py:162
-#: scripts/startup/bl_ui/properties_world.py:156
 #: scripts/startup/bl_ui/properties_world.py:124
+#: scripts/startup/bl_ui/properties_world.py:156
 msgid "No output node"
 msgstr "Không có giao điểm ngõ ra"
 
@@ -118857,16 +118860,19 @@ msgstr "Hũy Diệt Khoảng Cách"
 
 #: scripts/addons/cycles/ui.py:155
 #: scripts/addons/cycles/ui.py:384
+#, python-format
 msgid "%s AA"
 msgstr "%s KhửRăngCưa"
 
 #: scripts/addons/cycles/ui.py:157
 #: scripts/addons/cycles/ui.py:386
+#, python-format
 msgid "%s AA, %s Diffuse, %s Glossy, %s Transmission"
 msgstr "%s KhửRăngCưa, %s Tán Xạ, %s Bóng Loáng, %s Vận Chuyển"
 
 #: scripts/addons/cycles/ui.py:160
 #: scripts/addons/cycles/ui.py:389
+#, python-format
 msgid "%s AO, %s Mesh Light, %s Subsurface, %s Volume"
 msgstr "%s Che Khuất Bao Quanh, %s Đèn Mạng Lưới, %s Hạ Bề Mặt, %s Thể Tích"
 
@@ -118884,8 +118890,8 @@ msgstr "Khoảng Cách Che Khuất Bao Quanh"
 
 #: scripts/addons/cycles/ui.py:1339
 #: scripts/startup/bl_ui/properties_material.py:160
-#: scripts/startup/bl_ui/properties_world.py:154
 #: scripts/startup/bl_ui/properties_world.py:122
+#: scripts/startup/bl_ui/properties_world.py:154
 msgid "Incompatible output node"
 msgstr "Giao điểm ngõ ra không thích hợp"
 
@@ -118963,6 +118969,7 @@ msgid "Unable to extend the scene duration, as the BVH file does not contain the
 msgstr "Không thể kéo dài giai đoạn cảnh, vì tệp BVH không có số lượng bức trong phần MOTION (CHUYỂN ĐỘNG)"
 
 #: scripts/addons/io_anim_bvh/import_bvh.py:735
+#, python-format
 msgid "Invalid target %r (must be 'ARMATURE' or 'OBJECT')"
 msgstr "Mục tiêu không hợp lệ %r (phải là 'ARMATURE' ('CỐT') hay 'OBJECT' ('VẬT THỂ'))"
 
@@ -118971,6 +118978,7 @@ msgid "Cameras & Markers (.py)"
 msgstr "Máy Quay Phim & Ký Hiệu (.py)"
 
 #: scripts/addons/io_curve_svg/import_svg.py:1902
+#, python-format
 msgid "Unable to parse XML, %s:%s for file %r"
 msgstr "Không thể phân tích XML, %s:%s cho tệp %r"
 
@@ -119009,46 +119017,57 @@ msgid "Orientation:"
 msgstr "Định Hướng:"
 
 #: scripts/addons/io_import_images_as_planes.py:914
+#, python-brace-format
 msgid "Added {} Image Plane(s)"
 msgstr "Được thêm {} Mặt Phẳng Ảnh"
 
 #: scripts/addons/io_import_images_as_planes.py:797
+#, python-format
 msgid "%s is not supported"
 msgstr "%s không được hỗ trợ"
 
 #: scripts/addons/io_import_images_as_planes.py:856
+#, python-format
 msgid "Cannot generate materials for unknown %s render engine"
 msgstr "Không thể chế tạo vật liệu cho động cơ kết xuất %s lạ"
 
 #: scripts/addons/io_import_images_as_planes.py:860
+#, python-format
 msgid "Generating Cycles/EEVEE compatible material, but won't be visible with %s engine"
 msgstr "Đang chế tạo vật liệu thích hợp với Cycles/EEVEE, nhưng không thể hiển thị với động cơ %s"
 
 #: scripts/addons/io_scene_fbx/export_fbx_bin.py:1082
+#, python-format
 msgid "Mesh '%s' has polygons with more than 4 vertices, cannot compute/export tangent space for it"
 msgstr "Mạng lưới '%s' có đa giác có hơn 4 đỉnh, không thể tính/xuất không gian tiếp tuyến cho nó"
 
 #: scripts/addons/io_scene_fbx/import_fbx.py:2400
+#, python-format
 msgid "ASCII FBX files are not supported %r"
 msgstr "Không hỗ trợ tệp ASCII FBX %r"
 
 #: scripts/addons/io_scene_fbx/import_fbx.py:2415
+#, python-format
 msgid "Version %r unsupported, must be %r or later"
 msgstr "Không hỗ trợ phiên bản %r, chỉ %r trở sau"
 
 #: scripts/addons/io_scene_fbx/import_fbx.py:2450
+#, python-format
 msgid "No 'GlobalSettings' found in file %r"
 msgstr "Không kiếm được 'GlobalSettings' (CàiĐặtToànCầu) trong tệp %r"
 
 #: scripts/addons/io_scene_fbx/import_fbx.py:2517
+#, python-format
 msgid "No 'Objects' found in file %r"
 msgstr "Không kiếm được 'VậtThể' trong tệp %r"
 
 #: scripts/addons/io_scene_fbx/import_fbx.py:2520
+#, python-format
 msgid "No 'Connections' found in file %r"
 msgstr "Không kiếm được 'KếtNối' trong tệp %r"
 
 #: scripts/addons/io_scene_fbx/import_fbx.py:2411
+#, python-format
 msgid "Couldn't open file %r (%s)"
 msgstr "Không mở được tệp %r (%s)"
 
@@ -119169,6 +119188,7 @@ msgid "Demo Mode:"
 msgstr "Chế Độ Ví Dụ:"
 
 #: scripts/addons/system_demo_mode/demo_mode.py:390
+#, python-format
 msgid "No configuration found with text or file: %s. Run File -> Demo Mode Setup"
 msgstr "Không kiếm được cấu hình có văn bản hay tệp: %s. Chạy Tệp -> Cài đặt Chế Độ Ví Dụ"
 
@@ -119229,6 +119249,7 @@ msgid "Enum Item Tip:"
 msgstr "Đề thị Mặt Hàn Liệt Kê:"
 
 #: scripts/addons/ui_translate/edit_translation.py:273
+#, python-brace-format
 msgid "Could not write to po file ({})"
 msgstr "Không được luư tệp .po ({})"
 
@@ -119256,10 +119277,12 @@ msgid "No add-on module given!"
 msgstr "Chưa cho mô khối đồ kèm chỉ định"
 
 #: scripts/addons/ui_translate/update_addon.py:62
+#, python-brace-format
 msgid "Add-on '{}' not found!"
 msgstr "Không kiếm được đồ kèm '{}'!"
 
 #: scripts/addons/ui_translate/update_svn.py:283
+#, python-brace-format
 msgid "Info written to {} text datablock!"
 msgstr "Thông tin được lưu vào cục dữ liệu văn bản {}"
 
@@ -119332,6 +119355,7 @@ msgid "Invert Selection"
 msgstr "Đảo Nghịch Sự Lựa Chọn"
 
 #: scripts/addons/ui_translate/update_ui.py:190
+#, python-brace-format
 msgid "[{}]: \"{}\" ({})"
 msgstr "[{}]: \"{}\" ({})"
 
@@ -119365,6 +119389,7 @@ msgid "Torus"
 msgstr "Hình Xuyến"
 
 #: scripts/startup/bl_operators/anim.py:345
+#, python-format
 msgid "Removed %d empty and/or fake-user only Actions"
 msgstr "Đã xóa %d Hành Động chỉ rỗng và/hoặc người dùng giả bộ"
 
@@ -119373,14 +119398,17 @@ msgid "Nothing to bake"
 msgstr "Không có gì để nướng"
 
 #: scripts/startup/bl_operators/anim.py:430
+#, python-format
 msgid "Complete report available on '%s' text datablock"
 msgstr "Toàn biên bản ở trên cực dữ liệu văn bản '%s'"
 
 #: scripts/startup/bl_operators/anim.py:132
+#, python-format
 msgid "Could not find material or light using Shader Node Tree - %s"
 msgstr "Không tìm được vật liệu hoặc đèn đang dùng Cây Giao Điểm Bộ Tô Sắc - %s"
 
 #: scripts/startup/bl_operators/anim.py:140
+#, python-format
 msgid "Could not find scene using Compositor Node Tree - %s"
 msgstr "Không tìm được cảnh đang dùng Cây Giao Điểm Bộ Ghép - %s"
 
@@ -119401,6 +119429,7 @@ msgid "Last selected not found"
 msgstr "Không tìm được đã chọn cuối cùng"
 
 #: scripts/startup/bl_operators/clip.py:214
+#, python-format
 msgid "Identified %d problematic tracks"
 msgstr "Đã phát hiện %d lằn có vấn đề"
 
@@ -119425,10 +119454,12 @@ msgid "Some strings were fixed, don't forget to save the .blend file to keep tho
 msgstr "Vài xâu được sửa lại, đừng quên lưu tệp .blend để giữ các sự thay đổi"
 
 #: scripts/startup/bl_operators/file.py:136
+#, python-format
 msgid "Previews generation process failed for file '%s'!"
 msgstr "Qúa trình chế tạo dự khán bị thất bại cho tệp '%s'!"
 
 #: scripts/startup/bl_operators/file.py:247
+#, python-format
 msgid "Previews clear process failed for file '%s'!"
 msgstr "Qúa trình xóa dự khán bị thất bại cho tệp '%s'!"
 
@@ -119445,6 +119476,7 @@ msgid "Image path not set"
 msgstr "Đường dẩn ảnh chưa được cài đặt"
 
 #: scripts/startup/bl_operators/image.py:73
+#, python-format
 msgid "Image path %r not found, image may be packed or unsaved"
 msgstr "Không tìm được đường dẫn ảnh '%r', có lẻ ảnh đã bị gói lại hay chưa được lưu"
 
@@ -119465,18 +119497,22 @@ msgid "Context incorrect, image not found"
 msgstr "Bối cảnh không đúng, không tìm được ảnh"
 
 #: scripts/startup/bl_operators/image.py:204
+#, python-format
 msgid "Could not find image '%s'"
 msgstr "Không tìm được ảnh '%s'"
 
 #: scripts/startup/bl_operators/mesh.py:185
+#, python-format
 msgid "%d mesh(es) with no active UV layer, %d duplicates found in %d mesh(es), mirror may be incomplete"
 msgstr "%d mạng lưới không có lớp UV hoạt động, tìm được %d bản sao trong %d mạng lưới, có lẻ gương bị thiếu"
 
 #: scripts/startup/bl_operators/mesh.py:192
+#, python-format
 msgid "%d mesh(es) with no active UV layer"
 msgstr "%d mạng lưới không có lớp UV hoạt động"
 
 #: scripts/startup/bl_operators/mesh.py:196
+#, python-format
 msgid "%d duplicates found in %d mesh(es), mirror may be incomplete"
 msgstr "Tìm được %d bàn sao trong %d mạng lưới, có lẻ gương bị thiếu"
 
@@ -119497,6 +119533,7 @@ msgid "Other object has no shape key"
 msgstr "Vật thể kia không có một mẫu dạng"
 
 #: scripts/startup/bl_operators/object.py:529
+#, python-format
 msgid "Object: %s, Mesh: '%s' has no UVs"
 msgstr "Vật Thê: %s, Mạng Lượi: '%s' không có UV"
 
@@ -119505,10 +119542,12 @@ msgid "Active camera is not in this scene"
 msgstr "Cảnh này không có máy quay phim hoạt động"
 
 #: scripts/startup/bl_operators/object.py:384
+#, python-format
 msgid "Skipping '%s', not a mesh"
 msgstr "Bỏ qua '%s', không phải là mạng lưới"
 
 #: scripts/startup/bl_operators/object.py:390
+#, python-format
 msgid "Skipping '%s', vertex count differs"
 msgstr "Bỏ qua '%s', đếm số lượng đỉnh không giống"
 
@@ -119517,6 +119556,7 @@ msgid "Expected one other selected mesh object to copy from"
 msgstr "Định có một mạng lưới khác được chọn để chép từ nó"
 
 #: scripts/startup/bl_operators/object.py:798
+#, python-format
 msgid "No animation data to convert on object: %r"
 msgstr "Vật thể không có dữ liệu hoạt hình để biến đổi: %r"
 
@@ -119525,14 +119565,17 @@ msgid "Modifiers cannot be added to object: "
 msgstr "Không thể thêm cụ sửa đổi cho vật thể: "
 
 #: scripts/startup/bl_operators/object.py:825
+#, python-format
 msgid "Object '%r' already has '%r' F-Curve(s). Remove these before trying again"
 msgstr "Vật thể '%r' đã có '%r' Cong-F rồi. Xóa các đường cong này trước thử lần nữa"
 
 #: scripts/startup/bl_operators/object.py:552
+#, python-format
 msgid "Object: %s, Mesh: '%s' has %d loops (for %d faces), expected %d"
 msgstr "Vật thể: %s, Mạng lưới '%s' có %d vòng lặp (cho %d mặt), định có %d"
 
 #: scripts/startup/bl_operators/object.py:568
+#, python-format
 msgid "Could not add a new UV map to object '%s' (Mesh '%s')"
 msgstr "Không thêm được một bản đồ UV mới cho vật thể '%s' (Mạng Lưới '%s')"
 
@@ -119541,9 +119584,9 @@ msgid "No objects with bound-box selected"
 msgstr "Không có vật thể nào được hộp bao quanh được chọn"
 
 #: scripts/startup/bl_operators/object_quick_effects.py:89
+#: scripts/startup/bl_operators/object_quick_effects.py:191
 #: scripts/startup/bl_operators/object_quick_effects.py:362
 #: scripts/startup/bl_operators/object_quick_effects.py:467
-#: scripts/startup/bl_operators/object_quick_effects.py:191
 msgid "Select at least one mesh object"
 msgstr "Chọn một vật thể mạng lưới trở lên"
 
@@ -119563,10 +119606,12 @@ msgid "Built without Fluid modifier"
 msgstr "Xây mà không có cụ sửa đổi Chất Lỏng"
 
 #: scripts/startup/bl_operators/object_quick_effects.py:197
+#, python-format
 msgid "Object %r already has a particle system"
 msgstr "Vật thể %r đã có một hệ thống hạt rồi"
 
 #: scripts/startup/bl_operators/presets.py:257
+#, python-format
 msgid "Unknown file type: %r"
 msgstr "Loại tệp không biết: %r"
 
@@ -119579,6 +119624,7 @@ msgid "Unable to remove default presets"
 msgstr "Không thể xóa đặt sẵn mặc định"
 
 #: scripts/startup/bl_operators/presets.py:207
+#, python-format
 msgid "Unable to remove preset: %r"
 msgstr "Không thể xóa đặt sẵn: %r"
 
@@ -119592,10 +119638,12 @@ msgstr "chưa được chọn vật thể nào khác"
 
 #: scripts/startup/bl_operators/screen_play_rendered_anim.py:106
 #: scripts/startup/bl_operators/screen_play_rendered_anim.py:114
+#, python-format
 msgid "File %r not found"
 msgstr "Không tìm được tệp %r"
 
 #: scripts/startup/bl_operators/screen_play_rendered_anim.py:174
+#, python-format
 msgid ""
 "Couldn't run external animation player with command %r\n"
 "%s"
@@ -119604,6 +119652,7 @@ msgstr ""
 "%s"
 
 #: scripts/startup/bl_operators/sequencer.py:245
+#, python-format
 msgid "Added fade animation to %d %s"
 msgstr "Thêm phai hoạt hình cho %d %s"
 
@@ -119616,10 +119665,12 @@ msgid "The selected strips don't overlap"
 msgstr "Các đoạn được chọn không lấn trên nhau"
 
 #: scripts/startup/bl_operators/userpref.py:778
+#, python-format
 msgid "Remove Add-on: %r?"
 msgstr "Xóa Đồ Kèm: %r?"
 
 #: scripts/startup/bl_operators/userpref.py:780
+#, python-format
 msgid "Path: %r"
 msgstr "Đường Dẫn: %r"
 
@@ -119641,18 +119692,22 @@ msgid "Failed to get add-ons path"
 msgstr "Lấy đường dẫn đồ kèm bị thất bại"
 
 #: scripts/startup/bl_operators/userpref.py:714
+#, python-format
 msgid "Modules Installed (%s) from %r into %r"
 msgstr "Mô khối Đã Cài Đặt (%s) từ %r vào %r"
 
 #: scripts/startup/bl_operators/userpref.py:759
+#, python-format
 msgid "Add-on path %r could not be found"
 msgstr "Không thể tìm được đường dẫn đồ kèm %r"
 
 #: scripts/startup/bl_operators/userpref.py:919
+#, python-format
 msgid "Expected a zip-file %r"
 msgstr "Định có một tập tin zip %r"
 
 #: scripts/startup/bl_operators/userpref.py:929
+#, python-format
 msgid "Template Installed (%s) from %r into %r"
 msgstr "Bố Cục Mẫu Đã Cài Đặt (%s) từ %r vào %r"
 
@@ -119662,6 +119717,7 @@ msgstr "Tạo đường dẫn Đèn Xưởng đã bị thất bại"
 
 #: scripts/startup/bl_operators/userpref.py:993
 #: scripts/startup/bl_operators/userpref.py:1047
+#, python-format
 msgid "StudioLight Installed %r into %r"
 msgstr "Đèn Xưởng Đã Cài Đặt %r vào %r"
 
@@ -119674,21 +119730,25 @@ msgid "Warning, file already exists. Overwrite existing file?"
 msgstr "Cảnh báo, tệp này tồn tại rồi. Ghi lưu trên tệp tồn tại không?"
 
 #: scripts/startup/bl_operators/userpref.py:229
+#, python-format
 msgid "Installing keymap failed: %s"
 msgstr "Cài đặt ánh xạ phím bị thất bại: %s"
 
 #: scripts/startup/bl_operators/userpref.py:449
+#, python-format
 msgid "This script was written Blender version %d.%d.%d and might not function (correctly), though it is enabled"
 msgstr "Văn thảo được ghi bởi phiên bản Blender %d.%d.%d và có thể không hoạt động (đúng), nhưng nó được bật"
 
 #: scripts/startup/bl_operators/userpref.py:533
-#: scripts/startup/bl_operators/userpref.py:679
 #: scripts/startup/bl_operators/userpref.py:664
+#: scripts/startup/bl_operators/userpref.py:679
 #: scripts/startup/bl_operators/userpref.py:908
+#, python-format
 msgid "File already installed to %r"
 msgstr "Tệp đã cài đặt vào %r rồi"
 
 #: scripts/startup/bl_operators/userpref.py:640
+#, python-format
 msgid "Source file is in the add-on search path: %r"
 msgstr "Tệp nguồn đang ở trong đường dẫn tìm kiếm của đồ kèm: %r"
 
@@ -119717,10 +119777,12 @@ msgid "See OperatorList.txt text block"
 msgstr "Xem cục văn bản DachSáchThaoTác.txt"
 
 #: scripts/startup/bl_operators/wm.py:2529
+#, python-format
 msgid "Rename %d %s"
 msgstr "Đặt lại tên %d %s"
 
 #: scripts/startup/bl_operators/wm.py:2590
+#, python-format
 msgid "Renamed %d of %d %s"
 msgstr "Đã đặt lại tên cho %d của %d %s"
 
@@ -119738,6 +119800,7 @@ msgid "Open..."
 msgstr "Mở..."
 
 #: scripts/startup/bl_operators/wm.py:2762
+#, python-format
 msgid "Date: %s %sutf-8replaceutf-8replace"
 msgstr "Ngày: %s %sutf-8replaceutf-8replace"
 
@@ -119758,6 +119821,7 @@ msgid "Licensed under the GNU General Public License"
 msgstr "Giấy phép Bằng Công Cộng Tổng Quát GNU"
 
 #: scripts/startup/bl_operators/wm.py:951
+#, python-format
 msgid "Nothing to operate on: %s[ ].%s"
 msgstr "Không có gì để thao tác: %s[ ].%s"
 
@@ -119766,10 +119830,12 @@ msgid "File path was not set"
 msgstr "Chưa cài đặt đường dẫn tệp"
 
 #: scripts/startup/bl_operators/wm.py:1085
+#, python-format
 msgid "File '%s' not found"
 msgstr "Không tìm được tệp '%s'"
 
 #: scripts/startup/bl_operators/wm.py:1227
+#, python-format
 msgid "No reference available %r, Update info in 'rna_manual_reference.py' or callback to bpy.utils.manual_map()"
 msgstr "Không có tham chiếu %r, Nâng cấp thông tin tron 'rna_manual_reference.py' hay kêu lại đến bpy.utils.manual_map()"
 
@@ -119795,6 +119861,7 @@ msgid "Cannot remove properties from override data"
 msgstr "Không thể xóa đặc tính từ dữ liệu thay thế"
 
 #: scripts/startup/bl_operators/wm.py:1839
+#, python-format
 msgid "Tool %r not found for space %r"
 msgstr "Không tìm được dụng cụ %r cho không gian %r"
 
@@ -119807,6 +119874,7 @@ msgid "Spacebar"
 msgstr "Thanh Dấu Cách"
 
 #: scripts/startup/bl_operators/wm.py:2685
+#, python-format
 msgctxt "Operator"
 msgid "Load %d.%d Settings"
 msgstr "Nhập %d.%d Cài Đặt"
@@ -119837,8 +119905,8 @@ msgctxt "Operator"
 msgid "Development Fund"
 msgstr "Qũy Đóng Góp Phát Triển"
 
-#: scripts/startup/bl_operators/wm.py:2773
 #: scripts/startup/bl_operators/wm.py:2727
+#: scripts/startup/bl_operators/wm.py:2773
 msgctxt "Operator"
 msgid "Credits"
 msgstr "Tác Giả"
@@ -119848,8 +119916,8 @@ msgctxt "Operator"
 msgid "License"
 msgstr "Giấy Phép"
 
-#: scripts/startup/bl_operators/wm.py:2775
 #: scripts/startup/bl_operators/wm.py:2726
+#: scripts/startup/bl_operators/wm.py:2775
 msgctxt "Operator"
 msgid "Blender Website"
 msgstr "Nơi Trang Mạng Blender"
@@ -119882,6 +119950,7 @@ msgid "Assign"
 msgstr "Chỉ Định"
 
 #: scripts/startup/bl_operators/wm.py:728
+#, python-format
 msgid "Operator not found: bpy.ops.%s"
 msgstr "Không tìm được thao tác: bpy.ops.%s"
 
@@ -119892,6 +119961,7 @@ msgid "Manual"
 msgstr "Tài Liệu Dẫn"
 
 #: scripts/startup/bl_operators/wm.py:828
+#, python-format
 msgid "Non boolean value found: %s[ ].%s"
 msgstr "Tìm được giá trị không phải là bool: %s[ ].%s"
 
@@ -119904,14 +119974,17 @@ msgid "Strip From"
 msgstr "Đoạn Từ"
 
 #: scripts/startup/bl_operators/wm.py:2762
+#, python-format
 msgid "Date: %s %s"
 msgstr "Ngày: %s %s"
 
 #: scripts/startup/bl_operators/wm.py:2764
+#, python-format
 msgid "Hash: %s"
 msgstr "Băm: %s"
 
 #: scripts/startup/bl_operators/wm.py:2765
+#, python-format
 msgid "Branch: %s"
 msgstr "Chi Nhánh: %s"
 
@@ -119920,6 +119993,7 @@ msgid "Invalid regular expression (find): "
 msgstr "Biểu thức chính quy không hợp lệ (tìm kiếm): "
 
 #: scripts/startup/bl_operators/wm.py:1156
+#, python-format
 msgid "Type \"%s\" can not be found"
 msgstr "Không tìm được loại \"%s\""
 
@@ -120324,8 +120398,8 @@ msgid "Hide Others"
 msgstr "Ẩn Khác"
 
 #: scripts/startup/bl_ui/properties_data_gpencil.py:131
-#: scripts/startup/bl_ui/properties_grease_pencil_common.py:319
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:293
+#: scripts/startup/bl_ui/properties_grease_pencil_common.py:319
 #: scripts/startup/bl_ui/space_topbar.py:149
 msgctxt "Operator"
 msgid "New Layer"
@@ -120532,7 +120606,7 @@ msgstr "Tùy Chọn Phát Hiện Cạnh:"
 
 #: scripts/startup/bl_ui/properties_freestyle.py:845
 msgid "Priority"
-msgstr "Ưu Tiên"
+msgstr "Mức Ưu Tiên"
 
 #: scripts/startup/bl_ui/properties_freestyle.py:165
 msgid "Style Modules:"
@@ -120778,8 +120852,8 @@ msgstr "Màu kênh đã bị tắt trong tùy chọn Hoạt Hình"
 
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:150
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:175
-#: scripts/startup/bl_ui/properties_paint_common.py:1212
 #: scripts/startup/bl_ui/properties_paint_common.py:480
+#: scripts/startup/bl_ui/properties_paint_common.py:1212
 #: scripts/startup/bl_ui/space_image.py:1308
 msgid "Display Cursor"
 msgstr "Hiển Thị Con Trỏ"
@@ -120808,6 +120882,7 @@ msgid "Unlocked"
 msgstr "Không Khóa"
 
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:484
+#, python-format
 msgid "Frame: %d (%s)"
 msgstr "Bức: %d (%s)"
 
@@ -120906,22 +120981,22 @@ msgstr "Ẩn Chưa Được Chọn"
 #: scripts/startup/bl_ui/space_sequencer.py:481
 #: scripts/startup/bl_ui/space_sequencer.py:492
 #: scripts/startup/bl_ui/space_text.py:321
-#: scripts/startup/bl_ui/space_view3d.py:1677
-#: scripts/startup/bl_ui/space_view3d.py:3414
 #: scripts/startup/bl_ui/space_view3d.py:1357
 #: scripts/startup/bl_ui/space_view3d.py:1417
 #: scripts/startup/bl_ui/space_view3d.py:1451
 #: scripts/startup/bl_ui/space_view3d.py:1557
 #: scripts/startup/bl_ui/space_view3d.py:1610
 #: scripts/startup/bl_ui/space_view3d.py:1645
+#: scripts/startup/bl_ui/space_view3d.py:1677
 #: scripts/startup/bl_ui/space_view3d.py:1706
 #: scripts/startup/bl_ui/space_view3d.py:1747
 #: scripts/startup/bl_ui/space_view3d.py:1777
 #: scripts/startup/bl_ui/space_view3d.py:1844
 #: scripts/startup/bl_ui/space_view3d.py:1879
 #: scripts/startup/bl_ui/space_view3d.py:1899
-#: scripts/startup/bl_ui/space_view3d.py:5201
 #: scripts/startup/bl_ui/space_view3d.py:3324
+#: scripts/startup/bl_ui/space_view3d.py:3414
+#: scripts/startup/bl_ui/space_view3d.py:5201
 msgctxt "Operator"
 msgid "All"
 msgstr "Hết"
@@ -120957,10 +121032,6 @@ msgstr "Không Có"
 #: scripts/startup/bl_ui/space_nla.py:128
 #: scripts/startup/bl_ui/space_node.py:295
 #: scripts/startup/bl_ui/space_sequencer.py:494
-#: scripts/startup/bl_ui/space_view3d.py:1832
-#: scripts/startup/bl_ui/space_view3d.py:2860
-#: scripts/startup/bl_ui/space_view3d.py:2984
-#: scripts/startup/bl_ui/space_view3d.py:5097
 #: scripts/startup/bl_ui/space_view3d.py:1359
 #: scripts/startup/bl_ui/space_view3d.py:1419
 #: scripts/startup/bl_ui/space_view3d.py:1453
@@ -120970,10 +121041,14 @@ msgstr "Không Có"
 #: scripts/startup/bl_ui/space_view3d.py:1708
 #: scripts/startup/bl_ui/space_view3d.py:1749
 #: scripts/startup/bl_ui/space_view3d.py:1779
+#: scripts/startup/bl_ui/space_view3d.py:1832
 #: scripts/startup/bl_ui/space_view3d.py:1846
 #: scripts/startup/bl_ui/space_view3d.py:1881
 #: scripts/startup/bl_ui/space_view3d.py:1901
+#: scripts/startup/bl_ui/space_view3d.py:2860
+#: scripts/startup/bl_ui/space_view3d.py:2984
 #: scripts/startup/bl_ui/space_view3d.py:3326
+#: scripts/startup/bl_ui/space_view3d.py:5097
 msgctxt "Operator"
 msgid "Invert"
 msgstr "Đảo Nghịch"
@@ -121067,20 +121142,22 @@ msgid "Sample Rate"
 msgstr "Tốc Độ Mẫu Vật"
 
 #: scripts/startup/bl_ui/properties_output.py:86
+#, python-format
 msgid "Custom (%.4g fps)"
 msgstr "Tùy Chọn (%.4g bức/giây)"
 
 #: scripts/startup/bl_ui/properties_output.py:89
+#, python-format
 msgid "%.4g fps"
 msgstr "%.4g bức/giây"
 
-#: scripts/startup/bl_ui/properties_paint_common.py:1079
 #: scripts/startup/bl_ui/properties_paint_common.py:286
+#: scripts/startup/bl_ui/properties_paint_common.py:1079
 msgid "Mask Mapping"
 msgstr "Ánh Xạ Mặt Nạ"
 
-#: scripts/startup/bl_ui/properties_paint_common.py:1087
 #: scripts/startup/bl_ui/properties_paint_common.py:294
+#: scripts/startup/bl_ui/properties_paint_common.py:1087
 msgid "Pressure Masking"
 msgstr "Mặt Nạ Áp Suất"
 
@@ -121268,10 +121345,12 @@ msgid "Hair dynamics disabled"
 msgstr "Động lý tóc được tắt"
 
 #: scripts/startup/bl_ui/properties_particle.py:411
+#, python-format
 msgid "Iterations: %d .. %d (avg. %d)"
 msgstr "Lặp Lặi: %d .. %d (trung bình %d)"
 
 #: scripts/startup/bl_ui/properties_particle.py:413
+#, python-format
 msgid "Error: %.5f .. %.5f (avg. %.5f)"
 msgstr "Sai Lầm: %.5f .. %.5f (trung bình %.5f)"
 
@@ -121280,6 +121359,7 @@ msgid "Multiply Mass with Size"
 msgstr "Nhân Khối Lượng Với Kích Cỡ"
 
 #: scripts/startup/bl_ui/properties_particle.py:767
+#, python-format
 msgid "Spacing: %g"
 msgstr "Khoảng cách: %g"
 
@@ -121329,6 +121409,7 @@ msgid "Coordinate System"
 msgstr "Hệ Thống Tọa Độ"
 
 #: scripts/startup/bl_ui/properties_particle.py:216
+#, python-format
 msgid "%d fluid particles for this frame"
 msgstr "%d hạt chất lỏng cho bức này"
 
@@ -121747,22 +121828,22 @@ msgstr "Không Gian Trống Rỗng"
 msgid "Sampling Substeps"
 msgstr "Mẫu Cho Hạ Bức"
 
+#: scripts/startup/bl_ui/properties_physics_fluid.py:232
 #: scripts/startup/bl_ui/properties_physics_fluid.py:771
 #: scripts/startup/bl_ui/properties_physics_fluid.py:866
 #: scripts/startup/bl_ui/properties_physics_fluid.py:997
-#: scripts/startup/bl_ui/properties_physics_fluid.py:1256
-#: scripts/startup/bl_ui/properties_physics_fluid.py:232
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1150
+#: scripts/startup/bl_ui/properties_physics_fluid.py:1256
 msgctxt "Operator"
 msgid "Resume"
 msgstr "Làm Tiếp"
 
+#: scripts/startup/bl_ui/properties_physics_fluid.py:234
 #: scripts/startup/bl_ui/properties_physics_fluid.py:773
 #: scripts/startup/bl_ui/properties_physics_fluid.py:868
 #: scripts/startup/bl_ui/properties_physics_fluid.py:999
-#: scripts/startup/bl_ui/properties_physics_fluid.py:1258
-#: scripts/startup/bl_ui/properties_physics_fluid.py:234
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1152
+#: scripts/startup/bl_ui/properties_physics_fluid.py:1258
 msgctxt "Operator"
 msgid "Free"
 msgstr "Xóa"
@@ -121861,8 +121942,8 @@ msgstr "Độ Cứng Z"
 msgid "X Lower"
 msgstr "X Dưới"
 
-#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:231
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:199
+#: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:231
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:265
 msgid "Z Lower"
 msgstr "Z Dưới"
@@ -122060,6 +122141,7 @@ msgstr "Đồ kèm không biết"
 #: source/blender/editors/interface/interface.c:2919
 #: source/blender/python/intern/bpy_capi_utils.c:151
 #: source/blender/python/intern/bpy_interface_run.c:317
+#, python-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
@@ -122215,8 +122297,8 @@ msgid "Apply Default Settings"
 msgstr "Áp Dụng Cài Đặt Mặc Định"
 
 #: scripts/startup/bl_ui/space_clip.py:1697
-#: scripts/startup/bl_ui/space_view3d.py:3418
 #: scripts/startup/bl_ui/space_view3d.py:2351
+#: scripts/startup/bl_ui/space_view3d.py:3418
 msgctxt "Operator"
 msgid "Location"
 msgstr "Vị Trí"
@@ -122231,8 +122313,8 @@ msgctxt "Operator"
 msgid "Set Viewport Background"
 msgstr "Đặt Nền Màn Chiếu"
 
-#: scripts/startup/bl_ui/space_clip.py:1819
 #: scripts/startup/bl_ui/space_clip.py:1521
+#: scripts/startup/bl_ui/space_clip.py:1819
 msgctxt "Operator"
 msgid "Set Floor"
 msgstr "Đặt Sàn"
@@ -122347,6 +122429,7 @@ msgstr "Theo Dõi cho Xoay/Phóng To"
 #: scripts/startup/bl_ui/space_clip.py:1270
 #: scripts/startup/bl_ui/space_image.py:150
 #: scripts/startup/bl_ui/space_sequencer.py:315
+#, python-format
 msgctxt "Operator"
 msgid "Zoom %d:%d"
 msgstr "Phóng To %d:%d"
@@ -122367,12 +122450,14 @@ msgid "Unlock Tracks"
 msgstr "Mở Theo Dõi Bị Khóa"
 
 #: scripts/startup/bl_ui/space_clip.py:186
+#, python-format
 msgid "Solve error: %.2f px"
 msgstr "Sai lầm: %.2f điểm ảnh"
 
 #: scripts/startup/bl_ui/space_clip.py:1270
 #: scripts/startup/bl_ui/space_image.py:150
 #: scripts/startup/bl_ui/space_sequencer.py:315
+#, python-format
 msgid "Zoom %d:%d"
 msgstr "Phóng To %d:%d"
 
@@ -122675,8 +122760,8 @@ msgid "Cleanup"
 msgstr "Dọn Dẹp"
 
 #: scripts/startup/bl_ui/space_filebrowser.py:532
-#: scripts/startup/bl_ui/space_view3d.py:1289
 #: scripts/startup/bl_ui/space_view3d.py:1203
+#: scripts/startup/bl_ui/space_view3d.py:1289
 msgctxt "Operator"
 msgid "Back"
 msgstr "Sau"
@@ -123014,9 +123099,9 @@ msgstr "Gở Đóng Đinh"
 
 #: scripts/startup/bl_ui/space_image.py:433
 #: scripts/startup/bl_ui/space_view3d.py:1100
+#: scripts/startup/bl_ui/space_view3d.py:3839
 #: scripts/startup/bl_ui/space_view3d.py:4030
 #: scripts/startup/bl_ui/space_view3d.py:4089
-#: scripts/startup/bl_ui/space_view3d.py:3839
 #: source/blender/editors/uvedit/uvedit_ops.c:1980
 msgctxt "Operator"
 msgid "Clear Seam"
@@ -123489,11 +123574,12 @@ msgstr "Dính X"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1583
 #: scripts/startup/bl_ui/space_sequencer.py:1627
+#, python-format
 msgid "%14s"
 msgstr "%14s"
 
-#: scripts/startup/bl_ui/space_sequencer.py:1739
 #: scripts/startup/bl_ui/space_sequencer.py:1166
+#: scripts/startup/bl_ui/space_sequencer.py:1739
 msgid "Position X"
 msgstr "Vị Trí X"
 
@@ -123562,16 +123648,16 @@ msgstr "Cả Hai"
 
 #: scripts/startup/bl_ui/space_sequencer.py:454
 #: scripts/startup/bl_ui/space_sequencer.py:469
-#: scripts/startup/bl_ui/space_view3d.py:1299
 #: scripts/startup/bl_ui/space_view3d.py:1208
+#: scripts/startup/bl_ui/space_view3d.py:1299
 msgctxt "Operator"
 msgid "Left"
 msgstr "Trái"
 
 #: scripts/startup/bl_ui/space_sequencer.py:455
 #: scripts/startup/bl_ui/space_sequencer.py:470
-#: scripts/startup/bl_ui/space_view3d.py:1295
 #: scripts/startup/bl_ui/space_view3d.py:1207
+#: scripts/startup/bl_ui/space_view3d.py:1295
 msgctxt "Operator"
 msgid "Right"
 msgstr "Phải"
@@ -123738,6 +123824,7 @@ msgid "Hold Split"
 msgstr "Giữ Chẻ"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1493
+#, python-format
 msgid "Original frame range: %d-%d (%d)"
 msgstr "Phạm vi bức ban đầu: %d-%d (%d)"
 
@@ -123781,10 +123868,10 @@ msgctxt "Operator"
 msgid "Copy Modifiers to Selection"
 msgstr "Chép Cụ Sửa _ổi đến Sự Lựa Chọn"
 
-#: scripts/startup/bl_ui/space_sequencer.py:876
-#: scripts/startup/bl_ui/space_sequencer.py:972
 #: scripts/startup/bl_ui/space_sequencer.py:872
+#: scripts/startup/bl_ui/space_sequencer.py:876
 #: scripts/startup/bl_ui/space_sequencer.py:968
+#: scripts/startup/bl_ui/space_sequencer.py:972
 msgctxt "Operator"
 msgid "Toggle Meta"
 msgstr "Bật/Tắt Siêu"
@@ -123799,6 +123886,7 @@ msgid "Default Fade"
 msgstr "Phai Mặc Định"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1409
+#, python-format
 msgid "%dx%d"
 msgstr "%dx%d"
 
@@ -123877,16 +123965,16 @@ msgstr "Thay Thế Hết"
 
 #: scripts/startup/bl_ui/space_text.py:199
 #: scripts/startup/bl_ui/space_text.py:327
-#: scripts/startup/bl_ui/space_view3d.py:1275
 #: scripts/startup/bl_ui/space_view3d.py:1197
+#: scripts/startup/bl_ui/space_view3d.py:1275
 msgctxt "Operator"
 msgid "Top"
 msgstr "Trên"
 
 #: scripts/startup/bl_ui/space_text.py:200
 #: scripts/startup/bl_ui/space_text.py:328
-#: scripts/startup/bl_ui/space_view3d.py:1279
 #: scripts/startup/bl_ui/space_view3d.py:1198
+#: scripts/startup/bl_ui/space_view3d.py:1279
 msgctxt "Operator"
 msgid "Bottom"
 msgstr "Dưới"
@@ -123962,11 +124050,13 @@ msgid "Text: ExternalText: Internal"
 msgstr "Văn Bản: Văn Bản Ngoại Bộ: văn Bản Nội Bộ"
 
 #: scripts/startup/bl_ui/space_text.py:84
+#, python-format
 msgid "File: *%s (unsaved)"
 msgstr "Tệp: *%s (chưa lưu)"
 
 #: scripts/startup/bl_ui/space_text.py:89
 #: source/blender/editors/space_clip/clip_buttons.c:873
+#, python-format
 msgid "File: %s"
 msgstr "Tệp: %s"
 
@@ -124049,6 +124139,7 @@ msgid "Unable to find toolbar group"
 msgstr "Không thể tìm được nhóm thanh dụng cụ"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:462
+#, python-format
 msgid ""
 "%s\n"
 "• %s toggles snap while dragging.\n"
@@ -124069,10 +124160,12 @@ msgid "Taper Start"
 msgstr "Bắt Đầu Nắp"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1599
+#, python-format
 msgid "Weight: %.3f"
 msgstr "Quyền Lượng: %.3f"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:129
+#, python-format
 msgid ""
 "Measure distance and angles.\n"
 "• %s anywhere for new measurement.\n"
@@ -124250,14 +124343,14 @@ msgctxt "Operator"
 msgid "Reorder to Back"
 msgstr "Sắp Xếp đến Phía Sau"
 
-#: scripts/startup/bl_ui/space_topbar.py:757
 #: scripts/startup/bl_ui/space_topbar.py:640
+#: scripts/startup/bl_ui/space_topbar.py:757
 msgctxt "Operator"
 msgid "Previous Workspace"
 msgstr "Công Trường Trước"
 
-#: scripts/startup/bl_ui/space_topbar.py:760
 #: scripts/startup/bl_ui/space_topbar.py:638
+#: scripts/startup/bl_ui/space_topbar.py:760
 msgctxt "Operator"
 msgid "Next Workspace"
 msgstr "Công Trường Tiếp"
@@ -124555,9 +124648,9 @@ msgstr "Hạn Chế Kích Cỡ"
 
 #: scripts/startup/bl_ui/space_userpref.py:782
 #: scripts/startup/bl_ui/space_userpref.py:1840
-#: scripts/startup/bl_ui/space_userpref.py:2122
 #: scripts/startup/bl_ui/space_userpref.py:2102
 #: scripts/startup/bl_ui/space_userpref.py:2112
+#: scripts/startup/bl_ui/space_userpref.py:2122
 msgctxt "Operator"
 msgid "Install..."
 msgstr "Lắp Đặt..."
@@ -124652,10 +124745,12 @@ msgid "Save as Studio light"
 msgstr "Lưu như Đèn Xưởng"
 
 #: scripts/startup/bl_ui/space_userpref.py:1032
+#, python-format
 msgid "Color Set %d"
 msgstr "Tập Hợp Màu %d"
 
 #: scripts/startup/bl_ui/space_userpref.py:1058
+#, python-format
 msgid "Color %d"
 msgstr "Màu %d"
 
@@ -124688,6 +124783,7 @@ msgid "Missing script files"
 msgstr "Tệp văn thảo mất tích"
 
 #: scripts/startup/bl_ui/space_userpref.py:2078
+#, python-format
 msgid "No custom %s configured"
 msgstr "Chưa có %s tùy chọn được cấu hìnhs"
 
@@ -124820,8 +124916,8 @@ msgctxt "Operator"
 msgid "Align Active Camera to Selected"
 msgstr "Sắp Xếp Máy Quay Phim Hoạt Động đến Được Chọn"
 
-#: scripts/startup/bl_ui/space_view3d.py:1285
 #: scripts/startup/bl_ui/space_view3d.py:1202
+#: scripts/startup/bl_ui/space_view3d.py:1285
 msgctxt "Operator"
 msgid "Front"
 msgstr "Trước"
@@ -125540,8 +125636,8 @@ msgstr "Đổi Lớp Xương..."
 msgid "Bone Settings"
 msgstr "Cài Đặt Xương"
 
-#: scripts/startup/bl_ui/space_view3d.py:3419
 #: scripts/startup/bl_ui/space_view3d.py:2352
+#: scripts/startup/bl_ui/space_view3d.py:3419
 msgctxt "Operator"
 msgid "Rotation"
 msgstr "Xoay"
@@ -125601,27 +125697,27 @@ msgctxt "Operator"
 msgid "Sort Elements..."
 msgstr "Sắp Thứ Tự Phần Tử..."
 
-#: scripts/startup/bl_ui/space_view3d.py:3976
 #: scripts/startup/bl_ui/space_view3d.py:3756
 #: scripts/startup/bl_ui/space_view3d.py:3924
+#: scripts/startup/bl_ui/space_view3d.py:3976
 msgctxt "Operator"
 msgid "Extrude Vertices"
 msgstr "Kéo Ra Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:3981
 #: scripts/startup/bl_ui/space_view3d.py:3761
+#: scripts/startup/bl_ui/space_view3d.py:3981
 msgctxt "Operator"
 msgid "New Edge/Face from Vertices"
 msgstr "Cạnh/Mặt Mới tử Các Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:3982
 #: scripts/startup/bl_ui/space_view3d.py:3762
+#: scripts/startup/bl_ui/space_view3d.py:3982
 msgctxt "Operator"
 msgid "Connect Vertex Path"
 msgstr "Kết Nối Đường Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:3983
 #: scripts/startup/bl_ui/space_view3d.py:3763
+#: scripts/startup/bl_ui/space_view3d.py:3983
 msgctxt "Operator"
 msgid "Connect Vertex Pairs"
 msgstr "Kết Nối Đỉnh Đôi"
@@ -125641,8 +125737,8 @@ msgctxt "Operator"
 msgid "Rip Vertices and Extend"
 msgstr "Xé Đỉnh và Kéo Ra"
 
-#: scripts/startup/bl_ui/space_view3d.py:3995
 #: scripts/startup/bl_ui/space_view3d.py:3771
+#: scripts/startup/bl_ui/space_view3d.py:3995
 msgctxt "Operator"
 msgid "Slide Vertices"
 msgstr "Trượt Đỉnh"
@@ -125663,23 +125759,23 @@ msgctxt "Operator"
 msgid "Clear Sharp from Vertices"
 msgstr "Xóa Bén Từ Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4058
 #: scripts/startup/bl_ui/space_view3d.py:3803
 #: scripts/startup/bl_ui/space_view3d.py:3926
+#: scripts/startup/bl_ui/space_view3d.py:4058
 msgctxt "Operator"
 msgid "Extrude Edges"
 msgstr "Kéo Ra Cạnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4142
 #: scripts/startup/bl_ui/space_view3d.py:3871
 #: scripts/startup/bl_ui/space_view3d.py:3928
+#: scripts/startup/bl_ui/space_view3d.py:4142
 msgctxt "Operator"
 msgid "Extrude Faces"
 msgstr "Kéo Ra Mặt"
 
-#: scripts/startup/bl_ui/space_view3d.py:4143
 #: scripts/startup/bl_ui/space_view3d.py:3872
 #: scripts/startup/bl_ui/space_view3d.py:3930
+#: scripts/startup/bl_ui/space_view3d.py:4143
 msgctxt "Operator"
 msgid "Extrude Faces Along Normals"
 msgstr "Kéo Ra Mặt Theo Pháp Tuyến"
@@ -125747,8 +125843,8 @@ msgctxt "Operator"
 msgid "Sharp Edges"
 msgstr "Cạnh Bén"
 
-#: scripts/startup/bl_ui/space_view3d.py:4341
 #: scripts/startup/bl_ui/space_view3d.py:1541
+#: scripts/startup/bl_ui/space_view3d.py:4341
 msgctxt "Operator"
 msgid "Edge Loops"
 msgstr "Vòng Cạnh"
@@ -125923,8 +126019,8 @@ msgstr "Góc Mặt"
 msgid "Edge Marks"
 msgstr "Ký Hiệu Cạnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:6617
 #: scripts/startup/bl_ui/space_view3d.py:6322
+#: scripts/startup/bl_ui/space_view3d.py:6617
 msgid "Zero Weights"
 msgstr "Quyền Lượng Không"
 
@@ -126175,15 +126271,15 @@ msgstr "Danh Bạ Bối Cảnh Mặt"
 msgid "UV Unwrap Faces"
 msgstr "Gở Gói Mặt UV"
 
-#: scripts/startup/bl_ui/space_view3d.py:3977
 #: scripts/startup/bl_ui/space_view3d.py:3757
+#: scripts/startup/bl_ui/space_view3d.py:3977
 msgctxt "Operator"
 msgid "Bevel Vertices"
 msgstr "Xiên Đỉnh"
 
+#: scripts/startup/bl_ui/space_view3d.py:3844
 #: scripts/startup/bl_ui/space_view3d.py:4035
 #: scripts/startup/bl_ui/space_view3d.py:4094
-#: scripts/startup/bl_ui/space_view3d.py:3844
 msgctxt "Operator"
 msgid "Clear Sharp"
 msgstr "Xóa Bén"
@@ -126194,21 +126290,21 @@ msgctxt "Operator"
 msgid "Mark Sharp from Vertices"
 msgstr "Ký Bén Từ Các Đỉnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4045
 #: scripts/startup/bl_ui/space_view3d.py:3849
+#: scripts/startup/bl_ui/space_view3d.py:4045
 #: scripts/startup/bl_ui/space_view3d.py:4105
 msgctxt "Operator"
 msgid "Clear Freestyle Edge"
 msgstr "Xóa Cạnh Phong Cách Tự Do"
 
-#: scripts/startup/bl_ui/space_view3d.py:4059
 #: scripts/startup/bl_ui/space_view3d.py:3804
+#: scripts/startup/bl_ui/space_view3d.py:4059
 msgctxt "Operator"
 msgid "Bevel Edges"
 msgstr "Xiên Cạnh"
 
-#: scripts/startup/bl_ui/space_view3d.py:4071
 #: scripts/startup/bl_ui/space_view3d.py:3826
+#: scripts/startup/bl_ui/space_view3d.py:4071
 msgctxt "Operator"
 msgid "Rotate Edge CW"
 msgstr "Xoay Cạnh Cùng Hướng Đồng Hồ"
@@ -126836,6 +126932,7 @@ msgid "Cannot change action, as it is still being edited in NLA"
 msgstr "Không được đổi hành động, vì nó vẫn đang biên tập trong NLA"
 
 #: source/blender/blenkernel/intern/anim_data.c:184
+#, python-format
 msgid "Could not set action '%s' onto ID '%s', as it does not have suitably rooted paths for this purpose"
 msgstr "Không được đặt hành động '%s' vào ID '%s', vì nó không có đường rể phù hợp cho công việc này"
 
@@ -126849,6 +126946,7 @@ msgid ", cannot have single-frame paths"
 msgstr ", không thể có đường một bức"
 
 #: source/blender/blenkernel/intern/anim_visualization.c:162
+#, python-format
 msgid "Motion path frame extents invalid for %s (%d to %d)%s"
 msgstr "Phạm vi đường chuyển động không phù hợp cho %s (%d đến %d)%s"
 
@@ -126884,6 +126982,7 @@ msgid "Unable to create app-template userpref path"
 msgstr "Không thế chế tạo đường dẫn mẵu ứng dụng tùy chọn cho người dùng"
 
 #: source/blender/blenkernel/intern/blendfile.c:425
+#, python-format
 msgid "File written by newer Blender binary (%d.%d), expect loss of data!"
 msgstr "Tệp được lưu bằng Blender phiên bản mởi hơn (%d.%d), khẳng định mất dữ liệu!"
 
@@ -126894,33 +126993,40 @@ msgid "Loading failed: "
 msgstr "Nhập bị thất bại:"
 
 #: source/blender/blenkernel/intern/blendfile.c:483
+#, python-format
 msgid "Loading '%s' failed: "
 msgstr "Nhập '%s' bị thất bại: "
 
 #: source/blender/blenkernel/intern/bpath.c:99
+#, python-format
 msgid "Path '%s' not found"
 msgstr "Không được tìm đường dẫn '%s'"
 
 #: source/blender/blenkernel/intern/bpath.c:152
 #: source/blender/blenkernel/intern/bpath.c:268
+#, python-format
 msgid "Path '%s' cannot be made absolute"
 msgstr "Đường dẫn '%s' không được làm tuyệt đối"
 
 #: source/blender/blenkernel/intern/bpath.c:178
 #: source/blender/blenkernel/intern/bpath.c:238
 #: source/blender/blenkernel/intern/bpath.c:290
+#, python-format
 msgid "Total files %d | Changed %d | Failed %d"
 msgstr "Tổng số tệp %d | Được đổi %d | Thất bại %d"
 
 #: source/blender/blenkernel/intern/bpath.c:217
+#, python-format
 msgid "Path '%s' cannot be made relative"
 msgstr "Không được làm đường dẫn '%s' tương đối"
 
 #: source/blender/blenkernel/intern/bpath.c:402
+#, python-format
 msgid "Could not open directory '%s'"
 msgstr "Không được mở thư mục '%s'"
 
 #: source/blender/blenkernel/intern/bpath.c:409
+#, python-format
 msgid "Could not find '%s' in '%s'"
 msgstr "Không được kiếm '%s' trong '%s'"
 
@@ -127125,20 +127231,24 @@ msgstr "Chưa được lưu, có sai lầm bất nhờ khi lưu ảnh nhị kên
 #: source/blender/blenkernel/intern/image_save.c:65
 #: source/blender/editors/screen/screendump.c:147
 #: source/blender/editors/space_image/image_ops.c:2261
+#, python-format
 msgid "Could not write image: %s"
 msgstr "Không lưu được ảnh: %s"
 
 #: source/blender/blenkernel/intern/image_save.c:200
 #: source/blender/blenkernel/intern/image_save.c:212
+#, python-format
 msgid "Did not write, the image doesn't have a \"%s\" and \"%s\" views"
 msgstr "Chưa được lưu, ảnh không có một màn \"%s\" và \"%s\""
 
 #: source/blender/blenkernel/intern/image_save.c:407
+#, python-format
 msgid "When saving a tiled image, the path '%s' must contain the UDIM tag 1001"
 msgstr "Khi lưu một ảnh ô, đường '%s' phải chứa nhẵn UDIM 1001"
 
 #: source/blender/blenkernel/intern/key.c:1840
 #: source/blender/editors/animation/anim_channels_defines.c:3307
+#, python-format
 msgid "Key %d"
 msgstr "Bức Mẫu %d"
 
@@ -127148,10 +127258,12 @@ msgid "AOV"
 msgstr "AOV"
 
 #: source/blender/blenkernel/intern/lib_override.c:1658
+#, python-format
 msgid "Data corruption: data-block '%s' is using itself as library override reference"
 msgstr "Dữ liệu hư: cục dữ liệu '%s' đang dùng một mình nó cho làm tham chiếu cho đồ thay thế thư viện"
 
 #: source/blender/blenkernel/intern/lib_override.c:1668
+#, python-format
 msgid "Data corruption: data-block '%s' is using another local data-block ('%s') as library override reference"
 msgstr "Dữ liệu hư: cục dữ liệu '%s' đang dùng một cục dữ liệu địa phương ('%s') làm tham chiếu cho đồ thay thế thư viện"
 
@@ -127172,11 +127284,13 @@ msgid "Tangent space computation needs loop normals, none found, aborting"
 msgstr "Để tính không gian tiếp tuyến cần có pháp tuyến vòng, và không thể kiếm được cái nào, đang hủy qúa trình"
 
 #: source/blender/blenkernel/intern/mesh_tangent.c:196
+#, python-format
 msgid "Tangent space computation needs an UVMap, \"%s\" not found, aborting"
 msgstr "Để tính không gian tiếp tuyến cần có bản đồ UV, và không thể kiếm được \"%s\", đang hủy qúa trình"
 
 #: source/blender/blenkernel/intern/modifier.c:1400
 #: source/blender/blenkernel/intern/modifier.c:1410
+#, python-format
 msgid "Possible data loss when saving this file! %s modifier is deprecated (Object: %s)"
 msgstr "Có thể mất dữ liệu khi lưu tệp này! Cụ sửa đổi %s là lỗi thời (Vật Thể: %s)"
 
@@ -127194,6 +127308,7 @@ msgid "[Action Stash]"
 msgstr "[Hành Động Cất Chứa]"
 
 #: source/blender/blenkernel/intern/object.c:861
+#, python-format
 msgid "Non-Empty object '%s' cannot duplicate collection '%s' anymore in Blender 2.80, removed instancing"
 msgstr "Vật Thể không phải Vật Thể Rỗng '%s' không thể sao chép nữa sưu tập '%s' trong Blender 2.80"
 
@@ -127226,46 +127341,57 @@ msgid "No new files have been packed"
 msgstr "Không có tệp nào mới được gói lại"
 
 #: source/blender/blenkernel/intern/packedFile.c:216
+#, python-format
 msgid "Unable to pack file, source path '%s' not found"
 msgstr "Không được gói lại tệp, không kiếm được đường dẫn nguồn '%s'"
 
 #: source/blender/blenkernel/intern/packedFile.c:260
+#, python-format
 msgid "Image '%s' skipped, movies, image sequences and packed files not supported"
 msgstr "Đã bỏ qua ảnh '%s', vì không hỗ trợ phim, trình tự ảnh và ảnh được gói lại"
 
 #: source/blender/blenkernel/intern/packedFile.c:294
+#, python-format
 msgid "Packed %d file(s)"
 msgstr "Được gói lại %d tệp"
 
 #: source/blender/blenkernel/intern/packedFile.c:337
+#, python-format
 msgid "Error creating file '%s'"
 msgstr "Sai lầm chế tạo tệp '%s'"
 
 #: source/blender/blenkernel/intern/packedFile.c:342
+#, python-format
 msgid "Error writing file '%s'"
 msgstr "Sai lầm lưu tệp '%s'"
 
 #: source/blender/blenkernel/intern/packedFile.c:346
+#, python-format
 msgid "Saved packed file to: %s"
 msgstr "Được lưu tệp gói có tên: %s"
 
 #: source/blender/blenkernel/intern/packedFile.c:355
+#, python-format
 msgid "Error restoring temp file (check files '%s' '%s')"
 msgstr "Sai lầm hoàn lại tệp tạm thời (kiểm tra tệp '%s' '%s')"
 
 #: source/blender/blenkernel/intern/packedFile.c:364
+#, python-format
 msgid "Error deleting '%s' (ignored)"
 msgstr "Sai lầm xóa '%s' (không quan tâm)"
 
 #: source/blender/blenkernel/intern/packedFile.c:490
+#, python-format
 msgid "Use existing file (instead of packed): %s"
 msgstr "Dùng tếp tồn tại (thay thế được gói lại): %s"
 
 #: source/blender/blenkernel/intern/packedFile.c:760
+#, python-format
 msgid "Cannot pack absolute file: '%s'"
 msgstr "Không thể gói lại tệp tuyệt đối '%s'"
 
 #: source/blender/blenkernel/intern/packedFile.c:867
+#, python-format
 msgid "Cannot unpack individual Library file, '%s'"
 msgstr "Không thể gói lại tệp Thư Viện riêng, '%s'"
 
@@ -127279,10 +127405,12 @@ msgid "ParticleSettings"
 msgstr "CàiĐặtHạt"
 
 #: source/blender/blenkernel/intern/pointcache.c:3722
+#, python-format
 msgid "%i frames found!"
 msgstr "Kiếm được %i bức!"
 
 #: source/blender/blenkernel/intern/pointcache.c:3725
+#, python-format
 msgid "%i points found!"
 msgstr "Kiếm được %i điểm!"
 
@@ -127291,26 +127419,32 @@ msgid "No valid data to read!"
 msgstr "Không có dữ liệu hợp lệ để nhập"
 
 #: source/blender/blenkernel/intern/pointcache.c:3739
+#, python-format
 msgid "%i cells + High Resolution cached"
 msgstr "%i tế bào + Độ Phân Giải Cao Được chứa lại"
 
 #: source/blender/blenkernel/intern/pointcache.c:3742
+#, python-format
 msgid "%i cells cached"
 msgstr "%i tế bào được chứa lại"
 
 #: source/blender/blenkernel/intern/pointcache.c:3754
+#, python-format
 msgid "%i frames on disk"
 msgstr "%i bức trong đĩa"
 
 #: source/blender/blenkernel/intern/pointcache.c:3784
+#, python-format
 msgid "%s frames in memory (%s)"
 msgstr "%s bức trong bộ nhớ (%s)"
 
 #: source/blender/blenkernel/intern/pointcache.c:3790
+#, python-format
 msgid "%s, cache is outdated!"
 msgstr "%s, đệm chứa là lỗi thời!"
 
 #: source/blender/blenkernel/intern/pointcache.c:3795
+#, python-format
 msgid "%s, not exact since frame %i"
 msgstr "%s, không chính xác từ bức %i"
 
@@ -127351,6 +127485,7 @@ msgid "Compiled without Bullet physics engine"
 msgstr "Được biên dịch thiếu động cơ vật lý Bullet (Đạn)"
 
 #: source/blender/blenkernel/intern/scene.c:1452
+#, python-format
 msgid "LIB: object lost from scene: '%s'"
 msgstr "THƯ VIỆN: vật thể bị mất từ cảnh: '%s'"
 
@@ -127431,30 +127566,37 @@ msgid "Library database with NULL library data-block!"
 msgstr "Cơ sở thư viện có cục dữ liệu thư viện NUL!"
 
 #: source/blender/blenloader/intern/blend_validate.c:68
+#, python-format
 msgid "ID %s is in local database while being linked from library %s!"
 msgstr "ID %s đang ở trong cơ sở dữ liệu địa phương khi đang liên kết từ thư viện %s!"
 
 #: source/blender/blenloader/intern/blend_validate.c:88
+#, python-format
 msgid "Library ID %s not found at expected path %s!"
 msgstr "không tìm được thư viện ID %s tại đường dẫn %s!"
 
 #: source/blender/blenloader/intern/blend_validate.c:105
+#, python-format
 msgid "Library ID %s in library %s, this should not happen!"
 msgstr "Thu viện ID %s đang ở trong thư viện %s, cái này nên không xảy ra!"
 
 #: source/blender/blenloader/intern/blend_validate.c:118
+#, python-format
 msgid "ID %s has NULL lib pointer while being in library %s!"
 msgstr "ID %s có con chỉ thư viện NUL khi đang ở trong thư viện %s!"
 
 #: source/blender/blenloader/intern/blend_validate.c:127
+#, python-format
 msgid "ID %s has mismatched lib pointer!"
 msgstr "ID %s có con chỉ thư viện không đúng"
 
 #: source/blender/blenloader/intern/blend_validate.c:141
+#, python-format
 msgid "ID %s not found in library %s anymore!"
 msgstr "Không còn tìm được ID %s trong thư viện %s nữa"
 
 #: source/blender/blenloader/intern/blend_validate.c:185
+#, python-format
 msgid "ID %s uses shapekey %s, but its 'from' pointer is invalid (%p), fixing..."
 msgstr "ID %s đang dùng mẫu dạng %s, nhưng con chỉ 'từ' của nó không hợp lệ (%p), đang sửa..."
 
@@ -127476,30 +127618,37 @@ msgid "Unable to open"
 msgstr "Không được mở"
 
 #: source/blender/blenloader/intern/readfile.c:3105
+#, python-format
 msgid "Library '%s', '%s' had multiple instances, save and reload!"
 msgstr "Thư viện '%s', '%s' có nhiều thực thể, lưu và nhập lại"
 
 #: source/blender/blenloader/intern/readfile.c:4440
+#, python-format
 msgid "LIB: Data refers to main .blend file: '%s' from %s"
 msgstr "THƯ VIỆN: Dữ liệu tham chiếu đến tệp .blend chánh: '%s' từ '%s'"
 
 #: source/blender/blenloader/intern/readfile.c:5311
+#, python-format
 msgid "LIB: %s: '%s' is directly linked from '%s' (parent '%s'), but is a non-linkable data type"
 msgstr "THƯ VIỆN: %s: '%s' được liên kết trực tiếp từ '%s' (phụ huynh '%s'), nhưng là kiểu dữ liệu không thể liên kết"
 
 #: source/blender/blenloader/intern/readfile.c:5330
+#, python-format
 msgid "LIB: %s: '%s' missing from '%s', parent '%s'"
 msgstr "THƯ VIỆN: %s: '%s' thiếu từ '%s', phụ huynh '%s'"
 
 #: source/blender/blenloader/intern/readfile.c:5436
+#, python-format
 msgid "Read packed library:  '%s', parent '%s'"
 msgstr "Đọc thư viện được gói lại: '%s', phụ huynh '%s'"
 
 #: source/blender/blenloader/intern/readfile.c:5448
+#, python-format
 msgid "Read library:  '%s', '%s', parent '%s'"
 msgstr "Đọc thư viện:  '%s', '%s', phụ huynh '%s'"
 
 #: source/blender/blenloader/intern/readfile.c:5489
+#, python-format
 msgid "Cannot find lib '%s'"
 msgstr "Không thể tìm thư viện '%s'"
 
@@ -127508,27 +127657,33 @@ msgid "Unable to open blend <memory>"
 msgstr "Không được mở <bộ nhớ> blend"
 
 #: source/blender/blenloader/intern/readfile.c:1354
+#, python-format
 msgid "Failed to read blend file '%s': %s"
 msgstr "Đọc tệp blend '%s': %s bị thất bại"
 
 #: source/blender/blenloader/intern/readfile.c:1361
+#, python-format
 msgid "Failed to read blend file '%s', not a blend file"
 msgstr "Đọc tệp blend '%s' bị thất bại, không phải là tệp .blend"
 
 #: source/blender/blenloader/intern/readfile.c:1386
+#, python-format
 msgid "Unable to read '%s': %s"
 msgstr "Không thể đọc được '%s': %s"
 
 #: source/blender/blenloader/intern/readfile.c:1416
 #: source/blender/blenloader/intern/readfile.c:1453
+#, python-format
 msgid "Unable to open '%s': %s"
 msgstr "Không thể mở '%s': %s"
 
 #: source/blender/blenloader/intern/readfile.c:1431
+#, python-format
 msgid "Unrecognized file format '%s'"
 msgstr "Định dạng tệp chưa biết đến '%s'"
 
 #: source/blender/blenloader/intern/readfile.c:5586
+#, python-format
 msgid "LIB: %d libraries and %d linked data-blocks are missing, please check the Info and Outliner editors for details"
 msgstr "ThưViện: %d thư viện và %d cục dữ liệu được liên kết bị mất tiêu, làm ơn kiểm tra bộ biên tập Thông Tin và Mục Lục"
 
@@ -127537,10 +127692,12 @@ msgid "GP_Palette"
 msgstr "Bảng_BútSáp"
 
 #: source/blender/blenloader/intern/versioning_280.c:469
+#, python-format
 msgid "Collection %d"
 msgstr "Sưu Tập %d"
 
 #: source/blender/blenloader/intern/versioning_280.c:1256
+#, python-format
 msgid "Hidden %d"
 msgstr "Được Ẩn %d"
 
@@ -127575,6 +127732,7 @@ msgid "Checking sanity of current .blend file *AFTER* save to disk"
 msgstr "Đang xem sự hợp lệ của tệp .blend hiện tại *SAU* lưu vào đĩa"
 
 #: source/blender/blenloader/intern/writefile.c:1163
+#, python-format
 msgid "Cannot open file %s for writing: %s"
 msgstr "Không mở được tệp %s cho ghi: %s"
 
@@ -127680,6 +127838,7 @@ msgid "Error: LightCache is too large and will not be saved to disk"
 msgstr "Sai lầm: Đệm chứa Ánh Sáng qúa to và sẽ không được lưu vào đĩa"
 
 #: source/blender/draw/engines/eevee/eevee_lightcache.c:280
+#, python-format
 msgid "%d Ref. Cubemaps, %d Irr. Samples (%s in memory)"
 msgstr "%d Bản Đồ Lập Phương Phản Xạ, %d Mẫu Vật Sự Rọi (%s trong bộ nhớ) "
 
@@ -127772,14 +127931,17 @@ msgid "<no path>"
 msgstr "<không có đường dẫn>"
 
 #: source/blender/editors/animation/anim_markers.c:791
+#, python-format
 msgid "Marker %.2f offset %s"
 msgstr "Ký hiệu %.2f dịch %s"
 
 #: source/blender/editors/animation/anim_markers.c:794
+#, python-format
 msgid "Marker %d offset %s"
 msgstr "Ký hiệu %d dịch %s"
 
 #: source/blender/editors/animation/anim_markers.c:798
+#, python-format
 msgid "Marker offset %s"
 msgstr "Dịch ký hiệu %s"
 
@@ -127839,14 +128001,17 @@ msgstr "Không thể dán biến đồ dắt nếu không có đồ dắt nào"
 
 #: source/blender/editors/animation/drivers.c:329
 #: source/blender/editors/animation/drivers.c:438
+#, python-format
 msgid "Could not add driver, as RNA path is invalid for the given ID (ID = %s, path = %s)"
 msgstr "Không được thêm đồ dắt, đường dẫn RNA không hợp lệ cho ID này (ID = %s, đường dẫn = %s)"
 
 #: source/blender/editors/animation/drivers.c:636
+#, python-format
 msgid "Could not find driver to copy, as RNA path is invalid for the given ID (ID = %s, path = %s)"
 msgstr "Không kiếm đươc đồ dắt để chép, đường dẫn RNA không hợp lệ cho ID này (ID = %s, đường dẫn = %s)"
 
 #: source/blender/editors/animation/drivers.c:688
+#, python-format
 msgid "Could not paste driver, as RNA path is invalid for the given ID (ID = %s, path = %s)"
 msgstr "Không dán được đồ dắt, vì đường  dẫnRNA không hợp lệ cho ID này (ID = %s, đường dẫn = %s)"
 
@@ -127944,76 +128109,94 @@ msgid "Failed to resolve path to property, try manually specifying this using a 
 msgstr "Tìm đường dẫn đến đặc tính bị thất bại, bằng tay thử xác định Tập Bức Mẫu này thay thế"
 
 #: source/blender/editors/animation/keyframing.c:313
+#, python-format
 msgid "Could not update flags for this fcurve, as RNA path is invalid for the given ID (ID = %s, path = %s)"
 msgstr "Không nâng cấp được các cờ của Cong-F này, vì đường dẫn RNA không hợp lệ cho ID (ID = %s, đường dẫn = %s)"
 
 #: source/blender/editors/animation/keyframing.c:1168
+#, python-format
 msgid "F-Curve with path '%s[%d]' cannot be keyframed, ensure that it is not locked or sampled, and try removing F-Modifiers"
 msgstr "Không làm được bức mẫu cho Cong-F có đường dẫn '%s[%d]', xem nó được mở khóa hay không lấy mẫu vật, và thử xóa Cụ Sửa Đổi-F"
 
 #: source/blender/editors/animation/keyframing.c:1279
 #: source/blender/editors/animation/keyframing.c:1439
+#, python-format
 msgid "Could not insert keyframe, as RNA path is invalid for the given ID (ID = %s, path = %s)"
 msgstr "Không chèn được bức mẫu, vì đường dẫn RNA không hợp lệ cho ID (ID = %s, đường dẫn = %s)"
 
 #: source/blender/editors/animation/keyframing.c:1433
+#, python-format
 msgid "No ID block to insert keyframe in (path = %s)"
 msgstr "Không có cục ID để chèn bức mẫu trong (đường dẫn = %s)"
 
 #: source/blender/editors/animation/keyframing.c:1454
+#, python-format
 msgid "Could not insert keyframe, as this type does not support animation data (ID = %s, path = %s)"
 msgstr "Không chèn được bực ảnh mẫu, loại này không hỗ trợ dữ lệu hoạt hình (ID = %s, đường dẫn %s)"
 
 #: source/blender/editors/animation/keyframing.c:1664
+#, python-format
 msgid "Could not delete keyframe, as RNA path is invalid for the given ID (ID = %s, path = %s)"
 msgstr "Không xóa được bức mẫu, vì đường dẫn RNA không hợp lệ cho ID (ID = %s, đường dẫn = %s)"
 
 #: source/blender/editors/animation/keyframing.c:1688
 #: source/blender/editors/animation/keyframing.c:1792
+#, python-format
 msgid "No action to delete keyframes from for ID = %s"
 msgstr "Không có hành động để xóa bức mẫu cho ID = %s"
 
 #: source/blender/editors/animation/keyframing.c:1717
+#, python-format
 msgid "Not deleting keyframe for locked F-Curve '%s' for %s '%s'"
 msgstr "Không xóa bức mẫu cho Cong-F bị khóa '%s' cho %s '%s'"
 
 #: source/blender/editors/animation/keyframing.c:1771
+#, python-format
 msgid "Could not clear keyframe, as RNA path is invalid for the given ID (ID = %s, path = %s)"
 msgstr "Không xóa được bức mẫu, vì đường dẫn RNA không hợp lệ cho ID (ID = %s), đường dẫn = %s)"
 
 #: source/blender/editors/animation/keyframing.c:1821
+#, python-format
 msgid "Not clearing all keyframes from locked F-Curve '%s' for %s '%s'"
 msgstr "Không xóa hết bức mẫu từ Cong-F bị khóa '%s' cho %s '%s'"
 
 #: source/blender/editors/animation/keyframing.c:1896
+#, python-format
 msgid "Keying set '%s' - successfully added %d keyframes"
 msgstr "Tập bức mẫu '%s' - kèm thêm %d bức mẫu đã thành cộng"
 
 #: source/blender/editors/animation/keyframing.c:1917
+#, python-format
 msgid "Successfully added %d keyframes for keying set '%s'"
 msgstr "Thành công kèm thêm %d bức mẫu cho tập bức mẫu '%s'"
 
 #: source/blender/editors/animation/keyframing.c:2104
+#, python-format
 msgid "Active Keying Set '%s' not found"
 msgstr "Không tìm được Tập Bức Mẫu hoạt động '%s'"
 
 #: source/blender/editors/animation/keyframing.c:2133
+#, python-format
 msgid "Successfully removed %d keyframes for keying set '%s'"
 msgstr "Thành công xóa được %d bức mẫu cho tập bức mẫu '%s'"
 
 #: source/blender/editors/animation/keyframing.c:2330
+#, python-format
 msgid "Not deleting keyframe for locked F-Curve '%s', object '%s'"
 msgstr "Sẽ không xóa bức mẫu cho Cong-G bị khóa '%s', vật thể '%s'"
 
 #: source/blender/editors/animation/keyframing.c:2393
+#, python-format
 msgid "%d object(s) successfully had %d keyframes removed"
 msgstr "đã thàng công xóa %d bức mẫu từ %d vật thể"
 
 #: source/blender/editors/animation/keyframing.c:2400
+#, python-format
 msgid "No keyframes removed from %d object(s)"
 msgstr "Không xóa bức mẫu nào từ %d vật thể"
 
 #: source/blender/editors/animation/keyframing.c:2548
+#, python-format
 msgid "\"%s\" property cannot be animated"
 msgstr "Đặc tính \"%s\" không thể làm hoạt hình"
 
@@ -128023,10 +128206,12 @@ msgstr "Nút không gắn với thông tin đặc tính nào (ptr.data = %p, pro
 
 #: source/blender/editors/animation/keyframing.c:2631
 #: source/blender/python/intern/bpy_rna_anim.c:483
+#, python-format
 msgid "Not deleting keyframe for locked F-Curve for NLA Strip influence on %s - %s '%s'"
 msgstr "Không xóa bức mẫu cho Cong-F bị khóa của sự ảnh hưởng Dãy NLA với %s - %s '%s'"
 
 #: source/blender/editors/animation/keyframing.c:3147
+#, python-format
 msgid "Keying set '%s' not found"
 msgstr "Không tìm được tập bức mẫu '%s'"
 
@@ -128067,10 +128252,12 @@ msgid "Property removed from Keying Set"
 msgstr "Được xóa đặc tính từ Tập Bức Mẫu"
 
 #: source/blender/editors/animation/keyingsets.c:364
+#, python-format
 msgid "Property added to Keying Set: '%s'"
 msgstr "Đăc tính được thêm vào Tập Bức Mẫu: '%s'"
 
 #: source/blender/editors/animation/keyingsets.c:1072
+#, python-format
 msgid "Skipping path in keying set, as it has no ID (KS = '%s', path = '%s[%d]')"
 msgstr "Bỏ qua đường trong tập bức mẫu, vì nó không có ID (KS = '%s', đường '%s[%d]')"
 
@@ -128101,14 +128288,17 @@ msgid "Operation requires an active bone"
 msgstr "Thao tác yêu cầu một xương hoạt động"
 
 #: source/blender/editors/armature/armature_edit.c:851
+#, python-format
 msgid "Too many points selected: %d"
 msgstr "Đã chọn điểm qúa nhiều: %d"
 
 #: source/blender/editors/armature/armature_edit.c:1124
+#, python-format
 msgid "Aligned bone '%s' to parent"
 msgstr "Sắp xếp xương '%s' với phụ huynh"
 
 #: source/blender/editors/armature/armature_edit.c:1149
+#, python-format
 msgid "%d bones aligned to bone '%s'"
 msgstr "%d xương sắp xếp với xương '%s'"
 
@@ -128163,6 +128353,7 @@ msgid "Use Tab to start previewing poses again"
 msgstr "Dùng Tab cho bắt đầu xem dự khán dạng đứng nữa"
 
 #: source/blender/editors/armature/pose_lib.c:1185
+#, python-format
 msgid "PoseLib Previewing Pose: Filter - [%s] | Current Pose - \"%s\""
 msgstr "ThưViệnDạngĐứng Dự Khán Dạng Đứng: Lọc - [%s] | Dạng Đựng Hiện Tại - \"%s\""
 
@@ -128171,6 +128362,7 @@ msgid "Use ScrollWheel or PageUp/Down to change pose"
 msgstr "Dùng Nút Cuộn hay nút TrangLên/Xuống để đổi dạng đứng"
 
 #: source/blender/editors/armature/pose_lib.c:1195
+#, python-format
 msgid "PoseLib Previewing Pose: \"%s\""
 msgstr "ThưViệnDạngĐứng Dự Khán Dạng Đứng: \"%s\""
 
@@ -128208,6 +128400,7 @@ msgstr "Thư viện dạng đứng không có dạng đứng cho dự khán/áp 
 
 #: source/blender/editors/armature/pose_lib.c:613
 #: source/blender/editors/armature/pose_lib.c:791
+#, python-format
 msgid "Invalid pose specified %d"
 msgstr "Đã xác định dạng đứng không hợp lệ %d"
 
@@ -128254,22 +128447,27 @@ msgid "X/Y/Z = Axis Constraint"
 msgstr "X/Y/Z = Ràng Buộc Trục"
 
 #: source/blender/editors/armature/pose_slide.c:842
+#, python-format
 msgid "[G]/R/S/B/C - Location only (G to clear) | %s"
 msgstr "[G]/R/S/B/C - Chỉ vị trí (G để xóa) | %s"
 
 #: source/blender/editors/armature/pose_slide.c:848
+#, python-format
 msgid "G/[R]/S/B/C - Rotation only (R to clear) | %s"
 msgstr "G/[R]/S/B/C - Chỉ xoay (R để xóa) | %s"
 
 #: source/blender/editors/armature/pose_slide.c:854
+#, python-format
 msgid "G/R/[S]/B/C - Scale only (S to clear) | %s"
 msgstr "G/R/[S]/B/C - Chỉ phóng to (S để xóa) | %s"
 
 #: source/blender/editors/armature/pose_slide.c:859
+#, python-format
 msgid "G/R/S/[B]/C - Bendy Bone properties only (B to clear) | %s"
 msgstr "G/R/S/[B]/C - Chỉ đặc tính Xương Dẻo (B để xóa) | %s"
 
 #: source/blender/editors/armature/pose_slide.c:864
+#, python-format
 msgid "G/R/S/B/[C] - Custom Properties only (C to clear) | %s"
 msgstr "G/R/S/B/[C] - Chỉ Đặc Tính Tự Tạo (C để xóa) | %s"
 
@@ -128466,10 +128664,12 @@ msgid "Incorrect context for running font unlink"
 msgstr "Bối cảnh không đúng cho chạy gỡ liên kết phông"
 
 #: source/blender/editors/curve/editfont.c:564
+#, python-format
 msgid "Failed to open file '%s'"
 msgstr "Mở tệp '%s' bị thất bại"
 
 #: source/blender/editors/curve/editfont.c:574
+#, python-format
 msgid "File too long %s"
 msgstr "Tệp qúa dài %s"
 
@@ -128631,10 +128831,12 @@ msgstr "Đã tới số lượng lớp mặt nạ tối đa"
 
 #: source/blender/editors/gpencil/gpencil_data.c:1452
 #: source/blender/editors/gpencil/gpencil_data.c:1499
+#, python-format
 msgid "Cannot change to non-existent layer (index = %d)"
 msgstr "Không thể trao đổi đến lớp không tồn tại (chỉ số = %d)"
 
 #: source/blender/editors/gpencil/gpencil_data.c:3509
+#, python-format
 msgid "Cannot change to non-existent material (index = %d)"
 msgstr "Không thể  đổi đến vật liệu không tồn tại (chỉ số = %d)"
 
@@ -128696,10 +128898,12 @@ msgid "No active area"
 msgstr "Không có khu vực hoạt động"
 
 #: source/blender/editors/gpencil/gpencil_edit.c:1850
+#, python-format
 msgid "There is no layer number %d"
 msgstr "Không có lớp số %d"
 
 #: source/blender/editors/gpencil/gpencil_edit.c:3585
+#, python-format
 msgid "Too many strokes selected, only joined first %d strokes"
 msgstr "Qúa nhiều nét được chọn, chỉ được kết nối %d nét đầu"
 
@@ -128766,6 +128970,7 @@ msgid "Nothing to merge"
 msgstr "Không có gì để gồm"
 
 #: source/blender/editors/gpencil/gpencil_merge.c:600
+#, python-format
 msgid "Merged %d materials of %d"
 msgstr "Đã gồm các vật liệu %d của %d"
 
@@ -128856,6 +129061,7 @@ msgid "Primitives cannot be added as active layer is locked or hidden"
 msgstr "Không thể thêm hình cơ bản khi lớp hoạt động bị khóa hay ẩn"
 
 #: source/blender/editors/gpencil/gpencil_sculpt_paint.c:1133
+#, python-format
 msgid "GPencil Sculpt: %s Stroke  | LMB to paint | RMB/Escape to Exit | Ctrl to Invert Action | Wheel Up/Down for Size  | Shift-Wheel Up/Down for Strength"
 msgstr "Khắc Bút Sáp: %s Nét  | NCT cho vẽ | NCP/ESC cho thoát | Ctrl cho Đảo Nghịch Hành Động | Nút Cuộn Lên/Xuống cho Kích Cỡ | Shift-Nút Cuộn Lên/Xuống cho Sức"
 
@@ -128884,6 +129090,7 @@ msgid "No valid image format selected"
 msgstr "Chưa được chọn định dạng ảnh hớp lệ"
 
 #: source/blender/editors/gpencil/gpencil_uv.c:91
+#, python-format
 msgid "Confirm: Enter/LClick, Cancel: (Esc/RClick) %s"
 msgstr "Xác Nhận: Enter/BấmTrái, Hủy: (Esc/BấmPhải) %s"
 
@@ -129112,18 +129319,22 @@ msgid "Failed to create the override operation"
 msgstr "Chế tạo thao tác thay thế bị thất bại"
 
 #: source/blender/editors/interface/interface_ops.c:1335
+#, python-format
 msgid "File '%s' cannot be opened"
 msgstr "Không được mở tệp '%s'"
 
 #: source/blender/editors/interface/interface_ops.c:1353
+#, python-format
 msgid "See '%s' in the text editor"
 msgstr "Xem '%s' trong bộ biên tập văn bản"
 
 #: source/blender/editors/interface/interface_ops.c:1526
+#, python-format
 msgid "Could not find operator '%s'! Please enable ui_translate add-on in the User Preferences"
 msgstr "Không tìm được thao tác '%s'! Xin bật đồ kèm ui_translate trong Tùy Chọn Người Dùng"
 
 #: source/blender/editors/interface/interface_ops.c:1537
+#, python-format
 msgid "No valid po found for language '%s' under %s"
 msgstr "Không có tệp .po hợp lệ cho ngôn ngữ '%s' trong %s"
 
@@ -129184,10 +129395,12 @@ msgid "Redo"
 msgstr "Làm Lại Bước"
 
 #: source/blender/editors/interface/interface_region_menu_popup.c:556
+#, python-format
 msgid "Menu \"%s\" not found"
 msgstr "Không tìm được Danh Ba \"%s\""
 
 #: source/blender/editors/interface/interface_region_popover.c:305
+#, python-format
 msgid "Panel \"%s\" not found"
 msgstr "Không tìm được bảng \"%s\""
 
@@ -129205,6 +129418,7 @@ msgstr "Sai lầm nội bộ!"
 #: source/blender/editors/interface/interface_region_tooltip.c:849
 #: source/blender/editors/interface/interface_region_tooltip.c:860
 #: source/blender/editors/interface/interface_region_tooltip.c:1105
+#, python-format
 msgid "Shortcut: %s"
 msgstr "Phím Tắt: %s"
 
@@ -129212,10 +129426,12 @@ msgstr "Phím Tắt: %s"
 #: source/blender/editors/interface/interface_region_tooltip.c:709
 #: source/blender/editors/interface/interface_region_tooltip.c:940
 #: source/blender/editors/interface/interface_region_tooltip.c:985
+#, python-format
 msgid "Python: %s"
 msgstr "Python: %s"
 
 #: source/blender/editors/interface/interface_region_tooltip.c:695
+#, python-format
 msgid "Shortcut Cycle: %s"
 msgstr "Chu Trình Phím Tắt: %s"
 
@@ -129224,26 +129440,32 @@ msgid "(Shift-Click/Drag to select multiple)"
 msgstr "(Shift-Bấm/Kéo để chọn nhiều)"
 
 #: source/blender/editors/interface/interface_region_tooltip.c:875
+#, python-format
 msgid "Value: %s"
 msgstr "Giá Trị %s"
 
 #: source/blender/editors/interface/interface_region_tooltip.c:895
+#, python-format
 msgid "Radians: %f"
 msgstr "Rađian: %f"
 
 #: source/blender/editors/interface/interface_region_tooltip.c:906
+#, python-format
 msgid "Expression: %s"
 msgstr "Biểu Thức: %s"
 
 #: source/blender/editors/interface/interface_region_tooltip.c:918
+#, python-format
 msgid "Library: %s"
 msgstr "Thư Viện: %s"
 
 #: source/blender/editors/interface/interface_region_tooltip.c:967
+#, python-format
 msgid "Disabled: %s"
 msgstr "Tắt: %s"
 
 #: source/blender/editors/interface/interface_region_tooltip.c:981
+#, python-format
 msgid "Python: %s.%s"
 msgstr "Python: %s.%s"
 
@@ -129351,10 +129573,12 @@ msgid "Manual Scale"
 msgstr "Phóng To Bằng Tay"
 
 #: source/blender/editors/interface/interface_templates.c:531
+#, python-format
 msgid "Choose %s data-block to be assigned to this user"
 msgstr "Chọn cục dữ liệu %s để chỉ định cho người dùng này"
 
 #: source/blender/editors/interface/interface_templates.c:536
+#, python-format
 msgid ""
 "Source library: %s\n"
 "%s"
@@ -129755,6 +129979,7 @@ msgid "New"
 msgstr "Mới"
 
 #: source/blender/editors/interface/interface_utils.c:339
+#, python-format
 msgid "%d items"
 msgstr "%d mặt hàng"
 
@@ -129946,6 +130171,7 @@ msgid "Intersection Type"
 msgstr "Loại Chỗ Cắt"
 
 #: source/blender/editors/mesh/editmesh_bevel.c:184
+#, python-format
 msgid "%s: Confirm, %s: Cancel, %s: Mode (%s), %s: Width (%s), %s: Segments (%d), %s: Profile (%.3f), %s: Clamp Overlap (%s), %s: Affect (%s), %s: Outer Miter (%s), %s: Inner Miter (%s), %s: Harden Normals (%s), %s: Mark Seam (%s), %s: Mark Sharp (%s), %s: Profile Type (%s), %s: Intersection (%s)"
 msgstr "%s: Chấp Nhận, %s: Hủy, %s: Chế Độ (%s), %s: Bề Rộng (%s), %s: Số Khúc (%d), %s: Trình Bày (%.3f), %s: Kẹp Lấn Trên (%s), %s: Ảnh Hưởng (%s), %s: Mũ Tế Ngoại (%s), %s: Mũ Tế Nội (%s), %s: Pháp Tuyến Cứng Hóa (%s), %s: Ký Dấu Vết Sẹo (%s), %s: Ký Dấu Bén (%s), %s: Loại Trình Bày (%s), %s: Cắt Nhau (%s)"
 
@@ -129975,6 +130201,7 @@ msgid "You have to select a string of connected vertices too"
 msgstr "Bạn cần chọn một chuỗi đỉnh nối nhau nữa"
 
 #: source/blender/editors/mesh/editmesh_inset.c:85
+#, python-format
 msgid "Confirm: Enter/LClick, Cancel: (Esc/RClick), Thickness: %s, Depth (Ctrl to tweak): %s (%s), Outset (O): (%s), Boundary (B): (%s), Individual (I): (%s)"
 msgstr "Chấp Nhận: Enter/Bấm Trái, Hủy: (Esc/Bấm Phải), Bề Rộng: %s, Đậ Sâu (Ctrl để chỉnh): %s (%s), Nới Ra (O): (%s), Ranh Giới (B): (%s), Độc Lập (I): (%s)"
 
@@ -129989,6 +130216,7 @@ msgid "No intersections found"
 msgstr "Không kiếm được chỗ cắt nhau"
 
 #: source/blender/editors/mesh/editmesh_knife.c:537
+#, python-format
 msgid "%s: confirm, %s: cancel, %s: start/define cut, %s: close cut, %s: new cut, %s: midpoint snap (%s), %s: ignore snap (%s), %s: angle constraint (%s), %s: cut through (%s), %s: panning"
 msgstr "%s: chấp nhận, %s: hủy, %s: bặt đầu/xác định cắt, %s: đóng cắt, %s: cắt mới, %s: hút dính điểm trung (%s), %s: không quan tâm hút dính (%s), %s: ràng buộc góc (%s), %s: cắt xuyên (%s), %s: dời"
 
@@ -130005,6 +130233,7 @@ msgid "Select a ring to be cut, use mouse-wheel or page-up/down for number of cu
 msgstr "Chọn một tổ chức song song để cắt, dùng nút cuộn chuột hay phím page up/down cho số lần cắt, bấm giữ Alt cho mịn"
 
 #: source/blender/editors/mesh/editmesh_loopcut.c:693
+#, python-format
 msgid "Number of Cuts: %s, Smooth: %s (Alt)"
 msgstr "Số Lượng Cắt: %s, Mịn: %s (Alt)"
 
@@ -130084,6 +130313,7 @@ msgid "No vertex group among the selected vertices"
 msgstr "Không có nhóm đỉnh nào trong các đỉnh được chọn"
 
 #: source/blender/editors/mesh/editmesh_tools.c:8077
+#, python-format
 msgid "%s: confirm, %s: cancel, %s: point to mouse (%s), %s: point to Pivot, %s: point to object origin, %s: reset normals, %s: set & point to 3D cursor, %s: select & point to mesh item, %s: invert normals (%s), %s: spherize (%s), %s: align (%s)"
 msgstr "%s: chấp nhận, %s: hủy, %s: chỉ đến chuột (%s), %s: chỉ đến Điểm Tựa, %s: chỉ đến gốc tọa độ vật thể, %s: đặt lại pháp tuyến, %s: đặt và chỉ đến con trỏ 3D, %s: chọn và chỉ đến mặt hàng mạng lưới, %s: lật pháp tuyến (%s), %s: hình cầu hóa (%s), %s: sắp xếp (%s)"
 
@@ -130157,28 +130387,34 @@ msgid "Can only copy one custom normal, vertex normal or face normal"
 msgstr "Chỉ có thể chép lại một pháp tuyến tùy chọn, pháp tuyến đỉnh, hay pháp tuyến mặt"
 
 #: source/blender/editors/mesh/editmesh_tools.c:431
+#, python-format
 msgid "Removed: %d vertices, %d edges, %d faces"
 msgstr "Đã xóa: %d đỉnh, %d cạnh, %d mặt"
 
 #: source/blender/editors/mesh/editmesh_tools.c:2275
+#, python-format
 msgid "Unable to rotate %d edge(s)"
 msgstr "Không thể xoay %d cạnh"
 
 #: source/blender/editors/mesh/editmesh_tools.c:3429
+#, python-format
 msgid "Removed %d vertice(s)"
 msgstr "Đã xóa %d đỉnh"
 
 #: source/blender/editors/mesh/editmesh_tools.c:7688
+#, python-format
 msgid "%d already symmetrical, %d pairs mirrored, %d failed"
 msgstr "%d đối xứng nhau rồi, %d đôi gương nhau rồi, %d thất bại"
 
 #: source/blender/editors/mesh/editmesh_tools.c:7696
+#, python-format
 msgid "%d already symmetrical, %d pairs mirrored"
 msgstr "%d đối xứng nhau rồi, %d đôi gương nhau rồi"
 
 #: source/blender/editors/mesh/editmesh_utils.c:129
 #: source/blender/editors/mesh/editmesh_utils.c:214
 #: source/blender/editors/mesh/editmesh_utils.c:246
+#, python-format
 msgid "Parse error in %s"
 msgstr "Sai lầm ngữ pháp trong: %s"
 
@@ -130231,10 +130467,12 @@ msgid "Cannot remove more polys than the mesh contains"
 msgstr "Không thể xóa số lượng đa giác hơn có trong mạng lưới"
 
 #: source/blender/editors/mesh/mesh_data.c:1346
+#, python-format
 msgid "%d %s mirrored, %d failed"
 msgstr "%d %s được gương lại, %d thất bại"
 
 #: source/blender/editors/mesh/mesh_data.c:1350
+#, python-format
 msgid "%d %s mirrored"
 msgstr "%d %s được gương lại"
 
@@ -130259,6 +130497,7 @@ msgid "No additional selected meshes with equal vertex count to join"
 msgstr "Không còn thêm mạng lưới được chọn có số lượng đỉnh bằng nhau để kết nối"
 
 #: source/blender/editors/mesh/meshtools.c:415
+#, python-format
 msgid "Joining results in %d vertices, limit is %ld"
 msgstr "Đang kết nối kết qủa trong %d đỉnh, giới hạn là %ld"
 
@@ -130412,16 +130651,19 @@ msgstr "Biến hóa cuối của vật thể hoạt động có một trở lên
 #: source/blender/editors/object/object_add.c:1945
 #: source/blender/editors/space_outliner/outliner_tools.c:703
 #: source/blender/editors/space_outliner/outliner_tools.c:1424
+#, python-format
 msgid "Cannot delete indirectly linked object '%s'"
 msgstr "Không được xóa thư viện được liên kết với vật thể '%s' gián tiếp"
 
 #: source/blender/editors/object/object_add.c:1954
 #: source/blender/editors/space_outliner/outliner_tools.c:709
 #: source/blender/editors/space_outliner/outliner_tools.c:1432
+#, python-format
 msgid "Cannot delete object '%s' from scene '%s', indirectly used objects need at least one user"
 msgstr "Không thể xóa vật thể '%s' từ cảnh '%s', vật thể được dùng gián tiếp cần ít nhất một người dùng"
 
 #: source/blender/editors/object/object_add.c:2002
+#, python-format
 msgid "Deleted %u object(s)"
 msgstr "Được xóa %u vật thể"
 
@@ -130510,74 +130752,92 @@ msgid "Error handling selected objects"
 msgstr "Sai lầm sắp xếp các vật thể được chọn"
 
 #: source/blender/editors/object/object_bake_api.c:431
+#, python-format
 msgid "Object \"%s\" is not in view layer"
 msgstr "Vật thể \"%s\" không ở trong một lớp màn chiếu"
 
 #: source/blender/editors/object/object_bake_api.c:436
+#, python-format
 msgid "Object \"%s\" is not enabled for rendering"
 msgstr "Vật thể \"%s\" không được bật để kết xuất"
 
 #: source/blender/editors/object/object_bake_api.c:441
+#, python-format
 msgid "Object \"%s\" is not a mesh"
 msgstr "Vật thể \"%s\" không phải là mạng lưới"
 
 #: source/blender/editors/object/object_bake_api.c:448
+#, python-format
 msgid "No faces found in the object \"%s\""
 msgstr "Không tìm được mật nào trong vật thể \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:457
+#, python-format
 msgid "No vertex colors layer found in the object \"%s\""
 msgstr "Không tìm được lớp màu đỉnh nào trong vật thể \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:466
+#, python-format
 msgid "No active UV layer found in the object \"%s\""
 msgstr "Không tìm được lớp UV hoạt động nào trong vật thể \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:486
+#, python-format
 msgid "Circular dependency for image \"%s\" from object \"%s\""
 msgstr "Sự nhờ vòng tròn cho ảnh \"%s\" từ vật thể \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:501
+#, python-format
 msgid "Uninitialized image \"%s\" from object \"%s\""
 msgstr "Ảnh \"%s\" chưa khời động từ vật thể \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:514
+#, python-format
 msgid "No active image found in material \"%s\" (%d) for object \"%s\""
 msgstr "Không tìm được ảnh hoạt động nào trong vật liệu \"%s\" (%d) cho vật thể \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:522
+#, python-format
 msgid "No active image found in material slot (%d) for object \"%s\""
 msgstr "Không tìm được ảnh hoạt động nào trong khe vật liệu (%d) cho vật thể \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:629
+#, python-format
 msgid "Object \"%s\" is not a mesh or can't be converted to a mesh (Curve, Text, Surface or Metaball)"
 msgstr "Vật thể \"%s\" không phải lả mạng lưới hay không thể đổi thành mạng lưới (Đường Cong, Văn Bản, Bề Mặt, hay Siêu Cầu)"
 
 #: source/blender/editors/object/object_bake_api.c:766
+#, python-format
 msgid "Uninitialized image %s"
 msgstr "Ảnh %s chưa khởi động"
 
 #: source/blender/editors/object/object_bake_api.c:799
+#, python-format
 msgid "Problem saving the bake map internally for object \"%s\""
 msgstr "Vấn đề lưu bản đồ nướng nội bộ cho vật thể \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:911
+#, python-format
 msgid "Problem saving baked map in \"%s\""
 msgstr "Vấn đề lưu bản đồ nướng trong \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:915
+#, python-format
 msgid "Baking map written to \"%s\""
 msgstr "Bản đồ nướng được lưu vào \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:1236
+#, python-format
 msgid "No UV layer named \"%s\" found in the object \"%s\""
 msgstr "Không tìm được lớp UV có tên \"%s\" trong vật thể \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:1421
+#, python-format
 msgid "Error baking from object \"%s\""
 msgstr "Sai lầm nướng vật thể \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:1523
+#, python-format
 msgid "Problem baking object \"%s\""
 msgstr "Vấn đề nướng vật thể \"%s\""
 
@@ -130665,6 +130925,7 @@ msgid "Bone already has an IK constraint"
 msgstr "Xương có ràng buộc IK rồi"
 
 #: source/blender/editors/object/object_constraint.c:1501
+#, python-format
 msgid "Removed constraint: %s"
 msgstr "Đã xóa ràng buộc: %s"
 
@@ -130685,10 +130946,12 @@ msgid "Operator is frozen, changes to its settings won't take effect until you u
 msgstr "Thao tác bị 'đóng băng', không thực hành sự thay đổi trước bạn 'tan băng' nó"
 
 #: source/blender/editors/object/object_data_transfer.c:339
+#, python-format
 msgid "Skipping object '%s', linked data '%s' cannot be modified"
 msgstr "Đang bỏ qua vật thể '%s', dữ liệu được liên kết '%s' không thể sửa đổi"
 
 #: source/blender/editors/object/object_data_transfer.c:375
+#, python-format
 msgid "Skipping object '%s', data '%s' has already been processed with a previous object"
 msgstr "Đang bỏ qua vật thể '%s', dữ liệu '%s' đã được xử lỳ bằng một vật thể trước"
 
@@ -130709,10 +130972,12 @@ msgid "No objects selected"
 msgstr "Không chọn được vật thể nào"
 
 #: source/blender/editors/object/object_edit.c:1842
+#, python-format
 msgid "%s already in %s"
 msgstr "%s đang ở trong %s rồi"
 
 #: source/blender/editors/object/object_edit.c:1863
+#, python-format
 msgid "%s %s to %s"
 msgstr "%s %s đến %s"
 
@@ -130757,29 +131022,35 @@ msgstr "Cụ sửa đổi áp dụng không phải là thứ nhất, kết qủa
 
 #: source/blender/editors/object/object_gpencil_modifier.c:73
 #: source/blender/editors/object/object_modifier.c:167
+#, python-format
 msgid "Modifiers cannot be added to object '%s'"
 msgstr "Không thể thêm cụ sửa đổi với vật thể '%s'"
 
 #: source/blender/editors/object/object_gpencil_modifier.c:142
 #: source/blender/editors/object/object_modifier.c:406
+#, python-format
 msgid "Modifier '%s' not in object '%s'"
 msgstr "Cụ sửa đổi '%s' không có trong vật thể '%s'"
 
 #: source/blender/editors/object/object_gpencil_modifier.c:567
 #: source/blender/editors/object/object_modifier.c:1211
+#, python-format
 msgid "Removed modifier: %s"
 msgstr "Được xóa cự sửa đổi: %s"
 
 #: source/blender/editors/object/object_gpencil_modifier.c:756
 #: source/blender/editors/object/object_modifier.c:1452
+#, python-format
 msgid "Applied modifier: %s"
 msgstr "Áp dụng cụ sửa đổi: %s"
 
 #: source/blender/editors/object/object_gpencil_modifier.c:858
+#, python-format
 msgid "Source object '%s' is not a grease pencil object"
 msgstr "Vật thể nguồn '%s' không phải là vật thể bút sáp"
 
 #: source/blender/editors/object/object_gpencil_modifier.c:871
+#, python-format
 msgid "Destination object '%s' is not a grease pencil object"
 msgstr "Vật thể địch '%s' không phải là vật thể bút sáp"
 
@@ -130824,6 +131095,7 @@ msgstr "Bấm trong màn chiếu để chọn một vật thể"
 
 #: source/blender/editors/object/object_modes.c:174
 #: source/blender/editors/object/object_modes.c:227
+#, python-format
 msgid "Unable to execute '%s', error changing modes"
 msgstr "Không thể thực hành '%s', sai lầm đổi chế độ"
 
@@ -130909,26 +131181,32 @@ msgid "Modifier is disabled"
 msgstr "Cụ sửa đổi bị tắt"
 
 #: source/blender/editors/object/object_modifier.c:1712
+#, python-format
 msgid "Object '%s' does not support %s modifiers"
 msgstr "Vật thể '%s' không hỗ trợ cuđ sửa đổi %s"
 
 #: source/blender/editors/object/object_modifier.c:1722
+#, python-format
 msgid "Modifier can only be added once to object '%s'"
 msgstr "Chỉ có thể dùng cụ sửa đổi một lần với vật thể '%s'"
 
 #: source/blender/editors/object/object_modifier.c:1731
+#, python-format
 msgid "Copying modifier '%s' to object '%s' failed"
 msgstr "Chép cụ sửa đổi '%s' qua đến vậ thể '%s' bị thất bại"
 
 #: source/blender/editors/object/object_modifier.c:1748
+#, python-format
 msgid "Modifier '%s' was not copied to any objects"
 msgstr "Cụ sửa đổi '%s' không được chép đến bất cứ vật thể nàu"
 
 #: source/blender/editors/object/object_modifier.c:2292
+#, python-format
 msgid "%d new levels rebuilt"
 msgstr "%d tầng mới được xây dựng lại"
 
 #: source/blender/editors/object/object_modifier.c:2641
+#, python-format
 msgid "Mesh '%s' has no skin vertex data"
 msgstr "Mạng lưới '%s' không có dữ liệu đỉnh da"
 
@@ -131038,19 +131316,23 @@ msgid "Can't unlink this object data"
 msgstr "Không thể gở liên kết dữ liệu vật hể này"
 
 #: source/blender/editors/object/object_relations.c:2414
+#, python-format
 msgid "Collection '%s' (instantiated by the active object) is not overridable"
 msgstr "Không thể thay thế cho sưu Tập '%s' (được thực thể hóa bằng vật thể hoạt động)"
 
 #: source/blender/editors/object/object_relations.c:2428
+#, python-format
 msgid "Active object '%s' is not overridable"
 msgstr "Không thể thay thế cho Vật thể hoạt động '%s'"
 
 #: source/blender/editors/object/object_relations.c:2440
+#, python-format
 msgid "Could not find an overridable collection containing object '%s'"
 msgstr "Không tìm được một sưu tập thay thế nào mà chứa vật thể '%s'"
 
 #: source/blender/editors/object/object_relations.c:2562
 #: source/blender/editors/space_outliner/outliner_tools.c:770
+#, python-format
 msgid "Could not create a library override from proxy '%s' (might use already local data?)"
 msgstr "Không thể chế tạo một thư viện thay thế từ đại lý '%s' (có lẻ dùng dữ liệu địa phương)"
 
@@ -131108,14 +131390,17 @@ msgid "Cannot move effect beyond the end of the stack"
 msgstr "Không thể di chuyển hiệu ứnh ra ngoài xếp đống"
 
 #: source/blender/editors/object/object_shader_fx.c:75
+#, python-format
 msgid "Effect cannot be added to object '%s'"
 msgstr "Không thể thêm hiệu ứng với vật thể '%s'"
 
 #: source/blender/editors/object/object_shader_fx.c:153
+#, python-format
 msgid "Effect '%s' not in object '%s'"
 msgstr "Hiệu ứng '%s' không có trong vật thể '%s'"
 
 #: source/blender/editors/object/object_shader_fx.c:480
+#, python-format
 msgid "Removed effect: %s"
 msgstr "Đã xóa hiệu ứng: %s"
 
@@ -131136,46 +131421,57 @@ msgid "Grease Pencil Object does not support this set origin option"
 msgstr "Vật Thể Bút Sáp không hỗ trợ tùy chọn cho đặt gốc tọa độ này"
 
 #: source/blender/editors/object/object_transform.c:637
+#, python-format
 msgid "Cannot apply to a multi user: Object \"%s\", %s \"%s\", aborting"
 msgstr "Không thể áp dụng với đa người dùng: Vật thể \"%s\", %s \"%s\", đang hủy"
 
 #: source/blender/editors/object/object_transform.c:647
+#, python-format
 msgid "Cannot apply to library data: Object \"%s\", %s \"%s\", aborting"
 msgstr "Không thể áp dụng với dữ liệu thư viện: Vật thể \"%s\", %s \"%s\", đang hủy"
 
 #: source/blender/editors/object/object_transform.c:664
+#, python-format
 msgid "Rotation/Location can't apply to a 2D curve: Object \"%s\", %s \"%s\", aborting"
 msgstr "Không thể áp dụng Xoay/Vị Trí với đường cong 2 chiều Vật thể \"%s\", %s \"%s\", đang hủy"
 
 #: source/blender/editors/object/object_transform.c:674
+#, python-format
 msgid "Can't apply to a curve with shape-keys: Object \"%s\", %s \"%s\", aborting"
 msgstr "Không thể áp dụng với đường cong có mẫu dạng: Vật thể \"%s\", %s \"%s\", đang hủy"
 
 #: source/blender/editors/object/object_transform.c:686
+#, python-format
 msgid "Font's can only have scale applied: \"%s\""
 msgstr "Phông chỉ được áp dụng phóng to: \"%s\""
 
 #: source/blender/editors/object/object_transform.c:709
+#, python-format
 msgid "Can't apply to a GP datablock where all layers are parented: Object \"%s\", %s \"%s\", aborting"
 msgstr "Không thể áp dụng với một cục dữ liệu bút sáp khi tất cả lớp có phụ huynh: Vật thể \"%s\", %s \"%s\", đang hủy"
 
 #: source/blender/editors/object/object_transform.c:721
+#, python-format
 msgid "Can't apply to GP datablock with no layers: Object \"%s\", %s \"%s\", aborting"
 msgstr "Không thể áp dụng với cục dữ liệu bút sáp khi không có lớp nào: Vật thể \"%s\", %s \"%s\", đang hủy"
 
 #: source/blender/editors/object/object_transform.c:736
+#, python-format
 msgid "Area Lights can only have scale applied: \"%s\""
 msgstr "Chỉ được áp dụng phóng to với Đèn Diện Tích: \"%s\""
 
 #: source/blender/editors/object/object_transform.c:1505
+#, python-format
 msgid "%i object(s) not centered, %i changed:"
 msgstr "%i vật thể không ở tại trung tâm, %i đã đổi:"
 
 #: source/blender/editors/object/object_transform.c:1511
+#, python-format
 msgid "|%i linked library object(s)"
 msgstr "|%i vật thể thư viện được liên kết"
 
 #: source/blender/editors/object/object_transform.c:1514
+#, python-format
 msgid "|%i multiuser armature object(s)"
 msgstr "|%i vật thể cốt đa người dùng"
 
@@ -131204,10 +131500,12 @@ msgid "Vertex group is locked"
 msgstr "Nhóm đỉnh bị khóa"
 
 #: source/blender/editors/object/object_vgroup.c:3768
+#, python-format
 msgid "%d vertex weights limited"
 msgstr "Được hạn chế %d quyền lượng đỉnh"
 
 #: source/blender/editors/object/object_vgroup.c:3936
+#, python-format
 msgid "Copy vertex groups to selected: %d done, %d failed (object data must have matching indices)"
 msgstr "Chép nhóm đỉnh đến được chọn: %d xong, %d thất bại (dữ liệu vật thể phải có chỉ số đỉnh giống)"
 
@@ -131220,6 +131518,7 @@ msgid "Object type does not support vertex groups"
 msgstr "Loại vật thể không hỗ trợ nhóm đỉnh"
 
 #: source/blender/editors/object/object_vgroup.c:2683
+#, python-format
 msgid "Object type \"%s\" does not have editable data"
 msgstr "Loại vật thể \"%s\" không có dữ liệu có thể biên tập"
 
@@ -131240,10 +131539,12 @@ msgid "Vertex select needs to be enabled in weight paint mode"
 msgstr "Cần bật chọn đỉnh trong chế độ sơn quyền lượng"
 
 #: source/blender/editors/object/object_volume.c:109
+#, python-format
 msgid "Volume \"%s\" failed to load: %s"
 msgstr "Nhập thể tích \"%s\" bị thất bại: %s"
 
 #: source/blender/editors/object/object_volume.c:119
+#, python-format
 msgid "Volume \"%s\" contains points, only voxel grids are supported"
 msgstr "Thể tích \"%s\" có chứa điểm, chỉ hỗ trợ đồ thị thể tích tử"
 
@@ -131261,6 +131562,7 @@ msgid "Bake failed: invalid canvas"
 msgstr "Nướng bị thất bại: mặt sơn không hợp lệ"
 
 #: source/blender/editors/physics/particle_edit.c:3236
+#, python-format
 msgid "Removed %d double particle(s)"
 msgstr "Đã xóa %d hạt đôi"
 
@@ -131269,6 +131571,7 @@ msgid "No hair connected (can't connect hair if particle system modifier is disa
 msgstr "Không có tóc kết nối (không thể kết nối tốc nếu cụ sửa đổi hệ thống hạt bị tắt)"
 
 #: source/blender/editors/physics/particle_object.c:1269
+#, python-format
 msgid "Copy particle systems to selected: %d done, %d failed"
 msgstr "Chép hệ thống hạt đến được chọn: %d xong, %d thất bại"
 
@@ -131295,14 +131598,17 @@ msgid "Bake free failed: pending bake jobs found"
 msgstr "Xóa nướng thất bại: đã phát hiện còn có công trình nướng"
 
 #: source/blender/editors/physics/physics_fluid.c:189
+#, python-format
 msgid "Fluid: Empty cache path, reset to default '%s'"
 msgstr "Chất Lỏng: Đường dẫn đệm chứa rỗng, đặt lại đến mặc định '%s'"
 
 #: source/blender/editors/physics/physics_fluid.c:208
+#, python-format
 msgid "Fluid: Could not create cache directory '%s', reset to default '%s'"
 msgstr "Chất Lỏng: Không thể chế tạo đường dẫn đệm chứa '%s', đặt lại đến mặc định '%s'"
 
 #: source/blender/editors/physics/physics_fluid.c:216
+#, python-format
 msgid "Fluid: Could not use default cache directory '%s', please define a valid cache path manually"
 msgstr "Chất Lỏng: không được dùng đường dẫn đệm chứa mặc định '%s', làm ơn chỉ định một đường dẫn hợp lệ trực tiếp"
 
@@ -131327,6 +131633,7 @@ msgid "Object has no Rigid Body Constraint to remove"
 msgstr "Vật thể không có Ràng Buộc Thân Rắn để xóa"
 
 #: source/blender/editors/physics/rigidbody_constraint.c:92
+#, python-format
 msgid "Object '%s' already has a Rigid Body Constraint"
 msgstr "Vật thể '%s' đã có Ràng Buộc Thân Rắn rồi"
 
@@ -131535,14 +131842,17 @@ msgid "3D Local View"
 msgstr "Màn 3D Điạ Phương"
 
 #: source/blender/editors/render/render_internal.c:418
+#, python-format
 msgid "Frame:%d "
 msgstr "Bức:%d"
 
 #: source/blender/editors/render/render_internal.c:425
+#, python-format
 msgid "| Last:%s "
 msgstr "| Cuối:%s"
 
 #: source/blender/editors/render/render_internal.c:438
+#, python-format
 msgid "Time:%s "
 msgstr "ThờiGian:%s"
 
@@ -131574,14 +131884,17 @@ msgid "Movie format unsupported"
 msgstr "Định dạng phim không được hỗ trợ"
 
 #: source/blender/editors/render/render_opengl.c:772
+#, python-format
 msgid "Failed to create OpenGL off-screen buffer, %s"
 msgstr "Chế tạo đệm OpenGL ngoài màn bị thất bại, %s"
 
 #: source/blender/editors/render/render_opengl.c:1079
+#, python-format
 msgid "Write error: cannot save %s"
 msgstr "Sai lầm ghi: không thể lưu %s"
 
 #: source/blender/editors/render/render_opengl.c:1153
+#, python-format
 msgid "Skipping existing frame \"%s\""
 msgstr "Đang bỏ qua bức tồn tại \"%s\""
 
@@ -131633,6 +131946,7 @@ msgid "No active line style in the current scene"
 msgstr "Không có phong cách nét hoạt động trong cảnh hiện tại"
 
 #: source/blender/editors/render/render_shading.c:712
+#, python-format
 msgid "Removed %d slots"
 msgstr "Được xóa %d khe"
 
@@ -131650,6 +131964,7 @@ msgid "Failed to open window!"
 msgstr "Mở cửa sổ bị thất bại!"
 
 #: source/blender/editors/scene/scene_edit.c:159
+#, python-format
 msgid "View layer '%s' could not be removed from scene '%s'"
 msgstr "Lớp màn '%s' không thể xóa từ cảnh '%s'"
 
@@ -131738,6 +132053,7 @@ msgid "No fullscreen areas were found"
 msgstr "Không tìm được khu vực toàn man`"
 
 #: source/blender/editors/screen/screen_ops.c:3592
+#, python-format
 msgid "Removed amount of editors: %d"
 msgstr "Xóa được số lượng của bộ biên tập: %d"
 
@@ -131783,6 +132099,7 @@ msgid "Duplicate Current"
 msgstr "Sao Chép Hiện Tại"
 
 #: source/blender/editors/sculpt_paint/paint_image.c:958
+#, python-format
 msgid "Sample color for %s"
 msgstr "Lấy mẫu vật màu cho %s"
 
@@ -131795,10 +132112,12 @@ msgid "Palette. Use Left Click to sample more colors"
 msgstr "Bảng Màu. Dùng Bấm Trái để lấy thêm mẫu vật màu"
 
 #: source/blender/editors/sculpt_paint/paint_image.c:664
+#, python-format
 msgid "Image requires 4 color channels to paint: %s"
 msgstr "Ảnh cần có 4 kênh màu để sơn: %s"
 
 #: source/blender/editors/sculpt_paint/paint_image.c:670
+#, python-format
 msgid "Packed MultiLayer files cannot be painted: %s"
 msgstr "Không thể sơn tệp Đa Lớp Gói Lại: %s "
 
@@ -131839,17 +132158,19 @@ msgstr "Chưa đặt máy quay phim hoạt động"
 msgid "Could not get valid evaluated mesh"
 msgstr "Không thế lấy được mạng lưới được tính toán hớp lệ"
 
+#: source/blender/editors/sculpt_paint/paint_image_proj.c:6179
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6205
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6211
-#: source/blender/editors/sculpt_paint/paint_image_proj.c:6179
 msgid "No 3D viewport found to create image from"
 msgstr "Không tìm được màn chiếu để chế tạo ảnh"
 
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6259
+#, python-format
 msgid "Failed to create OpenGL off-screen buffer: %s"
 msgstr "Chế tạo đệm OpenGL ngoài màn bị thất bại: %s"
 
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6320
+#, python-format
 msgid "Missing%s%s%s%s detected!"
 msgstr "Phát hiện thiếu %s%s%s%s!"
 
@@ -131906,6 +132227,7 @@ msgid "Object has negative scale, sculpting may be unpredictable"
 msgstr "Vật thể có phóng to âm, khắc có thế không theo dự đoán"
 
 #: source/blender/editors/sculpt_paint/sculpt.c:8437
+#, python-format
 msgid "Dynamic Topology found: %s, disabled"
 msgstr "Tìm được Hình Thể Động Lý: %s, bị tắt"
 
@@ -131996,6 +132318,7 @@ msgid "Internal Error: Could not find Animation Data/NLA Stack to use"
 msgstr "Sai Lầm Nội Bộ: Không tìm được Dữ Liệu Hoạt Hình/Xếp Đống NLA để dùng"
 
 #: source/blender/editors/space_action/action_data.c:559
+#, python-format
 msgid "Action '%s' will not be saved, create Fake User or Stash in NLA Stack to retain"
 msgstr "Sẽ không lưu hành động '%s', chế tạo Người Dùng Giả hay Cất Chứa trong Xếp Đống NLA cho duy trì"
 
@@ -132144,10 +132467,12 @@ msgid "Height of marker's search in screen coordinates"
 msgstr "Bề cao tìm kiếm của ký hiệu trong tọa độ màn"
 
 #: source/blender/editors/space_clip/clip_buttons.c:811
+#, python-format
 msgid "%d x %d"
 msgstr "%d x %d"
 
 #: source/blender/editors/space_clip/clip_buttons.c:817
+#, python-format
 msgid ", %d float channel(s)"
 msgstr ", %d (các) kênh số thật"
 
@@ -132168,6 +132493,7 @@ msgid ", RGB byte"
 msgstr ", RGB byte"
 
 #: source/blender/editors/space_clip/clip_buttons.c:840
+#, python-format
 msgid ", %.2f fps"
 msgstr ", %.2f bức/giây"
 
@@ -132176,10 +132502,12 @@ msgid ", failed to load"
 msgstr ", đọc bị thất bại"
 
 #: source/blender/editors/space_clip/clip_buttons.c:853
+#, python-format
 msgid "Frame: %d / %d"
 msgstr "Bức: %d / %d"
 
 #: source/blender/editors/space_clip/clip_buttons.c:856
+#, python-format
 msgid "Frame: - / %d"
 msgstr "Bức: - / %d"
 
@@ -132197,6 +132525,7 @@ msgstr "Chưa có tệp để mở"
 #: source/blender/makesrna/intern/rna_main_api.c:488
 #: source/blender/makesrna/intern/rna_main_api.c:613
 #: source/blender/makesrna/intern/rna_main_api.c:697
+#, python-format
 msgid "Cannot read '%s': %s"
 msgstr "Không thể đọc '%s' : %s"
 
@@ -132248,6 +132577,7 @@ msgid "Some data failed to reconstruct (see console for details)"
 msgstr "Xây đựng lại một phần của dữ liệu bị thất bại (xem diện điều khiển cho chi tiết)"
 
 #: source/blender/editors/space_clip/tracking_ops_solve.c:144
+#, python-format
 msgid "Average re-projection error: %.2f px"
 msgstr "Sai lầm phép chiếu lại trung bình: %.2f điểm ảnh"
 
@@ -132302,15 +132632,18 @@ msgid "Could not create new folder name"
 msgstr "Không chế tạo được tên hồ sơ mới"
 
 #: source/blender/editors/space_file/file_ops.c:2290
+#, python-format
 msgid "'%s' given path is OS-invalid, creating '%s' path instead"
 msgstr "Đường dẫn '%s' không hợp lệ hệ điều hành, đang chế tạo đường dẫn '%s' thay thế"
 
 #: source/blender/editors/space_file/file_ops.c:2304
+#, python-format
 msgid "Could not create new folder: %s"
 msgstr "Không chế tạo được hồ sơ mới: %s"
 
 #: source/blender/editors/space_file/file_ops.c:2826
 #: source/blender/editors/space_file/file_ops.c:2829
+#, python-format
 msgid "Could not delete file or directory: %s"
 msgstr "Không xóa được tệp hay thư mục: %s"
 
@@ -132578,26 +132911,32 @@ msgid "No F-Modifiers to paste"
 msgstr "Không có Cụ Sửa Đổi-F để dán"
 
 #: source/blender/editors/space_graph/graph_edit.c:1079
+#, python-format
 msgid "File not found '%s'"
 msgstr "Không tìm được tệp '%s'"
 
 #: source/blender/editors/space_graph/graph_edit.c:1752
+#, python-format
 msgid "Euler Rotation F-Curve has invalid index (ID='%s', Path='%s', Index=%d)"
 msgstr "Cong-F Xoay Euler có chỉ số không hợp lệ (ID='%s', Đường='%s', Chỉ số=%d)"
 
 #: source/blender/editors/space_graph/graph_edit.c:1796
+#, python-format
 msgid "Missing %s%s%s component(s) of euler rotation for ID='%s' and RNA-Path='%s'"
 msgstr "Thiếu thành phần %s%s%s của xoay Euler cho ID='%s' và Đường Dẫn-RNA'%s'="
 
 #: source/blender/editors/space_graph/graph_edit.c:1811
+#, python-format
 msgid "XYZ rotations not equally keyed for ID='%s' and RNA-Path='%s'"
 msgstr "Xoay XYZ không được bức mẫu đều đặn cho ID='%s' và Đường Dẫn-RNA='%s'"
 
 #: source/blender/editors/space_graph/graph_edit.c:1996
+#, python-format
 msgid "%d of %d rotation channels were filtered (see the Info window for details)"
 msgstr "Đã bộ lọc %d của %d kênh xoay (xem cửa sổ Thông Tin cho chi tiết)"
 
 #: source/blender/editors/space_graph/graph_edit.c:2006
+#, python-format
 msgid "All %d rotation channels were filtered"
 msgstr "Đã bộ lọc hết %d kênh xoay"
 
@@ -132607,6 +132946,7 @@ msgstr "Cắt Chẻ Bức Mẫu"
 
 #: source/blender/editors/space_image/image_buttons.c:96
 #: source/blender/editors/space_image/image_buttons.c:608
+#, python-format
 msgid "Slot %d"
 msgstr "Khe %d"
 
@@ -132640,10 +132980,12 @@ msgid "Can't Load Image"
 msgstr "Không Thể Nhập Ảnh"
 
 #: source/blender/editors/space_image/image_buttons.c:1220
+#, python-format
 msgid "%d x %d, "
 msgstr "%d x %d, "
 
 #: source/blender/editors/space_image/image_buttons.c:1224
+#, python-format
 msgid "%d float channel(s)"
 msgstr "%d kênh số thật"
 
@@ -132668,14 +133010,17 @@ msgid " + Z"
 msgstr "+ Z"
 
 #: source/blender/editors/space_image/image_buttons.c:1265
+#, python-format
 msgid "Frame %d / %d"
 msgstr "Bức %d / %d"
 
 #: source/blender/editors/space_image/image_buttons.c:1271
+#, python-format
 msgid "Frame %d: %s"
 msgstr "Bức %d: %s"
 
 #: source/blender/editors/space_image/image_buttons.c:1275
+#, python-format
 msgid "Frame %d"
 msgstr "Bức %d"
 
@@ -132715,38 +133060,47 @@ msgid "Invalid UDIM index range was specified"
 msgstr "Đã xác định phạm vi cho chỉ số UDIM không hợp lệ"
 
 #: source/blender/editors/space_image/image_ops.c:2135
+#, python-format
 msgid "Packed to memory image \"%s\""
 msgstr "Đã gói vào ảnh bộ nhớ \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2147
+#, python-format
 msgid "Cannot save image, path \"%s\" is not writable"
 msgstr "Không thể lưu được ảnh, không thể ghi đường dẫn \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2152
+#, python-format
 msgid "Saved image \"%s\""
 msgstr "Đã Lưu Ảnh \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2248
+#, python-format
 msgid "%d image(s) will be saved in %s"
 msgstr "sẽ lưu %d tấm ảnh trong %s"
 
 #: source/blender/editors/space_image/image_ops.c:2265
+#, python-format
 msgid "Saved %s"
 msgstr "Đã Lưu %s"
 
 #: source/blender/editors/space_image/image_ops.c:2344
+#, python-format
 msgid "Packed library image can't be saved: \"%s\" from \"%s\""
 msgstr "Không thể lưu ảnh gói lại trong thư viện: \"%s\" từ \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2352
+#, python-format
 msgid "Image can't be saved, use a different file format: \"%s\""
 msgstr "Không thể lưu ảnh, dùng một định dạng tệp khác: \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2361
+#, python-format
 msgid "Multiple images can't be saved to an identical path: \"%s\""
 msgstr "Nhiều ảnh không thễ lưu vào một đường dẫn giống nhau: \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2371
+#, python-format
 msgid "Image can't be saved, no valid file path: \"%s\""
 msgstr "Không thể lưu ảnh, không có đường dẫn tệp hợp lệ: \"%s\""
 
@@ -132759,6 +133113,7 @@ msgid "Unpack 1 File"
 msgstr "Gở Gói 1 Tệp"
 
 #: source/blender/editors/space_info/info_ops.c:248
+#, python-format
 msgid "Unpack %d Files"
 msgstr "Gở Gói %d Tệp"
 
@@ -132787,50 +133142,62 @@ msgid "(Key) "
 msgstr "(BứcMẫu)"
 
 #: source/blender/editors/space_info/info_stats.c:525
+#, python-format
 msgid "Verts:%s/%s | Edges:%s/%s | Faces:%s/%s | Tris:%s"
 msgstr "Đỉnh:%s/%s | Cạnh:%s/%s | Mặt:%s/%s | TamGiác:%s"
 
 #: source/blender/editors/space_info/info_stats.c:537
+#, python-format
 msgid "Joints:%s/%s | Bones:%s/%s"
 msgstr "Khớp:%s/%s | Xương:%s/%s"
 
 #: source/blender/editors/space_info/info_stats.c:545
+#, python-format
 msgid "Verts:%s/%s"
 msgstr "Đỉnh:%s/%s"
 
 #: source/blender/editors/space_info/info_stats.c:550
+#, python-format
 msgid "Bones:%s/%s"
 msgstr "Xương:%s/%s"
 
 #: source/blender/editors/space_info/info_stats.c:555
+#, python-format
 msgid "Layers:%s | Frames:%s | Strokes:%s | Points:%s"
 msgstr "Lớp:%s | Bức:%s | Nét:%s | Điểm:%s"
 
 #: source/blender/editors/space_info/info_stats.c:565
+#, python-format
 msgid "Verts:%s | Tris:%s"
 msgstr "Đỉnh:%s | TamGiác:%s"
 
 #: source/blender/editors/space_info/info_stats.c:572
+#, python-format
 msgid "Verts:%s/%s | Faces:%s/%s"
 msgstr "Đỉnh:%s/%s | Mặt:%s/%s"
 
 #: source/blender/editors/space_info/info_stats.c:582
+#, python-format
 msgid "Verts:%s | Faces:%s | Tris:%s"
 msgstr "Đỉnh:%s | Mặt:%s | TamGiác:%s"
 
 #: source/blender/editors/space_info/info_stats.c:589
+#, python-format
 msgid " | Objects:%s/%s"
 msgstr " | VậtThể:%s/%s"
 
 #: source/blender/editors/space_info/info_stats.c:619
+#, python-format
 msgid "Memory: %s"
 msgstr "BộNhớ: %s"
 
 #: source/blender/editors/space_info/info_stats.c:634
+#, python-format
 msgid "VRAM: %.1f/%.1f GiB"
 msgstr "VRAM: %.1f/%.1f GiB"
 
 #: source/blender/editors/space_info/info_stats.c:640
+#, python-format
 msgid "VRAM: %.1f GiB Free"
 msgstr "VRAM %.1f GiB Rỗng"
 
@@ -132871,10 +133238,12 @@ msgid "Select an existing NLA Track or an empty action line first"
 msgstr "Chọn một Lằn NLA tồn tại hay một dòng hành động rỗng trước"
 
 #: source/blender/editors/space_nla/nla_channels.c:480
+#, python-format
 msgid "No animation channel found at index %d"
 msgstr "Không tìm được kênh hoạt hình tại chỉ số %d"
 
 #: source/blender/editors/space_nla/nla_channels.c:485
+#, python-format
 msgid "Animation channel at index %d is not a NLA 'Active Action' channel"
 msgstr "Kênh hoạt hình tại chỉ số %d không phải là kênh 'Hành Động Hoạt Động' NLA"
 
@@ -132909,26 +133278,32 @@ msgstr "Không thể trao đổi các đoạn được chọn vì chúng nó kh�
 
 #: source/blender/editors/space_nla/nla_edit.c:645
 #: source/blender/editors/space_outliner/outliner_tools.c:2429
+#, python-format
 msgid "Action '%s' does not specify what data-blocks it can be used on (try setting the 'ID Root Type' setting from the data-blocks editor for this action to avoid future problems)"
 msgstr "Hành động '%s' không xác định nó có thể dùng với cục dữ liệu nào (thử đặt cài đặt 'ID Loại Rể' trong Bộ Biên Tập Cục Dữ Liệu cho hành động này để tránh vấn đề trong tương lại)"
 
 #: source/blender/editors/space_nla/nla_edit.c:685
+#, python-format
 msgid "Could not add action '%s' as it cannot be used relative to ID-blocks of type '%s'"
 msgstr "Không thể thêm hành động '%s' vì không thể dùng nó tương đối với cục ID có loại '%s'"
 
 #: source/blender/editors/space_nla/nla_edit.c:1649
+#, python-format
 msgid "Too many clusters of strips selected in NLA Track (%s): needs exactly 2 to be selected"
 msgstr "Được chọn số lượng chùm đoạn qúa nhiều trong lằn NLA (%s): chỉ chọn được chính xác 2 đoạn"
 
 #: source/blender/editors/space_nla/nla_edit.c:1661
+#, python-format
 msgid "Too few clusters of strips selected in NLA Track (%s): needs exactly 2 to be selected"
 msgstr "Được chọn số lượng chùm đoạn qúa ít trong lằn NLA (%s): chỉ chọn được chính xác 2 đoạn"
 
 #: source/blender/editors/space_nla/nla_edit.c:1704
+#, python-format
 msgid "Cannot swap '%s' and '%s' as one or both will not be able to fit in their new places"
 msgstr "Không thể trao đổi '%s' và '%s' vì một hay cả hai không vừa chỗ mới của chúng nó"
 
 #: source/blender/editors/space_nla/nla_edit.c:2578
+#, python-format
 msgid "Modifier could not be added to (%s : %s) (see console for details)"
 msgstr "Không thể thêm cụ sửa đổi cho (%s : %s) (xem chi tiết trong diện điều khiển)"
 
@@ -132941,6 +133316,7 @@ msgid "Label Size"
 msgstr "Kích Cỡ Nhãn"
 
 #: source/blender/editors/space_node/drawnode.c:667
+#, python-format
 msgid "Frame: %d"
 msgstr "Bức: %d"
 
@@ -133085,6 +133461,7 @@ msgid "Could not add a mask node"
 msgstr "Không thêm được một giao điểm mặt nạ"
 
 #: source/blender/editors/space_node/node_add.c:345
+#, python-format
 msgid ""
 "Can not add node group '%s' to '%s':\n"
 "  %s"
@@ -133093,14 +133470,17 @@ msgstr ""
 "  %s"
 
 #: source/blender/editors/space_node/node_add.c:353
+#, python-format
 msgid "Can not add node group '%s' to '%s'"
 msgstr "Không thể kèm nhóm giao điểm '%s' vào '%s'"
 
 #: source/blender/editors/space_node/node_add.c:885
+#, python-format
 msgid "Mask '%s' not found"
 msgstr "Không tìm được mặt nạ '%s'"
 
 #: source/blender/editors/space_node/node_add.c:962
+#, python-format
 msgid "Node tree type %s undefined"
 msgstr "Loại cây giao điểm %s chưa chỉ định"
 
@@ -133125,6 +133505,7 @@ msgid "Text not used by any node, no update done"
 msgstr "Không có giao điểm nào dùng văn bản, không được nâng cấp"
 
 #: source/blender/editors/space_node/node_edit.c:2199
+#, python-format
 msgid ""
 "Cannot add node %s into node tree %s:\n"
 "  %s"
@@ -133133,6 +133514,7 @@ msgstr ""
 "  %s"
 
 #: source/blender/editors/space_node/node_edit.c:2207
+#, python-format
 msgid "Cannot add node %s into node tree %s"
 msgstr "Không được kèm giao điểm %s vào cây %s"
 
@@ -133150,6 +133532,7 @@ msgid "Cannot separate nodes"
 msgstr "Không chẻ được giao điểm"
 
 #: source/blender/editors/space_node/node_group.c:685
+#, python-format
 msgid ""
 "Can not add node '%s' in a group:\n"
 "  %s"
@@ -133158,6 +133541,7 @@ msgstr ""
 "  %s"
 
 #: source/blender/editors/space_node/node_group.c:692
+#, python-format
 msgid "Can not add node '%s' in a group"
 msgstr "Không thêm được giao điểm '%s' vào một nhóm"
 
@@ -133214,6 +133598,7 @@ msgid "Can't add a color tag to a linked collection"
 msgstr "Không thể thêm một nhẵn màu vào một sưu tập được liên kết"
 
 #: source/blender/editors/space_outliner/outliner_collections.c:382
+#, python-format
 msgid "Cannot delete linked collection '%s', it is used by other linked scenes/collections"
 msgstr "Không thể xóa sưu tập được liên kết '%s', nó có cảnh/sưu tập khác được liên kết đang dùng nó"
 
@@ -133418,10 +133803,12 @@ msgid "Group"
 msgstr "Nhóm"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:714
+#, python-format
 msgid "Library path '%s' does not exist, correct this before saving"
 msgstr "Đường dẫn '%s' không tồn tại, sửa này trước lưu"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:720
+#, python-format
 msgid "Library path '%s' is now valid, please reload the library"
 msgstr "Đường dẫn thư viện '%s' hợp lệ rồi, xin nhập lại thư viện"
 
@@ -133472,48 +133859,59 @@ msgstr "Không có cục dữ liệu mồ côi để xóa"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:461
 #: source/blender/editors/space_outliner/outliner_edit.c:510
+#, python-format
 msgid "Cannot delete indirectly linked library '%s'"
 msgstr "Không thể xoá thư viện '%s' được liên kết gián tiếp"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:465
+#, python-format
 msgid "Cannot delete indirectly linked id '%s'"
 msgstr "Không thể xoá id '%s' liên kết gián tiếp"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:469
+#, python-format
 msgid "Cannot delete id '%s', indirectly used data-blocks need at least one user"
 msgstr "Không thể xoá id '%s', cục dữ liệu được dùng gián tiếp cần ít nhất một người dùng"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:478
+#, python-format
 msgid "Cannot delete currently visible workspace id '%s'"
 msgstr "Không thể xóa công trường hiển thị hiện tại id %s"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:589
+#, python-format
 msgid "Invalid old/new ID pair ('%s' / '%s')"
 msgstr "Gặp ID cũ/mới không hợp lệ ('%s' / '%s')"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:598
+#, python-format
 msgid "Old ID '%s' is linked from a library, indirect usages of this data-block will not be remapped"
 msgstr "ID cũ '%s' được liên kết từ một thư viện, nếu dùng cục dữ liệu này kiểu gián tiếp nó sẽ không được ánh xạ lại"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:792
+#, python-format
 msgid "Copied %d selected data-block(s)"
 msgstr "Đã chép lại %d cục dữ liệu được chọn"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:833
+#, python-format
 msgid "%d data-block(s) pasted"
 msgstr "Đã dán %d cục dữ liệu"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:906
 #: source/blender/windowmanager/intern/wm_files_link.c:699
 #: source/blender/windowmanager/intern/wm_files_link.c:1037
+#, python-format
 msgid "Cannot relocate indirectly linked library '%s'"
 msgstr "Không thể di chuyển thư viện được liên kết gián tiếp '%s'"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:1515
+#, python-format
 msgid "Not found: %s"
 msgstr "Không tìm được: %s"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:2305
+#, python-format
 msgid "Deleted %d data-block(s)"
 msgstr "Đã xóa %d cục dữ liệu"
 
@@ -133524,6 +133922,7 @@ msgid "Mixed selection"
 msgstr "Sự lựa chọn pha trộn"
 
 #: source/blender/editors/space_outliner/outliner_tools.c:865
+#, python-format
 msgid "Could not create library override from data-block '%s'"
 msgstr "Không thể chế tạo được đồ thay thế từ cục dữ liệu '%s'"
 
@@ -133551,14 +133950,17 @@ msgstr "Mặt nạ không tìm được"
 #: source/blender/editors/space_sequencer/sequencer_add.c:680
 #: source/blender/editors/space_sequencer/sequencer_add.c:831
 #: source/blender/editors/space_sequencer/sequencer_add.c:849
+#, python-format
 msgid "File '%s' could not be loaded"
 msgstr "Không được nhập tệp '%s'"
 
 #: source/blender/editors/space_sequencer/sequencer_edit.c:669
+#, python-format
 msgid "Slip offset: %s"
 msgstr "Dịch trượt: %s"
 
 #: source/blender/editors/space_sequencer/sequencer_edit.c:672
+#, python-format
 msgid "Slip offset: %d"
 msgstr "Dịch trượt: %d"
 
@@ -133633,14 +134035,17 @@ msgid "Can't set a negative range"
 msgstr "Không thể đặt phạm vi số âm"
 
 #: source/blender/editors/space_sequencer/sequencer_proxy.c:78
+#, python-format
 msgid "Proxy is not enabled for %s, skipping"
 msgstr "Chưa bật đại lý cho %s, đang bỏ qua"
 
 #: source/blender/editors/space_sequencer/sequencer_proxy.c:82
+#, python-format
 msgid "Resolution is not selected for %s, skipping"
 msgstr "Chựa chọn độ phân giải cho %s, đang bỏ qua"
 
 #: source/blender/editors/space_sequencer/sequencer_proxy.c:90
+#, python-format
 msgid "Overwrite is not checked for %s, skipping"
 msgstr "Chưa bậc ghi lại lên trên cho %s, đang bỏ qua"
 
@@ -133714,22 +134119,27 @@ msgid "Python disabled in this build"
 msgstr "Python bị tắt trong xây dựng này"
 
 #: source/blender/editors/space_text/text_ops.c:590
+#, python-format
 msgid "Cannot save text file, path \"%s\" is not writable"
 msgstr "Không thể lưu tệp văn bản, không thể ghi vào \"%s\""
 
 #: source/blender/editors/space_text/text_ops.c:597
+#, python-format
 msgid "Unable to save '%s': %s"
 msgstr "Không lưu được '%s': %s"
 
 #: source/blender/editors/space_text/text_ops.c:618
+#, python-format
 msgid "Saved text \"%s\""
 msgstr "Đã Lưu văn bản \"%s\""
 
 #: source/blender/editors/space_text/text_ops.c:622
+#, python-format
 msgid "Unable to stat '%s': %s"
 msgstr "Không thống kê được '%s': %s"
 
 #: source/blender/editors/space_text/text_ops.c:3605
+#, python-format
 msgid "Text not found: %s"
 msgstr "Không tìm được văn bản: %s"
 
@@ -133999,10 +134409,12 @@ msgid " (Local)"
 msgstr " (Địa Phương)"
 
 #: source/blender/editors/space_view3d/view3d_draw.c:2538
+#, python-format
 msgid "fps: %.2f"
 msgstr "bức/giây: %.2f"
 
 #: source/blender/editors/space_view3d/view3d_draw.c:2542
+#, python-format
 msgid "fps: %i"
 msgstr "bức/giây: %i"
 
@@ -134052,10 +134464,12 @@ msgid "No objects to paste"
 msgstr "Không có vật thể để dán"
 
 #: source/blender/editors/space_view3d/view3d_ops.c:79
+#, python-format
 msgid "Copied %d selected object(s)"
 msgstr "Đã chép lại %d vật thể được chọn"
 
 #: source/blender/editors/space_view3d/view3d_ops.c:119
+#, python-format
 msgid "%d object(s) pasted"
 msgstr "Đã dán %d vật thể"
 
@@ -134096,6 +134510,7 @@ msgid "along X"
 msgstr "hướng X"
 
 #: source/blender/editors/transform/transform.c:740
+#, python-format
 msgid "along %s X"
 msgstr "hươứng %s X"
 
@@ -134104,6 +134519,7 @@ msgid "along Y"
 msgstr "hướng Y"
 
 #: source/blender/editors/transform/transform.c:745
+#, python-format
 msgid "along %s Y"
 msgstr "hướng %s Y"
 
@@ -134112,18 +134528,22 @@ msgid "along Z"
 msgstr "hướng Z"
 
 #: source/blender/editors/transform/transform.c:750
+#, python-format
 msgid "along %s Z"
 msgstr "hướng %s Z"
 
 #: source/blender/editors/transform/transform.c:754
+#, python-format
 msgid "locking %s X"
 msgstr "đang khóa %s X"
 
 #: source/blender/editors/transform/transform.c:758
+#, python-format
 msgid "locking %s Y"
 msgstr "đang khóa %s Y"
 
 #: source/blender/editors/transform/transform.c:762
+#, python-format
 msgid "locking %s Z"
 msgstr "đang khóa %s Z"
 
@@ -134140,26 +134560,32 @@ msgid " along X axis"
 msgstr "hướng trục X"
 
 #: source/blender/editors/transform/transform_constraints.c:1067
+#, python-format
 msgid " locking %s X axis"
 msgstr "đang khóa %s trục X"
 
 #: source/blender/editors/transform/transform_constraints.c:1071
+#, python-format
 msgid " along %s X axis"
 msgstr "hướng %s trục X"
 
 #: source/blender/editors/transform/transform_constraints.c:1077
+#, python-format
 msgid " locking %s Y axis"
 msgstr "đang khóa %s trục Y"
 
 #: source/blender/editors/transform/transform_constraints.c:1081
+#, python-format
 msgid " along %s Y axis"
 msgstr "hướng %s trục Y"
 
 #: source/blender/editors/transform/transform_constraints.c:1087
+#, python-format
 msgid " locking %s Z axis"
 msgstr "đang khóa %s trục Z"
 
 #: source/blender/editors/transform/transform_constraints.c:1091
+#, python-format
 msgid " along %s Z axis"
 msgstr "hướng %s trục Z"
 
@@ -134214,10 +134640,12 @@ msgid "(InvSquare)"
 msgstr "(Nghịch Biến Bậc Hai)"
 
 #: source/blender/editors/transform/transform_mode.c:536
+#, python-format
 msgid "Rotation: %s %s %s"
 msgstr "Xoay: %s %s %s"
 
 #: source/blender/editors/transform/transform_mode.c:544
+#, python-format
 msgid "Rotation: %.2f%s %s"
 msgstr "Xoay: %.2f%s %s"
 
@@ -134226,128 +134654,159 @@ msgstr "Xoay: %.2f%s %s"
 #: source/blender/editors/transform/transform_mode_timetranslate.c:82
 #: source/blender/editors/transform/transform_mode_trackball.c:122
 #: source/blender/editors/transform/transform_mode_translate.c:204
+#, python-format
 msgid " Proportional size: %.2f"
 msgstr " Kích cỡ đồng biến: %.2f"
 
 #: source/blender/editors/transform/transform_mode.c:830
+#, python-format
 msgid "Scale: %s%s %s"
 msgstr "Phóng To: %s%s %s"
 
 #: source/blender/editors/transform/transform_mode.c:838
+#, python-format
 msgid "Scale: %s : %s%s %s"
 msgstr "Phóng To: %s %s%s %s"
 
 #: source/blender/editors/transform/transform_mode.c:847
+#, python-format
 msgid "Scale: %s : %s : %s%s %s"
 msgstr "Phóng To: %s : %s : %s%s %s"
 
 #: source/blender/editors/transform/transform_mode.c:860
+#, python-format
 msgid "Scale X: %s   Y: %s%s %s"
 msgstr "Phóng To X: %s   Y: %s%s %s"
 
 #: source/blender/editors/transform/transform_mode.c:869
+#, python-format
 msgid "Scale X: %s   Y: %s  Z: %s%s %s"
 msgstr "Phóng to X: %s   Y: %s  Z: %s%s %s"
 
 #: source/blender/editors/transform/transform_mode_baketime.c:78
+#, python-format
 msgid "Time: +%s %s"
 msgstr "Thời Gian: +%s %s"
 
 #: source/blender/editors/transform/transform_mode_baketime.c:81
+#, python-format
 msgid "Time: %s %s"
 msgstr "Thời Gian: %s %s"
 
 #: source/blender/editors/transform/transform_mode_baketime.c:87
+#, python-format
 msgid "Time: +%.3f %s"
 msgstr "Thời Gian: +%.3f %s"
 
 #: source/blender/editors/transform/transform_mode_baketime.c:90
+#, python-format
 msgid "Time: %.3f %s"
 msgstr "Thời Gian: %.3f %s"
 
 #: source/blender/editors/transform/transform_mode_bbone_resize.c:62
+#, python-format
 msgid "ScaleB: %s%s %s"
 msgstr "Phóng To B: %s%s %s"
 
 #: source/blender/editors/transform/transform_mode_bbone_resize.c:67
+#, python-format
 msgid "ScaleB: %s : %s : %s%s %s"
 msgstr "Phóng To B: %s : %s : %s%s %s"
 
 #: source/blender/editors/transform/transform_mode_bbone_resize.c:78
+#, python-format
 msgid "ScaleB X: %s  Y: %s  Z: %s%s %s"
 msgstr "Phóng To B X: %s  Y: %s  Z: %s%s %s"
 
 #: source/blender/editors/transform/transform_mode_bend.c:123
+#, python-format
 msgid "Bend Angle: %s Radius: %s Alt, Clamp %s"
 msgstr "Góc Bể Cong: %s Bán Kính: %s Alt, Kẹp Lại %s"
 
 #: source/blender/editors/transform/transform_mode_bend.c:132
+#, python-format
 msgid "Bend Angle: %.3f Radius: %.4f, Alt, Clamp %s"
 msgstr "Góc Bể Cong: %.3f Bán Kính: %.4f Alt, Kẹp Lại %s"
 
 #: source/blender/editors/transform/transform_mode_boneenvelope.c:64
+#, python-format
 msgid "Envelope: %s"
 msgstr "Bao Bì: %s"
 
 #: source/blender/editors/transform/transform_mode_boneenvelope.c:67
+#, python-format
 msgid "Envelope: %3f"
 msgstr "Bao Bì: %3f"
 
 #: source/blender/editors/transform/transform_mode_boneroll.c:65
+#, python-format
 msgid "Roll: %s"
 msgstr "Lăn: %s"
 
 #: source/blender/editors/transform/transform_mode_boneroll.c:68
+#, python-format
 msgid "Roll: %.2f"
 msgstr "Lăn: %.2f"
 
 #: source/blender/editors/transform/transform_mode_curveshrinkfatten.c:64
 #: source/blender/editors/transform/transform_mode_gpshrinkfatten.c:66
+#, python-format
 msgid "Shrink/Fatten: %s"
 msgstr "Thu Nhỏ/Phình Ra: %s"
 
 #: source/blender/editors/transform/transform_mode_curveshrinkfatten.c:67
 #: source/blender/editors/transform/transform_mode_gpshrinkfatten.c:69
+#, python-format
 msgid "Shrink/Fatten: %3f"
 msgstr "Thu Nhỏ/Phình Ra: %3f"
 
 #: source/blender/editors/transform/transform_mode_edge_bevelweight.c:68
+#, python-format
 msgid "Bevel Weight: +%s %s"
 msgstr "Quyền Lượng Xiên: +%s %s"
 
 #: source/blender/editors/transform/transform_mode_edge_bevelweight.c:71
+#, python-format
 msgid "Bevel Weight: %s %s"
 msgstr "Quyền Lượng Xiên: %s %s"
 
 #: source/blender/editors/transform/transform_mode_edge_bevelweight.c:77
+#, python-format
 msgid "Bevel Weight: +%.3f %s"
 msgstr "Quyền Lượng Xiên: +%.3f %s"
 
 #: source/blender/editors/transform/transform_mode_edge_bevelweight.c:80
+#, python-format
 msgid "Bevel Weight: %.3f %s"
 msgstr "Quyền Lượng Xiên: %.3f %s"
 
 #: source/blender/editors/transform/transform_mode_edge_crease.c:68
+#, python-format
 msgid "Crease: +%s %s"
 msgstr "Nhăn: +%s %s"
 
 #: source/blender/editors/transform/transform_mode_edge_crease.c:71
+#, python-format
 msgid "Crease: %s %s"
 msgstr "Nhăn: %s %s"
 
 #: source/blender/editors/transform/transform_mode_edge_crease.c:77
+#, python-format
 msgid "Crease: +%.3f %s"
 msgstr "Nhăn: +%.3f %s"
 
 #: source/blender/editors/transform/transform_mode_edge_crease.c:80
+#, python-format
 msgid "Crease: %.3f %s"
 msgstr "Nhăn: %.3f %s"
 
 #: source/blender/editors/transform/transform_mode_edge_seq_slide.c:75
+#, python-format
 msgid "Sequence Slide: %s%s, ("
 msgstr "Trượt Trình Ảnh: %s%s, ("
 
 #: source/blender/editors/transform/transform_mode_edge_seq_slide.c:84
+#, python-format
 msgid " or Alt) Expand to fit %s"
 msgstr " hay Alt) Kéo dài cho đầy %s"
 
@@ -134357,36 +134816,44 @@ msgstr "Trượt Cạnh: "
 
 #: source/blender/editors/transform/transform_mode_edge_slide.c:1487
 #: source/blender/editors/transform/transform_mode_vert_slide.c:611
+#, python-format
 msgid "(E)ven: %s, "
 msgstr "(E) Đều: %s, "
 
 #: source/blender/editors/transform/transform_mode_edge_slide.c:1490
 #: source/blender/editors/transform/transform_mode_vert_slide.c:614
+#, python-format
 msgid "(F)lipped: %s, "
 msgstr "(L) Lật: %s, "
 
 #: source/blender/editors/transform/transform_mode_edge_slide.c:1493
 #: source/blender/editors/transform/transform_mode_vert_slide.c:617
+#, python-format
 msgid "Alt or (C)lamp: %s"
 msgstr "Alt hay (C) Kẹp Lại: %s"
 
 #: source/blender/editors/transform/transform_mode_gpopacity.c:66
+#, python-format
 msgid "Opacity: %s"
 msgstr "Độ Đục: %s"
 
 #: source/blender/editors/transform/transform_mode_gpopacity.c:69
+#, python-format
 msgid "Opacity: %3f"
 msgstr "Độ Đục: %3f"
 
 #: source/blender/editors/transform/transform_mode_maskshrinkfatten.c:65
+#, python-format
 msgid "Feather Shrink/Fatten: %s"
 msgstr "Phe Phẩy Thu Nhỏ/Phình Ra: %s"
 
 #: source/blender/editors/transform/transform_mode_maskshrinkfatten.c:68
+#, python-format
 msgid "Feather Shrink/Fatten: %3f"
 msgstr "Phe Phẩy Thu Nhỏ/Phình Ra: %3f"
 
 #: source/blender/editors/transform/transform_mode_mirror.c:191
+#, python-format
 msgid "Mirror%s"
 msgstr "Gương%s"
 
@@ -134399,18 +134866,22 @@ msgid "Select a mirror axis (X, Y, Z)"
 msgstr "Chon trục gương (X, Y, Z)"
 
 #: source/blender/editors/transform/transform_mode_push_pull.c:67
+#, python-format
 msgid "Push/Pull: %s%s %s"
 msgstr "Đẩy/Kéo: %s%s %s"
 
 #: source/blender/editors/transform/transform_mode_push_pull.c:72
+#, python-format
 msgid "Push/Pull: %.4f%s %s"
 msgstr "Đẩy/Kéo: %.4f%s %s"
 
 #: source/blender/editors/transform/transform_mode_shear.c:140
+#, python-format
 msgid "Shear: %s %s"
 msgstr "Méo Mó: %s %s"
 
 #: source/blender/editors/transform/transform_mode_shear.c:146
+#, python-format
 msgid "Shear: %.3f %s (Press X or Y to set shear axis)"
 msgstr "Méo Mó: %.3f %s (Bấm X hay Y để đặt trục méo mó)"
 
@@ -134419,46 +134890,57 @@ msgid "Shrink/Fatten: "
 msgstr "Thu Nhỏ/Phình Ra: "
 
 #: source/blender/editors/transform/transform_mode_shrink_fatten.c:111
+#, python-format
 msgid " or Alt) Even Thickness %s"
 msgstr " hay Alt) Bề Dày Đều %s"
 
 #: source/blender/editors/transform/transform_mode_tilt.c:65
+#, python-format
 msgid "Tilt: %s° %s"
 msgstr "Nghiêng: %s° %s"
 
 #: source/blender/editors/transform/transform_mode_tilt.c:71
+#, python-format
 msgid "Tilt: %.2f° %s"
 msgstr "Nghiêng: %.2f° %s"
 
 #: source/blender/editors/transform/transform_mode_timescale.c:58
+#, python-format
 msgid "ScaleX: %s"
 msgstr "Phóng To X: %s"
 
 #: source/blender/editors/transform/transform_mode_timeslide.c:70
+#, python-format
 msgid "TimeSlide: %s"
 msgstr "Trượt Thời Gian: %s"
 
 #: source/blender/editors/transform/transform_mode_timetranslate.c:78
+#, python-format
 msgid "DeltaX: %s"
 msgstr "Lệch Lạc X: %s"
 
 #: source/blender/editors/transform/transform_mode_tosphere.c:123
+#, python-format
 msgid "To Sphere: %s %s"
 msgstr "Đến Hình Cầu: %s %s"
 
 #: source/blender/editors/transform/transform_mode_tosphere.c:127
+#, python-format
 msgid "To Sphere: %.4f %s"
 msgstr "Đến Hình Cầu: %.4f %s"
 
 #: source/blender/editors/transform/transform_mode_trackball.c:106
+#, python-format
 msgid "Trackball: %s %s %s"
 msgstr "Trái Banh Điều Khiển: %s %s %s"
 
 #: source/blender/editors/transform/transform_mode_trackball.c:114
+#, python-format
 msgid "Trackball: %.2f %.2f %s"
 msgstr "Trái Banh Điều Khiển: %.2f %.2f %s"
 
 #: source/blender/editors/transform/transform_mode_translate.c:130
+#, python-format
 msgid "AutoIK-Len: %d"
 msgstr "IK Tự Động-Độ Dài: %d"
 
@@ -134471,6 +134953,7 @@ msgid "left"
 msgstr "trái"
 
 #: source/blender/editors/transform/transform_mode_translate.c:221
+#, python-format
 msgid "Auto-offset set to %s - press %s to toggle direction  |  %s"
 msgstr "Dịch tự động đặt đến %s - bấm %s để bật/tắt hướng | %s"
 
@@ -134561,21 +135044,25 @@ msgstr "Gỡ Gói Tệp"
 
 #: source/blender/editors/util/ed_util.c:354
 #: source/blender/editors/util/ed_util.c:387
+#, python-format
 msgid "Create %s"
 msgstr "Chế Tạo %s"
 
 #: source/blender/editors/util/ed_util.c:361
 #: source/blender/editors/util/ed_util.c:394
+#, python-format
 msgid "Use %s (identical)"
 msgstr "Dùng %s (giống hệt)"
 
 #: source/blender/editors/util/ed_util.c:369
 #: source/blender/editors/util/ed_util.c:401
+#, python-format
 msgid "Use %s (differs)"
 msgstr "Dùng %s (khác)"
 
 #: source/blender/editors/util/ed_util.c:375
 #: source/blender/editors/util/ed_util.c:407
+#, python-format
 msgid "Overwrite %s"
 msgstr "Ghi lên %s"
 
@@ -134592,10 +135079,12 @@ msgid "Cannot split selection when sync selection is enabled"
 msgstr "Không thể chẻ sự lưạ chọn khi bật sự lựa chọn đồng bộ"
 
 #: source/blender/editors/uvedit/uvedit_smart_stitch.c:294
+#, python-format
 msgid "Mode(TAB) %s, (S)nap %s, (M)idpoints %s, (L)imit %.2f (Alt Wheel adjust) %s, Switch (I)sland, shift select vertices"
 msgstr "Chế Độ (TAB) %s, (S) Hút Dính %s, (M) Trung Điểm %s, (L) Giới Hạn %.2f (Alt Nút Cuộn để chỉnh) %s, Trao Đổi (I) Đạo, dịch đỉnh được chọn"
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.c:756
+#, python-format
 msgid "Minimize Stretch. Blend %.2f"
 msgstr "Làm Nhỏ Kéo Ra. Pha trộn %.2f"
 
@@ -134620,6 +135109,7 @@ msgid "Unwrap could not solve any island(s), edge seams may need to be added"
 msgstr "Gỡ gói không thể giải nghiệm với hon đảo nào, có lẻ cần kèm vết sẹo cạnh"
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.c:1853
+#, python-format
 msgid "Unwrap failed to solve %d of %d island(s), edge seams may need to be added"
 msgstr "Gỡ gói bị thất bại khi giải nghiệm %d của %d hon đảo, có lẻ cần kèm vết sẹo cạnh"
 
@@ -134636,6 +135126,7 @@ msgid "Freestyle: Stroke rendering"
 msgstr "Phong Cách Tự Do: Kết xuất nét"
 
 #: source/blender/freestyle/intern/system/PythonInterpreter.h:79
+#, python-format
 msgid "Cannot open file: %s"
 msgstr "Không thể mở tệp: %s"
 
@@ -134756,10 +135247,12 @@ msgid "No material to removed"
 msgstr "Không có vật liệu để xóa"
 
 #: source/blender/makesrna/intern/rna_ID.c:543
+#, python-format
 msgid "Registering id property class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp đặc tính id: '%s' quá dài, bề dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_ID.c:697
+#, python-format
 msgid "%s is not compatible with %s 'refresh' options"
 msgstr "%s không phù hợp vởi tùy chọn %s 'hoàn lại'"
 
@@ -134784,34 +135277,42 @@ msgid "Only boolean, int and float properties supported"
 msgstr "Chỉ hỗ trợ đặc tính kiểu bool, số nguyên, số thật"
 
 #: source/blender/makesrna/intern/rna_access.c:1108
+#, python-format
 msgid "'%s' does not contain '%s' with prefix and suffix"
 msgstr "'%s' không chứa '%s' với đầu và đuôi"
 
 #: source/blender/makesrna/intern/rna_access.c:1123
+#, python-format
 msgid "'%s' doesn't have upper case alpha-numeric prefix"
 msgstr "'%s' không có đuôi chữ hoa-số cái"
 
 #: source/blender/makesrna/intern/rna_access.c:1135
+#, python-format
 msgid "'%s' doesn't have an alpha-numeric suffix"
 msgstr "'%s' không có đuôi chữ-số cái"
 
 #: source/blender/makesrna/intern/rna_access.c:3687
+#, python-format
 msgid "%s: expected %s type, not %s"
 msgstr "%s: đã định loại %s, không phải %s"
 
 #: source/blender/makesrna/intern/rna_access.c:3699
+#, python-format
 msgid "%s: expected ID type, not %s"
 msgstr "%s: đã định có loại ID, không phải %s."
 
 #: source/blender/makesrna/intern/rna_access.c:4518
+#, python-format
 msgid "Array length mismatch (expected %d, got %d)"
 msgstr "Bề dài mảng không đúng (định = %d, thật = %d)"
 
 #: source/blender/makesrna/intern/rna_access.c:4583
+#, python-format
 msgid "Property named '%s' not found"
 msgstr "Không tìm được đặc tính tên '%s'"
 
 #: source/blender/makesrna/intern/rna_access.c:4598
+#, python-format
 msgid "Array length mismatch (got %d, expected more)"
 msgstr "Bề dài mảng không đúng (thật = %d, định có nhiều hơn)"
 
@@ -134824,22 +135325,27 @@ msgid "F-Curve data path empty, invalid argument"
 msgstr "Đường dẫn dữ iệu Cong-F rỗng, không hợp lệ"
 
 #: source/blender/makesrna/intern/rna_action.c:83
+#, python-format
 msgid "Action group '%s' not found in action '%s'"
 msgstr "Không tìm được nhóm Hành Động '%s' trong hành động '%s'"
 
 #: source/blender/makesrna/intern/rna_action.c:127
+#, python-format
 msgid "F-Curve '%s[%d]' already exists in action '%s'"
 msgstr "Cong-F '%s[%d]' có rồi trong hành động '%s'"
 
 #: source/blender/makesrna/intern/rna_action.c:157
+#, python-format
 msgid "F-Curve's action group '%s' not found in action '%s'"
 msgstr "Nhóm '%s' hành động của Cong-F không tìm được trong hành động '%s'"
 
 #: source/blender/makesrna/intern/rna_action.c:171
+#, python-format
 msgid "F-Curve not found in action '%s'"
 msgstr "Không tìm được Cong-F trong hành động '%s'"
 
 #: source/blender/makesrna/intern/rna_action.c:200
+#, python-format
 msgid "Timeline marker '%s' not found in action '%s'"
 msgstr "Không tìm được ký hiệu thời lịch '%s' trong hành động '%s'"
 
@@ -134868,14 +135374,17 @@ msgid "Driver not found in this animation data"
 msgstr "Không tìm được đồ dắt trong dữ liệu hoạt hình này"
 
 #: source/blender/makesrna/intern/rna_animation.c:313
+#, python-format
 msgid "Registering keying set info class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp thông tin tập bức mẫu: '%s' quá dài, bề dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_animation.c:605
+#, python-format
 msgid "NlaTrack '%s' cannot be removed"
 msgstr "Không thể xóa lằn NLA '%s'"
 
 #: source/blender/makesrna/intern/rna_animation.c:660
+#, python-format
 msgid "Driver '%s[%d]' already exists"
 msgstr "Đồ dắt '%s[%d]' tồn tại rồi"
 
@@ -134888,22 +135397,27 @@ msgid "Incomplete built-in keying set, appears to be missing type info"
 msgstr "Tập bức mẫu không toàn bộ, hình như thiếu thông tin loại"
 
 #: source/blender/makesrna/intern/rna_armature.c:118
+#, python-format
 msgid "Armature '%s' not in edit mode, cannot add an editbone"
 msgstr "Cốt '%s' không ở trong chế độ biên tập, không thể kèm thêm một xương biên tập"
 
 #: source/blender/makesrna/intern/rna_armature.c:133
+#, python-format
 msgid "Armature '%s' not in edit mode, cannot remove an editbone"
 msgstr "Cốt '%s' không ở trong chế độ biên tập, không thể xóa một xương biên tập"
 
 #: source/blender/makesrna/intern/rna_armature.c:141
+#, python-format
 msgid "Armature '%s' does not contain bone '%s'"
 msgstr "Cốt '%s' không có xương '%s'"
 
 #: source/blender/makesrna/intern/rna_asset.c:50
+#, python-format
 msgid "Tag '%s' already present for given asset"
 msgstr "Thẻ '%s' đang tồn tại rồi cho tích sản"
 
 #: source/blender/makesrna/intern/rna_asset.c:69
+#, python-format
 msgid "Tag '%s' not found in given asset"
 msgstr "Không tìm được thẻ '%s' trong tích sản đã cấp"
 
@@ -134916,26 +135430,32 @@ msgid "Background image cannot be removed"
 msgstr "Không thể xóa ảnh nền"
 
 #: source/blender/makesrna/intern/rna_collection.c:102
+#, python-format
 msgid "Could not link the object '%s' because the collection '%s' is overridden"
 msgstr "Không thể liên kết vật thể '%s' vì sưu tập '%s' được thay thế."
 
 #: source/blender/makesrna/intern/rna_collection.c:110
+#, python-format
 msgid "Could not link the object '%s' because the collection '%s' is linked"
 msgstr "Không thể liên kết vật thể '%s' vì sưu tập '%s' được liên kết."
 
 #: source/blender/makesrna/intern/rna_collection.c:118
+#, python-format
 msgid "Object '%s' already in collection '%s'"
 msgstr "Vật thể '%s' đã có trong sưu tập '%s' rồi"
 
 #: source/blender/makesrna/intern/rna_collection.c:137
+#, python-format
 msgid "Object '%s' not in collection '%s'"
 msgstr "Vật thể '%s' chưa có trong sưu tập '%s'"
 
 #: source/blender/makesrna/intern/rna_collection.c:225
+#, python-format
 msgid "Collection '%s' already in collection '%s'"
 msgstr "Sưu tập '%s' đã có trong sưu tập '%s'"
 
 #: source/blender/makesrna/intern/rna_collection.c:244
+#, python-format
 msgid "Collection '%s' not in collection '%s'"
 msgstr "Sưu tập '%s' chưa có trong sưu tập '%s'"
 
@@ -134956,6 +135476,7 @@ msgid "CurveMap table not initialized, call initialize() on CurveMapping owner o
 msgstr "Bảng BảnĐồCong chưa được khởi động, dùng intialize() với chủ ÁnhXạCong của BảnĐồCong"
 
 #: source/blender/makesrna/intern/rna_color.c:366
+#, python-format
 msgid "Unable to add element to colorband (limit %d)"
 msgstr "Không thêm được phần tử vào chuyển sắc (giới hạn %d)"
 
@@ -134976,6 +135497,7 @@ msgid "Only Bezier splines can be added"
 msgstr "Chỉ có thể thêm mẫu cong Bezier"
 
 #: source/blender/makesrna/intern/rna_curve.c:733
+#, python-format
 msgid "Curve '%s' does not contain spline given"
 msgstr "Đường cong '%s' không chứa mẫu cong được xác định"
 
@@ -135005,10 +135527,12 @@ msgid "Control point not in Envelope F-Modifier"
 msgstr "Điểm kiểm soát không có trong Cụ sưa Đổi Bao Bì"
 
 #: source/blender/makesrna/intern/rna_fcurve.c:678
+#, python-format
 msgid "F-Curve modifier '%s' not found in F-Curve"
 msgstr "Không tìm được cụ sửa đổi Cong-F '%s' trong Cong-F"
 
 #: source/blender/makesrna/intern/rna_fcurve.c:1061
+#, python-format
 msgid "Already a control point at frame %.6f"
 msgstr "Có một điểm kiểm soát tại bức %.6f rồi"
 
@@ -135030,6 +135554,7 @@ msgstr "Cong-F không có điểm mẫu vật"
 
 #: source/blender/makesrna/intern/rna_fcurve_api.c:52
 #: source/blender/makesrna/intern/rna_fcurve_api.c:69
+#, python-format
 msgid "Invalid frame range (%d - %d)"
 msgstr "Phạm vi bức không hợp lệ: (%d-%d)"
 
@@ -135070,10 +135595,12 @@ msgid "Mask not found in mask list"
 msgstr "Không tìm được mặt nạ trong danh sách mặt nạ"
 
 #: source/blender/makesrna/intern/rna_gpencil.c:995
+#, python-format
 msgid "Frame already exists on this frame number %d"
 msgstr "Có bức trong số bức này %d rồi"
 
 #: source/blender/makesrna/intern/rna_gpencil_modifier.c:458
+#, python-format
 msgid "Cannot assign material '%s', it has to be used by the grease pencil object already"
 msgstr "Không thể chỉ định vật liệu '%s', nó cần bút sáp được sử dụng trước"
 
@@ -135090,24 +135617,29 @@ msgid "Image not packed"
 msgstr "Ảnh chưa gói lái"
 
 #: source/blender/makesrna/intern/rna_image_api.c:59
+#, python-format
 msgid "Could not save packed file to disk as '%s'"
 msgstr "Không được lưu tệp gói lại vào ổ cứng dùng tên '%s'"
 
 #: source/blender/makesrna/intern/rna_image_api.c:94
+#, python-format
 msgid "Could not write image: %s, '%s'"
 msgstr "Không thể lưu ảnh: %s, '%s'"
 
 #: source/blender/makesrna/intern/rna_image_api.c:134
+#, python-format
 msgid "Image '%s' could not be saved to '%s'"
 msgstr "Không thể lưu ảnh '%s' vào '%s'"
 
 #: source/blender/makesrna/intern/rna_image_api.c:142
 #: source/blender/makesrna/intern/rna_image_api.c:196
 #: source/blender/makesrna/intern/rna_image_api.c:212
+#, python-format
 msgid "Image '%s' does not have any image data"
 msgstr "Ảnh '%s' không có dữ liệu ảnh"
 
 #: source/blender/makesrna/intern/rna_image_api.c:225
+#, python-format
 msgid "Failed to load image texture '%s'"
 msgstr "Nhập họa tiết ảnh '%s' bị thất bại"
 
@@ -135117,6 +135649,7 @@ msgid "Key"
 msgstr "Màu Trong Suốt"
 
 #: source/blender/makesrna/intern/rna_layer.c:100
+#, python-format
 msgid "ViewLayer '%s' does not contain object '%s'"
 msgstr "LớpMàn '%s' không chứa vật thể '%s'"
 
@@ -135137,18 +135670,22 @@ msgid "Failed to add the geometry modifier"
 msgstr "Thêm cụ sửa đổi hình dạng bị thất bại"
 
 #: source/blender/makesrna/intern/rna_linestyle.c:411
+#, python-format
 msgid "Color modifier '%s' could not be removed"
 msgstr "Không xóa được cụ sửa đổi màu '%s'"
 
 #: source/blender/makesrna/intern/rna_linestyle.c:446
+#, python-format
 msgid "Alpha modifier '%s' could not be removed"
 msgstr "Không xóa được cụ sửa đổi độ đục '%s'"
 
 #: source/blender/makesrna/intern/rna_linestyle.c:481
+#, python-format
 msgid "Thickness modifier '%s' could not be removed"
 msgstr "Không xóa được cụ sửa đổi bề dày '%s'"
 
 #: source/blender/makesrna/intern/rna_linestyle.c:517
+#, python-format
 msgid "Geometry modifier '%s' could not be removed"
 msgstr "Không xóa được cụ sửa đổi hình dạng '%s'"
 
@@ -135174,18 +135711,22 @@ msgid "Object does not have geometry data"
 msgstr "Vật thể không có dữ liệu hình dạng"
 
 #: source/blender/makesrna/intern/rna_main_api.c:136
+#, python-format
 msgid "%s '%s' is outside of main database and can not be removed from it"
 msgstr "%s '%s' đang ở ngoài cơ sở dữ liệu chánh và không thể được xóa từ cơ sở dữ liệu"
 
 #: source/blender/makesrna/intern/rna_main_api.c:157
+#, python-format
 msgid "%s '%s' must have zero users to be removed, found %d (try with do_unlink=True parameter)"
 msgstr "%s '%s' yêu cầu không có ai dùng để xóa nó, tìm được %d lần đang dùng (thử tham số do_unlink=True)"
 
 #: source/blender/makesrna/intern/rna_main_api.c:218
+#, python-format
 msgid "Scene '%s' is the last local one, cannot be removed"
 msgstr "Cảnh '%s' là cảnh cuối, cảnh địa phương, không thể xóa"
 
 #: source/blender/makesrna/intern/rna_main_api.c:248
+#, python-format
 msgid "ID type '%s' is not valid for an object"
 msgstr "Loại ID '%s' không hợp lệ cho một vật thể"
 
@@ -135198,10 +135739,12 @@ msgid "Point is not found in given spline"
 msgstr "Không tìm được điểm cho mẫu cong được xác định"
 
 #: source/blender/makesrna/intern/rna_mask.c:413
+#, python-format
 msgid "Mask layer '%s' not found in mask '%s'"
 msgstr "Không tìm được lớp mặt nạ '%s' trong mặt nạ '%s'"
 
 #: source/blender/makesrna/intern/rna_mask.c:455
+#, python-format
 msgid "Mask layer '%s' does not contain spline given"
 msgstr "Lớp mặt nạ '%s' không có mẫu cong được xác định"
 
@@ -135210,11 +135753,13 @@ msgid "Mtex not found for this type"
 msgstr "Không tìm được họa tiết mặt nạ cho loại này"
 
 #: source/blender/makesrna/intern/rna_material.c:218
+#, python-format
 msgid "Maximum number of textures added %d"
 msgstr "Số lượng tối đa cho họa tiết được thêm %d "
 
 #: source/blender/makesrna/intern/rna_material.c:236
 #: source/blender/makesrna/intern/rna_material.c:261
+#, python-format
 msgid "Index %d is invalid"
 msgstr "Chỉ số %d không hợp lệ"
 
@@ -135231,26 +135776,32 @@ msgid "Error removing face map"
 msgstr "Sai lầm xóa bản đồ mặt"
 
 #: source/blender/makesrna/intern/rna_mesh.c:1492
+#, python-format
 msgid "Vertex color '%s' not found"
 msgstr "Không tìm được màu đỉnh '%s'"
 
 #: source/blender/makesrna/intern/rna_mesh.c:1519
+#, python-format
 msgid "Sculpt vertex color '%s' not found"
 msgstr "Không tìm được màu đỉnh khắc '%s'"
 
 #: source/blender/makesrna/intern/rna_mesh.c:1574
+#, python-format
 msgid "Texture layer '%s' not found"
 msgstr "Không tìm được lớp họa tiết '%s'"
 
 #: source/blender/makesrna/intern/rna_mesh_api.c:139
+#, python-format
 msgid "Number of custom normals is not number of loops (%f / %d)"
 msgstr "Số lượng pháp tuyến tùy chọn khác số lượng vòng (%f / %d)"
 
 #: source/blender/makesrna/intern/rna_mesh_api.c:161
+#, python-format
 msgid "Number of custom normals is not number of vertices (%f / %d)"
 msgstr "Số lượng pháp tuyến tùy chọn khác số lượng đỉnh (%f / %d)"
 
 #: source/blender/makesrna/intern/rna_meta.c:140
+#, python-format
 msgid "Metaball '%s' does not contain spline given"
 msgstr "Siêu cầu '%s; không có mẫu cong được xác định"
 
@@ -135263,6 +135814,7 @@ msgid "Negative vertex index in vertex_indices_set"
 msgstr "Chỉ số đỉnh có giá trị âm trong tập_chỉ_số_đỉnh"
 
 #: source/blender/makesrna/intern/rna_modifier.c:923
+#, python-format
 msgid "Duplicate index %d in vertex_indices_set"
 msgstr "Sao chép chỉ số %d trong tập_chỉ_số_đỉnh"
 
@@ -135275,6 +135827,7 @@ msgid "Unable to add strip (the track does not have any space to accommodate thi
 msgstr "Không thể thêm đoạn (lằn không có chỗ rỗng cho chứa đoạn mới này)"
 
 #: source/blender/makesrna/intern/rna_nla.c:457
+#, python-format
 msgid "NLA strip '%s' not found in track '%s'"
 msgstr "Không tìm được đoạn NLA '%s' trong lằn '%s'"
 
@@ -135310,18 +135863,22 @@ msgid "Unable to create socket"
 msgstr "Không thể chế tạo ổ cắm"
 
 #: source/blender/makesrna/intern/rna_nodetree.c:1001
+#, python-format
 msgid "Registering node tree class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp cây giao điểm: '%s' quá dài, bề dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_nodetree.c:1046
+#, python-format
 msgid "Node tree '%s' has undefined type %s"
 msgstr "Cây giao điểm '%s' có loại chưa được chỉ định '%s'"
 
 #: source/blender/makesrna/intern/rna_nodetree.c:1083
+#, python-format
 msgid "Node type %s undefined"
 msgstr "Loại giao điểm %s chưa được xác định"
 
 #: source/blender/makesrna/intern/rna_nodetree.c:1090
+#, python-format
 msgid ""
 "Cannot add node of type %s to node tree '%s'\n"
 "  %s"
@@ -135330,23 +135887,28 @@ msgstr ""
 "  %s"
 
 #: source/blender/makesrna/intern/rna_nodetree.c:1099
+#, python-format
 msgid "Cannot add node of type %s to node tree '%s'"
 msgstr "Không thêm được giao điểm loại %s vào cây giao điểm '%s'"
 
 #: source/blender/makesrna/intern/rna_nodetree.c:1134
+#, python-format
 msgid "Unable to locate node '%s' in node tree"
 msgstr "Không tìm được giao điểm '%s' trong cây giao điểm"
 
 #: source/blender/makesrna/intern/rna_nodetree.c:1374
 #: source/blender/makesrna/intern/rna_nodetree.c:2403
+#, python-format
 msgid "Unable to locate socket '%s' in node"
 msgstr "Không tìm được ổ cắm '%s' trong giao điểm"
 
 #: source/blender/makesrna/intern/rna_nodetree.c:1814
+#, python-format
 msgid "Registering node class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp giao điểm: '%s' quá dài, bề dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_nodetree.c:2618
+#, python-format
 msgid "Registering node socket class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp ổ cắm giao điểm: '%s' quá dài, bề dài tối đa là %d"
 
@@ -135380,31 +135942,38 @@ msgid "FaceMap.add(): cannot be called while object is in edit mode"
 msgstr "FaceMap.add(): không thể dùng khi vật thể đang ở trong chế độ biên tập"
 
 #: source/blender/makesrna/intern/rna_object.c:820
+#, python-format
 msgid "VertexGroup '%s' not found in object '%s'"
 msgstr "Không tìm được nhóm đỉnh '%s' trong vật thể '%s'"
 
 #: source/blender/makesrna/intern/rna_object.c:1506
+#, python-format
 msgid "Constraint '%s' not found in object '%s'"
 msgstr "Không tìm được ràng buộc '%s' trong vật thể '%s'"
 
 #: source/blender/makesrna/intern/rna_object.c:1540
 #: source/blender/makesrna/intern/rna_pose.c:642
+#, python-format
 msgid "Could not move constraint from index '%d' to '%d'"
 msgstr "Không di chuyển được ràng buộc từ chỉ số '%d' đến '%d'"
 
 #: source/blender/makesrna/intern/rna_object.c:1671
+#, python-format
 msgid "Modifier \"%s\" is not in the object's modifier list"
 msgstr "Cụ sửa đổi \"%s\" không ở trong danh sách cụ sửa đổi của vật thể"
 
 #: source/blender/makesrna/intern/rna_object.c:1898
+#, python-format
 msgid "VertexGroups.new(): is not supported for '%s' objects"
 msgstr "Không hỗ trợ NhómĐỉnh.mới() cho vặt thể '%s'"
 
 #: source/blender/makesrna/intern/rna_object.c:1918
+#, python-format
 msgid "DeformGroup '%s' not in object '%s'"
 msgstr "NhómMéo '%s' không ở trong vật thể '%s'"
 
 #: source/blender/makesrna/intern/rna_object.c:2008
+#, python-format
 msgid "Face map '%s' not in object '%s'"
 msgstr "Bản độ mạt '%s' không ở trong vật thể '%s'"
 
@@ -135446,50 +136015,62 @@ msgid "Bad vertex index in list"
 msgstr "Có chỉ số đỉnh không tốt trong danh sách"
 
 #: source/blender/makesrna/intern/rna_object_api.c:104
+#, python-format
 msgid "Object '%s' can't be selected because it is not in View Layer '%s'!"
 msgstr "Không thể chọn vật thể '%s' vì nó không ở trong Màn Hiển Thị '%s'!"
 
 #: source/blender/makesrna/intern/rna_object_api.c:145
+#, python-format
 msgid "Object '%s' can't be hidden because it is not in View Layer '%s'!"
 msgstr "Không thể giấu vật thể '%s' vì nó không ở trong Màn Hiển Thị '%s'!"
 
 #: source/blender/makesrna/intern/rna_object_api.c:246
+#, python-format
 msgid "Object %s not in view layer %s"
 msgstr "Vật thể %s không ở trong lớp hiển thị %s"
 
 #: source/blender/makesrna/intern/rna_object_api.c:310
+#, python-format
 msgid "'from_space' '%s' is invalid when no pose bone is given!"
 msgstr "'from_space' '%s' không hợp lệ khi chưa xác định xương dạng đứng nào!"
 
 #: source/blender/makesrna/intern/rna_object_api.c:319
+#, python-format
 msgid "'to_space' '%s' is invalid when no pose bone is given!"
 msgstr "'to_space' '%s' không hợp lệ khi chưa xác định xương dạng đứng nào!"
 
 #: source/blender/makesrna/intern/rna_object_api.c:330
+#, python-format
 msgid "'from_space' '%s' is invalid when no custom space is given!"
 msgstr "'from_space' '%s' không hợp lệ khi chưa cấp không gian tùy chọn nào!"
 
 #: source/blender/makesrna/intern/rna_object_api.c:339
+#, python-format
 msgid "'to_space' '%s' is invalid when no custom space is given!"
 msgstr "'to_space' '%s' không hợp lệ khi chưa cấp không gian tùy chọn nào!"
 
 #: source/blender/makesrna/intern/rna_object_api.c:447
+#, python-format
 msgid "Object '%s' does not support shapes"
 msgstr "Vật thể '%s' không hỗ trợ mẫu dạng"
 
 #: source/blender/makesrna/intern/rna_object_api.c:546
+#, python-format
 msgid "Object '%s' has no evaluated mesh data"
 msgstr "Vật thể '%s' không có dữ liệu mạng lưới được tính toán"
 
 #: source/blender/makesrna/intern/rna_object_api.c:647
+#, python-format
 msgid "Object '%s' could not create internal data for finding nearest point"
 msgstr "Vật thể '%s' không được chế tạo dữ liệu nội bộ để tìm kiếm điểm gần nhất"
 
 #: source/blender/makesrna/intern/rna_object_api.c:765
+#, python-format
 msgid "Object '%s' is not valid for this operation! Only curves are supported"
 msgstr "Vật thể '%s' không hợp lệ cho thao tác này! Chỉ được hỗ trợ đường cong"
 
 #: source/blender/makesrna/intern/rna_palette.c:48
+#, python-format
 msgid "Palette '%s' does not contain color given"
 msgstr "Bảng màu '%s' không chứa màu được xác định"
 
@@ -135516,27 +136097,33 @@ msgid "Group"
 msgstr "Nhóm"
 
 #: source/blender/makesrna/intern/rna_pose.c:171
+#, python-format
 msgid "Bone group '%s' not found in this object"
 msgstr "Không tìm được nhóm xương '%s' trong vật thể này"
 
 #: source/blender/makesrna/intern/rna_pose.c:612
+#, python-format
 msgid "Constraint '%s' not found in pose bone '%s'"
 msgstr "Không tìm được ràng buộc '%s' trong xương dạng đứng '%s'"
 
 #: source/blender/makesrna/intern/rna_pose_api.c:67
 #: source/blender/makesrna/intern/rna_pose_api.c:99
+#, python-format
 msgid "Bone '%s' is not a B-Bone!"
 msgstr "Xương '%s' không phải là Xương-B!"
 
 #: source/blender/makesrna/intern/rna_pose_api.c:71
+#, python-format
 msgid "Bone '%s' has out of date B-Bone segment data!"
 msgstr "Xương '%s' có dữ liệu khúc Xương-B lỗi thời!"
 
 #: source/blender/makesrna/intern/rna_pose_api.c:75
+#, python-format
 msgid "Invalid index %d for B-Bone segments of '%s'!"
 msgstr "Chỉ số %d không hợp lệ cho khúc Xương-B của '%s'!"
 
 #: source/blender/makesrna/intern/rna_render.c:333
+#, python-format
 msgid "Registering render engine class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp động cơ kết xuất: '%s' quá dài, bề dài tối đa là %d"
 
@@ -135557,22 +136144,27 @@ msgid "Style module could not be removed"
 msgstr "Không xóa được mô khối phong cách"
 
 #: source/blender/makesrna/intern/rna_scene.c:876
+#, python-format
 msgid "View Layer '%s' not found in scene '%s'"
 msgstr "Không tìm được Lớp Màn Chiếu '%s' trong cảnh '%s'"
 
 #: source/blender/makesrna/intern/rna_scene.c:1538
+#, python-format
 msgid "Render view '%s' could not be removed from scene '%s'"
 msgstr "Không xóa được màn kết xuất '%s' không thể xóa từ cảnh '%s'"
 
 #: source/blender/makesrna/intern/rna_scene.c:2054
+#, python-format
 msgid "Timeline marker '%s' not found in scene '%s'"
 msgstr "Không tìm được ký hiệu thời biểu '%s' trong cảnh '%s'"
 
 #: source/blender/makesrna/intern/rna_scene.c:2250
+#, python-format
 msgid "Line set '%s' could not be removed"
 msgstr "Không xóa được tập nét '%s'"
 
 #: source/blender/makesrna/intern/rna_scene.c:2309
+#, python-format
 msgid "Style module '%s' could not be removed"
 msgstr "Không xóa được mô khối phong cách '%s'"
 
@@ -135621,10 +136213,12 @@ msgid "SequenceElements.pop: index out of range"
 msgstr "SequenceElements.pop: chỉ số ngoài phạm vi"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.c:463
+#, python-format
 msgid "Sequences.new_effect: effect expects more than 3 inputs (%d, should never happen!)"
 msgstr "Sequences.new_effect: hiệu ứng cần hơn ba ngõ vào (%d, nên không bao giờ xảy ra!)"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.c:525
+#, python-format
 msgid "Sequence '%s' not in scene '%s'"
 msgstr "Trình tự '%s' không ở trong cảnh '%s'"
 
@@ -135633,6 +136227,7 @@ msgid "Sound not packed"
 msgstr "Âm thanh chưa được gói lại"
 
 #: source/blender/makesrna/intern/rna_tracking.c:676
+#, python-format
 msgid "MovieTracking '%s' cannot be removed"
 msgstr "Không thể xóa TheoDỏiPhim '%s'"
 
@@ -135641,26 +136236,32 @@ msgid "Region not found in space type"
 msgstr "Không tìm được vùng trong loại không gian"
 
 #: source/blender/makesrna/intern/rna_ui.c:282
+#, python-format
 msgid "Registering panel class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp bảng: '%s' quá dài, bề dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_ui.c:303
+#, python-format
 msgid "Registering panel class: '%s' has category '%s' "
 msgstr "Đang đăng ký lớp bảng: '%s' có thứ loại '%s' "
 
 #: source/blender/makesrna/intern/rna_ui.c:353
+#, python-format
 msgid "Registering panel class: parent '%s' for '%s' not found"
 msgstr "Đang đăng ký lớp bảng: không tìm được phụ huynh '%s' cho '%s'"
 
 #: source/blender/makesrna/intern/rna_ui.c:681
+#, python-format
 msgid "Registering uilist class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp uilist: '%s' quá dài, bề dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_ui.c:796
+#, python-format
 msgid "Registering header class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp đầu: '%s' quá dài, bề dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_ui.c:943
+#, python-format
 msgid "Registering menu class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp danh sách: '%s' quá dài, bề dài tối đa là %d"
 
@@ -135673,6 +136274,7 @@ msgid "Excluded path is no longer valid"
 msgstr "Đường dẫn bị trừ không còn hợp lệ"
 
 #: source/blender/makesrna/intern/rna_userdef.c:877
+#, python-format
 msgid "Registering add-on preferences class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp tùy chọn đồ kèm: '%s' quá dài, bề dài tối đa là %d"
 
@@ -135681,10 +136283,12 @@ msgid "Font not packed"
 msgstr "Phông chưa được gói lại"
 
 #: source/blender/makesrna/intern/rna_wm.c:1172
+#, python-format
 msgid "Registering key-config preferences class: '%s' is too long, maximum length is %d"
 msgstr "Đang đăng ký lớp tùy chọn cho mẫu bàn phím: '%s' quá dài, bề dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_wm.c:1679
+#, python-format
 msgid "Registering operator class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp thao tác: '%s' quá dài, bề dài tối đa là %d"
 
@@ -135729,14 +136333,17 @@ msgid "Only a single character supported"
 msgstr "Chỉ hỗ trợ một ký tự"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:138
+#, python-format
 msgid "Gizmo group type '%s' not found!"
 msgstr "Không tìm được đồ đạc loại '%s'"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:142
+#, python-format
 msgid "Gizmo group '%s' has 'PERSISTENT' option set!"
 msgstr "Nhóm đồ đạc '%s' được đặt tùy chọn 'CÔ_CHẤP'"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:364
+#, python-format
 msgid "KeyMapItem '%s' cannot be removed from '%s'"
 msgstr "Không thể xóa MặtHàngÁnhXạPhím '%s' từ '%s'"
 
@@ -135746,6 +136353,7 @@ msgstr "Không hỗ trợ ánh xạ phím cách thức cho cấu hình phím c�
 
 #: source/blender/makesrna/intern/rna_wm_api.c:462
 #: source/blender/makesrna/intern/rna_wm_api.c:474
+#, python-format
 msgid "KeyConfig '%s' cannot be removed"
 msgstr "Không thể xóa Cấu Hình Phím '%s'"
 
@@ -135754,59 +136362,73 @@ msgid "Area type does not support gizmos"
 msgstr "Loại khu vực không hỗ trợ đồ đạc"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:472
+#, python-format
 msgid "Registering gizmo class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp đồ đạc: '%s' quá dài, bề dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:603
+#, python-format
 msgid "GizmoType '%s' not known"
 msgstr "Chưa biết đến LoạiĐồĐạc '%s'"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:610
+#, python-format
 msgid "GizmoType '%s' is for a 3D gizmo-group. The 'draw_select' callback is set where only 'test_select' will be used"
 msgstr "LoạiĐồĐạc '%s' được dùng cho một nhóm đồ đạc 3D. Kêu lại 'draw_select' được đặt khi chỉ được dùng 'test_select'"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:848
+#, python-format
 msgid "Registering gizmogroup class: '%s' is too long, maximum length is %d"
 msgstr "Đăng ký lớp danh sách: '%s' quá dài, bề dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.c:78
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.c:192
+#, python-format
 msgid "Gizmo target property '%s.%s' not found"
 msgstr "Đặc tính mục tiêu đồ đạc '%s.%s' không tìm được"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.c:88
+#, python-format
 msgid "Property '%s.%s' not found"
 msgstr "Đặc tính '%s.%s' không tìm được"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.c:103
+#, python-format
 msgid "Gizmo target '%s.%s' expects '%s', '%s.%s' is '%s'"
 msgstr "Mục tiêu đồ đạc '%s.%s' định '%s', '%s.%s' là '%s'"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.c:119
+#, python-format
 msgid "Gizmo target property '%s.%s' expects an array of length %d, found %d"
 msgstr "Mục tiêu đồ đạc '%s.%s' định có mảng dài = %d, tìm được %d"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.c:132
+#, python-format
 msgid "Gizmo target property '%s.%s' expects an array of length %d"
 msgstr "Mục tiêu đồ đạc '%s.%s' định có mảng dài = %d"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.c:143
+#, python-format
 msgid "Gizmo target property '%s.%s', index %d must be below %d"
 msgstr "Mục tiêu đồ đạc '%s.%s', chỉ số %d phải nhỏ hơn %d"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo_api.c:165
+#, python-format
 msgid "%s '%s'"
 msgstr "%s '%s'"
 
 #: source/blender/makesrna/intern/rna_workspace.c:89
+#, python-format
 msgid "wmOwnerID '%s' not in workspace '%s'"
 msgstr "wmOwnerID '%s' không ở trong công trường '%s'"
 
 #: source/blender/makesrna/intern/rna_workspace_api.c:90
+#, python-format
 msgid "Operator '%s' not found!"
 msgstr "Thao tác '%s' không tìm được!"
 
 #: source/blender/makesrna/intern/rna_workspace_api.c:106
+#, python-format
 msgid "Gizmo group '%s' not found!"
 msgstr "Nhóm đồ đạc '%s' không tìm được!"
 
@@ -136595,6 +137217,7 @@ msgstr "Phóng To"
 
 #: source/blender/python/intern/bpy_capi_utils.c:136
 #: source/blender/python/intern/bpy_capi_utils.c:144
+#, python-format
 msgid ""
 "%s: %s\n"
 "location: %s:%d"
@@ -136608,6 +137231,7 @@ msgstr "Sai lầm Python lạ, không thể biến đổi"
 
 #: source/blender/python/intern/bpy_rna_anim.c:375
 #: source/blender/python/intern/bpy_rna_anim.c:509
+#, python-format
 msgid "Could not resolve path (%s)"
 msgstr "Không tìm được đường dẫn (%s)"
 
@@ -136616,10 +137240,12 @@ msgid "Failed allocate render result, out of memory"
 msgstr "Thất bại giành bộ nhớ cho kết qủa kết xuất, hết bộ nhớ"
 
 #: source/blender/render/intern/pipeline.c:207
+#, python-format
 msgid "Fra:%d Mem:%.2fM (Peak %.2fM) "
 msgstr "Bức:%d BộNhớ%.2fM (TốcĐỉnh %.2fM) :"
 
 #: source/blender/render/intern/pipeline.c:214
+#, python-format
 msgid "| Time:%s | "
 msgstr "| ThờiGian:%s | "
 
@@ -136664,35 +137290,43 @@ msgid "No frames rendered, skipped to not overwrite"
 msgstr "Không có bức nào được kết xuất, đã bỏ qua cho không ghi lên trên"
 
 #: source/blender/render/intern/pipeline.c:237
+#, python-format
 msgid "Render error (%s) cannot save: '%s'"
 msgstr "Sai lầm kết xuất (%s) không thể lưu: '%s'"
 
 #: source/blender/render/intern/pipeline.c:1544
+#, python-format
 msgid "Camera \"%s\" is not a multi-view camera"
 msgstr "Máy quay phim \"%s\" không phải lả máy quay phim đa màn"
 
 #: source/blender/render/intern/pipeline.c:1556
+#, python-format
 msgid "No active view found in scene \"%s\""
 msgstr "Không có màn hoạt động trong cảnh \"%s\""
 
 #: source/blender/render/intern/pipeline.c:2670
+#, python-format
 msgid "%s: no Combined pass found in the render layer '%s'"
 msgstr "%s: không tìm được vòng Gồm trong lớp kết xuất '%s'"
 
 #: source/blender/render/intern/pipeline.c:2702
+#, python-format
 msgid "%s: failed to allocate clip buffer '%s'"
 msgstr "%s: giành bộ nhớ cho đệm đoạn phim '%s' bị thất bại"
 
 #: source/blender/render/intern/pipeline.c:2707
+#, python-format
 msgid "%s: incorrect dimensions for partial copy '%s'"
 msgstr "%s: kích thước không đúng cho chép miến của '%s'"
 
 #: source/blender/render/intern/pipeline.c:2718
 #: source/blender/render/intern/pipeline.c:2725
+#, python-format
 msgid "%s: failed to load '%s'"
 msgstr "%s: nhập '%s' bị thất bại"
 
 #: source/blender/render/intern/render_result.c:1019
+#, python-format
 msgid "Error writing render result, %s (see console)"
 msgstr "Sai lầm lưu kết qủa kết xuất, %s (xem diện điều khiển)"
 
@@ -136760,6 +137394,7 @@ msgid "Can not move strip to different scene"
 msgstr "Không thể di chuyển đoạn đến đoạn khác"
 
 #: source/blender/sequencer/intern/strip_relations.c:411
+#, python-format
 msgid "Recursion detected in video sequencer. Strip %s at frame %d will not be rendered"
 msgstr "Được phát hiện đệ quy trong bột trình tự video. Sẽ không kết xuất đoạn %s tại bức %d"
 
@@ -136858,46 +137493,57 @@ msgid "Context window not set"
 msgstr "Bối cảnh cửa sổ chưa đặt"
 
 #: source/blender/windowmanager/intern/wm_files.c:560
+#, python-format
 msgid "Engine '%s' not available for scene '%s' (an add-on may need to be installed or enabled)"
 msgstr "Không có động cơ '%s' cho cảnh '%s' (có lẻ cần lắp đặt độ kèm hay bật nó)"
 
 #: source/blender/windowmanager/intern/wm_files.c:818
+#, python-format
 msgid "Cannot read file '%s': %s"
 msgstr "Tệp '%s': %s đọc không được"
 
 #: source/blender/windowmanager/intern/wm_files.c:825
+#, python-format
 msgid "File format is not supported in file '%s'"
 msgstr "Không hỗ trợ định dạng tệp trong tệp '%s'"
 
 #: source/blender/windowmanager/intern/wm_files.c:828
+#, python-format
 msgid "File path '%s' invalid"
 msgstr "Đường dẫn tệp '%s' không hợp lệ"
 
 #: source/blender/windowmanager/intern/wm_files.c:831
+#, python-format
 msgid "Unknown error loading '%s'"
 msgstr "Sai lầm lạ khi nhập '%s'"
 
 #: source/blender/windowmanager/intern/wm_files.c:1043
+#, python-format
 msgid "Application Template '%s' not found"
 msgstr "Bố Cục Mẫu Ứng Dụng '%s' tìm không được"
 
 #: source/blender/windowmanager/intern/wm_files.c:1108
+#, python-format
 msgid "Could not read '%s'"
 msgstr "'%s' đọc không được"
 
 #: source/blender/windowmanager/intern/wm_files.c:1501
+#, python-format
 msgid "Cannot save blend file, path '%s' is not writable"
 msgstr "Không thể lưu tệp blend, không thể ghi vào đường dẫn '%s'"
 
 #: source/blender/windowmanager/intern/wm_files.c:1512
+#, python-format
 msgid "Cannot overwrite used library '%.240s'"
 msgstr "Không thể ghi lại trên thư viện được dùng '%.240s'"
 
 #: source/blender/windowmanager/intern/wm_files.c:1589
+#, python-format
 msgid "Saved \"%s\""
 msgstr "Đã Lưu \"%s\""
 
 #: source/blender/windowmanager/intern/wm_files.c:2084
+#, python-format
 msgid "Can't read alternative start-up file: '%s'"
 msgstr "Không đọc được têp khởi động thay phiên: '%s'"
 
@@ -136910,52 +137556,64 @@ msgid "Nothing indicated"
 msgstr "Không chỉ định gì cả"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:266
+#, python-format
 msgid "Linking or appending from a very old .blend file format (%d.%d), no animation conversion will be done! You may want to re-save your lib file with current Blender"
 msgstr "Liên kết hay kèm từ một định dạng tệp .blend rất xưa (%d.%d), sẽ không biến đổi hoạt hình! Có lẻ bạn sẽ muốn dùng Blender hiện tại để lưu lại tệp thư viện của bạn "
 
 #: source/blender/windowmanager/intern/wm_files_link.c:326
+#, python-format
 msgid "Can't append data-block '%s' of type '%s'"
 msgstr "Không thể kèm cục dữ liệu '%s'loại '%s'"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:333
+#, python-format
 msgid "Can't link data-block '%s' of type '%s'"
 msgstr "Không thể liên kết cục dữ liệu '%s' loại '%s'"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:364
+#, python-format
 msgid "'%s': not a library"
 msgstr "'%s': không phải là thư viện"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:368
 #: source/blender/windowmanager/intern/wm_files_link.c:382
 #: source/blender/windowmanager/intern/wm_files_link.c:388
+#, python-format
 msgid "'%s': nothing indicated"
 msgstr "'%s': không chỉ định gì cả"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:372
+#, python-format
 msgid "'%s': cannot use current file as library"
 msgstr "'%s': không thể dùng tệp hiện tại để làm thư viện"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:397
+#, python-format
 msgid "Scene '%s' is linked, instantiation of objects is disabled"
 msgstr "Cảnh '%s' được liên kết, thực thể hóa vật thể đã bị tắt"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:790
+#, python-format
 msgid "Lib Reload: Replacing all references to old data-block '%s' by reloaded one failed, old one (%d remaining users) had to be kept and was renamed to '%s'"
 msgstr "Nhập Lại Thư Viện: Đang thay thế hết tham chiếu đến cục dữ liệu cũ '%s' bằng một cục nhập lại bị thất bại, cục cũ (vẫn còn %d đối tượng đang dùng) cần giữ lại và được đặt tên mới: '%s'"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:991
+#, python-format
 msgid "'%s' is not a valid library filepath"
 msgstr "Đường dẫn thư viện '%s' không hợp lệ"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:996
+#, python-format
 msgid "Trying to reload library '%s' from invalid path '%s'"
 msgstr "Đang thử nhập lại thư viện '%s' từ đường dẫn không hợp lệ '%s'"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:1055
+#, python-format
 msgid "Trying to reload or relocate library '%s' to invalid path '%s'"
 msgstr "TĐang thử nhập lại hay di chuyển thư viện '%s' đến đường vẫn không hợp lệ '%s'"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:1064
+#, python-format
 msgid "Cannot relocate library '%s' to current blend file '%s'"
 msgstr "Không thể di chuyển thư viện '%s' đến tệp .blend hiện tại '%s'"
 
@@ -137021,54 +137679,67 @@ msgid "Property must be a none, distance, factor, percentage, angle, or pixel"
 msgstr "Đặc tính phải là một cái rỗng, khoảng cách, hệ số, phần trăm, góc, hay điểm ảnh"
 
 #: source/blender/windowmanager/intern/wm_operators.c:185
+#, python-format
 msgid "Registering operator class: '%s', invalid bl_idname '%s', at position %d"
 msgstr "Đang đăng ký lớp thao tác: '%s', bl_idname '%s' không hợp lệ, tại vị trí %d"
 
 #: source/blender/windowmanager/intern/wm_operators.c:196
+#, python-format
 msgid "Registering operator class: '%s', invalid bl_idname '%s', is too long, maximum length is %d"
 msgstr "Đang đăng ký lớp thao tác: '%s', bl_idname '%s' không hợp lệ, quá dài, bề dài tối đa là %d "
 
 #: source/blender/windowmanager/intern/wm_operators.c:207
+#, python-format
 msgid "Registering operator class: '%s', invalid bl_idname '%s', must contain 1 '.' character"
 msgstr "Đang đăng ký lớp thao tác: '%s', bl_idname '%s' không hợp lệ, phải có một ký tự '.'"
 
 #: source/blender/windowmanager/intern/wm_operators.c:1237
+#, python-format
 msgid "Cannot read %s '%s': %s"
 msgstr "Không thể đọc được %s '%s': %s"
 
 #: source/blender/windowmanager/intern/wm_operators.c:1262
+#, python-format
 msgid "%s '%s' not found"
 msgstr "%s '%s' không tìm được"
 
 #: source/blender/windowmanager/intern/wm_operators.c:1486
+#, python-format
 msgid "Operator '%s' does not have register enabled, incorrect invoke function"
 msgstr "Thao tác '%s' chưa được bật đăng ký, hàm số thực hành sai rồi"
 
 #: source/blender/windowmanager/intern/wm_operators.c:1495
+#, python-format
 msgid "Operator '%s' does not have undo enabled, incorrect invoke function"
 msgstr "Thao tác '%s' chưa được bật hủy bước, hàm số thực hành sai rồi"
 
 #: source/blender/windowmanager/intern/wm_operators.c:1563
+#, python-format
 msgid "Operator redo '%s' does not have register enabled, incorrect invoke function"
 msgstr "Thao tác hủy bước '%s' chựa được bật đăng ký, hàm số thực hành sai rồi"
 
 #: source/blender/windowmanager/intern/wm_operators.c:1570
+#, python-format
 msgid "Operator redo '%s': wrong context"
 msgstr "Thao tác làm lại bước '%s': bối cảnh sai rồi"
 
 #: source/blender/windowmanager/intern/wm_operators.c:2515
+#, python-format
 msgid "Could not resolve path '%s'"
 msgstr "Không tìm được đường dẫn '%s'"
 
 #: source/blender/windowmanager/intern/wm_operators.c:2526
+#, python-format
 msgid "Property from path '%s' is not a float"
 msgstr "Đăc tính từ đường dẫn '%s' không phải là số thật"
 
 #: source/blender/windowmanager/intern/wm_operators.c:2535
+#, python-format
 msgid "Property from path '%s' has length %d instead of %d"
 msgstr "Đăc tính từ đường dẫn '%s' có độ dài %d thay thế %d"
 
 #: source/blender/windowmanager/intern/wm_operators.c:3266
+#, python-format
 msgid "%d x %s: %.4f ms, average: %.8f ms"
 msgstr "%d x %s: %.4f ms,  trung bình: %.8f ms"
 
