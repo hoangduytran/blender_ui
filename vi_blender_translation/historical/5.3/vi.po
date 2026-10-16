@@ -10153,7 +10153,7 @@ msgstr "Toàn Bộ các Khối Dữ Liệu"
 
 #. :src: bpy.types.BlendData.all_ids
 msgid "Read-only list of all IDs listed in Blender data-base. Warning: Order is not guaranteed and should be considered an internal implementation detail"
-msgstr "Danh sách chỉ đọc chứa tất cả các ID có trong cơ sở dữ liệu của Blender. Cảnh báo: Thứ tự không được đảm bảo và nên được xem là chi tiết thực hiện nội bộ"
+msgstr "Danh sách chỉ đọc chứa toàn bộ các ID có trong cơ sở dữ liệu của Blender. Cảnh báo: Thứ tự không được đảm bảo và nên được xem là chi tiết thực hiện nội bộ"
 
 #. :src: bpy.types.BlendData.annotations
 #. :src: bpy.types.MovieClip.annotation
@@ -28961,7 +28961,7 @@ msgstr "Kéo dài/nhắc lại trình tự khung khóa một cách tuần hoàn"
 #: source/blender/blenkernel/intern/fmodifier.cc:873
 msgctxt "Action"
 msgid "Noise"
-msgstr "Nhiễu"
+msgstr "Tạo Nhiễu"
 
 #. :src: bpy.types.FModifier.type:'NOISE'
 #. :src: bpy.types.GRAPH_OT_fmodifier_add.type:'NOISE'
@@ -29305,7 +29305,7 @@ msgstr "Hạn chế phạm vi thời gian/giá trị sửa đổi của Đườn
 
 #. :src: bpy.types.FModifierNoise
 msgid "Noise F-Modifier"
-msgstr "Bộ Điều Chỉnh-F Gây Nhiễu Loạn"
+msgstr "Bộ Điều Chỉnh-F Tạo Nhiễu"
 
 #. :src: bpy.types.FModifierNoise
 msgid "Give randomness to the modified F-Curve"
@@ -31380,7 +31380,7 @@ msgstr "Các tài sản cần hiển thị dựa trên bộ lọc danh mục"
 
 #. :src: bpy.types.FileAssetSelectParams.asset_catalog_visibility:'ALL'
 msgid "Show assets from all catalogs"
-msgstr "Hiển thị các tài sản từ tất cả các danh mục"
+msgstr "Hiển thị các tài sản từ toàn bộ các danh mục"
 
 #. :src: bpy.types.FileAssetSelectParams.asset_catalog_visibility:'CATALOG'
 #. :src: bpy.types.ASSETBROWSER_MT_catalog
@@ -37723,7 +37723,7 @@ msgstr "Là Hành Động đã Phân Tầng Lớp"
 
 #. :src: bpy.types.Action.is_action_layered
 msgid "Return whether this is a layered Action. At this point all actions are layered through versioning and this function will always return true"
-msgstr "Trả về giá trị cho biết đây có phải là Hành Động phân tầng lớp hay không. Tại thời điểm này, tất cả các hành động đều được phân tầng lớp thông qua cơ chế phiên bản và hàm này sẽ luôn trả về Đúng (true)"
+msgstr "Trả về giá trị cho biết đây có phải là Hành Động phân tầng lớp hay không. Tại thời điểm này, toàn bộ các hành động đều được phân tầng lớp thông qua cơ chế phiên bản và hàm này sẽ luôn trả về Đúng (true)"
 
 #. :src: bpy.types.Action.is_action_legacy
 msgid "Is Legacy Action"
@@ -52441,7 +52441,7 @@ msgstr "Hiển thị trình mở rộng theo thể loại"
 
 #. :src: bpy.types.WindowManager.extension_type:'ALL'
 msgid "Show all extension types"
-msgstr "Hiển thị tất cả các thể loại trình mở rộng"
+msgstr "Hiển thị toàn bộ các thể loại trình mở rộng"
 
 #. :src: bpy.types.WindowManager.extension_type:'ADDON'
 #. :src: bpy.types.SCREEN_OT_userpref_show.section:'ADDONS'
@@ -67086,7 +67086,7 @@ msgstr "Phai mờ dần độ dày của nét vẽ đối với mỗi nét đư�
 
 #. :src: bpy.types.GreasePencilNoiseModifier
 msgid "Grease Pencil Noise Modifier"
-msgstr "Bộ Điều Chỉnh Nhiễu Bút Chì Dầu"
+msgstr "Bộ Điều Chỉnh Tạo Nhiễu Bút Chì Dầu"
 
 #. :src: bpy.types.GreasePencilNoiseModifier
 msgid "Noise effect modifier"
@@ -68543,7 +68543,7 @@ msgstr "Nướng"
 
 #. :src: bpy.types.NodesModifier.bakes
 msgid "All potential bakes, as defined by the assigned Geometry Nodes"
-msgstr "Tất cả các tùy chọn nướng tiềm năng, được xác định bởi các Nút Hình Học đã ấn định"
+msgstr "Toàn bộ các tùy chọn nướng tiềm năng, được xác định bởi các Nút Hình Học đã ấn định"
 
 #. :src: bpy.types.NodesModifier.node_group
 #. :src: bpy.types.SceneCompositorEffect.node_group
@@ -77390,7 +77390,7 @@ msgstr "Cắt, khấu trừ hoặc kết hợp nhiều đầu vào khung lưới
 
 #. :src: bpy.types.GeometryNodeSDFGridBoolean.operation:'INTERSECT'
 msgid "Keep the part of the grids that is common between all operands"
-msgstr "Duy trì phần của các khung lưới đồ thị vốn được coi là chung (common) giữa tất cả các toán hạng"
+msgstr "Duy trì phần của các khung lưới đồ thị vốn được coi là chung (common) giữa toàn bộ các toán hạng"
 
 #. :src: bpy.types.GeometryNodeSDFGridBoolean.operation:'UNION'
 msgid "Combine grids in an additive way"
@@ -79142,7 +79142,7 @@ msgid ""
 "Adds the result of all the evaluated lights and stores each input into its respective Compositing Pass.\n"
 "The combined result is computed as (Diffuse Light * Diffuse Color) + (Glossy Light * Glossy Color)"
 msgstr ""
-"Cộng dồn kết quả của tất cả các nguồn sáng đã được tính toán và lưu từng đầu vào trong Lớp ghép hình tương ứng.\n"
+"Cộng dồn kết quả của toàn bộ các nguồn sáng đã được tính toán và lưu từng đầu vào trong Lớp ghép hình tương ứng.\n"
 "Kết quả tổng hợp được tính theo công thức: (Ánh sáng khuếch tán * Màu khuếch tán) + (Ánh sáng bóng * Màu bóng)"
 
 #. :src: bpy.types.ShaderNodeLightEvaluation
@@ -80069,7 +80069,7 @@ msgid ""
 "Note: OSL shaders are not supported on all GPU backends"
 msgstr ""
 "Tạo bộ tô bóng OSL từ một tập tin hoặc khối dữ liệu văn bản.\n"
-"Lưu ý: bộ tô bóng OSL chưa được hỗ trợ trên tất cả các chương trình phụ trợ nền GPU đâu nhé"
+"Lưu ý: bộ tô bóng OSL chưa được hỗ trợ trên toàn bộ các chương trình phụ trợ nền GPU đâu nhé"
 
 #. :src: bpy.types.ShaderNodeScript.bytecode
 msgid "Bytecode"
@@ -82287,7 +82287,7 @@ msgstr "Bảng điều khiển gốc"
 
 #. :src: bpy.types.NodeTreeInterface.root_panel
 msgid "Root panel containing all items not directly parented to another panel"
-msgstr "Bảng gốc chứa tất cả các mục không trực tiếp là con của một bảng khác"
+msgstr "Bảng gốc chứa toàn bộ các mục không trực tiếp là con của một bảng khác"
 
 #. :src: bpy.types.NodeTreeInterfaceItem
 #. :src: bpy.types.NodeTreeInterfacePanel
@@ -82300,7 +82300,7 @@ msgstr "Mục trong một giao diện cây nút"
 
 #. :src: bpy.types.NodeTreeInterfaceItem.index
 msgid "Global index of the item among all items in the interface"
-msgstr "Chỉ Số toàn cầu của mục trong số tất cả các mục trong giao diện"
+msgstr "Chỉ Số toàn cầu của mục trong số toàn bộ các mục trong giao diện"
 
 #. :src: bpy.types.NodeTreeInterfaceItem.item_type
 #. :src: bpy.types.NODE_OT_interface_item_new.item_type
@@ -83547,7 +83547,7 @@ msgstr "Xóa các Bộ Sưu Tập Xương Không Sử Dụng Đến"
 
 #. :src: bpy.types.ARMATURE_OT_collection_show_all
 msgid "Show all bone collections"
-msgstr "Hiển thị tất cả các bộ sưu tập xương"
+msgstr "Hiển thị toàn bộ các bộ sưu tập xương"
 
 #. :src: bpy.types.ARMATURE_OT_collection_show_all
 #: scripts/startup/bl_ui/properties_data_grease_pencil.py:208
@@ -83569,7 +83569,7 @@ msgstr "Hủy Độc Tấu Toàn Bộ"
 
 #. :src: bpy.types.ARMATURE_OT_copy_bone_color_to_selected
 msgid "Copy the bone color of the active bone to all selected bones"
-msgstr "Sao chép màu xương của xương đang hoạt động sang tất cả các xương đã chọn"
+msgstr "Sao chép màu xương của xương đang hoạt động sang toàn bộ các xương đã chọn"
 
 #. :src: bpy.types.ARMATURE_OT_copy_bone_color_to_selected
 msgctxt "Operator"
@@ -84144,7 +84144,7 @@ msgstr "Đồng Bộ Hóa Kho Lưu Trữ Mở Rộng"
 
 #. :src: bpy.types.EXTENSIONS_OT_repo_sync_all
 msgid "Refresh the list of extensions for all the remote repositories"
-msgstr "Làm mới danh sách trình mở rộng cho tất cả các kho lưu trữ từ xa"
+msgstr "Làm mới danh sách trình mở rộng cho toàn bộ các kho lưu trữ từ xa"
 
 #. :src: bpy.types.EXTENSIONS_OT_repo_sync_all
 #: scripts/addons_core/bl_pkg/bl_extension_ui.py:364
@@ -84608,7 +84608,7 @@ msgstr "Sao Chép Cài Đặt"
 
 #. :src: bpy.types.NODE_OT_nw_del_unused
 msgid "Delete all nodes with unused outputs"
-msgstr "Xóa tất cả các nút có đầu ra không được sử dụng"
+msgstr "Xóa toàn bộ các nút có đầu ra không được sử dụng"
 
 #. :src: bpy.types.NODE_OT_nw_del_unused
 msgctxt "Operator"
@@ -85201,7 +85201,7 @@ msgstr "Xóa Bộ Lựa Chọn"
 #. :src: bpy.types.POSE_OT_selection_set_remove_bones
 msgctxt "Operator"
 msgid "Remove Selected Bones from All Sets"
-msgstr "Xóa Xương đã Chọn Khỏi Tất Cả các Bộ"
+msgstr "Xóa Xương đã Chọn Khỏi Toàn Bộ các Bộ"
 
 #. :src: bpy.types.POSE_OT_selection_set_select
 msgctxt "Operator"
@@ -89224,7 +89224,7 @@ msgstr "Thay thế bằng hành động trùng lặp"
 
 #. :src: bpy.types.ANIM_OT_replace_action_duplicate
 msgid "Duplicates the action of the active object and swaps all users of that action to that duplicate"
-msgstr "Sao chép hành động của đối tượng đang hoạt động và chuyển tất cả người dùng của hành động đó sang bản sao đó"
+msgstr "Sao chép hành động của đối tượng đang hoạt động và chuyển toàn bộ người dùng của hành động đó sang bản sao đó"
 
 #. :src: bpy.types.ANIM_OT_replace_action_new
 msgctxt "Operator"
@@ -89242,7 +89242,7 @@ msgstr "Chuyển đổi chế độ xoay"
 
 #. :src: bpy.types.ANIM_OT_rotation_mode_convert
 msgid "On all selected, change the rotation mode and convert any existing animation into that new mode"
-msgstr "Áp dụng cho tất cả các đối tượng đã chọn, thay đổi chế độ xoay và chuyển đổi bất kỳ hoạt ảnh hiện có nào sang chế độ mới đó"
+msgstr "Áp dụng cho toàn bộ các đối tượng đã chọn, thay đổi chế độ xoay và chuyển đổi bất kỳ hoạt ảnh hiện có nào sang chế độ mới đó"
 
 #. :src: bpy.types.ANIM_OT_rotation_mode_convert.bake
 msgid "Creates a key on every frame before conversion so interpolation is preserved in the new mode"
@@ -89672,7 +89672,7 @@ msgstr "Tên của xương cần tách ra khỏi bộ sưu tập; để trống 
 
 #. :src: bpy.types.ARMATURE_OT_copy_bone_color_to_selected.bone_type:'EDIT'
 msgid "Copy Bone colors from the active bone to all selected bones"
-msgstr "Sao chép màu Xương từ xương đang hoạt động sang tất cả các xương đã chọn"
+msgstr "Sao chép màu Xương từ xương đang hoạt động sang toàn bộ các xương đã chọn"
 
 #. :src: bpy.types.ARMATURE_OT_copy_bone_color_to_selected.bone_type:'POSE'
 #. :src: bpy.types.PoseBone
@@ -89681,7 +89681,7 @@ msgstr "Xương Tư Thế"
 
 #. :src: bpy.types.ARMATURE_OT_copy_bone_color_to_selected.bone_type:'POSE'
 msgid "Copy Pose Bone colors from the active pose bone to all selected pose bones"
-msgstr "Sao chép màu Xương Tư Thế từ xương tư thế đang hoạt động sang tất cả các xương tư thế đã chọn"
+msgstr "Sao chép màu Xương Tư Thế từ xương tư thế đang hoạt động sang toàn bộ các xương tư thế đã chọn"
 
 #. :src: bpy.types.ARMATURE_OT_delete
 msgctxt "Operator"
@@ -90078,7 +90078,7 @@ msgstr "Thêm các bộ màu được định nghĩa sẵn đi kèm với Rigify
 
 #. :src: bpy.types.ARMATURE_OT_rigify_apply_selection_colors
 msgid "Apply the active/selected colors above to all color sets below"
-msgstr "Áp dụng các màu đang hoạt động/được chọn ở trên cho tất cả các bộ màu bên dưới"
+msgstr "Áp dụng các màu đang hoạt động/được chọn ở trên cho toàn bộ các bộ màu bên dưới"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_collection_add_ui_row
 #. :src: bpy.types.ARMATURE_OT_rigify_collection_set_ui_row
@@ -90184,7 +90184,7 @@ msgstr "Xóa bộ màu đang hoạt động khỏi danh sách"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_color_set_remove_all
 msgid "Remove All Color Sets"
-msgstr "Xóa tất cả các bộ màu"
+msgstr "Xóa toàn bộ các bộ màu"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_upgrade_layers
 msgid "Upgrade the metarig from bone layers to bone collections"
@@ -97970,7 +97970,7 @@ msgstr "Ép Giữ các Kênh Cho Xương"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_optimize_animation_keep_anim_armature
 msgid "If all keyframes are identical in a rig, force keeping the minimal animation. When off, all possible channels for the bones will be exported, even if empty (minimal animation, 2 keyframes)"
-msgstr "Nếu toàn bộ các khung khóa đều giống hệt nhau trong một giàn điều khiển thì sự ép buộc sẽ duy trì hoạt họa ở mức tối thiểu. Khi tắt đi thì tất cả các kênh khả dĩ dành cho xương đều sẽ được xuất khẩu hết, ngay cả khi trống rỗng (hoạt họa tối thiểu, 2 khung khóa)"
+msgstr "Nếu toàn bộ các khung khóa đều giống hệt nhau trong một giàn điều khiển thì sự ép buộc sẽ duy trì hoạt họa ở mức tối thiểu. Khi tắt đi thì toàn bộ các kênh khả dĩ dành cho xương đều sẽ được xuất khẩu hết, ngay cả khi trống rỗng (hoạt họa tối thiểu, 2 khung khóa)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_optimize_animation_keep_anim_object
 msgid "Force Keeping Channel for Objects"
@@ -97978,7 +97978,7 @@ msgstr "Ép Giữ Kênh Cho các Đối Tượng"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_optimize_animation_keep_anim_object
 msgid "If all keyframes are identical for object transformations, force keeping the minimal animation"
-msgstr "Nếu tất cả các khung khóa biến hóa đối tượng là giống hệt nhau thì bắt buộc duy trì hoạt họa ở mức tối thiểu"
+msgstr "Nếu toàn bộ các khung khóa biến hóa đối tượng là giống hệt nhau thì bắt buộc duy trì hoạt họa ở mức tối thiểu"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_optimize_animation_size
 msgid "Optimize Animation Size"
@@ -100134,11 +100134,11 @@ msgstr "Xác định đối tượng mà thao tác sẽ loại bỏ"
 
 #. :src: bpy.types.GRAPH_OT_fmodifier_delete.mode:'ALL'
 msgid "Remove All"
-msgstr "Xoá tất cả"
+msgstr "Xoá toàn bộ"
 
 #. :src: bpy.types.GRAPH_OT_fmodifier_delete.mode:'ALL'
 msgid "Remove all modifiers from the selected F-Curves"
-msgstr "Xóa tất cả các bộ điều chỉnh khỏi các đường cong F đã chọn"
+msgstr "Xóa toàn bộ các bộ điều chỉnh khỏi các đường cong F đã chọn"
 
 #. :src: bpy.types.GRAPH_OT_fmodifier_delete.mode:'FIRST'
 msgid "Remove First"
@@ -100475,7 +100475,7 @@ msgstr "Lựa Chọn Đường Cong"
 
 #. :src: bpy.types.GRAPH_OT_select_box.use_curve_selection
 msgid "Allow selecting all the keyframes of a curve by selecting the calculated F-curve"
-msgstr "Cho phép lựa chọn tất cả các khung khóa của một đường cong bằng cách chọn đường cong-F đã được tính toán"
+msgstr "Cho phép lựa chọn toàn bộ các khung khóa của một đường cong bằng cách chọn đường cong-F đã được tính toán"
 
 #. :src: bpy.types.GRAPH_OT_select_circle.use_curve_selection
 #. :src: bpy.types.GRAPH_OT_select_lasso.use_curve_selection
@@ -101169,7 +101169,7 @@ msgstr "Toàn Bộ các Khung Hình Đang Hoạt Động"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_delete_frame.type:'ALL_FRAMES'
 msgid "Delete active frames for all layers"
-msgstr "Xóa các khung hình đang hoạt động cho tất cả các tầng lớp"
+msgstr "Xóa các khung hình đang hoạt động cho toàn bộ các tầng lớp"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_dissolve
 #: scripts/startup/bl_ui/space_node.py:803
@@ -101323,7 +101323,7 @@ msgstr "Chèn thêm một khung hình trống rỗng vào khung hình của cả
 
 #. :src: bpy.types.GREASE_PENCIL_OT_insert_blank_frame.all_layers
 msgid "Insert a blank frame in all editable layers"
-msgstr "Chèn thêm một khung hình trống rỗng vào tất cả các tầng lớp có thể chỉnh sửa được"
+msgstr "Chèn thêm một khung hình trống rỗng vào toàn bộ các tầng lớp có thể chỉnh sửa được"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate
 msgctxt "Operator"
@@ -102304,7 +102304,7 @@ msgstr "Góc Cắt Vát"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_set_corner_type.miter_angle
 msgid "All corners sharper than the Miter angle will be cut flat"
-msgstr "Tất cả các góc nhọn hơn góc Cắt Vát sẽ được cắt phẳng"
+msgstr "Toàn bộ các góc nhọn hơn góc Cắt Vát sẽ được cắt phẳng"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_set_curve_resolution
 #: scripts/startup/bl_ui/space_view3d.py:8558
@@ -109158,11 +109158,11 @@ msgstr "Thêm một nút Đầu Vào Nhóm với các ổ cắm đã chọn vào
 
 #. :src: bpy.types.NODE_OT_add_group_input_node.all_panel_contents
 msgid "All Panel Contents"
-msgstr "Tất cả nội dung bảng điều khiển"
+msgstr "Toàn bộ nội dung bảng điều khiển"
 
 #. :src: bpy.types.NODE_OT_add_group_input_node.all_panel_contents
 msgid "Include sockets in all selected panels, even if they have a panel toggle"
-msgstr "Bao gồm các cổng trong tất cả các bảng điều khiển đã chọn, ngay cả khi các bảng điều khiển đó có công tắc bật/tắt"
+msgstr "Bao gồm các cổng trong toàn bộ các bảng điều khiển đã chọn, ngay cả khi các bảng điều khiển đó có công tắc bật/tắt"
 
 #. :src: bpy.types.NODE_OT_add_group_input_node.only_selected_sockets
 msgid "Only Selected Sockets"
@@ -114102,7 +114102,7 @@ msgstr "Xóa Hình Mẫu"
 
 #. :src: bpy.types.OBJECT_OT_shape_key_clear
 msgid "Reset the weights of all shape keys to 0 or to the closest value respecting the limits"
-msgstr "Đặt lại trọng lượng của tất cả các hình mẫu về 0 hoặc về giá trị gần nhất theo giới hạn"
+msgstr "Đặt lại trọng lượng của toàn bộ các hình mẫu về 0 hoặc về giá trị gần nhất theo giới hạn"
 
 #. :src: bpy.types.OBJECT_OT_shape_key_copy
 msgctxt "Operator"
@@ -115585,7 +115585,7 @@ msgstr "Thao Tác Thư Viện"
 
 #. :src: bpy.types.OUTLINER_OT_lib_operation.type:'DELETE'
 msgid "Delete this library and all its items"
-msgstr "Xóa thư viện này và tất cả các mục của nó"
+msgstr "Xóa thư viện này và toàn bộ các mục của nó"
 
 #. :src: bpy.types.OUTLINER_OT_lib_operation.type:'RELOCATE'
 msgid "Relocate"
@@ -117316,7 +117316,7 @@ msgstr "Thay Thế bằng Lựa Chọn"
 
 #. :src: bpy.types.POSELIB_OT_asset_modify.mode:'REPLACE'
 msgid "Completely replace all channels in the pose asset with the current selection"
-msgstr "Thay thế hoàn toàn tất cả các kênh trong tài sản tư thế bằng lựa chọn hiện tại"
+msgstr "Thay thế hoàn toàn toàn bộ các kênh trong tài sản tư thế bằng lựa chọn hiện tại"
 
 #. :src: bpy.types.POSELIB_OT_asset_modify.mode:'ADD'
 msgid "Add Selected Bones"
@@ -117939,7 +117939,7 @@ msgstr "Toàn bộ các xương bị ảnh hưởng bởi Bộ Khóa đang hoạ
 
 #. :src: bpy.types.POSE_OT_select_grouped.type:'CHILDREN'
 msgid "Select all children of currently selected bones"
-msgstr "Chọn tất cả các con cái của xương hiện đang được chọn"
+msgstr "Chọn toàn bộ các con cái của xương hiện đang được chọn"
 
 #. :src: bpy.types.POSE_OT_select_grouped.type:'CHILDREN_IMMEDIATE'
 msgid "Select direct children of currently selected bones"
@@ -117956,7 +117956,7 @@ msgstr "Chọn phụ huynh của xương hiện đang được chọn"
 
 #. :src: bpy.types.POSE_OT_select_grouped.type:'SIBLINGS'
 msgid "Select all bones that have the same parent as currently selected bones"
-msgstr "Chọn tất cả các xương có cùng phụ huynh với các xương hiện đang được chọn"
+msgstr "Chọn toàn bộ các xương có cùng phụ huynh với các xương hiện đang được chọn"
 
 #. :src: bpy.types.POSE_OT_select_linked
 #. :src: bpy.types.POSE_OT_select_linked_pick
@@ -118519,7 +118519,7 @@ msgstr "Chuỗi hình ảnh"
 
 #. :src: bpy.types.RENDER_OT_generate_texture_cache.generate_sequences
 msgid "Generate texture cache files for all frames of image sequences"
-msgstr "Tạo các tập tin bộ nhớ đệm kết cấu cho tất cả các khung hình của chuỗi hình ảnh"
+msgstr "Tạo các tập tin bộ nhớ đệm kết cấu cho toàn bộ các khung hình của chuỗi hình ảnh"
 
 #. :src: bpy.types.RENDER_OT_opengl
 msgctxt "Operator"
@@ -120689,7 +120689,7 @@ msgstr "Khởi Thủy Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init
 msgid "Initializes all face sets in the mesh"
-msgstr "Khởi tạo tất cả tập hợp mặt trong khung lưới"
+msgstr "Khởi tạo toàn bộ tập hợp mặt trong khung lưới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'LOOSE_PARTS'
 msgid "Face Sets from Loose Parts"
@@ -121047,7 +121047,7 @@ msgstr "Nới Lỏng Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_mesh_filter.type:'RELAX_FACE_SETS'
 msgid "Smooth the edges of all the face sets"
-msgstr "Làm mượt các cạnh của tất cả các tập hợp mặt"
+msgstr "Làm mượt các cạnh của toàn bộ các tập hợp mặt"
 
 #. :src: bpy.types.SCULPT_OT_mesh_filter.type:'SURFACE_SMOOTH'
 msgctxt "Operator"
@@ -121638,7 +121638,7 @@ msgstr "Bỏ Qua Lựa Chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_box_blade.ignore_selection
 msgid "In box blade mode, make cuts to all strips, even if they are not selected"
-msgstr "Trong chế độ dao cắt hình hộp, cắt tất cả các dải, kể cả khi chúng không được chọn"
+msgstr "Trong chế độ dao cắt hình hộp, cắt toàn bộ các dải, kể cả khi chúng không được chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_box_blade.remove_gaps
 msgid "Remove Gaps"
@@ -122271,7 +122271,7 @@ msgstr "Thêm hình ảnh dưới dạng các dải riêng lẻ, trừ khi tên 
 
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add.image_import_type:'SEQUENCE'
 msgid "Import all selected images as a single image sequence. The sequence of images does not have to match Blender's numbered sequence pattern, so placeholders cannot be inferred"
-msgstr "Nhập khẩu tất cả các hình ảnh đã chọn thành một trình tự hình ảnh duy nhất. Chuỗi hình ảnh không nhất thiết phải khớp với mẫu chuỗi đánh số của Blender, vì vậy không thể tự suy ra các phần giữ chỗ (placeholders) được"
+msgstr "Nhập khẩu toàn bộ các hình ảnh đã chọn thành một trình tự hình ảnh duy nhất. Chuỗi hình ảnh không nhất thiết phải khớp với mẫu chuỗi đánh số của Blender, vì vậy không thể tự suy ra các phần giữ chỗ (placeholders) được"
 
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add.image_import_type:'INDIVIDUAL'
 msgid "Individual Images"
@@ -122468,7 +122468,7 @@ msgstr "Đổi đầu vào của dải hiệu ứng"
 
 #. :src: bpy.types.SEQUENCER_OT_rebuild_proxy
 msgid "Rebuild all selected proxies"
-msgstr "Tái tạo tất cả các proxy đã chọn"
+msgstr "Tái tạo toàn bộ các proxy đã chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_refresh_all
 msgctxt "Operator"
@@ -122758,7 +122758,7 @@ msgstr "Làm cho lựa chọn hình hộp truyền xuyên qua và trượt đẩ
 
 #. :src: bpy.types.SEQUENCER_OT_select_by_type
 msgid "Select all strips that are of a type"
-msgstr "Chọn tất cả các dải có cùng loại"
+msgstr "Chọn toàn bộ các dải có cùng loại"
 
 #. :src: bpy.types.SEQUENCER_OT_select_by_type.type:'MOVIE'
 #: source/blender/editors/interface/regions/interface_region_tooltip.cc:1799
@@ -122795,7 +122795,7 @@ msgstr "Trực Quan"
 
 #. :src: bpy.types.SEQUENCER_OT_select_by_type.type:'VISUAL'
 msgid "All strips that can produce an image in the preview, which includes everything but sound strips"
-msgstr "Tất cả các dải có thể tạo ra hình ảnh trong cửa sổ duyệt trước, bao gồm mọi thứ trừ các dải âm thanh"
+msgstr "Toàn bộ các dải có thể tạo ra hình ảnh trong cửa sổ duyệt trước, bao gồm mọi thứ trừ các dải âm thanh"
 
 #. :src: bpy.types.SEQUENCER_OT_select_by_type.use_active_channel
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.use_active_channel
@@ -122817,7 +122817,7 @@ msgstr "Chọn toàn bộ các dải được nhóm lại tùy theo các tính c
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.type:'TYPE'
 msgid "Select all strips of the same specific type as the active strip"
-msgstr "Chọn tất cả các dải có cùng loại cụ thể với dải đang hoạt động"
+msgstr "Chọn toàn bộ các dải có cùng loại cụ thể với dải đang hoạt động"
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.type:'DATA'
 msgid "Select strips referencing the same source data as the active strip, with matching file directory, scene, clip, or mask"
@@ -122936,7 +122936,7 @@ msgstr "Chọn các dải nằm tương đối với khung hình hiện tại"
 
 #. :src: bpy.types.SEQUENCER_OT_select_side_of_frame.side
 msgid "Whether to select all strips to the left or right of the current frame, or just those intersecting with it"
-msgstr "Chọn tất cả các dải nằm bên trái hoặc bên phải của khung hình hiện tại, hay chỉ những dải giao nhau với khung hình đó"
+msgstr "Chọn toàn bộ các dải nằm bên trái hoặc bên phải của khung hình hiện tại, hay chỉ những dải giao nhau với khung hình đó"
 
 #. :src: bpy.types.SEQUENCER_OT_select_side_of_frame.side:'LEFT'
 msgid "Select to the left of the current frame"
@@ -123131,7 +123131,7 @@ msgstr "Tên của bộ điều chỉnh cần sao chép. Nếu để trống th�
 
 #. :src: bpy.types.SEQUENCER_OT_strip_modifier_copy.type
 msgid "Whether to replace all modifiers on the selected strips or append to their existing modifier stack"
-msgstr "Xác định xem có thay thế tất cả các bộ điều chỉnh trên các dải đã chọn hay thêm vào chồng bộ điều chỉnh hiện có của chúng"
+msgstr "Xác định xem có thay thế toàn bộ các bộ điều chỉnh trên các dải đã chọn hay thêm vào chồng bộ điều chỉnh hiện có của chúng"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_modifier_copy.type:'REPLACE'
 msgid "Replace modifiers in destination"
@@ -125667,7 +125667,7 @@ msgstr "Chọn Phạm Vi"
 
 #. :src: bpy.types.UI_OT_view_item_select.range_select
 msgid "Select all between clicked and active items"
-msgstr "Chọn tất cả các mục nằm giữa mục đã nhấp vào và các mục đang hoạt động"
+msgstr "Chọn toàn bộ các mục nằm giữa mục đã nhấp vào và các mục đang hoạt động"
 
 #. :src: bpy.types.UI_OT_view_scroll
 msgctxt "Operator"
@@ -129063,7 +129063,7 @@ msgstr "Áp dụng đơn vị của cảnh hiện tại (như được xác đ�
 
 #. :src: bpy.types.WM_OT_id_linked_relocate
 msgid "Relocate a linked ID, i.e. select another ID to link, and remap its local usages to that newly linked data-block). Currently only designed as an internal operator, not directly exposed to the user"
-msgstr "Thay thế một ID liên kết — tức là chọn một ID khác để liên kết, và ánh xạ lại tất cả các chỗ sử dụng ID cũ sang ID mới. Hiện tại chỉ được thiết kế để sử dụng nội bộ mà thôi, không hiển thị trực tiếp cho người dùng"
+msgstr "Thay thế một ID liên kết — tức là chọn một ID khác để liên kết, và ánh xạ lại toàn bộ các chỗ sử dụng ID cũ sang ID mới. Hiện tại chỉ được thiết kế để sử dụng nội bộ mà thôi, không hiển thị trực tiếp cho người dùng"
 
 #. :src: bpy.types.WM_OT_id_linked_relocate.id_session_uid
 msgid "Linked ID Session UID"
@@ -149660,7 +149660,7 @@ msgstr "Hiển Thị Kênh"
 
 #. :src: bpy.types.SpaceSequenceEditor.display_channel
 msgid "Preview all channels less than or equal to this value. 0 shows every channel, and negative values climb that many meta-strip levels if applicable, showing every channel there."
-msgstr "Duyệt trước tất cả các kênh có giá trị nhỏ hơn hoặc bằng giá trị này. 0 hiển thị mọi kênh. Nếu dùng giá trị âm, Blender sẽ lùi ra ngoài số cấp tương ứng trong các dải Meta lồng nhau, nếu có, rồi hiển thị mọi kênh tại cấp đó."
+msgstr "Duyệt trước toàn bộ các kênh có giá trị nhỏ hơn hoặc bằng giá trị này. 0 hiển thị mọi kênh. Nếu dùng giá trị âm, Blender sẽ lùi ra ngoài số cấp tương ứng trong các dải Meta lồng nhau, nếu có, rồi hiển thị mọi kênh tại cấp đó."
 
 #. :src: bpy.types.SpaceSequenceEditor.display_mode
 msgid "View mode to use for displaying sequencer output"
@@ -155949,7 +155949,7 @@ msgstr "Vẽ Nét Ở Đằng Sau"
 
 #. :src: bpy.types.ToolSettings.use_gpencil_draw_onback
 msgid "New strokes are drawn below of all strokes in the layer"
-msgstr "Các nét mới được vẽ bên dưới tất cả các nét vẽ trong tầng lớp"
+msgstr "Các nét mới được vẽ bên dưới toàn bộ các nét vẽ trong tầng lớp"
 
 #. :src: bpy.types.ToolSettings.use_gpencil_select_mask_point
 #. :src: bpy.types.ToolSettings.use_gpencil_select_mask_segment
@@ -163261,7 +163261,7 @@ msgstr "Toàn Bộ các Kho Lưu Trữ"
 
 #: scripts/addons_core/bl_pkg/__init__.py:959
 msgid "Show extensions from all repositories"
-msgstr "Hiển thị các tiện ích mở rộng từ tất cả các kho lưu trữ"
+msgstr "Hiển thị các tiện ích mở rộng từ toàn bộ các kho lưu trữ"
 
 #: scripts/addons_core/bl_pkg/__init__.py:962
 msgid "Only show extensions from this repository"
@@ -163898,7 +163898,7 @@ msgstr "Kiểm Tra các Bản Cập Nhật Tiện Ích Mở Rộng{:s}"
 #: scripts/addons_core/bl_pkg/bl_extension_utils.py:1155
 #, python-brace-format
 msgid "All Extensions Up-to-date{:s}"
-msgstr "Tất cả tiện ích mở rộng đều đã được cập nhật{:s}"
+msgstr "Toàn bộ tiện ích mở rộng đều đã được cập nhật{:s}"
 
 #: scripts/addons_core/bl_pkg/bl_extension_utils.py:1153
 #, python-brace-format
@@ -166160,12 +166160,12 @@ msgstr "Xương {:s} có một tham chiếu tới bộ sưu tập {:s} bị hỏ
 
 #: scripts/addons_core/ui_translate/settings.py:169
 msgid "WARNING: preferences are lost when add-on is disabled, be sure to use \"Save Persistent\" if you want to keep your settings!"
-msgstr "Cảnh Cáo: Cài Đặt Sở Thích sẽ bị mất đi khi trình bổ sung bị vô hiệu hóa (tắt đi). Nếu bạn muốn duy trì các sắp đặt của mình thì nên sử dụng \"Lưu Ổn Định\" (Save Persistent)!"
+msgstr "Cảnh Cáo: Cài Đặt Sở Thích sẽ bị mất đi khi trình bổ sung bị vô hiệu hóa (tắt đi). Nếu bạn muốn duy trì các sắp đặt của mình thì nên sử dụng \"Lưu bản Duy Trì Lâu Dài\" (Save Persistent)!"
 
 #: scripts/addons_core/ui_translate/settings.py:186
 msgctxt "Operator"
 msgid "Save Persistent To..."
-msgstr "Lưu Ổn Định Vào..."
+msgstr "Lưu bản Duy Trì Lâu Dài Vào..."
 
 #: scripts/addons_core/ui_translate/settings.py:187
 msgctxt "Operator"
@@ -178939,7 +178939,7 @@ msgstr "Cặp Hành Động cũ/mới không hợp lệ ('%s' / '%s')"
 #: source/blender/editors/animation/anim_ops.cc:1791
 #, python-format
 msgid "Multiple users of an action and not all were selected: %s"
-msgstr "Hành Động có nhiều người dùng nhưng không phải tất cả đều đã được chọn: %s"
+msgstr "Hành Động có nhiều người dùng nhưng không phải toàn bộ đều đã được chọn: %s"
 
 #: source/blender/editors/animation/anim_ops.cc:1798
 #, python-format
@@ -179547,7 +179547,7 @@ msgstr "Công Cụ Trượt Đẩy"
 
 #: source/blender/editors/armature/pose_slide.cc:789
 msgid "All Axes"
-msgstr "Tất cả các trục"
+msgstr "Toàn bộ các trục"
 
 #: source/blender/editors/armature/pose_slide.cc:806
 msgid "Bone Visibility"
@@ -180519,7 +180519,7 @@ msgstr "Nướng Mỹ Thuật Đường Nét cho toàn bộ các đối tượng
 
 #: source/blender/editors/grease_pencil/intern/grease_pencil_lineart.cc:541
 msgid "Clear all strokes in all Grease Pencil object"
-msgstr "Xóa tất cả các nét vẽ trong tất cả các đối tượng Grease Pencil"
+msgstr "Xóa toàn bộ các nét vẽ trong tất cả các đối tượng Grease Pencil"
 
 #: source/blender/editors/grease_pencil/intern/grease_pencil_lineart.cc:494
 msgid "All Line Art objects are now cleared of bakes"
@@ -182304,7 +182304,7 @@ msgstr "Ngừng chơi hoạt họa"
 
 #: source/blender/editors/interface/templates/interface_template_running_jobs.cc:378
 msgid "Cancel all asset downloads"
-msgstr "Hủy tất cả các lần tải xuống tài sản"
+msgstr "Hủy toàn bộ các lần tải xuống tài sản"
 
 #: source/blender/editors/interface/templates/interface_template_running_jobs.cc:249
 msgid "Canceling..."
@@ -184541,7 +184541,7 @@ msgstr ""
 
 #: source/blender/editors/object/object_shapekey.cc:882
 msgid "Lock all shape keys of the active object"
-msgstr "Khóa tất cả các hình mẫu của đối tượng đang hoạt động"
+msgstr "Khóa toàn bộ các hình mẫu của đối tượng đang hoạt động"
 
 #: source/blender/editors/object/object_shapekey.cc:885
 msgid "Unlock all shape keys of the active object"
@@ -197130,7 +197130,7 @@ msgstr "Viết hoa"
 
 #: source/blender/nodes/function/nodes/node_fn_set_string_case.cc:27
 msgid "Convert all characters to uppercase"
-msgstr "Chuyển đổi tất cả các ký tự sang chữ in hoa"
+msgstr "Chuyển đổi toàn bộ các ký tự sang chữ in hoa"
 
 #: source/blender/nodes/function/nodes/node_fn_set_string_case.cc:31
 msgid "Lowercase"
@@ -197138,7 +197138,7 @@ msgstr "Chữ thường"
 
 #: source/blender/nodes/function/nodes/node_fn_set_string_case.cc:32
 msgid "Convert all characters to lowercase"
-msgstr "Chuyển đổi tất cả các ký tự sang chữ thường"
+msgstr "Chuyển đổi toàn bộ các ký tự sang chữ thường"
 
 #: source/blender/nodes/function/nodes/node_fn_split_string.cc:17
 msgid "Separator"
@@ -197356,7 +197356,7 @@ msgstr "Khung hình {} - {}"
 
 #: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:52
 msgid "How many times to blur the values for all elements"
-msgstr "Số lần làm nhòe mờ các giá trị cho tất cả các phần tử"
+msgstr "Số lần làm nhòe mờ các giá trị cho toàn bộ các phần tử"
 
 #. :src: Socket description from node group Smooth Geometry, file geometry_nodes_essentials.blend
 #: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:59
@@ -198554,7 +198554,7 @@ msgstr "Thuộc tính trên hình học ở trên"
 
 #: source/blender/nodes/geometry/nodes/node_geo_foreach_geometry_element.cc:306
 msgid "Geometry generated in the current iteration. Will be joined with geometries from all other iterations"
-msgstr "Hình học sinh tạo ra trong lần lặp lại hiện tại. Sẽ được kết hợp với hình học từ tất cả các lần lặp lại khác"
+msgstr "Hình học sinh tạo ra trong lần lặp lại hiện tại. Sẽ được kết hợp với hình học từ toàn bộ các lần lặp lại khác"
 
 #: source/blender/nodes/geometry/nodes/node_geo_foreach_geometry_element.cc:309
 msgid "Result of joining generated geometries from each iteration"
@@ -198854,7 +198854,7 @@ msgstr "Chuyển các ô thể tích tử và ô nền không hoạt động th�
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_prune.cc:51
 msgid "Turn regions where all voxels have the same value and active state (within a tolerance threshold) into inactive background tiles"
-msgstr "Chuyển các vùng mà tất cả các ô thể tích tử đều có cùng giá trị và trạng thái hoạt động (trong phạm vi ngưỡng dung sai) thành các ô nền không hoạt động"
+msgstr "Chuyển các vùng mà toàn bộ các ô thể tích tử đều có cùng giá trị và trạng thái hoạt động (trong phạm vi ngưỡng dung sai) thành các ô nền không hoạt động"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_prune.cc:57
 msgid "Replace inactive tiles with inactive nodes. Faster than tolerance-based pruning, useful for cases like narrow-band SDF grids with only inside or outside background values."
@@ -199488,7 +199488,7 @@ msgstr "Độ lệch sang bên phải của điểm đến của cạnh, nhìn t
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:81
 msgid "Offset per vertex for vertex bevel (all edges)"
-msgstr "Độ lệch trên mỗi đỉnh cho hiệu ứng vát đỉnh (tất cả các cạnh)"
+msgstr "Độ lệch trên mỗi đỉnh cho hiệu ứng vát đỉnh (toàn bộ các cạnh)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:85
 msgid "Use a miter for corner"
@@ -199532,7 +199532,7 @@ msgstr "Các lựa chọn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_face_group_boundaries.cc:18
 msgid "An identifier for the group of each face. All contiguous faces with the same value are in the same region"
-msgstr "Một chỉ danh cho nhóm của mỗi mặt. Tất cả các mặt tiếp nối, có cùng giá trị, đều nằm trong cùng một vùng"
+msgstr "Một chỉ danh cho nhóm của mỗi mặt. Toàn bộ các mặt tiếp nối, có cùng giá trị, đều nằm trong cùng một vùng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_face_group_boundaries.cc:24
 msgid "The edges that lie on the boundaries between the different face groups"
@@ -200290,7 +200290,7 @@ msgstr "Đổi tên một thuộc tính duy nhất thành tên thuộc tính đ�
 
 #: source/blender/nodes/geometry/nodes/node_geo_rename_attribute.cc:29
 msgid "Rename all attributes with the provided prefix"
-msgstr "Đổi tên tất cả các thuộc tính bằng tiền tố đã được cung cấp"
+msgstr "Đổi tên toàn bộ các thuộc tính bằng tiền tố đã được cung cấp"
 
 #: source/blender/nodes/geometry/nodes/node_geo_repeat.cc:53
 msgid "Repeat Items"
@@ -200393,11 +200393,11 @@ msgstr "Thời gian (tính bằng giây) của âm thanh cần lấy mẫu tại
 
 #: source/blender/nodes/geometry/nodes/node_geo_sample_sound_frequencies.cc:73
 msgid "Mix all channels before sampling the sound (e.g. stereo to mono)"
-msgstr "Trộn tất cả các kênh trước khi lấy mẫu âm thanh (ví dụ: chuyển từ âm thanh nổi sang âm thanh đơn âm)"
+msgstr "Trộn toàn bộ các kênh trước khi lấy mẫu âm thanh (ví dụ: chuyển từ âm thanh nổi sang âm thanh đơn âm)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sample_sound_frequencies.cc:94
 msgid "The channel to sample unless 'All Channels' is checked"
-msgstr "Kênh cần lấy mẫu, trừ khi tùy chọn 'Tất cả các kênh' đã được chọn"
+msgstr "Kênh cần lấy mẫu, trừ khi tùy chọn 'Toàn bộ các kênh' đã được chọn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sample_sound_frequencies.cc:100
 msgid "Lower bound of the sampled frequency range"
@@ -200978,7 +200978,7 @@ msgstr "Danh sách các tên thuộc tính (không) cần chuyển. Cho phép s�
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:75
 msgid "Transfer all attributes except the ones matching any of the names"
-msgstr "Chuyển tất cả các thuộc tính, trừ những thuộc tính trùng khớp với bất kỳ tên nào trong số các tên sau"
+msgstr "Chuyển toàn bộ các thuộc tính, trừ những thuộc tính trùng khớp với bất kỳ tên nào trong số các tên sau"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:33
 msgid "Target IDs"
@@ -202205,7 +202205,7 @@ msgid ""
 "Spot lights: Cutoff mask and spot attenuation.\n"
 "Sun lights: 1.0"
 msgstr ""
-"Tất cả đèn chiếu sáng cục bộ: Mặt nạ để làm mịn đường cắt ánh sáng.\n"
+"Toàn bộ đèn chiếu sáng cục bộ: Mặt nạ để làm mịn đường cắt ánh sáng.\n"
 "Đèn chiếu điểm: Mặt nạ cắt ánh sáng và độ suy giảm ánh sáng điểm.\n"
 "Ánh sáng mặt trời: 1,0"
 

@@ -726,7 +726,7 @@ msgstr "Đường Cong-F của Hành Động"
 
 #. :src: bpy.types.ActionFCurves
 msgid "Collection of action F-Curves"
-msgstr "Nhóm các Đường Cong-F của hành động"
+msgstr "Bộ sưu tập các Đường Cong-F của hành động"
 
 #. :src: bpy.types.ActionGroup
 msgid "Action Group"
@@ -1154,7 +1154,7 @@ msgstr "Trình Bổ Sung"
 
 #. :src: bpy.types.Addon
 msgid "Python add-ons to be loaded automatically"
-msgstr "Chương trình bổ sung Python sẽ được nạp tự động"
+msgstr "Các trình bổ sung Python sẽ được nạp tự động"
 
 #. :src: bpy.types.Addon.module
 #. :src: bpy.types.PREFERENCES_OT_addon_disable.module
@@ -1176,7 +1176,7 @@ msgstr "Cài Đặt Sở Thích Trình Bổ Sung"
 
 #. :src: bpy.types.BlenderIdPreferences.blender_id_password
 msgid "Password"
-msgstr "Mật Mã"
+msgstr "Mật Khẩu"
 
 #. :src: bpy.types.BlenderIdPreferences.blender_id_username
 msgid "E-mail address"
@@ -1213,7 +1213,7 @@ msgstr "Thư Viện Fribidi"
 
 #. :src: bpy.types.UI_AP_i18n_settings.FRIBIDI_LIB
 msgid "The FriBidi C compiled library (.so under Linux, .dll under windows...), you’ll likely have to edit it if you’re under Windows, e.g. using the one included in svn's libraries repository"
-msgstr "Thư viện đã biên dịch C Fribidi (.so cho linux, .dll cho windows…), nếu sử dụng Windows, bạn có thể sẽ phải chỉnh sửa cái này, chẳng hạn dùng cái nằm trong kho chứa (respository) thư viện của svn"
+msgstr "Thư viện đã biên dịch C FriBidi (.so cho linux, .dll cho windows…), nếu sử dụng Windows, bạn có thể sẽ phải chỉnh sửa cái này, chẳng hạn dùng cái nằm trong kho chứa (repository) thư viện của svn"
 
 #. :src: bpy.types.UI_AP_i18n_settings.GETTEXT_MSGFMT_EXECUTABLE
 msgid "Gettext 'msgfmt' executable"
@@ -1237,7 +1237,7 @@ msgstr "Đường Dẫn Nhập Khẩu"
 
 #. :src: bpy.types.UI_AP_i18n_settings.PY_SYS_PATHS
 msgid "Additional paths to add to sys.path (';' separated)"
-msgstr "Các đường dẫn khác để kèm vào sys.path (dùng dấu ';' để tách biệt chúng)"
+msgstr "Các đường dẫn khác để kèm vào sys.path (phân cách bằng dấu ';')"
 
 #. :src: bpy.types.UI_AP_i18n_settings.SOURCE_DIR
 msgid "Source Root"
@@ -1803,7 +1803,7 @@ msgstr "Rãnh NLA"
 
 #. :src: bpy.types.AnimData.nla_tracks
 msgid "NLA Tracks (i.e. Animation Layers)"
-msgstr "Những rãnh NLA (ví dụ: các Tầng Lớp Hoạt Họa)"
+msgstr "Những rãnh NLA (tức là các Tầng Hoạt Họa)"
 
 #. :src: bpy.types.AnimData.use_nla
 msgid "NLA Evaluation Enabled"
@@ -8007,7 +8007,7 @@ msgstr "Mực"
 
 #. :src: bpy.types.BrushGpencilSettings.gpencil_paint_icon:'INKNOISE'
 msgid "Ink Noise"
-msgstr "Huyên Náo Mực"
+msgstr "Nhiễu Mực"
 
 #. :src: bpy.types.BrushGpencilSettings.gpencil_paint_icon:'BLOCK'
 msgid "Block"
@@ -12467,7 +12467,7 @@ msgstr "Dùng Phong Bao"
 
 #. :src: bpy.types.ArmatureConstraint.use_bone_envelopes
 msgid "Multiply weights by envelope for all bones, instead of acting like Vertex Group based blending. The specified weights are still used, and only the listed bones are considered"
-msgstr "Nhân quyền lượng với bao bì cho tất cả xương, thay thế làm như uốn cong cơ sở Nhóm Đỉnh. Quyển lượng xác định vẫn được sử dụng, nhưng chỉ áp dụng cho xương trong danh sách"
+msgstr "Nhân quyền lượng với bao bì cho toàn bộ xương, thay thế làm như uốn cong cơ sở Nhóm Đỉnh. Quyển lượng xác định vẫn được sử dụng, nhưng chỉ áp dụng cho xương trong danh sách"
 
 #. :src: bpy.types.ArmatureConstraint.use_current_location
 msgid "Use Current Location"
@@ -19542,7 +19542,7 @@ msgstr "Kéo dài/nhắc lại trình tự khung khóa một cách tuần hoàn"
 #. :src: bpy.types.NLA_OT_fmodifier_add.type:'NOISE'
 msgctxt "Action"
 msgid "Noise"
-msgstr "Nhiễu"
+msgstr "Tạo Nhiễu"
 
 #. :src: bpy.types.FModifier.type:'NOISE'
 #. :src: bpy.types.GRAPH_OT_fmodifier_add.type:'NOISE'
@@ -19868,7 +19868,7 @@ msgstr "Hạn chế phạm vi thời gian/giá trị sửa đổi của Đườn
 
 #. :src: bpy.types.FModifierNoise
 msgid "Noise F-Modifier"
-msgstr "Bộ Điều Chỉnh-F Gây Nhiễu Loạn"
+msgstr "Bộ Điều Chỉnh-F Tạo Nhiễu"
 
 #. :src: bpy.types.FModifierNoise
 msgid "Give randomness to the modified F-Curve"
@@ -22525,7 +22525,7 @@ msgstr "Phương Pháp Sinh Nhiễu"
 
 #. :src: bpy.types.FluidDomainSettings.noise_type
 msgid "Noise method which is used during the high-res simulation"
-msgstr "Phương pháp huyên náo được dùng cho mô phỏng độ phân giải cao"
+msgstr "Phương pháp nhiễu được dùng cho mô phỏng độ phân giải cao"
 
 #. :src: bpy.types.FluidDomainSettings.noise_type:'NOISEWAVE'
 msgid "Wavelet"
@@ -26119,7 +26119,7 @@ msgstr "Méo hóa điểm nét bằng dùng lưới rào"
 
 #. :src: bpy.types.GpencilModifier.type:'GP_NOISE'
 msgid "Add noise to strokes"
-msgstr "Tăng huyên náo trong nét"
+msgstr "Tăng nhiễu trong nét"
 
 #. :src: bpy.types.GpencilModifier.type:'GP_OFFSET'
 msgid "Change stroke location, rotation or scale"
@@ -27576,7 +27576,7 @@ msgstr "Phai mờ dần độ dày của nét vẽ đối với mỗi nét đư�
 
 #. :src: bpy.types.NoiseGpencilModifier
 msgid "Noise Modifier"
-msgstr "Cụ Sửa Đổi Huyên Náo"
+msgstr "Bộ Điều Chỉnh Tạo Nhiễu"
 
 #. :src: bpy.types.NoiseGpencilModifier
 msgid "Noise effect modifier"
@@ -27605,7 +27605,7 @@ msgstr "Lượng nhiễu áp dụng vào độ dày"
 
 #. :src: bpy.types.NoiseGpencilModifier.factor_uvs
 msgid "Amount of noise to apply uv rotation"
-msgstr "Mức huyên náo để áp dụng cho xoay UV"
+msgstr "Mức nhiễu để áp dụng cho xoay UV"
 
 #. :src: bpy.types.NoiseGpencilModifier.noise_offset
 msgid "Noise Offset"
@@ -27645,7 +27645,7 @@ msgstr "Số lượng bức trước được tính lại giá trị ngẫu nhi�
 
 #. :src: bpy.types.NoiseGpencilModifier.use_custom_curve
 msgid "Use a custom curve to define noise effect along the strokes"
-msgstr "Dùng một đường cong tùy chọn để xác định một hiệu ứng huyên náo trên các nét"
+msgstr "Dùng một đường cong tùy chọn để xác định một hiệu ứng nhiễu trên các nét"
 
 #. :src: bpy.types.OffsetGpencilModifier
 msgid "Offset Modifier"
@@ -28455,7 +28455,7 @@ msgstr "Phạm Vi Khung Hình"
 
 #. :src: bpy.types.Action.frame_range
 msgid "The final frame range of all F-Curves within this action"
-msgstr "Phạm vi khung hình cuối cùng của tất cả các Đường Cong-F nội trong hành động này"
+msgstr "Phạm vi khung hình cuối cùng của toàn bộ các Đường Cong-F nội trong hành động này"
 
 #. :src: bpy.types.Action.groups
 #. :src: bpy.types.LatticePoint.groups
@@ -31796,7 +31796,7 @@ msgstr "Tô Phủ Kín sau khi bị Biến Dạng"
 
 #. :src: bpy.types.Curve.use_fill_deform
 msgid "Fill curve after applying shape keys and all modifiers"
-msgstr "Tô phủ kín đường cong sau khi áp dụng các hình mẫu và tất cả các bộ điều chỉnh"
+msgstr "Tô phủ kín đường cong sau khi áp dụng các hình mẫu và toàn bộ các bộ điều chỉnh"
 
 #. :src: bpy.types.Curve.use_map_taper
 msgid "Map Taper"
@@ -34942,7 +34942,7 @@ msgstr "Vật Liệu sẽ phát bóng tối không trong suốt"
 
 #. :src: bpy.types.Material.shadow_method:'HASHED'
 msgid "Use noise to dither the binary visibility and use filtering to reduce the noise"
-msgstr "Sử dụng huyên náo cho đẩu động sự hiển thị nhị phận và sử dụng bộ lọc để giảm huyên náo"
+msgstr "Sử dụng nhiễu cho đẩu động sự hiển thị nhị phận và sử dụng bộ lọc để giảm nhiễu"
 
 #. :src: bpy.types.Material.show_transparent_back
 msgid "Show Backface"
@@ -35838,7 +35838,7 @@ msgstr "Hai Lượt"
 
 #. :src: bpy.types.CompositorNodeTree.use_two_pass
 msgid "Use two pass execution during editing: first calculate fast nodes, second pass calculate all nodes"
-msgstr "Sử dụng phương pháp thi hành lệnh hai lượt trong khi biên soạn: trước tiên tính các nút nhanh, lượt thứ hai tính tất cả các nút"
+msgstr "Sử dụng phương pháp thi hành lệnh hai lượt trong khi biên soạn: trước tiên tính các nút nhanh, lượt thứ hai tính toàn bộ các nút"
 
 #. :src: bpy.types.CompositorNodeTree.use_viewer_border
 msgid "Viewer Region"
@@ -55890,7 +55890,7 @@ msgstr "Chống Tràn Vãi"
 
 #. :src: bpy.types.CompositorNodeColorSpill.use_unspill
 msgid "Compensate all channels (differently) by hand"
-msgstr "Bù trừ một cách thủ công cho tất cả các kênh (riêng rẽ)"
+msgstr "Bù trừ một cách thủ công cho toàn bộ các kênh (riêng rẽ)"
 
 #. :src: bpy.types.CompositorNodeCombHSVA
 msgid "Combine HSVA"
@@ -56337,7 +56337,7 @@ msgstr "Chế Độ Cạnh Trong"
 
 #. :src: bpy.types.CompositorNodeDoubleEdgeMask.inner_mode:'ALL'
 msgid "All pixels on inner mask edge are considered during mask calculation"
-msgstr "Dùng tất cả các điểm ảnh tại cạnh trong của màn chắn là được cân nhắc trong khi tính toán màn chắn"
+msgstr "Dùng toàn bộ các điểm ảnh tại cạnh trong của màn chắn là được cân nhắc trong khi tính toán màn chắn"
 
 #. :src: bpy.types.CompositorNodeDoubleEdgeMask.inner_mode:'ADJACENT_ONLY'
 msgid "Adjacent Only"
@@ -57593,7 +57593,7 @@ msgstr "Trục X"
 
 #. :src: bpy.types.CompositorNodeTranslate.wrap_axis:'XAXIS'
 msgid "Wrap all pixels on the X axis"
-msgstr "Nhắc lại tất cả các điểm ảnh trên trục X"
+msgstr "Nhắc lại toàn bộ các điểm ảnh trên trục X"
 
 #. :src: bpy.types.CompositorNodeTranslate.wrap_axis:'YAXIS'
 #. :src: bpy.types.ShaderNodeVectorRotate.rotation_type:'Y_AXIS'
@@ -57609,7 +57609,7 @@ msgstr "Trục Y"
 
 #. :src: bpy.types.CompositorNodeTranslate.wrap_axis:'YAXIS'
 msgid "Wrap all pixels on the Y axis"
-msgstr "Nhắc lại tất cả các điểm ảnh trên trục Y"
+msgstr "Nhắc lại toàn bộ các điểm ảnh trên trục Y"
 
 #. :src: bpy.types.CompositorNodeTranslate.wrap_axis:'BOTH'
 msgid "Both Axes"
@@ -57617,7 +57617,7 @@ msgstr "Cả Hai Trục"
 
 #. :src: bpy.types.CompositorNodeTranslate.wrap_axis:'BOTH'
 msgid "Wrap all pixels on both axes"
-msgstr "Nhắc lại tất cả các điểm ảnh trên cả hai trục"
+msgstr "Nhắc lại toàn bộ các điểm ảnh trên cả hai trục"
 
 #. :src: bpy.types.CompositorNodeValToRGB
 #. :src: bpy.types.ShaderNodeValToRGB
@@ -59244,7 +59244,7 @@ msgstr "Dùng vectơ 4 chiều (x; y; z; w) để làm ngõ vào"
 #. :src: bpy.types.ShaderNodeTexNoise.noise_dimensions
 #. :src: bpy.types.ShaderNodeTexWhiteNoise.noise_dimensions
 msgid "The dimensions of the space to evaluate the noise in"
-msgstr "Số lường chiều của không gian để tính toán huyên náo"
+msgstr "Số lường chiều của không gian để tính toán nhiễu"
 
 #. :src: bpy.types.ShaderNodeTexPointDensity
 msgid "Point Density"
@@ -59609,7 +59609,7 @@ msgstr "Dùng chất liệu sóng hình vòng tròn"
 
 #. :src: bpy.types.ShaderNodeTexWhiteNoise
 msgid "White Noise"
-msgstr "Huyên Náo Tráng"
+msgstr "Nhiễu Trắng"
 
 #. :src: bpy.types.ShaderNodeUVAlongStroke
 msgid "UV Along Stroke"
@@ -62527,7 +62527,7 @@ msgstr "Chèn Thêm Khung Khóa"
 
 #. :src: bpy.types.ANIM_OT_keyframe_insert
 msgid "Insert keyframes on the current frame for all properties in the specified Keying Set"
-msgstr "Chèn thêm các khung khóa vào khung hình hiện tại cho tất cả các tính chất trong Bộ Khóa chỉ định"
+msgstr "Chèn thêm các khung khóa vào khung hình hiện tại cho toàn bộ các tính chất trong Bộ Khóa chỉ định"
 
 #. :src: bpy.types.ANIM_OT_keyframe_insert.confirm_success
 #. :src: bpy.types.ANIM_OT_keyframe_insert_by_name.confirm_success
@@ -63201,7 +63201,7 @@ msgstr "Hiển thị toàn bộ các tầng lớp của khung rối"
 
 #. :src: bpy.types.ARMATURE_OT_layers_show_all.all
 msgid "Enable all layers or just the first 16 (top row)"
-msgstr "Bật tất cả các tầng lớp, hoặc chỉ 16 tầng đầu (hàng trên cùng)"
+msgstr "Bật toàn bộ các tầng lớp, hoặc chỉ 16 tầng đầu (hàng trên cùng)"
 
 #. :src: bpy.types.ARMATURE_OT_parent_clear
 #. :src: bpy.types.MASK_OT_parent_clear
@@ -65922,7 +65922,7 @@ msgstr "Tái Dựng Chỉ Số của Đại Diện và Mã Thời Gian"
 
 #. :src: bpy.types.CLIP_OT_rebuild_proxy
 msgid "Rebuild all selected proxies and timecode indices in the background"
-msgstr "Tái dựng tất cả các chỉ số của đại diện và mã thời gian được chọn ngầm ở sau nền"
+msgstr "Tái dựng toàn bộ các chỉ số của đại diện và mã thời gian được chọn ngầm ở sau nền"
 
 #. :src: bpy.types.CLIP_OT_refine_markers
 msgctxt "Operator"
@@ -68313,7 +68313,7 @@ msgstr "Hợp Nhất các Hình Ảnh"
 
 #. :src: bpy.types.CYCLES_OT_merge_images
 msgid "Combine OpenEXR multilayer images rendered with different sample ranges into one image with reduced noise"
-msgstr "Gồm các ảnh OpenEXR đa lớp được kết xuất có phạm vi mẫu vật khác nhau thành một ảnh bất huyên náo"
+msgstr "Gồm các ảnh OpenEXR đa lớp được kết xuất có phạm vi mẫu vật khác nhau thành một ảnh khử nhiễu"
 
 #. :src: bpy.types.CYCLES_OT_merge_images.input_filepath1
 #. :src: bpy.types.CYCLES_OT_merge_images.input_filepath2
@@ -70143,7 +70143,7 @@ msgstr "Đóng Gói Thư Viện Blender"
 
 #. :src: bpy.types.FILE_OT_pack_libraries
 msgid "Pack all used Blender library files into the current .blend"
-msgstr "Đóng gói tất cả các tập tin thư viện Blender đang dùng vào tập tin .blend hiện tại"
+msgstr "Đóng gói toàn bộ các tập tin thư viện Blender đang dùng vào tập tin .blend hiện tại"
 
 #. :src: bpy.types.FILE_OT_parent
 msgctxt "Operator"
@@ -70372,7 +70372,7 @@ msgstr "Mở Gói các Thư Viện Blender"
 
 #. :src: bpy.types.FILE_OT_unpack_libraries
 msgid "Unpack all used Blender library files from this .blend file"
-msgstr "Mở Gói tất cả tập tin thư viện Blender đang dùng khỏi tập tin .blend này"
+msgstr "Mở Gói toàn bộ tập tin thư viện Blender đang dùng khỏi tập tin .blend này"
 
 #. :src: bpy.types.FILE_OT_view_selected
 msgid "Scroll the selected files into view"
@@ -70913,7 +70913,7 @@ msgstr "Xóa Toàn Bộ các Khung Hình Đang Hoạt Động"
 
 #. :src: bpy.types.GPENCIL_OT_active_frames_delete_all
 msgid "Delete the active frame(s) of all editable Grease Pencil layers"
-msgstr "Xóa (các) khung hình đang hoạt động của tất cả tầng Bút Chì Dầu có thể biên soạn"
+msgstr "Xóa (các) khung hình đang hoạt động của toàn bộ tầng Bút Chì Dầu có thể biên soạn"
 
 #. :src: bpy.types.GPENCIL_OT_annotate
 msgctxt "Operator"
@@ -71209,11 +71209,11 @@ msgstr "Chèn Thêm Khung Hình Trống"
 
 #. :src: bpy.types.GPENCIL_OT_blank_frame_add
 msgid "Insert a blank frame on the current frame (all subsequently existing frames, if any, are shifted right by one frame)"
-msgstr "Chèn thêm một khung hình trống vào khung hình hiện tại (tất cả các khung hình hiện có tiếp sau, nếu có, sẽ được dịch chuyển về bên phải một khung hình)"
+msgstr "Chèn thêm một khung hình trống vào khung hình hiện tại (toàn bộ các khung hình hiện có tiếp sau, nếu có, sẽ được dịch chuyển về bên phải một khung hình)"
 
 #. :src: bpy.types.GPENCIL_OT_blank_frame_add.all_layers
 msgid "Create blank frame in all layers, not only active"
-msgstr "Tạo khung hình trống trong tất cả tầng lớp, không chỉ tầng đang hoạt động mà thôi"
+msgstr "Tạo khung hình trống trong toàn bộ tầng lớp, không chỉ tầng đang hoạt động mà thôi"
 
 #. :src: bpy.types.GPENCIL_OT_brush_reset
 msgid "Reset brush to default parameters"
@@ -71531,7 +71531,7 @@ msgstr "Rút Bảng Màu từ Màu Đỉnh"
 
 #. :src: bpy.types.GPENCIL_OT_extract_palette_vertex
 msgid "Extract all colors used in Grease Pencil Vertex and create a Palette"
-msgstr "Rút ra tất cả màu được dùng trong Đỉnh Bút Sáp và tạo một Bảng Màu"
+msgstr "Rút ra toàn bộ màu được dùng trong Đỉnh Bút Sáp và tạo một Bảng Màu"
 
 #. :src: bpy.types.GPENCIL_OT_extract_palette_vertex.selected
 #. :src: bpy.types.GPENCIL_OT_material_to_vertex_color.selected
@@ -71613,7 +71613,7 @@ msgstr "Chỉ làm sạch bức hiện tại"
 
 #. :src: bpy.types.GPENCIL_OT_frame_clean_fill.mode:'ALL'
 msgid "Clean all frames in all layers"
-msgstr "Làm sạch tất cả bức trong tất cả lớp"
+msgstr "Làm sạch toàn bộ bức trong tất cả lớp"
 
 #. :src: bpy.types.GPENCIL_OT_frame_clean_loose
 msgctxt "Operator"
@@ -71651,7 +71651,7 @@ msgstr "Chỉ sao chép bức hoạt động trong lớp hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_frame_duplicate.mode:'ALL'
 msgid "Duplicate active frames in all layers"
-msgstr "Sao chép bức hoạt động trong tất cả lớp"
+msgstr "Sao chép bức hoạt động trong toàn bộ lớp"
 
 #. :src: bpy.types.GPENCIL_OT_generate_weights
 msgctxt "Operator"
@@ -72277,7 +72277,7 @@ msgstr "Tính lại hình dạng nội bộ"
 
 #. :src: bpy.types.GPENCIL_OT_recalc_geometry
 msgid "Update all internal geometry data"
-msgstr "Nâng cấp tất cả dữ liệu hình dạng nội bộ"
+msgstr "Nâng cấp toàn bộ dữ liệu hình dạng nội bộ"
 
 #. :src: bpy.types.GPENCIL_OT_reproject
 msgctxt "Operator"
@@ -72356,7 +72356,7 @@ msgstr "Chọn/Hủy Chọn Toàn Bộ các Nét"
 
 #. :src: bpy.types.GPENCIL_OT_select_all
 msgid "Change selection of all Grease Pencil strokes currently visible"
-msgstr "Chuyển đổi sự lựa chọn của tất cả các nét Bút Chì Dầu hiện tại nhìn thấy được"
+msgstr "Chuyển đổi sự lựa chọn của toàn bộ các nét Bút Chì Dầu hiện tại nhìn thấy được"
 
 #. :src: bpy.types.GPENCIL_OT_select_alternate
 msgctxt "Operator"
@@ -72409,7 +72409,7 @@ msgstr "Chọn điểm đầu tiên trong các nét Bút Chì Dầu"
 #. :src: bpy.types.GPENCIL_OT_select_first.extend
 #. :src: bpy.types.GPENCIL_OT_select_last.extend
 msgid "Extend selection instead of deselecting all other selected points"
-msgstr "Nới rộng lựa chọn, thay vì hủy chọn tất cả các điểm khác đã chọn rồi"
+msgstr "Nới rộng lựa chọn, thay vì hủy chọn toàn bộ các điểm khác đã chọn rồi"
 
 #. :src: bpy.types.GPENCIL_OT_select_first.only_selected_strokes
 #. :src: bpy.types.GPENCIL_OT_select_last.only_selected_strokes
@@ -72461,7 +72461,7 @@ msgstr "Thu nhỏ số các điểm Bút Chì Dầu được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_select_linked
 msgid "Select all points in same strokes as already selected points"
-msgstr "Chọn tất cả điểm trong cùng nét vẽ như các điểm đã được chọn"
+msgstr "Chọn toàn bộ điểm trong cùng nét vẽ như các điểm đã được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_select_more
 msgid "Grow sets of selected Grease Pencil points"
@@ -72727,7 +72727,7 @@ msgstr "Cộng thêm vào đồ vẽ trước"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge.back
 msgid "Draw new stroke below all previous strokes"
-msgstr "Vẽ nét mới phía dưới tất cả nét trước"
+msgstr "Vẽ nét mới phía dưới toàn bộ nét trước"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge.clear_point
 msgid "Dissolve Points"
@@ -73041,7 +73041,7 @@ msgstr "Mở Khóa Toàn Bộ các Tầng Lớp"
 
 #. :src: bpy.types.GPENCIL_OT_unlock_all
 msgid "Unlock all Grease Pencil layers so that they can be edited"
-msgstr "Mở khóa tất cả tầng Bút Chì Dầu, hầu cho chúng có thể biên soạn được"
+msgstr "Mở khóa toàn bộ tầng Bút Chì Dầu, hầu cho chúng có thể biên soạn được"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_color_brightness_contrast
 #. :src: bpy.types.PAINT_OT_vertex_color_brightness_contrast
@@ -78790,7 +78790,7 @@ msgstr "Phân Chia các Mặt Lõm"
 
 #. :src: bpy.types.MESH_OT_vert_connect_concave
 msgid "Make all faces convex"
-msgstr "Làm cho tất cả các bề mặt lồi ra"
+msgstr "Làm cho toàn bộ các bề mặt lồi ra"
 
 #. :src: bpy.types.MESH_OT_vert_connect_nonplanar
 msgctxt "Operator"
@@ -78985,7 +78985,7 @@ msgstr "Xóa Ràng Buộc"
 
 #. :src: bpy.types.NLA_OT_bake.clear_constraints
 msgid "Remove all constraints from keyed object/bones, and do 'visual' keying"
-msgstr "Xóa tất cả các ràng buộc khỏi vật thể/xương đã được khóa hóa, và thi hành khung khóa hóa 'trực quan'"
+msgstr "Xóa toàn bộ các ràng buộc khỏi vật thể/xương đã được khóa hóa, và thi hành khung khóa hóa 'trực quan'"
 
 #. :src: bpy.types.NLA_OT_bake.clear_parents
 msgid "Clear Parents"
@@ -81995,7 +81995,7 @@ msgstr "Xóa Đường Chuyển Động của Đối Tượng"
 
 #. :src: bpy.types.OBJECT_OT_paths_clear
 msgid "Clear path caches for all objects, hold Shift key for selected objects only"
-msgstr "Xóa bộ nhớ đệm đường chuyển động cho tất cả các vật thể, bấm phím Shift để chỉ xóa vật thể được chọn mà thôi"
+msgstr "Xóa bộ nhớ đệm đường chuyển động cho toàn bộ các vật thể, bấm phím Shift để chỉ xóa vật thể được chọn mà thôi"
 
 #. :src: bpy.types.OBJECT_OT_paths_clear.only_selected
 msgid "Only clear paths from selected objects"
@@ -82663,7 +82663,7 @@ msgstr "Xóa Hình Mẫu"
 
 #. :src: bpy.types.OBJECT_OT_shape_key_clear
 msgid "Clear weights for all shape keys"
-msgstr "Xóa trọng lượng cho tất cả các hình mẫu"
+msgstr "Xóa trọng lượng cho toàn bộ các hình mẫu"
 
 #. :src: bpy.types.OBJECT_OT_shape_key_mirror
 msgctxt "Operator"
@@ -83039,7 +83039,7 @@ msgstr "Sao Chép Nhóm Điểm Đỉnh sang những cái Kết Nối"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_copy_to_linked
 msgid "Replace vertex groups of all users of the same geometry data by vertex groups of active object"
-msgstr "Thay thế các nhóm điểm đỉnh của tất cả những người dùng sử dụng chung một dữ liệu hình học bằng các nhóm điểm đỉnh của vật thể đang hoạt động"
+msgstr "Thay thế các nhóm điểm đỉnh của toàn bộ những người dùng sử dụng chung một dữ liệu hình học bằng các nhóm điểm đỉnh của vật thể đang hoạt động"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_copy_to_selected
 msgctxt "Operator"
@@ -83884,7 +83884,7 @@ msgstr "Biến Đổi Đại Lý sang Đồ Thay Thế"
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_PROXY_CONVERT'
 #. :src: bpy.types.OUTLINER_OT_object_operation.type:'OBJECT_PROXY_TO_OVERRIDE'
 msgid "Convert a Proxy object to a full library override, including all its dependencies"
-msgstr "Biên đổi một vật thể Đại Lý thành một đồ thay thế thư viện, và gồm tất cả đồ nhờ"
+msgstr "Biên đổi một vật thể Đại Lý thành một đồ thay thế thư viện, và gồm toàn bộ đồ nhờ"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_RESET'
 msgid "Reset Library Override"
@@ -83968,7 +83968,7 @@ msgstr "ID Mới"
 
 #. :src: bpy.types.OUTLINER_OT_id_remap.new_id
 msgid "New ID to remap all selected IDs' users to"
-msgstr "ID mới mà tất cả người dùng của các ID đã chọn sẽ được tái ánh xạ sang"
+msgstr "ID mới mà toàn bộ người dùng của các ID đã chọn sẽ được tái ánh xạ sang"
 
 #. :src: bpy.types.OUTLINER_OT_id_remap.old_id
 msgid "Old ID"
@@ -84063,7 +84063,7 @@ msgid ""
 "Delete this library and all its item.\n"
 "Warning: No undo"
 msgstr ""
-"Xóa thư viện này và tất cả mặt hàng của nó.\n"
+"Xóa thư viện này và toàn bộ mặt hàng của nó.\n"
 "Cảnh Báo: Không thể hủy bước"
 
 #. :src: bpy.types.OUTLINER_OT_lib_operation.type:'RELOCATE'
@@ -84546,7 +84546,7 @@ msgstr "Ẩn giấu hoặc hiển thị các điểm đỉnh nội trong vùng l
 
 #. :src: bpy.types.PAINT_OT_hide_show.area:'ALL'
 msgid "Hide or show all vertices"
-msgstr "Ẩn giấu hoặc hiển thị tất cả các điểm đỉnh"
+msgstr "Ẩn giấu hoặc hiển thị toàn bộ các điểm đỉnh"
 
 #. :src: bpy.types.PAINT_OT_hide_show.area:'MASKED'
 msgid "Masked"
@@ -85723,7 +85723,7 @@ msgstr "Xóa các Ràng Buộc Tư Thế"
 
 #. :src: bpy.types.POSE_OT_constraints_clear
 msgid "Clear all the constraints for the selected bones"
-msgstr "Xóa tất cả các ràng buộc khỏi các xương đã chọn"
+msgstr "Xóa toàn bộ các ràng buộc khỏi các xương đã chọn"
 
 #. :src: bpy.types.POSE_OT_constraints_copy
 msgctxt "Operator"
@@ -85822,7 +85822,7 @@ msgstr "Xóa cái được Chọn khỏi các Nhóm Xương"
 
 #. :src: bpy.types.POSE_OT_group_unassign
 msgid "Remove selected bones from all bone groups"
-msgstr "Xóa các xương được chọn khỏi tất cả các nhóm xương"
+msgstr "Xóa các xương được chọn khỏi toàn bộ các nhóm xương"
 
 #. :src: bpy.types.POSE_OT_hide
 msgid "Tag selected bones to not be visible in Pose Mode"
@@ -85916,7 +85916,7 @@ msgstr "Xóa Đường Di Chuyển của Xương"
 
 #. :src: bpy.types.POSE_OT_paths_clear
 msgid "Clear path caches for all bones, hold Shift key for selected bones only"
-msgstr "Xóa bộ đệm nhớ về đường di chuyển cho tất cả các xương, giữ phím Shift xuống để chỉ làm cho các xương được chọn mà thôi"
+msgstr "Xóa bộ đệm nhớ về đường di chuyển cho toàn bộ các xương, giữ phím Shift xuống để chỉ làm cho các xương được chọn mà thôi"
 
 #. :src: bpy.types.POSE_OT_paths_clear.only_selected
 msgid "Only clear paths from selected bones"
@@ -85958,7 +85958,7 @@ msgstr "Trong Khi Có Cùng Giá Trị"
 
 #. :src: bpy.types.POSE_OT_propagate.mode:'WHILE_HELD'
 msgid "Propagate pose to all keyframes after current frame that don't change (Default behavior)"
-msgstr "Truyền lan tư thế sang tất cả các khung khóa không thay đổi sau khung hình hiện tại (Cách xử lý mặc định)"
+msgstr "Truyền lan tư thế sang toàn bộ các khung khóa không thay đổi sau khung hình hiện tại (Cách xử lý mặc định)"
 
 #. :src: bpy.types.POSE_OT_propagate.mode:'NEXT_KEY'
 msgid "To Next Keyframe"
@@ -87760,7 +87760,7 @@ msgstr "Ẩn Giấu các Bảng"
 
 #. :src: bpy.types.SCREEN_OT_screen_full_area.use_hide_panels
 msgid "Hide all the panels"
-msgstr "Ẩn giấu tất cả các bảng"
+msgstr "Ẩn giấu toàn bộ các bảng"
 
 #. :src: bpy.types.SCREEN_OT_screen_set
 msgctxt "Operator"
@@ -88193,7 +88193,7 @@ msgstr "Đảo Nghịch Sự Hiển Thị Của Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_set_change_visibility.mode:'SHOW_ALL'
 msgid "Show All Face Sets"
-msgstr "Hiện Tất Cả Tập Hợp Mặt"
+msgstr "Hiện Toàn Bộ Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_set_edit
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'SCULPT', 'builtin.face_set_edit'
@@ -88293,7 +88293,7 @@ msgstr "Tập Hợp Mặt trên Toàn Bộ Khung Lưới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create.mode:'ALL'
 msgid "Create an unique Face Set with all faces in the sculpt"
-msgstr "Chế tạo một Tâp Hợp Mặt độc đáo có tất cả mặt trong đồ khắc"
+msgstr "Chế tạo một Tâp Hợp Mặt độc đáo có toàn bộ mặt trong đồ khắc"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create.mode:'SELECTION'
 msgid "Face Set from Edit Mode Selection"
@@ -89612,7 +89612,7 @@ msgstr "Đổi đầu vào của dải hiệu ứng"
 
 #. :src: bpy.types.SEQUENCER_OT_rebuild_proxy
 msgid "Rebuild all selected proxies and timecode indices using the job system"
-msgstr "Tái dựng tất cả các đại diện và chỉ số mã thời gian dùng hệ thống công việc (job system)"
+msgstr "Tái dựng toàn bộ các đại diện và chỉ số mã thời gian dùng hệ thống công việc (job system)"
 
 #. :src: bpy.types.SEQUENCER_OT_refresh_all
 msgctxt "Operator"
@@ -89725,7 +89725,7 @@ msgstr "Hết đoạn cùng loại cơ bản (đồ họa hay âm thanh)"
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.type:'TYPE_EFFECT'
 msgid "Shared strip effect type (if active strip is not an effect one, select all non-effect strips)"
-msgstr "Cùng thể loại dải hiệu ứng (nếu dải đang hoạt động không phải là dải hiệu ứng thì chọn tất cả các dải phi hiệu ứng)"
+msgstr "Cùng thể loại dải hiệu ứng (nếu dải đang hoạt động không phải là dải hiệu ứng thì chọn toàn bộ các dải phi hiệu ứng)"
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.type:'DATA'
 msgid "Shared data (scene, image, sound, etc.)"
@@ -90652,7 +90652,7 @@ msgstr "Làm Tươi Lại Ràng Buộc Python"
 
 #. :src: bpy.types.TEXT_OT_refresh_pyconstraints
 msgid "Refresh all pyconstraints"
-msgstr "Làm tươi lại tất cả các ràng buộc Python"
+msgstr "Làm tươi lại toàn bộ các ràng buộc Python"
 
 #. :src: bpy.types.TEXT_OT_reload
 #: scripts/startup/bl_ui/space_clip.py:364
@@ -91935,7 +91935,7 @@ msgstr "Khởi Động I18n Nâng Cấp các Ngôn Ngữ được Chọn"
 
 #. :src: bpy.types.UI_OT_i18n_updatetranslation_svn_settings_select
 msgid "(De)select (or invert selection of) all languages for i18n svn's update operators"
-msgstr "Chọn/bỏ chọn (hoặc đảo nghịch sự lựa chọn) tất cả các ngôn ngữ mà các thao tác dùng để nâng cấp svn của i18n"
+msgstr "Chọn/bỏ chọn (hoặc đảo nghịch sự lựa chọn) toàn bộ các ngôn ngữ mà các thao tác dùng để nâng cấp svn của i18n"
 
 #. :src: bpy.types.UI_OT_i18n_updatetranslation_svn_settings_select.use_invert
 msgid "Invert Selection"
@@ -92477,7 +92477,7 @@ msgstr "Đóng Gói Hải Đảo"
 
 #. :src: bpy.types.UV_OT_pack_islands
 msgid "Transform all islands so that they fill up the UV space as much as possible"
-msgstr "Biến hóa tất cả các hải đảo, hầu cho chúng chiếm chỗ không gian UV ở mức độ cao nhất"
+msgstr "Biến hóa toàn bộ các hải đảo, hầu cho chúng chiếm chỗ không gian UV ở mức độ cao nhất"
 
 #. :src: bpy.types.UV_OT_pack_islands.margin
 #. :src: bpy.types.UV_OT_unwrap.margin
@@ -94429,7 +94429,7 @@ msgstr "Loại Biến Hóa cho dịch, phóng to, và xoay"
 
 #. :src: bpy.types.WM_OT_collada_export.include_all_actions
 msgid "Include all Actions"
-msgstr "Gồm tất cả Hành Động"
+msgstr "Gồm toàn bộ Hành Động"
 
 #. :src: bpy.types.WM_OT_collada_export.include_all_actions
 msgid "Export also unassigned actions (this allows you to export entire animation libraries for your character(s))"
@@ -94457,7 +94457,7 @@ msgstr "Bao Gồm Con Cái"
 
 #. :src: bpy.types.WM_OT_collada_export.include_children
 msgid "Export all children of selected objects (even if not selected)"
-msgstr "Xuất tất cả con cái của vật thể được chọn (ngay cả khi không được chọn)"
+msgstr "Xuất toàn bộ con cái của vật thể được chọn (ngay cả khi không được chọn)"
 
 #. :src: bpy.types.WM_OT_collada_export.include_shapekeys
 msgid "Include Shape Keys"
@@ -94465,7 +94465,7 @@ msgstr "Bao Gồm Hình Mẫu"
 
 #. :src: bpy.types.WM_OT_collada_export.include_shapekeys
 msgid "Export all Shape Keys from Mesh Objects"
-msgstr "Xuất tất cả các Hình Mẫu từ Vật Thể Khung Lưới"
+msgstr "Xuất toàn bộ các Hình Mẫu từ Vật Thể Khung Lưới"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_bind_info
 #. :src: bpy.types.WM_OT_collada_import.keep_bind_info
@@ -96195,7 +96195,7 @@ msgstr "Ánh Xạ UV"
 
 #. :src: bpy.types.WM_OT_usd_export.export_uvmaps
 msgid "When checked, all UV maps of exported meshes are included in the export"
-msgstr "Khi được chọn, tất cả bản đồ UV được gồm với mạng lưới khi kết xuất"
+msgstr "Khi được chọn, toàn bộ bản đồ UV được gồm với mạng lưới khi kết xuất"
 
 #. :src: bpy.types.WM_OT_usd_export.selected_objects_only
 msgid "Only selected objects are exported. Unselected parents of selected objects are exported as empty transform"
@@ -102542,7 +102542,7 @@ msgstr "Duy Trình Bổ Sung đã Bật mà thôi"
 
 #. :src: bpy.types.PreferencesView.show_addons_enabled_only
 msgid "Only show enabled add-ons. Un-check to see all installed add-ons"
-msgstr "Chỉ hiện đồ kèm được bật. Gỡ dấu để nhìn thấy tất cả đồ kèm."
+msgstr "Chỉ hiện đồ kèm được bật. Gỡ dấu để nhìn thấy toàn bộ đồ kèm."
 
 #. :src: bpy.types.PreferencesView.show_column_layout
 msgid "Toolbox Column Layout"
@@ -103344,7 +103344,7 @@ msgstr "Bức Kề"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_neighbor_frames
 msgid "Number of neighboring frames to use for denoising animations (more frames produce smoother results at the cost of performance)"
-msgstr "Số lượng bức kề để dùng cho giảm huyên náo hoạt hình (bức càng nhiều kết qủa càng mịn nhưng giảm hiệu suất)"
+msgstr "Số lượng bức kề để dùng cho giảm nhiễu hoạt hình (bức càng nhiều kết qủa càng mịn nhưng giảm hiệu suất)"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_openimagedenoise_input_passes
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_optix_input_passes
@@ -103533,7 +103533,7 @@ msgstr "Lượng Mẫu Vật Tùy Ứng Tối Thiểu"
 
 #. :src: bpy.types.CyclesRenderSettings.adaptive_min_samples
 msgid "Minimum AA samples for adaptive sampling, to discover noisy features before stopping sampling. Zero for automatic setting based on number of AA samples"
-msgstr "Số lượng mẫu tối thiểu cho kiểu mẫu ứng phó, cho phát hiện đặc trưng huyên náo trước nghỉ lấy mẫu. Đặt = 0 cho cài đặt tự động cơ sở số lượng mẫu chống răng cưa"
+msgstr "Số lượng mẫu tối thiểu cho kiểu mẫu ứng phó, cho phát hiện đặc trưng nhiễu trước nghỉ lấy mẫu. Đặt = 0 cho cài đặt tự động cơ sở số lượng mẫu chống răng cưa"
 
 #. :src: bpy.types.CyclesRenderSettings.adaptive_threshold
 msgid "Adaptive Sampling Threshold"
@@ -103541,7 +103541,7 @@ msgstr "Ngưỡng Lấy Mẫu Vật Tùy Ứng"
 
 #. :src: bpy.types.CyclesRenderSettings.adaptive_threshold
 msgid "Noise level step to stop sampling at, lower values reduce noise the cost of render time. Zero for automatic setting based on number of AA samples"
-msgstr "Mức bước huyên náo để dừng lại lắy mẫu, giá trị thấp giảm huyên náo nhưng dùng thời gian kết xuất lâu hơn. Đặt = 0 cho cài đặt tự động cơ sở số lượng mẫu chống răng cưa"
+msgstr "Mức bước nhiễu để dừng lại lắy mẫu, giá trị thấp giảm nhiễu nhưng dùng thời gian kết xuất lâu hơn. Đặt = 0 cho cài đặt tự động cơ sở số lượng mẫu chống răng cưa"
 
 #. :src: bpy.types.CyclesRenderSettings.ao_bounces
 msgid "AO Bounces"
@@ -103749,7 +103749,7 @@ msgstr "Bộ Khử Nhiễu"
 
 #. :src: bpy.types.CyclesRenderSettings.denoiser
 msgid "Denoise the image with the selected denoiser. For denoising the image after rendering, denoising data render passes also adapt to the selected denoiser"
-msgstr "Bớt huyên náo ảnh bằng bộ bớt huyên náo đã chọn. Để bớt huyên náo tronh ảnh sau kết xuất, các vòng kết xuất bớt huyên náo cũng được ứng phố với bộ bớt huyên náo đã chọn"
+msgstr "Bớt nhiễu ảnh bằng bộ bớt nhiễu đã chọn. Để bớt nhiễu tronh ảnh sau kết xuất, các vòng kết xuất bớt nhiễu cũng được ứng phố với bộ bớt nhiễu đã chọn"
 
 #. :src: bpy.types.CyclesRenderSettings.device
 #: scripts/addons/cycles/ui.py:2030
@@ -103937,7 +103937,7 @@ msgstr "Lượng Bật Nẩy Tối Thiểu của Ánh Sáng"
 
 #. :src: bpy.types.CyclesRenderSettings.min_light_bounces
 msgid "Minimum number of light bounces. Setting this higher reduces noise in the first bounces, but can also be less efficient for more complex geometry like hair and volumes"
-msgstr "Số lượng nhồi ánh sáng tối thiểu. Đặt giá trị cao hơn để giảm huyên náo trong các nhồi đầu, và có thể mất hiệu suất cho hình dạng phức tạp như tóc và thể tích"
+msgstr "Số lượng nhồi ánh sáng tối thiểu. Đặt giá trị cao hơn để giảm nhiễu trong các nhồi đầu, và có thể mất hiệu suất cho hình dạng phức tạp như tóc và thể tích"
 
 #. :src: bpy.types.CyclesRenderSettings.min_transparent_bounces
 msgid "Min Transparent Bounces"
@@ -103945,7 +103945,7 @@ msgstr "Lượng Bật Nẩy Tối Thiểu của Tia Trong Suốt"
 
 #. :src: bpy.types.CyclesRenderSettings.min_transparent_bounces
 msgid "Minimum number of transparent bounces. Setting this higher reduces noise in the first bounces, but can also be less efficient for more complex geometry like hair and volumes"
-msgstr "Số lượng nhồi trong suốt tối thiểu. Đặt giá trị này cao hơn để giảm huyên náo trong các nhồi đầu, nhưng có thể mất hiệu suất cho hình dạng phức tạp hơn như tóc và thể tích"
+msgstr "Số lượng nhồi trong suốt tối thiểu. Đặt giá trị này cao hơn để giảm nhiễu trong các nhồi đầu, nhưng có thể mất hiệu suất cho hình dạng phức tạp hơn như tóc và thể tích"
 
 #. :src: bpy.types.CyclesRenderSettings.motion_blur_position
 #. :src: bpy.types.SceneEEVEE.motion_blur_position
@@ -104033,7 +104033,7 @@ msgstr "Ngưng Duyệt Trước"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_pause
 msgid "Pause all viewport preview renders"
-msgstr "Tạm dừng tất cả các kết xuất duyệt trước trong cổng nhìn"
+msgstr "Tạm dừng toàn bộ các kết xuất duyệt trước trong cổng nhìn"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_samples
 #. :src: bpy.types.SceneEEVEE.taa_samples
@@ -104108,7 +104108,7 @@ msgstr "Lấy Mẫu Toàn Bộ Nguồn Sáng Trực Tiếp"
 
 #. :src: bpy.types.CyclesRenderSettings.sample_all_lights_direct
 msgid "Sample all lights (for direct samples), rather than randomly picking one"
-msgstr "Lấy mẫu tất cả các nguồn sáng (các mẫu vật trực tiếp), thay vì ngẫu nhiên chọn một cái"
+msgstr "Lấy mẫu toàn bộ các nguồn sáng (các mẫu vật trực tiếp), thay vì ngẫu nhiên chọn một cái"
 
 #. :src: bpy.types.CyclesRenderSettings.sample_all_lights_indirect
 msgid "Sample All Indirect Lights"
@@ -104116,7 +104116,7 @@ msgstr "Lấy Mẫu Toàn Bộ Nguồn Sáng Gián Tiếp"
 
 #. :src: bpy.types.CyclesRenderSettings.sample_all_lights_indirect
 msgid "Sample all lights (for indirect samples), rather than randomly picking one"
-msgstr "Lấy mẫu tất cả các nguồn sáng (các mẫu vật gián tiếp), thay vì ngẫu nhiên chọn một cái"
+msgstr "Lấy mẫu toàn bộ các nguồn sáng (các mẫu vật gián tiếp), thay vì ngẫu nhiên chọn một cái"
 
 #. :src: bpy.types.CyclesRenderSettings.sample_clamp_direct
 msgid "Clamp Direct"
@@ -104563,7 +104563,7 @@ msgstr "Phương pháp lấy mẫu vật ánh sáng nền"
 
 #. :src: bpy.types.CyclesWorldSettings.sampling_method:'NONE'
 msgid "Don't sample the background, faster but might cause noise for non-solid backgrounds"
-msgstr "Không lấy mẫu vật từ cảnh hậu, nhánh hơn nhưng có thể tạo huyên náo cho cảnh hậu không rắn"
+msgstr "Không lấy mẫu vật từ cảnh hậu, nhánh hơn nhưng có thể tạo nhiễu cho cảnh hậu không rắn"
 
 #. :src: bpy.types.CyclesWorldSettings.sampling_method:'AUTOMATIC'
 msgid "Automatically try to determine the best setting"
@@ -105938,7 +105938,7 @@ msgstr "Lưu các Bộ Đệm"
 
 #. :src: bpy.types.RenderSettings.use_save_buffers
 msgid "Save tiles for all RenderLayers and SceneNodes to files in the temp directory (saves memory, required for Full Sample)"
-msgstr "Lưu các ô của tất cả các Tầng Kết Xuất và các Nút của Cảnh trong tập tin tại thư mục tạm thời (temp) (Tiết kiệm bộ nhớ. Yêu cầu đòi hỏi nếu Lấy Mẫu Vật Toàn Phần)"
+msgstr "Lưu các ô của toàn bộ các Tầng Kết Xuất và các Nút của Cảnh trong tập tin tại thư mục tạm thời (temp) (Tiết kiệm bộ nhớ. Yêu cầu đòi hỏi nếu Lấy Mẫu Vật Toàn Phần)"
 
 #. :src: bpy.types.RenderSettings.use_sequencer
 msgid "Process the render (and composited) result through the video sequence editor pipeline, if sequencer strips exist"
@@ -107018,7 +107018,7 @@ msgstr "Lọc các điểm ảnh ở dưới độ sáng này"
 
 #. :src: bpy.types.SceneEEVEE.bokeh_denoise_fac
 msgid "Denoise Amount"
-msgstr "Mức Độ Bớt Huyên Náo"
+msgstr "Mức Độ Bớt Nhiễu"
 
 #. :src: bpy.types.SceneEEVEE.bokeh_denoise_fac
 msgid "Amount of flicker removal applied to bokeh highlights"
@@ -107138,7 +107138,7 @@ msgstr "Chất Lương Bộ Lọc"
 
 #. :src: bpy.types.SceneEEVEE.gi_filter_quality
 msgid "Take more samples during cubemap filtering to remove artifacts"
-msgstr "Lấy mẫu vật nhiều hơn khi bộ lọc bản đồ lập phương để bất huyên náo"
+msgstr "Lấy mẫu vật nhiều hơn khi bộ lọc bản đồ lập phương để khử nhiễu"
 
 #. :src: bpy.types.SceneEEVEE.gi_glossy_clamp
 msgid "Clamp Glossy"
@@ -107146,7 +107146,7 @@ msgstr "Hạn Định Bóng Loáng"
 
 #. :src: bpy.types.SceneEEVEE.gi_glossy_clamp
 msgid "Clamp pixel intensity to reduce noise inside glossy reflections from reflection cubemaps (0 to disabled)"
-msgstr "Kẹp cường độ điểm ảnh để giảm bất huyên náo trong phạn xạ bóng loáng từ bản đồ lập phương phản xạ (đặt = 0 để tắt)"
+msgstr "Kẹp cường độ điểm ảnh để giảm nhiễu trong phạn xạ bóng loáng từ bản đồ lập phương phản xạ (đặt = 0 để tắt)"
 
 #. :src: bpy.types.SceneEEVEE.gi_irradiance_display_size
 msgid "Irradiance Display Size"
@@ -107283,7 +107283,7 @@ msgstr "Phần trăm được sử dụng cho phản xạ không gian màn"
 
 #. :src: bpy.types.SceneEEVEE.ssr_firefly_fac
 msgid "Clamp pixel intensity to remove noise (0 to disabled)"
-msgstr "Kẹp cường độ điểm ảnh để giảm bất huyên náo (đặt 0 để tắt)"
+msgstr "Kẹp cường độ điểm ảnh để giảm nhiễu (đặt 0 để tắt)"
 
 #. :src: bpy.types.SceneEEVEE.ssr_max_roughness
 msgid "Max Roughness"
@@ -107335,7 +107335,7 @@ msgstr "Bớt Tập Trung Một Tí Chất Lượng Cao"
 
 #. :src: bpy.types.SceneEEVEE.use_bokeh_high_quality_slight_defocus
 msgid "Sample all pixels in almost in-focus regions to eliminate noise"
-msgstr "Lấy mẫu cho tất cả điểm ảnh trong vùng tập trung để giảm bớt huyên náo"
+msgstr "Lấy mẫu cho toàn bộ điểm ảnh trong vùng tập trung để giảm bớt nhiễu"
 
 #. :src: bpy.types.SceneEEVEE.use_bokeh_jittered
 msgid "Jitter Camera"
@@ -111569,7 +111569,7 @@ msgstr "Hiển Thị Kênh"
 
 #. :src: bpy.types.SpaceSequenceEditor.display_channel
 msgid "The channel number shown in the image preview. 0 is the result of all strips combined"
-msgstr "Số kênh được hiển thị trong hình ảnh duyệt trước. Số 0 là kết quả kết hợp của tất cả các dải"
+msgstr "Số kênh được hiển thị trong hình ảnh duyệt trước. Số 0 là kết quả kết hợp của toàn bộ các dải"
 
 #. :src: bpy.types.SpaceSequenceEditor.display_mode
 msgid "View mode to use for displaying sequencer output"
@@ -115349,7 +115349,7 @@ msgstr "Sơn Trọng Lượng Tự Động Bình Thường Hóa"
 
 #. :src: bpy.types.ToolSettings.use_auto_normalize
 msgid "Ensure all bone-deforming vertex groups add up to 1.0 while weight painting"
-msgstr "Đảm bảo là tất cả các nhóm điểm đỉnh biến dạng xương được cộng lại thành 1.0 trong khi sơn trọng lượng"
+msgstr "Đảm bảo là toàn bộ các nhóm điểm đỉnh biến dạng xương được cộng lại thành 1.0 trong khi sơn trọng lượng"
 
 #. :src: bpy.types.ToolSettings.use_edge_path_live_unwrap
 msgid "Changing edge seams recalculates UV unwrap"
@@ -115377,7 +115377,7 @@ msgstr "Vẽ Nét Ở Đằng Sau"
 
 #. :src: bpy.types.ToolSettings.use_gpencil_draw_onback
 msgid "When draw new strokes, the new stroke is drawn below of all strokes in the layer"
-msgstr "Khi vẽ các nét mới, nét mới sẽ được vẽ ở dưới tất cả các nét trong tầng lớp"
+msgstr "Khi vẽ các nét mới, nét mới sẽ được vẽ ở dưới toàn bộ các nét trong tầng lớp"
 
 #. :src: bpy.types.ToolSettings.use_gpencil_select_mask_point
 #. :src: bpy.types.ToolSettings.use_gpencil_select_mask_segment
@@ -115943,7 +115943,7 @@ msgstr "Dùng Bán Kính Đồng Nhất"
 
 #. :src: bpy.types.UnifiedPaintSettings.use_unified_size
 msgid "Instead of per-brush radius, the radius is shared across brushes"
-msgstr "Thay vì mỗi đầu bút dùng một bán kính riêng biệt, tất cả các đầu bút sử dụng cùng một bán kính"
+msgstr "Thay vì mỗi đầu bút dùng một bán kính riêng biệt, toàn bộ các đầu bút sử dụng cùng một bán kính"
 
 #. :src: bpy.types.UnifiedPaintSettings.use_unified_strength
 msgid "Use Unified Strength"
@@ -119255,12 +119255,12 @@ msgstr "Không thể ghi tập tin po ({})"
 
 #: scripts/addons/ui_translate/settings.py:194
 msgid "WARNING: preferences are lost when add-on is disabled, be sure to use \"Save Persistent\" if you want to keep your settings!"
-msgstr "Cảnh Cáo: Cài Đặt Sở Thích sẽ bị mất đi khi trình bổ sung bị vô hiệu hóa (tắt đi). Nếu bạn muốn duy trì các sắp đặt của mình thì nên sử dụng \"Lưu Ổn Định\" (Save Persistent)!"
+msgstr "Cảnh Cáo: Cài Đặt Sở Thích sẽ bị mất đi khi trình bổ sung bị vô hiệu hóa (tắt đi). Nếu bạn muốn duy trì các sắp đặt của mình thì nên sử dụng \"Lưu bản Duy Trì Lâu Dài\" (Save Persistent)!"
 
 #: scripts/addons/ui_translate/settings.py:212
 msgctxt "Operator"
 msgid "Save Persistent To..."
-msgstr "Lưu Ổn Định Vào..."
+msgstr "Lưu bản Duy Trì Lâu Dài Vào..."
 
 #: scripts/addons/ui_translate/settings.py:213
 msgctxt "Operator"
@@ -120832,7 +120832,7 @@ msgstr "Nét Ranh Giới"
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:367
 msgctxt "Operator"
 msgid "Boundary Strokes all Frames"
-msgstr "Nét Ranh Giới tất cả Bức"
+msgstr "Nét Ranh Giới toàn bộ Bức"
 
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:426
 msgid "Data Source:"
@@ -128158,7 +128158,7 @@ msgstr "Không thể xóa khung khóa được, vì đường dẫn RNA với ID
 #: source/blender/editors/animation/keyframing.c:1821
 #, python-format
 msgid "Not clearing all keyframes from locked F-Curve '%s' for %s '%s'"
-msgstr "Không xóa được hết tất cả các khung khóa khỏi Đường Cong-F đang bị khóa '%s' đối với %s '%s'"
+msgstr "Không xóa được hết toàn bộ các khung khóa khỏi Đường Cong-F đang bị khóa '%s' đối với %s '%s'"
 
 #: source/blender/editors/animation/keyframing.c:1896
 #, python-format
@@ -129018,7 +129018,7 @@ msgstr "Tầng đang hoạt động bị khóa lại hoặc bị ẩn giấu"
 
 #: source/blender/editors/gpencil/gpencil_paint.c:3217
 msgid "Nothing to erase or all layers locked"
-msgstr "Không có gỉ để xóa hay tất cả lớp bị khóa"
+msgstr "Không có gỉ để xóa hay toàn bộ lớp bị khóa"
 
 #: source/blender/editors/gpencil/gpencil_paint.c:313
 msgid "Grease Pencil operator is already active"
@@ -131448,7 +131448,7 @@ msgstr "Phông chỉ có thể đổi tỷ lệ được: \"%s\""
 #: source/blender/editors/object/object_transform.c:709
 #, python-format
 msgid "Can't apply to a GP datablock where all layers are parented: Object \"%s\", %s \"%s\", aborting"
-msgstr "Không thể áp dụng với một cục dữ liệu bút sáp khi tất cả lớp có phụ huynh: Vật thể \"%s\", %s \"%s\", đang hủy"
+msgstr "Không thể áp dụng với một cục dữ liệu bút sáp khi toàn bộ lớp có phụ huynh: Vật thể \"%s\", %s \"%s\", đang hủy"
 
 #: source/blender/editors/object/object_transform.c:721
 #, python-format
@@ -133413,7 +133413,7 @@ msgstr "ID của Lớp Vẽ Lồng (Matte):"
 
 #: source/blender/editors/space_node/drawnode.c:2749
 msgid "Disabled, built without OpenImageDenoise"
-msgstr "Bị tắt, đã xây dựng thiếu OpenImageDenoise (Bất Huyên Náo Ảnh Mở)"
+msgstr "Bị tắt, đã xây dựng thiếu OpenImageDenoise (Khử Nhiễu Ảnh Mở)"
 
 #: source/blender/editors/space_node/drawnode.c:2756
 msgid "Disabled, CPU with SSE4.1 is required"
@@ -134000,7 +134000,7 @@ msgstr "Không có nguồn hợp lệ để hoán đổi"
 #: source/blender/editors/space_sequencer/sequencer_edit.c:1925
 #: source/blender/editors/space_sequencer/sequencer_edit.c:2363
 msgid "Please select all related strips"
-msgstr "Làm ơn chọn tất cả các dải liên quan"
+msgstr "Làm ơn chọn toàn bộ các dải liên quan"
 
 #: source/blender/editors/space_sequencer/sequencer_edit.c:2435
 msgid "No strips to paste"

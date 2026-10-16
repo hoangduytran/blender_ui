@@ -4105,7 +4105,7 @@ msgid "Use Envelopes"
 msgstr "Dùng Phong Bao"
 
 msgid "Multiply weights by envelope for all bones, instead of acting like Vertex Group based blending. The specified weights are still used, and only the listed bones are considered"
-msgstr "Nhân trọng lượng với phong bao cho tất cả các xương, thay vì hoạt động như sự pha trộn dựa trên Nhóm Điểm Đỉnh. Các trọng lượng đã chỉ định vẫn được sử dụng, và chỉ những xương trong danh sách mới được xét đến"
+msgstr "Nhân trọng lượng với phong bao cho toàn bộ các xương, thay vì hoạt động như sự pha trộn dựa trên Nhóm Điểm Đỉnh. Các trọng lượng đã chỉ định vẫn được sử dụng, và chỉ những xương trong danh sách mới được xét đến"
 
 msgid "Use Current Location"
 msgstr "Sử Dụng Vị Trí Hiện Tại"
@@ -7602,7 +7602,7 @@ msgstr "Kéo dài/nhắc lại trình tự khung khóa một cách tuần hoàn"
 
 msgctxt "Action"
 msgid "Noise"
-msgstr "Nhiễu"
+msgstr "Tạo Nhiễu"
 
 msgid "Add pseudo-random noise on top of F-Curves"
 msgstr "Thêm nhiễu giả ngẫu nhiên lên trên các Đường Cong-F"
@@ -7805,7 +7805,7 @@ msgid "Limit the time/value ranges of the modified F-Curve"
 msgstr "Hạn chế phạm vi thời gian/giá trị sửa đổi của Đường Cong-F"
 
 msgid "Noise F-Modifier"
-msgstr "Bộ Điều Chỉnh-F Nhiễu"
+msgstr "Bộ Điều Chỉnh-F Tạo Nhiễu"
 
 msgid "Give randomness to the modified F-Curve"
 msgstr "Gây cho Đường Cong-F bị thay đổi một cách ngẫu nhiên"
@@ -8837,7 +8837,7 @@ msgid "Data Depth"
 msgstr "Độ Sâu của Dữ Liệu"
 
 msgid "Bit depth for writing all scalar (including vector) lower values reduce file size"
-msgstr "Số lượng bit để lưu tất cả các đại lượng vô hướng (kể cả vectơ), số thấp hơn sẽ giảm cỡ tập tin"
+msgstr "Số lượng bit để lưu toàn bộ các đại lượng vô hướng (kể cả vectơ), số thấp hơn sẽ giảm cỡ tập tin"
 
 msgid "Float (Half)"
 msgstr "Số Thực (Độ Chính Xác Một Nửa)"
@@ -10211,10 +10211,10 @@ msgid "Segment between both keyframes"
 msgstr "Phân đoạn giữa hai khung khóa"
 
 msgid "Interpolate All Layers"
-msgstr "Nội Suy Tất Cả các Tầng Lớp"
+msgstr "Nội Suy Toàn Bộ các Tầng Lớp"
 
 msgid "Interpolate all layers, not only active"
-msgstr "Nội suy tất cả các tầng lớp, không chỉ riêng tầng lớp đang hoạt động"
+msgstr "Nội suy toàn bộ các tầng lớp, không chỉ riêng tầng lớp đang hoạt động"
 
 msgid "Interpolate Selected Strokes"
 msgstr "Nội Suy Giữa các Nét Đã Chọn"
@@ -11531,7 +11531,7 @@ msgid "Fade the stroke thickness for each generated stroke"
 msgstr "Phai mờ dần độ dày của nét vẽ đối với mỗi nét vẽ được sinh tạo"
 
 msgid "Noise Modifier"
-msgstr "Bộ Điều Chỉnh Nhiễu"
+msgstr "Bộ Điều Chỉnh Tạo Nhiễu"
 
 msgid "Noise effect modifier"
 msgstr "Bộ điều chỉnh tạo hiệu ứng sóng nhiễu"
@@ -11981,7 +11981,7 @@ msgid "Frame Range"
 msgstr "Phạm Vi Khung Hình"
 
 msgid "The final frame range of all F-Curves within this action"
-msgstr "Phạm vi khung hình cuối cùng của tất cả các Đường Cong-F nội trong hành động này"
+msgstr "Phạm vi khung hình cuối cùng của toàn bộ các Đường Cong-F nội trong hành động này"
 
 msgid "Convenient groupings of F-Curves"
 msgstr "Các nhóm Đường Cong-F được nhóm lại cho thuận lợi"
@@ -13629,7 +13629,7 @@ msgid "Fill Deformed"
 msgstr "Tô Phủ Kín sau khi bị Biến Dạng"
 
 msgid "Fill curve after applying shape keys and all modifiers"
-msgstr "Tô phủ kín đường cong sau khi áp dụng các hình mẫu và tất cả các bộ điều chỉnh"
+msgstr "Tô phủ kín đường cong sau khi áp dụng các hình mẫu và toàn bộ các bộ điều chỉnh"
 
 msgid "Map Taper"
 msgstr "Ánh Xạ Vuốt Thon"
@@ -14457,7 +14457,7 @@ msgid "Autolock Layers"
 msgstr "Tự Khóa Tầng Lớp"
 
 msgid "Lock automatically all layers except active one to avoid accidental changes"
-msgstr "Tự động khóa tất cả các tầng lớp trừ tầng lớp đang hoạt động để tránh sơ ý thay đổi các tầng lớp khác"
+msgstr "Tự động khóa toàn bộ các tầng lớp trừ tầng lớp đang hoạt động để tránh sơ ý thay đổi các tầng lớp khác"
 
 msgid "Use Custom Ghost Colors"
 msgstr "Dùng các Màu Ảo Ảnh Tùy Chỉnh"
@@ -16032,7 +16032,7 @@ msgid "Two Pass"
 msgstr "Hai Lượt"
 
 msgid "Use two pass execution during editing: first calculate fast nodes, second pass calculate all nodes"
-msgstr "Sử dụng phương pháp thi hành lệnh hai lượt trong khi biên soạn: trước tiên tính các nút nhanh, lượt thứ hai tính tất cả các nút"
+msgstr "Sử dụng phương pháp thi hành lệnh hai lượt trong khi biên soạn: trước tiên tính các nút nhanh, lượt thứ hai tính toàn bộ các nút"
 
 msgid "Viewer Border"
 msgstr "Ranh Giới Quan Sát"
@@ -16971,7 +16971,7 @@ msgid "Dupli Collection Weights"
 msgstr "Trọng Lượng Bộ Sưu Tập Sao Chép"
 
 msgid "Weights for all of the objects in the dupli collection"
-msgstr "Trọng lượng của tất cả đối tượng trong bộ sưu tập sao chép"
+msgstr "Trọng lượng của toàn bộ đối tượng trong bộ sưu tập sao chép"
 
 msgid "Integration"
 msgstr "Tích Phân"
@@ -27551,7 +27551,7 @@ msgid "Unspill"
 msgstr "Chống Tràn Vãi"
 
 msgid "Compensate all channels (differently) by hand"
-msgstr "Bù trừ một cách thủ công cho tất cả các kênh (riêng rẽ)"
+msgstr "Bù trừ một cách thủ công cho toàn bộ các kênh (riêng rẽ)"
 
 msgid "Combine HSVA"
 msgstr "Kết Hợp HSVA"
@@ -27803,7 +27803,7 @@ msgid "Inner Edge Mode"
 msgstr "Chế Độ Cạnh Trong"
 
 msgid "All pixels on inner mask edge are considered during mask calculation"
-msgstr "Tất cả các điểm ảnh tại cạnh trong của màn chắn lọc đều được cân nhắc trong khi tính toán màn chắn lọc"
+msgstr "Toàn bộ các điểm ảnh tại cạnh trong của màn chắn lọc đều được cân nhắc trong khi tính toán màn chắn lọc"
 
 msgid "Adjacent Only"
 msgstr "Duy Kề Cạnh"
@@ -28524,19 +28524,19 @@ msgid "X Axis"
 msgstr "Trục X"
 
 msgid "Wrap all pixels on the X axis"
-msgstr "Nhắc lại tất cả các điểm ảnh trên trục X"
+msgstr "Nhắc lại toàn bộ các điểm ảnh trên trục X"
 
 msgid "Y Axis"
 msgstr "Trục Y"
 
 msgid "Wrap all pixels on the Y axis"
-msgstr "Nhắc lại tất cả các điểm ảnh trên trục Y"
+msgstr "Nhắc lại toàn bộ các điểm ảnh trên trục Y"
 
 msgid "Both Axes"
 msgstr "Cả Hai Trục"
 
 msgid "Wrap all pixels on both axes"
-msgstr "Nhắc lại tất cả các điểm ảnh trên cả hai trục"
+msgstr "Nhắc lại toàn bộ các điểm ảnh trên cả hai trục"
 
 msgid "ColorRamp"
 msgstr "Dốc Màu"
@@ -30453,7 +30453,7 @@ msgid "Collapse Channels"
 msgstr "Thu các Kênh Lại"
 
 msgid "Collapse (i.e. close) all selected expandable animation channels"
-msgstr "Thu lại (tức là đóng lại) tất cả các kênh hoạt họa có thể mở rộng đã chọn"
+msgstr "Thu lại (tức là đóng lại) toàn bộ các kênh hoạt họa có thể mở rộng đã chọn"
 
 msgid "Collapse all channels (not just selected ones)"
 msgstr "Thu toàn bộ các kênh lại (không chỉ những cái được chọn mà thôi)"
@@ -30480,7 +30480,7 @@ msgid "Expand Channels"
 msgstr "Mở Rộng Kênh"
 
 msgid "Expand (i.e. open) all selected expandable animation channels"
-msgstr "Mở tất cả các kênh hoạt họa có thể mở rộng đã chọn ra"
+msgstr "Mở toàn bộ các kênh hoạt họa có thể mở rộng đã chọn ra"
 
 msgid "Expand all channels (not just selected ones)"
 msgstr "Mở rộng toàn bộ các kênh (không chỉ những cái được chọn mà thôi)"
@@ -30688,7 +30688,7 @@ msgid "Insert Keyframe"
 msgstr "Chèn Thêm Khung Khóa"
 
 msgid "Insert keyframes on the current frame for all properties in the specified Keying Set"
-msgstr "Chèn thêm các khung khóa vào khung hình hiện tại cho tất cả các tính chất trong Bộ Khóa chỉ định"
+msgstr "Chèn thêm các khung khóa vào khung hình hiện tại cho toàn bộ các tính chất trong Bộ Khóa chỉ định"
 
 msgid "Confirm Successful Insert"
 msgstr "Xác Nhận Chèn Thêm Thành Công"
@@ -31047,7 +31047,7 @@ msgid "Make all armature layers visible"
 msgstr "Hiển thị toàn bộ các tầng lớp của khung rối"
 
 msgid "Enable all layers or just the first 16 (top row)"
-msgstr "Bật tất cả các tầng lớp, hoặc chỉ 16 tầng đầu (hàng trên cùng)"
+msgstr "Bật toàn bộ các tầng lớp, hoặc chỉ 16 tầng đầu (hàng trên cùng)"
 
 msgctxt "Operator"
 msgid "Clear Parent"
@@ -34333,7 +34333,7 @@ msgid "Pack Blender Libraries"
 msgstr "Đóng Gói Thư Viện Blender"
 
 msgid "Pack all used Blender library files into the current .blend"
-msgstr "Đóng gói tất cả các tập tin thư viện Blender đang dùng vào tập tin .blend hiện tại"
+msgstr "Đóng gói toàn bộ các tập tin thư viện Blender đang dùng vào tập tin .blend hiện tại"
 
 msgctxt "Operator"
 msgid "Parent File"
@@ -34469,7 +34469,7 @@ msgid "Write files to original location (overwrite existing files)"
 msgstr "Ghi các tập tin vào vị trí gốc (viết đè lên những tập tin hiện có)"
 
 msgid "Disable Auto-pack, keep all packed files"
-msgstr "Tắt tự động đóng gói, bảo tồn tất cả các tập tin đã đóng gói"
+msgstr "Tắt tự động đóng gói, bảo tồn toàn bộ các tập tin đã đóng gói"
 
 msgid "Remove Pack"
 msgstr "Xóa Gói"
@@ -34507,7 +34507,7 @@ msgid "Unpack Blender Libraries"
 msgstr "Mở Gói các Thư Viện Blender"
 
 msgid "Unpack all used Blender library files from this .blend file"
-msgstr "Mở Gói tất cả tập tin thư viện Blender đang dùng khỏi tập tin .blend này"
+msgstr "Mở Gói toàn bộ tập tin thư viện Blender đang dùng khỏi tập tin .blend này"
 
 msgctxt "Operator"
 msgid "Bake All"
@@ -34830,7 +34830,7 @@ msgid "Delete All Active Frames"
 msgstr "Xóa Toàn Bộ các Khung Hình Đang Hoạt Động"
 
 msgid "Delete the active frame(s) of all editable Grease Pencil layers"
-msgstr "Xóa (các) khung hình đang hoạt động của tất cả tầng lớp Bút Chì Dầu có thể biên soạn"
+msgstr "Xóa (các) khung hình đang hoạt động của toàn bộ tầng lớp Bút Chì Dầu có thể biên soạn"
 
 msgctxt "Operator"
 msgid "Annotation Draw"
@@ -34884,10 +34884,10 @@ msgid "Insert Blank Frame"
 msgstr "Chèn Thêm Khung Hình Trống"
 
 msgid "Insert a blank frame on the current frame (all subsequently existing frames, if any, are shifted right by one frame)"
-msgstr "Chèn thêm một khung hình trống vào khung hình hiện tại (tất cả các khung hình hiện có tiếp sau, nếu có, sẽ được dịch chuyển về bên phải một khung hình)"
+msgstr "Chèn thêm một khung hình trống vào khung hình hiện tại (toàn bộ các khung hình hiện có tiếp sau, nếu có, sẽ được dịch chuyển về bên phải một khung hình)"
 
 msgid "Create blank frame in all layers, not only active"
-msgstr "Kiến tạo khung hình trống trong tất cả các tầng lớp, không chỉ tại tầng lớp đang hoạt động mà thôi"
+msgstr "Kiến tạo khung hình trống trong toàn bộ các tầng lớp, không chỉ tại tầng lớp đang hoạt động mà thôi"
 
 msgid "Reset Brush to default parameters"
 msgstr "Hoàn lại đầu bút về các tham số mặc định"
@@ -35115,7 +35115,7 @@ msgid "Extract Palette from Vertex Color"
 msgstr "Trích Xuất Bảng Pha Màu từ Màu Điểm Đỉnh"
 
 msgid "Extract all colors used in Grease Pencil Vertex and create a Palette"
-msgstr "Trích xuất tất cả các màu được dùng trong Điểm Đỉnh Bút Chì Dầu và kiến tạo một Bảng Pha Màu"
+msgstr "Trích xuất toàn bộ các màu được dùng trong Điểm Đỉnh Bút Chì Dầu và kiến tạo một Bảng Pha Màu"
 
 msgid "Convert only selected strokes"
 msgstr "Duy chuyển đổi các nét vẽ được chọn"
@@ -35601,7 +35601,7 @@ msgid "(De)select All Strokes"
 msgstr "Chọn/Hủy Chọn Toàn Bộ các Nét Vẽ"
 
 msgid "Change selection of all Grease Pencil strokes currently visible"
-msgstr "Chuyển đổi sự lựa chọn của tất cả các nét Bút Chì Dầu hiện tại nhìn thấy được"
+msgstr "Chuyển đổi sự lựa chọn của toàn bộ các nét Bút Chì Dầu hiện tại nhìn thấy được"
 
 msgctxt "Operator"
 msgid "Alternated"
@@ -35636,7 +35636,7 @@ msgid "Select first point in Grease Pencil strokes"
 msgstr "Chọn điểm đầu tiên trong các nét Bút Chì Dầu"
 
 msgid "Extend selection instead of deselecting all other selected points"
-msgstr "Nới rộng lựa chọn, thay vì hủy chọn tất cả các điểm khác đã chọn rồi"
+msgstr "Nới rộng lựa chọn, thay vì hủy chọn toàn bộ các điểm khác đã chọn rồi"
 
 msgid "Selected Strokes Only"
 msgstr "Duy các Nét Vẽ được Chọn"
@@ -35674,7 +35674,7 @@ msgid "Shrink sets of selected Grease Pencil points"
 msgstr "Thu nhỏ tập hợp các điểm Bút Chì Dầu được chọn"
 
 msgid "Select all points in same strokes as already selected points"
-msgstr "Chọn tất cả điểm trong cùng nét vẽ như các điểm đã được chọn"
+msgstr "Chọn toàn bộ điểm trong cùng nét vẽ như các điểm đã được chọn"
 
 msgctxt "Operator"
 msgid "Select Material"
@@ -35861,7 +35861,7 @@ msgid "Draw on Back"
 msgstr "Vẽ ở Đằng Sau"
 
 msgid "Draw new stroke below all previous strokes"
-msgstr "Vẽ nét mới phía dưới tất cả các nét vẽ trước đó"
+msgstr "Vẽ nét mới phía dưới toàn bộ các nét vẽ trước đó"
 
 msgid "Dissolve Points"
 msgstr "Hòa Tan Điểm"
@@ -36003,7 +36003,7 @@ msgid "Unlock All Layers"
 msgstr "Mở Khóa Toàn Bộ các Tầng Lớp"
 
 msgid "Unlock all Grease Pencil layers so that they can be edited"
-msgstr "Mở khóa tất cả tầng lớp Bút Chì Dầu, hầu cho chúng có thể biên soạn được"
+msgstr "Mở khóa toàn bộ tầng lớp Bút Chì Dầu, hầu cho chúng có thể biên soạn được"
 
 msgctxt "Operator"
 msgid "Vertex Paint Bright/Contrast"
@@ -37749,10 +37749,10 @@ msgid "Hide (un)selected metaelement(s)"
 msgstr "Ẩn giấu siêu phần tử (chưa/được) chọn"
 
 msgid "Reveal all hidden metaelements"
-msgstr "Hiển thị tất cả siêu phần tử ẩn khuất"
+msgstr "Hiển thị toàn bộ siêu phần tử ẩn khuất"
 
 msgid "Change selection of all meta elements"
-msgstr "Đổi sự lựa chọn của tất cả các siêu phần tử"
+msgstr "Đổi sự lựa chọn của toàn bộ các siêu phần tử"
 
 msgid "Randomly select metaelements"
 msgstr "Ngẫu nhiên chọn các siêu phần tử"
@@ -38262,7 +38262,7 @@ msgid "Select Sharp Edges"
 msgstr "Chọn các Cạnh Sắc Nhọn"
 
 msgid "Select all sharp-enough edges"
-msgstr "Chọn tất cả cạnh đủ sắc/nhọn"
+msgstr "Chọn toàn bộ cạnh đủ sắc/nhọn"
 
 msgctxt "Operator"
 msgid "Extrude Context"
@@ -39872,7 +39872,7 @@ msgid "Split Concave Faces"
 msgstr "Phân Chia các Mặt Lõm"
 
 msgid "Make all faces convex"
-msgstr "Làm cho tất cả các bề mặt lồi ra"
+msgstr "Làm cho toàn bộ các bề mặt lồi ra"
 
 msgctxt "Operator"
 msgid "Split Non-Planar Faces"
@@ -40018,7 +40018,7 @@ msgid "Clear Constraints"
 msgstr "Xóa Ràng Buộc"
 
 msgid "Remove all constraints from keyed object/bones, and do 'visual' keying"
-msgstr "Xóa tất cả các ràng buộc khỏi đối tượng/xương đã được khóa hóa, và thi hành khung khóa hóa 'trực quan'"
+msgstr "Xóa toàn bộ các ràng buộc khỏi đối tượng/xương đã được khóa hóa, và thi hành khung khóa hóa 'trực quan'"
 
 msgid "Clear Parents"
 msgstr "Xóa Phụ Huynh"
@@ -40974,7 +40974,7 @@ msgid "Clear Object Constraints"
 msgstr "Xóa các Ràng Buộc của Đối Tượng"
 
 msgid "Clear all the constraints for the active Object only"
-msgstr "Xóa tất cả các ràng buộc cho Đối Tượng đang hoạt động mà thôi"
+msgstr "Xóa toàn bộ các ràng buộc cho Đối Tượng đang hoạt động mà thôi"
 
 msgctxt "Operator"
 msgid "Copy Constraints to Selected Objects"
@@ -41886,7 +41886,7 @@ msgid "Clear Object Paths"
 msgstr "Xóa Đường Chuyển Động của Đối Tượng"
 
 msgid "Clear path caches for all objects, hold Shift key for selected objects only"
-msgstr "Xóa bộ nhớ đệm đường chuyển động cho tất cả các đối tượng, bấm phím Shift để chỉ xóa đối tượng được chọn mà thôi"
+msgstr "Xóa bộ nhớ đệm đường chuyển động cho toàn bộ các đối tượng, bấm phím Shift để chỉ xóa đối tượng được chọn mà thôi"
 
 msgid "Only clear paths from selected objects"
 msgstr "Chỉ xóa các đường chuyển động của đối tượng được chọn"
@@ -42331,7 +42331,7 @@ msgid "Clear Shape Keys"
 msgstr "Xóa Hình Mẫu"
 
 msgid "Clear weights for all shape keys"
-msgstr "Xóa trọng lượng cho tất cả các hình mẫu"
+msgstr "Xóa trọng lượng cho toàn bộ các hình mẫu"
 
 msgctxt "Operator"
 msgid "Mirror Shape Key"
@@ -42588,7 +42588,7 @@ msgid "Copy Vertex Groups to Linked"
 msgstr "Sao Chép Nhóm Điểm Đỉnh sang những cái Kết Nối"
 
 msgid "Replace vertex groups of all users of the same geometry data by vertex groups of active object"
-msgstr "Thay thế các nhóm điểm đỉnh của tất cả những người dùng sử dụng chung một dữ liệu hình học bằng các nhóm điểm đỉnh của đối tượng đang hoạt động"
+msgstr "Thay thế các nhóm điểm đỉnh của toàn bộ những người dùng sử dụng chung một dữ liệu hình học bằng các nhóm điểm đỉnh của đối tượng đang hoạt động"
 
 msgctxt "Operator"
 msgid "Copy Vertex Group to Selected"
@@ -43214,7 +43214,7 @@ msgid "New ID"
 msgstr "ID Mới"
 
 msgid "New ID to remap all selected IDs' users to"
-msgstr "ID mới mà tất cả người dùng của các ID đã chọn sẽ được tái ánh xạ sang"
+msgstr "ID mới mà toàn bộ người dùng của các ID đã chọn sẽ được tái ánh xạ sang"
 
 msgid "Old ID"
 msgstr "ID Cũ"
@@ -43277,7 +43277,7 @@ msgid "Library Operation"
 msgstr "Thao Tác Thư Viện"
 
 msgid "Delete this library and all its item from Blender - WARNING: no undo"
-msgstr "Xóa thư viện này và tất cả phần tử của nó khỏi Blender - CẢNH BÁO: không thể hoàn tác (hủy bước)"
+msgstr "Xóa thư viện này và toàn bộ phần tử của nó khỏi Blender - CẢNH BÁO: không thể hoàn tác (hủy bước)"
 
 msgid "Relocate"
 msgstr "Tái Định Vị"
@@ -43624,7 +43624,7 @@ msgid "Hide or show vertices inside the selection"
 msgstr "Ẩn giấu hoặc hiển thị các điểm đỉnh nội trong vùng lựa chọn"
 
 msgid "Hide or show all vertices"
-msgstr "Ẩn giấu hoặc hiển thị tất cả các điểm đỉnh"
+msgstr "Ẩn giấu hoặc hiển thị toàn bộ các điểm đỉnh"
 
 msgid "Masked"
 msgstr "Bị Chắn Lọc"
@@ -44376,7 +44376,7 @@ msgid "Clear Pose Constraints"
 msgstr "Xóa các Ràng Buộc Tư Thế"
 
 msgid "Clear all the constraints for the selected bones"
-msgstr "Xóa tất cả các ràng buộc khỏi các xương đã chọn"
+msgstr "Xóa toàn bộ các ràng buộc khỏi các xương đã chọn"
 
 msgctxt "Operator"
 msgid "Copy Constraints to Selected Bones"
@@ -44452,7 +44452,7 @@ msgid "Remove Selected from Bone Groups"
 msgstr "Xóa cái được Chọn khỏi các Nhóm Xương"
 
 msgid "Remove selected bones from all bone groups"
-msgstr "Xóa các xương được chọn khỏi tất cả các nhóm xương"
+msgstr "Xóa các xương được chọn khỏi toàn bộ các nhóm xương"
 
 msgid "Tag selected bones to not be visible in Pose Mode"
 msgstr "Đánh dấu các xương được chọn là không thể nhìn thấy được trong Chế Độ Tư Thế"
@@ -44524,7 +44524,7 @@ msgid "Clear Bone Paths"
 msgstr "Xóa Đường Chuyển Động của Xương"
 
 msgid "Clear path caches for all bones, hold Shift key for selected bones only"
-msgstr "Xóa bộ nhớ đệm về đường chuyển động cho tất cả các xương, giữ phím Shift xuống để chỉ làm cho các xương được chọn mà thôi"
+msgstr "Xóa bộ nhớ đệm về đường chuyển động cho toàn bộ các xương, giữ phím Shift xuống để chỉ làm cho các xương được chọn mà thôi"
 
 msgid "Only clear paths from selected bones"
 msgstr "Chỉ xóa các đường chuyển động của những xương được chọn mà thôi"
@@ -44556,7 +44556,7 @@ msgid "While Held"
 msgstr "Trong Khi Có Cùng Giá Trị"
 
 msgid "Propagate pose to all keyframes after current frame that don't change (Default behavior)"
-msgstr "Truyền lan tư thế sang tất cả các khung khóa không thay đổi sau khung hình hiện tại (Cách xử lý mặc định)"
+msgstr "Truyền lan tư thế sang toàn bộ các khung khóa không thay đổi sau khung hình hiện tại (Cách xử lý mặc định)"
 
 msgid "To Next Keyframe"
 msgstr "Đến Khung Khóa Tiếp Theo"
@@ -45828,7 +45828,7 @@ msgid "Hide Panels"
 msgstr "Ẩn Giấu các Bảng"
 
 msgid "Hide all the panels"
-msgstr "Ẩn giấu tất cả các bảng"
+msgstr "Ẩn giấu toàn bộ các bảng"
 
 msgctxt "Operator"
 msgid "Set Screen"
@@ -45972,7 +45972,7 @@ msgid "Invert Face Set Visibility"
 msgstr "Đảo Nghịch Sự Hiển Thị Của Tập Hợp Mặt"
 
 msgid "Show All Face Sets"
-msgstr "Hiện Tất Cả Tập Hợp Mặt"
+msgstr "Hiện Toàn Bộ Tập Hợp Mặt"
 
 msgctxt "Operator"
 msgid "Create Face Set"
@@ -46010,7 +46010,7 @@ msgid "Init Face Sets"
 msgstr "Khởi Thủy Tập Hợp Mặt"
 
 msgid "Initializes all Face Sets in the mesh"
-msgstr "Khởi thủy tất cả các Tập Hợp Mặt trong khung lưới"
+msgstr "Khởi thủy toàn bộ các Tập Hợp Mặt trong khung lưới"
 
 msgid "Face Sets From Loose Parts"
 msgstr "Tập Hợp Mặt từ các Bộ Phận Rời Rạc"
@@ -46236,7 +46236,7 @@ msgid "Relax Face Sets"
 msgstr "Nới Lỏng các Tập Hợp Mặt"
 
 msgid "Smooth the edges of all the Face Sets"
-msgstr "Làm mịn các cạnh của tất cả các Tập Hợp Mặt"
+msgstr "Làm mịn các cạnh của toàn bộ các Tập Hợp Mặt"
 
 msgid "Surface Smooth"
 msgstr "Làm Mịn Bề Mặt"
@@ -46729,7 +46729,7 @@ msgid "Reassign the inputs for the effect strip"
 msgstr "Đổi đầu vào của dải hiệu ứng"
 
 msgid "Rebuild all selected proxies and timecode indices using the job system"
-msgstr "Tái dựng tất cả các bản đại diện được chọn và chỉ số mã thời gian dùng hệ thống công việc (job system)"
+msgstr "Tái dựng toàn bộ các bản đại diện được chọn và chỉ số mã thời gian dùng hệ thống công việc (job system)"
 
 msgctxt "Operator"
 msgid "Refresh Sequencer"
@@ -46823,7 +46823,7 @@ msgid "All strips of same basic type (Graphical or Sound)"
 msgstr "Toàn bộ các dải của cùng thể loại cơ bản (Đồ Họa hay Âm Thanh)"
 
 msgid "Shared strip effect type (if active strip is not an effect one, select all non-effect strips)"
-msgstr "Cùng thể loại dải hiệu ứng (nếu dải đang hoạt động không phải là dải hiệu ứng thì chọn tất cả các dải phi hiệu ứng)"
+msgstr "Cùng thể loại dải hiệu ứng (nếu dải đang hoạt động không phải là dải hiệu ứng thì chọn toàn bộ các dải phi hiệu ứng)"
 
 msgid "Shared data (scene, image, sound, etc.)"
 msgstr "Dùng chung dữ liệu (khung cảnh, hình ảnh, âm thanh, v.v.)"
@@ -47449,7 +47449,7 @@ msgid "Refresh PyConstraints"
 msgstr "Làm Tươi Lại Ràng Buộc Python"
 
 msgid "Refresh all pyconstraints"
-msgstr "Làm tươi lại tất cả các ràng buộc Python"
+msgstr "Làm tươi lại toàn bộ các ràng buộc Python"
 
 msgctxt "Operator"
 msgid "Reload"
@@ -48209,7 +48209,7 @@ msgid "Init I18n Update Select Languages"
 msgstr "Khởi Động Chọn các Ngôn Ngữ Cập Nhật I18n"
 
 msgid "(De)select (or invert selection of) all languages for i18n svn's update operators"
-msgstr "Chọn/bỏ chọn (hoặc đảo nghịch sự lựa chọn) tất cả các ngôn ngữ mà các thao tác dùng để nâng cấp svn của i18n"
+msgstr "Chọn/bỏ chọn (hoặc đảo nghịch sự lựa chọn) toàn bộ các ngôn ngữ mà các thao tác dùng để nâng cấp svn của i18n"
 
 msgid "Invert Selection"
 msgstr "Đảo Nghịch Lựa Chọn"
@@ -48551,7 +48551,7 @@ msgid "Share Tex Space"
 msgstr "Chia Sẻ Không Gian Chất Liệu"
 
 msgid "Objects Share texture space, map all objects into 1 uvmap"
-msgstr "Đối Tượng Chia Sẻ cùng một không gian chất liệu, ánh xạ tất cả các đối tượng vào một ánh xạ UV"
+msgstr "Đối Tượng Chia Sẻ cùng một không gian chất liệu, ánh xạ toàn bộ các đối tượng vào một ánh xạ UV"
 
 msgid "Mark selected UV edges as seams"
 msgstr "Đánh dấu các cạnh UV được chọn là đường khâu"
@@ -48583,7 +48583,7 @@ msgid "Pack Islands"
 msgstr "Đóng Gói Hải Đảo"
 
 msgid "Transform all islands so that they fill up the UV space as much as possible"
-msgstr "Biến hóa tất cả các hải đảo, hầu cho chúng chiếm chỗ không gian UV ở mức độ cao nhất"
+msgstr "Biến hóa toàn bộ các hải đảo, hầu cho chúng chiếm chỗ không gian UV ở mức độ cao nhất"
 
 msgid "Space between islands"
 msgstr "Khoảng trống giữa các hải đảo"
@@ -48719,7 +48719,7 @@ msgid "Smart UV Project"
 msgstr "Phóng Chiếu UV Thông Minh"
 
 msgid "This script projection unwraps the selected faces of a mesh (it operates on all selected mesh objects, and can be used to unwrap selected faces, or all faces)"
-msgstr "Tập lệnh phóng chiếu này mở gói các bề mặt đã được chọn của một khung lưới (nó hoạt động trên tất cả các đối tượng khung lưới đã chọn, đồng thời, nó còn có thể được sử dụng để mở gói các bề mặt được chọn, hoặc tất cả mọi bề mặt nữa)"
+msgstr "Tập lệnh phóng chiếu này mở gói các bề mặt đã được chọn của một khung lưới (nó hoạt động trên toàn bộ các đối tượng khung lưới đã chọn, đồng thời, nó còn có thể được sử dụng để mở gói các bề mặt được chọn, hoặc tất cả mọi bề mặt nữa)"
 
 msgid "Lower for more projection groups, higher for less distortion"
 msgstr "Thấp hơn để có số nhóm phóng chiếu nhiều hơn, cao hơn để biến dạng ít hơn"
@@ -49877,13 +49877,13 @@ msgid "Include Children"
 msgstr "Bao Gồm Con Cái"
 
 msgid "Export all children of selected objects (even if not selected)"
-msgstr "Xuất khẩu tất cả con cái của các đối tượng được chọn (ngay cả khi không được chọn)"
+msgstr "Xuất khẩu toàn bộ con cái của các đối tượng được chọn (ngay cả khi không được chọn)"
 
 msgid "Include Shape Keys"
 msgstr "Bao Gồm Hình Mẫu"
 
 msgid "Export all Shape Keys from Mesh Objects"
-msgstr "Xuất khẩu tất cả các Hình Mẫu từ các Đối Tượng Khung Lưới"
+msgstr "Xuất khẩu toàn bộ các Hình Mẫu từ các Đối Tượng Khung Lưới"
 
 msgid "Keep Bind Info"
 msgstr "Lưu Giữ Thông Tin Kết Buộc"
@@ -50362,7 +50362,7 @@ msgid "Operator Cheat Sheet"
 msgstr "Bảng Liệt Kê các Thao Tác"
 
 msgid "List all the Operators in a text-block, useful for scripting"
-msgstr "Liệt kê tất cả các Thao Tác trong một khối văn bản, có lợi cho việc soạn tập lệnh"
+msgstr "Liệt kê toàn bộ các Thao Tác trong một khối văn bản, có lợi cho việc soạn tập lệnh"
 
 msgctxt "Operator"
 msgid "Restore Operator Defaults"
@@ -50796,7 +50796,7 @@ msgid "Search Menu"
 msgstr "Trình Đơn Tìm Kiếm"
 
 msgid "Pop-up a search menu over all available operators in current context"
-msgstr "Bật trình đơn tìm kiếm trên tất cả các thao tác có thể sử dụng trong ngữ cảnh hiện tại"
+msgstr "Bật trình đơn tìm kiếm trên toàn bộ các thao tác có thể sử dụng trong ngữ cảnh hiện tại"
 
 msgid "Search all operators"
 msgstr "Tìm kiếm toàn bộ các thao tác"
@@ -51552,7 +51552,7 @@ msgid "Pin"
 msgstr "Đính Ghim"
 
 msgid "Show the panel on all tabs"
-msgstr "Hiển thị bảng trên tất cả các thẻ"
+msgstr "Hiển thị bảng trên toàn bộ các thẻ"
 
 msgid "Bone Constraints"
 msgstr "Ràng Buộc Xương"
@@ -56292,13 +56292,13 @@ msgid "Sample All Direct Lights"
 msgstr "Lấy Mẫu Toàn Bộ Nguồn Sáng Trực Tiếp"
 
 msgid "Sample all lights (for direct samples), rather than randomly picking one"
-msgstr "Lấy mẫu tất cả các nguồn sáng (các mẫu vật trực tiếp), thay vì ngẫu nhiên chọn một cái"
+msgstr "Lấy mẫu toàn bộ các nguồn sáng (các mẫu vật trực tiếp), thay vì ngẫu nhiên chọn một cái"
 
 msgid "Sample All Indirect Lights"
 msgstr "Lấy Mẫu Toàn Bộ Nguồn Sáng Gián Tiếp"
 
 msgid "Sample all lights (for indirect samples), rather than randomly picking one"
-msgstr "Lấy mẫu tất cả các nguồn sáng (các mẫu vật gián tiếp), thay vì ngẫu nhiên chọn một cái"
+msgstr "Lấy mẫu toàn bộ các nguồn sáng (các mẫu vật gián tiếp), thay vì ngẫu nhiên chọn một cái"
 
 msgid "Clamp Direct"
 msgstr "Hạn Định Trực Tiếp"
@@ -57564,7 +57564,7 @@ msgid "Save Buffers"
 msgstr "Lưu các Bộ Đệm"
 
 msgid "Save tiles for all RenderLayers and SceneNodes to files in the temp directory (saves memory, required for Full Sample)"
-msgstr "Lưu các ô của tất cả các Tầng Kết Xuất và các Nút của Cảnh trong tập tin tại thư mục tạm thời (temp) (Tiết kiệm bộ nhớ. Yêu cầu đòi hỏi nếu Lấy Mẫu Vật Toàn Phần)"
+msgstr "Lưu các ô của toàn bộ các Tầng Kết Xuất và các Nút của Cảnh trong tập tin tại thư mục tạm thời (temp) (Tiết kiệm bộ nhớ. Yêu cầu đòi hỏi nếu Lấy Mẫu Vật Toàn Phần)"
 
 msgid "Process the render (and composited) result through the video sequence editor pipeline, if sequencer strips exist"
 msgstr "Xử lý kết quả kết xuất (và tổng hợp) thông qua tiến trình của trình phối hình, nếu ở đó có tồn tại các dải phim"
@@ -58422,13 +58422,13 @@ msgid "Filter Quality"
 msgstr "Chất Lương Bộ Lọc"
 
 msgid "Take more samples during cubemap filtering to remove artifacts"
-msgstr "Lấy mẫu vật nhiều hơn khi bộ lọc bản đồ lập phương để bất huyên náo"
+msgstr "Lấy mẫu vật nhiều hơn khi bộ lọc bản đồ lập phương để khử nhiễu"
 
 msgid "Clamp Glossy"
 msgstr "Hạn Định Bóng Loáng"
 
 msgid "Clamp pixel intensity to reduce noise inside glossy reflections from reflection cubemaps (0 to disabled)"
-msgstr "Kẹp cường độ điểm ảnh để giảm bất huyên náo trong phạn xạ bóng loáng từ bản đồ lập phương phản xạ (đặt = 0 để tắt)"
+msgstr "Kẹp cường độ điểm ảnh để giảm nhiễu trong phạn xạ bóng loáng từ bản đồ lập phương phản xạ (đặt = 0 để tắt)"
 
 msgid "Irradiance Display Size"
 msgstr "Kích Cỡ Hiển Thị Sự Rọi"
@@ -58515,7 +58515,7 @@ msgid "Screen percentage used to fade the SSR"
 msgstr "Phần trăm được sử dụng cho phản xạ không gian màn"
 
 msgid "Clamp pixel intensity to remove noise (0 to disabled)"
-msgstr "Kẹp cường độ điểm ảnh để giảm bất huyên náo (đặt 0 để tắt)"
+msgstr "Kẹp cường độ điểm ảnh để giảm nhiễu (đặt 0 để tắt)"
 
 msgid "Max Roughness"
 msgstr "Độ Thô Ráp Cực Đại"
@@ -61351,7 +61351,7 @@ msgid "Display Channel"
 msgstr "Hiển Thị Kênh"
 
 msgid "The channel number shown in the image preview. 0 is the result of all strips combined"
-msgstr "Số kênh được hiển thị trong hình ảnh duyệt trước. Số 0 là kết quả kết hợp của tất cả các dải"
+msgstr "Số kênh được hiển thị trong hình ảnh duyệt trước. Số 0 là kết quả kết hợp của toàn bộ các dải"
 
 msgid "View mode to use for displaying sequencer output"
 msgstr "Chế độ góc nhìn dùng để hiển thị kết quả của trình phối hình"
@@ -61480,7 +61480,7 @@ msgid "Waveforms On"
 msgstr "Bật Hình Sóng Âm"
 
 msgid "Waveforms drawn for all sound strips"
-msgstr "Vẽ hình sóng cho tất cả các dải âm thanh"
+msgstr "Vẽ hình sóng cho toàn bộ các dải âm thanh"
 
 msgid "Use Strip Option"
 msgstr "Dùng Tùy Chọn của Dải"
@@ -63787,7 +63787,7 @@ msgid "Stroke Snap"
 msgstr "Bắt Dính Nét Vẽ"
 
 msgid "All points"
-msgstr "Tất cả điểm"
+msgstr "Toàn bộ điểm"
 
 msgid "Snap to all points"
 msgstr "Bắt dính vào toàn bộ các điểm"
@@ -63926,7 +63926,7 @@ msgid "WPaint Auto-Normalize"
 msgstr "Sơn Trọng Lượng Tự Động Bình Thường Hóa"
 
 msgid "Ensure all bone-deforming vertex groups add up to 1.0 while weight painting"
-msgstr "Đảm bảo là tất cả các nhóm điểm đỉnh biến dạng xương được cộng lại thành 1.0 trong khi sơn trọng lượng"
+msgstr "Đảm bảo là toàn bộ các nhóm điểm đỉnh biến dạng xương được cộng lại thành 1.0 trong khi sơn trọng lượng"
 
 msgid "Changing edges seam re-calculates UV unwrap"
 msgstr "Thay đổi đường khâu ở cạnh sẽ tự động tính lại việc mở gói UV"
@@ -63941,7 +63941,7 @@ msgid "Draw Strokes on Back"
 msgstr "Vẽ Nét Ở Đằng Sau"
 
 msgid "When draw new strokes, the new stroke is drawn below of all strokes in the layer"
-msgstr "Khi vẽ các nét mới, nét mới sẽ được vẽ ở dưới tất cả các nét trong tầng lớp"
+msgstr "Khi vẽ các nét mới, nét mới sẽ được vẽ ở dưới toàn bộ các nét trong tầng lớp"
 
 msgid "Selection Mask"
 msgstr "Chắn Lọc vùng Lựa Chọn"
@@ -64349,7 +64349,7 @@ msgid "Use Unified Radius"
 msgstr "Dùng Bán Kính Đồng Nhất"
 
 msgid "Instead of per-brush radius, the radius is shared across brushes"
-msgstr "Thay vì mỗi đầu bút dùng một bán kính riêng biệt, tất cả các đầu bút sử dụng cùng một bán kính"
+msgstr "Thay vì mỗi đầu bút dùng một bán kính riêng biệt, toàn bộ các đầu bút sử dụng cùng một bán kính"
 
 msgid "Use Unified Strength"
 msgstr "Dùng Cường Độ Thống Nhất"
@@ -66408,7 +66408,7 @@ msgid "Cull back-faces"
 msgstr "Loại bỏ các mặt trái"
 
 msgid "Denoising Start Sample"
-msgstr "Mẫu Cho Bắt Đầu Bất Huyên Náo"
+msgstr "Mẫu Cho Bắt Đầu Khử Nhiễu"
 
 msgid "Incompatible output node"
 msgstr "Nút đầu ra không tương thích"
@@ -66665,11 +66665,11 @@ msgid "Could not write to po file ({})"
 msgstr "Không thể ghi tập tin po ({})"
 
 msgid "WARNING: preferences are lost when add-on is disabled, be sure to use \"Save Persistent\" if you want to keep your settings!"
-msgstr "Cảnh Cáo: Cài Đặt Sở Thích sẽ bị mất đi khi trình bổ sung bị vô hiệu hóa (tắt đi). Nếu bạn muốn duy trì các sắp đặt của mình thì nên sử dụng \"Lưu Ổn Định\" (Save Persistent)!"
+msgstr "Cảnh Cáo: Cài Đặt Sở Thích sẽ bị mất đi khi trình bổ sung bị vô hiệu hóa (tắt đi). Nếu bạn muốn duy trì các sắp đặt của mình thì nên sử dụng \"Lưu bản Duy Trì Lâu Dài\" (Save Persistent)!"
 
 msgctxt "Operator"
 msgid "Save Persistent To..."
-msgstr "Lưu Ổn Định Vào..."
+msgstr "Lưu bản Duy Trì Lâu Dài Vào..."
 
 msgctxt "Operator"
 msgid "Load Persistent From..."
@@ -67815,7 +67815,7 @@ msgstr "Nét Ranh Giới"
 
 msgctxt "Operator"
 msgid "Boundary Strokes all Frames"
-msgstr "Nét Ranh Giới tất cả Bức"
+msgstr "Nét Ranh Giới toàn bộ Bức"
 
 msgid "No layers to add"
 msgstr "Không có tầng lớp nào để cho thêm vào cả"
@@ -68300,7 +68300,7 @@ msgstr "Nướng Toàn Bộ các Động Lực Học"
 
 msgctxt "Operator"
 msgid "Update All To Frame"
-msgstr "Cập Nhật Tất Cả vào Khung Hình"
+msgstr "Cập Nhật Toàn Bộ vào Khung Hình"
 
 msgid "Cache is disabled until the file is saved"
 msgstr "Bộ nhớ đệm sẽ bị tắt đi cho đến khi nào tập tin đã được lưu"
@@ -68492,7 +68492,7 @@ msgid "Free"
 msgstr "Phóng Thích"
 
 msgid "Noise File Format"
-msgstr "Định Dạng Tệp Huyên Náo"
+msgstr "Định Dạng Tệp Nhiễu"
 
 msgid "Mesh File Format"
 msgstr "Định Dạng Tệp Mạng Lưới"
@@ -71415,7 +71415,7 @@ msgstr "Lăn Phải"
 
 msgctxt "Operator"
 msgid "Center Cursor and View All"
-msgstr "Đưa Con Trỏ về Tâm và Xem Thấy Tất Cả"
+msgstr "Đưa Con Trỏ về Tâm và Xem Thấy Toàn Bộ"
 
 msgctxt "Operator"
 msgid "Non Manifold"
@@ -73090,7 +73090,7 @@ msgstr "Không thể xóa khung khóa được, vì đường dẫn RNA với ID
 
 #, python-format
 msgid "Not clearing all keyframes from locked F-Curve '%s' for %s '%s'"
-msgstr "Không xóa được hết tất cả các khung khóa khỏi Đường Cong-F đang bị khóa '%s' đối với %s '%s'"
+msgstr "Không xóa được hết toàn bộ các khung khóa khỏi Đường Cong-F đang bị khóa '%s' đối với %s '%s'"
 
 #, python-format
 msgid "Keying set '%s' - successfully added %d keyframes"
@@ -73676,7 +73676,7 @@ msgid "Active layer is locked or hidden"
 msgstr "Tầng đang hoạt động bị khóa lại hoặc bị ẩn giấu"
 
 msgid "Nothing to erase or all layers locked"
-msgstr "Không có gỉ để xóa hay tất cả lớp bị khóa"
+msgstr "Không có gỉ để xóa hay toàn bộ lớp bị khóa"
 
 msgid "Grease Pencil operator is already active"
 msgstr "Thao Tác Bút Chì Dầu đã hoạt động rồi"
@@ -75256,7 +75256,7 @@ msgstr "Phông chỉ có thể đổi tỷ lệ được: \"%s\""
 
 #, python-format
 msgid "Can't apply to a GP datablock where all layers are parented: Object \"%s\", %s \"%s\", aborting"
-msgstr "Không thể áp dụng với một cục dữ liệu bút sáp khi tất cả lớp có phụ huynh: Vật thể \"%s\", %s \"%s\", đang hủy"
+msgstr "Không thể áp dụng với một cục dữ liệu bút sáp khi toàn bộ lớp có phụ huynh: Vật thể \"%s\", %s \"%s\", đang hủy"
 
 #, python-format
 msgid "Can't apply to GP datablock with no layers: Object \"%s\", %s \"%s\", aborting"
@@ -76273,7 +76273,7 @@ msgid "No Euler Rotations could be corrected, ensure each rotation has keys for 
 msgstr "Không thể chỉnh sửa Xoay Chiều Euler. Phải chắc chắn là mỗi xoay chiều đều có khóa đối với toàn bộ các thành phần, và Đường Cong-F dành cho chúng có thứ tự XYZ tuần tự và đã được chọn rồi"
 
 msgid "Some Euler Rotations could not be corrected due to missing/unselected/out-of-order F-Curves, ensure each rotation has keys for all components, and that F-Curves for these are in consecutive XYZ order and selected"
-msgstr "Một số xoay chiều Euler không thể sửa chữa được vì Đường Cong-F bị thất lạc/chưa được chọn/lệch lạc về thứ tự. Phải đảm bảo là mỗi sự xoay chiều đều có khung khóa cho tất cả các thành phần, các Đường Cong-F cho chúng có thứ tự XYZ tuần tự và đã được chọn rồi"
+msgstr "Một số xoay chiều Euler không thể sửa chữa được vì Đường Cong-F bị thất lạc/chưa được chọn/lệch lạc về thứ tự. Phải đảm bảo là mỗi sự xoay chiều đều có khung khóa cho toàn bộ các thành phần, các Đường Cong-F cho chúng có thứ tự XYZ tuần tự và đã được chọn rồi"
 
 msgid "Modifier could not be added (see console for details)"
 msgstr "Không thể thêm bộ điều chỉnh (xem thông tin ở bàn giao tiếp để biết chi tiết)"
@@ -76636,7 +76636,7 @@ msgid "Remove Crypto Layer"
 msgstr "Xóa Tầng Bí Mật"
 
 msgid "Disabled, built without OpenImageDenoise"
-msgstr "Bị tắt, đã xây dựng thiếu OpenImageDenoise (Bất Huyên Náo Ảnh Mở)"
+msgstr "Bị tắt, đã xây dựng thiếu OpenImageDenoise (Khử Nhiễu Ảnh Mở)"
 
 msgid "Disabled, CPU with SSE4.1 is required"
 msgstr "Đã tắc, yêu cầu CPU có SSE4.1 trở lên"
@@ -76983,7 +76983,7 @@ msgid "No valid inputs to swap"
 msgstr "Không có nguồn hợp lệ để hoán đổi"
 
 msgid "Please select all related strips"
-msgstr "Làm ơn chọn tất cả các dải liên quan"
+msgstr "Làm ơn chọn toàn bộ các dải liên quan"
 
 msgid "Please select two strips"
 msgstr "Làm ơn chọn hai dải"
