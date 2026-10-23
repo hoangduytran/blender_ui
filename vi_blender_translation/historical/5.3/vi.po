@@ -8,13 +8,13 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-09-17 09:38+0100\n"
-"Last-Translator: Hoang Duy Tran <hoangduytran1960@googlemail.com>\n"
+"PO-Revision-Date: 2026-10-23 01:29+0100\n"
+"Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
-"Language-Team: Vietnamese <https://translate.blender.org/projects/blender-ui/ui/vi/>\n"
+"Language-Team: London, UK\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
 
@@ -3040,7 +3040,7 @@ msgstr "Pha Trộn Hành Động"
 
 #. :src: bpy.types.AnimData.action_blend_type
 msgid "Method used for combining Active Action's result with result of NLA stack"
-msgstr "Phương pháp kết hợp kết quả của các Hành Động đang Hoạt Động với kết quả của ngăn xếp NLA"
+msgstr "Phương pháp kết hợp kết quả của Hành Động đang Hoạt Động với kết quả của ngăn xếp NLA"
 
 #. :src: bpy.types.AnimData.action_blend_type:'REPLACE'
 #. :src: bpy.types.ActionConstraint.mix_mode:'REPLACE'
@@ -3086,7 +3086,7 @@ msgstr "Kết Hợp"
 #. :src: bpy.types.AnimData.action_blend_type:'COMBINE'
 #. :src: bpy.types.NlaStrip.blend_type:'COMBINE'
 msgid "The strip values are combined with accumulated results by appropriately using addition, multiplication, or quaternion math, based on channel type"
-msgstr "Các giá trị của dải được kết hợp với những kết quả đã tích tụ thông qua cách sử dụng các phép tính cộng, nhân, hoặc Quatenion thích hợp, dựa trên thể loại của kênh"
+msgstr "Các giá trị của dải được kết hợp với những kết quả đã tích tụ thông qua cách sử dụng các phép tính cộng, nhân, hoặc Quaternion thích hợp, dựa trên thể loại của kênh"
 
 #. :src: bpy.types.AnimData.action_blend_type:'ADD'
 #. :src: bpy.types.CopyRotationConstraint.mix_mode:'ADD'
@@ -3296,11 +3296,11 @@ msgstr "Kết quả cân trọng của dải phim sẽ được nhân với các
 
 #. :src: bpy.types.AnimData.action_extrapolation
 msgid "Action Extrapolation"
-msgstr "Ngoại Suy"
+msgstr "Ngoại Suy Hành Động"
 
 #. :src: bpy.types.AnimData.action_extrapolation
 msgid "Action to take for gaps past the Active Action's range (when evaluating with NLA)"
-msgstr "Hành động để thi hành tại các khoảng trống bên ngoài phạm vi của Hành Động đang hoạt động (khi ước tính bằng NLA)"
+msgstr "Hành động để thi hành tại các khoảng trống bên ngoài phạm vi của Hành Động đang hoạt động (khi tính toán bằng NLA)"
 
 #. :src: bpy.types.AnimData.action_extrapolation:'NOTHING'
 #. :src: bpy.types.KeyMapItem.value:'NOTHING'
@@ -3329,7 +3329,7 @@ msgstr "Giữ khung hình đầu tiên, nếu không có dải nào nằm trư�
 #. :src: bpy.types.AnimData.action_extrapolation:'HOLD_FORWARD'
 #. :src: bpy.types.NlaStrip.extrapolation:'HOLD_FORWARD'
 msgid "Hold Forward"
-msgstr "Giữ Phía Trước"
+msgstr "Giữ Tiếp Về Sau"
 
 #. :src: bpy.types.AnimData.action_extrapolation:'HOLD_FORWARD'
 #. :src: bpy.types.NlaStrip.extrapolation:'HOLD_FORWARD'
@@ -3342,7 +3342,7 @@ msgstr "Ảnh Hưởng của Hành Động"
 
 #. :src: bpy.types.AnimData.action_influence
 msgid "Amount the Active Action contributes to the result of the NLA stack"
-msgstr "Mức đóng góp của Hành Động đang Hoạt Động vào kết quả của ngăn xếp NLA"
+msgstr "Lượng đóng góp của Hành Động đang Hoạt Động vào kết quả của ngăn xếp NLA"
 
 #. :src: bpy.types.AnimData.action_slot
 #. :src: bpy.types.ActionConstraint.action_slot
@@ -3426,11 +3426,11 @@ msgstr "Những rãnh NLA (ví dụ: các Tầng Lớp Hoạt Họa)"
 
 #. :src: bpy.types.AnimData.use_nla
 msgid "NLA Evaluation Enabled"
-msgstr "Sử Dụng Ước Tính NLA"
+msgstr "Sử Dụng Tính Toán NLA"
 
 #. :src: bpy.types.AnimData.use_nla
 msgid "NLA stack is evaluated when evaluating this block"
-msgstr "Ngăn xếp NLA được ước tính khi đánh giá khối này"
+msgstr "Ngăn xếp NLA sẽ được ước tính khi tính toán khối này"
 
 #. :src: bpy.types.AnimData.use_tweak_mode
 msgid "Use NLA Tweak Mode"
@@ -3448,7 +3448,7 @@ msgstr "Bộ Sưu Tập các Đường Cong-F Điều Vận"
 #. :src: bpy.types.Object.animation_visualization
 #. :src: bpy.types.Pose.animation_visualization
 msgid "Animation Visualization"
-msgstr "Hình Dung Hoạt Họa"
+msgstr "Diễn Họa Hoạt Họa"
 
 #. :src: bpy.types.AnimViz
 msgid "Settings for the visualization of motion"
@@ -3482,7 +3482,7 @@ msgstr "Vị Trí Nướng"
 
 #. :src: bpy.types.AnimVizMotionPaths.bake_location
 msgid "When calculating Bone Paths, use Head or Tips"
-msgstr "Khi tính toán Đường Chuyển Động của Xương, dùng Đầu hoặc các Đỉnh"
+msgstr "Khi tính toán Đường Chuyển Động của Xương thì sử dụng Đầu hoặc Đuôi"
 
 #. :src: bpy.types.AnimVizMotionPaths.bake_location:'HEADS'
 #. :src: bpy.types.POSE_OT_paths_calculate.bake_location:'HEADS'
@@ -4436,7 +4436,7 @@ msgstr "Các Vùng"
 
 #. :src: bpy.types.Area.regions
 msgid "Regions this area is subdivided in"
-msgstr "Những vùng mà diện tích này được phân chia ra"
+msgstr "Những vùng mà khu vực này được phân chia ra"
 
 #. :src: bpy.types.Area.show_menus
 #: source/blender/editors/screen/screen_ops.cc:6245
@@ -4566,7 +4566,7 @@ msgstr "Trình Biên Soạn Nút"
 #. :src: bpy.types.Space.type:'NODE_EDITOR'
 #. :src: bpy.types.WorkSpaceTool.space_type:'NODE_EDITOR'
 msgid "Editor for node-based shading and compositing tools"
-msgstr "Bộ biên soạn cho các công cụ cơ sở nút về tô bóng và tổng hợp"
+msgstr "Trình biên soạn cho các công cụ cơ sở nút về tô bóng và tổng hợp"
 
 #. :src: bpy.types.Area.type:'SEQUENCE_EDITOR'
 #. :src: bpy.types.AssetShelf.bl_space_type:'SEQUENCE_EDITOR'
@@ -4821,7 +4821,7 @@ msgstr "Thanh Trạng Thái"
 #. :src: bpy.types.Space.type:'STATUSBAR'
 #. :src: bpy.types.WorkSpaceTool.space_type:'STATUSBAR'
 msgid "Global bar at the bottom of the screen for general status information"
-msgstr "Thanh chứa thông tin thống kê chung nằm ở đáy của màn hình, hiện diện toàn cầu"
+msgstr "Thanh toàn cầu nằm ở đáy của màn hình, chứa thông tin trạng thái chung"
 
 #. :src: bpy.types.Area.type:'OUTLINER'
 #. :src: bpy.types.AssetShelf.bl_space_type:'OUTLINER'
@@ -4890,7 +4890,7 @@ msgstr "Tính Chất"
 #. :src: bpy.types.Space.type:'PROPERTIES'
 #. :src: bpy.types.WorkSpaceTool.space_type:'PROPERTIES'
 msgid "Edit properties of active object and related data-blocks"
-msgstr "Biên soạn tính chất của đối tượng hoạt động và các khối dữ liệu liên quan"
+msgstr "Biên soạn tính chất của đối tượng đang hoạt động và các khối dữ liệu liên quan"
 
 #. :src: bpy.types.Area.type:'FILE_BROWSER'
 #. :src: bpy.types.AssetShelf.bl_space_type:'FILE_BROWSER'
@@ -5038,7 +5038,7 @@ msgstr "Chiều Rộng"
 
 #. :src: bpy.types.Area.width
 msgid "Area width"
-msgstr "Chiều rộng diện tích"
+msgstr "Chiều rộng của khu vực"
 
 #. :src: bpy.types.Area.x
 #. :src: bpy.types.Region.x
@@ -5062,7 +5062,7 @@ msgstr "Vị trí ngang của khu vực, tương đối với cửa sổ"
 
 #. :src: bpy.types.AreaSpaces
 msgid "Area Spaces"
-msgstr "Các Không Gian của Diện Tích"
+msgstr "Các Không Gian của Khu Vực"
 
 #. :src: bpy.types.AreaSpaces
 msgid "Collection of spaces"
@@ -5074,7 +5074,7 @@ msgstr "Không Gian đang Hoạt Động"
 
 #. :src: bpy.types.AreaSpaces.active
 msgid "Space currently being displayed in this area"
-msgstr "Không gian đang được hiển thị trong diện tích này"
+msgstr "Không gian đang được hiển thị trong khu vực này"
 
 #. :src: bpy.types.ArmatureBones
 msgid "Armature Bones"
@@ -5104,7 +5104,7 @@ msgstr "Bộ sưu tập các xương và trọng lượng đích"
 
 #. :src: bpy.types.ArmatureEditBones
 msgid "Armature EditBones"
-msgstr "Xương Soạn Khung Rối"
+msgstr "Xương Biên Soạn của Khung Rối"
 
 #. :src: bpy.types.ArmatureEditBones
 msgid "Collection of armature edit bones"
@@ -6103,7 +6103,7 @@ msgstr "Hiển thị các khối dữ liệu về Ánh Sáng"
 #: scripts/startup/bl_ui/properties_object.py:461
 #: scripts/startup/bl_ui/space_dopesheet.py:128
 msgid "Light Probes"
-msgstr "Bộ Thăm Dò Ánh Sáng"
+msgstr "Đầu Dò Ánh Sáng"
 
 #. :src: bpy.types.AssetShelf.filter_light_probe
 #. :src: bpy.types.FileAssetSelectIDFilter.experimental_filter_light_probe
@@ -6730,7 +6730,7 @@ msgstr "Kiểu dữ liệu lưu trữ trong thuộc tính"
 #: source/blender/nodes/function/nodes/node_fn_string_to_value.cc:136
 #: source/blender/nodes/geometry/nodes/node_geo_tool_selection.cc:15
 msgid "Float"
-msgstr "Số Thật"
+msgstr "Số Thực"
 
 #. :src: bpy.types.Attribute.data_type:'FLOAT'
 #. :src: bpy.types.FunctionNodeRandomValue.data_type:'FLOAT'
@@ -7879,7 +7879,7 @@ msgstr "Phạm Vi của Thuộc Tính"
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_color.cc:12
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_opacity.cc:12
 msgid "Point"
-msgstr "Điểm/Chấm"
+msgstr "Điểm"
 
 #. :src: bpy.types.Attribute.domain:'POINT'
 #. :src: bpy.types.ForeachGeometryElementGenerationItem.domain:'POINT'
@@ -8589,7 +8589,7 @@ msgstr "Chỉ số của thuộc tính màu dự phòng cho kết xuất"
 #. :src: bpy.types.BakeSettings
 #. :src: bpy.types.RenderSettings.bake
 msgid "Bake Data"
-msgstr "Nướng Dữ Liệu"
+msgstr "Dữ Liệu Nướng"
 
 #. :src: bpy.types.BakeSettings
 msgid "Bake data for a Scene data-block"
@@ -9566,7 +9566,7 @@ msgstr "Nội Bộ"
 #. :src: bpy.types.BakeSettings.save_mode:'INTERNAL'
 #. :src: bpy.types.OBJECT_OT_bake.save_mode:'INTERNAL'
 msgid "Save the baking map in an internal image data-block"
-msgstr "Lưu ánh xạ nướng ở trong khối dữ liệu của hình ảnh"
+msgstr "Lưu ánh xạ nướng vào một khối dữ liệu hình ảnh nội bộ"
 
 #. :src: bpy.types.BakeSettings.save_mode:'EXTERNAL'
 #. :src: bpy.types.Camera.custom_mode:'EXTERNAL'
@@ -9736,7 +9736,7 @@ msgstr "Đặt Tên Tự Động"
 
 #. :src: bpy.types.BakeSettings.use_automatic_name
 msgid "Automatically name the output file with the pass type (external only)"
-msgstr "Tự động đặt tên cho tập tin lưu bằng tên của thể loại lượt thi hành (chỉ bên ngoài thôi)"
+msgstr "Tự động đặt tên cho tập tin đầu ra bằng tên của thể loại lượt thi hành (chỉ bên ngoài thôi)"
 
 #. :src: bpy.types.BakeSettings.use_cage
 #. :src: bpy.types.OBJECT_OT_bake.use_cage
@@ -9854,7 +9854,7 @@ msgstr "Phân Tách Nguyên Vật Liệu"
 
 #. :src: bpy.types.BakeSettings.use_split_materials
 msgid "Split external images per material (external only)"
-msgstr "Tách phân các hình ảnh từ bên ngoài ra tùy theo nguyên vật liệu (chỉ ngoại biên thôi)"
+msgstr "Tách riêng các hình ảnh bên ngoài theo từng vật liệu (chỉ áp dụng cho hình ảnh bên ngoài)"
 
 #. :src: bpy.types.BakeSettings.view_from
 msgid "View From"
@@ -9995,7 +9995,7 @@ msgstr "Tọa độ của tay cầm thứ hai"
 #. :src: bpy.types.BezierSplinePoint.handle_right_type
 #. :src: bpy.types.MaskSplinePoint.handle_right_type
 msgid "Handle 2 Type"
-msgstr "Loại Tay Cầm 2"
+msgstr "Kiểu Tay Cầm 2"
 
 #. :src: bpy.types.BezierSplinePoint.hide
 #. :src: bpy.types.SplinePoint.hide
@@ -10059,7 +10059,7 @@ msgstr "Xoay Nghiêng"
 #. :src: bpy.types.ShapeKeyCurvePoint.tilt
 #. :src: bpy.types.SplinePoint.tilt
 msgid "Tilt in 3D View"
-msgstr "Độ xoay nghiêng trong Khung Nhìn 3D"
+msgstr "Độ xoay nghiêng trong Góc Nhìn 3D"
 
 #. :src: bpy.types.BezierSplinePoint.weight_softbody
 #. :src: bpy.types.KinematicConstraint.weight
@@ -10126,7 +10126,7 @@ msgstr "Độ xoay nghiêng trong Khung Nhìn 3D"
 #: source/blender/nodes/shader/nodes/node_shader_volume_principled.cc:55
 #: source/blender/nodes/shader/nodes/node_shader_volume_scatter.cc:64
 msgid "Weight"
-msgstr "Trọng Lượng"
+msgstr "Trọng Số"
 
 #. :src: bpy.types.BezierSplinePoint.weight_softbody
 #. :src: bpy.types.LatticePoint.weight_softbody
@@ -10508,7 +10508,7 @@ msgstr "Bộ Sưu Tập Chính"
 
 #. :src: bpy.types.BlendDataCollections
 msgid "Collection of collections"
-msgstr "Bộ sưu tập của các tổ hợp"
+msgstr "Bộ sưu tập của các bộ sưu tập"
 
 #. :src: bpy.types.BlendDataCurves
 msgid "Main Curves"
@@ -10572,7 +10572,7 @@ msgstr "Nguồn Sáng Chính"
 
 #. :src: bpy.types.BlendDataLights
 msgid "Collection of lights"
-msgstr "Bộ Sưu Tập của các Nguồn Sáng"
+msgstr "Bộ sưu tập của các nguồn sáng"
 
 #. :src: bpy.types.BlendDataLineStyles
 msgid "Main Line Styles"
@@ -10580,11 +10580,11 @@ msgstr "Phong Cách Đường Nét Chính"
 
 #. :src: bpy.types.BlendDataLineStyles
 msgid "Collection of line styles"
-msgstr "Bộ sưu tập các phong cách nét"
+msgstr "Bộ sưu tập các phong cách đường nét"
 
 #. :src: bpy.types.BlendDataMasks
 msgid "Main Masks"
-msgstr "Màn Chắn Lọc Chủ Yếu"
+msgstr "Màn Chắn Lọc Chính"
 
 #. :src: bpy.types.BlendDataMasks
 msgid "Collection of masks"
@@ -10673,11 +10673,11 @@ msgstr "Bộ sưu tập của các đám mây điểm"
 
 #. :src: bpy.types.BlendDataProbes
 msgid "Main Light Probes"
-msgstr "Bộ Thăm Dò Ánh Sáng Chính"
+msgstr "Đầu Dò Ánh Sáng Chính"
 
 #. :src: bpy.types.BlendDataProbes
 msgid "Collection of light probes"
-msgstr "Bộ sưu tập của phần tử thăm dò ánh sáng"
+msgstr "Bộ sưu tập các đầu dò ánh sáng"
 
 #. :src: bpy.types.BlendDataScenes
 msgid "Main Scenes"
@@ -10737,11 +10737,11 @@ msgstr "Bộ sưu tập các thể tích"
 
 #. :src: bpy.types.BlendDataWindowManagers
 msgid "Main Window Managers"
-msgstr "Quản Lý Cửa Sổ Chính"
+msgstr "Trình Quản Lý Cửa Sổ Chính"
 
 #. :src: bpy.types.BlendDataWindowManagers
 msgid "Collection of window managers"
-msgstr "Bộ sưu tập các quản lý cửa sổ"
+msgstr "Bộ sưu tập các trình quản lý cửa sổ"
 
 #. :src: bpy.types.BlendDataWorkSpaces
 msgid "Main Workspaces"
@@ -11192,13 +11192,13 @@ msgstr "Đàn/Bầy"
 #. :src: bpy.types.BoidRule.type:'FLOCK'
 #. :src: bpy.types.BOID_OT_rule_add.type:'FLOCK'
 msgid "Move to center of neighbors and match their velocity"
-msgstr "Di chuyển đến trung tâm các nhóm lân cận và khớp với vận tốc của chúng"
+msgstr "Di chuyển đến trung tâm của các phần tử lân cận và khớp với vận tốc của chúng"
 
 #. :src: bpy.types.BoidRule.type:'FOLLOW_LEADER'
 #. :src: bpy.types.BoidRuleFollowLeader
 #. :src: bpy.types.BOID_OT_rule_add.type:'FOLLOW_LEADER'
 msgid "Follow Leader"
-msgstr "Đi Theo Hướng Đạo Viên"
+msgstr "Đi Theo Người Dẫn Đầu"
 
 #. :src: bpy.types.BoidRule.type:'FOLLOW_LEADER'
 #. :src: bpy.types.BOID_OT_rule_add.type:'FOLLOW_LEADER'
@@ -11289,7 +11289,7 @@ msgstr "Tốc độ mà hướng của vận tốc thay đổi ngẫu nhiên nha
 
 #. :src: bpy.types.BoidRuleAvoid.fear_factor
 msgid "Fear Factor"
-msgstr "Hệ số sợ hãi"
+msgstr "Hệ Số Sợ Hãi"
 
 #. :src: bpy.types.BoidRuleAvoid.fear_factor
 msgid "Avoid object if danger from it is above this threshold"
@@ -11311,7 +11311,7 @@ msgstr "Dự đoán chuyển động của mục tiêu"
 
 #. :src: bpy.types.BoidRuleAvoidCollision.look_ahead
 msgid "Look Ahead"
-msgstr "Nhìn xa trước"
+msgstr "Nhìn Xa Trước"
 
 #. :src: bpy.types.BoidRuleAvoidCollision.look_ahead
 msgid "Time to look ahead in seconds"
@@ -11418,7 +11418,7 @@ msgstr "Khoảng Cách"
 
 #. :src: bpy.types.BoidRuleFollowLeader.distance
 msgid "Distance behind leader to follow"
-msgstr "Khoảng cách theo sau hướng đạo viên"
+msgstr "Khoảng cách theo sau người dẫn đầu"
 
 #. :src: bpy.types.BoidRuleFollowLeader.object
 msgid "Follow this object instead of a boid"
@@ -11449,7 +11449,7 @@ msgstr "Đường Nét/Thẳng"
 
 #. :src: bpy.types.BoidRuleFollowLeader.use_line
 msgid "Follow leader in a line"
-msgstr "Sắp hàng đi theo hướng đạo viên"
+msgstr "Sắp hàng đi theo người dẫn đầu"
 
 #. :src: bpy.types.BoidRuleGoal.object
 msgid "Goal object"
@@ -11537,7 +11537,7 @@ msgstr "Góc Lượn"
 
 #. :src: bpy.types.BoidSettings.bank
 msgid "Amount of rotation around velocity vector on turns"
-msgstr "Góc độ xoay quanh vectơ vận tốc khi rẽ"
+msgstr "Lượng xoay chiều quanh vectơ vận tốc khi rẽ chuyển hướng"
 
 #. :src: bpy.types.BoidSettings.health
 #. :src: bpy.types.ParticleSettings.show_health
@@ -11546,7 +11546,7 @@ msgstr "Sức Khỏe"
 
 #. :src: bpy.types.BoidSettings.health
 msgid "Initial boid health when born"
-msgstr "Sức lực khởi đầu của quần thể khi được sinh tạo"
+msgstr "Sức khỏe khởi đầu của quần thể khi được sinh tạo"
 
 #. :src: bpy.types.BoidSettings.height
 msgid "Boid height relative to particle size"
@@ -11614,7 +11614,7 @@ msgstr "Độ Chúc Lên Xuống"
 
 #. :src: bpy.types.BoidSettings.pitch
 msgid "Amount of rotation around side vector"
-msgstr "Lượng xoay quanh vectơ ngang lườn"
+msgstr "Lượng xoay chiều quanh vectơ ngang lườn"
 
 #. :src: bpy.types.BoidSettings.range
 #. :src: bpy.types.SEQUENCER_MT_range
@@ -11627,7 +11627,7 @@ msgstr "Phạm Vi"
 
 #. :src: bpy.types.BoidSettings.range
 msgid "Maximum distance from which a boid can attack"
-msgstr "Khoảng cách tối đa khi quần thể có thể tấn công"
+msgstr "Khoảng cách tối đa mà từ đó một phần tử quần thể có thể tấn công"
 
 #. :src: bpy.types.BoidSettings.states
 msgid "Boid States"
@@ -11654,7 +11654,7 @@ msgstr "Cường Độ"
 
 #. :src: bpy.types.BoidSettings.strength
 msgid "Maximum caused damage on attack per second"
-msgstr "Tổn thất tối đa khi tấn công mỗi giây"
+msgstr "Thiệt hại tối đa gây ra mỗi giây khi tấn công"
 
 #. :src: bpy.types.BoidSettings.use_climb
 msgid "Allow Climbing"
@@ -11686,7 +11686,7 @@ msgstr "Trạng Thái Quần Thể"
 
 #. :src: bpy.types.BoidState
 msgid "Boid state for boid physics"
-msgstr "Trạng thái các vật lý quần thể"
+msgstr "Trạng thái quần thể dùng cho vật lý quần thể"
 
 #. :src: bpy.types.BoidState.active_boid_rule_index
 msgid "Active Boid Rule Index"
@@ -11747,7 +11747,7 @@ msgstr "Mơ Hồ"
 
 #. :src: bpy.types.BoidState.ruleset_type:'FUZZY'
 msgid "Rules are gone through top to bottom (only the first rule which effect is above fuzziness threshold is evaluated)"
-msgstr "Các quy tắc được đánh giá từ trên xuống dưới (chỉ quy tắc đầu tiên với hiệu quả cao hơn giới hạn mơ hồ là được đánh giá)"
+msgstr "Các quy tắc được duyệt từ trên xuống dưới (chỉ quy tắc đầu tiên có tác dụng cao hơn ngưỡng mơ hồ mới được đánh giá)"
 
 #. :src: bpy.types.BoidState.ruleset_type:'RANDOM'
 #. :src: bpy.types.FluidFlowSettings.velocity_random
@@ -11888,7 +11888,7 @@ msgstr "Dịch chuyển của tay cầm trục Z dành cho khởi đầu của �
 #. :src: bpy.types.EditBone.bbone_curveoutx
 #. :src: bpy.types.PoseBone.bbone_curveoutx
 msgid "Out X"
-msgstr "X Ra"
+msgstr "X ở Cuối"
 
 #. :src: bpy.types.Bone.bbone_curveoutx
 #. :src: bpy.types.EditBone.bbone_curveoutx
@@ -12067,7 +12067,7 @@ msgstr "Dùng dịch chuyển của xương chỉ định từ tư thế nghỉ 
 #. :src: bpy.types.EditBone.bbone_handle_type_end:'TANGENT'
 #. :src: bpy.types.EditBone.bbone_handle_type_start:'TANGENT'
 msgid "Use the orientation of the specified bone to compute the handle, ignoring the location"
-msgstr "Dùng định hướng của xương chỉ định để tính toán tay cầm, bỏ qua địa điểm"
+msgstr "Sử dụng định hướng của xương chỉ định để tính toán tay cầm, bỏ qua vị trí"
 
 #. :src: bpy.types.Bone.bbone_handle_type_start
 #. :src: bpy.types.EditBone.bbone_handle_type_start
@@ -12415,12 +12415,12 @@ msgstr "Khoảng cách biến dạng xương (chỉ dành cho biến dạng Phon
 #. :src: bpy.types.Bone.envelope_weight
 #. :src: bpy.types.EditBone.envelope_weight
 msgid "Envelope Deform Weight"
-msgstr "Trọng Lượng Biến Dạng Phong Bao"
+msgstr "Trọng Số Biến Dạng Phong Bao"
 
 #. :src: bpy.types.Bone.envelope_weight
 #. :src: bpy.types.EditBone.envelope_weight
 msgid "Bone deformation weight (for Envelope deform only)"
-msgstr "Trọng lượng biến dạng xương (chỉ dành cho biến dạng Phong Bao thôi)"
+msgstr "Trọng số biến dạng xương (chỉ dành cho biến dạng Phong Bao thôi)"
 
 #. :src: bpy.types.Bone.head
 #. :src: bpy.types.EditBone.head
@@ -12494,7 +12494,7 @@ msgstr "Sửa Xô Lệch"
 #. :src: bpy.types.Bone.inherit_scale:'FIX_SHEAR'
 #. :src: bpy.types.EditBone.inherit_scale:'FIX_SHEAR'
 msgid "Inherit scaling, but remove shearing of the child in the rest orientation"
-msgstr "Thừa kế tỷ lệ, song xóa các xô lệch của con cái trong định hướng của trạng thái nghỉ"
+msgstr "Thừa kế tỷ lệ, song loại bỏ các xô lệch của con cái trong định hướng của trạng thái nghỉ"
 
 #. :src: bpy.types.Bone.inherit_scale:'ALIGNED'
 #. :src: bpy.types.EditBone.inherit_scale:'ALIGNED'
@@ -12685,7 +12685,7 @@ msgstr "Bán Kính Đuôi của Phong Bao"
 #. :src: bpy.types.Bone.tail_radius
 #. :src: bpy.types.EditBone.tail_radius
 msgid "Radius of tail of bone (for Envelope deform only)"
-msgstr "Bán kính đuôi của phong bao (chỉ dành cho biến dạng Phong Bao)"
+msgstr "Bán kính của đuôi xương (chỉ dành cho biến dạng Phong Bao)"
 
 #. :src: bpy.types.Bone.use_connect
 #. :src: bpy.types.EditBone.use_connect
@@ -12747,7 +12747,7 @@ msgstr "Biến Dạng"
 #. :src: bpy.types.Bone.use_deform
 #. :src: bpy.types.EditBone.use_deform
 msgid "Enable Bone to deform geometry"
-msgstr "Cho phép Xương được biến dạng hình học"
+msgstr "Cho phép Xương biến dạng hình học"
 
 #. :src: bpy.types.Bone.use_endroll_as_inroll
 #. :src: bpy.types.EditBone.use_endroll_as_inroll
@@ -12767,17 +12767,17 @@ msgstr "Nhân Nhóm Điểm Đỉnh với Phong Bao"
 #. :src: bpy.types.Bone.use_envelope_multiply
 #. :src: bpy.types.EditBone.use_envelope_multiply
 msgid "When deforming bone, multiply effects of Vertex Group weights with Envelope influence"
-msgstr "Khi biến dạng xương thì nhân hiệu ứng của trọng lượng Nhóm Điểm Đỉnh với ảnh hưởng của Phong Bao"
+msgstr "Khi biến dạng xương thì nhân hiệu ứng của trọng số Nhóm Điểm Đỉnh với ảnh hưởng của Phong Bao"
 
 #. :src: bpy.types.Bone.use_inherit_rotation
 #. :src: bpy.types.EditBone.use_inherit_rotation
 msgid "Inherit Rotation"
-msgstr "Thừa Kế Độ Xoay"
+msgstr "Thừa Kế Xoay Chiều"
 
 #. :src: bpy.types.Bone.use_inherit_rotation
 #. :src: bpy.types.EditBone.use_inherit_rotation
 msgid "Bone inherits rotation or scale from parent bone"
-msgstr "Xương thừa kế độ xoay hoặc tỷ lệ từ xương phụ huynh"
+msgstr "Xương thừa kế xoay chiều hoặc tỷ lệ từ xương phụ huynh"
 
 #. :src: bpy.types.Bone.use_local_location
 #. :src: bpy.types.EditBone.use_local_location
@@ -12787,7 +12787,7 @@ msgstr "Vị Trí Cục Bộ"
 #. :src: bpy.types.Bone.use_local_location
 #. :src: bpy.types.EditBone.use_local_location
 msgid "Bone location is set in local space"
-msgstr "Vị trí xương được đặt trong không gian địa phương"
+msgstr "Vị trí xương được đặt trong không gian cục bộ"
 
 #. :src: bpy.types.Bone.use_relative_parent
 #. :src: bpy.types.EditBone.use_relative_parent
@@ -13119,7 +13119,7 @@ msgstr "Có Góc Chất Liệu Ngẫu Nhiên"
 #. :src: bpy.types.BrushCapabilities.has_smooth_stroke
 #. :src: bpy.types.BrushCapabilitiesSculpt.has_smooth_stroke
 msgid "Has Smooth Stroke"
-msgstr "Có Nét Mượt"
+msgstr "Có Nắn Mượt Nét Vẽ"
 
 #. :src: bpy.types.BrushCapabilities.has_spacing
 msgid "Has Spacing"
@@ -13148,16 +13148,16 @@ msgstr "Có Bán Kính"
 #. :src: bpy.types.BrushCapabilitiesImagePaint.has_space_attenuation
 #. :src: bpy.types.BrushCapabilitiesSculpt.has_space_attenuation
 msgid "Has Space Attenuation"
-msgstr "Có khả năng Suy Giảm Dần theo Khoảng Trống"
+msgstr "Có Khả Năng Suy Giảm Dần theo Phân Khoảng"
 
 #. :src: bpy.types.BrushCapabilitiesSculpt
 #. :src: bpy.types.Brush.sculpt_capabilities
 msgid "Sculpt Capabilities"
-msgstr "Điêu Khắc: Tiềm Năng"
+msgstr "Tiềm Năng Điêu Khắc"
 
 #. :src: bpy.types.BrushCapabilitiesSculpt
 msgid "Read-only indications of which brush operations are supported by the current sculpt tool"
-msgstr "Dấu hiệu biểu thị những thao tác nào đầu bút điêu khắc hiện tại hỗ trợ"
+msgstr "Dấu hiệu duy-đọc (Read-only) biểu thị những thao tác nào của đầu bút được công cụ điêu khắc hiện tại hỗ trợ"
 
 #. :src: bpy.types.BrushCapabilitiesSculpt.has_auto_smooth
 msgid "Has Auto Smooth"
@@ -13253,21 +13253,21 @@ msgstr "Có độ tròn của đầu bút"
 
 #. :src: bpy.types.BrushCapabilitiesSculpt.has_topology_rake
 msgid "Has Topology Rake"
-msgstr "Có Hỗ Trợ Cào Điều Chỉnh Cấu Trúc Liên Kết"
+msgstr "Hỗ Trợ Cào Điều Chỉnh Cấu Trúc Liên Kết"
 
 #. :src: bpy.types.BrushCapabilitiesVertexPaint
 #. :src: bpy.types.Brush.vertex_paint_capabilities
 msgid "Vertex Paint Capabilities"
-msgstr "Những Công Năng về Sơn Điểm Đỉnh"
+msgstr "Tiềm Năng Sơn Điểm Đỉnh"
 
 #. :src: bpy.types.BrushCapabilitiesWeightPaint
 #. :src: bpy.types.Brush.weight_paint_capabilities
 msgid "Weight Paint Capabilities"
-msgstr "Những Công Năng về Sơn Trọng Lượng"
+msgstr "Tiềm Năng Sơn Trọng Số"
 
 #. :src: bpy.types.BrushCapabilitiesWeightPaint.has_weight
 msgid "Has Weight"
-msgstr "Có Trọng Lượng"
+msgstr "Có Trọng Số"
 
 #. :src: bpy.types.BrushCurvesSculptSettings
 msgid "Curves Sculpt Brush Settings"
@@ -13501,7 +13501,7 @@ msgstr "Các cài đặt cho đầu Bút Chì Dầu"
 
 #. :src: bpy.types.BrushGpencilSettings.active_smooth_factor
 msgid "Active Smooth"
-msgstr "Năng Động Làm Mịn"
+msgstr "Làm Mịn khi Vẽ"
 
 #. :src: bpy.types.BrushGpencilSettings.active_smooth_factor
 msgid "Amount of smoothing while drawing"
@@ -14196,7 +14196,7 @@ msgstr "Tác Động Độ Đậm của Nét Vẽ"
 
 #. :src: bpy.types.BrushGpencilSettings.eraser_strength_factor
 msgid "Amount of erasing for strength"
-msgstr "Lượng xóa cho độ đậm"
+msgstr "Lượng tẩy giảm độ đậm của nét vẽ"
 
 #. :src: bpy.types.BrushGpencilSettings.eraser_thickness_factor
 msgid "Affect Stroke Thickness"
@@ -14204,7 +14204,7 @@ msgstr "Tác Động Độ Dày của Nét Vẽ"
 
 #. :src: bpy.types.BrushGpencilSettings.eraser_thickness_factor
 msgid "Amount of erasing for thickness"
-msgstr "Lượng xóa cho chiều dày"
+msgstr "Lượng tẩy giảm độ dày của nét vẽ"
 
 #. :src: bpy.types.BrushGpencilSettings.extend_stroke_factor
 msgid "Closure Size"
@@ -14316,11 +14316,11 @@ msgstr "Dùng các nét vẽ nhìn thấy được làm giới hạn cho diện 
 #. :src: bpy.types.BrushGpencilSettings.fill_draw_mode:'CONTROL'
 #: scripts/startup/bl_ui/space_view3d.py:8141
 msgid "Edit Lines"
-msgstr "Nét Biên Soạn"
+msgstr "Đường Biên Soạn"
 
 #. :src: bpy.types.BrushGpencilSettings.fill_draw_mode:'CONTROL'
 msgid "Use edit lines as fill boundary limits"
-msgstr "Sử dụng các nét biên soạn làm giới hạn khoanh vùng tô kín"
+msgstr "Sử dụng các đường biên soạn làm giới hạn khoanh vùng tô kín"
 
 #. :src: bpy.types.BrushGpencilSettings.fill_extend_mode
 msgctxt "GPencil"
@@ -14371,7 +14371,7 @@ msgstr "Kết nối các điểm cuối nằm gần nhau"
 #: source/blender/editors/transform/transform_mode_shrink_fatten.cc:169
 #: source/blender/editors/util/ed_draw.cc:581
 msgid "Precision"
-msgstr "Độ/Chính Xác"
+msgstr "Độ Chính Xác"
 
 #. :src: bpy.types.BrushGpencilSettings.fill_factor
 msgid "Factor for fill boundary accuracy, higher values are more accurate but slower"
@@ -14606,11 +14606,11 @@ msgstr "Cường Độ/Độ Đậm"
 
 #. :src: bpy.types.BrushGpencilSettings.pen_strength
 msgid "Color strength for new strokes (affect alpha factor of color)"
-msgstr "Độ đậm của màu cho những nét vẽ mới (tác động hệ số alpha - độ trong - của màu)"
+msgstr "Độ đậm của màu cho những nét vẽ mới (tác động hệ số alpha, tức độ đục, của màu)"
 
 #. :src: bpy.types.BrushGpencilSettings.pen_subdivision_steps
 msgid "Subdivision Steps"
-msgstr "Số Phân Đoạn"
+msgstr "Số Lần Phân Chia"
 
 #. :src: bpy.types.BrushGpencilSettings.pen_subdivision_steps
 msgid "Number of times to subdivide newly created strokes, for less jagged strokes"
@@ -14659,11 +14659,11 @@ msgstr "Ghim chế độ vào đầu bút"
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_color.cc:162
 #: source/blender/nodes/texture/nodes/node_texture_hueSatVal.cc:15
 msgid "Hue"
-msgstr "Sắc Màu"
+msgstr "Sắc Thái"
 
 #. :src: bpy.types.BrushGpencilSettings.random_hue_factor
 msgid "Random factor to modify original hue"
-msgstr "Hệ số ngẫu nhiên để biến đổi sắc màu gốc"
+msgstr "Hệ số ngẫu nhiên để biến đổi sắc thái gốc"
 
 #. :src: bpy.types.BrushGpencilSettings.random_pressure
 msgid "Pressure Randomness"
@@ -14733,7 +14733,7 @@ msgstr "Hệ số ngẫu nhiên để chỉnh sửa mức độ bão hòa (độ
 
 #. :src: bpy.types.BrushGpencilSettings.random_strength
 msgid "Strength Randomness"
-msgstr "Sức Mạnh Ngẫu Nhiên"
+msgstr "Cường Độ Ngẫu Nhiên"
 
 #. :src: bpy.types.BrushGpencilSettings.random_strength
 msgid "Randomness factor strength in new strokes"
@@ -14750,7 +14750,7 @@ msgstr "Hiển Thị Vùng Tô Kín"
 
 #. :src: bpy.types.BrushGpencilSettings.show_fill
 msgid "Show transparent lines to use as boundary for filling"
-msgstr "Hiển thị các nét trong mờ dùng làm ranh giới để tô kín"
+msgstr "Hiển thị các nét trong suốt sử dụng làm ranh giới để tô kín"
 
 #. :src: bpy.types.BrushGpencilSettings.show_fill_boundary
 msgid "Show Lines"
@@ -14758,7 +14758,7 @@ msgstr "Hiển Thị Đường Phụ Trợ"
 
 #. :src: bpy.types.BrushGpencilSettings.show_fill_boundary
 msgid "Show help lines for filling to see boundaries"
-msgstr "Hiển thị các đường viền trợ giúp để quá trình tô kín trông thấy ranh giới của mình"
+msgstr "Hiển thị các đường phụ trợ cho việc tô kín để nhìn thấy ranh giới"
 
 #. :src: bpy.types.BrushGpencilSettings.show_fill_extend
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:2352
@@ -14888,7 +14888,7 @@ msgstr "Tác Động UV"
 
 #. :src: bpy.types.BrushGpencilSettings.use_edit_uv
 msgid "The brush affects the UV rotation of the point"
-msgstr "Đầu bút tác động sự xoay chiều UV của điểm"
+msgstr "Đầu bút tác động đến góc xoay UV của điểm"
 
 #. :src: bpy.types.BrushGpencilSettings.use_fill_limit
 msgid "Limit to Viewport"
@@ -14928,7 +14928,7 @@ msgstr "Tẩy tránh Vùng Che Khuất"
 
 #. :src: bpy.types.BrushGpencilSettings.use_occlude_eraser
 msgid "Erase only strokes visible and not occluded"
-msgstr "Chỉ tẩy xóa các nét vẽ nhìn thấy được và không làm đối với những cái bị che khuất"
+msgstr "Chỉ tẩy xóa các nét vẽ nhìn thấy được và không bị che khuất mà thôi"
 
 #. :src: bpy.types.BrushGpencilSettings.use_pressure
 #. :src: bpy.types.BrushGpencilSettings.use_random_press_hue
@@ -14999,7 +14999,7 @@ msgstr "Những tùy chọn xử lý hậu kỳ bổ sung cho các nét vẽ m�
 
 #. :src: bpy.types.BrushGpencilSettings.use_settings_random
 msgid "Random Settings"
-msgstr "Sắp Đặt về Ngẫu nhiên"
+msgstr "Sắp Đặt về Ngẫu Nhiên"
 
 #. :src: bpy.types.BrushGpencilSettings.use_settings_random
 msgid "Random brush settings"
@@ -15015,7 +15015,7 @@ msgstr "Vẽ các đường với một chút trì chệ để cho phép các n�
 
 #. :src: bpy.types.BrushGpencilSettings.use_strength_pressure
 msgid "Use Pressure Strength"
-msgstr "Dùng Sức Mạnh của Áp Lực"
+msgstr "Sử Dụng Áp Lực cho Cường Độ"
 
 #. :src: bpy.types.BrushGpencilSettings.use_strength_pressure
 msgid "Use tablet pressure for color strength"
@@ -15156,7 +15156,7 @@ msgstr "Hiệu ứng sơn chỉ áp dụng cho các nét vẽ, không áp dụng
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_color.cc:13
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_opacity.cc:13
 msgid "Fill"
-msgstr "Vùng/Tô Phủ Kín/Lấp Đầy"
+msgstr "Tô Phủ Kín/Lấp Đầy"
 
 #. :src: bpy.types.BrushGpencilSettings.vertex_mode:'FILL'
 msgid "Painting affects only fills, not strokes"
@@ -15277,7 +15277,7 @@ msgstr "Hình Ảnh Nền"
 
 #. :src: bpy.types.CameraBackgroundImage
 msgid "Image and settings for display in the 3D View background"
-msgstr "Hình Ảnh và các sắp đặt hiển thị trong nền của Cổng Nhìn 3D"
+msgstr "Hình ảnh và các sắp đặt hiển thị trong nền của Cổng Nhìn 3D"
 
 #. :src: bpy.types.CameraBackgroundImage.alpha
 msgid "Image opacity to blend the image against the background color"
@@ -15290,7 +15290,7 @@ msgstr "Đoạn Phim"
 #. :src: bpy.types.CameraBackgroundImage.clip
 #. :src: bpy.types.SpaceClipEditor.clip
 msgid "Movie clip displayed and edited in this space"
-msgstr "Đoạn phim đã được hiển thị và biên soạn trong vùng này"
+msgstr "Đoạn phim đã được hiển thị và biên soạn trong không gian này"
 
 #. :src: bpy.types.CameraBackgroundImage.clip_user
 msgid "Clip User"
@@ -16286,11 +16286,11 @@ msgstr "Đoạn Phim"
 
 #. :src: bpy.types.CameraBackgroundImage.use_camera_clip
 msgid "Camera Clip"
-msgstr "Đoạn Phim của Máy Quay"
+msgstr "Đoạn Phim của Máy Quay Phim"
 
 #. :src: bpy.types.CameraBackgroundImage.use_camera_clip
 msgid "Use movie clip from active scene camera"
-msgstr "Dùng đoạn phim từ máy quay cảnh hoạt động"
+msgstr "Sử dụng đoạn phim về cảnh đang hoạt động từ máy quay phim"
 
 #. :src: bpy.types.CameraBackgroundImage.use_flip_x
 msgid "Flip Horizontally"
@@ -16377,7 +16377,7 @@ msgstr "Độ biến dạng để mô phỏng hiệu ứng nhòe (bokeh) của t
 
 #. :src: bpy.types.CameraDOFSettings.aperture_rotation
 msgid "Rotation of blades in aperture"
-msgstr "Độ xoay chiều của lá khẩu"
+msgstr "Xoay chiều của lá khẩu"
 
 #. :src: bpy.types.CameraDOFSettings.focus_distance
 #: scripts/addons_core/cycles/ui.py:1232
@@ -16385,7 +16385,7 @@ msgstr "Độ xoay chiều của lá khẩu"
 #: scripts/startup/bl_ui/space_view3d.py:7101
 #: source/blender/nodes/geometry/nodes/node_geo_camera_info.cc:27
 msgid "Focus Distance"
-msgstr "Khoảng Cách Hội Tụ"
+msgstr "Khoảng Cách Lấy Nét"
 
 #. :src: bpy.types.CameraDOFSettings.focus_distance
 #: source/blender/nodes/geometry/nodes/node_geo_camera_info.cc:28
@@ -16412,7 +16412,7 @@ msgstr "Sử dụng xương của khung rối này để xác định tiêu đi�
 #. :src: bpy.types.CameraDOFSettings.use_dof
 #: source/blender/shader_fx/intern/FX_shader_blur.cc:50
 msgid "Use Depth of Field"
-msgstr "Sử dụng Độ Sâu Trường Ảnh"
+msgstr "Sử Dụng Độ Sâu Trường Ảnh"
 
 #. :src: bpy.types.CameraStereoData
 #. :src: bpy.types.FFmpegSettings.audio_channels:'STEREO'
@@ -16429,7 +16429,7 @@ msgstr "Các sắp đặt lập thể cho khối dữ liệu Máy Quay Phim"
 
 #. :src: bpy.types.CameraStereoData.convergence_distance
 msgid "Convergence Plane Distance"
-msgstr "Khoảng Cách Tới Bình Diện Đồng Quy"
+msgstr "Khoảng Cách tới Bình Diện Hội Tụ"
 
 #. :src: bpy.types.CameraStereoData.convergence_distance
 msgid "The converge point for the stereo cameras (often the distance between a projector and the projection screen)"
@@ -16563,7 +16563,7 @@ msgstr "Góc Kết Thúc Hợp Nhất Cực"
 
 #. :src: bpy.types.CameraStereoData.pole_merge_angle_to
 msgid "Angle at which interocular distance is 0"
-msgstr "Góc nhìn khi khoảng cách giữa hai mắt bằng 0"
+msgstr "Góc độ mà khoảng cách giữa hai mắt bằng 0"
 
 #. :src: bpy.types.CameraStereoData.use_pole_merge
 msgid "Use Pole Merge"
@@ -16614,7 +16614,7 @@ msgstr "Bộ Sưu Tập Va Đập"
 
 #. :src: bpy.types.ClothCollisionSettings.collection
 msgid "Limit colliders to this Collection"
-msgstr "Hạn định các phần tử va đập chỉ hoạt động trong Bộ Sưu Tập này mà thôi"
+msgstr "Giới hạn hoạt động của các phần tử va đập trong Bộ Sưu Tập này mà thôi"
 
 #. :src: bpy.types.ClothCollisionSettings.collision_quality
 msgid "Collision Quality"
@@ -16730,11 +16730,11 @@ msgstr "Không khí thường có một độ đặc nhất định và nó làm
 
 #. :src: bpy.types.ClothSettings.bending_damping
 msgid "Bending Spring Damping"
-msgstr "Kiềm Chế Lực Đàn Hồi khi Uốn Cong"
+msgstr "Giảm Chấn Lực Đàn Hồi khi Uốn Cong"
 
 #. :src: bpy.types.ClothSettings.bending_damping
 msgid "Amount of damping in bending behavior"
-msgstr "Lượng hạn định trong trạng thái uốn cong"
+msgstr "Lượng giảm chấn khi uốn cong"
 
 #. :src: bpy.types.ClothSettings.bending_model
 msgid "Bending Model"
@@ -16837,7 +16837,7 @@ msgstr "Độ Cứng khi Uốn Cong"
 
 #. :src: bpy.types.ClothSettings.bending_stiffness
 msgid "How much the material resists bending"
-msgstr "Lượng chống cưỡng lực uốn cong của nguyên vật liệu"
+msgstr "Mức độ nguyên vật liệu chống lại biến dạng uốn cong"
 
 #. :src: bpy.types.ClothSettings.bending_stiffness_max
 msgid "Bending Stiffness Maximum"
@@ -16853,31 +16853,31 @@ msgstr "Ma Sát của Phần Tử Va Đập"
 
 #. :src: bpy.types.ClothSettings.compression_damping
 msgid "Compression Spring Damping"
-msgstr "Hạn Định Lực Đàn Hồi Nén"
+msgstr "Giảm Chấn Lực Đàn Hồi Khi Nén"
 
 #. :src: bpy.types.ClothSettings.compression_damping
 msgid "Amount of damping in compression behavior"
-msgstr "Lượng hạn định trong trạng thái nén"
+msgstr "Lượng giảm chấn khi nén"
 
 #. :src: bpy.types.ClothSettings.compression_stiffness
 #. :src: bpy.types.ClothSettings.internal_compression_stiffness
 msgid "Compression Stiffness"
-msgstr "Độ Cưỡng Chống Lực Nén"
+msgstr "Độ Cứng Chống Biến Dạng Nén"
 
 #. :src: bpy.types.ClothSettings.compression_stiffness
 #. :src: bpy.types.ClothSettings.internal_compression_stiffness
 msgid "How much the material resists compression"
-msgstr "Lượng nguyên vật liệu cưỡng chống lực nén"
+msgstr "Mức độ nguyên vật liệu chống lại biến dạng nén"
 
 #. :src: bpy.types.ClothSettings.compression_stiffness_max
 #. :src: bpy.types.ClothSettings.internal_compression_stiffness_max
 msgid "Compression Stiffness Maximum"
-msgstr "Độ Cưỡng Chống Lực Nén Tối Đa"
+msgstr "Độ Cứng Chống Biến Dạng Nén Tối Đa"
 
 #. :src: bpy.types.ClothSettings.compression_stiffness_max
 #. :src: bpy.types.ClothSettings.internal_compression_stiffness_max
 msgid "Maximum compression stiffness value"
-msgstr "Giá trị tối đa của độ cưỡng lực nén"
+msgstr "Giá trị tối đa của độ cứng chống biến dạng nén"
 
 #. :src: bpy.types.ClothSettings.density_strength
 msgid "Target Density Strength"
@@ -16903,7 +16903,7 @@ msgstr "Mật độ tối đa của tóc"
 #. :src: bpy.types.RigidBodyWorld.effector_weights
 #. :src: bpy.types.SoftBodySettings.effector_weights
 msgid "Effector Weights"
-msgstr "Trọng Lượng của Hiệu Ứng Viên"
+msgstr "Trọng Số của Hiệu Ứng Viên"
 
 #. :src: bpy.types.ClothSettings.fluid_density
 msgid "Fluid Density"
@@ -16925,7 +16925,7 @@ msgstr "Mục Tiêu Mặc Định (vị trí mục tiêu của điểm đỉnh),
 #. :src: bpy.types.ClothSettings.goal_friction
 #. :src: bpy.types.SoftBodySettings.goal_friction
 msgid "Goal Damping"
-msgstr "Lực Hãm Mục Tiêu"
+msgstr "Giảm Chấn Mục Tiêu"
 
 #. :src: bpy.types.ClothSettings.goal_friction
 #. :src: bpy.types.SoftBodySettings.goal_friction
@@ -16939,7 +16939,7 @@ msgstr "Tối Đa của Mục Tiêu"
 
 #. :src: bpy.types.ClothSettings.goal_max
 msgid "Goal maximum, vertex group weights are scaled to match this range"
-msgstr "Tối đa của mục tiêu, trọng lượng của nhóm điểm đỉnh được đổi tỷ lệ để khớp với phạm vi này"
+msgstr "Tối đa của mục tiêu, trọng số của nhóm điểm đỉnh được đổi tỷ lệ để khớp với phạm vi này"
 
 #. :src: bpy.types.ClothSettings.goal_min
 #. :src: bpy.types.SoftBodySettings.goal_min
@@ -16948,7 +16948,7 @@ msgstr "Tối Thiểu của Mục Tiêu"
 
 #. :src: bpy.types.ClothSettings.goal_min
 msgid "Goal minimum, vertex group weights are scaled to match this range"
-msgstr "Tối thiểu của mục tiêu, trọng lượng của nhóm điểm đỉnh được đổi tỷ lệ để khớp với phạm vi này"
+msgstr "Tối thiểu của mục tiêu, trọng số của nhóm điểm đỉnh được đổi tỷ lệ để khớp với phạm vi này"
 
 #. :src: bpy.types.ClothSettings.goal_spring
 #. :src: bpy.types.SoftBodySettings.goal_spring
@@ -16987,7 +16987,7 @@ msgstr "Ma Sát Bên Trong"
 
 #. :src: bpy.types.ClothSettings.internal_spring_max_diversion
 msgid "Internal Spring Max Diversion"
-msgstr "Mức Lệch Hướng Tối Đa của Lực Đàn Hồi Bên Trong"
+msgstr "Mức Lệch Hướng Tối Đa của Liên Kết Đàn Hồi Nội Bộ"
 
 #. :src: bpy.types.ClothSettings.internal_spring_max_diversion
 msgid "How much the rays used to connect the internal points can diverge from the vertex normal"
@@ -16995,7 +16995,7 @@ msgstr "Mức độ mà các tia xạ dùng để kết nối các điểm bên 
 
 #. :src: bpy.types.ClothSettings.internal_spring_max_length
 msgid "Internal Spring Max Length"
-msgstr "Chiều Dài Lực Đàn Hồi Bên Trong Tối Đa"
+msgstr "Chiều Dài Liên Kết Đàn Hồi Nội Bộ Tối Đa"
 
 #. :src: bpy.types.ClothSettings.internal_spring_max_length
 msgid "The maximum length an internal spring can have during creation. If the distance between internal points is greater than this, no internal spring will be created between these points. A length of zero means that there is no length limit."
@@ -17003,31 +17003,31 @@ msgstr "Chiều dài tối đa, có thể có, của lực đàn hồi (lò xo) 
 
 #. :src: bpy.types.ClothSettings.internal_spring_normal_check
 msgid "Check Internal Spring Normals"
-msgstr "Kiểm Tra Pháp Tuyến của Lực Đàn Hồi Bên Trong"
+msgstr "Kiểm Tra Pháp Tuyến của Liên Kết Đàn Hồi Nội Bộ"
 
 #. :src: bpy.types.ClothSettings.internal_spring_normal_check
 msgid "Require the points the internal springs connect to have opposite normal directions"
-msgstr "Đòi hỏi rằng các điểm kết nối của lực đàn hồi (lò xo) bên trong phải có hướng pháp tuyến đối lập"
+msgstr "Đòi hỏi rằng các điểm kết nối của liên kết đàn hồi nội bộ phải có hướng pháp tuyến đối lập"
 
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness
 #. :src: bpy.types.ClothSettings.tension_stiffness
 msgid "Tension Stiffness"
-msgstr "Mức Ứng Suất Căng Thẳng"
+msgstr "Độ Cứng Chống Kéo Giãn"
 
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness
 #. :src: bpy.types.ClothSettings.tension_stiffness
 msgid "How much the material resists stretching"
-msgstr "Mức ứng suất tình trạng kéo giãn của nguyên vật liệu"
+msgstr "Mức độ cưỡng chống sự kéo giãn của nguyên vật liệu"
 
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness_max
 #. :src: bpy.types.ClothSettings.tension_stiffness_max
 msgid "Tension Stiffness Maximum"
-msgstr "Mức Ứng Suất Căng Thẳng Tối Đa"
+msgstr "Độ Cứng Chống Kéo Giãn Tối Đa"
 
 #. :src: bpy.types.ClothSettings.internal_tension_stiffness_max
 #. :src: bpy.types.ClothSettings.tension_stiffness_max
 msgid "Maximum tension stiffness value"
-msgstr "Giá trị ứng suất tình trạng căng thẳng tối đa"
+msgstr "Giá trị độ cứng chống kéo giãn tối đa"
 
 #. :src: bpy.types.ClothSettings.mass
 #: scripts/startup/bl_ui/properties_physics_cloth.py:87
@@ -17036,7 +17036,7 @@ msgstr "Khối Lượng của Điểm Đỉnh"
 
 #. :src: bpy.types.ClothSettings.mass
 msgid "The mass of each vertex on the cloth material"
-msgstr "Khối lượng của mỗi điểm đỉnh trên chất liệu vải"
+msgstr "Khối lượng của mỗi điểm đỉnh trên nguyên vật liệu vải vóc"
 
 #. :src: bpy.types.ClothSettings.pin_stiffness
 msgid "Pin Stiffness"
@@ -17048,7 +17048,7 @@ msgstr "Độ cứng trong lực đàn hồi của ghim đính (vị trí mục 
 
 #. :src: bpy.types.ClothSettings.pressure_factor
 msgid "Pressure Scale"
-msgstr "Tỷ Lệ Áp Lực"
+msgstr "Tỷ Lệ Áp Suất"
 
 #. :src: bpy.types.ClothSettings.pressure_factor
 msgid "Ambient pressure (kPa) that balances out between the inside and outside of the object when it has the target volume"
@@ -17087,7 +17087,7 @@ msgstr "Hình Mẫu Tĩnh Tại"
 
 #. :src: bpy.types.ClothSettings.rest_shape_key
 msgid "Shape key to use the rest spring lengths from"
-msgstr "Hình mẫu để sử dụng cho những đoạn ở vị trí tĩnh tại của lực đàn hồi"
+msgstr "Hình mẫu sử dụng để lấy chiều dài tĩnh tại của các lực đàn hồi"
 
 #. :src: bpy.types.ClothSettings.sewing_force_max
 msgid "Sewing Force Max"
@@ -17099,24 +17099,24 @@ msgstr "Lực may vá tối đa"
 
 #. :src: bpy.types.ClothSettings.shear_damping
 msgid "Shear Spring Damping"
-msgstr "Hạn Định Đàn Hồi khi Xô Nghiêng"
+msgstr "Giảm Chấn Lực Đàn Hồi khi Xô Nghiêng"
 
 #. :src: bpy.types.ClothSettings.shear_damping
 msgid "Amount of damping in shearing behavior"
-msgstr "Lượng hạn định tình trạng trượt/xô lệch"
+msgstr "Lượng giảm chấn trong biến dạng trượt"
 
 #. :src: bpy.types.ClothSettings.shear_stiffness
 #. :src: bpy.types.SoftBodySettings.shear
 msgid "Shear Stiffness"
-msgstr "Ứng Suất Trượt"
+msgstr "Độ Cứng Chống Biến Dạng Trượt"
 
 #. :src: bpy.types.ClothSettings.shear_stiffness
 msgid "How much the material resists shearing"
-msgstr "Khả năng ứng suất tính trượt (cắt/xô nghiêng/xô ngang) của nguyên vật liệu"
+msgstr "Mức độ nguyên vật liệu chống lại biến dạng trượt"
 
 #. :src: bpy.types.ClothSettings.shear_stiffness_max
 msgid "Shear Stiffness Maximum"
-msgstr "Lượng Ứng Suất Trượt Tối đa"
+msgstr "Độ Cứng Chống Trượt Tối Đa"
 
 #. :src: bpy.types.ClothSettings.shear_stiffness_max
 msgid "Maximum shear scaling value"
@@ -17164,7 +17164,7 @@ msgstr "Tốc độ vải vóc được nhân với giá trị này"
 #. :src: bpy.types.OperatorStrokeElement.pressure
 #: source/blender/makesrna/intern/rna_fluid.cc:685
 msgid "Pressure"
-msgstr "Áp Lực"
+msgstr "Áp Suất/Áp Lực"
 
 #. :src: bpy.types.ClothSettings.uniform_pressure_force
 msgid "The uniform pressure that is constantly applied to the mesh, in units of Pressure Scale. Can be negative."
@@ -17180,15 +17180,15 @@ msgstr "Bắt quá trình mô phỏng phải tôn trọng sự biến dạng tro
 
 #. :src: bpy.types.ClothSettings.use_internal_springs
 msgid "Create Internal Springs"
-msgstr "Kiến Tạo Lực Đàn Hồi Bên Trong"
+msgstr "Kiến Tạo Liên Kết Đàn Hồi Nội Bộ"
 
 #. :src: bpy.types.ClothSettings.use_internal_springs
 msgid "Simulate an internal volume structure by creating springs connecting the opposite sides of the mesh"
-msgstr "Mô phỏng cấu trúc thể tích bên trong bằng cách kiến tạo lực đàn hồi (lò xo) kết nối các bên đối lập của khung lưới với nhau"
+msgstr "Mô phỏng cấu trúc thể tích bên trong bằng cách kiến tạo các liên kết đàn hồi kết nối các bên đối lập của khung lưới với nhau"
 
 #. :src: bpy.types.ClothSettings.use_pressure
 msgid "Simulate pressure inside a closed cloth mesh"
-msgstr "Mô phỏng áp lực bên trong một khung lưới kín của vải vóc"
+msgstr "Mô phỏng áp suất bên trong một khung lưới kín của vải vóc"
 
 #. :src: bpy.types.ClothSettings.use_pressure_volume
 msgid "Use Custom Volume"
@@ -17216,11 +17216,11 @@ msgstr "Nhóm điểm đỉnh để tinh chỉnh độ cứng trong quá trình 
 
 #. :src: bpy.types.ClothSettings.vertex_group_intern
 msgid "Internal Springs Vertex Group"
-msgstr "Nhóm Điểm Đỉnh của Lực Đàn Hồi Bên Trong"
+msgstr "Nhóm Điểm Đỉnh của Liên Kết Đàn Hồi Nội Bộ"
 
 #. :src: bpy.types.ClothSettings.vertex_group_intern
 msgid "Vertex group for fine control over the internal spring stiffness"
-msgstr "Nhóm điểm đỉnh dành cho việc tinh chỉnh độ cứng của lực đàn hồi (lò xo) bên trong"
+msgstr "Nhóm điểm đỉnh dành cho việc tinh chỉnh độ cứng của liên kết đàn hồi nội bộ"
 
 #. :src: bpy.types.ClothSettings.vertex_group_mass
 msgid "Pin Vertex Group"
@@ -17232,7 +17232,7 @@ msgstr "Nhóm Điểm Đỉnh dành cho việc đính ghim các điểm đỉnh"
 
 #. :src: bpy.types.ClothSettings.vertex_group_pressure
 msgid "Pressure Vertex Group"
-msgstr "Nhóm Điểm Đỉnh về Áp Lực"
+msgstr "Nhóm Điểm Đỉnh về Áp Suất"
 
 #. :src: bpy.types.ClothSettings.vertex_group_pressure
 msgid "Vertex Group for where to apply pressure. Zero weight means no pressure while a weight of one means full pressure. Faces with a vertex that has zero weight will be excluded from the volume calculation."
@@ -17240,11 +17240,11 @@ msgstr "Nhóm Điểm Đỉnh cho nơi áp dụng áp lực. Trọng lượng 0 
 
 #. :src: bpy.types.ClothSettings.vertex_group_shear_stiffness
 msgid "Shear Stiffness Vertex Group"
-msgstr "Nhóm Điểm Đỉnh Ứng Suất Trượt"
+msgstr "Nhóm Điểm Đỉnh Độ Cứng Chống Biến Dạng Trượt"
 
 #. :src: bpy.types.ClothSettings.vertex_group_shear_stiffness
 msgid "Vertex group for fine control over shear stiffness"
-msgstr "Nhóm điểm đỉnh để tinh chỉnh ứng suất trượt (cắt/xô nghiêng/xô ngang)"
+msgstr "Nhóm điểm đỉnh để tinh chỉnh độ cứng chống biến dạng trượt (cắt/xô nghiêng/xô ngang)"
 
 #. :src: bpy.types.ClothSettings.vertex_group_shrink
 msgid "Shrink Vertex Group"
@@ -17293,11 +17293,11 @@ msgstr "Sai số trung bình trong khi phân bước"
 
 #. :src: bpy.types.ClothSolverResult.avg_iterations
 msgid "Average Iterations"
-msgstr "Số Chu Kỳ Trung Bình"
+msgstr "Số Lần Lặp Lại Trung Bình"
 
 #. :src: bpy.types.ClothSolverResult.avg_iterations
 msgid "Average iterations during substeps"
-msgstr "Số chu kỳ lặp lại trung bình trong khi phân bước"
+msgstr "Số lần lặp lại trung bình trong khi phân bước"
 
 #. :src: bpy.types.ClothSolverResult.max_error
 msgid "Maximum Error"
@@ -17309,11 +17309,11 @@ msgstr "Sai số tối đa trong khi phân bước"
 
 #. :src: bpy.types.ClothSolverResult.max_iterations
 msgid "Maximum Iterations"
-msgstr "Số Lần Nhắc Lại Tối Đa"
+msgstr "Số Lần Lặp Lại Tối Đa"
 
 #. :src: bpy.types.ClothSolverResult.max_iterations
 msgid "Maximum iterations during substeps"
-msgstr "Số lần nhắc lại tối đa trong khi phân bước"
+msgstr "Số lần lặp lại tối đa trong khi phân bước"
 
 #. :src: bpy.types.ClothSolverResult.min_error
 msgid "Minimum Error"
@@ -17325,11 +17325,11 @@ msgstr "Sai số tối thiểu trong khi phân bước"
 
 #. :src: bpy.types.ClothSolverResult.min_iterations
 msgid "Minimum Iterations"
-msgstr "Số Lần Nhắc Lại Tối Thiểu"
+msgstr "Số Lần Lặp Lại Tối Thiểu"
 
 #. :src: bpy.types.ClothSolverResult.min_iterations
 msgid "Minimum iterations during substeps"
-msgstr "Số lần nhắc lại tối thiểu trong khi phân bước"
+msgstr "Số lần lặp lại tối thiểu trong khi phân bước"
 
 #. :src: bpy.types.ClothSolverResult.status
 msgid "Status"
@@ -17358,11 +17358,11 @@ msgstr "Dữ liệu cung cấp không phù hợp với điều kiện tiên quy�
 
 #. :src: bpy.types.ClothSolverResult.status:'NO_CONVERGENCE'
 msgid "No Convergence"
-msgstr "Không Đồng Quy"
+msgstr "Không Hội Tụ"
 
 #. :src: bpy.types.ClothSolverResult.status:'NO_CONVERGENCE'
 msgid "Iterative procedure did not converge"
-msgstr "Thủ tục lặp lại không đồng quy"
+msgstr "Quy trình lặp đã không hội tụ"
 
 #. :src: bpy.types.ClothSolverResult.status:'INVALID_INPUT'
 #. :src: bpy.types.Report.type:'ERROR_INVALID_INPUT'
@@ -17530,7 +17530,7 @@ msgstr "Sắp Đặt về Va Đập"
 
 #. :src: bpy.types.CollisionSettings
 msgid "Collision settings for object in physics simulation"
-msgstr "Các sắp đặt về ảnh hưởng va đập đối với mô phỏng vật lý"
+msgstr "Các sắp đặt về va đập cho đối tượng trong mô phỏng vật lý"
 
 #. :src: bpy.types.CollisionSettings.absorption
 #. :src: bpy.types.FieldSettings.use_absorption
@@ -17569,7 +17569,7 @@ msgstr "Giảm Chấn"
 
 #. :src: bpy.types.CollisionSettings.damping
 msgid "Amount of damping during collision"
-msgstr "Lượng lực hãm tác động trong khi va đập"
+msgstr "Lượng giảm chấn trong khi va đập"
 
 #. :src: bpy.types.CollisionSettings.damping_factor
 msgid "Damping Factor"
@@ -17577,7 +17577,7 @@ msgstr "Hệ Số Giảm Chấn"
 
 #. :src: bpy.types.CollisionSettings.damping_factor
 msgid "Amount of damping during particle collision"
-msgstr "Lượng lực hãm sử dụng khi hạt va đập"
+msgstr "Lượng giảm chấn khi hạt va đập"
 
 #. :src: bpy.types.CollisionSettings.damping_random
 msgid "Random Damping"
@@ -17609,7 +17609,7 @@ msgstr "Độ Thẩm Thấu"
 
 #. :src: bpy.types.CollisionSettings.permeability
 msgid "Chance that the particle will pass through the mesh"
-msgstr "Cơ hội hạt có thể đi xuyên qua khung lưới"
+msgstr "Xác suất để hạt đi xuyên qua khung lưới"
 
 #. :src: bpy.types.CollisionSettings.stickiness
 msgid "Stickiness"
@@ -17666,7 +17666,7 @@ msgstr "Đơn Bên"
 
 #. :src: bpy.types.CollisionSettings.use_culling
 msgid "Cloth collision acts with respect to the collider normals (improves penetration recovery)"
-msgstr "Sự va đập của vải tôn trọng hướng pháp tuyến của những vật va đập (cải thiện tình trạng xuyên qua nhau)"
+msgstr "Sự va đập của vải vóc tác động theo hướng pháp tuyến của những vật va đập (cải thiện khả năng phục hồi khi bị xuyên thấu)"
 
 #. :src: bpy.types.CollisionSettings.use_normal
 msgid "Override Normals"
@@ -18870,7 +18870,7 @@ msgstr "Đường Cong"
 
 #. :src: bpy.types.ColorManagedViewSettings.curve_mapping
 msgid "Color curve mapping applied before display transform"
-msgstr "Ánh xạ đường cong màu sắc được áp dụng trước khi hiển thị biến hóa"
+msgstr "Ánh xạ đường cong màu sắc sẽ được áp dụng trước biến hóa hiển thị"
 
 #. :src: bpy.types.ColorManagedViewSettings.exposure
 #. :src: bpy.types.Light.exposure
@@ -18899,7 +18899,7 @@ msgstr "Độ phơi sáng (khẩu độ) được áp dụng trước khi hiển
 #: source/blender/nodes/shader/nodes/node_shader_gamma.cc:32
 #: source/blender/sequencer/intern/modifiers/MOD_color_balance.cc:307
 msgid "Gamma"
-msgstr "Gama"
+msgstr "Gamma"
 
 #. :src: bpy.types.ColorManagedViewSettings.gamma
 msgid "Additional gamma encoding after display transform, for output with custom gamma"
@@ -19043,7 +19043,7 @@ msgstr "Sắp đặt ánh xạ màu sắc"
 
 #. :src: bpy.types.ColorMapping.blend_color
 msgid "Blend color to mix with texture output color"
-msgstr "Hòa trộn màu với màu xuất chất liệu"
+msgstr "Màu pha trộn dùng để hòa với màu xuất của chất liệu"
 
 #. :src: bpy.types.ColorMapping.blend_factor
 #. :src: bpy.types.POSELIB_OT_apply_pose_asset.blend_factor
@@ -19319,7 +19319,7 @@ msgstr "Chỉnh độ bão hòa màu của chất liệu"
 #. :src: bpy.types.ColorMapping.use_color_ramp
 #. :src: bpy.types.Texture.use_color_ramp
 msgid "Use Color Ramp"
-msgstr "Dốc Màu"
+msgstr "Sử Dụng Dốc Màu"
 
 #. :src: bpy.types.ColorMapping.use_color_ramp
 msgid "Toggle color ramp operations"
@@ -19327,7 +19327,7 @@ msgstr "Bật/Tắt các thao tác dốc màu"
 
 #. :src: bpy.types.ColorRamp
 msgid "Color ramp mapping a scalar value to a color"
-msgstr "Dốc màu giúp ánh xạ giá trị thành màu sắc"
+msgstr "Dốc màu ánh xạ một giá trị vô hướng thành màu sắc"
 
 #. :src: bpy.types.ColorRamp.color_mode
 #. :src: bpy.types.FCurve.color_mode
@@ -19456,7 +19456,7 @@ msgstr "Nội Suy"
 
 #. :src: bpy.types.ColorRamp.interpolation
 msgid "Set interpolation between color stops"
-msgstr "Đặt phép nội suy giữa các điểm dừng màu sắc"
+msgstr "Đặt phép nội suy giữa các mốc dừng màu"
 
 #. :src: bpy.types.ColorRamp.interpolation:'EASE'
 #. :src: bpy.types.MaskSpline.weight_interpolation:'EASE'
@@ -19636,7 +19636,7 @@ msgstr "Vị Trí"
 
 #. :src: bpy.types.ColorRampElement.position
 msgid "Set position of selected color stop"
-msgstr "Đặt vị trí của mốc dừng màu"
+msgstr "Đặt vị trí của mốc dừng màu đã chọn"
 
 #. :src: bpy.types.ColorRampElements
 msgid "Color Ramp Elements"
@@ -19644,7 +19644,7 @@ msgstr "Phần Tử của Dốc Màu"
 
 #. :src: bpy.types.ColorRampElements
 msgid "Collection of Color Ramp Elements"
-msgstr "Bộ Sưu Tập các Yếu Tố Dốc Màu"
+msgstr "Bộ Sưu Tập các Phần Tử Dốc Màu"
 
 #. :src: bpy.types.CombineListItem
 msgid "Combine List Item"
@@ -19978,7 +19978,7 @@ msgstr "Cục Bộ Với Phụ Huynh"
 #. :src: bpy.types.Constraint.owner_space:'LOCAL_WITH_PARENT'
 #. :src: bpy.types.ShrinkwrapConstraint.project_axis_space:'LOCAL_WITH_PARENT'
 msgid "The constraint is applied relative to the rest pose local coordinate system of the bone, thus including the parent-induced transformation"
-msgstr "Ràng buộc được áp dụng tương đối với hệ thống tọa độ địa phương cho tư thế nghỉ của xương, và do đó bao gồm cả biến hóa do phụ huynh gây ra nữa"
+msgstr "Ràng buộc được áp dụng tương đối với hệ thống tọa độ cục bộ cho tư thế nghỉ của xương, và do đó bao gồm cả biến hóa do phụ huynh gây ra nữa"
 
 #. :src: bpy.types.Constraint.owner_space:'LOCAL'
 #. :src: bpy.types.Constraint.target_space:'LOCAL'
@@ -19996,7 +19996,7 @@ msgstr "Không Gian Cục Bộ"
 #. :src: bpy.types.Constraint.owner_space:'LOCAL'
 #. :src: bpy.types.ShrinkwrapConstraint.project_axis_space:'LOCAL'
 msgid "The constraint is applied relative to the local coordinate system of the object"
-msgstr "Áp dụng ràng buộc tương đối với hệ thống tọa độ của đối tượng"
+msgstr "Áp dụng ràng buộc tương đối với hệ thống tọa độ cục bộ của đối tượng"
 
 #. :src: bpy.types.Constraint.show_expanded
 msgid "Constraint's panel is expanded in UI"
@@ -20067,15 +20067,15 @@ msgstr "Phép biến hóa của mục tiêu được đánh giá tương đối 
 
 #. :src: bpy.types.Constraint.target_space:'POSE'
 msgid "The transformation of the target is only evaluated in the Pose Space, the target armature object transformation is ignored"
-msgstr "Biến hóa của mục tiêu chỉ được tính toán trong Không Gian Tư Thế. biến hóa của đối tượng khung rối của mục tiêu sẽ bị bỏ qua"
+msgstr "Biến hóa của mục tiêu chỉ được đánh giá trong Không Gian Tư Thế, biến hóa của đối tượng Khung Rối mục tiêu sẽ bị bỏ qua"
 
 #. :src: bpy.types.Constraint.target_space:'LOCAL_WITH_PARENT'
 msgid "The transformation of the target bone is evaluated relative to its rest pose local coordinate system, thus including the parent-induced transformation"
-msgstr "Biến hóa của xương mục tiêu được tính toán tương đối với hệ thống tọa độ địa phương cho tư thế nghỉ của nó, và do đó bao gồm cả biến hóa do phụ huynh gây ra nữa"
+msgstr "Biến hóa của xương mục tiêu được tính toán tương đối với hệ thống tọa độ cục bộ cho tư thế nghỉ của nó, và do đó bao gồm cả biến hóa do phụ huynh gây ra nữa"
 
 #. :src: bpy.types.Constraint.target_space:'LOCAL'
 msgid "The transformation of the target is evaluated relative to its local coordinate system"
-msgstr "Biến hóa của mục tiêu được tính toán tương đối với hệ tọa độ địa phương của nó"
+msgstr "Biến hóa của mục tiêu được tính toán tương đối với hệ tọa độ cục bộ của nó"
 
 #. :src: bpy.types.Constraint.target_space:'LOCAL_OWNER_ORIENT'
 msgid "Local Space (Owner Orientation)"
@@ -20130,7 +20130,7 @@ msgstr "Sao Chép Xoay Chiều"
 #. :src: bpy.types.POSE_OT_constraint_add.type:'COPY_ROTATION'
 #. :src: bpy.types.POSE_OT_constraint_add_with_targets.type:'COPY_ROTATION'
 msgid "Copy the rotation of a target (with an optional offset), so that they rotate together"
-msgstr "Sao chép sự xoay chiều của mục tiêu (với dịch chuyển riêng nếu muốn) để chúng xoay cùng nhau"
+msgstr "Sao chép xoay chiều của mục tiêu (với dịch chuyển riêng nếu muốn) để chúng xoay cùng nhau"
 
 #. :src: bpy.types.Constraint.type:'COPY_SCALE'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'COPY_SCALE'
@@ -20196,7 +20196,7 @@ msgstr "Hạn Chế Xoay Chiều"
 #. :src: bpy.types.POSE_OT_constraint_add.type:'LIMIT_ROTATION'
 #. :src: bpy.types.POSE_OT_constraint_add_with_targets.type:'LIMIT_ROTATION'
 msgid "Restrict rotation along each axis within given ranges"
-msgstr "Hạn chế độ xoay dọc theo mỗi trục trong phạm vi đã cho"
+msgstr "Hạn chế xoay chiều dọc theo mỗi trục trong phạm vi đã cho"
 
 #. :src: bpy.types.Constraint.type:'LIMIT_SCALE'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'LIMIT_SCALE'
@@ -20269,7 +20269,7 @@ msgstr "Hạn chế chuyển động trên một đường cong bằng cách án
 #. :src: bpy.types.POSE_OT_constraint_add_with_targets.type:'DAMPED_TRACK'
 #: source/blender/blenkernel/intern/constraint.cc:4634
 msgid "Damped Track"
-msgstr "Theo Dõi có Kiềm Chế"
+msgstr "Giám Sát có Kiềm Chế"
 
 #. :src: bpy.types.Constraint.type:'DAMPED_TRACK'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'DAMPED_TRACK'
@@ -20338,13 +20338,13 @@ msgstr "Kéo giãn dọc theo Trục Y để hướng về phía mục tiêu"
 #. :src: bpy.types.POSE_OT_constraint_add_with_targets.type:'TRACK_TO'
 #: source/blender/blenkernel/intern/constraint.cc:1353
 msgid "Track To"
-msgstr "Giám Sát Theo"
+msgstr "Theo Dõi"
 
 #. :src: bpy.types.Constraint.type:'TRACK_TO'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'TRACK_TO'
 #. :src: bpy.types.POSE_OT_constraint_add_with_targets.type:'TRACK_TO'
 msgid "Legacy tracking constraint prone to twisting artifacts"
-msgstr "Ràng buộc theo dõi cũ trước đây rất hay bị giả tượng xoắn vặn"
+msgstr "Ràng Buộc Theo Dõi cũ trước đây rất hay bị giả tượng xoắn vặn"
 
 #. :src: bpy.types.Constraint.type:'ACTION'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'ACTION'
@@ -20434,7 +20434,7 @@ msgstr "Đi theo Đường Dẫn"
 #. :src: bpy.types.POSE_OT_constraint_add.type:'FOLLOW_PATH'
 #. :src: bpy.types.POSE_OT_constraint_add_with_targets.type:'FOLLOW_PATH'
 msgid "Use to animate an object/bone following a path"
-msgstr "Dùng để hoạt họa đối tượng/xương đi theo một đường di chuyển"
+msgstr "Sử dụng để hoạt họa đối tượng/xương đi theo một đường dẫn"
 
 #. :src: bpy.types.Constraint.type:'GEOMETRY_ATTRIBUTE'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'GEOMETRY_ATTRIBUTE'
@@ -20480,7 +20480,7 @@ msgstr "Ràng Buộc Hành Động"
 
 #. :src: bpy.types.ActionConstraint
 msgid "Map an action to the transform axes of a bone"
-msgstr "Ánh xạ một hành động sang biến hóa các trục của một xương"
+msgstr "Ánh xạ một hành động sang các trục biến hóa của một xương"
 
 #. :src: bpy.types.ActionConstraint.action
 msgid "The constraining action"
@@ -20745,21 +20745,21 @@ msgstr "Vị Trí Z"
 #. :src: bpy.types.DriverTarget.transform_type:'ROT_X'
 #. :src: bpy.types.ActionSlot.transform_channel:'ROTATION_X'
 msgid "X Rotation"
-msgstr "Xoay chiều X"
+msgstr "Xoay Chiều X"
 
 #. :src: bpy.types.ActionConstraint.transform_channel:'ROTATION_Y'
 #. :src: bpy.types.PivotConstraint.rotation_range:'Y'
 #. :src: bpy.types.DriverTarget.transform_type:'ROT_Y'
 #. :src: bpy.types.ActionSlot.transform_channel:'ROTATION_Y'
 msgid "Y Rotation"
-msgstr "Xoay chiều Y"
+msgstr "Xoay Chiều Y"
 
 #. :src: bpy.types.ActionConstraint.transform_channel:'ROTATION_Z'
 #. :src: bpy.types.PivotConstraint.rotation_range:'Z'
 #. :src: bpy.types.DriverTarget.transform_type:'ROT_Z'
 #. :src: bpy.types.ActionSlot.transform_channel:'ROTATION_Z'
 msgid "Z Rotation"
-msgstr "Xoay chiều Z"
+msgstr "Xoay Chiều Z"
 
 #. :src: bpy.types.ActionConstraint.transform_channel:'SCALE_X'
 #. :src: bpy.types.DriverTarget.transform_type:'SCALE_X'
@@ -20823,11 +20823,11 @@ msgstr "Nhân trọng lượng bằng phong bao cho toàn bộ các xương, tha
 
 #. :src: bpy.types.ArmatureConstraint.use_current_location
 msgid "Use Current Location"
-msgstr "Sử Dụng Địa Điểm Hiện Tại"
+msgstr "Sử Dụng Vị Trí Hiện Tại"
 
 #. :src: bpy.types.ArmatureConstraint.use_current_location
 msgid "Use the current bone location for envelopes and choosing B-Bone segments instead of rest position"
-msgstr "Dùng địa điểm xương hiện tại cho các phong bao và lựa chọn các phân đoạn của Xương-Dẻo thay vì vị trí nghỉ"
+msgstr "Sử dụng vị trí xương hiện tại cho các phong bao và lựa chọn các phân đoạn của Xương-Dẻo thay vì vị trí nghỉ"
 
 #. :src: bpy.types.ArmatureConstraint.use_deform_preserve_volume
 #. :src: bpy.types.Mesh.use_remesh_preserve_volume
@@ -20843,7 +20843,7 @@ msgstr "Bảo Tồn Thể Tích"
 #. :src: bpy.types.ArmatureModifier.use_deform_preserve_volume
 #. :src: bpy.types.GreasePencilArmatureModifier.use_deform_preserve_volume
 msgid "Deform rotation interpolation with quaternions"
-msgstr "Nội suy xoay chiều biến dạng với Quatenion"
+msgstr "Nội suy biến dạng xoay chiều dùng Quaternion"
 
 #. :src: bpy.types.CameraSolverConstraint
 msgid "Camera Solver Constraint"
@@ -20880,7 +20880,7 @@ msgstr "Ràng Buộc Làm Con Cái"
 
 #. :src: bpy.types.ChildOfConstraint
 msgid "Create constraint-based parent-child relationship"
-msgstr "Kiến Tạo quan hệ phụ huynh cơ sở ràng buộc"
+msgstr "Kiến tạo quan hệ phụ huynh-con cái dựa trên ràng buộc"
 
 #. :src: bpy.types.ChildOfConstraint.inverse_matrix
 msgid "Inverse Matrix"
@@ -20893,12 +20893,12 @@ msgstr "Ma trận biến hóa cho áp dụng trước"
 #. :src: bpy.types.ChildOfConstraint.set_inverse_pending
 #. :src: bpy.types.ObjectSolverConstraint.set_inverse_pending
 msgid "Set Inverse Pending"
-msgstr "Đặt Chờ Đảo Ngược"
+msgstr "Yêu Cầu Đặt Nghịch Đảo"
 
 #. :src: bpy.types.ChildOfConstraint.set_inverse_pending
 #. :src: bpy.types.ObjectSolverConstraint.set_inverse_pending
 msgid "Set to true to request recalculation of the inverse matrix"
-msgstr "Đặt là ĐÚNG để yêu cầu tái tính toán ma trận đảo ngược (phải chờ đợi để yêu cầu được thi hành)"
+msgstr "Đặt là ĐÚNG để yêu cầu tái tính toán ma trận nghịch đảo (phải chờ đợi để yêu cầu được thi hành)"
 
 #. :src: bpy.types.ChildOfConstraint.use_location_x
 #: source/blender/editors/interface/templates/interface_template_matrix.cc:111
@@ -20989,7 +20989,7 @@ msgstr "Ràng Buộc Siết Vào"
 
 #. :src: bpy.types.ClampToConstraint
 msgid "Constrain an object's location to the nearest point along the target path"
-msgstr "Ràng buộc một vị trí đối tượng đến điểm gần nhất trên đường mục tiêu"
+msgstr "Ràng buộc vị trí của một đối tượng vào điểm gần nhất dọc theo đường dẫn mục tiêu"
 
 #. :src: bpy.types.ClampToConstraint.main_axis
 msgid "Main Axis"
@@ -21475,7 +21475,7 @@ msgstr "Z"
 
 #. :src: bpy.types.ClampToConstraint.target
 msgid "Target Object (Curves only)"
-msgstr "Đối Tượng Mục Tiêu (duy Đường Cong)"
+msgstr "Đối Tượng Mục Tiêu (chỉ dành cho Đường Cong)"
 
 #. :src: bpy.types.ClampToConstraint.use_cyclic
 #. :src: bpy.types.GreasePencilDashModifierSegment.use_cyclic
@@ -21614,11 +21614,11 @@ msgstr "Sao chép vị trí Z của mục tiêu"
 
 #. :src: bpy.types.CopyRotationConstraint
 msgid "Copy Rotation Constraint"
-msgstr "Ràng Buộc Sao Chép sự Xoay Chiều"
+msgstr "Ràng Buộc Sao Chép Xoay Chiều"
 
 #. :src: bpy.types.CopyRotationConstraint
 msgid "Copy the rotation of the target"
-msgstr "Sao chép sự xoay chiều của mục tiêu"
+msgstr "Sao chép xoay chiều của mục tiêu"
 
 #. :src: bpy.types.CopyRotationConstraint.euler_order
 #. :src: bpy.types.LimitRotationConstraint.euler_order
@@ -21770,23 +21770,23 @@ msgstr "Euler sử dụng thứ tự xoay chiều ZYX"
 
 #. :src: bpy.types.CopyRotationConstraint.invert_x
 msgid "Invert the X rotation"
-msgstr "Đảo nghịch sự xoay chiều X"
+msgstr "Đảo nghịch xoay chiều X"
 
 #. :src: bpy.types.CopyRotationConstraint.invert_y
 msgid "Invert the Y rotation"
-msgstr "Đảo nghịch sự xoay chiều Y"
+msgstr "Đảo nghịch xoay chiều Y"
 
 #. :src: bpy.types.CopyRotationConstraint.invert_z
 msgid "Invert the Z rotation"
-msgstr "Đảo nghịch sự xoay chiều Z"
+msgstr "Đảo nghịch xoay chiều Z"
 
 #. :src: bpy.types.CopyRotationConstraint.mix_mode
 msgid "Specify how the copied and existing rotations are combined"
-msgstr "Xác định phương pháp kết hợp sự xoay chiều sao chép với sự xoay chiều hiện tại với nhau"
+msgstr "Xác định phương pháp kết hợp xoay chiều sao chép với xoay chiều hiện tại với nhau"
 
 #. :src: bpy.types.CopyRotationConstraint.mix_mode:'REPLACE'
 msgid "Replace the original rotation with copied"
-msgstr "Thay thế sự xoay chiều gốc với sự xoay chiều sao chép"
+msgstr "Thay thế xoay chiều gốc với xoay chiều sao chép"
 
 #. :src: bpy.types.CopyRotationConstraint.mix_mode:'ADD'
 msgid "Add euler component values together"
@@ -21799,7 +21799,7 @@ msgstr "Trước Bản Gốc"
 
 #. :src: bpy.types.CopyRotationConstraint.mix_mode:'BEFORE'
 msgid "Apply copied rotation before original, as if the constraint target is a parent"
-msgstr "Áp dụng sự xoay chiều sao chép trước, trước sự xoay chiều gốc, tương tự như ràng buộc mục tiêu là phụ huynh vậy"
+msgstr "Áp dụng xoay chiều sao chép trước khi thực hiện xoay chiều gốc, tương tự như mục tiêu ràng buộc là phụ huynh vậy"
 
 #. :src: bpy.types.CopyRotationConstraint.mix_mode:'AFTER'
 #. :src: bpy.types.TransformConstraint.mix_mode_rot:'AFTER'
@@ -21808,11 +21808,11 @@ msgstr "Sau Bản Gốc"
 
 #. :src: bpy.types.CopyRotationConstraint.mix_mode:'AFTER'
 msgid "Apply copied rotation after original, as if the constraint target is a child"
-msgstr "Áp dụng sự xoay chiều sao chép sau, sau sự xoay chiều gốc, tương tự như ràng buộc mục tiêu là con cái vậy"
+msgstr "Áp dụng xoay chiều sao chép sau khi thực hiện xoay chiều gốc, tương tự như mục tiêu ràng buộc là con cái vậy"
 
 #. :src: bpy.types.CopyRotationConstraint.mix_mode:'OFFSET'
 msgid "Offset (Legacy)"
-msgstr "Dịch chuyển (Cũ)"
+msgstr "Dịch Chuyển (Cũ)"
 
 #. :src: bpy.types.CopyRotationConstraint.mix_mode:'OFFSET'
 msgid "Combine rotations like the original Offset checkbox. Does not work well for multiple axis rotations."
@@ -21820,19 +21820,19 @@ msgstr "Kết hợp các xoay chiều giống như hộp kiểm Dịch Chuyển 
 
 #. :src: bpy.types.CopyRotationConstraint.use_offset
 msgid "DEPRECATED: Add original rotation into copied rotation"
-msgstr "ĐÃ Lỗi THỜI: thêm sự xoay chiều gốc vào sự xoay chiều sao chép"
+msgstr "ĐÃ LỖI THỜI: thêm xoay chiều gốc vào xoay chiều sao chép"
 
 #. :src: bpy.types.CopyRotationConstraint.use_x
 msgid "Copy the target's X rotation"
-msgstr "Sao chép độ xoay X của mục tiêu"
+msgstr "Sao chép xoay chiều X của mục tiêu"
 
 #. :src: bpy.types.CopyRotationConstraint.use_y
 msgid "Copy the target's Y rotation"
-msgstr "Sao chép độ xoay Y của mục tiêu"
+msgstr "Sao chép xoay chiều Y của mục tiêu"
 
 #. :src: bpy.types.CopyRotationConstraint.use_z
 msgid "Copy the target's Z rotation"
-msgstr "Sao chép độ xoay Z của mục tiêu"
+msgstr "Sao chép xoay chiều Z của mục tiêu"
 
 #. :src: bpy.types.CopyScaleConstraint
 msgid "Copy Scale Constraint"
@@ -21849,7 +21849,7 @@ msgstr "Lũy Thừa"
 
 #. :src: bpy.types.CopyScaleConstraint.power
 msgid "Raise the target's scale to the specified power"
-msgstr "Nâng tỷ lệ đích lên một lũy thừa chỉ định"
+msgstr "Nâng tỷ lệ của mục tiêu lên một lũy thừa chỉ định"
 
 #. :src: bpy.types.CopyScaleConstraint.use_add
 msgctxt "Constraint"
@@ -21866,7 +21866,7 @@ msgstr "Đồng Đều Hóa"
 
 #. :src: bpy.types.CopyScaleConstraint.use_make_uniform
 msgid "Redistribute the copied change in volume equally between the three axes of the owner"
-msgstr "Phân bổ lại sự thay đổi sao chép trong thể tích đồng đều cho 3 trục của chủ sở hữu"
+msgstr "Phân bổ lại sự thay đổi sao chép trong thể tích đồng đều cho 3 trục của chủ nhân"
 
 #. :src: bpy.types.CopyScaleConstraint.use_offset
 msgid "Combine original scale with copied scale"
@@ -21978,15 +21978,15 @@ msgstr "Vị trí của mục tiêu mà đối tượng sẽ không thể xuyên
 
 #. :src: bpy.types.FloorConstraint.offset
 msgid "Offset of floor from object origin"
-msgstr "Dịch chuyển của đáy từ tọa độ gốc của đối tượng"
+msgstr "Dịch chuyển của nền sàn khỏi tọa độ gốc của đối tượng"
 
 #. :src: bpy.types.FloorConstraint.use_rotation
 msgid "Use Rotation"
-msgstr "Dùng Độ Xoay"
+msgstr "Sử Dụng Xoay Chiều"
 
 #. :src: bpy.types.FloorConstraint.use_rotation
 msgid "Use the target's rotation to determine floor"
-msgstr "Dùng độ xoay của mục tiêu để xác định đáy"
+msgstr "Sử dụng xoay chiều của mục tiêu để xác định nền sàn"
 
 #. :src: bpy.types.FollowPathConstraint
 msgid "Follow Path Constraint"
@@ -22014,7 +22014,7 @@ msgstr "Trục Hướng Trước"
 
 #. :src: bpy.types.FollowPathConstraint.forward_axis
 msgid "Axis that points forward along the path"
-msgstr "Trục hướng về phía trước, dọc theo đường đi"
+msgstr "Trục chỉ hướng về phía trước dọc theo đường dẫn"
 
 #. :src: bpy.types.FollowPathConstraint.offset
 msgid "Offset from the position corresponding to the time frame"
@@ -22139,11 +22139,11 @@ msgstr "Máy Quay Phim"
 #. :src: bpy.types.FollowTrackConstraint.camera
 #. :src: bpy.types.ObjectSolverConstraint.camera
 msgid "Camera to which motion is parented (if empty active scene camera is used)"
-msgstr "Máy quay phim với chuyển động đã được phụ huynh hóa (nếu bỏ trống thì sẽ sử dụng máy quay phim đang hoạt động trong cảnh)"
+msgstr "Máy quay phim mà chuyển động được phụ huynh hóa theo (nếu để trống thì sẽ sử dụng máy quay phim đang hoạt động trong cảnh)"
 
 #. :src: bpy.types.FollowTrackConstraint.depth_object
 msgid "Depth Object"
-msgstr "Đối Tượng định Độ Sâu"
+msgstr "Đối Tượng Định Độ Sâu"
 
 #. :src: bpy.types.FollowTrackConstraint.depth_object
 msgid "Object used to define depth in camera space by projecting onto surface of this object"
@@ -22365,7 +22365,7 @@ msgstr "Khóa Vị Trí X"
 
 #. :src: bpy.types.KinematicConstraint.lock_location_x
 msgid "Constraint position along X axis"
-msgstr "Vị trí ràng buộc dọc theo trục X"
+msgstr "Ràng buộc vị trí dọc theo trục X"
 
 #. :src: bpy.types.KinematicConstraint.lock_location_y
 msgid "Lock Y Pos"
@@ -22373,7 +22373,7 @@ msgstr "Khóa Vị Trí Y"
 
 #. :src: bpy.types.KinematicConstraint.lock_location_y
 msgid "Constraint position along Y axis"
-msgstr "Vị trí ràng buộc dọc theo trục Y"
+msgstr "Ràng buộc vị trí dọc theo trục Y"
 
 #. :src: bpy.types.KinematicConstraint.lock_location_z
 msgid "Lock Z Pos"
@@ -22381,7 +22381,7 @@ msgstr "Khóa Vị Trí Z"
 
 #. :src: bpy.types.KinematicConstraint.lock_location_z
 msgid "Constraint position along Z axis"
-msgstr "Vị trí ràng buộc dọc theo trục Z"
+msgstr "Ràng buộc vị trí dọc theo trục Z"
 
 #. :src: bpy.types.KinematicConstraint.lock_rotation_x
 msgid "Lock X Rotation"
@@ -22389,7 +22389,7 @@ msgstr "Khóa Xoay Chiều X"
 
 #. :src: bpy.types.KinematicConstraint.lock_rotation_x
 msgid "Constraint rotation along X axis"
-msgstr "Ràng buộc sự xoay chiều dọc theo trục X"
+msgstr "Ràng buộc xoay chiều dọc theo trục X"
 
 #. :src: bpy.types.KinematicConstraint.lock_rotation_y
 msgid "Lock Y Rotation"
@@ -22397,7 +22397,7 @@ msgstr "Khóa Xoay Chiều Y"
 
 #. :src: bpy.types.KinematicConstraint.lock_rotation_y
 msgid "Constraint rotation along Y axis"
-msgstr "Ràng buộc sự xoay chiều dọc theo trục Y"
+msgstr "Ràng buộc xoay chiều dọc theo trục Y"
 
 #. :src: bpy.types.KinematicConstraint.lock_rotation_z
 msgid "Lock Z Rotation"
@@ -22405,15 +22405,15 @@ msgstr "Khóa Xoay Chiều Z"
 
 #. :src: bpy.types.KinematicConstraint.lock_rotation_z
 msgid "Constraint rotation along Z axis"
-msgstr "Ràng buộc sự xoay chiều dọc theo trục Z"
+msgstr "Ràng buộc xoay chiều dọc theo trục Z"
 
 #. :src: bpy.types.KinematicConstraint.orient_weight
 msgid "Orientation Weight"
-msgstr "Trọng Lượng Định Hướng"
+msgstr "Trọng Số Định Hướng"
 
 #. :src: bpy.types.KinematicConstraint.orient_weight
 msgid "For Tree-IK: Weight of orientation control for this target"
-msgstr "Dành cho Cây-IK: Trọng Lượng của điều khiển định hướng đối với mục tiêu này"
+msgstr "Cho Tree-IK: Trọng số điều khiển hướng xoay cho mục tiêu này"
 
 #. :src: bpy.types.KinematicConstraint.pole_angle
 msgid "Pole Angle"
@@ -22433,7 +22433,7 @@ msgstr "Cực Mục Tiêu"
 
 #. :src: bpy.types.KinematicConstraint.pole_target
 msgid "Object for pole rotation"
-msgstr "Đối tượng cực xoay chiều"
+msgstr "Đối tượng dùng cho sự xoay chiều theo cực"
 
 #. :src: bpy.types.KinematicConstraint.reference_axis
 msgid "Axis Reference"
@@ -22441,7 +22441,7 @@ msgstr "Trục theo Tham Chiếu"
 
 #. :src: bpy.types.KinematicConstraint.reference_axis
 msgid "Constraint axis Lock options relative to Bone or Target reference"
-msgstr "Ràng buộc tùy chọn Khóa trục vào tham chiếu Xương hay Mục Tiêu"
+msgstr "Các tùy chọn Khóa trục của ràng buộc, tương đối với tham chiếu Xương hay Mục Tiêu"
 
 #. :src: bpy.types.KinematicConstraint.reference_axis:'BONE'
 #. :src: bpy.types.Object.parent_type:'BONE'
@@ -22491,7 +22491,7 @@ msgstr "Dây chuyền đi theo vị trí của mục tiêu"
 
 #. :src: bpy.types.KinematicConstraint.use_rotation
 msgid "Chain follows rotation of target"
-msgstr "Dây chuyền đi theo sự xoay chiều của mục tiêu"
+msgstr "Dây chuyền đi theo xoay chiều của mục tiêu"
 
 #. :src: bpy.types.KinematicConstraint.use_stretch
 msgid "Enable IK Stretching"
@@ -22508,7 +22508,7 @@ msgstr "Bao gồm phần đuôi của xương như yếu tố cuối cùng trong
 
 #. :src: bpy.types.KinematicConstraint.weight
 msgid "For Tree-IK: Weight of position control for this target"
-msgstr "Dành cho Cây IK: Trọng Lượng điều khiển vị trí đối với mục tiêu này"
+msgstr "Dành cho Cây-IK: trọng số điều khiển vị trí đối với mục tiêu này"
 
 #. :src: bpy.types.LimitDistanceConstraint
 msgid "Limit Distance Constraint"
@@ -22516,7 +22516,7 @@ msgstr "Ràng Buộc Khoảng Cách Giới Hạn"
 
 #. :src: bpy.types.LimitDistanceConstraint
 msgid "Limit the distance from target object"
-msgstr "Khoảng cách giới hạn từ đối tượng mục tiêu"
+msgstr "Giới hạn khoảng cách từ đối tượng mục tiêu"
 
 #. :src: bpy.types.LimitDistanceConstraint.use_transform_limit
 #. :src: bpy.types.LimitLocationConstraint.use_transform_limit
@@ -22680,7 +22680,7 @@ msgstr "Các công cụ biến hóa cũng sẽ bị ràng buộc này tác độ
 
 #. :src: bpy.types.LimitRotationConstraint
 msgid "Limit Rotation Constraint"
-msgstr "Ràng Buộc Hạn Chế Độ Xoay"
+msgstr "Ràng Buộc Hạn Chế Xoay Chiều"
 
 #. :src: bpy.types.LimitRotationConstraint
 msgid "Limit the rotation of the constrained object"
@@ -22769,7 +22769,7 @@ msgstr "Trục Tự Do"
 
 #. :src: bpy.types.MaintainVolumeConstraint.free_axis
 msgid "The free scaling axis of the object"
-msgstr "Trục không đổi tỷ lệ của đối tượng"
+msgstr "Trục đổi tỷ lệ tự do của đối tượng"
 
 #. :src: bpy.types.MaintainVolumeConstraint.mode
 msgid "The way the constraint treats original non-free axis scaling"
@@ -22814,7 +22814,7 @@ msgstr "Thể tích xương khi ở trạng thái nghỉ"
 
 #. :src: bpy.types.ObjectSolverConstraint
 msgid "Object Solver Constraint"
-msgstr "Ràng Buộc Giải Nghiệm của Đối Tượng (Object Solver Constraint)"
+msgstr "Ràng Buộc Giải Nghiệm của Đối Tượng"
 
 #. :src: bpy.types.ObjectSolverConstraint
 msgid "Lock motion to the reconstructed object movement"
@@ -22846,7 +22846,7 @@ msgstr "Phạm vi cho xoay quanh điểm tựa"
 
 #. :src: bpy.types.PivotConstraint.rotation_range:'ALWAYS_ACTIVE'
 msgid "Use the pivot point in every rotation"
-msgstr "Dùng điểm tựa trong mỗi vòng quay"
+msgstr "Sử dụng điểm tựa trong mọi xoay chiều"
 
 #. :src: bpy.types.PivotConstraint.rotation_range:'NX'
 msgid "-X Rotation"
@@ -22920,7 +22920,7 @@ msgstr "Ngăn ngừa việc phóng chiếu các điểm đỉnh vào một mặt
 #. :src: bpy.types.GreasePencilShrinkwrapModifier.cull_face:'OFF'
 #. :src: bpy.types.ShrinkwrapModifier.cull_face:'OFF'
 msgid "No culling"
-msgstr "Không loại trừ"
+msgstr "Không loại bỏ"
 
 #. :src: bpy.types.ShrinkwrapConstraint.cull_face:'FRONT'
 #. :src: bpy.types.FluidDomainSettings.use_collision_border_front
@@ -22933,13 +22933,13 @@ msgstr "Không loại trừ"
 #. :src: bpy.types.GREASE_PENCIL_OT_reproject.type:'FRONT'
 #: source/blender/editors/space_view3d/view3d_draw.cc:1048
 msgid "Front"
-msgstr "Trước"
+msgstr "Đằng Trước"
 
 #. :src: bpy.types.ShrinkwrapConstraint.cull_face:'FRONT'
 #. :src: bpy.types.GreasePencilShrinkwrapModifier.cull_face:'FRONT'
 #. :src: bpy.types.ShrinkwrapModifier.cull_face:'FRONT'
 msgid "No projection when in front of the face"
-msgstr "Không dự phóng khi đứng trước mặt"
+msgstr "Không phóng chiếu khi ở phía trước mặt"
 
 #. :src: bpy.types.ShrinkwrapConstraint.cull_face:'BACK'
 #. :src: bpy.types.FluidDomainSettings.use_collision_border_back
@@ -22956,7 +22956,7 @@ msgstr "Đằng Sau"
 #. :src: bpy.types.GreasePencilShrinkwrapModifier.cull_face:'BACK'
 #. :src: bpy.types.ShrinkwrapModifier.cull_face:'BACK'
 msgid "No projection when behind the face"
-msgstr "Không dự phóng khi đứng sau mặt"
+msgstr "Không phóng chiếu khi ở phía sau mặt"
 
 #. :src: bpy.types.ShrinkwrapConstraint.distance
 msgid "Distance to Target"
@@ -22977,7 +22977,7 @@ msgstr "Không Gian Trục"
 
 #. :src: bpy.types.ShrinkwrapConstraint.project_axis_space
 msgid "Space for the projection axis"
-msgstr "Không gian cho trục dự phóng"
+msgstr "Không gian cho trục phóng chiếu"
 
 #. :src: bpy.types.ShrinkwrapConstraint.project_limit
 msgid "Project Distance"
@@ -23005,7 +23005,7 @@ msgstr "Điểm Gần Nhất Trên Bề Mặt"
 
 #. :src: bpy.types.ShrinkwrapConstraint.shrinkwrap_type:'NEAREST_SURFACE'
 msgid "Shrink the location to the nearest target surface"
-msgstr "Thu nhỏ vị trí về bề mặt mục tiêu gần nhất"
+msgstr "Co vị trí về bề mặt mục tiêu gần nhất"
 
 #. :src: bpy.types.ShrinkwrapConstraint.shrinkwrap_type:'PROJECT'
 #. :src: bpy.types.DynamicPaintBrushSettings.use_proximity_project
@@ -23020,7 +23020,7 @@ msgstr "Phóng Chiếu"
 
 #. :src: bpy.types.ShrinkwrapConstraint.shrinkwrap_type:'PROJECT'
 msgid "Shrink the location to the nearest target surface along a given axis"
-msgstr "Thu nhỏ vị trí về bề mặt mục tiêu gần nhất dọc theo trục đã cho"
+msgstr "Co vị trí về bề mặt mục tiêu gần nhất dọc theo trục đã cho"
 
 #. :src: bpy.types.ShrinkwrapConstraint.shrinkwrap_type:'NEAREST_VERTEX'
 #. :src: bpy.types.DataTransferModifier.vert_mapping:'NEAREST'
@@ -23028,11 +23028,11 @@ msgstr "Thu nhỏ vị trí về bề mặt mục tiêu gần nhất dọc theo 
 #. :src: bpy.types.ShrinkwrapModifier.wrap_method:'NEAREST_VERTEX'
 #. :src: bpy.types.OBJECT_OT_data_transfer.vert_mapping:'NEAREST'
 msgid "Nearest Vertex"
-msgstr "Đỉnh Gần Nhất"
+msgstr "Điểm Đỉnh Gần Nhất"
 
 #. :src: bpy.types.ShrinkwrapConstraint.shrinkwrap_type:'NEAREST_VERTEX'
 msgid "Shrink the location to the nearest target vertex"
-msgstr "Thu Nhỏ vị trí về điểm đỉnh mục tiêu gần nhất"
+msgstr "Co về điểm đỉnh gần nhất của đối tượng mục tiêu"
 
 #. :src: bpy.types.ShrinkwrapConstraint.shrinkwrap_type:'TARGET_PROJECT'
 #. :src: bpy.types.GreasePencilShrinkwrapModifier.wrap_method:'TARGET_PROJECT'
@@ -23042,7 +23042,7 @@ msgstr "Phóng Chiếu theo Pháp Tuyến của Mục Tiêu"
 
 #. :src: bpy.types.ShrinkwrapConstraint.shrinkwrap_type:'TARGET_PROJECT'
 msgid "Shrink the location to the nearest target surface along the interpolated vertex normals of the target"
-msgstr "Thu Nhỏ vị trí về bề mặt mục tiêu gần nhất, dọc theo các pháp tuyến điểm đỉnh được nội suy của mục tiêu"
+msgstr "Co vị trí về bề mặt mục tiêu gần nhất, dọc theo các pháp tuyến điểm đỉnh được nội suy của mục tiêu"
 
 #. :src: bpy.types.ShrinkwrapConstraint.target
 msgid "Target Mesh object"
@@ -24784,13 +24784,13 @@ msgstr "Đường vòng ở mỗi bên của mặt cắt ngang"
 #: source/blender/editors/interface/templates/interface_template_curve_profile.cc:51
 msgctxt "Mesh"
 msgid "Cornice Molding"
-msgstr "Khuôn Gờ"
+msgstr "Phào Chỉ Trang Trí"
 
 #. :src: bpy.types.CurveProfile.preset:'CROWN'
 #: source/blender/editors/interface/templates/interface_template_curve_profile.cc:53
 msgctxt "Mesh"
 msgid "Crown Molding"
-msgstr "Khuôn Chóp"
+msgstr "Phào Trần Trang Trí"
 
 #. :src: bpy.types.CurveProfile.preset:'STEPS'
 #: source/blender/editors/interface/templates/interface_template_curve_profile.cc:54
@@ -29243,7 +29243,7 @@ msgstr "Hệ số bất biến dùng để dịch chuyển thời gian của hà
 #. :src: bpy.types.FieldSettings.use_guide_path_add
 #. :src: bpy.types.GRAPH_OT_sound_to_samples.use_additive
 msgid "Additive"
-msgstr "Cộng/Cộng Thêm"
+msgstr "Cộng Thêm"
 
 #. :src: bpy.types.FModifierFunctionGenerator.use_additive
 #. :src: bpy.types.FModifierGenerator.use_additive
@@ -33789,7 +33789,7 @@ msgstr "Số nhân của tốc độ nguồn được đưa sang cho chất lỏ
 #: source/blender/nodes/shader/nodes/node_shader_tex_coord.cc:22
 #: source/blender/nodes/texture/nodes/node_texture_valToNor.cc:19
 msgid "Normal"
-msgstr "Pháp Tuyến/B.Thg"
+msgstr "Pháp Tuyến/Bình Thường"
 
 #. :src: bpy.types.FluidFlowSettings.velocity_normal
 msgid "Amount of normal directional velocity"
@@ -39093,7 +39093,7 @@ msgstr "Trừ"
 #: source/blender/makesrna/intern/rna_brush.cc:887
 #: source/blender/makesrna/intern/rna_brush.cc:900
 msgid "Subtract effect of brush"
-msgstr "Khấu Trừ hiệu ứng của đầu bút"
+msgstr "Khấu trừ hiệu ứng của đầu bút"
 
 #. :src: bpy.types.Brush.disconnected_distance_max
 msgid "Max Element Distance"
@@ -67320,7 +67320,7 @@ msgstr "Bộ Điều Chỉnh Co Bọc"
 
 #. :src: bpy.types.GreasePencilShrinkwrapModifier
 msgid "Shrink wrapping modifier to shrink wrap an object to a target"
-msgstr "Bộ điều chỉnh thu co bao bọc hòng thu nhỏ và bao bọc một đối tượng vào một mục tiêu"
+msgstr "Bộ điều chỉnh để co một vật thể lại và bao bọc một mục tiêu"
 
 #. :src: bpy.types.GreasePencilShrinkwrapModifier.auxiliary_target
 #. :src: bpy.types.ShrinkwrapModifier.auxiliary_target
@@ -67401,22 +67401,22 @@ msgstr "Phương Pháp Bao Bọc"
 #. :src: bpy.types.GreasePencilShrinkwrapModifier.wrap_method:'NEAREST_SURFACEPOINT'
 #. :src: bpy.types.ShrinkwrapModifier.wrap_method:'NEAREST_SURFACEPOINT'
 msgid "Shrink the mesh to the nearest target surface"
-msgstr "Thu nhỏ khung lưới về bề mặt gần nhất trên mục tiêu"
+msgstr "Co khung lưới về bề mặt mục tiêu gần nhất"
 
 #. :src: bpy.types.GreasePencilShrinkwrapModifier.wrap_method:'PROJECT'
 #. :src: bpy.types.ShrinkwrapModifier.wrap_method:'PROJECT'
 msgid "Shrink the mesh to the nearest target surface along a given axis"
-msgstr "Thu nhỏ khung lưới về bề mặt gần nhất trên mục tiêu, dọc theo trục đã cho"
+msgstr "Co khung lưới về bề mặt mục tiêu gần nhất dọc theo trục đã cho"
 
 #. :src: bpy.types.GreasePencilShrinkwrapModifier.wrap_method:'NEAREST_VERTEX'
 #. :src: bpy.types.ShrinkwrapModifier.wrap_method:'NEAREST_VERTEX'
 msgid "Shrink the mesh to the nearest target vertex"
-msgstr "Thu nhỏ khung lưới về điểm đỉnh gần nhất trên mục tiêu"
+msgstr "Co khung lưới về điểm đỉnh gần nhất của đối tượng mục tiêu"
 
 #. :src: bpy.types.GreasePencilShrinkwrapModifier.wrap_method:'TARGET_PROJECT'
 #. :src: bpy.types.ShrinkwrapModifier.wrap_method:'TARGET_PROJECT'
 msgid "Shrink the mesh to the nearest target surface along the interpolated vertex normals of the target"
-msgstr "Thu nhỏ khung lưới tới bề mặt mục tiêu gần nhất dọc theo các pháp tuyến điểm đỉnh được nội suy của mục tiêu"
+msgstr "Co khung lưới về bề mặt mục tiêu gần nhất, dọc theo các pháp tuyến điểm đỉnh được nội suy của mục tiêu"
 
 #. :src: bpy.types.GreasePencilShrinkwrapModifier.wrap_mode
 #. :src: bpy.types.ShrinkwrapModifier.wrap_mode
@@ -69322,7 +69322,7 @@ msgstr "Kéo dài tọa độ V trong khoảng từ 0 đến 1 khi UV hiện h�
 
 #. :src: bpy.types.ShrinkwrapModifier
 msgid "Shrink wrapping modifier to shrink wrap and object to a target"
-msgstr "Bộ điều chỉnh co bọc để thu co và bao bọc một đối tượng lên một mục tiêu"
+msgstr "Bộ điều chỉnh để co một vật thể lại và bao bọc một mục tiêu"
 
 #. :src: bpy.types.SimpleDeformModifier
 msgid "SimpleDeform Modifier"
@@ -195515,7 +195515,7 @@ msgstr "Thực hiện điều chỉnh sắc độ từ một điểm trắng kh�
 #: source/blender/nodes/shader/nodes/node_shader_light_info.cc:25
 #: source/blender/sequencer/intern/modifiers/MOD_color_balance.cc:344
 msgid "Power"
-msgstr "Lũy Thừa"
+msgstr "Năng Lượng/Lũy Thừa"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_balance.cc:72
 #: source/blender/nodes/composite/nodes/node_composite_color_balance.cc:76
