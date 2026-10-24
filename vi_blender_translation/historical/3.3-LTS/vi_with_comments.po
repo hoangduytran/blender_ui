@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-23 02:17+0100\n"
+"PO-Revision-Date: 2026-10-24 05:32+0100\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -20534,11 +20534,11 @@ msgstr "Đệm Chứa Điểm"
 
 #. :src: bpy.types.DynamicPaintSurface.shrink_speed
 msgid "Shrink Speed"
-msgstr "Tốc Độ Thu Nhỏ"
+msgstr "Tốc Độ Co Lại"
 
 #. :src: bpy.types.DynamicPaintSurface.shrink_speed
 msgid "How fast shrink effect moves on the canvas surface"
-msgstr "Tốc độ hiệu ứng thu nhỏ được di chuyển trên bề mặt mặt sơn"
+msgstr "Tốc độ hiệu ứng co lại di chuyển trên bề mặt khung vẽ"
 
 #. :src: bpy.types.DynamicPaintSurface.spread_speed
 msgid "Spread Speed"
@@ -64838,7 +64838,7 @@ msgstr "Kích cỡ phông cho hiển thị nhãn"
 
 #. :src: bpy.types.NodeFrame.shrink
 msgid "Shrink the frame to minimal bounding box"
-msgstr "Thu nhỏ bức ảnh đến hợp bao quanh cực tiểu"
+msgstr "Co khung lại thành khung hộp viền nhỏ nhất"
 
 #. :src: bpy.types.NodeGroupInput
 #: source/blender/editors/space_node/link_drag_search.cc:140
@@ -75117,7 +75117,7 @@ msgstr "Đến Hình Cầu"
 #. :src: bpy.types.OBJECT_OT_duplicate.mode:'SHRINKFATTEN'
 #. :src: bpy.types.TRANSFORM_OT_transform.mode:'SHRINKFATTEN'
 msgid "Shrink/Fatten"
-msgstr "Thu Nhỏ/Phình Lên"
+msgstr "Thu Nhỏ/Phình To"
 
 #. :src: bpy.types.CURVE_OT_extrude.mode:'TRACKBALL'
 #. :src: bpy.types.GRAPH_OT_duplicate.mode:'TRACKBALL'
@@ -75171,21 +75171,21 @@ msgstr "Quãng Bao Bì Xương"
 #. :src: bpy.types.OBJECT_OT_duplicate.mode:'CURVE_SHRINKFATTEN'
 #. :src: bpy.types.TRANSFORM_OT_transform.mode:'CURVE_SHRINKFATTEN'
 msgid "Curve Shrink/Fatten"
-msgstr "Thu Nhỏ/Phình Mập Đường Cong"
+msgstr "Thu Nhỏ/Phình To Đường Cong"
 
 #. :src: bpy.types.CURVE_OT_extrude.mode:'MASK_SHRINKFATTEN'
 #. :src: bpy.types.GRAPH_OT_duplicate.mode:'MASK_SHRINKFATTEN'
 #. :src: bpy.types.OBJECT_OT_duplicate.mode:'MASK_SHRINKFATTEN'
 #. :src: bpy.types.TRANSFORM_OT_transform.mode:'MASK_SHRINKFATTEN'
 msgid "Mask Shrink/Fatten"
-msgstr "Thu Nhỏ/Phình Mập Mặt Nạ"
+msgstr "Thu Hẹp/Nới Rộng Mép Nhòe của Màn Chắn Lọc"
 
 #. :src: bpy.types.CURVE_OT_extrude.mode:'GPENCIL_SHRINKFATTEN'
 #. :src: bpy.types.GRAPH_OT_duplicate.mode:'GPENCIL_SHRINKFATTEN'
 #. :src: bpy.types.OBJECT_OT_duplicate.mode:'GPENCIL_SHRINKFATTEN'
 #. :src: bpy.types.TRANSFORM_OT_transform.mode:'GPENCIL_SHRINKFATTEN'
 msgid "Grease Pencil Shrink/Fatten"
-msgstr "Thu Nhỏ/Phình Mập Bút Sáp"
+msgstr "Làm Mỏng/Làm Dày Nét Vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.CURVE_OT_extrude.mode:'TIME_TRANSLATE'
 #. :src: bpy.types.GRAPH_OT_duplicate.mode:'TIME_TRANSLATE'
@@ -80916,7 +80916,7 @@ msgstr "Chỉ chọn điểm cuối của nét đã có điểm được chọn 
 
 #. :src: bpy.types.GPENCIL_OT_select_less
 msgid "Shrink sets of selected Grease Pencil points"
-msgstr "Thu nhỏ các tập điểm Bút Sáp được chọn"
+msgstr "Thu hẹp các tập hợp điểm Bút Chì Dầu được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_select_linked
 msgid "Select all points in same strokes as already selected points"
@@ -84886,7 +84886,7 @@ msgstr "Kéo Ra Mặt Riêng Nhau"
 #. :src: bpy.types.MESH_OT_extrude_region_shrink_fatten.TRANSFORM_OT_shrink_fatten
 #. :src: bpy.types.TRANSFORM_OT_shrink_fatten
 msgid "Shrink/fatten selected vertices along normals"
-msgstr "Thu nhỏ/phình lên đỉnh được chọn theo pháp tuyến"
+msgstr "Thu nhỏ/phình to các điểm đỉnh đã chọn dọc theo hướng pháp tuyến"
 
 #. :src: bpy.types.MESH_OT_extrude_manifold
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_MESH', 'builtin.extrude_manifold'
@@ -84926,7 +84926,7 @@ msgstr "Kéo ra vùng và di chuyển kết qủa"
 #. :src: bpy.types.MESH_OT_extrude_region_shrink_fatten
 msgctxt "Operator"
 msgid "Extrude Region and Shrink/Fatten"
-msgstr "Kéo Ra Vùng Và Thu Nhỏ/Phình Lên"
+msgstr "Đẩy Trồi Vùng và Thu Nhỏ/Phình To"
 
 #. :src: bpy.types.MESH_OT_extrude_region_shrink_fatten
 #. :src: bpy.types.VIEW3D_OT_edit_mesh_extrude_move_shrink_fatten
@@ -99149,7 +99149,7 @@ msgstr "Kề Trái & Phải"
 
 #. :src: bpy.types.SEQUENCER_OT_select_less
 msgid "Shrink the current selection of adjacent selected strips"
-msgstr "Thu nhỏ sự lựa chọn hiện tại của các đoạn kề được chọn"
+msgstr "Thu nhỏ lựa chọn hiện tại của các dải được lựa chọn liền kề"
 
 #. :src: bpy.types.SEQUENCER_OT_select_linked
 msgid "Select all strips adjacent to the current selection"
@@ -150025,13 +150025,13 @@ msgstr "Lăn: %.2f"
 #: source/blender/editors/transform/transform_mode_gpshrinkfatten.c:52
 #, python-format
 msgid "Shrink/Fatten: %s"
-msgstr "Thu Nhỏ/Phình Ra: %s"
+msgstr "Thu Nhỏ/Phình To: %s"
 
 #: source/blender/editors/transform/transform_mode_curveshrinkfatten.c:53
 #: source/blender/editors/transform/transform_mode_gpshrinkfatten.c:55
 #, python-format
 msgid "Shrink/Fatten: %3f"
-msgstr "Thu Nhỏ/Phình Ra: %3f"
+msgstr "Thu Nhỏ/Phình To: %s"
 
 #: source/blender/editors/transform/transform_mode_edge_bevelweight.c:94
 #, python-format
@@ -150159,7 +150159,7 @@ msgstr "Méo Mó: %.3f %s (Bấm X hay Y để đặt trục méo mó)"
 
 #: source/blender/editors/transform/transform_mode_shrink_fatten.c:105
 msgid "Shrink/Fatten: "
-msgstr "Thu Nhỏ/Phình Ra: "
+msgstr "Thu Nhỏ/Phình To: "
 
 #: source/blender/editors/transform/transform_mode_shrink_fatten.c:139
 #, python-format
