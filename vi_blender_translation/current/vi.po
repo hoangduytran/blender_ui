@@ -16903,7 +16903,7 @@ msgstr "Mật độ tối đa của tóc"
 #. :src: bpy.types.RigidBodyWorld.effector_weights
 #. :src: bpy.types.SoftBodySettings.effector_weights
 msgid "Effector Weights"
-msgstr "Trọng Lượng của Hiệu Ứng Viên"
+msgstr "Trọng Số của Bộ Tác Động"
 
 #. :src: bpy.types.ClothSettings.fluid_density
 msgid "Fluid Density"
@@ -17540,7 +17540,7 @@ msgstr "Độ Hấp Thụ"
 
 #. :src: bpy.types.CollisionSettings.absorption
 msgid "How much of effector force gets lost during collision with this object (in percent)"
-msgstr "Lượng lực hiệu ứng viên sẽ bị mất đi khi va đập với đối tượng này (theo phần trăm)"
+msgstr "Bao nhiêu lực của bộ tác động sẽ bị mất đi khi va đập với đối tượng này (theo phần trăm)"
 
 #. :src: bpy.types.CollisionSettings.cloth_friction
 msgid "Friction for cloth collisions"
@@ -27815,11 +27815,11 @@ msgstr "Vị trí đỉnh đuôi của xương"
 
 #. :src: bpy.types.EffectorWeights
 msgid "Effector weights for physics simulation"
-msgstr "Trọng lượng của hiệu ứng viên trong mô phỏng vật lý"
+msgstr "Trọng số bộ tác động cho mô phỏng vật lý"
 
 #. :src: bpy.types.EffectorWeights.all
 msgid "All effector's weight"
-msgstr "Trọng lượng của toàn bộ hiệu ứng viên"
+msgstr "Trọng số của tất cả các bộ tác động"
 
 #. :src: bpy.types.EffectorWeights.apply_to_hair_growing
 msgid "Use For Growing Hair"
@@ -27837,7 +27837,7 @@ msgstr "Quần Thể"
 
 #. :src: bpy.types.EffectorWeights.boid
 msgid "Boid effector weight"
-msgstr "Trọng lượng của hiệu ứng viên quần thể"
+msgstr "Trọng số của bộ tác động quần thể"
 
 #. :src: bpy.types.EffectorWeights.charge
 #. :src: bpy.types.FieldSettings.type:'CHARGE'
@@ -27847,17 +27847,17 @@ msgstr "Điện Tích"
 
 #. :src: bpy.types.EffectorWeights.charge
 msgid "Charge effector weight"
-msgstr "Trọng lượng của hiệu ứng viên điện tích"
+msgstr "Trọng số của bộ tác động lực điện tích"
 
 #. :src: bpy.types.EffectorWeights.collection
 #. :src: bpy.types.FluidDomainSettings.effector_group
 msgid "Effector Collection"
-msgstr "Bộ Sưu Tập Hiệu Ứng Viên"
+msgstr "Sưu Tập Bộ Tác Động"
 
 #. :src: bpy.types.EffectorWeights.collection
 #. :src: bpy.types.FluidDomainSettings.effector_group
 msgid "Limit effectors to this collection"
-msgstr "Giới hạn hoạt động của các hiệu ứng viên trong bộ sưu tập này mà thôi"
+msgstr "Chỉ cho phép các bộ tác động trong bộ sưu tập này gây ảnh hưởng"
 
 #. :src: bpy.types.EffectorWeights.curve_guide
 #. :src: bpy.types.FieldSettings.type:'GUIDE'
@@ -27867,7 +27867,7 @@ msgstr "Hướng Dẫn theo Đường Cong"
 
 #. :src: bpy.types.EffectorWeights.curve_guide
 msgid "Curve guide effector weight"
-msgstr "Trọng lượng của hiệu ứng viên hướng dẫn theo đường cong"
+msgstr "Trọng số của bộ tác động dẫn hướng theo đường cong"
 
 #. :src: bpy.types.EffectorWeights.drag
 #. :src: bpy.types.FieldSettings.type:'DRAG'
@@ -27907,7 +27907,7 @@ msgstr "Giao Động Điều Hòa"
 
 #. :src: bpy.types.EffectorWeights.harmonic
 msgid "Harmonic effector weight"
-msgstr "Trọng lượng của hiệu ứng viên điều hòa"
+msgstr "Trọng số của bộ tác động điều hòa"
 
 #. :src: bpy.types.EffectorWeights.lennardjones
 #. :src: bpy.types.FieldSettings.type:'LENNARDJ'
@@ -27917,7 +27917,7 @@ msgstr "Lennard-Jones"
 
 #. :src: bpy.types.EffectorWeights.lennardjones
 msgid "Lennard-Jones effector weight"
-msgstr "Trọng lượng của hiệu ứng viên Lennard-Jones"
+msgstr "Trọng số của bộ tác động Lennard-Jones"
 
 #. :src: bpy.types.EffectorWeights.magnetic
 #. :src: bpy.types.FieldSettings.type:'MAGNET'
@@ -27927,7 +27927,7 @@ msgstr "Nam Châm"
 
 #. :src: bpy.types.EffectorWeights.magnetic
 msgid "Magnetic effector weight"
-msgstr "Trọng lượng của hiệu ứng viên nam châm"
+msgstr "Trọng số của bộ tác động nam châm"
 
 #. :src: bpy.types.EffectorWeights.smokeflow
 #. :src: bpy.types.FieldSettings.type:'FLUID_FLOW'
@@ -27937,11 +27937,11 @@ msgstr "Dòng Chảy Chất Lỏng"
 
 #. :src: bpy.types.EffectorWeights.smokeflow
 msgid "Fluid Flow effector weight"
-msgstr "Trọng lượng của hiệu ứng viên Dòng Chảy Chất Lỏng"
+msgstr "Trọng số của bộ tác động dòng chảy chất lưu"
 
 #. :src: bpy.types.EffectorWeights.texture
 msgid "Texture effector weight"
-msgstr "Trọng lượng của hiệu ứng viên chất liệu"
+msgstr "Trọng số của bộ tác động Chất Liệu"
 
 #. :src: bpy.types.EffectorWeights.turbulence
 #. :src: bpy.types.FieldSettings.type:'TURBULENCE'
@@ -27959,7 +27959,7 @@ msgstr "Hỗn Loạn"
 
 #. :src: bpy.types.EffectorWeights.turbulence
 msgid "Turbulence effector weight"
-msgstr "Trọng lượng của hiệu ứng viên hỗn loạn"
+msgstr "Trọng số của bộ tác động nhiễu loạn"
 
 #. :src: bpy.types.EffectorWeights.vortex
 #. :src: bpy.types.FieldSettings.type:'VORTEX'
@@ -27969,7 +27969,7 @@ msgstr "Lốc Xoáy"
 
 #. :src: bpy.types.EffectorWeights.vortex
 msgid "Vortex effector weight"
-msgstr "Trọng lượng của hiệu ứng viên lốc xoáy"
+msgstr "Trọng số của bộ tác động xoáy lốc"
 
 #. :src: bpy.types.EffectorWeights.wind
 #. :src: bpy.types.FieldSettings.type:'WIND'
@@ -27979,7 +27979,7 @@ msgstr "Gió"
 
 #. :src: bpy.types.EffectorWeights.wind
 msgid "Wind effector weight"
-msgstr "Trọng lượng của hiệu ứng viên gió thổi"
+msgstr "Trọng số của bộ tác động gió"
 
 #. :src: bpy.types.EnumPropertyItem
 msgid "Enum Item Definition"
@@ -30026,7 +30026,7 @@ msgstr "Mầm của nhiễu"
 
 #. :src: bpy.types.FieldSettings.shape
 msgid "Which direction is used to calculate the effector force"
-msgstr "Dùng chiều hướng nào để tính lực của hiệu ứng viên"
+msgstr "Hướng được dùng để tính toán lực của bộ tác động"
 
 #. :src: bpy.types.FieldSettings.shape:'POINT'
 msgid "Field originates from the object center"
@@ -30303,7 +30303,7 @@ msgstr "Sử Dụng Tọa Độ Toàn Cầu"
 
 #. :src: bpy.types.FieldSettings.use_global_coords
 msgid "Use effector/global coordinates for turbulence"
-msgstr "Dùng các tọa độ của hiệu ứng viên/toàn cầu cho sự hỗn loạn"
+msgstr "Sử dụng tọa độ của bộ tác động/toàn cục cho nhiễu loạn"
 
 #. :src: bpy.types.FieldSettings.use_gravity_falloff
 msgid "Gravity Falloff"
@@ -32325,11 +32325,11 @@ msgstr "Sử dụng phạm vi chất lỏng (fluid domain) để hướng dẫn 
 #. :src: Socket name from node group Set Effector, file geometry_nodes_dynamics_assets.blend
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1241
 msgid "Effector"
-msgstr "Hiệu Ứng Viên"
+msgstr "Bộ Tác Động"
 
 #. :src: bpy.types.FluidDomainSettings.guide_source:'EFFECTOR'
 msgid "Use guiding (effector) objects to create fluid guiding (guiding objects should be animated and baked once set up completely)"
-msgstr "Sử dụng các đối tượng hướng dẫn (hiệu ứng viên) để kiến tạo sự hướng dẫn cho chất lỏng (các đối tượng hướng dẫn cần phải được hoạt họa và nướng sau khi đã sắp đặt xong)"
+msgstr "Dùng các đối tượng dẫn hướng (bộ tác động) để tạo hướng đi cho chất lưu (các đối tượng dẫn hướng nên được hoạt họa và nướng sau khi đã thiết lập hoàn chỉnh)"
 
 #. :src: bpy.types.FluidDomainSettings.guide_vel_factor
 #. :src: bpy.types.ParticleSettingsTextureSlot.velocity_factor
@@ -33280,7 +33280,7 @@ msgstr "Lượng nhiễu hỗn loạn và xoay chiều trong khói"
 #. :src: bpy.types.FluidEffectorSettings
 #. :src: bpy.types.FluidModifier.effector_settings
 msgid "Effector Settings"
-msgstr "Sắp Đặt của Hiệu Ứng Viên"
+msgstr "Cài Đặt của Bộ Tác Động"
 
 #. :src: bpy.types.FluidEffectorSettings
 msgid "Smoke collision settings"
@@ -33288,11 +33288,11 @@ msgstr "Sắp đặt về sự va đập của khói"
 
 #. :src: bpy.types.FluidEffectorSettings.effector_type
 msgid "Effector Type"
-msgstr "Thể Loại Hiệu Ứng Viên"
+msgstr "Thể Loại Bộ Tác Động"
 
 #. :src: bpy.types.FluidEffectorSettings.effector_type
 msgid "Change type of effector in the simulation"
-msgstr "Đổi thể loại hiệu ứng viên trong mô phỏng"
+msgstr "Đổi thể loại bộ tác động trong mô phỏng"
 
 #. :src: bpy.types.FluidEffectorSettings.effector_type:'COLLISION'
 #. :src: bpy.types.ParticleSettings.react_event:'COLLIDE'
@@ -33372,15 +33372,15 @@ msgstr "Phân-Khung-Hình"
 
 #. :src: bpy.types.FluidEffectorSettings.subframes
 msgid "Number of additional samples to take between frames to improve quality of fast moving effector objects"
-msgstr "Số mẫu vật lấy bổ sung giữa các khung hình để cải thiện chất lượng hình ảnh của các đối tượng hiệu ứng viên di chuyển nhanh"
+msgstr "Số lần lấy mẫu bổ sung giữa các khung hình để cải thiện chất lượng của các đối tượng bộ tác động chuyển động nhanh"
 
 #. :src: bpy.types.FluidEffectorSettings.surface_distance
 msgid "Additional distance around mesh surface to consider as effector"
-msgstr "Khoảng cách thêm quanh bề mặt khung lưới được cân nhắc là trực thuộc khoảng cách của hiệu ứng viên"
+msgstr "Khoảng cách bổ sung xung quanh bề mặt khung lưới được coi là vùng của bộ tác động"
 
 #. :src: bpy.types.FluidEffectorSettings.use_effector
 msgid "Control when to apply the effector"
-msgstr "Khống chế thời điểm áp dụng hiệu ứng viên"
+msgstr "Điều khiển thời điểm áp dụng bộ tác động"
 
 #. :src: bpy.types.FluidEffectorSettings.use_plane_init
 #. :src: bpy.types.FluidFlowSettings.use_plane_init
@@ -48591,7 +48591,7 @@ msgstr "Ảnh Hưởng Con Cái"
 
 #. :src: bpy.types.ParticleSettings.apply_effector_to_children
 msgid "Apply effectors to children"
-msgstr "Áp dụng các hiệu ứng viên vào các con cái"
+msgstr "Áp dụng bộ tác động vào các con cái"
 
 #. :src: bpy.types.ParticleSettings.bending_random
 msgid "Random Bending Stiffness"
@@ -48927,15 +48927,15 @@ msgstr "Độ Cương/Cứng"
 
 #. :src: bpy.types.ParticleSettings.effect_hair
 msgid "Hair stiffness for effectors"
-msgstr "Độ cứng của tóc cho các hiệu ứng viên"
+msgstr "Độ cứng của tóc dành cho các bộ tác động"
 
 #. :src: bpy.types.ParticleSettings.effector_amount
 msgid "Effector Number"
-msgstr "Số Hiệu Ứng Viên"
+msgstr "Số Lượng Bộ Tác Động"
 
 #. :src: bpy.types.ParticleSettings.effector_amount
 msgid "How many particles are effectors (0 is all particles)"
-msgstr "Số lượng hạt làm hiệu ứng viên (0 nghĩa là toàn bộ các hạt)"
+msgstr "Số lượng hạt đóng vai trò là bộ tác động (0 là toàn bộ các hạt)"
 
 #. :src: bpy.types.ParticleSettings.emit_from
 msgid "Emit From"
@@ -49691,7 +49691,7 @@ msgstr "Hạt chết khi bị va đập với một đối tượng làm lệch 
 
 #. :src: bpy.types.ParticleSettings.use_dynamic_rotation
 msgid "Particle rotations are affected by collisions and effectors"
-msgstr "Sự xoay chiều của hạt bị các va đập và các hiệu ứng viên tác động tới"
+msgstr "Xoay chiều của hạt sẽ bị các va đập và các bộ tác động ảnh hưởng"
 
 #. :src: bpy.types.ParticleSettings.use_emit_random
 msgid "Emit in random order of elements"
@@ -49800,7 +49800,7 @@ msgstr "Tự Tác Động"
 
 #. :src: bpy.types.ParticleSettings.use_self_effect
 msgid "Particle effectors affect themselves"
-msgstr "Các hiệu ứng viên của hạt tự tác động tới bản thân"
+msgstr "Các bộ tác động hạt ảnh hưởng lẫn nhau trong cùng một hệ thống hạt"
 
 #. :src: bpy.types.ParticleSettings.use_size_deflect
 msgid "Size Deflect"
@@ -111802,11 +111802,11 @@ msgstr "Bật/tắt chế độ biên soạn của đối tượng"
 #. :src: bpy.types.OBJECT_OT_effector_add
 msgctxt "Operator"
 msgid "Add Effector"
-msgstr "Thêm Hiệu Ứng Viên"
+msgstr "Thêm Bộ Tác Động"
 
 #. :src: bpy.types.OBJECT_OT_effector_add
 msgid "Add an empty object with a physics effector to the scene"
-msgstr "Thêm một đối tượng rỗng với một hiệu ứng viên vật lý vào cảnh"
+msgstr "Thêm một đối tượng rỗng có gắn bộ tác động vật lý vào cảnh"
 
 #. :src: bpy.types.OBJECT_OT_empty_add
 msgctxt "Operator"
@@ -169268,7 +169268,7 @@ msgstr "Kiểu Xoắn Vặn"
 
 #: scripts/startup/bl_ui/properties_particle.py:1982
 msgid "Effector Amount"
-msgstr "Số Lượng Hiệu Ứng Viên"
+msgstr "Số Lượng Bộ Tác Động"
 
 #: scripts/startup/bl_ui/properties_particle.py:2129
 msgid "Roughness End"
@@ -169828,7 +169828,7 @@ msgstr "Độ Dày của Bề Mặt"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:286
 msgid "Use Effector"
-msgstr "Sử Dụng Hiệu Ứng Viên"
+msgstr "Sử Dụng Bộ Tác Động"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:805
 msgctxt "Operator"
@@ -205996,7 +205996,7 @@ msgstr "Thẻ vải"
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
 msgid "Comma-separated list of tags which can be used to apply only a subset of effectors to this cloth."
-msgstr "Danh sách các thẻ được phân tách bằng dấu phẩy, có thể được sử dụng để chỉ áp dụng một tập con các bộ hiệu ứng cho tấm vải này."
+msgstr "Danh sách các thẻ phân tách bằng dấu phẩy, dùng để chỉ cho phép một số bộ tác động lựa chọn ảnh hưởng lên tấm vải này."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 msgid "Collision Radius"
@@ -206023,26 +206023,26 @@ msgstr "Cài đặt giảm chấn để tăng độ ổn định của mô phỏ
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
 msgid "Effectors"
-msgstr "Các hiệu ứng"
+msgstr "Các Bộ Tác Động"
 
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
 msgid "Additional effectors for the simulation."
-msgstr "Các bộ điều khiển bổ sung cho mô phỏng."
+msgstr "Các bộ tác động bổ sung cho quá trình mô phỏng."
 
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 msgid "Optional additional simulation effectors."
-msgstr "Các bộ tạo hiệu ứng mô phỏng bổ sung tùy chọn."
+msgstr "Các bộ tác động mô phỏng bổ sung tùy thích."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
 msgid "Effectors Collection"
-msgstr "Bộ sưu tập Effectors"
+msgstr "Bộ Sưu Tập các Bộ Tác Động"
 
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
 msgid "A collection containing effectors for the simulation. This includes e.g. forces, colliders and custom effectors."
-msgstr "Một tập hợp chứa các bộ tác động (effector) cho mô phỏng. Điều này bao gồm ví dụ như lực, bộ va chạm (collider) và các bộ tác động tùy chỉnh."
+msgstr "Một tập hợp chứa các bộ tác động cho mô phỏng, bao gồm ví dụ như lực, vật va chạm và các bộ tác động tùy chỉnh."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 msgid "Extra Sim Attributes"
@@ -206186,7 +206186,7 @@ msgstr "Nếu là true, hình học được mô phỏng sẽ nằm trong lướ
 
 #. :src: Socket description from node group Collider, file geometry_nodes_dynamics_assets.blend
 msgid "The collider effector bundle that can be passed into a simulation."
-msgstr "Gói hiệu ứng va chạm có thể được truyền vào mô phỏng."
+msgstr "Gói dữ liệu bộ tác động va chạm có thể được đưa vào tham gia một mô phỏng."
 
 #. :src: Socket description from node group Collider, file geometry_nodes_dynamics_assets.blend
 msgid "Debug settings."
@@ -206427,7 +206427,7 @@ msgstr "Lựa chọn Boolean các điểm đầu chóp của đường cong"
 
 #. :src: Asset name from file geometry_nodes_dynamics_assets.blend
 msgid "Custom Effector"
-msgstr "Hiệu ứng tùy chỉnh"
+msgstr "Bộ Tác Động Tùy Chỉnh"
 
 #. :src: Asset description from file geometry_nodes_dynamics_assets.blend
 msgid "Create a custom effect on geometry during simulation"
@@ -206436,15 +206436,15 @@ msgstr "Tạo hiệu ứng tùy chỉnh trên hình học trong quá trình mô 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Custom Force, file geometry_nodes_dynamics_assets.blend
 msgid "A bundle containing all information about this effector."
-msgstr "Một gói chứa toàn bộ thông tin về bộ hiệu ứng này."
+msgstr "Một gói chứa toàn bộ thông tin về bộ tác động này."
 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Comma-separated list of tags this effector should apply to."
-msgstr "Danh sách các thẻ được phân tách bằng dấu phẩy mà bộ hiệu ứng này nên áp dụng."
+msgstr "Danh sách các thẻ, phân tách bằng dấu phẩy, xác định những hình học mà bộ tác động này sẽ áp dụng lên."
 
 #. :src: Socket name from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Geometry Effector"
-msgstr "Hiệu ứng hình học"
+msgstr "Bộ Tác Động Hình Học"
 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Closure effecting one geometry at a time."
@@ -206456,7 +206456,7 @@ msgstr "Giai đoạn"
 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "At which stage the custom effector should be evaluated."
-msgstr "Ở giai đoạn nào thì hiệu ứng tùy chỉnh nên được đánh giá."
+msgstr "Ở giai đoạn nào thì bộ tác động tùy chỉnh nên được đánh giá."
 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Custom stage name."
@@ -206464,11 +206464,11 @@ msgstr "Tên giai đoạn tùy chỉnh."
 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "The type of effector to create."
-msgstr "Loại hiệu ứng cần tạo."
+msgstr "Loại bộ tác động cần tạo."
 
 #. :src: Socket name from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "World Effector"
-msgstr "Hiệu Ứng Viên Thế Giới"
+msgstr "Bộ Tác Động Thế Giới Mô Phỏng"
 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Closure modifying an entire (simulation) world at once."
@@ -206476,15 +206476,15 @@ msgstr "Một hàm đóng (Closure) có khả năng điều chỉnh toàn bộ t
 
 #. :src: Menu item description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Evaluate the effector at a custom stage supported by the solver."
-msgstr "Đánh giá hiệu ứng tại một giai đoạn tùy chỉnh được bộ giải hỗ trợ."
+msgstr "Thực thi bộ tác động tại một giai đoạn tùy chỉnh được bộ giải nghiệm hỗ trợ."
 
 #. :src: Menu item description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Evaluate the effector at the default stage."
-msgstr "Đánh giá hiệu ứng ở giai đoạn mặc định."
+msgstr "Đánh giá bộ tác động ở giai đoạn mặc định."
 
 #. :src: Menu item description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "A geometry effector evaluates a closure on each geometry individually, while taking some filter into account."
-msgstr "Một bộ hiệu ứng hình học (geometry effector) đánh giá một hàm đóng (closure) trên từng hình học riêng lẻ, đồng thời tính đến một số bộ lọc."
+msgstr "Bộ tác động hình học thực thi một hàm đóng trên từng hình học riêng biệt, đồng thời xét đến điều kiện lọc."
 
 #. :src: Menu item name from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Post-Solve"
@@ -206492,7 +206492,7 @@ msgstr "Sau khi giải"
 
 #. :src: Menu item description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Evaluate the effector after the solver ran."
-msgstr "Đánh giá hiệu ứng sau khi trình giải chạy xong."
+msgstr "Đánh giá bộ tác động sau khi bộ giải nghiệm chạy xong."
 
 #. :src: Menu item name from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Pre-Simulation"
@@ -206500,7 +206500,7 @@ msgstr "Trước khi mô phỏng"
 
 #. :src: Menu item description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Evaluate the effector on the geometry before it is simulated."
-msgstr "Đánh giá bộ hiệu ứng trên hình học trước khi tiến hành mô phỏng."
+msgstr "Thực thi bộ tác động lên hình học trước khi hình học được mô phỏng."
 
 #. :src: Menu item name from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Pre-Solve"
@@ -206508,11 +206508,11 @@ msgstr "Tiền Giải Nghiệm"
 
 #. :src: Menu item description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Evaluate the effector before the actual solver runs."
-msgstr "Đánh giá bộ hiệu ứng trước khi trình giải thực tế chạy."
+msgstr "Thực thi bộ tác động trước khi bộ giải nghiệm bắt đầu chạy."
 
 #. :src: Menu item description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "A world effector evaluates a closure on world bundle."
-msgstr "Một hiệu ứng thế giới thực hiện phép đánh giá một hàm đóng trên bó thế giới."
+msgstr "Bộ tác động thế giới thực thi một hàm đóng để xử lý gói dữ liệu thế giới mô phỏng."
 
 #. :src: Asset name from file geometry_nodes_dynamics_assets.blend
 msgid "Custom Force"
@@ -206528,7 +206528,7 @@ msgstr "Hàm đóng tính toán lực tại mỗi điểm của hình học đ�
 
 #. :src: Socket description from node group Custom Force, file geometry_nodes_dynamics_assets.blend
 msgid "Comma-separated list of tags this effector should be applied to."
-msgstr "Danh sách các thẻ được phân tách bằng dấu phẩy mà hiệu ứng này nên được áp dụng."
+msgstr "Danh sách các thẻ, phân tách bằng dấu phẩy, xác định những hình học mà bộ tác động này cần được áp dụng lên."
 
 #. :src: Socket description from node group Custom Force, file geometry_nodes_dynamics_assets.blend
 msgid "The actual force vector."
@@ -206737,19 +206737,19 @@ msgstr "Mô phỏng vật lý trên phần tóc đã biến dạng."
 
 #. :src: Asset name from file geometry_nodes_dynamics_assets.blend
 msgid "Set Effector"
-msgstr "Đặt hiệu ứng"
+msgstr "Đặt Bộ Tác Động"
 
 #. :src: Asset description from file geometry_nodes_dynamics_assets.blend
 msgid "Attach an effector to a geometry"
-msgstr "Gắn một bộ hiệu ứng vào hình học"
+msgstr "Gắn một bộ tác động vào hình học"
 
 #. :src: Socket description from node group Set Effector, file geometry_nodes_dynamics_assets.blend
 msgid "The actual bundle containing one or multiple effectors."
-msgstr "Gói thực tế chứa một hoặc nhiều bộ hiệu ứng."
+msgstr "Gói dữ liệu chứa một hoặc nhiều bộ tác động."
 
 #. :src: Socket description from node group Set Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Name of the effector in the geometry bundle."
-msgstr "Tên của Hiệu Ứng Viên trong gói hình học."
+msgstr "Tên của bộ tác động trong gói hình học."
 
 #. :src: Asset description from file geometry_nodes_essentials.blend
 msgid "Create copies of the geometry with different methods of cumulative offset"

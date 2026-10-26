@@ -11509,7 +11509,7 @@ msgstr "Tỉ trọng cực đại cho tóc"
 #. :src: bpy.types.RigidBodyWorld.effector_weights
 #. :src: bpy.types.SoftBodySettings.effector_weights
 msgid "Effector Weights"
-msgstr "Quyền Lượng Đồ Hiệu Ứng"
+msgstr "Trọng Số của Bộ Tác Động"
 
 #. :src: bpy.types.ClothSettings.fluid_density
 msgid "Fluid Density"
@@ -12002,7 +12002,7 @@ msgstr "Độ Hấp Thụ"
 
 #. :src: bpy.types.CollisionSettings.absorption
 msgid "How much of effector force gets lost during collision with this object (in percent)"
-msgstr "Mức lực của đồ hiệu ứng được bị mất khi va chạm với vật thể này (phần trăm)"
+msgstr "Bao nhiêu lực của bộ tác động sẽ bị mất đi khi va đập với đối tượng này (theo phần trăm)"
 
 #. :src: bpy.types.CollisionSettings.cloth_friction
 msgid "Friction for cloth collisions"
@@ -20885,11 +20885,11 @@ msgstr "Vị trí của đỉnh đuôi xương"
 
 #. :src: bpy.types.EffectorWeights
 msgid "Effector weights for physics simulation"
-msgstr "Quyền lượng đồ hiệu ứng cho mô phỏng vật lý"
+msgstr "Trọng số bộ tác động cho mô phỏng vật lý"
 
 #. :src: bpy.types.EffectorWeights.all
 msgid "All effector's weight"
-msgstr "Toàn bộ quyền lượng của đồ hiệu ứng"
+msgstr "Trọng số của tất cả các bộ tác động"
 
 #. :src: bpy.types.EffectorWeights.apply_to_hair_growing
 msgid "Use For Growing Hair"
@@ -20907,7 +20907,7 @@ msgstr "Quần Thể"
 
 #. :src: bpy.types.EffectorWeights.boid
 msgid "Boid effector weight"
-msgstr "Quyền lượng đồ hiệu ứng quần thể"
+msgstr "Trọng số của bộ tác động quần thể"
 
 #. :src: bpy.types.EffectorWeights.charge
 #. :src: bpy.types.FieldSettings.type:'CHARGE'
@@ -20917,17 +20917,17 @@ msgstr "Điện Tích"
 
 #. :src: bpy.types.EffectorWeights.charge
 msgid "Charge effector weight"
-msgstr "Quyền lượng đồ hiệu ứng điện tích"
+msgstr "Trọng số của bộ tác động lực điện tích"
 
 #. :src: bpy.types.EffectorWeights.collection
 #. :src: bpy.types.FluidDomainSettings.effector_group
 msgid "Effector Collection"
-msgstr "Sưu Tập Đồ Hiệu Ứng"
+msgstr "Sưu Tập Bộ Tác Động"
 
 #. :src: bpy.types.EffectorWeights.collection
 #. :src: bpy.types.FluidDomainSettings.effector_group
 msgid "Limit effectors to this collection"
-msgstr "Hạn chế đồ hiệu ứng chỉ được tác dụng trong sưu tập này"
+msgstr "Chỉ cho phép các bộ tác động trong bộ sưu tập này gây ảnh hưởng"
 
 #. :src: bpy.types.EffectorWeights.curve_guide
 #. :src: bpy.types.FieldSettings.type:'GUIDE'
@@ -20937,7 +20937,7 @@ msgstr "Đường Cong Dẫn"
 
 #. :src: bpy.types.EffectorWeights.curve_guide
 msgid "Curve guide effector weight"
-msgstr "Quyền lượng đồ hiệu ứng đường cong dẫn"
+msgstr "Trọng số của bộ tác động dẫn hướng theo đường cong"
 
 #. :src: bpy.types.EffectorWeights.drag
 #. :src: bpy.types.FieldSettings.type:'DRAG'
@@ -20951,7 +20951,7 @@ msgstr "Lực Cản"
 
 #. :src: bpy.types.EffectorWeights.drag
 msgid "Drag effector weight"
-msgstr "Quyền lượng đồ hiệu ứng lực cản"
+msgstr "Trọng số của bộ tác động lực cản"
 
 #. :src: bpy.types.EffectorWeights.force
 msgid "Force effector weight"
@@ -20969,7 +20969,7 @@ msgstr "Điều Hòa"
 
 #. :src: bpy.types.EffectorWeights.harmonic
 msgid "Harmonic effector weight"
-msgstr "Quyền lượng đồ hiệu ứng điều hòa"
+msgstr "Trọng số của bộ tác động điều hòa"
 
 #. :src: bpy.types.EffectorWeights.lennardjones
 #. :src: bpy.types.FieldSettings.type:'LENNARDJ'
@@ -20979,7 +20979,7 @@ msgstr "Lennard-Jones"
 
 #. :src: bpy.types.EffectorWeights.lennardjones
 msgid "Lennard-Jones effector weight"
-msgstr "Quyền lượng hiệu ứng Lennard-Jones"
+msgstr "Trọng số của bộ tác động Lennard-Jones"
 
 #. :src: bpy.types.EffectorWeights.magnetic
 #. :src: bpy.types.FieldSettings.type:'MAGNET'
@@ -20989,7 +20989,7 @@ msgstr "Từ Trường"
 
 #. :src: bpy.types.EffectorWeights.magnetic
 msgid "Magnetic effector weight"
-msgstr "Quyền lượng đồ hiệu ứng từ trường"
+msgstr "Trọng số của bộ tác động nam châm"
 
 #. :src: bpy.types.EffectorWeights.smokeflow
 #. :src: bpy.types.FieldSettings.type:'FLUID_FLOW'
@@ -20999,11 +20999,11 @@ msgstr "Luồng Chất Lỏng"
 
 #. :src: bpy.types.EffectorWeights.smokeflow
 msgid "Fluid Flow effector weight"
-msgstr "Quyền lượng cho đồ hiệu ứng Luồng Chất Lỏng"
+msgstr "Trọng số của bộ tác động dòng chảy chất lưu"
 
 #. :src: bpy.types.EffectorWeights.texture
 msgid "Texture effector weight"
-msgstr "Quyền lượng đồ hiệu ứng chất liệu"
+msgstr "Trọng số của bộ tác động Chất Liệu"
 
 #. :src: bpy.types.EffectorWeights.turbulence
 #. :src: bpy.types.FieldSettings.type:'TURBULENCE'
@@ -21021,7 +21021,7 @@ msgstr "Nhiễu Loạn"
 
 #. :src: bpy.types.EffectorWeights.turbulence
 msgid "Turbulence effector weight"
-msgstr "Quyền lượng đồ hiệu ứng nhiễu loạn"
+msgstr "Trọng số của bộ tác động nhiễu loạn"
 
 #. :src: bpy.types.EffectorWeights.vortex
 #. :src: bpy.types.FieldSettings.type:'VORTEX'
@@ -21031,7 +21031,7 @@ msgstr "Cơn Lốc"
 
 #. :src: bpy.types.EffectorWeights.vortex
 msgid "Vortex effector weight"
-msgstr "Quyền lượng đồ hiệu ứng cơn lốc"
+msgstr "Trọng số của bộ tác động xoáy lốc"
 
 #. :src: bpy.types.EffectorWeights.wind
 #. :src: bpy.types.FieldSettings.type:'WIND'
@@ -21041,7 +21041,7 @@ msgstr "Gió"
 
 #. :src: bpy.types.EffectorWeights.wind
 msgid "Wind effector weight"
-msgstr "Quyền lượng đồ hiệu ứng gió"
+msgstr "Trọng số của bộ tác động gió"
 
 #. :src: bpy.types.EnumPropertyItem
 msgid "Enum Item Definition"
@@ -22513,7 +22513,7 @@ msgstr "Lưu"
 
 #. :src: bpy.types.FieldSettings.flow
 msgid "Convert effector force into air flow velocity"
-msgstr "Đổi lực hiệu ứng thành vận tốc lưu không khí"
+msgstr "Chuyển đổi lực của bộ tác động thành vận tốc gió thổi"
 
 #. :src: bpy.types.FieldSettings.guide_clump_amount
 #. :src: bpy.types.ParticleSettings.jitter_factor
@@ -22855,7 +22855,7 @@ msgstr "Số hạt của nhiễu"
 
 #. :src: bpy.types.FieldSettings.shape
 msgid "Which direction is used to calculate the effector force"
-msgstr "Dùng hướng nào để tính lực của đồ hiệu ứng"
+msgstr "Hướng được dùng để tính toán lực của bộ tác động"
 
 #. :src: bpy.types.FieldSettings.shape:'POINT'
 msgid "Field originates from the object center"
@@ -23098,7 +23098,7 @@ msgstr "Dùng Tọa Độ Toàn Cầu"
 
 #. :src: bpy.types.FieldSettings.use_global_coords
 msgid "Use effector/global coordinates for turbulence"
-msgstr "Dùng tọa độ đồ hiệu ứng/toàn cầu cho nhiễu loạn"
+msgstr "Sử dụng tọa độ của bộ tác động/toàn cục cho nhiễu loạn"
 
 #. :src: bpy.types.FieldSettings.use_gravity_falloff
 msgid "Gravity Falloff"
@@ -25258,11 +25258,11 @@ msgstr "Dùng một phạm vi chất lỏng cho dẫn (cần nướng phạm vi 
 #. :src: bpy.types.FluidModifier.fluid_type:'EFFECTOR'
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1166
 msgid "Effector"
-msgstr "Đồ Hiệu Ứng"
+msgstr "Bộ Tác Động"
 
 #. :src: bpy.types.FluidDomainSettings.guide_source:'EFFECTOR'
 msgid "Use guiding (effector) objects to create fluid guiding (guiding objects should be animated and baked once set up completely)"
-msgstr "Dùng vật thể (đồ hiệu ứng) để chế tạo dẫn chất lỏng (vật thể dẫn nên được hoạt hình và nướng khi cài đặt sẵn hoàn toàn)"
+msgstr "Dùng các đối tượng dẫn hướng (bộ tác động) để tạo hướng đi cho chất lưu (các đối tượng dẫn hướng nên được hoạt họa và nướng sau khi đã thiết lập hoàn chỉnh)"
 
 #. :src: bpy.types.FluidDomainSettings.guide_vel_factor
 #. :src: bpy.types.ParticleSettingsTextureSlot.velocity_factor
@@ -26258,7 +26258,7 @@ msgstr "Mức nhiễu loạn và xoáy trong khói"
 #. :src: bpy.types.FluidEffectorSettings
 #. :src: bpy.types.FluidModifier.effector_settings
 msgid "Effector Settings"
-msgstr "Cằi Đặt Đồ Hiệu Ứng"
+msgstr "Cài Đặt của Bộ Tác Động"
 
 #. :src: bpy.types.FluidEffectorSettings
 msgid "Smoke collision settings"
@@ -26266,11 +26266,11 @@ msgstr "Cài đặt va chạm khói"
 
 #. :src: bpy.types.FluidEffectorSettings.effector_type
 msgid "Effector Type"
-msgstr "Loại Hiệu Ứng"
+msgstr "Thể Loại Bộ Tác Động"
 
 #. :src: bpy.types.FluidEffectorSettings.effector_type
 msgid "Change type of effector in the simulation"
-msgstr "Đổi loại hiệu ứng trong mô phỏng"
+msgstr "Đổi thể loại bộ tác động trong mô phỏng"
 
 #. :src: bpy.types.FluidEffectorSettings.effector_type:'COLLISION'
 #. :src: bpy.types.ParticleSettings.react_event:'COLLIDE'
@@ -26348,15 +26348,15 @@ msgstr "Hạ Bức Ảnh"
 
 #. :src: bpy.types.FluidEffectorSettings.subframes
 msgid "Number of additional samples to take between frames to improve quality of fast moving effector objects"
-msgstr "Số lượng mẫu vật thêm được tính giữa bức ảnh để tăng chất lượng của vật thể bộ hiệu ứng có tốc độ cao"
+msgstr "Số lần lấy mẫu bổ sung giữa các khung hình để cải thiện chất lượng của các đối tượng bộ tác động chuyển động nhanh"
 
 #. :src: bpy.types.FluidEffectorSettings.surface_distance
 msgid "Additional distance around mesh surface to consider as effector"
-msgstr "Khoảng cách thêm quanh bề mặt mạng lưới để chấp nhận nó là đồ hiệu ứng"
+msgstr "Khoảng cách bổ sung xung quanh bề mặt khung lưới được coi là vùng của bộ tác động"
 
 #. :src: bpy.types.FluidEffectorSettings.use_effector
 msgid "Control when to apply the effector"
-msgstr "Kiểm soát khi áp dụng bộ hiệu ứng"
+msgstr "Điều khiển thời điểm áp dụng bộ tác động"
 
 #. :src: bpy.types.FluidEffectorSettings.use_plane_init
 #. :src: bpy.types.FluidFlowSettings.use_plane_init
@@ -41403,7 +41403,7 @@ msgstr "Ảnh hưởng Con Cái"
 
 #. :src: bpy.types.ParticleSettings.apply_effector_to_children
 msgid "Apply effectors to children"
-msgstr "Áp dụng hiệu ứng với con cái"
+msgstr "Áp dụng bộ tác động vào các con cái"
 
 #. :src: bpy.types.ParticleSettings.bending_random
 msgid "Random Bending Stiffness"
@@ -41676,15 +41676,15 @@ msgstr "Độ Cứng"
 
 #. :src: bpy.types.ParticleSettings.effect_hair
 msgid "Hair stiffness for effectors"
-msgstr "Độ cứng tóc cho đồ hiệu ứng"
+msgstr "Độ cứng của tóc dành cho các bộ tác động"
 
 #. :src: bpy.types.ParticleSettings.effector_amount
 msgid "Effector Number"
-msgstr "Số Đồ Hiệu Ứng"
+msgstr "Số Lượng Bộ Tác Động"
 
 #. :src: bpy.types.ParticleSettings.effector_amount
 msgid "How many particles are effectors (0 is all particles)"
-msgstr "Số lượng là hạt là đồ hiệu ứng (0 là toàn bộ hạt)"
+msgstr "Số lượng hạt đóng vai trò là bộ tác động (0 là toàn bộ các hạt)"
 
 #. :src: bpy.types.ParticleSettings.emit_from
 msgid "Emit From"
@@ -42391,7 +42391,7 @@ msgstr "Hạt được hủy diệt khi va chạm với vật thể trẹo"
 
 #. :src: bpy.types.ParticleSettings.use_dynamic_rotation
 msgid "Particle rotations are affected by collisions and effectors"
-msgstr "Xoay của hạt bị ảnh hưởng bởi va chạm và đồ hiệu ứng"
+msgstr "Xoay chiều của hạt sẽ bị các va đập và các bộ tác động ảnh hưởng"
 
 #. :src: bpy.types.ParticleSettings.use_emit_random
 msgid "Emit in random order of elements"
@@ -42501,7 +42501,7 @@ msgstr "Tự Hiệu Ứng"
 
 #. :src: bpy.types.ParticleSettings.use_self_effect
 msgid "Particle effectors affect themselves"
-msgstr "Đồ hhiệu ứng hạt được tự ảnh hưởng mình"
+msgstr "Các bộ tác động hạt ảnh hưởng lẫn nhau trong cùng một hệ thống hạt"
 
 #. :src: bpy.types.ParticleSettings.use_size_deflect
 msgid "Size Deflect"
@@ -89492,11 +89492,11 @@ msgstr "Bật/tắt chế độ biên tập của vật thể"
 #. :src: bpy.types.OBJECT_OT_effector_add
 msgctxt "Operator"
 msgid "Add Effector"
-msgstr "Thêm Bộ Hiệu Ứng"
+msgstr "Thêm Bộ Tác Động"
 
 #. :src: bpy.types.OBJECT_OT_effector_add
 msgid "Add an empty object with a physics effector to the scene"
-msgstr "Thêm vật thể rỗng có hiệu ứng vật lý trong cảnh"
+msgstr "Thêm một đối tượng rỗng có gắn bộ tác động vật lý vào cảnh"
 
 #. :src: bpy.types.OBJECT_OT_empty_add
 msgctxt "Operator"
@@ -134925,7 +134925,7 @@ msgstr "Loại Thắt Nút"
 
 #: scripts/startup/bl_ui/properties_particle.py:1782
 msgid "Effector Amount"
-msgstr "Mức Đồ Hiệu Ứng"
+msgstr "Số Lượng Bộ Tác Động"
 
 #: scripts/startup/bl_ui/properties_particle.py:1909
 msgid "Roughness End"
@@ -135463,7 +135463,7 @@ msgstr "Bề Dày Bề Mặt"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:277
 msgid "Use Effector"
-msgstr "Dùng Đồ Hiệu Ứng"
+msgstr "Sử Dụng Bộ Tác Động"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:755
 msgctxt "Operator"
