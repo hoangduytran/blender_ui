@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.80 (sub 75) (b'8e1516b7bcca')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-07-29 00:00+0000\n"
-"PO-Revision-Date: 2026-10-25 04:59+0000\n"
+"PO-Revision-Date: 2026-10-26 21:44+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -5338,7 +5338,7 @@ msgid "Object Instances"
 msgstr "Các Thực Thể"
 
 msgid "All object instances to display or render (WARNING: only use this as an iterator, never as a sequence, and do not keep any references to its items)"
-msgstr "Hết thực thể vật thể để hiển thị hay kết xuất (CẢNH BÁO: chỉ dùng để làm biến tuần, đừng dùng làm trình tự, và đừng giữ lại tham chiếu đến mặt hàng của nó)"
+msgstr "Toàn bộ các thực thể đối tượng để hiển thị hoặc kết xuất (CẢNH BÁO: chỉ sử dụng tập hợp này như một bộ duyệt, tuyệt đối không sử dụng như một trình tự, và không lưu giữ bất kỳ tham chiếu nào đến các phần tử của nó)"
 
 msgid "Evaluated objects in the dependency graph"
 msgstr "Các đối tượng được tính toán trong đồ thị phụ thuộc"
@@ -5371,7 +5371,7 @@ msgid "Instance Object"
 msgstr "Đối Tượng Thực Thể"
 
 msgid "Evaluated object which is being instanced by this iterator"
-msgstr "Đối tượng được tuần hoàn viên này thực thể hóa thành sau khi đã ước tính"
+msgstr "Đối tượng đã được tính toán mà bộ duyệt này đang thực thể hóa"
 
 msgid "Is Instance"
 msgstr "Là Thực Thể"
@@ -5386,7 +5386,7 @@ msgid "Generated transform matrix in world space"
 msgstr "Ma Trận biến hóa sinh tạo trong không gian thế giới"
 
 msgid "Evaluated object the iterator points to"
-msgstr "Đối tượng đã được tính toán mà tuần hoàn viên đang chỉ vào"
+msgstr "Đối tượng đã được tính toán mà bộ duyệt đang chỉ vào"
 
 msgid "Generated Coordinates"
 msgstr "Tọa Độ được Phát Sinh"
@@ -6558,10 +6558,10 @@ msgid "Drag"
 msgstr "Lực Cản/Kéo Rê"
 
 msgid "Drag effector weight"
-msgstr "Trọng lượng của hiệu ứng viên lực cản"
+msgstr "Trọng số của bộ tác động lực cản"
 
 msgid "Force effector weight"
-msgstr "Trọng lượng của hiệu ứng viên lực đẩy"
+msgstr "Trọng số của bộ tác động lực"
 
 msgid "Global gravity weight"
 msgstr "Trọng lượng của trọng lực toàn cầu"
@@ -7498,7 +7498,7 @@ msgid "Flow"
 msgstr "Lưu Luồng/Lượng"
 
 msgid "Convert effector force into air flow velocity"
-msgstr "Chuyển đổi hiệu ứng viên lực đẩy thành vận tốc gió thổi"
+msgstr "Chuyển đổi lực của bộ tác động thành vận tốc gió thổi"
 
 msgid "Amount"
 msgstr "Số Lượng"

@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-24 05:32+0100\n"
+"PO-Revision-Date: 2026-10-26 21:44+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -6211,7 +6211,7 @@ msgid "Object Instances"
 msgstr "Các Thực Thể"
 
 msgid "All object instances to display or render (Warning: Only use this as an iterator, never as a sequence, and do not keep any references to its items)"
-msgstr "Toàn bộ các thực thể sẽ hiển thị hoặc kết xuất (CẢNH BÁO: Chỉ sử dụng cái này làm tuần hoàn viên (iterator) mà thôi, không bao giờ sử dụng nó là một chuỗi tuần tự cả, và chớ giữ bất kỳ một tham chiếu nào đến các phần tử của nó)"
+msgstr "Toàn bộ các thực thể đối tượng để hiển thị hoặc kết xuất (Cảnh báo: chỉ sử dụng tập hợp này như một bộ duyệt, tuyệt đối không sử dụng như một trình tự, và không lưu giữ bất kỳ tham chiếu nào đến các phần tử của nó)"
 
 msgid "Evaluated objects in the dependency graph"
 msgstr "Các đối tượng được tính toán trong đồ thị phụ thuộc"
@@ -6238,13 +6238,13 @@ msgid "Dependency Graph Object Instance"
 msgstr "Thực Thể trong Đồ Thị Phụ Thuộc"
 
 msgid "Extended information about dependency graph object iterator (Warning: All data here is 'evaluated' one, not original .blend IDs)"
-msgstr "Thông tin mở rộng về tuần hoàn viên đối tượng của đồ thị phụ thuộc (Cảnh báo: Toàn bộ các dữ liệu ở đây chỉ là những cái được 'đánh giá' mà thôi, không phải là các chỉ danh ID gốc của .blend)"
+msgstr "Thông tin mở rộng về bộ duyệt đối tượng của đồ thị phụ thuộc (Cảnh báo: Toàn bộ dữ liệu ở đây là dữ liệu 'đã được tính toán', không phải các ID .blend gốc)"
 
 msgid "Instance Object"
 msgstr "Đối Tượng Thực Thể"
 
 msgid "Evaluated object which is being instanced by this iterator"
-msgstr "Đối tượng được tuần hoàn viên này thực thể hóa thành sau khi đã ước tính"
+msgstr "Đối tượng đã được tính toán mà bộ duyệt này đang thực thể hóa"
 
 msgid "Is Instance"
 msgstr "Là Bản Sao"
@@ -6259,7 +6259,7 @@ msgid "Generated transform matrix in world space"
 msgstr "Ma Trận biến hóa sinh tạo trong không gian thế giới"
 
 msgid "Evaluated object the iterator points to"
-msgstr "Đối tượng đã được tính toán mà tuần hoàn viên đang chỉ vào"
+msgstr "Đối tượng đã được tính toán mà bộ duyệt đang chỉ vào"
 
 msgid "Generated Coordinates"
 msgstr "Tọa Độ được Phát Sinh"
@@ -7481,10 +7481,10 @@ msgid "Drag"
 msgstr "Lực Cản/Kéo Rê"
 
 msgid "Drag effector weight"
-msgstr "Trọng lượng của hiệu ứng viên lực cản"
+msgstr "Trọng số của bộ tác động lực cản"
 
 msgid "Force effector weight"
-msgstr "Trọng lượng của hiệu ứng viên lực đẩy"
+msgstr "Trọng số của bộ tác động lực"
 
 msgid "Global gravity weight"
 msgstr "Trọng lượng của trọng lực toàn cầu"
@@ -8424,7 +8424,7 @@ msgid "Flow"
 msgstr "Lưu Luồng/Lượng"
 
 msgid "Convert effector force into air flow velocity"
-msgstr "Chuyển đổi hiệu ứng viên lực đẩy thành vận tốc gió thổi"
+msgstr "Chuyển đổi lực của bộ tác động thành vận tốc gió thổi"
 
 msgid "Amount"
 msgstr "Số Lượng"

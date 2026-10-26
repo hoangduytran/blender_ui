@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-10-24 05:32+0100\n"
+"PO-Revision-Date: 2026-10-26 21:44+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -25041,7 +25041,7 @@ msgstr "Các Thực Thể"
 
 #. :src: bpy.types.Depsgraph.object_instances
 msgid "All object instances to display or render (Warning: Only use this as an iterator, never as a sequence, and do not keep any references to its items)"
-msgstr "Toàn bộ các thực thể sẽ hiển thị hoặc kết xuất (CẢNH BÁO: Chỉ sử dụng cái này làm tuần hoàn viên (iterator) mà thôi, không bao giờ sử dụng nó là một chuỗi tuần tự cả, và chớ giữ bất kỳ một tham chiếu nào đến các phần tử của nó)"
+msgstr "Toàn bộ các thực thể đối tượng để hiển thị hoặc kết xuất (Cảnh báo: chỉ sử dụng tập hợp này như một bộ duyệt, tuyệt đối không sử dụng như một trình tự, và không lưu giữ bất kỳ tham chiếu nào đến các phần tử của nó)"
 
 #. :src: bpy.types.Depsgraph.objects
 msgid "Evaluated objects in the dependency graph"
@@ -25207,7 +25207,7 @@ msgstr "Thực Thể trong Đồ Thị Phụ Thuộc"
 
 #. :src: bpy.types.DepsgraphObjectInstance
 msgid "Extended information about dependency graph object iterator (Warning: All data here is 'evaluated' one, not original .blend IDs)"
-msgstr "Thông tin mở rộng về tuần hoàn viên đối tượng của đồ thị phụ thuộc (Cảnh báo: Toàn bộ các dữ liệu ở đây chỉ là những cái được 'đánh giá' mà thôi, không phải là các chỉ danh ID gốc của .blend)"
+msgstr "Thông tin mở rộng về bộ duyệt đối tượng của đồ thị phụ thuộc (Cảnh báo: Toàn bộ dữ liệu ở đây là dữ liệu 'đã được tính toán', không phải các ID .blend gốc)"
 
 #. :src: bpy.types.DepsgraphObjectInstance.instance_object
 #. :src: bpy.types.ParticleSettings.instance_object
@@ -25217,7 +25217,7 @@ msgstr "Đối Tượng Thực Thể"
 
 #. :src: bpy.types.DepsgraphObjectInstance.instance_object
 msgid "Evaluated object which is being instanced by this iterator"
-msgstr "Đối tượng được tuần hoàn viên này thực thể hóa thành sau khi đã ước tính"
+msgstr "Đối tượng đã được tính toán mà bộ duyệt này đang thực thể hóa"
 
 #. :src: bpy.types.DepsgraphObjectInstance.is_instance
 msgid "Is Instance"
@@ -25237,7 +25237,7 @@ msgstr "Ma Trận biến hóa sinh tạo trong không gian thế giới"
 
 #. :src: bpy.types.DepsgraphObjectInstance.object
 msgid "Evaluated object the iterator points to"
-msgstr "Đối tượng đã được tính toán mà tuần hoàn viên đang chỉ vào"
+msgstr "Đối tượng đã được tính toán mà bộ duyệt đang chỉ vào"
 
 #. :src: bpy.types.DepsgraphObjectInstance.orco
 #. :src: bpy.types.WM_OT_alembic_export.orcos
@@ -27879,7 +27879,7 @@ msgstr "Lực Cản/Kéo Rê"
 
 #. :src: bpy.types.EffectorWeights.drag
 msgid "Drag effector weight"
-msgstr "Trọng lượng của hiệu ứng viên lực cản"
+msgstr "Trọng số của bộ tác động lực cản"
 
 #. :src: bpy.types.EffectorWeights.force
 #. :src: bpy.types.FieldSettings.type:'FORCE'
@@ -27893,7 +27893,7 @@ msgstr "Lực"
 
 #. :src: bpy.types.EffectorWeights.force
 msgid "Force effector weight"
-msgstr "Trọng lượng của hiệu ứng viên lực đẩy"
+msgstr "Trọng số của bộ tác động lực"
 
 #. :src: bpy.types.EffectorWeights.gravity
 msgid "Global gravity weight"
@@ -29627,7 +29627,7 @@ msgstr "Lưu Luồng/Lượng"
 
 #. :src: bpy.types.FieldSettings.flow
 msgid "Convert effector force into air flow velocity"
-msgstr "Chuyển đổi hiệu ứng viên lực đẩy thành vận tốc gió thổi"
+msgstr "Chuyển đổi lực của bộ tác động thành vận tốc gió thổi"
 
 #. :src: bpy.types.FieldSettings.guide_clump_amount
 #. :src: bpy.types.ParticleSettings.jitter_factor

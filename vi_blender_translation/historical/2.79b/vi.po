@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.79 (sub 1) (b'a22af1a84b3')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-24 05:32+0100\n"
+"PO-Revision-Date: 2026-10-26 21:44+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -13351,7 +13351,7 @@ msgstr "Điểm Đỉnh Gần Nhất"
 
 #. :src: bpy.types.ShrinkwrapConstraint.shrinkwrap_type:'NEAREST_VERTEX'
 msgid "Shrink the location to the nearest target vertex"
-msgstr "Co về điểm đỉnh gần nhất của đối tượng mục tiêu"
+msgstr "Co vị trí về phía điểm đỉnh mục tiêu gần nhất"
 
 #. :src: bpy.types.SplineIKConstraint
 msgid "Spline IK Constraint"
@@ -15509,7 +15509,7 @@ msgstr "ID Bất Biến"
 
 #. :src: bpy.types.DupliObject.persistent_id
 msgid "Persistent identifier for inter-frame matching of objects with motion blur"
-msgstr "Định danh bất biến để so sánh các đối tượng có nhòe mờ chuyển động ở khoảng giữa các khung hình"
+msgstr "Mã định danh bền vững để đối chiếu các đối tượng giữa các khung hình khi sử dụng hiệu ứng nhòe mờ chuyển động"
 
 #. :src: bpy.types.DupliObject.random_id
 msgid "Dupli random id"
@@ -16110,7 +16110,7 @@ msgstr "Ước chừng ảnh hưởng hòa tan sẽ xảy ra trong bao nhiêu kh
 
 #. :src: bpy.types.DynamicPaintSurface.drip_acceleration
 msgid "How much surface acceleration affects dripping"
-msgstr "Lượng gia tốc bề mặt ảnh hưởng tới sự nhỏ giọt"
+msgstr "Mức độ gia tốc bề mặt ảnh hưởng tới hiện tượng nhỏ giọt"
 
 #. :src: bpy.types.DynamicPaintSurface.drip_velocity
 msgid "How much surface velocity affects dripping"
@@ -16765,11 +16765,11 @@ msgstr "Lực Cản/Kéo Rê"
 
 #. :src: bpy.types.EffectorWeights.drag
 msgid "Drag effector weight"
-msgstr "Trọng số của hiệu ứng viên lực cản"
+msgstr "Trọng số của bộ tác động lực cản"
 
 #. :src: bpy.types.EffectorWeights.force
 msgid "Force effector weight"
-msgstr "Trọng số của hiệu ứng viên lực"
+msgstr "Trọng số của bộ tác động lực"
 
 #. :src: bpy.types.EffectorWeights.gravity
 msgid "Global gravity weight"
@@ -25527,7 +25527,7 @@ msgstr "Ánh xạ hệ số bo tròn đến số lượng phân chia của đư�
 #. :src: bpy.types.MESH_OT_primitive_uv_sphere_add.segments
 #. :src: scripts/startup/bl_ui/properties_data_bone.py:169
 msgid "Segments"
-msgstr "Phân Đoạn"
+msgstr "Số Phân Đoạn"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_end:'SEGMENTS'
 #. :src: bpy.types.Curve.bevel_factor_mapping_start:'SEGMENTS'
