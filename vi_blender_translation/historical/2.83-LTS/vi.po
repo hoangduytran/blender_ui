@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.83.0 Beta (b'c204e3348c85')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-06-01 09:45+0000\n"
-"PO-Revision-Date: 2026-10-26 21:44+0000\n"
+"PO-Revision-Date: 2026-10-27 14:45+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -17850,7 +17850,7 @@ msgstr "Hạn Chế Phạm Vi Khung Hình"
 
 #. :src: bpy.types.FModifier.use_restricted_range
 msgid "F-Curve Modifier is only applied for the specified frame range to help mask off effects in order to chain them"
-msgstr "Duy áp dụng Bộ Điều Chỉnh Đường Cong-F cho phạm vi khung hình xác định, để giúp che bớt hiệu ứng, hầu cho có thể móc nối chúng"
+msgstr "Duy áp dụng Bộ Điều Chỉnh Đường Cong-F cho phạm vi khung hình xác định, để giúp che chắn bớt hiệu ứng, hầu cho có thể móc nối dây chuyền chúng"
 
 #. :src: bpy.types.FModifierCycles
 msgid "Cycles F-Modifier"
@@ -18416,7 +18416,7 @@ msgstr "Lưu Luồng/Lượng"
 
 #. :src: bpy.types.FieldSettings.flow
 msgid "Convert effector force into air flow velocity"
-msgstr "Chuyển đổi lực của bộ tác động thành vận tốc gió thổi"
+msgstr "Chuyển đổi lực của bộ tác động thành vận tốc luồng không khí"
 
 #. :src: bpy.types.FieldSettings.guide_clump_amount
 #. :src: bpy.types.ParticleSettings.jitter_factor
@@ -18465,7 +18465,7 @@ msgstr "Hình dạng khóm"
 
 #. :src: bpy.types.FieldSettings.guide_free
 msgid "Guide-free time from particle life's end"
-msgstr "Khoảng thời gian không phụ thuộc vào sự dẫn dắt của đường cong, tính từ cuối vòng đời của hạt"
+msgstr "Khoảng thời gian không phụ thuộc vào sự dẫn hướng của đường cong, tính từ cuối vòng đời của hạt"
 
 #. :src: bpy.types.FieldSettings.guide_kink_amplitude
 #. :src: bpy.types.ParticleSettings.kink_amplitude
@@ -18585,7 +18585,7 @@ msgstr "Bím Tóc"
 
 #. :src: bpy.types.FieldSettings.guide_minimum
 msgid "The distance from which particles are affected fully"
-msgstr "Khoảng cách mà trong đó các hạt bị ảnh hưởng toàn phần"
+msgstr "Khoảng cách mà trong phạm vi đó các hạt chịu tác động hoàn toàn"
 
 #. :src: bpy.types.FieldSettings.harmonic_damping
 msgid "Harmonic Damping"
@@ -18918,7 +18918,7 @@ msgstr "Nabla"
 
 #. :src: bpy.types.FieldSettings.texture_nabla
 msgid "Defines size of derivative offset used for calculating gradient and curl"
-msgstr "Xác định kích thước của dịch chuyển đạo hàm được dùng để tính toán độ dốc và độ uốn quăn"
+msgstr "Xác định kích thước của dịch chuyển đạo hàm được sử dụng để tính toán độ dốc và độ uốn quăn"
 
 #. :src: bpy.types.FieldSettings.type
 msgid "Type of field"
@@ -20568,7 +20568,7 @@ msgstr "Màu khói phát ra từ nhiên liệu cháy"
 #. :src: bpy.types.FluidDomainSettings.vorticity
 #: scripts/startup/bl_ui/properties_physics_fluid.py:430
 msgid "Vorticity"
-msgstr "Độ Xoáy"
+msgstr "Độ Xoáy Dòng"
 
 #. :src: bpy.types.FluidDomainSettings.flame_vorticity
 msgid "Additional vorticity for the flames"
@@ -20638,7 +20638,7 @@ msgstr "Phạm Vi"
 
 #. :src: bpy.types.FluidDomainSettings.guide_source:'DOMAIN'
 msgid "Use a fluid domain for guiding (domain needs to be baked already so that velocities can be extracted). Guiding domain can be of any type (i.e. gas or liquid)"
-msgstr "Sử dụng một phạm vi chất lỏng để hướng dẫn (phạm vi cần phải được nướng trước để có thể trích xuất các vận tốc). Phạm vi hướng dẫn có thể thuộc bất cứ loại nào (ví dụ: thể khí hay chất lỏng)"
+msgstr "Sử dụng một phạm vi chất lỏng để dẫn hướng (phạm vi cần phải được nướng trước để có thể trích xuất các vận tốc). Phạm vi dẫn hướng có thể thuộc bất cứ thể trạng nào (ví dụ: thể khí hay chất lỏng)"
 
 #. :src: bpy.types.FluidDomainSettings.guide_source:'EFFECTOR'
 #. :src: bpy.types.FluidModifier.fluid_type:'EFFECTOR'
@@ -20648,7 +20648,7 @@ msgstr "Bộ Tác Động"
 
 #. :src: bpy.types.FluidDomainSettings.guide_source:'EFFECTOR'
 msgid "Use guiding (effector) objects to create fluid guiding (guiding objects should be animated and baked once set up completely)"
-msgstr "Dùng các đối tượng dẫn hướng (bộ tác động) để tạo hướng đi cho chất lưu (các đối tượng dẫn hướng nên được hoạt họa và nướng sau khi đã thiết lập hoàn chỉnh)"
+msgstr "Sử dụng các đối tượng dẫn hướng (bộ tác động) để kiến tạo sự dẫn hướng cho chất lỏng (các đối tượng dẫn hướng cần phải được hoạt họa và nướng sau khi đã sắp đặt xong)"
 
 #. :src: bpy.types.FluidDomainSettings.guide_vel_factor
 #. :src: bpy.types.ParticleSettingsTextureSlot.velocity_factor
@@ -20718,7 +20718,7 @@ msgstr "Chọn bộ máy tạo bề mặt chất lỏng từ các hạt để s�
 
 #. :src: bpy.types.FluidDomainSettings.mesh_generator:'IMPROVED'
 msgid "Use improved particle level set (slower but more precise and with mesh smoothening options)"
-msgstr "Sử dụng bộ máy tạo bề mặt chất lỏng từ các hạt cải tiến (chậm hơn nhưng chính xác hơn và có các tùy chọn làm mịn lưới)"
+msgstr "Sử dụng bộ máy tạo bề mặt chất lỏng từ các hạt cải tiến (chậm hơn nhưng chính xác hơn và có các tùy chọn làm mịn khung lưới)"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_generator:'UNION'
 #. :src: bpy.types.GizmoGroup.bl_region_type:'PREVIEW'
@@ -20744,7 +20744,7 @@ msgstr "Duyệt Trước"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_generator:'UNION'
 msgid "Use union particle level set (faster but lower quality)"
-msgstr "Sử dụng bộ máy tạo bề mặt chất lỏng từ các hạt theo phương pháp hợp nhất (nhanh hơn nhưng chất lượng thấp hơn)"
+msgstr "Sử dụng bộ máy tạo bề mặt chất lỏng từ các hạt theo phương pháp hợp nhất làm một (nhanh hơn nhưng chất lượng thấp hơn)"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_particle_radius
 #. :src: bpy.types.FluidDomainSettings.particle_radius
@@ -20835,7 +20835,7 @@ msgstr "Tỷ Lệ Khung Lưới"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_scale
 msgid "The mesh simulation is scaled up by this factor (compared to the base resolution of the domain). For best meshing, it is recommended to adjust the mesh particle radius alongside this value"
-msgstr "Mô phỏng khung lưới được tăng tỷ lệ theo hệ số này (so với độ phân giải cơ sở của phạm vi). Để đạt kết quả tạo khung lưới tốt nhất, nên điều chỉnh bán kính của các hạt dùng để tạo khung lưới chiểu theo giá trị này"
+msgstr "Mô phỏng khung lưới được tăng tỷ lệ theo hệ số này (so với độ phân giải cơ sở của phạm vi). Để đạt kết quả tạo khung lưới tốt nhất thì nên điều chỉnh bán kính của các hạt dùng để tạo khung lưới chiểu theo giá trị này"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_smoothen_neg
 msgid "Smoothen Neg"
@@ -21443,7 +21443,7 @@ msgstr "Để cho khói tan biến mất theo thời gian"
 
 #. :src: bpy.types.FluidDomainSettings.use_dissolve_smoke_log
 msgid "Logarithmic Dissolve"
-msgstr "Tiêu Tán Theo Logarit"
+msgstr "Tiêu Tán theo Logarit"
 
 #. :src: bpy.types.FluidDomainSettings.use_dissolve_smoke_log
 msgid "Dissolve smoke in a logarithmic fashion. Dissolves quickly at first, but lingers longer"
@@ -21718,7 +21718,7 @@ msgstr "Số lần lấy mẫu bổ sung giữa các khung hình để cải thi
 
 #. :src: bpy.types.FluidEffectorSettings.surface_distance
 msgid "Additional distance around mesh surface to consider as effector"
-msgstr "Khoảng cách bổ sung xung quanh bề mặt khung lưới được coi là vùng của bộ tác động"
+msgstr "Khoảng cách bổ sung quanh bề mặt khung lưới được coi là vùng ảnh hưởng của bộ tác động"
 
 #. :src: bpy.types.FluidEffectorSettings.use_effector
 msgid "Control when to apply the effector"
@@ -23357,11 +23357,11 @@ msgstr "Loại quan hệ phụ huynh"
 
 #. :src: bpy.types.GPencilLayer.parent_type:'OBJECT'
 msgid "The layer is parented to an object"
-msgstr "Tầng lớp được phụ huynh hóa theo một đối tượng"
+msgstr "Tầng lớp được phụ huynh hóa theo một đối tượng (đối tượng làm phụ huynh)"
 
 #. :src: bpy.types.GPencilLayer.parent_type:'BONE'
 msgid "The layer is parented to a bone"
-msgstr "Tầng lớp được phụ huynh hóa theo một xương"
+msgstr "Tầng lớp được phụ huynh hóa theo một xương (xương làm phụ huynh)"
 
 #. :src: bpy.types.GPencilLayer.pass_index
 #. :src: bpy.types.Material.pass_index
@@ -23845,7 +23845,7 @@ msgstr "Đường cong vẽ bằng tay tự do xác định bộ phận của m�
 
 #. :src: bpy.types.GPencilStroke.bound_box_max
 msgid "Boundbox Max"
-msgstr "Khung Hộp Viền Cực Đại"
+msgstr "Khung Hộp Viền Cực Đại Khi"
 
 #. :src: bpy.types.GPencilStroke.bound_box_min
 msgid "Boundbox Min"
@@ -126331,7 +126331,7 @@ msgstr "Độ Đục: %3f"
 #: source/blender/editors/transform/transform_mode_maskshrinkfatten.c:67
 #, python-format
 msgid "Feather Shrink/Fatten: %s"
-msgstr "Thu Hẹp/Nới Rộng Mép Nhòe: %3f"
+msgstr "Thu Hẹp/Nới Rộng Mép Nhòe: %s"
 
 #: source/blender/editors/transform/transform_mode_maskshrinkfatten.c:70
 #, python-format

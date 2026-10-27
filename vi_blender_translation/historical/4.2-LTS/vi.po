@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-10-26 21:44+0000\n"
+"PO-Revision-Date: 2026-10-27 14:45+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -23976,7 +23976,7 @@ msgstr "Trọng lượng của trọng lực toàn cầu"
 #. :src: bpy.types.FieldSettings.type:'HARMONIC'
 #. :src: bpy.types.OBJECT_OT_effector_add.type:'HARMONIC'
 msgid "Harmonic"
-msgstr "Giao Động Điều Hòa"
+msgstr "Dao Động Điều Hòa"
 
 #. :src: bpy.types.EffectorWeights.harmonic
 msgid "Harmonic effector weight"
@@ -24060,7 +24060,7 @@ msgstr "Định Nghĩa Phần Tử Liệt Kê"
 
 #. :src: bpy.types.EnumPropertyItem
 msgid "Definition of a choice in an RNA enum property"
-msgstr "Định nghĩa lựa chọn trong tính chất của liệt kê RNA"
+msgstr "Định nghĩa một lựa chọn trong tính chất liệt kê RNA"
 
 #. :src: bpy.types.EnumPropertyItem.description
 msgid "Description of the item's purpose"
@@ -24130,12 +24130,12 @@ msgstr "Các tay cầm tự động chỉ quan tâm đến các khóa nằm kề
 #. :src: bpy.types.FCurve.auto_smoothing:'CONT_ACCEL'
 #. :src: bpy.types.PreferencesEdit.fcurve_new_auto_smoothing:'CONT_ACCEL'
 msgid "Continuous Acceleration"
-msgstr "Tăng Tốc Liên Tục"
+msgstr "Gia Tốc Liên Tục"
 
 #. :src: bpy.types.FCurve.auto_smoothing:'CONT_ACCEL'
 #. :src: bpy.types.PreferencesEdit.fcurve_new_auto_smoothing:'CONT_ACCEL'
 msgid "Automatic handles are adjusted to avoid jumps in acceleration, resulting in smoother curves. However, key changes may affect interpolation over a larger stretch of the curve"
-msgstr "Các tay cầm tự động sẽ được điều chỉnh để tránh tình trạng nẩy lên trong khi tăng tốc, tạo nên đường cong mịn màng hơn. Tuy nhiên, những thay đổi về khung khóa có thể ảnh hưởng đến sự nội suy trên khoảng cách lớn của đường cong"
+msgstr "Các tay cầm tự động được điều chỉnh để tránh những bước nhảy trong gia tốc, kết quả là đường cong mịn hơn. Tuy nhiên, việc thay đổi khung khóa có thể ảnh hưởng đến sự nội suy trên một đoạn dài hơn của đường cong"
 
 #. :src: bpy.types.FCurve.color
 msgid "Color of the F-Curve in the Graph Editor"
@@ -24179,7 +24179,7 @@ msgstr "Người Dùng Định Nghĩa"
 
 #. :src: bpy.types.FCurve.color_mode:'CUSTOM'
 msgid "Use custom hand-picked color for F-Curve"
-msgstr "Dùng màu tùy chọn cho Đường Cong-F"
+msgstr "Sử dụng màu tùy chỉnh do tự tay chọn cho Đường Cong-F"
 
 #. :src: bpy.types.FCurve.data_path
 msgid "RNA Path to property affected by F-Curve"
@@ -24203,7 +24203,7 @@ msgstr "Ngoại Suy"
 
 #. :src: bpy.types.FCurve.extrapolation
 msgid "Method used for evaluating value of F-Curve outside first and last keyframes"
-msgstr "Phương pháp sử dụng để ước tính giá trị của Đường Cong-F ở khoảng ngoài các khung khóa đầu tiên và cuối cùng"
+msgstr "Phương pháp sử dụng để tính toán giá trị của Đường Cong-F ở khoảng ngoài các khung khóa đầu tiên và cuối cùng"
 
 #. :src: bpy.types.FCurve.extrapolation:'CONSTANT'
 msgid "Hold values of endpoint keyframes"
@@ -24526,11 +24526,11 @@ msgstr "Khống chế tần số: cỡ bộ đệm (kb)"
 
 #. :src: bpy.types.FFmpegSettings.codec
 msgid "Video Codec"
-msgstr "Bộ Mã/Giải Hóa Video"
+msgstr "Bộ Hóa Giải Mã Video"
 
 #. :src: bpy.types.FFmpegSettings.codec
 msgid "FFmpeg codec to use for video output"
-msgstr "Bộ mã/giải hóa FFmpeg để sản xuất video"
+msgstr "Bộ hóa giải mã FFmpeg để sản xuất video"
 
 #. :src: bpy.types.FFmpegSettings.codec:'NONE'
 msgid "No Video"
@@ -24601,7 +24601,7 @@ msgstr "Chất Lượng Đầu Ra"
 
 #. :src: bpy.types.FFmpegSettings.constant_rate_factor
 msgid "Constant Rate Factor (CRF); tradeoff between video quality and file size"
-msgstr "Hệ Tần Bất Biến (CRF); thỏa hiệp giữa chất lượng video và cỡ tập tin"
+msgstr "Hệ Số Tần Số Bất Biến (CRF); thỏa hiệp giữa chất lượng video và cỡ tập tin"
 
 #. :src: bpy.types.FFmpegSettings.constant_rate_factor:'NONE'
 msgid "Constant Bitrate"
@@ -24730,7 +24730,7 @@ msgstr "Khung-B Tối Đa"
 
 #. :src: bpy.types.FFmpegSettings.max_b_frames
 msgid "Maximum number of B-frames between non-B-frames; influences file size and seekability"
-msgstr "Số lượng khung-B tối đa giữa các khung hình không phải là khung-B; tác động tới cỡ tập tin và khả năng rà lướt"
+msgstr "Số lượng khung-B tối đa giữa các khung hình không phải là khung-B; tác động tới cỡ tập tin và khả năng lùng tìm"
 
 #. :src: bpy.types.FFmpegSettings.maxrate
 msgid "Max Rate"
@@ -24784,11 +24784,11 @@ msgstr "Xuất các dòng video không mất chất lượng"
 
 #. :src: bpy.types.FFmpegSettings.use_max_b_frames
 msgid "Use Max B-Frames"
-msgstr "Dùng Bước Ảnh-B Tối Đa"
+msgstr "Sử Dụng Khung-B Tối Đa"
 
 #. :src: bpy.types.FFmpegSettings.use_max_b_frames
 msgid "Set a maximum number of B-frames"
-msgstr "Đặt số lượng bước ảnh B tối đa"
+msgstr "Đặt số lượng khung-B tối đa"
 
 #. :src: bpy.types.FFmpegSettings.video_bitrate
 msgid "Video bitrate (kbit/s)"
@@ -24815,7 +24815,7 @@ msgstr "Khởi Đầu Pha Trộn"
 
 #. :src: bpy.types.FModifier.blend_in
 msgid "Number of frames from start frame for influence to take effect"
-msgstr "Số lượng khung hình từ khung hình đầu để hiệu ứng có tác động"
+msgstr "Số lượng khung hình từ khung hình đầu để ảnh hưởng có tác động"
 
 #. :src: bpy.types.FModifier.blend_out
 #. :src: bpy.types.NlaStrip.blend_out
@@ -24847,7 +24847,7 @@ msgstr "Tắt"
 
 #. :src: bpy.types.FModifier.is_valid
 msgid "F-Curve Modifier has invalid settings and will not be evaluated"
-msgstr "Bộ điều chỉnh Đường Cong-F có một số sắp đặt không hợp lý, do đó sẽ không được tính toán"
+msgstr "Bộ điều chỉnh Đường Cong-F có một số sắp đặt không hợp lệ, do đó sẽ không được tính toán"
 
 #. :src: bpy.types.FModifier.mute
 msgid "Enable F-Curve modifier evaluation"
@@ -24949,7 +24949,7 @@ msgstr "Tạo Nhiễu"
 #. :src: bpy.types.GRAPH_OT_fmodifier_add.type:'NOISE'
 #. :src: bpy.types.NLA_OT_fmodifier_add.type:'NOISE'
 msgid "Add pseudo-random noise on top of F-Curves"
-msgstr "Thêm nhiễu nhân tạo trên các Đường Cong-F"
+msgstr "Thêm nhiễu giả ngẫu nhiên lên trên các Đường Cong-F"
 
 #. :src: bpy.types.FModifier.type:'LIMITS'
 #. :src: bpy.types.GRAPH_OT_fmodifier_add.type:'LIMITS'
@@ -24994,7 +24994,7 @@ msgstr "Hạn Chế Phạm Vi Khung Hình"
 
 #. :src: bpy.types.FModifier.use_restricted_range
 msgid "F-Curve Modifier is only applied for the specified frame range to help mask off effects in order to chain them"
-msgstr "Chỉ áp dụng Bộ Điều Chỉnh Đường Cong-F cho phạm vi khung hình xác định, để giúp che bớt hiệu ứng, hầu cho có thể móc nối chúng"
+msgstr "Duy áp dụng Bộ Điều Chỉnh Đường Cong-F cho phạm vi khung hình xác định, để giúp che chắn bớt hiệu ứng, hầu cho có thể móc nối dây chuyền chúng"
 
 #. :src: bpy.types.FModifierCycles
 msgid "Cycles F-Modifier"
@@ -25022,7 +25022,7 @@ msgstr "Số lượng chu trình tối đa cho phép trước khung khóa đầu
 
 #. :src: bpy.types.FModifierCycles.mode_after
 msgid "After Mode"
-msgstr "Chế Độ Hậu Kỳ"
+msgstr "Chế Độ Sau"
 
 #. :src: bpy.types.FModifierCycles.mode_after
 msgid "Cycling mode to use after last keyframe"
@@ -25066,11 +25066,11 @@ msgstr "Nhắc Lại Phản Chiếu Đối Xứng"
 #. :src: bpy.types.FModifierCycles.mode_after:'MIRROR'
 #. :src: bpy.types.FModifierCycles.mode_before:'MIRROR'
 msgid "Alternate between forward and reverse playback of keyframe range"
-msgstr "Lật đổi chế độ chơi lại phạm vi các khung khóa hóa giữa thuận chiều và nghịch chiều"
+msgstr "Lật đổi chế độ chơi lại phạm vi các khung khóa giữa thuận chiều và nghịch chiều"
 
 #. :src: bpy.types.FModifierCycles.mode_before
 msgid "Before Mode"
-msgstr "Chế Độ Tiền Kỳ"
+msgstr "Chế Độ Trước"
 
 #. :src: bpy.types.FModifierCycles.mode_before
 msgid "Cycling mode to use before first keyframe"
@@ -25123,7 +25123,7 @@ msgstr "Giá trị làm trung tâm cho sự ảnh hưởng của phong bao"
 
 #. :src: bpy.types.FModifierFunctionGenerator
 msgid "Built-In Function F-Modifier"
-msgstr "Bộ Điều Chỉnh Hàm Tích Hợp"
+msgstr "Bộ Điều Chỉnh-F Hàm Tích Hợp"
 
 #. :src: bpy.types.FModifierFunctionGenerator
 msgid "Generate values using a built-in function"
@@ -25232,7 +25232,7 @@ msgstr "Hệ Số"
 
 #. :src: bpy.types.FModifierGenerator.coefficients
 msgid "Coefficients for 'x' (starting from lowest power of x^0)"
-msgstr "Các hệ số cho 'X' (bắt đầu từ mũ thấp nhất X^0)"
+msgstr "Các hệ số cho 'x' (bắt đầu từ mũ thấp nhất x^0)"
 
 #. :src: bpy.types.FModifierGenerator.mode
 msgid "Type of generator to use"
@@ -25240,7 +25240,7 @@ msgstr "Loại hàm phát sinh để dùng"
 
 #. :src: bpy.types.FModifierGenerator.mode:'POLYNOMIAL'
 msgid "Expanded Polynomial"
-msgstr "Đa Thức được Mở Rộng"
+msgstr "Đa Thức Khai Triển"
 
 #. :src: bpy.types.FModifierGenerator.mode:'POLYNOMIAL_FACTORISED'
 msgid "Factorized Polynomial"
@@ -25248,11 +25248,11 @@ msgstr "Đa Thức Phân Tích Thành Nhân Tử"
 
 #. :src: bpy.types.FModifierGenerator.poly_order
 msgid "Polynomial Order"
-msgstr "Bậc Phương Trình"
+msgstr "Bậc Đa Thức"
 
 #. :src: bpy.types.FModifierGenerator.poly_order
 msgid "The highest power of 'x' for this polynomial (number of coefficients - 1)"
-msgstr "Mũ cao nhất của 'X' cho đa thức này (số lượng hệ số - 1)"
+msgstr "Mũ cao nhất của 'x' cho đa thức này (số lượng hệ số - 1)"
 
 #. :src: bpy.types.FModifierLimits
 msgid "Limit F-Modifier"
@@ -25296,7 +25296,7 @@ msgstr "Mầm của hàm số ngẫu nhiên cho hiệu ứng nhiễu"
 
 #. :src: bpy.types.FModifierNoise.scale
 msgid "Scaling (in time) of the noise"
-msgstr "Đổi tỷ lệ nhiễu (trong thời gian)"
+msgstr "Tỷ lệ (theo thời gian) của nhiễu"
 
 #. :src: bpy.types.FModifierNoise.strength
 msgid "Amplitude of the noise - the amount that it modifies the underlying curve"
@@ -25320,15 +25320,15 @@ msgstr "Giữ nguyên các giá trị nội suy từ Đường Cong-F cho vài k
 
 #. :src: bpy.types.FModifierStepped.frame_end
 msgid "Frame that modifier's influence ends (if applicable)"
-msgstr "Khung hình mà sự chi phối của bộ điều chỉnh chấm dứt (nếu sử dụng)"
+msgstr "Khung hình mà ảnh hưởng của bộ điều chỉnh kết thúc (nếu sử dụng)"
 
 #. :src: bpy.types.FModifierStepped.frame_offset
 msgid "Reference number of frames before frames get held (use to get hold for '1-3' vs '5-7' holding patterns)"
-msgstr "Số khung hình tham chiếu trước khi các khung hình ngưng lại (dùng để đạt được nhịp điệu ngưng lại '1-3' thay vì '5-7')"
+msgstr "Số khung hình tham chiếu trước khi các khung hình ngưng lại (sử dụng để chọn giữa các kiểu ngưng lại '1-3' hoặc '5-7')"
 
 #. :src: bpy.types.FModifierStepped.frame_start
 msgid "Frame that modifier's influence starts (if applicable)"
-msgstr "Khung hình nơi sẽ khởi đầu tác động của bộ điều chỉnh (nếu sử dụng)"
+msgstr "Khung hình mà ảnh hưởng của bộ điều chỉnh khởi đầu (nếu sử dụng)"
 
 #. :src: bpy.types.FModifierStepped.frame_step
 #. :src: bpy.types.CyclesWorldSettings.volume_step_size
@@ -25423,7 +25423,7 @@ msgstr "Tác động đến vị trí của hạt"
 
 #. :src: bpy.types.FieldSettings.apply_to_rotation
 msgid "Affect particle's dynamic rotation"
-msgstr "Tác động đến sự xoay chiều năng động của hạt"
+msgstr "Tác động đến xoay chiều năng động của hạt"
 
 #. :src: bpy.types.FieldSettings.distance_max
 #. :src: bpy.types.Speaker.distance_max
@@ -25492,7 +25492,7 @@ msgstr "Lưu Luồng/Lượng"
 
 #. :src: bpy.types.FieldSettings.flow
 msgid "Convert effector force into air flow velocity"
-msgstr "Chuyển đổi lực của bộ tác động thành vận tốc gió thổi"
+msgstr "Chuyển đổi lực của bộ tác động thành vận tốc luồng không khí"
 
 #. :src: bpy.types.FieldSettings.guide_clump_amount
 #. :src: bpy.types.ParticleSettings.jitter_factor
@@ -25566,7 +25566,7 @@ msgstr "Hình dạng khóm"
 
 #. :src: bpy.types.FieldSettings.guide_free
 msgid "Guide-free time from particle life's end"
-msgstr "Thời điểm không phụ thuộc vào sự dẫn dắt của đường cong tại điểm kết của hạt"
+msgstr "Khoảng thời gian không phụ thuộc vào sự dẫn hướng của đường cong, tính từ cuối vòng đời của hạt"
 
 #. :src: bpy.types.FieldSettings.guide_kink_amplitude
 #. :src: bpy.types.ParticleSettings.kink_amplitude
@@ -25670,7 +25670,7 @@ msgstr "Xoắn Vặn"
 
 #. :src: bpy.types.FieldSettings.guide_kink_type
 msgid "Type of periodic offset on the curve"
-msgstr "Thể loại dịch chuyển chu kỳ trên đường cong"
+msgstr "Kiểu dịch chuyển chu kỳ trên đường cong"
 
 #. :src: bpy.types.FieldSettings.guide_kink_type:'NONE'
 msgctxt "ParticleSettings"
@@ -25713,7 +25713,7 @@ msgstr "Sóng"
 
 #. :src: bpy.types.FieldSettings.guide_minimum
 msgid "The distance from which particles are affected fully"
-msgstr "Khoảng cách các hạt bị ảnh hưởng toàn phần"
+msgstr "Khoảng cách mà trong phạm vi đó các hạt chịu tác động hoàn toàn"
 
 #. :src: bpy.types.FieldSettings.harmonic_damping
 msgid "Harmonic Damping"
@@ -25731,7 +25731,7 @@ msgstr "Luồng Chảy Vào"
 
 #. :src: bpy.types.FieldSettings.inflow
 msgid "Inwards component of the vortex force"
-msgstr "Thành phần hướng nội của lực xoáy lốc"
+msgstr "Thành phần hướng vào trong của lực lốc xoáy"
 
 #. :src: bpy.types.FieldSettings.linear_drag
 msgid "Linear Drag"
@@ -25739,7 +25739,7 @@ msgstr "Lực Cản Tuyến Tính"
 
 #. :src: bpy.types.FieldSettings.linear_drag
 msgid "Drag component proportional to velocity"
-msgstr "Lực cản tương ứng với vận tốc"
+msgstr "Thành phần lực cản tỷ lệ thuận với vận tốc"
 
 #. :src: bpy.types.FieldSettings.noise
 #. :src: bpy.types.GpencilModifier.type:'GP_NOISE'
@@ -25792,11 +25792,11 @@ msgstr "Lượng nhiễu cho sức mạnh của lực"
 
 #. :src: bpy.types.FieldSettings.quadratic_drag
 msgid "Quadratic Drag"
-msgstr "Trở Lực Bình Phương"
+msgstr "Lực Cản Bình Phương"
 
 #. :src: bpy.types.FieldSettings.quadratic_drag
 msgid "Drag component proportional to the square of velocity"
-msgstr "Trở lực tương ứng với bình phương của vận tốc"
+msgstr "Thành phần lực cản tỷ lệ thuận với bình phương của vận tốc"
 
 #. :src: bpy.types.FieldSettings.radial_falloff
 msgid "Radial Falloff Power"
@@ -25829,7 +25829,7 @@ msgstr "Chiều Dài Nghỉ"
 
 #. :src: bpy.types.FieldSettings.rest_length
 msgid "Rest length of the harmonic force"
-msgstr "Khoảng tĩnh tại của lực điều hòa"
+msgstr "Chiều dài nghỉ của lực điều hòa"
 
 #. :src: bpy.types.FieldSettings.seed
 #. :src: bpy.types.ArrayGpencilModifier.seed
@@ -26019,7 +26019,7 @@ msgstr "Đối Tượng Định Phạm Vi"
 
 #. :src: bpy.types.FieldSettings.source_object
 msgid "Select domain object of the smoke simulation"
-msgstr "Chọn đối tượng làm phạm vi mô phỏng luồng khói"
+msgstr "Chọn đối tượng định phạm vi của mô phỏng khói"
 
 #. :src: bpy.types.FieldSettings.strength
 msgid "Strength of force field"
@@ -26063,7 +26063,7 @@ msgstr "Nabla"
 
 #. :src: bpy.types.FieldSettings.texture_nabla
 msgid "Defines size of derivative offset used for calculating gradient and curl"
-msgstr "Xác định kích thước của dịch chuyển dẫn xuất được dùng để tính toán dốc màu và độ uốn quăn"
+msgstr "Xác định kích thước của dịch chuyển đạo hàm được sử dụng để tính toán độ dốc và độ uốn quăn"
 
 #. :src: bpy.types.FieldSettings.type
 msgid "Type of field"
@@ -26071,7 +26071,7 @@ msgstr "Thể loại trường"
 
 #. :src: bpy.types.FieldSettings.type:'BOID'
 msgid "Create a force that acts as a boid's predators or target"
-msgstr "Kiến Tạo một lực hành xử giống như những kẻ tấn công (thú ăn thịt) một quần thể, hoặc một mục tiêu"
+msgstr "Kiến tạo một lực hành xử giống như những kẻ tấn công (thú ăn thịt) một quần thể, hoặc một mục tiêu"
 
 #. :src: bpy.types.FieldSettings.type:'CHARGE'
 msgid "Spherical forcefield based on the charge of particles, only influences other charge force fields"
@@ -26079,11 +26079,11 @@ msgstr "Trường lực hình cầu dựa trên điện tích của các hạt, 
 
 #. :src: bpy.types.FieldSettings.type:'GUIDE'
 msgid "Create a force along a curve object"
-msgstr "Kiến Tạo lực theo hướng của đối tượng đường cong"
+msgstr "Kiến tạo lực theo hướng của đối tượng đường cong"
 
 #. :src: bpy.types.FieldSettings.type:'DRAG'
 msgid "Create a force that dampens motion"
-msgstr "Kiến Tạo một lực để hãm chuyển động"
+msgstr "Kiến tạo một lực để hãm chuyển động"
 
 #. :src: bpy.types.FieldSettings.type:'FLUID_FLOW'
 msgid "Create a force based on fluid simulation velocities"
@@ -26099,7 +26099,7 @@ msgstr "Nguồn của trường lực này là điểm số không của dao đ�
 
 #. :src: bpy.types.FieldSettings.type:'LENNARDJ'
 msgid "Forcefield based on the Lennard-Jones potential"
-msgstr "Trường lực dựa trên cơ sở lý thuyết tiềm năng của Lennard-Jones"
+msgstr "Trường lực dựa trên thế năng Lennard-Jones"
 
 #. :src: bpy.types.FieldSettings.type:'MAGNET'
 msgid "Forcefield depends on the speed of the particles"
@@ -26111,7 +26111,7 @@ msgstr "Trường lực dựa trên một chất liệu"
 
 #. :src: bpy.types.FieldSettings.type:'TURBULENCE'
 msgid "Create turbulence with a noise field"
-msgstr "Kiến Tạo hỗn loạn bằng trường nhiễu"
+msgstr "Kiến tạo hỗn loạn bằng trường nhiễu"
 
 #. :src: bpy.types.FieldSettings.type:'VORTEX'
 msgid "Spiraling force that twists the force object's local Z axis"
@@ -26127,7 +26127,7 @@ msgstr "2D"
 
 #. :src: bpy.types.FieldSettings.use_2d_force
 msgid "Apply force only in 2D"
-msgstr "Chỉ áp dụng lực trong 2D"
+msgstr "Duy áp dụng lực trong 2D"
 
 #. :src: bpy.types.FieldSettings.use_absorption
 msgid "Force gets absorbed by collision objects"
@@ -26166,11 +26166,11 @@ msgstr "Tùy khoảng cách/sự suy giảm mà nó thêm một đoạn của to
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_corners_of_vertex.cc:17
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_edges_of_vertex.cc:18
 msgid "Weights"
-msgstr "Trọng Lượng"
+msgstr "Trọng Số"
 
 #. :src: bpy.types.FieldSettings.use_guide_path_weight
 msgid "Use curve weights to influence the particle influence along the curve"
-msgstr "Dùng trọng lượng của đường cong để tác động ảnh hưởng của hạt trên đường cong"
+msgstr "Sử dụng trọng số của đường cong để tác động ảnh hưởng của hạt trên đường cong"
 
 #. :src: bpy.types.FieldSettings.use_max_distance
 #. :src: bpy.types.FieldSettings.use_radial_max
@@ -26272,7 +26272,7 @@ msgstr "Hiển thị các khối dữ liệu về Đầu Bút"
 #. :src: bpy.types.FileAssetSelectIDFilter.experimental_filter_cachefile
 #. :src: bpy.types.FileSelectIDFilter.filter_cachefile
 msgid "Show Cache File data-blocks"
-msgstr "Hiển thị các khối dữ liệu về Tập Tin Bộ Đệm Nhớ"
+msgstr "Hiển thị các khối dữ liệu về Tập Tin Bộ Nhớ Đệm"
 
 #. :src: bpy.types.FileAssetSelectIDFilter.experimental_filter_camera
 #. :src: bpy.types.FileSelectIDFilter.filter_camera
@@ -26321,12 +26321,12 @@ msgstr "Hiển thị các khối dữ liệu về Lưới Rào"
 #. :src: bpy.types.FileAssetSelectIDFilter.experimental_filter_light
 #. :src: bpy.types.FileSelectIDFilter.filter_light
 msgid "Show Light data-blocks"
-msgstr "Hiển thị các khối dữ liệu về Ánh Sáng"
+msgstr "Hiển thị các khối dữ liệu về Đèn"
 
 #. :src: bpy.types.FileAssetSelectIDFilter.experimental_filter_light_probe
 #. :src: bpy.types.FileSelectIDFilter.filter_light_probe
 msgid "Show Light Probe data-blocks"
-msgstr "Hiển thị các khối dữ liệu về Bộ Thăm Dò Ánh Sáng"
+msgstr "Hiển thị các khối dữ liệu về Đầu Dò Ánh Sáng"
 
 #. :src: bpy.types.FileAssetSelectIDFilter.experimental_filter_linestyle
 #. :src: bpy.types.FileSelectIDFilter.filter_linestyle
@@ -26336,7 +26336,7 @@ msgstr "Phong Cách Đường Nét Freestyle"
 #. :src: bpy.types.FileAssetSelectIDFilter.experimental_filter_linestyle
 #. :src: bpy.types.FileSelectIDFilter.filter_linestyle
 msgid "Show Freestyle's Line Style data-blocks"
-msgstr "Hiển thị các khối dữ liệu về Phong Cách Nét Vẽ Freestyle"
+msgstr "Hiển thị các khối dữ liệu về Phong Cách Đường Nét của Freestyle"
 
 #. :src: bpy.types.FileAssetSelectIDFilter.experimental_filter_mask
 #. :src: bpy.types.FileSelectIDFilter.filter_mask
@@ -26473,7 +26473,7 @@ msgstr "Lưu"
 
 #. :src: bpy.types.FileBrowserFSMenuEntry.use_save
 msgid "Whether this path is saved in bookmarks, or generated from OS"
-msgstr "Hoặc là đường dẫn này được lưu trong các dấu trang, hay được phát sinh từ Hệ Điều Hành mà ra"
+msgstr "Đường dẫn này được lưu trong các dấu trang, hay được phát sinh từ Hệ Điều Hành"
 
 #. :src: bpy.types.FileHandler
 msgid "File Handler Type"
@@ -26651,7 +26651,7 @@ msgstr "Thanh Lọc ID trong Lựa Chọn Tập Tin"
 #. :src: bpy.types.FileSelectIDFilter
 #. :src: bpy.types.FileSelectParams.filter_id
 msgid "Which ID types to show/hide, when browsing a library"
-msgstr "Loại ID nào để hiện/ẩn khi duyệt trình một thư viện"
+msgstr "Loại ID nào để hiện/ẩn khi duyệt một thư viện"
 
 #. :src: bpy.types.FileSelectIDFilter.category_animation
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_animations
@@ -26993,7 +26993,7 @@ msgstr "Số lượng tầng cây thư mục hiển thị cùng một lúc"
 
 #. :src: bpy.types.FileSelectParams.recursion_level:'NONE'
 msgid "Only list current directory's content, with no recursion"
-msgstr "Chỉ liệt kê nội dung thư mục hiện tại mà thôi, không tiến hành đệ quy xuống tầng dưới"
+msgstr "Duy liệt kê nội dung thư mục hiện tại mà thôi, không tiến hành đệ quy xuống tầng dưới"
 
 #. :src: bpy.types.FileSelectParams.recursion_level:'BLEND'
 msgid "Blend File"
@@ -27074,7 +27074,7 @@ msgstr "Sắp xếp bảng danh sách tập tin theo thứ tự chữ cái"
 #. :src: bpy.types.TEXT_OT_open.sort_method:'FILE_SORT_EXTENSION'
 #. :src: bpy.types.RenderSettings.file_extension
 msgid "Extension"
-msgstr "Mở/Nới Rộng/Đuôi Định Dạng"
+msgstr "Mở Rộng/Đuôi Tập Tin"
 
 #. :src: bpy.types.FileSelectParams.sort_method:'FILE_SORT_EXTENSION'
 #. :src: bpy.types.CLIP_OT_open.sort_method:'FILE_SORT_EXTENSION'
@@ -27486,11 +27486,11 @@ msgstr "Sắp Đặt của Phạm Vi Chất Lỏng"
 
 #. :src: bpy.types.FluidDomainSettings.adapt_margin
 msgid "Margin added around fluid to minimize boundary interference"
-msgstr "Mép lề bao quanh chất lưu chảy để tối giảm sự giao thoa của ranh giới"
+msgstr "Mép lề bao quanh chất lỏng để tối giảm sự giao thoa của ranh giới"
 
 #. :src: bpy.types.FluidDomainSettings.adapt_threshold
 msgid "Minimum amount of fluid a cell can contain before it is considered empty"
-msgstr "Lượng chất lỏng tối thiểu cần có, còn không thì tế bào sẽ được coi là trống rỗng"
+msgstr "Lượng chất lỏng tối thiểu mà một tế bào có thể chứa trước khi nó được coi là trống rỗng"
 
 #. :src: bpy.types.FluidDomainSettings.additional_res
 msgid "Additional"
@@ -27498,7 +27498,7 @@ msgstr "Gia Lượng"
 
 #. :src: bpy.types.FluidDomainSettings.additional_res
 msgid "Maximum number of additional cells"
-msgstr "Số lượng ô (tế bào) thêm tối đa"
+msgstr "Số lượng tế bào thêm tối đa"
 
 #. :src: bpy.types.FluidDomainSettings.alpha
 #: scripts/startup/bl_ui/properties_physics_fluid.py:365
@@ -27519,7 +27519,7 @@ msgstr "Lực nổi dựa trên nhiệt của khói (giá trị cao hơn sẽ l�
 
 #. :src: bpy.types.FluidDomainSettings.burning_rate
 msgid "Speed of the burning reaction (higher value results in smaller flames)"
-msgstr "Tốc độ của phản ứng đốt cháy (giá trị cao hơn làm cho lửa yếu đi)"
+msgstr "Tốc độ của phản ứng đốt cháy (giá trị cao hơn làm cho lửa nhỏ hơn)"
 
 #. :src: bpy.types.FluidDomainSettings.cache_data_format
 msgid "Select the file format to be used for caching volumetric data"
@@ -27605,7 +27605,7 @@ msgstr "Thư mục chứa các tập tin bộ nhớ đệm về chất lỏng"
 #: source/blender/nodes/geometry/nodes/node_geo_curve_trim.cc:46
 #: source/blender/nodes/geometry/nodes/node_geo_simulation.cc:444
 msgid "End"
-msgstr "Cuối/Kết Thúc"
+msgstr "Kết Thúc"
 
 #. :src: bpy.types.FluidDomainSettings.cache_frame_end
 msgid "Frame on which the simulation stops. This is the last frame that will be baked"
@@ -27655,7 +27655,7 @@ msgstr "Độ dịch chuyển khung hình được sử dụng khi nạp mô ph�
 #: source/blender/nodes/geometry/nodes/node_geo_curve_trim.cc:41
 #: source/blender/nodes/geometry/nodes/node_geo_simulation.cc:443
 msgid "Start"
-msgstr "Khởi/Đầu"
+msgstr "Bắt Đầu"
 
 #. :src: bpy.types.FluidDomainSettings.cache_frame_start
 msgid "Frame on which the simulation starts. This is the first frame that will be baked"
@@ -27679,7 +27679,7 @@ msgstr "Có Thể Tái Phục Hồi và Tiếp Tục"
 
 #. :src: bpy.types.FluidDomainSettings.cache_resumable
 msgid "Additional data will be saved so that the bake jobs can be resumed after pausing. Because more data will be written to disk it is recommended to avoid enabling this option when baking at high resolutions"
-msgstr "Dữ liệu bổ sung sẽ được lưu lại để có thể tiếp tục các công việc nướng sau khi tạm dừng. Vì sẽ có nhiều dữ liệu hơn được ghi vào đĩa, cho nên khuyên hãy tránh bật tùy chọn này lên khi nướng ở độ phân giải cao"
+msgstr "Dữ liệu bổ sung sẽ được lưu để các công việc nướng có thể tiếp tục sau khi tạm dừng. Vì việc này cần ghi nhiều dữ liệu hơn vào đĩa, chúng ta nên tránh bật tùy chọn này khi nướng ở độ phân giải cao"
 
 #. :src: bpy.types.FluidDomainSettings.cache_type
 msgid "Change the cache type of the simulation"
@@ -27707,7 +27707,7 @@ msgstr "Nướng toàn bộ các sắp đặt của mô phỏng cùng một lúc
 
 #. :src: bpy.types.FluidDomainSettings.cell_size
 msgid "Cell Size"
-msgstr "Kích Thước Ô"
+msgstr "Kích Thước Tế Bào"
 
 #. :src: bpy.types.FluidDomainSettings.cfl_condition
 msgid "CFL"
@@ -27758,7 +27758,7 @@ msgstr "Hệ số nhân để điều chỉnh tỷ lệ trường đã chọn ch
 
 #. :src: bpy.types.FluidDomainSettings.delete_in_obstacle
 msgid "Clear In Obstacle"
-msgstr "Xóa Bên Trong Trướng Ngại Vật"
+msgstr "Xóa Bên Trong Chướng Ngại Vật"
 
 #. :src: bpy.types.FluidDomainSettings.delete_in_obstacle
 msgid "Delete fluid inside obstacles"
@@ -27793,7 +27793,7 @@ msgstr "Độ mịn khá tốt và tốc độ cũng nhanh"
 #. :src: bpy.types.CyclesWorldSettings.volume_interpolation:'CUBIC'
 #. :src: bpy.types.VolumeDisplay.interpolation_method:'CUBIC'
 msgid "Cubic"
-msgstr "Lập Phương/Bậc Ba"
+msgstr "Lập Phương"
 
 #. :src: bpy.types.FluidDomainSettings.display_interpolation:'CUBIC'
 #. :src: bpy.types.CyclesMaterialSettings.volume_interpolation:'CUBIC'
@@ -27832,11 +27832,11 @@ msgstr "Độ dày đặc của khói hiển thị trong cổng nhìn"
 
 #. :src: bpy.types.FluidDomainSettings.dissolve_speed
 msgid "Dissolve Speed"
-msgstr "Tốc Độ Hòa Tan"
+msgstr "Tốc Độ Tiêu Tán"
 
 #. :src: bpy.types.FluidDomainSettings.dissolve_speed
 msgid "Determine how quickly the smoke dissolves (lower value makes smoke disappear faster)"
-msgstr "Xác định tốc độ khói tiêu tan (giá trị thấp sẽ làm cho khói biến mất nhanh hơn)"
+msgstr "Xác định tốc độ khói tiêu tán (giá trị thấp sẽ làm cho khói biến mất nhanh hơn)"
 
 #. :src: bpy.types.FluidDomainSettings.domain_resolution
 msgid "res"
@@ -27880,7 +27880,7 @@ msgstr "Xuất Khẩu Tập Lệnh Mantaflow"
 
 #. :src: bpy.types.FluidDomainSettings.export_manta_script
 msgid "Generate and export Mantaflow script from current domain settings during bake. This is only needed if you plan to analyze the cache (e.g. view grids, velocity vectors, particles) in Mantaflow directly (outside of Blender) after baking the simulation"
-msgstr "Sinh tạo và xuất khẩu tập lệnh Mantaflow từ các sắp đặt của phạm vi (*domain*) hiện tại, trong khi đang nướng. Cái này chỉ cần thiết nếu bạn dự định phân tích bộ đệm nhớ (chẳng hạn, xem khung lưới đồ thị, xem các véctơ vận tốc, hoặc xem các hạt) trực tiếp, nội trong Mantaflow, (bên ngoài Blender) sau khi nướng mô phỏng"
+msgstr "Sinh tạo và xuất khẩu tập lệnh Mantaflow từ các sắp đặt của phạm vi hiện tại trong khi nướng. Điều này chỉ cần thiết nếu bạn dự định phân tích bộ nhớ đệm (ví dụ: xem các khung lưới đồ thị, các vectơ vận tốc, các hạt) trực tiếp trong Mantaflow (bên ngoài Blender) sau khi nướng mô phỏng"
 
 #. :src: bpy.types.FluidDomainSettings.flame_grid
 msgid "Flame Grid"
@@ -27888,7 +27888,7 @@ msgstr "Khung Lưới Đồ Thị Lửa"
 
 #. :src: bpy.types.FluidDomainSettings.flame_grid
 msgid "Smoke flame grid"
-msgstr "Khung Lưới Đồ Thị lửa của khói"
+msgstr "Khung lưới đồ thị lửa của khói"
 
 #. :src: bpy.types.FluidDomainSettings.flame_ignition
 msgid "Minimum temperature of the flames (higher value results in faster rising flames)"
@@ -27924,7 +27924,7 @@ msgstr "Màu khói phát ra từ nhiên liệu cháy"
 #. :src: bpy.types.FluidDomainSettings.vorticity
 #: scripts/startup/bl_ui/properties_physics_fluid.py:457
 msgid "Vorticity"
-msgstr "Lốc Xoáy"
+msgstr "Độ Xoáy Dòng"
 
 #. :src: bpy.types.FluidDomainSettings.flame_vorticity
 msgid "Additional vorticity for the flames"
@@ -27937,7 +27937,7 @@ msgstr "Tỷ Số FLIP"
 
 #. :src: bpy.types.FluidDomainSettings.flip_ratio
 msgid "PIC/FLIP Ratio. A value of 1.0 will result in a completely FLIP based simulation. Use a lower value for simulations which should produce smaller splashes"
-msgstr "Tỷ số PIC/FLIP. Giá trị 1 sẽ làm cho sự mô phỏng hoàn toàn dựa trên FLIP. Dùng giá trị thấp hơn để mô phỏng tạo lượng bắn tóe ít hơn"
+msgstr "Tỷ lệ PIC [Particle-In-Cell: Hạt Trong Ô] / FLIP [FLuid Implicit Particle: Hạt Ngầm Định Chất Lỏng]. Giá trị 1.0 sẽ tạo ra một mô phỏng hoàn toàn dựa trên FLIP. Sử dụng giá trị thấp hơn cho những mô phỏng cần tạo ra các tia bắn tóe nhỏ hơn"
 
 #. :src: bpy.types.FluidDomainSettings.fluid_group
 msgid "Fluid Collection"
@@ -27945,7 +27945,7 @@ msgstr "Bộ Sưu Tập Chất Lỏng"
 
 #. :src: bpy.types.FluidDomainSettings.fluid_group
 msgid "Limit fluid objects to this collection"
-msgstr "Chỉ cho phép các đối tượng chất lỏng hoạt động trong nhóm này mà thôi"
+msgstr "Chỉ cho phép các đối tượng chất lỏng hoạt động trong bộ sưu tập này mà thôi"
 
 #. :src: bpy.types.FluidDomainSettings.force_collection
 msgid "Force Collection"
@@ -28078,27 +28078,27 @@ msgstr "Giới hạn trên của khoảng phạm vi nêu bật"
 
 #. :src: bpy.types.FluidDomainSettings.guide_alpha
 msgid "Guiding weight (higher value results in greater lag)"
-msgstr "Trọng lượng hướng dẫn (giá trị cao hơn sẽ làm cho độ chậm trễ lớn hơn)"
+msgstr "Trọng số dẫn hướng (giá trị cao hơn sẽ làm cho độ chậm trễ lớn hơn)"
 
 #. :src: bpy.types.FluidDomainSettings.guide_beta
 msgid "Guiding size (higher value results in larger vortices)"
-msgstr "Kích thước hướng dẫn (giá trị cao hơn sẽ tạo ra các lốc xoáy lớn hơn)"
+msgstr "Kích thước dẫn hướng (giá trị cao hơn sẽ tạo ra các lốc xoáy lớn hơn)"
 
 #. :src: bpy.types.FluidDomainSettings.guide_parent
 msgid "Use velocities from this object for the guiding effect (object needs to have fluid modifier and be of type domain))"
-msgstr "Sử dụng vận tốc từ đối tượng này để tạo hiệu ứng hướng dẫn (đối tượng cần phải có bộ điều chỉnh chất lỏng và phải là thể loại phạm vi)"
+msgstr "Sử dụng vận tốc từ đối tượng này để tạo hiệu ứng dẫn hướng (đối tượng cần phải có bộ điều chỉnh chất lỏng và phải là thể loại phạm vi)"
 
 #. :src: bpy.types.FluidDomainSettings.guide_source
 msgid "Guiding source"
-msgstr "Nguồn Hướng Dẫn"
+msgstr "Nguồn Dẫn Hướng"
 
 #. :src: bpy.types.FluidDomainSettings.guide_source
 msgid "Choose where to get guiding velocities from"
-msgstr "Chọn nguồn để lấy vận tốc hướng dẫn từ đó"
+msgstr "Chọn nguồn để lấy vận tốc dẫn hướng từ đó"
 
 #. :src: bpy.types.FluidDomainSettings.guide_source:'DOMAIN'
 msgid "Use a fluid domain for guiding (domain needs to be baked already so that velocities can be extracted). Guiding domain can be of any type (i.e. gas or liquid)"
-msgstr "Sử dụng phạm vi chất lỏng (*fluid domain*) để hướng dẫn (phạm vi (*domain*) cần phải được nướng trước đi đã, hầu cho chúng ta có thể trích xuất vận tốc ra được từ đó)."
+msgstr "Sử dụng một phạm vi chất lỏng để dẫn hướng (phạm vi cần phải được nướng trước để có thể trích xuất các vận tốc). Phạm vi dẫn hướng có thể thuộc bất cứ thể trạng nào (ví dụ: thể khí hay chất lỏng)"
 
 #. :src: bpy.types.FluidDomainSettings.guide_source:'EFFECTOR'
 #. :src: bpy.types.FluidModifier.fluid_type:'EFFECTOR'
@@ -28108,7 +28108,7 @@ msgstr "Bộ Tác Động"
 
 #. :src: bpy.types.FluidDomainSettings.guide_source:'EFFECTOR'
 msgid "Use guiding (effector) objects to create fluid guiding (guiding objects should be animated and baked once set up completely)"
-msgstr "Dùng các đối tượng dẫn hướng (bộ tác động) để tạo hướng đi cho chất lưu (các đối tượng dẫn hướng nên được hoạt họa và nướng sau khi đã thiết lập hoàn chỉnh)"
+msgstr "Sử dụng các đối tượng dẫn hướng (bộ tác động) để kiến tạo sự dẫn hướng cho chất lỏng (các đối tượng dẫn hướng cần phải được hoạt họa và nướng sau khi đã sắp đặt xong)"
 
 #. :src: bpy.types.FluidDomainSettings.guide_vel_factor
 #. :src: bpy.types.ParticleSettingsTextureSlot.velocity_factor
@@ -28119,7 +28119,7 @@ msgstr "Hệ Số Vận Tốc"
 
 #. :src: bpy.types.FluidDomainSettings.guide_vel_factor
 msgid "Guiding velocity factor (higher value results in greater guiding velocities)"
-msgstr "Hệ số vận tốc hướng dẫn (giá trị cao sẽ làm tăng tốc độ hướng dẫn)"
+msgstr "Hệ số vận tốc dẫn hướng (giá trị cao sẽ làm tăng tốc độ dẫn hướng)"
 
 #. :src: bpy.types.FluidDomainSettings.heat_grid
 msgid "Heat Grid"
@@ -28177,7 +28177,7 @@ msgstr "Máy Sinh Tạo Khung Lưới"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_generator
 msgid "Which particle level set generator to use"
-msgstr "Sử dụng máy sinh tạo bộ tầng hạt nào"
+msgstr "Chọn bộ máy tạo bề mặt chất lỏng từ các hạt để sử dụng"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_generator:'IMPROVED'
 #. :src: bpy.types.RigidBodyObject.mesh_source:'FINAL'
@@ -28186,11 +28186,11 @@ msgstr "Sử dụng máy sinh tạo bộ tầng hạt nào"
 #: scripts/startup/bl_ui/space_sequencer.py:2356
 #: scripts/startup/bl_ui/space_sequencer.py:2388
 msgid "Final"
-msgstr "Kết Thúc"
+msgstr "Cuối Cùng"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_generator:'IMPROVED'
 msgid "Use improved particle level set (slower but more precise and with mesh smoothening options)"
-msgstr "Sử dụng bộ tầng hạt cải tiến (chậm hơn, song chính xác hơn, và cho phép một số lựa chọn để làm mịn khung lưới)"
+msgstr "Sử dụng bộ máy tạo bề mặt chất lỏng từ các hạt cải tiến (chậm hơn nhưng chính xác hơn và có các tùy chọn làm mịn khung lưới)"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_generator:'UNION'
 #. :src: bpy.types.GizmoGroup.bl_region_type:'PREVIEW'
@@ -28219,11 +28219,11 @@ msgstr "Duyệt Trước"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_generator:'UNION'
 msgid "Use union particle level set (faster but lower quality)"
-msgstr "Sử dụng bộ tầng hạt hợp nhất (nhanh hơn song chất lượng kém hơn)"
+msgstr "Sử dụng bộ máy tạo bề mặt chất lỏng từ các hạt theo phương pháp hợp nhất làm một (nhanh hơn nhưng chất lượng thấp hơn)"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_particle_radius
 msgid "Particle radius factor (higher value results in larger (meshed) particles). Needs to be adjusted after changing the mesh scale"
-msgstr "Hệ số bán kính hạt (giá trị cao hơn sẽ làm tăng kích thước hạt (đã được tạo thành khung lưới). Cần phải được điều chỉnh sau mỗi lần thay đổi tỷ lệ của khung lưới"
+msgstr "Hệ số bán kính hạt (giá trị cao hơn sẽ tạo ra các hạt lớn hơn khi dựng thành khung lưới). Cần điều chỉnh lại sau khi thay đổi tỷ lệ khung lưới"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_scale
 msgid "Mesh scale"
@@ -28231,7 +28231,7 @@ msgstr "Tỷ Lệ Khung Lưới"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_scale
 msgid "The mesh simulation is scaled up by this factor (compared to the base resolution of the domain). For best meshing, it is recommended to adjust the mesh particle radius alongside this value"
-msgstr "Sự mô phỏng khung lưới sẽ được tỷ lệ hóa theo hệ số này (so sánh với độ phân giải cơ sở của phạm vi). Để đạt được sự thiết lập khung lưới tốt nhất, chúng ta nên điều chỉnh bán kính hạt của khung lưới đồng bộ với giá trị này"
+msgstr "Mô phỏng khung lưới được tăng tỷ lệ theo hệ số này (so với độ phân giải cơ sở của phạm vi). Để đạt kết quả tạo khung lưới tốt nhất thì nên điều chỉnh bán kính của các hạt dùng để tạo khung lưới chiểu theo giá trị này"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_smoothen_neg
 msgid "Smoothen Neg"
@@ -28239,7 +28239,7 @@ msgstr "Làm Mịn Âm"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_smoothen_neg
 msgid "Negative mesh smoothening"
-msgstr "Đảo ngược quá trình làm mịn khung lưới (làm mịn âm/tiêu cực)"
+msgstr "Làm mịn âm khung lưới"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_smoothen_pos
 msgid "Smoothen Pos"
@@ -28247,7 +28247,7 @@ msgstr "Làm Mịn Dương"
 
 #. :src: bpy.types.FluidDomainSettings.mesh_smoothen_pos
 msgid "Positive mesh smoothening"
-msgstr "Tăng mức làm mịn khung lưới (dương/tích cực)"
+msgstr "Làm mịn dương khung lưới"
 
 #. :src: bpy.types.FluidDomainSettings.noise_pos_scale
 msgid "Scale of noise (higher value results in larger vortices)"
@@ -28367,7 +28367,7 @@ msgstr "Hệ số chỉ số lượng hạt (giá trị cao sẽ làm tăng số
 
 #. :src: bpy.types.FluidDomainSettings.particle_radius
 msgid "Particle radius factor. Increase this value if the simulation appears to leak volume, decrease it if the simulation seems to gain volume"
-msgstr "Hệ số bán kính của hạt. Bạn có thể tăng cao giá trị này nếu thể tích có vẻ bị rò rỉ trong mô phỏng. Giảm giá trị này đi nếu mô phỏng dường như khuếch đại thể tích lên"
+msgstr "Hệ số bán kính hạt. Tăng giá trị này nếu mô phỏng có vẻ bị rò rỉ, gây mất thể tích, giảm nếu mô phỏng có vẻ tăng thêm thể tích"
 
 #. :src: bpy.types.FluidDomainSettings.particle_randomness
 #: scripts/startup/bl_ui/properties_freestyle.py:1122
@@ -28378,7 +28378,7 @@ msgstr "Độ Ngẫu Nhiên"
 
 #. :src: bpy.types.FluidDomainSettings.particle_randomness
 msgid "Randomness factor for particle sampling"
-msgstr "Ngẫu số dành cho việc lấy mẫu vật hạt"
+msgstr "Hệ số ngẫu nhiên dành cho việc lấy mẫu vật hạt"
 
 #. :src: bpy.types.FluidDomainSettings.particle_scale
 msgid "Particle scale"
@@ -28394,7 +28394,7 @@ msgstr "Độ Phân Giải Tối Đa"
 
 #. :src: bpy.types.FluidDomainSettings.resolution_max
 msgid "Resolution used for the fluid domain. Value corresponds to the longest domain side (resolution for other domain sides is calculated automatically)"
-msgstr "Độ phân giải sử dụng trong phạm vi của chất lỏng. Giá trị này tương ứng với cạnh dài nhất của phạm vi (độ phân giải cho các cạnh khác của phạm vi sẽ được tính toán tự động)"
+msgstr "Độ phân giải dùng cho phạm vi chất lỏng. Giá trị tương ứng với cạnh dài nhất của phạm vi (độ phân giải cho các cạnh khác của phạm vi được tính tự động)"
 
 #. :src: bpy.types.FluidDomainSettings.show_gridlines
 msgid "Gridlines"
@@ -28544,7 +28544,7 @@ msgstr "Lực Cản của Bong Bóng"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_bubble_drag
 msgid "Amount of drag force that moves bubbles along with the fluid (high value results in bubble movement mainly along with the fluid)"
-msgstr "Lượng lực kéo di chuyển bong bóng đi cùng với hướng của chất lỏng (giá trị cao dẫn đến chuyển động của bong bóng sẽ chủ yếu đi cùng hướng với chất lỏng)"
+msgstr "Lượng lực cản di chuyển bong bóng đi cùng với hướng của chất lỏng (giá trị cao dẫn đến chuyển động của bong bóng sẽ chủ yếu đi cùng hướng với chất lỏng)"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_combined_export
 msgid "Combined Export"
@@ -28608,7 +28608,7 @@ msgstr "Tuổi thọ thấp nhất có thể của hạt"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_max_energy
 msgid "Maximum Kinetic Energy Potential"
-msgstr "Ngưỡng Năng Lượng Động Học Tối Đa"
+msgstr "Ngưỡng Trên của Động Năng"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_max_energy
 msgid "Upper clamping threshold that indicates the fluid speed where cells no longer emit more particles (higher value results in generally less particles)"
@@ -28616,7 +28616,7 @@ msgstr "Ngưỡng hạn định trên, biểu thị tốc độ chất lỏng, m
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_max_trappedair
 msgid "Maximum Trapped Air Potential"
-msgstr "Tiềm Năng Không Khí Bị Lưu Giữ Lại Tối Đa"
+msgstr "Ngưỡng Trên của Túi Khí"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_max_trappedair
 msgid "Upper clamping threshold for marking fluid cells where air is trapped (higher value results in less marked cells)"
@@ -28624,7 +28624,7 @@ msgstr "Ngưỡng hạn định trên để đánh dấu các tế bào chất l
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_max_wavecrest
 msgid "Maximum Wave Crest Potential"
-msgstr "Tiềm Năng Đỉnh Sóng Tối Đa"
+msgstr "Ngưỡng Trên của Đỉnh Sóng"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_max_wavecrest
 msgid "Upper clamping threshold for marking fluid cells as wave crests (higher value results in less marked cells)"
@@ -28632,15 +28632,15 @@ msgstr "Ngưỡng hạn định trên để đánh dấu các tế bào chất l
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_min_energy
 msgid "Minimum Kinetic Energy Potential"
-msgstr "Ngưỡng Năng Lượng Động Học Tối Thiểu"
+msgstr "Ngưỡng Dưới của Động Năng"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_min_energy
 msgid "Lower clamping threshold that indicates the fluid speed where cells start to emit particles (lower values result in generally more particles)"
-msgstr "Ngưỡng hạn định dưới để ám chỉ tốc độ của chất lỏng mà tại đó các tế bào khởi công phát ra hạt (giá trị thấp hơn sẽ làm cho số lượng hạt, nói chung, nhiều hơn)"
+msgstr "Ngưỡng hạn định dưới để ám chỉ tốc độ của chất lỏng mà tại đó các tế bào bắt đầu phát ra hạt (giá trị thấp hơn sẽ làm cho số lượng hạt, nói chung, nhiều hơn)"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_min_trappedair
 msgid "Minimum Trapped Air Potential"
-msgstr "Tiềm Năng Không Khí Bị Lưu Giữ Lại Tối Thiểu"
+msgstr "Ngưỡng Dưới của Túi Khí"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_min_trappedair
 msgid "Lower clamping threshold for marking fluid cells where air is trapped (lower value results in more marked cells)"
@@ -28648,7 +28648,7 @@ msgstr "Ngưỡng hạn định dưới để đánh dấu các tế bào chất
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_min_wavecrest
 msgid "Minimum Wave Crest Potential"
-msgstr "Tiềm Năng Đỉnh Sóng Tối Thiểu"
+msgstr "Ngưỡng Dưới của Đỉnh Sóng"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_potential_min_wavecrest
 msgid "Lower clamping threshold for marking fluid cells as wave crests (lower value results in more marked cells)"
@@ -28665,19 +28665,19 @@ msgstr "Bán kính để tính toán tiềm năng cho mỗi tế bào (giá tr�
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_sampling_trappedair
 msgid "Trapped Air Sampling"
-msgstr "Mẫu Vật cho Bọt Nước"
+msgstr "Lấy Mẫu Túi Khí"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_sampling_trappedair
 msgid "Maximum number of particles generated per trapped air cell per frame"
-msgstr "Số lượng hạt tối đa sinh tạo cho mỗi tế bào bọt nước trên mỗi khung hình"
+msgstr "Số lượng hạt tối đa sinh tạo cho mỗi tế bào túi khí trên mỗi khung hình"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_sampling_wavecrest
 msgid "Wave Crest Sampling"
-msgstr "Mẫu Vật cho Ngọn Sóng"
+msgstr "Lấy Mẫu Vật Đỉnh Sóng"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_sampling_wavecrest
 msgid "Maximum number of particles generated per wave crest cell per frame"
-msgstr "Số lượng hạt tối đa cho mỗi ngọn sóng trên mỗi khung hình"
+msgstr "Số lượng hạt tối đa sinh tạo cho mỗi tế bào đỉnh sóng trên mỗi khung hình"
 
 #. :src: bpy.types.FluidDomainSettings.sndparticle_update_radius
 msgid "Update Radius"
@@ -28828,7 +28828,7 @@ msgstr "Bật các sắp đặt về khuếch tán trong chất lỏng (ví dụ
 
 #. :src: bpy.types.FluidDomainSettings.use_dissolve_smoke
 msgid "Dissolve Smoke"
-msgstr "Tiêu Tan Khói"
+msgstr "Tiêu Tán Khói"
 
 #. :src: bpy.types.FluidDomainSettings.use_dissolve_smoke
 msgid "Let smoke disappear over time"
@@ -28836,15 +28836,15 @@ msgstr "Để cho khói tan biến mất theo thời gian"
 
 #. :src: bpy.types.FluidDomainSettings.use_dissolve_smoke_log
 msgid "Logarithmic Dissolve"
-msgstr "Tiêu tan dùng thuật toán Loga"
+msgstr "Tiêu Tán theo Logarit"
 
 #. :src: bpy.types.FluidDomainSettings.use_dissolve_smoke_log
 msgid "Dissolve smoke in a logarithmic fashion. Dissolves quickly at first, but lingers longer"
-msgstr "Làm cho khói tiêu tan theo phương pháp của phép toán lôgarit. Mới đầu tan biến nhanh, song kéo dài lâu hơn"
+msgstr "Tiêu tán khói theo phương pháp lôgarit. Ban đầu tiêu tán nhanh, song lảng vảng lâu hơn"
 
 #. :src: bpy.types.FluidDomainSettings.use_flip_particles
 msgid "Create liquid particle system"
-msgstr "Kiến Tạo hệ thống hạt cho chất lỏng"
+msgstr "Kiến tạo hệ thống hạt cho chất lỏng"
 
 #. :src: bpy.types.FluidDomainSettings.use_foam_particles
 #: scripts/startup/bl_ui/properties_physics_fluid.py:961
@@ -28863,15 +28863,15 @@ msgstr "Phân Số Chướng Ngại Vật"
 
 #. :src: bpy.types.FluidDomainSettings.use_fractions
 msgid "Fractional obstacles improve and smoothen the fluid-obstacle boundary"
-msgstr "Phân số chướng ngại vật (không đầy đủ, phân tán, từng phần nhỏ mà thôi) nhằm cải thiện và làm mịn ranh giới chướng ngại vật của chất lỏng"
+msgstr "Các chướng ngại vật phân số giúp cải thiện và làm mịn ranh giới giữa chất lỏng và chướng ngại vật"
 
 #. :src: bpy.types.FluidDomainSettings.use_guide
 msgid "Use Guiding"
-msgstr "Sử Dụng Hướng Dẫn"
+msgstr "Sử Dụng Dẫn Hướng"
 
 #. :src: bpy.types.FluidDomainSettings.use_guide
 msgid "Enable fluid guiding"
-msgstr "Bật hướng dẫn chất lỏng"
+msgstr "Bật dẫn hướng chất lỏng"
 
 #. :src: bpy.types.FluidDomainSettings.use_mesh
 msgid "Use Mesh"
@@ -28906,7 +28906,7 @@ msgstr "Véctơ Tốc Độ"
 
 #. :src: bpy.types.FluidDomainSettings.use_speed_vectors
 msgid "Caches velocities of mesh vertices. These will be used (automatically) when rendering with motion blur enabled"
-msgstr "Lưu vận tốc của các điểm đỉnh khung lưới vào bộ đệm nhớ. Chúng sẽ được sử dụng (tự động) khi kết xuất với chế độ làm nhòe mờ chuyển động"
+msgstr "Lưu các vận tốc điểm đỉnh khung lưới vào bộ nhớ đệm. Các vận tốc này sẽ được sử dụng (tự động) trong kết xuất khi tính năng làm nhòe mờ chuyển động được bật lên"
 
 #. :src: bpy.types.FluidDomainSettings.use_spray_particles
 #: scripts/startup/bl_ui/properties_physics_fluid.py:960
@@ -28999,7 +28999,7 @@ msgstr "Hình Tháp Nhọn"
 
 #. :src: bpy.types.FluidDomainSettings.vector_display_type:'NEEDLE'
 msgid "Display vectors as needles"
-msgstr "Hiển thị các véctơ như hình các cây kim"
+msgstr "Hiển thị các véctơ như các hình tháp nhọn"
 
 #. :src: bpy.types.FluidDomainSettings.vector_display_type:'STREAMLINE'
 msgid "Streamlines"
@@ -29145,19 +29145,19 @@ msgstr "Kiến tạo đối tượng va đập"
 #. :src: bpy.types.GPencilSculptSettings.guide
 #. :src: bpy.types.WM_OT_usd_import.import_guide
 msgid "Guide"
-msgstr "Hướng Dẫn"
+msgstr "Dẫn Hướng"
 
 #. :src: bpy.types.FluidEffectorSettings.effector_type:'GUIDE'
 msgid "Create guide object"
-msgstr "Kiến tạo đối tượng hướng dẫn"
+msgstr "Kiến tạo đối tượng dẫn hướng"
 
 #. :src: bpy.types.FluidEffectorSettings.guide_mode
 msgid "Guiding mode"
-msgstr "Chế độ hướng dẫn"
+msgstr "Chế độ dẫn hướng"
 
 #. :src: bpy.types.FluidEffectorSettings.guide_mode
 msgid "How to create guiding velocities"
-msgstr "Phương pháp kiến tạo vận tốc hướng dẫn"
+msgstr "Phương pháp kiến tạo vận tốc dẫn hướng"
 
 #. :src: bpy.types.FluidEffectorSettings.guide_mode:'MAXIMUM'
 #. :src: bpy.types.Screen.show_fullscreen
@@ -29185,7 +29185,7 @@ msgstr "Vượt Quyền"
 
 #. :src: bpy.types.FluidEffectorSettings.guide_mode:'OVERRIDE'
 msgid "Always write new guide velocities for every frame (each frame only contains current velocities from guiding objects)"
-msgstr "Luôn luôn ghi lại các vận tốc hướng dẫn (guide velocities) mới đối với mỗi một khung hình (mỗi khung hình chỉ chứa vận tốc hiện tại của các vật hướng dẫn (guiding objects))"
+msgstr "Luôn luôn ghi các vận tốc dẫn hướng mới cho mỗi khung hình (mỗi khung hình chỉ chứa các vận tốc hiện tại từ những đối tượng dẫn hướng)"
 
 #. :src: bpy.types.FluidEffectorSettings.guide_mode:'AVERAGED'
 msgid "Averaged"
@@ -29208,7 +29208,7 @@ msgstr "Số lần lấy mẫu bổ sung giữa các khung hình để cải thi
 
 #. :src: bpy.types.FluidEffectorSettings.surface_distance
 msgid "Additional distance around mesh surface to consider as effector"
-msgstr "Khoảng cách bổ sung xung quanh bề mặt khung lưới được coi là vùng của bộ tác động"
+msgstr "Khoảng cách bổ sung quanh bề mặt khung lưới được coi là vùng ảnh hưởng của bộ tác động"
 
 #. :src: bpy.types.FluidEffectorSettings.use_effector
 msgid "Control when to apply the effector"
@@ -29219,11 +29219,11 @@ msgstr "Điều khiển thời điểm áp dụng bộ tác động"
 #: scripts/startup/bl_ui/properties_physics_fluid.py:289
 #: scripts/startup/bl_ui/properties_physics_fluid.py:567
 msgid "Is Planar"
-msgstr "Là Bề Diện"
+msgstr "Là Mặt Phẳng"
 
 #. :src: bpy.types.FluidEffectorSettings.use_plane_init
 msgid "Treat this object as a planar, unclosed mesh"
-msgstr "Coi đối tượng này như một bề diện, khung lưới mở (không đóng kín)"
+msgstr "Coi đối tượng này như một khung lưới phẳng, mở (không đóng kín)"
 
 #. :src: bpy.types.FluidEffectorSettings.velocity_factor
 msgid "Multiplier of obstacle velocity"
@@ -29357,7 +29357,7 @@ msgstr "Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.FluidFlowSettings.density_vertex_group
 msgid "Name of vertex group which determines surface emission rate"
-msgstr "Tên của nhóm điểm đỉnh xác định lượng tần số phát khói trên bề mặt"
+msgstr "Tên của nhóm điểm đỉnh xác định tốc độ phát ra trên bề mặt"
 
 #. :src: bpy.types.FluidFlowSettings.flow_behavior
 msgid "Flow Behavior"
@@ -29415,7 +29415,7 @@ msgstr "Thêm lửa"
 
 #. :src: bpy.types.FluidFlowSettings.flow_type:'LIQUID'
 msgid "Add liquid"
-msgstr "Thêm Chất Lỏng"
+msgstr "Thêm chất lỏng"
 
 #. :src: bpy.types.FluidFlowSettings.fuel_amount
 msgid "Flame Rate"
@@ -29423,7 +29423,7 @@ msgstr "Tốc Độ Lửa"
 
 #. :src: bpy.types.FluidFlowSettings.noise_texture
 msgid "Texture that controls emission strength"
-msgstr "Chất liệu để điều khiển cường độ phát khói"
+msgstr "Chất liệu để điều khiển cường độ phát"
 
 #. :src: bpy.types.FluidFlowSettings.particle_size
 msgid "Particle size in simulation cells"
@@ -29440,7 +29440,7 @@ msgstr "Màu khói"
 
 #. :src: bpy.types.FluidFlowSettings.subframes
 msgid "Number of additional samples to take between frames to improve quality of fast moving flows"
-msgstr "Lượng mẫu vật gia tăng phải lấy thêm giữa các khung hình để cải tiến chất lượng của luồng khói đang di chuyển nhanh"
+msgstr "Lượng mẫu vật gia tăng phải lấy thêm giữa các khung hình để cải tiến chất lượng của luồng chảy đang di chuyển nhanh"
 
 #. :src: bpy.types.FluidFlowSettings.surface_distance
 #: scripts/startup/bl_ui/properties_physics_fluid.py:568
@@ -29449,7 +29449,7 @@ msgstr "Phát Trên Bề Mặt"
 
 #. :src: bpy.types.FluidFlowSettings.surface_distance
 msgid "Controls fluid emission from the mesh surface (higher value results in emission further away from the mesh surface"
-msgstr "Điều khiển sự phát chất lỏng ra từ bề mặt khung lưới (giá trị cao hơn dẫn đến khoảng cách phát ra khỏi bề mặt lưới xa hơn"
+msgstr "Điều khiển sự phát chất lỏng từ bề mặt khung lưới (giá trị càng cao thì vị trí phát càng xa bề mặt khung lưới)"
 
 #. :src: bpy.types.FluidFlowSettings.temperature
 msgid "Temperature Difference"
@@ -29516,7 +29516,7 @@ msgstr "Sử Dụng Dòng Chảy"
 
 #. :src: bpy.types.FluidFlowSettings.use_inflow
 msgid "Control when to apply fluid flow"
-msgstr "Khống chế thời điểm áp dụng dòng chảy"
+msgstr "Khống chế thời điểm áp dụng luồng chất lỏng"
 
 #. :src: bpy.types.FluidFlowSettings.use_initial_velocity
 #. :src: bpy.types.PHYSICS_PT_flow_initial_velocity
@@ -29539,12 +29539,12 @@ msgstr "Đặt kích thước hạt trong các ô mô phỏng hoặc dùng ô g�
 
 #. :src: bpy.types.FluidFlowSettings.use_plane_init
 msgid "Treat this object as a planar and unclosed mesh. Fluid will only be emitted from the mesh surface and based on the surface emission value"
-msgstr "Coi đối tượng này như một bề diện và khung lưới mở (*không đóng kín*). Chất lỏng sẽ chỉ được phát ra từ bề mặt khung lưới mà thôi và dựa trên giá trị phát xạ của bề mặt"
+msgstr "Coi đối tượng này như một khung lưới phẳng và không khép kín. Chất lỏng sẽ chỉ được phát ra từ bề mặt khung lưới và dựa trên giá trị phát ra của bề mặt"
 
 #. :src: bpy.types.FluidFlowSettings.use_texture
 #. :src: bpy.types.Brush.use_paint_image
 msgid "Use Texture"
-msgstr "Chất Liệu"
+msgstr "Sử Dụng Chất Liệu"
 
 #. :src: bpy.types.FluidFlowSettings.use_texture
 msgid "Use a texture to control emission strength"
@@ -29561,7 +29561,7 @@ msgstr "Tốc độ bổ sung cho thời điểm khởi đầu, trong hướng X
 
 #. :src: bpy.types.FluidFlowSettings.velocity_factor
 msgid "Multiplier of source velocity passed to fluid (source velocity is non-zero only if object is moving)"
-msgstr "Số nhân của tốc độ nguồn được đưa sang cho chất lỏng (tốc độ nguồn sẽ khác 0 nếu đối tượng chuyển động)"
+msgstr "Số nhân của tốc độ nguồn được đưa sang cho chất lỏng (tốc độ nguồn chỉ khác 0 nếu đối tượng đang chuyển động)"
 
 #. :src: bpy.types.FluidFlowSettings.velocity_normal
 msgid "Amount of normal directional velocity"
@@ -29574,7 +29574,7 @@ msgstr "Lượng vận tốc ngẫu nhiên"
 #. :src: bpy.types.FluidFlowSettings.volume_density
 #: scripts/startup/bl_ui/properties_physics_fluid.py:571
 msgid "Volume Emission"
-msgstr "Thể Tích Phát Sinh"
+msgstr "Phát Sinh trong Thể Tích"
 
 #. :src: bpy.types.FluidFlowSettings.volume_density
 msgid "Controls fluid emission from within the mesh (higher value results in greater emissions from inside the mesh)"
@@ -29587,7 +29587,7 @@ msgstr "Bộ Đường Nét Freestyle"
 
 #. :src: bpy.types.FreestyleLineSet
 msgid "Line set for associating lines and style parameters"
-msgstr "Bộ đường nét liên quan đến các tham số về đường nét và phong cách"
+msgstr "Bộ đường nét dùng để liên kết các đường nét với các tham số phong cách"
 
 #. :src: bpy.types.FreestyleLineSet.collection
 #. :src: bpy.types.LineartGpencilModifier.source_collection
@@ -29650,7 +29650,7 @@ msgstr "Một bộ sưu tập các đối tượng làm cơ sở cho việc lự
 
 #. :src: bpy.types.FreestyleLineSet.collection_negation
 msgid "Collection Negation"
-msgstr "Đảo Bộ Sưu Tập"
+msgstr "Phủ Định Bộ Sưu Tập"
 
 #. :src: bpy.types.FreestyleLineSet.collection_negation
 msgid "Specify either inclusion or exclusion of feature edges belonging to a collection of objects"
@@ -29664,7 +29664,7 @@ msgstr "Bao Gồm"
 
 #. :src: bpy.types.FreestyleLineSet.collection_negation:'INCLUSIVE'
 msgid "Select feature edges belonging to some object in the group"
-msgstr "Chọn các nét viền hình thể trực thuộc một nhóm đối tượng nào đó"
+msgstr "Chọn các nét viền hình thể trực thuộc một đối tượng nào đó trong nhóm"
 
 #. :src: bpy.types.FreestyleLineSet.collection_negation:'EXCLUSIVE'
 #. :src: bpy.types.FreestyleLineSet.edge_type_negation:'EXCLUSIVE'
@@ -29714,7 +29714,7 @@ msgstr "Chọn nét viền hình thể thỏa mãn những điều kiện kiểu
 
 #. :src: bpy.types.FreestyleLineSet.edge_type_negation:'EXCLUSIVE'
 msgid "Select feature edges not satisfying the given edge type conditions"
-msgstr "Chọn nét viền hình thể không thỏa mãn tính chất loại nét cạnh đã cho"
+msgstr "Chọn nét viền hình thể không thỏa mãn những điều kiện kiểu nét cạnh đã cho"
 
 #. :src: bpy.types.FreestyleLineSet.exclude_border
 #. :src: bpy.types.FreestyleLineSet.select_border
@@ -29889,7 +29889,7 @@ msgstr "Lựa Chọn theo Bộ Sưu Tập"
 
 #. :src: bpy.types.FreestyleLineSet.select_by_collection
 msgid "Select feature edges based on a collection of objects"
-msgstr "Chọn các cạnh viền hình thể dựa trên bộ sưu tập của đối tượng"
+msgstr "Chọn các cạnh viền hình thể dựa trên một bộ sưu tập các đối tượng"
 
 #. :src: bpy.types.FreestyleLineSet.select_by_edge_types
 msgid "Selection by Edge Types"
@@ -29909,7 +29909,7 @@ msgstr "Chọn cạnh viền hình thể dựa trên các chỉ dấu cho mặt"
 
 #. :src: bpy.types.FreestyleLineSet.select_by_image_border
 msgid "Selection by Image Border"
-msgstr "Chọn theo Ranh Giới Hình Ảnh"
+msgstr "Lựa Chọn theo Ranh Giới Hình Ảnh"
 
 #. :src: bpy.types.FreestyleLineSet.select_by_image_border
 msgid "Select feature edges by image border (less memory consumption)"
@@ -29917,7 +29917,7 @@ msgstr "Chọn cạnh viền hình thể dựa vào ranh giới hình ảnh (dù
 
 #. :src: bpy.types.FreestyleLineSet.select_by_visibility
 msgid "Selection by Visibility"
-msgstr "Chọn theo Tầm Nhìn"
+msgstr "Lựa Chọn theo Tầm Nhìn"
 
 #. :src: bpy.types.FreestyleLineSet.select_by_visibility
 msgid "Select feature edges based on visibility"
@@ -29925,19 +29925,19 @@ msgstr "Chọn cạnh viền hình thể dựa vào tầm nhìn"
 
 #. :src: bpy.types.FreestyleLineSet.select_contour
 msgid "Select contours (outer silhouettes of each object)"
-msgstr "Chọn đường công-tua (đường viền bóng hình của mỗi đối tượng)"
+msgstr "Chọn đường công-tua (đường viền hình bóng của mỗi đối tượng)"
 
 #. :src: bpy.types.FreestyleLineSet.select_crease
 msgid "Select crease edges (those between two faces making an angle smaller than the Crease Angle)"
-msgstr "Chọn cạnh đã miết (những cạnh nằm giữa hai mặt, tạo nên một góc độ nhỏ hơn Góc Độ Nếp Gấp)"
+msgstr "Chọn cạnh nếp gấp (những cạnh nằm giữa hai mặt, tạo nên một góc độ nhỏ hơn Góc Độ Nếp Gấp)"
 
 #. :src: bpy.types.FreestyleLineSet.select_edge_mark
 msgid "Select edge marks (edges annotated by Freestyle edge marks)"
-msgstr "Chọn các dấu mốc cạnh (các cạnh đã được chú thích bởi các chỉ dấu cạnh Freestyle)"
+msgstr "Chọn các chỉ dấu cạnh (các cạnh đã được chú thích bởi các chỉ dấu cạnh Freestyle)"
 
 #. :src: bpy.types.FreestyleLineSet.select_external_contour
 msgid "Select external contours (outer silhouettes of occluding and occluded objects)"
-msgstr "Chọn đường viền ngoài (đường viền bóng hình của đối tượng che khuất và đối tượng bị che khuất)"
+msgstr "Chọn đường viền ngoài (đường viền hình bóng của đối tượng che khuất và đối tượng bị che khuất)"
 
 #. :src: bpy.types.FreestyleLineSet.select_material_boundary
 msgid "Select edges at material boundaries"
@@ -29949,7 +29949,7 @@ msgstr "Chọn các lằn gợn và thung lũng (đường ranh giới giữa c�
 
 #. :src: bpy.types.FreestyleLineSet.select_silhouette
 msgid "Select silhouettes (edges at the boundary of visible and hidden faces)"
-msgstr "Chọn bóng hình (các cạnh nằm ở ranh giới của các mặt ẩn hình và hữu hình)"
+msgstr "Chọn hình bóng (các cạnh nằm ở ranh giới của các mặt ẩn hình và hữu hình)"
 
 #. :src: bpy.types.FreestyleLineSet.select_suggestive_contour
 msgid "Select suggestive contours (almost silhouette/contour edges)"
@@ -29999,7 +29999,7 @@ msgstr "Mô-Đun Freestyle"
 
 #. :src: bpy.types.FreestyleModuleSettings
 msgid "Style module configuration for specifying a style module"
-msgstr "Cấu hình mô-đun Phong Cách Tự Do (PCTD) để xác định một mô-đun phong cách"
+msgstr "Cấu hình mô-đun phong cách để xác định một mô-đun phong cách"
 
 #. :src: bpy.types.FreestyleModuleSettings.script
 msgid "Style Module"
@@ -30080,7 +30080,7 @@ msgstr "Sắp Đặt Freestyle"
 
 #. :src: bpy.types.FreestyleSettings
 msgid "Freestyle settings for a ViewLayer data-block"
-msgstr "Các sắp đặt về Freestyle cho một khối dữ liệu Tầng Lớp Góc Nhìn"
+msgstr "Các sắp đặt về Freestyle cho một khối dữ liệu Tầng Góc Nhìn"
 
 #. :src: bpy.types.FreestyleSettings.as_render_pass
 #: scripts/startup/bl_ui/properties_freestyle.py:153
@@ -30128,7 +30128,7 @@ msgstr "Góc Độ Nếp Gấp"
 
 #. :src: bpy.types.FreestyleSettings.crease_angle
 msgid "Angular threshold for detecting crease edges"
-msgstr "Giới hạn góc độ để phát hiện các cạnh được miết"
+msgstr "Giới hạn góc độ để phát hiện các cạnh nếp gấp"
 
 #. :src: bpy.types.FreestyleSettings.kr_derivative_epsilon
 msgid "Kr Derivative Epsilon"
@@ -30180,7 +30180,7 @@ msgstr "Bán kính hình cầu để tính toán độ cong"
 #. :src: bpy.types.CYCLES_OBJECT_PT_visibility_culling
 #. :src: bpy.types.CYCLES_RENDER_PT_simplify_culling
 msgid "Culling"
-msgstr "Loại Trừ"
+msgstr "Loại Bỏ"
 
 #. :src: bpy.types.FreestyleSettings.use_culling
 msgid "If enabled, out-of-view edges are ignored"
@@ -30221,7 +30221,7 @@ msgstr "Cho phép vẽ đường công-tua gợi ý"
 #. :src: bpy.types.FreestyleSettings.use_view_map_cache
 #: scripts/startup/bl_ui/properties_freestyle.py:152
 msgid "View Map Cache"
-msgstr "Bộ Đệm Nhớ Ánh Xạ Khung Nhìn"
+msgstr "Bộ Nhớ Đệm Ánh Xạ Khung Nhìn"
 
 #. :src: bpy.types.FreestyleSettings.use_view_map_cache
 msgid "Keep the computed view map and avoid recalculating it if mesh geometry is unchanged"
@@ -30246,7 +30246,7 @@ msgstr "Dữ Liệu về các điểm của đường cong"
 
 #. :src: bpy.types.GPencilEditCurve.select
 msgid "Curve is selected for viewport editing"
-msgstr "Đường cong được chọn để biên soạn trong cổng nhìn"
+msgstr "Đường cong được chọn cho biên tập trong cổng nhìn"
 
 #. :src: bpy.types.GPencilEditCurvePoint.point_index
 #: source/blender/nodes/geometry/nodes/node_geo_curve_topology_curve_of_point.cc:12
@@ -30362,7 +30362,7 @@ msgstr "Khung khóa bình thường, tức các tư thế chủ chốt"
 #. :src: bpy.types.ToolSettings.keyframe_type:'BREAKDOWN'
 #: source/blender/editors/armature/pose_slide.cc:903
 msgid "Breakdown"
-msgstr "Phân Tích"
+msgstr "Tư Thế Trung Gian"
 
 #. :src: bpy.types.GPencilFrame.keyframe_type:'BREAKDOWN'
 #. :src: bpy.types.GreasePencil.onion_keyframe_type:'BREAKDOWN'
@@ -30399,7 +30399,7 @@ msgstr "Cường Điệu"
 #. :src: bpy.types.GPencilFrame.keyframe_type:'EXTREME'
 #. :src: bpy.types.GreasePencil.onion_keyframe_type:'EXTREME'
 msgid "An 'extreme' pose, or some other purpose as needed"
-msgstr "Tư thế 'cao trào', hoặc vì mục đích khác theo nhu cầu"
+msgstr "Tư thế 'cường điệu', hoặc vì mục đích khác theo nhu cầu"
 
 #. :src: bpy.types.GPencilFrame.keyframe_type:'JITTER'
 #. :src: bpy.types.GreasePencil.onion_keyframe_type:'JITTER'
@@ -30441,7 +30441,7 @@ msgstr "Khung hình đã được chọn để biên soạn trong Bảng Hành �
 
 #. :src: bpy.types.GPencilFrame.strokes
 msgid "Freehand curves defining the sketch on this frame"
-msgstr "Đồ thị nét vẽ tự do xác định bản phác họa trên khung hình này"
+msgstr "Các đường cong nét vẽ tự do xác định bản phác họa trên khung hình này"
 
 #. :src: bpy.types.GPencilFrames
 #. :src: bpy.types.GPencilStrokes
@@ -30475,7 +30475,7 @@ msgstr "Đường cong tùy chỉnh để điều khiển nội suy 'trình tự
 #. :src: bpy.types.GPENCIL_OT_move_to_layer.layer
 #. :src: bpy.types.GREASE_PENCIL_OT_layer_active.layer
 msgid "Grease Pencil Layer"
-msgstr "Tầng Bút Chì Dầu"
+msgstr "Tầng Lớp Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilLayer
 msgid "Collection of related sketches"
@@ -30489,7 +30489,7 @@ msgstr "Khung Hình đang Hoạt Động"
 
 #. :src: bpy.types.GPencilLayer.active_frame
 msgid "Frame currently being displayed for this layer"
-msgstr "Khung hình đang được hiển thị cho tầng này"
+msgstr "Khung hình đang được hiển thị cho tầng lớp này"
 
 #. :src: bpy.types.GPencilLayer.annotation_hide
 msgid "Set annotation Visibility"
@@ -30503,7 +30503,7 @@ msgstr "Màu Sau"
 #. :src: bpy.types.GPencilLayer.annotation_onion_after_color
 #. :src: bpy.types.GreasePencil.after_color
 msgid "Base color for ghosts after the active frame"
-msgstr "Màu chủ đạo cho các hình ảo ảnh sau khung hình hiện tại"
+msgstr "Màu chủ đạo cho các hình ảo ảnh sau khung hình đang hoạt động"
 
 #. :src: bpy.types.GPencilLayer.annotation_onion_after_range
 #. :src: bpy.types.GreasePencil.ghost_after_range
@@ -30524,7 +30524,7 @@ msgstr "Màu Trước"
 #. :src: bpy.types.GPencilLayer.annotation_onion_before_color
 #. :src: bpy.types.GreasePencil.before_color
 msgid "Base color for ghosts before the active frame"
-msgstr "Màu chủ đạo cho các hình ảo ảnh trước khung hình hiện tại"
+msgstr "Màu chủ đạo cho các hình ảo ảnh trước khung hình đang hoạt động"
 
 #. :src: bpy.types.GPencilLayer.annotation_onion_before_range
 #. :src: bpy.types.GreasePencil.ghost_before_range
@@ -30588,15 +30588,15 @@ msgstr "Ánh Sáng Mạnh"
 
 #. :src: bpy.types.GPencilLayer.channel_color
 msgid "Custom Channel Color"
-msgstr "Màu Kênh Tùy Chọn"
+msgstr "Màu Kênh Tùy Chỉnh"
 
 #. :src: bpy.types.GPencilLayer.channel_color
 msgid "Custom color for animation channel in Dopesheet"
-msgstr "Màu tùy chọn dành cho kênh hoạt họa trong Bảng Hành Động"
+msgstr "Màu tùy chỉnh cho kênh hoạt họa trong Bảng Hành Động"
 
 #. :src: bpy.types.GPencilLayer.color
 msgid "Color for all strokes in this layer"
-msgstr "Màu sắc cho toàn bộ các đường nét trong tầng lớp này"
+msgstr "Màu sắc cho toàn bộ các nét vẽ trong tầng lớp này"
 
 #. :src: bpy.types.GPencilLayer.frames
 #. :src: bpy.types.GreasePencil.onion_mode:'ABSOLUTE'
@@ -30623,11 +30623,11 @@ msgstr "Số/Khung Hình"
 
 #. :src: bpy.types.GPencilLayer.frames
 msgid "Sketches for this layer on different frames"
-msgstr "Phác họa cho tầng này trên các khung hình khác"
+msgstr "Các bản phác họa của tầng lớp này trên các khung hình khác nhau"
 
 #. :src: bpy.types.GPencilLayer.hide
 msgid "Set layer Visibility"
-msgstr "Đặt Tầm Nhìn của tầng"
+msgstr "Đặt Tầm Nhìn của tầng lớp"
 
 #. :src: bpy.types.GPencilLayer.info
 #. :src: bpy.types.ArrayGpencilModifier.layer
@@ -30679,7 +30679,7 @@ msgstr "Đặt Tầm Nhìn của tầng"
 #. :src: bpy.types.GreasePencilWeightAngleModifier.layer_filter
 #. :src: bpy.types.GreasePencilWeightProximityModifier.layer_filter
 msgid "Layer name"
-msgstr "Tên của tầng"
+msgstr "Tên của tầng lớp"
 
 #. :src: bpy.types.GPencilLayer.is_parented
 msgid "Is Parented"
@@ -30687,7 +30687,7 @@ msgstr "Có Phụ Huynh Không"
 
 #. :src: bpy.types.GPencilLayer.is_parented
 msgid "True when the layer parent object is set"
-msgstr "Giá trị 'Đúng' khi vật thể phụ huynh của tầng đã được sắp đặt"
+msgstr "Giá trị 'Đúng' khi đối tượng phụ huynh của tầng lớp đã được sắp đặt"
 
 #. :src: bpy.types.GPencilLayer.is_ruler
 msgid "Ruler"
@@ -30695,7 +30695,7 @@ msgstr "Thước Đo"
 
 #. :src: bpy.types.GPencilLayer.is_ruler
 msgid "This is a special ruler layer"
-msgstr "Đây là một tầng thước đo đặc biệt"
+msgstr "Đây là một tầng lớp thước đo đặc biệt"
 
 #. :src: bpy.types.GPencilLayer.line_change
 msgid "Thickness Change"
@@ -30703,13 +30703,13 @@ msgstr "Đổi Độ Dày"
 
 #. :src: bpy.types.GPencilLayer.line_change
 msgid "Thickness change to apply to current strokes (in pixels)"
-msgstr "Sự thay đổi chiều rộng để áp dụng cho nét hiện tại (điểm ảnh)"
+msgstr "Sự thay đổi độ dày để áp dụng cho các nét vẽ hiện tại (tính bằng điểm ảnh)"
 
 #. :src: bpy.types.GPencilLayer.location
 #. :src: bpy.types.OffsetGpencilModifier.location
 #. :src: bpy.types.GreasePencilOffsetModifier.location
 msgid "Values for change location"
-msgstr "Các giá trị dành cho sự thay đổi địa điểm"
+msgstr "Các giá trị dành cho sự thay đổi vị trí"
 
 #. :src: bpy.types.GPencilLayer.lock
 #. :src: bpy.types.IDOverrideLibraryPropertyOperation.flag:'LOCKED'
@@ -30721,7 +30721,7 @@ msgstr "Bị Khóa"
 
 #. :src: bpy.types.GPencilLayer.lock
 msgid "Protect layer from further editing and/or frame changes"
-msgstr "Bảo vệ tầng/khung hình khỏi bị chỉnh sửa hay thay đổi"
+msgstr "Bảo vệ tầng lớp khỏi bị biên soạn thêm và/hoặc bị thay đổi khung hình"
 
 #. :src: bpy.types.GPencilLayer.lock_frame
 msgid "Frame Locked"
@@ -30729,15 +30729,15 @@ msgstr "Khung Hình bị Khóa"
 
 #. :src: bpy.types.GPencilLayer.lock_frame
 msgid "Lock current frame displayed by layer"
-msgstr "Khóa khung hình hiện tại được hiển thị bởi tầng"
+msgstr "Khóa khung hình hiện tại được hiển thị bởi tầng lớp"
 
 #. :src: bpy.types.GPencilLayer.lock_material
 msgid "Disallow Locked Materials Editing"
-msgstr "Cấm Biên Soạn các Nguyên Vật Liệu đã Khóa"
+msgstr "Không Cho Biên Tập Nguyên Vật Liệu Bị Khóa"
 
 #. :src: bpy.types.GPencilLayer.lock_material
 msgid "Avoids editing locked materials in the layer"
-msgstr "Ngăn ngừa biên soạn các nguyên vật liệu đã bị khóa trong tầng lớp"
+msgstr "Tránh biên tập các nguyên vật liệu bị khóa trong tầng lớp này"
 
 #. :src: bpy.types.GPencilLayer.mask_layers
 msgid "List of Masking Layers"
@@ -30749,7 +30749,7 @@ msgstr "Ma trận biến hóa đảo nghịch của phụ huynh"
 
 #. :src: bpy.types.GPencilLayer.matrix_inverse_layer
 msgid "Matrix Layer Inverse"
-msgstr "Đảo Nghịch Tầng Lớp Ma Trận"
+msgstr "Ma Trận Nghịch Đảo của Tầng Lớp"
 
 #. :src: bpy.types.GPencilLayer.matrix_inverse_layer
 msgid "Local Layer transformation inverse matrix"
@@ -30757,7 +30757,7 @@ msgstr "Ma trận đảo nghịch biến hóa của Tầng Lớp Cục Bộ"
 
 #. :src: bpy.types.GPencilLayer.matrix_layer
 msgid "Matrix Layer"
-msgstr "Tầng Lớp Ma Trận"
+msgstr "Ma Trận của Tầng Lớp"
 
 #. :src: bpy.types.GPencilLayer.matrix_layer
 msgid "Local Layer transformation matrix"
@@ -30765,7 +30765,7 @@ msgstr "Ma trận biến hóa của Tầng Lớp Cục Bộ"
 
 #. :src: bpy.types.GPencilLayer.opacity
 msgid "Layer Opacity"
-msgstr "Độ Đục của Tầng"
+msgstr "Độ Đục của Tầng Lớp"
 
 #. :src: bpy.types.GPencilLayer.parent
 #. :src: bpy.types.Object.parent
@@ -30780,14 +30780,14 @@ msgstr "Xương Phụ Huynh"
 #. :src: bpy.types.GPencilLayer.parent_bone
 #. :src: bpy.types.Object.parent_bone
 msgid "Name of parent bone in case of a bone parenting relation"
-msgstr "Tên của xương phụ huynh trong trường hợp có quan hệ cha con"
+msgstr "Tên của xương phụ huynh trong quan hệ phụ huynh theo xương"
 
 #. :src: bpy.types.GPencilLayer.parent_type
 #. :src: bpy.types.Object.parent_type
 #. :src: bpy.types.MaskParent.type
 #. :src: bpy.types.ARMATURE_OT_parent_set.type
 msgid "Parent Type"
-msgstr "Loại Phụ Huynh"
+msgstr "Thể Loại Phụ Huynh"
 
 #. :src: bpy.types.GPencilLayer.parent_type
 #. :src: bpy.types.Object.parent_type
@@ -30796,11 +30796,11 @@ msgstr "Loại quan hệ phụ huynh"
 
 #. :src: bpy.types.GPencilLayer.parent_type:'OBJECT'
 msgid "The layer is parented to an object"
-msgstr "Tầng có một vật thể làm phụ huynh"
+msgstr "Tầng lớp được phụ huynh hóa theo một đối tượng (đối tượng làm phụ huynh)"
 
 #. :src: bpy.types.GPencilLayer.parent_type:'BONE'
 msgid "The layer is parented to a bone"
-msgstr "Tầng có một xương làm phụ huynh"
+msgstr "Tầng lớp được phụ huynh hóa theo một xương (xương làm phụ huynh)"
 
 #. :src: bpy.types.GPencilLayer.pass_index
 #. :src: bpy.types.Material.pass_index
@@ -30828,7 +30828,7 @@ msgstr "Các giá trị dành cho sự thay đổi trong tỷ lệ"
 #. :src: bpy.types.GPencilLayer.select
 #. :src: bpy.types.MaskLayer.select
 msgid "Layer is selected for editing in the Dope Sheet"
-msgstr "Tầng được chọn để biên soạn trong Bảng Hành Động"
+msgstr "Tầng lớp được chọn để biên soạn trong Bảng Hành Động"
 
 #. :src: bpy.types.GPencilLayer.show_in_front
 #. :src: bpy.types.Object.show_in_front
@@ -30886,7 +30886,7 @@ msgstr "Hiển thị các ảo ảnh vỏ hành chú thích trước và sau khu
 #. :src: bpy.types.OBJECT_OT_gpencil_add.use_lights
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.use_lights
 msgid "Use Lights"
-msgstr "Sử Dụng Ánh Sáng"
+msgstr "Sử Dụng Nguồn Sáng"
 
 #. :src: bpy.types.GPencilLayer.use_lights
 msgid "Enable the use of lights on stroke and fill materials"
@@ -30908,7 +30908,7 @@ msgstr "Hiển thị các ảo ảnh vỏ hành trước và sau khung hình hi�
 
 #. :src: bpy.types.GPencilLayer.use_solo_mode
 msgid "Solo Mode"
-msgstr "Chế Độ Độc Tấu"
+msgstr "Chế Độ Đơn Lập"
 
 #. :src: bpy.types.GPencilLayer.use_solo_mode
 msgid "In Draw Mode only display layers with keyframe in current frame"
@@ -30924,7 +30924,7 @@ msgstr "Bao gồm các tầng lớp màn chắn lọc khi kết xuất tầng l�
 
 #. :src: bpy.types.GPencilLayer.vertex_paint_opacity
 msgid "Vertex Paint Opacity"
-msgstr "Độ đục của Sơn Điểm Đỉnh"
+msgstr "Độ Đục Sơn Điểm Đỉnh"
 
 #. :src: bpy.types.GPencilLayer.vertex_paint_opacity
 #. :src: bpy.types.View3DOverlay.gpencil_vertex_paint_opacity
@@ -30937,7 +30937,7 @@ msgstr "Hệ số hòa trộn của Sơn Điểm Đỉnh"
 #: source/blender/blenkernel/intern/layer.cc:564
 #: source/blender/blenkernel/intern/scene.cc:247
 msgid "ViewLayer"
-msgstr "TầngGócNhìn"
+msgstr "Tầng Góc Nhìn"
 
 #. :src: bpy.types.GPencilLayer.viewlayer_render
 msgid "Only include Layer in this View Layer render output (leave blank to include always)"
@@ -30945,11 +30945,11 @@ msgstr "Chỉ bao gồm Tầng Lớp này trong đầu ra kết xuất của T�
 
 #. :src: bpy.types.GPencilLayerMask
 msgid "Grease Pencil Masking Layers"
-msgstr "Các Tầng Chắn Lọc của Bút Chì Dầu"
+msgstr "Các Tầng Lớp Chắn Lọc của Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilLayerMask
 msgid "List of Mask Layers"
-msgstr "Danh sách các Tầng Chắn Lọc"
+msgstr "Danh sách các Tầng Lớp Chắn Lọc"
 
 #. :src: bpy.types.GPencilLayerMask.hide
 msgid "Set mask Visibility"
@@ -30957,11 +30957,11 @@ msgstr "Đặt Tầm Nhìn của màn chắn lọc"
 
 #. :src: bpy.types.GPencilLayerMask.invert
 msgid "Invert mask"
-msgstr "Đảo Nghịch màn chắn lọc"
+msgstr "Đảo nghịch màn chắn lọc"
 
 #. :src: bpy.types.GPencilLayerMask.name
 msgid "Mask layer name"
-msgstr "Tên của tầng Màn Chắn Lọc"
+msgstr "Tên của tầng lớp Màn Chắn Lọc"
 
 #. :src: bpy.types.GPencilSculptGuide
 #, fuzzy
@@ -30970,7 +30970,7 @@ msgstr "Chế Độ Điêu Khắc Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilSculptGuide
 msgid "Guides for drawing"
-msgstr "Điều hướng cho quá trình vẽ"
+msgstr "Các đường hướng dẫn cho quá trình vẽ"
 
 #. :src: bpy.types.GPencilSculptGuide.angle
 msgid "Direction of lines"
@@ -31030,7 +31030,7 @@ msgstr "Tròn"
 
 #. :src: bpy.types.GPencilSculptGuide.type:'CIRCULAR'
 msgid "Use single point to create rings"
-msgstr "Sử dụng một điểm để kiến tạo những đường vành hình nhẫn (tròn)"
+msgstr "Sử dụng một điểm để kiến tạo các vòng tròn"
 
 #. :src: bpy.types.GPencilSculptGuide.type:'RADIAL'
 #. :src: bpy.types.Brush.cloth_force_falloff_type:'RADIAL'
@@ -31105,7 +31105,7 @@ msgstr "Đẳng Cự"
 
 #. :src: bpy.types.GPencilSculptGuide.type:'ISO'
 msgid "Grid allows isometric and vertical lines"
-msgstr "Khung lưới đồ thị đẳng cự (đồng kích thước) với các đường dọc"
+msgstr "Khung lưới đồ thị cho phép các đường đẳng cự và đường dọc"
 
 #. :src: bpy.types.GPencilSculptGuide.use_guide
 msgid "Use Guides"
@@ -31113,7 +31113,7 @@ msgstr "Sử Dụng Hướng Dẫn"
 
 #. :src: bpy.types.GPencilSculptGuide.use_guide
 msgid "Enable speed guides"
-msgstr "Bật hướng dẫn nhanh"
+msgstr "Bật hướng dẫn tốc độ"
 
 #. :src: bpy.types.GPencilSculptGuide.use_snapping
 #. :src: bpy.types.ToolSettings.use_snap_sequencer
@@ -31126,7 +31126,7 @@ msgstr "Cho phép bắt dính vào tùy chỉnh về góc độ hoặc khoảng 
 
 #. :src: bpy.types.GPencilSculptSettings
 msgid "GPencil Sculpt Settings"
-msgstr "Sắp Đặt của Bút Chì Dầu Dùng làm Bút Điêu Khắc"
+msgstr "Sắp Đặt Điêu Khắc Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilSculptSettings
 msgid "General properties for Grease Pencil stroke sculpting tools"
@@ -31134,7 +31134,7 @@ msgstr "Những tính chất chung dành cho các công cụ uốn nắn (điêu
 
 #. :src: bpy.types.GPencilSculptSettings.intersection_threshold
 msgid "Threshold for stroke intersections"
-msgstr "Giới hạn nét vẽ giao cắt"
+msgstr "Ngưỡng cho các chỗ giao cắt của nét vẽ"
 
 #. :src: bpy.types.GPencilSculptSettings.lock_axis
 msgid "Lock Axis"
@@ -31174,7 +31174,7 @@ msgstr "Căn chỉnh các nét vẽ vào định hướng của con trỏ 3D hi�
 
 #. :src: bpy.types.GPencilSculptSettings.multiframe_falloff_curve
 msgid "Custom curve to control falloff of brush effect by Grease Pencil frames"
-msgstr "Đường cong tự chỉnh để điều chỉnh suy giảm dần của đầu bút bằng các khung hình của Bút Chì Dầu"
+msgstr "Đường cong tùy chỉnh để điều khiển suy giảm dần của tác động đầu bút theo các khung hình của Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilSculptSettings.thickness_primitive_curve
 msgid "Custom curve to control primitive thickness"
@@ -31242,11 +31242,11 @@ msgstr "Đường cong vẽ bằng tay tự do xác định bộ phận của m�
 
 #. :src: bpy.types.GPencilStroke.bound_box_max
 msgid "Boundbox Max"
-msgstr "Tối Đa của Hộp Viền"
+msgstr "Khung Hộp Viền Cực Đại Khi"
 
 #. :src: bpy.types.GPencilStroke.bound_box_min
 msgid "Boundbox Min"
-msgstr "Tối Thiểu của Hộp Viền"
+msgstr "Khung Hộp Viền Cực Tiểu"
 
 #. :src: bpy.types.GPencilStroke.display_mode
 msgid "Coordinate space that stroke is in"
@@ -174405,7 +174405,7 @@ msgstr "Độ Đục: %3f"
 #: source/blender/editors/transform/transform_mode_maskshrinkfatten.cc:51
 #, python-format
 msgid "Feather Shrink/Fatten: %s"
-msgstr "Thu Hẹp/Nới Rộng Mép Nhòe: %3f"
+msgstr "Thu Hẹp/Nới Rộng Mép Nhòe: %s"
 
 #: source/blender/editors/transform/transform_mode_maskshrinkfatten.cc:54
 #, python-format

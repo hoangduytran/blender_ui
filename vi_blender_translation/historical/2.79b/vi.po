@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.79 (sub 1) (b'a22af1a84b3')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-26 21:44+0000\n"
+"PO-Revision-Date: 2026-10-27 14:45+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -17878,7 +17878,7 @@ msgstr "Hạn Chế Phạm Vi Khung Hình"
 
 #. :src: bpy.types.FModifier.use_restricted_range
 msgid "F-Curve Modifier is only applied for the specified frame range to help mask off effects in order to chain them"
-msgstr "Duy áp dụng Bộ Điều Chỉnh Đường Cong-F cho phạm vi khung hình xác định, để giúp che bớt hiệu ứng, hầu cho có thể móc nối chúng"
+msgstr "Duy áp dụng Bộ Điều Chỉnh Đường Cong-F cho phạm vi khung hình xác định, để giúp che chắn bớt hiệu ứng, hầu cho có thể móc nối dây chuyền chúng"
 
 #. :src: bpy.types.FModifierCycles
 msgid "Cycles F-Modifier"
@@ -18367,7 +18367,7 @@ msgstr "Lưu Luồng/Lượng"
 
 #. :src: bpy.types.FieldSettings.flow
 msgid "Convert effector force into air flow velocity"
-msgstr "Chuyển đổi lực của bộ tác động thành vận tốc gió thổi"
+msgstr "Chuyển đổi lực của bộ tác động thành vận tốc luồng không khí"
 
 #. :src: bpy.types.FieldSettings.guide_clump_amount
 #. :src: bpy.types.ParticleSettings.jitter_factor
@@ -18412,7 +18412,7 @@ msgstr "Hình dạng khóm"
 
 #. :src: bpy.types.FieldSettings.guide_free
 msgid "Guide-free time from particle life's end"
-msgstr "Khoảng thời gian không phụ thuộc vào sự dẫn dắt của đường cong, tính từ cuối vòng đời của hạt"
+msgstr "Khoảng thời gian không phụ thuộc vào sự dẫn hướng của đường cong, tính từ cuối vòng đời của hạt"
 
 #. :src: bpy.types.FieldSettings.guide_kink_amplitude
 #. :src: bpy.types.ParticleSettings.kink_amplitude
@@ -18488,7 +18488,7 @@ msgstr "Bím Tóc"
 
 #. :src: bpy.types.FieldSettings.guide_minimum
 msgid "The distance from which particles are affected fully"
-msgstr "Khoảng cách mà trong đó các hạt bị ảnh hưởng toàn phần"
+msgstr "Khoảng cách mà trong phạm vi đó các hạt chịu tác động hoàn toàn"
 
 #. :src: bpy.types.FieldSettings.harmonic_damping
 msgid "Harmonic Damping"
@@ -18622,7 +18622,7 @@ msgstr "Nabla"
 
 #. :src: bpy.types.FieldSettings.texture_nabla
 msgid "Defines size of derivative offset used for calculating gradient and curl"
-msgstr "Xác định kích thước của dịch chuyển đạo hàm được dùng để tính toán độ dốc và độ uốn quăn"
+msgstr "Xác định kích thước của dịch chuyển đạo hàm được sử dụng để tính toán độ dốc và độ uốn quăn"
 
 #. :src: bpy.types.FieldSettings.type
 msgid "Type of field"
@@ -22112,11 +22112,11 @@ msgstr "Loại quan hệ phụ huynh"
 
 #. :src: bpy.types.GPencilLayer.parent_type:'OBJECT'
 msgid "The layer is parented to an object"
-msgstr "Tầng lớp được phụ huynh hóa theo một đối tượng"
+msgstr "Tầng lớp được phụ huynh hóa theo một đối tượng (đối tượng làm phụ huynh)"
 
 #. :src: bpy.types.GPencilLayer.parent_type:'BONE'
 msgid "The layer is parented to a bone"
-msgstr "Tầng lớp được phụ huynh hóa theo một xương"
+msgstr "Tầng lớp được phụ huynh hóa theo một xương (xương làm phụ huynh)"
 
 #. :src: bpy.types.GPencilLayer.select
 #. :src: bpy.types.MaskLayer.select
@@ -92227,7 +92227,7 @@ msgstr "Màu khói phát ra từ nhiên liệu cháy"
 #. :src: bpy.types.SmokeDomainSettings.flame_vorticity
 #. :src: bpy.types.SmokeDomainSettings.vorticity
 msgid "Vorticity"
-msgstr "Độ Xoáy"
+msgstr "Độ Xoáy Dòng"
 
 #. :src: bpy.types.SmokeDomainSettings.flame_vorticity
 msgid "Additional vorticity for the flames"
@@ -116790,7 +116790,7 @@ msgstr "Thu Nhỏ/Phình To: %3f"
 #. :src: source/blender/editors/transform/transform.c:4788
 #, python-format
 msgid "Feather Shrink/Fatten: %s"
-msgstr "Thu Hẹp/Nới Rộng Mép Nhòe: %3f"
+msgstr "Thu Hẹp/Nới Rộng Mép Nhòe: %s"
 
 #. :src: source/blender/editors/transform/transform.c:4791
 #, python-format
