@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-10-28 14:29+0000\n"
+"PO-Revision-Date: 2026-10-28 14:54+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -57314,7 +57314,7 @@ msgstr "Hiển thị bộ điều chỉnh trong cổng nhìn"
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'GREASE_PENCIL_VERTEX_WEIGHT_PROXIMITY'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'VERTEX_WEIGHT_PROXIMITY'
 msgid "Vertex Weight Proximity"
-msgstr "Độ Tiếp Cận Thay Đổi Trọng Lượng Điểm Đỉnh"
+msgstr "Độ Tiếp Cận Thay Đổi Trọng Số Điểm Đỉnh"
 
 #. :src: bpy.types.Modifier.type:'GREASE_PENCIL_VERTEX_WEIGHT_PROXIMITY'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'GREASE_PENCIL_VERTEX_WEIGHT_PROXIMITY'
@@ -57389,33 +57389,33 @@ msgstr "Biến Dạng UV"
 #. :src: bpy.types.Modifier.type:'UV_WARP'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'UV_WARP'
 msgid "Transform the UV map using the difference between two objects"
-msgstr "Biến hóa bản đồ UV dùng khoảng chênh lệch giữa hai đối tượng"
+msgstr "Biến hóa ánh xạ UV dùng khoảng chênh lệch giữa hai đối tượng"
 
 #. :src: bpy.types.Modifier.type:'VERTEX_WEIGHT_EDIT'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'VERTEX_WEIGHT_EDIT'
 msgid "Vertex Weight Edit"
-msgstr "Biên Soạn Trọng Lượng Điểm Đỉnh"
+msgstr "Biên Soạn Trọng Số Điểm Đỉnh"
 
 #. :src: bpy.types.Modifier.type:'VERTEX_WEIGHT_EDIT'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'VERTEX_WEIGHT_EDIT'
 msgid "Modify of the weights of a vertex group"
-msgstr "Sửa đổi trọng lượng của một nhóm điểm đỉnh"
+msgstr "Sửa đổi trọng số của một nhóm điểm đỉnh"
 
 #. :src: bpy.types.Modifier.type:'VERTEX_WEIGHT_MIX'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'VERTEX_WEIGHT_MIX'
 msgid "Vertex Weight Mix"
-msgstr "Hòa Trộn Trọng Lượng Điểm Đỉnh"
+msgstr "Hòa Trộn Trọng Số Điểm Đỉnh"
 
 #. :src: bpy.types.Modifier.type:'VERTEX_WEIGHT_MIX'
 #. :src: bpy.types.VertexWeightMixModifier
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'VERTEX_WEIGHT_MIX'
 msgid "Mix the weights of two vertex groups"
-msgstr "Hòa trộn trọng lượng của hai nhóm điểm đỉnh"
+msgstr "Hòa trộn trọng số của hai nhóm điểm đỉnh"
 
 #. :src: bpy.types.Modifier.type:'VERTEX_WEIGHT_PROXIMITY'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'VERTEX_WEIGHT_PROXIMITY'
 msgid "Set the vertex group weights based on the distance to another target object"
-msgstr "Đặt trọng lượng nhóm điểm đỉnh dựa trên khoảng cách tới một đối tượng đích khác"
+msgstr "Đặt trọng số nhóm điểm đỉnh dựa trên khoảng cách tới một đối tượng đích khác"
 
 #. :src: bpy.types.Modifier.type:'GREASE_PENCIL_COLOR'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'GREASE_PENCIL_COLOR'
@@ -57495,7 +57495,7 @@ msgstr "Mảng"
 #. :src: bpy.types.Modifier.type:'ARRAY'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'ARRAY'
 msgid "Create copies of the shape with offsets"
-msgstr "Kiến Tạo các bản sao của hình dạng với dịch chuyển"
+msgstr "Kiến tạo các bản sao của hình dạng với dịch chuyển"
 
 #. :src: bpy.types.Modifier.type:'BEVEL'
 #. :src: bpy.types.ShaderNodeBevel
@@ -57623,7 +57623,7 @@ msgstr "Da"
 #. :src: bpy.types.Modifier.type:'SKIN'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'SKIN'
 msgid "Create a solid shape from vertices and edges, using the vertex radius to define the thickness"
-msgstr "Kiến Tạo hình dạng lập thể (khối đặc) từ các điểm đỉnh và các cạnh, dùng bán kính điểm đỉnh để xác định độ dày"
+msgstr "Kiến tạo hình dạng lập thể (khối đặc) từ các điểm đỉnh và các cạnh, dùng bán kính điểm đỉnh để xác định độ dày"
 
 #. :src: bpy.types.Modifier.type:'SOLIDIFY'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'SOLIDIFY'
@@ -57767,7 +57767,7 @@ msgstr "Bóp méo hình dạng dùng một đối tượng khung rối"
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'CAST'
 #: source/blender/modifiers/intern/MOD_cast.cc:503
 msgid "Cast"
-msgstr "Đúc Khuôn/Ngả Bóng"
+msgstr "Đúc Khuôn"
 
 #. :src: bpy.types.Modifier.type:'CAST'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'CAST'
@@ -57890,12 +57890,12 @@ msgstr "Thuyên chuyển sự chuyển động từ một khung lưới khác"
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'WARP'
 #: source/blender/modifiers/intern/MOD_warp.cc:468
 msgid "Warp"
-msgstr "Uốn Oằn/Kéo"
+msgstr "Kéo Nắn"
 
 #. :src: bpy.types.Modifier.type:'WARP'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'WARP'
 msgid "Warp parts of a mesh to a new location in a very flexible way thanks to 2 specified objects"
-msgstr "Uốn oằn/kéo các phần của khung lưới tới một vị trí mới một cách linh động, nhờ hai đối tượng chỉ định"
+msgstr "Kéo nắn các phần của khung lưới tới một vị trí mới một cách linh động, nhờ hai đối tượng chỉ định"
 
 #. :src: bpy.types.Modifier.type:'WAVE'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'WAVE'
@@ -65513,11 +65513,11 @@ msgstr "Các thể tích tử có giá trị lớn hơn sẽ nằm bên trong kh
 
 #. :src: bpy.types.WarpModifier
 msgid "Warp Modifier"
-msgstr "Bộ Điều Chỉnh Uốn Oằn"
+msgstr "Bộ Điều Chỉnh Kéo Nắn"
 
 #. :src: bpy.types.WarpModifier
 msgid "Warp modifier"
-msgstr "Bộ điều chỉnh uốn oằn"
+msgstr "Bộ điều chỉnh kéo nắn"
 
 #. :src: bpy.types.WarpModifier.bone_from
 msgid "Bone to transform from"
@@ -118272,11 +118272,11 @@ msgstr "Tăng lên để có khoảng cách dịch chuyển đồng đều"
 #: scripts/startup/bl_ui/space_view3d.py:1296
 msgctxt "Operator"
 msgid "Warp"
-msgstr "Uốn Oằn/Kéo"
+msgstr "Kéo Nắn/Kéo"
 
 #. :src: bpy.types.TRANSFORM_OT_vertex_warp
 msgid "Warp vertices around the cursor"
-msgstr "Uốn oằn các điểm đỉnh quanh con trỏ"
+msgstr "Kéo nắn các điểm đỉnh quanh con trỏ"
 
 #. :src: bpy.types.TRANSFORM_OT_vertex_warp.offset_angle
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_arc.cc:69
@@ -118285,15 +118285,15 @@ msgstr "Góc Độ Dịch Chuyển"
 
 #. :src: bpy.types.TRANSFORM_OT_vertex_warp.offset_angle
 msgid "Angle to use as the basis for warping"
-msgstr "Góc độ sử dụng làm cơ sở cho quá trình uốn oằn"
+msgstr "Góc độ sử dụng làm cơ sở cho quá trình kéo nắn"
 
 #. :src: bpy.types.TRANSFORM_OT_vertex_warp.warp_angle
 msgid "Warp Angle"
-msgstr "Góc Độ Uốn Oằn"
+msgstr "Góc Độ Kéo Nắn"
 
 #. :src: bpy.types.TRANSFORM_OT_vertex_warp.warp_angle
 msgid "Amount to warp about the cursor"
-msgstr "Lượng uốn oằn quanh con trỏ"
+msgstr "Lượng kéo nắn quanh con trỏ"
 
 #. :src: bpy.types.UILIST_OT_entry_move.direction:'UP'
 #. :src: bpy.types.UI_OT_rigify_list_entry_move.direction:'UP'
