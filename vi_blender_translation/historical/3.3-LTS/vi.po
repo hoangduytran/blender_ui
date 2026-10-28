@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-28 12:54+0000\n"
+"PO-Revision-Date: 2026-10-28 12:55+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -48259,7 +48259,7 @@ msgstr "Đường Dẫn"
 
 #. :src: bpy.types.KeyingSet.paths
 msgid "Keying Set Paths to define settings that get keyframed together"
-msgstr "Các Đường Dẫn Bộ Khóa nhằm xác định các sắp đặt sẽ được khóa hóa cùng với nhau"
+msgstr "Các Đường Dẫn Bộ Khóa nhằm xác định các sắp đặt sẽ được khung khóa hóa cùng với nhau"
 
 #. :src: bpy.types.KeyingSet.type_info
 msgid "Type Info"
@@ -48277,7 +48277,7 @@ msgstr "Chèn Thêm Khung Khóa - Chỉ Khi Cần Thiết"
 #. :src: bpy.types.KeyingSet.use_insertkey_needed
 #. :src: bpy.types.KeyingSetPath.use_insertkey_needed
 msgid "Only insert keyframes where they're needed in the relevant F-Curves"
-msgstr "Chỉ cộng thêm khung khóa tại những chỗ cần trong những Đường Cong-F thích hợp"
+msgstr "Chỉ chèn thêm khung khóa tại những chỗ cần trong những Đường Cong-F thích hợp mà thôi"
 
 #. :src: bpy.types.KeyingSet.use_insertkey_override_needed
 #. :src: bpy.types.KeyingSetPath.use_insertkey_override_needed
@@ -48287,7 +48287,7 @@ msgstr "Vượt Quyền Mặc Định Chèn Thêm Khung Khóa - Chỉ Khi Cần 
 #. :src: bpy.types.KeyingSet.use_insertkey_override_needed
 #. :src: bpy.types.KeyingSetPath.use_insertkey_override_needed
 msgid "Override default setting to only insert keyframes where they're needed in the relevant F-Curves"
-msgstr "Bỏ qua sắp đặt mặc định để chỉ chèn khung khóa ở những chỗ cần thiết trong các Đường Cong-F thích hợp mà thôi"
+msgstr "Vượt quyền sắp đặt mặc định để chỉ chèn khung khóa ở những chỗ cần thiết trong các Đường Cong-F thích hợp mà thôi"
 
 #. :src: bpy.types.KeyingSet.use_insertkey_override_visual
 #. :src: bpy.types.KeyingSetPath.use_insertkey_override_visual
@@ -48302,12 +48302,12 @@ msgstr "Vượt quyền sắp đặt mặc định để chèn thêm khung khóa
 #. :src: bpy.types.KeyingSet.use_insertkey_override_xyz_to_rgb
 #. :src: bpy.types.KeyingSetPath.use_insertkey_override_xyz_to_rgb
 msgid "Override F-Curve Colors - XYZ to RGB"
-msgstr "Bỏ Qua Màu của Đường Cong-F - XYZ Sang RGB"
+msgstr "Vượt Quyền Màu của Đường Cong-F - XYZ sang RGB"
 
 #. :src: bpy.types.KeyingSet.use_insertkey_override_xyz_to_rgb
 #. :src: bpy.types.KeyingSetPath.use_insertkey_override_xyz_to_rgb
 msgid "Override default setting to set color for newly added transformation F-Curves (Location, Rotation, Scale) to be based on the transform axis"
-msgstr "Bỏ qua sắp đặt mặc định để chỉ đặt màu sắc cho những Đường Cong-F biến hóa mới thêm vào (Vị Trí, Xoay Chiều, Tỷ Lệ) dựa trên trục biến hóa"
+msgstr "Vượt quyền sắp đặt mặc định để đặt màu sắc cho những Đường Cong-F biến hóa mới thêm vào (Vị Trí, Xoay Chiều, Tỷ Lệ) dựa trên trục biến hóa"
 
 #. :src: bpy.types.KeyingSet.use_insertkey_visual
 #. :src: bpy.types.KeyingSetPath.use_insertkey_visual
@@ -48327,7 +48327,7 @@ msgstr "Màu Đường Cong-F - XYZ sang RGB"
 #. :src: bpy.types.KeyingSet.use_insertkey_xyz_to_rgb
 #. :src: bpy.types.KeyingSetPath.use_insertkey_xyz_to_rgb
 msgid "Color for newly added transformation F-Curves (Location, Rotation, Scale) is based on the transform axis"
-msgstr "Màu cho những Đường Cong-F biến hóa mới được cộng thêm vào (Vị Trí, Xoay, Tỷ Lệ) dựa trên cơ sở trục biến hóa"
+msgstr "Màu cho những Đường Cong-F biến hóa mới được cộng thêm vào (Vị Trí, Xoay Chiều, Tỷ Lệ) dựa trên cơ sở trục biến hóa"
 
 #. :src: bpy.types.Available
 msgid "Insert a keyframe on each of the already existing F-Curves"
@@ -48339,11 +48339,11 @@ msgstr "Khả Dụng"
 
 #. :src: bpy.types.BUILTIN_KSI_BendyBones
 msgid "Insert a keyframe for each of the BBone shape properties"
-msgstr "Chèn thêm một khung khóa cho mỗi tính chất của hình dạng Xương-B"
+msgstr "Chèn thêm một khung khóa cho mỗi tính chất của hình dạng Xương-Dẻo"
 
 #. :src: bpy.types.BUILTIN_KSI_BendyBones
 msgid "BBone Shape"
-msgstr "Hình Dạng Xương-B"
+msgstr "Hình Dạng Xương-Dẻo"
 
 #. :src: bpy.types.BUILTIN_KSI_DeltaLocation
 msgid "Insert keyframes for additional location offset"
@@ -48351,7 +48351,7 @@ msgstr "Chèn thêm khung khóa cho những dịch chuyển thêm về vị trí
 
 #. :src: bpy.types.BUILTIN_KSI_DeltaRotation
 msgid "Insert keyframes for additional rotation offset"
-msgstr "Chèn thêm khung khóa cho những biến đổi về xoay chiều"
+msgstr "Chèn thêm khung khóa cho những dịch chuyển thêm về xoay chiều"
 
 #. :src: bpy.types.BUILTIN_KSI_DeltaRotation
 msgid "Delta Rotation"
