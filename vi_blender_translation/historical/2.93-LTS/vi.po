@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-28 14:08+0000\n"
+"PO-Revision-Date: 2026-10-28 14:13+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -47744,7 +47744,7 @@ msgstr "Nếu điểm đỉnh có nhiều cạnh nằm kề, nó sẽ bị vỏ 
 
 #. :src: bpy.types.MeshSkinVertex.use_root
 msgid "Vertex is a root for rotation calculations and armature generation, setting this flag does not clear other roots in the same mesh island"
-msgstr "Điểm đỉnh là gốc cho các tính toán về xoay chiều và sự sinh tạo khung rối. Việc bật cờ hiệu này không xóa các gốc khác trong cùng hải đảo khung lưới đi"
+msgstr "Điểm đỉnh là gốc cho các tính toán về xoay chiều và sự sinh tạo khung rối. Việc bật cờ hiệu này sẽ không xóa các gốc khác trong cùng hải đảo khung lưới đi"
 
 #. :src: bpy.types.MeshSkinVertexLayer
 msgid "Mesh Skin Vertex Layer"
@@ -47906,11 +47906,11 @@ msgstr "Điểm đỉnh trong khối dữ liệu của Khung Lưới"
 
 #. :src: bpy.types.MeshVertex.bevel_weight
 msgid "Weight used by the Bevel modifier 'Only Vertices' option"
-msgstr "Trọng lượng sử dụng bởi bộ điều chỉnh Bo Tròn/Vát, tùy chọn 'Duy Điểm Đỉnh'"
+msgstr "Trọng số sử dụng bởi bộ điều chỉnh Bo Tròn, tùy chọn 'Duy Điểm Đỉnh'"
 
 #. :src: bpy.types.MeshVertex.groups
 msgid "Weights for the vertex groups this vertex is member of"
-msgstr "Trọng lượng dành cho các nhóm điểm đỉnh mà điểm đỉnh này là một thành viên của nó"
+msgstr "Trọng số dành cho các nhóm điểm đỉnh mà điểm đỉnh này là một thành viên của nó"
 
 #. :src: bpy.types.MeshVertex.index
 msgid "Index of this vertex"
@@ -47991,11 +47991,11 @@ msgstr "Phần tử viên tròn trong khối dữ liệu Siêu Cầu"
 
 #. :src: bpy.types.MetaElement.hide
 msgid "Hide element"
-msgstr "Ẩn giấu thành phần"
+msgstr "Ẩn giấu phần tử"
 
 #. :src: bpy.types.MetaElement.rotation
 msgid "Normalized quaternion rotation"
-msgstr "Bình thường hóa sự xoay chiều Quatenion"
+msgstr "Xoay chiều Quaternion đã được bình thường hóa"
 
 #. :src: bpy.types.MetaElement.select
 msgid "Select element"
@@ -48020,7 +48020,7 @@ msgstr "Kích Thước X"
 #. :src: bpy.types.MetaElement.size_y
 #. :src: bpy.types.MetaElement.size_z
 msgid "Size of element, use of components depends on element type"
-msgstr "Kích thước phần tử, sự sử dụng các thành phần tùy thuộc vào thể loại của yếu tố"
+msgstr "Kích thước của phần tử; việc sử dụng các thành phần phụ thuộc vào kiểu phần tử"
 
 #. :src: bpy.types.MetaElement.size_z
 msgid "Size Z"
@@ -48059,7 +48059,7 @@ msgstr "Đặt siêu cầu làm âm hình"
 
 #. :src: bpy.types.MetaElement.use_scale_stiffness
 msgid "Scale Stiffness"
-msgstr "Tỷ Lệ Hóa Độ Cứng"
+msgstr "Đổi Tỷ Lệ Độ Cứng"
 
 #. :src: bpy.types.MetaElement.use_scale_stiffness
 msgid "Scale stiffness instead of radius"
@@ -48080,7 +48080,7 @@ msgstr "Trên Khung Lồng"
 
 #. :src: bpy.types.Modifier.show_on_cage
 msgid "Adjust edit cage to modifier result"
-msgstr "Điều chỉnh khung biên soạn thành kết quả của bộ điều chỉnh"
+msgstr "Điều chỉnh khung lồng biên soạn theo kết quả của bộ điều chỉnh"
 
 #. :src: bpy.types.Modifier.type:'DATA_TRANSFER'
 #. :src: bpy.types.OBJECT_OT_gpencil_modifier_add.type:'DATA_TRANSFER'
@@ -48116,7 +48116,7 @@ msgstr "Bộ Nhớ Đệm Trình Tự Khung Lưới"
 #. :src: bpy.types.OBJECT_OT_gpencil_modifier_add.type:'MESH_SEQUENCE_CACHE'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'MESH_SEQUENCE_CACHE'
 msgid "Deform the mesh or curve using an external mesh cache in Alembic format"
-msgstr "Biến dạng khung lưới hoặc đường cong dùng một bộ nhớ đệm trong định dạng Alembic bên ngoài"
+msgstr "Biến dạng khung lưới hoặc đường cong dùng một bộ nhớ đệm khung lưới bên ngoài trong định dạng Alembic"
 
 #. :src: bpy.types.Modifier.type:'NORMAL_EDIT'
 #. :src: bpy.types.OBJECT_OT_gpencil_modifier_add.type:'NORMAL_EDIT'
