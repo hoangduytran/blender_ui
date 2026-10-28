@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-10-28 13:55+0000\n"
+"PO-Revision-Date: 2026-10-28 13:58+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -51994,7 +51994,7 @@ msgstr "Giá Trị Tối Thiểu"
 #. :src: bpy.types.LineStyleThicknessModifier_DistanceFromObject.value_min
 #. :src: bpy.types.LineStyleThicknessModifier_Material.value_min
 msgid "Minimum output value of the mapping"
-msgstr "Giá trị tối thiểu của ánh xạ"
+msgstr "Giá trị đầu ra tối thiểu của ánh xạ"
 
 #. :src: bpy.types.LineStyleThicknessModifier_Calligraphy
 msgid "Change line thickness so that stroke looks like made with a calligraphic pen"
@@ -52072,19 +52072,19 @@ msgstr "Độ dày tối thiểu"
 
 #. :src: bpy.types.LineStyleThicknessModifier_Curvature_3D
 msgid "Line thickness based on the radial curvature of 3D mesh surfaces"
-msgstr "Độ dày nét vẽ dựa vào độ cong tỏa tròn của các bề mặt khung lưới 3D"
+msgstr "Độ dày đường nét dựa vào độ cong tỏa tròn của các bề mặt khung lưới 3D"
 
 #. :src: bpy.types.LineStyleThicknessModifier_DistanceFromCamera
 msgid "Change line thickness based on the distance from the camera"
-msgstr "Đổi độ dày nét vẽ dựa vào khoảng cách từ máy quay phim"
+msgstr "Đổi độ dày đường nét dựa vào khoảng cách từ máy quay phim"
 
 #. :src: bpy.types.LineStyleThicknessModifier_DistanceFromObject
 msgid "Change line thickness based on the distance from an object"
-msgstr "Đổi độ dày nét vẽ dựa vào khoảng cách từ một đối tượng"
+msgstr "Đổi độ dày đường nét dựa vào khoảng cách từ một đối tượng"
 
 #. :src: bpy.types.LineStyleThicknessModifier_Material
 msgid "Change line thickness based on a material attribute"
-msgstr "Đổi độ dày nét vẽ dựa vào một thuộc tính của nguyên vật liệu"
+msgstr "Đổi độ dày đường nét dựa vào một thuộc tính của nguyên vật liệu"
 
 #. :src: bpy.types.LineStyleThicknessModifier_Noise
 msgid "Line thickness based on random noise"
@@ -52109,11 +52109,11 @@ msgstr "Bộ các khe chất liệu"
 
 #. :src: bpy.types.LineStyleThicknessModifiers
 msgid "Thickness modifiers for changing line thickness"
-msgstr "Bộ điều chỉnh độ dày để thay đổi độ dày nét vẽ"
+msgstr "Bộ điều chỉnh độ dày để thay đổi độ dày đường nét"
 
 #. :src: bpy.types.Linesets
 msgid "Line sets for associating lines and style parameters"
-msgstr "Bộ đường nét của các đường nét liên quan và các tham số về phong cách"
+msgstr "Các bộ đường nét dùng để liên kết các đường nét với các tham số phong cách"
 
 #. :src: bpy.types.Linesets.active
 msgid "Active Line Set"
@@ -52158,7 +52158,7 @@ msgstr "Chỉ số màu điểm đỉnh đang hoạt động"
 #. :src: bpy.types.MaskLayer
 #. :src: bpy.types.VIEW3D_MT_tools_projectpaint_stencil
 msgid "Mask Layer"
-msgstr "Tầng Màn Chắn Lọc"
+msgstr "Tầng Lớp Màn Chắn Lọc"
 
 #. :src: bpy.types.MaskLayer
 msgid "Single layer used for masking pixels"
@@ -52191,7 +52191,7 @@ msgstr "Suy Giảm Dần"
 #. :src: bpy.types.CompositorNodeDilateErode.falloff
 #. :src: bpy.types.CompositorNodeKeying.feather_falloff
 msgid "Falloff type the feather"
-msgstr "Loại suy giảm dần của mép nhòe"
+msgstr "Kiểu suy giảm dần của mép nhòe"
 
 #. :src: bpy.types.MaskLayer.falloff:'SMOOTH'
 #. :src: bpy.types.CompositorNodeDilateErode.falloff:'SMOOTH'
@@ -52303,7 +52303,7 @@ msgstr "Suy giảm dần mức căn"
 #. :src: bpy.types.TRANSFORM_OT_translate.proportional_edit_falloff:'INVERSE_SQUARE'
 #. :src: bpy.types.ToolSettings.proportional_edit_falloff:'INVERSE_SQUARE'
 msgid "Inverse Square falloff"
-msgstr "Suy Giảm Dần Bậc Hai Nghịch Đảo"
+msgstr "Suy giảm dần đảo nghịch bình phương"
 
 #. :src: bpy.types.MaskLayer.falloff:'SHARP'
 #. :src: bpy.types.CompositorNodeDilateErode.falloff:'SHARP'
@@ -52376,15 +52376,15 @@ msgstr "Tắt Kết Xuất"
 
 #. :src: bpy.types.MaskLayer.hide_render
 msgid "Restrict renderability"
-msgstr "Tắt khả năng kết xuất"
+msgstr "Hạn chế khả năng kết xuất"
 
 #. :src: bpy.types.MaskLayer.hide_select
 msgid "Restrict Select"
-msgstr "Tắt Lựa Chọn"
+msgstr "Hạn Chế Lựa Chọn"
 
 #. :src: bpy.types.MaskLayer.hide_select
 msgid "Restrict selection in the viewport"
-msgstr "Không cho lựa chọn trong cổng nhìn"
+msgstr "Hạn chế lựa chọn trong cổng nhìn"
 
 #. :src: bpy.types.MaskLayer.invert
 msgid "Invert the mask black/white"
@@ -52482,7 +52482,7 @@ msgstr "Chốt Trục dùng để định nghĩa hình dạng của màn chắn 
 
 #. :src: bpy.types.MaskSpline.offset_mode
 msgid "Feather Offset"
-msgstr "Chuyển Vị của Mép Nhòe"
+msgstr "Dịch Chuyển của Mép Nhòe"
 
 #. :src: bpy.types.MaskSpline.offset_mode
 msgid "The method used for calculating the feather offset"
@@ -52495,7 +52495,7 @@ msgstr "Phương pháp để tính dịch chuyển của mép nhòe"
 #. :src: bpy.types.UV_OT_follow_active_quads.mode:'EVEN'
 #: source/blender/modifiers/intern/MOD_wireframe.cc:123
 msgid "Even"
-msgstr "Đồng Đều/Đều Đặn/Chẵn"
+msgstr "Đều Đặn"
 
 #. :src: bpy.types.MaskSpline.offset_mode:'EVEN'
 msgid "Calculate even feather offset"
@@ -52522,7 +52522,7 @@ msgstr "Làm Đầy"
 
 #. :src: bpy.types.MaskSpline.use_fill
 msgid "Make this spline filled"
-msgstr "Làm kín chốt trục này"
+msgstr "Tô phủ kín chốt trục này"
 
 #. :src: bpy.types.MaskSpline.use_self_intersection_check
 msgid "Self Intersection Check"
@@ -52607,7 +52607,7 @@ msgstr "Bộ sưu tập các chốt trục chắn lọc"
 
 #. :src: bpy.types.MaskSplines.active
 msgid "Active spline of masking layer"
-msgstr "Chốt trục đang hoạt động của tầng màn chắn"
+msgstr "Chốt trục đang hoạt động của tầng màn chắn lọc"
 
 #. :src: bpy.types.MaskSplines.active_point
 #. :src: bpy.types.CLIP_PT_active_mask_point
@@ -52622,7 +52622,7 @@ msgstr "Mẫu cong hoạt động của lớp mặt nạ"
 
 #. :src: bpy.types.MaterialGPencilStyle
 msgid "Grease Pencil Color"
-msgstr "Màu của Nét Bút Chì Dầu"
+msgstr "Màu Bút Chì Dầu"
 
 #. :src: bpy.types.MaterialGPencilStyle.alignment_mode
 #. :src: bpy.types.DATA_PT_paragraph_alignment
@@ -52633,19 +52633,19 @@ msgstr "Căn Chỉnh"
 
 #. :src: bpy.types.MaterialGPencilStyle.alignment_mode
 msgid "Defines how align Dots and Boxes with drawing path and object rotation"
-msgstr "Xác định phương pháp mà các Chấm và các Hình Hộp căn chỉnh với đường dẫn và sự xoay chiều của đối tượng"
+msgstr "Xác định phương pháp mà các Chấm và các Hình Hộp căn chỉnh với đường đi của nét vẽ và xoay chiều của đối tượng"
 
 #. :src: bpy.types.MaterialGPencilStyle.alignment_mode:'PATH'
 msgid "Follow stroke drawing path and object rotation"
-msgstr "Đi theo đường đi của nét vẽ và sự xoay chiều của đối tượng"
+msgstr "Đi theo đường đi của nét vẽ và xoay chiều của đối tượng"
 
 #. :src: bpy.types.MaterialGPencilStyle.alignment_mode:'OBJECT'
 msgid "Follow object rotation only"
-msgstr "Chỉ đi theo sự xoay chiều của đối tượng mà thôi"
+msgstr "Chỉ đi theo xoay chiều của đối tượng mà thôi"
 
 #. :src: bpy.types.MaterialGPencilStyle.alignment_mode:'FIXED'
 msgid "Do not follow drawing path or object rotation and keeps aligned with viewport"
-msgstr "Không đi theo đường vẽ hoặc sự xoay chiều của đối tượng, song giữ căn chỉnh với cổng nhìn"
+msgstr "Không đi theo đường vẽ hoặc xoay chiều của đối tượng, song giữ căn chỉnh với cổng nhìn"
 
 #. :src: bpy.types.MaterialGPencilStyle.alignment_rotation
 msgid "Additional rotation applied to dots and square texture of strokes. Only applies in texture shading mode"
@@ -52701,7 +52701,7 @@ msgstr "Chất Liệu"
 
 #. :src: bpy.types.MaterialGPencilStyle.fill_style:'TEXTURE'
 msgid "Fill area with image texture"
-msgstr "Phủ kín diện tích với hình ảnh chất liệu"
+msgstr "Tô kín khu vực với hình ảnh chất liệu"
 
 #. :src: bpy.types.MaterialGPencilStyle.flip
 #. :src: bpy.types.IMAGE_MT_image_flip
@@ -52737,7 +52737,7 @@ msgstr "Hiển thị các nét vẽ bằng màu này khi biểu thị các ảo 
 #. :src: bpy.types.MaterialGPencilStyle.gradient_type
 #. :src: bpy.types.ShaderNodeTexGradient.gradient_type
 msgid "Gradient Type"
-msgstr "Thể Loại Dốc Màu"
+msgstr "Kiểu Dốc Màu"
 
 #. :src: bpy.types.MaterialGPencilStyle.gradient_type
 msgid "Select type of gradient used to fill strokes"
@@ -52765,17 +52765,17 @@ msgstr "Nét Vẽ có Hữu Hình Không"
 
 #. :src: bpy.types.MaterialGPencilStyle.is_stroke_visible
 msgid "True when opacity of stroke is set high enough to be visible"
-msgstr "Giá trị 'Đúng' khi độ đục của nét đặt vừa đủ cao, có thể nhìn thấy được"
+msgstr "Giá trị 'Đúng' khi độ đục của nét vẽ đặt vừa đủ cao, có thể nhìn thấy được"
 
 #. :src: bpy.types.MaterialGPencilStyle.lock
 msgid "Protect color from further editing and/or frame changes"
-msgstr "Bảo vệ màu khỏi những chỉnh sửa và/hoặc đổi khung hình"
+msgstr "Bảo vệ màu khỏi bị biên soạn thêm và/hoặc bị thay đổi khung hình"
 
 #. :src: bpy.types.MaterialGPencilStyle.mix_color
 #: scripts/startup/bl_ui/node_add_menu_geometry.py:37
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:239
 msgid "Mix Color"
-msgstr "Hòa Trộn Màu"
+msgstr "Màu Hòa Trộn"
 
 #. :src: bpy.types.MaterialGPencilStyle.mix_color
 msgid "Color for mixing with primary filling color"
@@ -52826,7 +52826,7 @@ msgstr "Vẽ nét dùng các hình vuông riêng biệt"
 
 #. :src: bpy.types.MaterialGPencilStyle.pass_index
 msgid "Index number for the \"Color Index\" pass"
-msgstr "Chỉ số cho vòng \"Chỉ Số Chất Màu\""
+msgstr "Chỉ số dùng cho lượt \"Chỉ Số Màu\""
 
 #. :src: bpy.types.MaterialGPencilStyle.pixel_size
 msgid "Texture Pixel Size factor along the stroke"
@@ -52834,7 +52834,7 @@ msgstr "Hệ số Kích Thước Điểm Ảnh của Chất Liệu dọc theo n�
 
 #. :src: bpy.types.MaterialGPencilStyle.show_fill
 msgid "Show stroke fills of this material"
-msgstr "Hiển thị các vùng tô kín nét vẽ của chất liệu này"
+msgstr "Hiển thị các vùng tô kín của nét vẽ dùng nguyên vật liệu này"
 
 #. :src: bpy.types.MaterialGPencilStyle.show_stroke
 msgid "Show Stroke"
@@ -52842,7 +52842,7 @@ msgstr "Hiển Thị Nét Vẽ"
 
 #. :src: bpy.types.MaterialGPencilStyle.show_stroke
 msgid "Show stroke lines of this material"
-msgstr "Hiển thị các đường của nét vẽ trong chất liệu này"
+msgstr "Hiển thị các đường nét vẽ của nguyên vật liệu này"
 
 #. :src: bpy.types.MaterialGPencilStyle.stroke_style
 #, fuzzy
@@ -52852,7 +52852,7 @@ msgstr "Phong Cách Nét"
 
 #. :src: bpy.types.MaterialGPencilStyle.stroke_style
 msgid "Select style used to draw strokes"
-msgstr "Chọn phong cách sử dụng để vẽ các nét"
+msgstr "Chọn kiểu sử dụng để vẽ các nét"
 
 #. :src: bpy.types.MaterialGPencilStyle.stroke_style:'SOLID'
 msgid "Draw strokes with solid color"
@@ -53115,11 +53115,11 @@ msgstr "Theo Đõi"
 #. :src: bpy.types.IMAGE_MT_view_zoom
 #. :src: bpy.types.SEQUENCER_MT_preview_zoom
 msgid "Fractional Zoom"
-msgstr "Phóng To Số Phân"
+msgstr "Thu-Phóng theo Phân Số"
 
 #. :src: bpy.types.COLLECTION_MT_context_menu
 msgid "Collection Specials"
-msgstr "Thao Tác Đặc Biệt về Bộ Sưu Tập"
+msgstr "Các Chức Năng Đặc Biệt về Bộ Sưu Tập"
 
 #. :src: bpy.types.CONSOLE_MT_console
 #. :src: bpy.types.Theme.console
@@ -53141,7 +53141,7 @@ msgstr "Thêm Thuộc Tính"
 
 #. :src: bpy.types.DATA_MT_bone_group_context_menu
 msgid "Bone Group Specials"
-msgstr "Những Đặc Biệt của Nhóm Xương"
+msgstr "Các Chức Năng Đặc Biệt về Nhóm Xương"
 
 #. :src: bpy.types.DOPESHEET_MT_channel
 #. :src: bpy.types.DOPESHEET_MT_gpencil_channel
@@ -53176,7 +53176,7 @@ msgstr "Trình Đơn Ngữ Cảnh Kênh của Bảng Hành Động"
 
 #. :src: bpy.types.DOPESHEET_MT_context_menu
 msgid "Dope Sheet Context Menu"
-msgstr "Trình Đơn Ngữ Cảnh Bảng Hành Động"
+msgstr "Trình Đơn Ngữ Cảnh của Bảng Hành Động"
 
 #. :src: bpy.types.DOPESHEET_MT_gpencil_key
 #. :src: bpy.types.DOPESHEET_MT_key
@@ -53225,12 +53225,12 @@ msgstr "Nhóm Đỉnh Bút Sáp"
 
 #. :src: bpy.types.GPENCIL_MT_layer_active
 msgid "Change Active Layer"
-msgstr "Thay Đổi Tầng đang Hoạt Động"
+msgstr "Thay Đổi Tầng Lớp đang Hoạt Động"
 
 #. :src: bpy.types.GPENCIL_MT_layer_context_menu
 #. :src: bpy.types.GPENCIL_MT_layer_mask_menu
 msgid "Layer Specials"
-msgstr "Đồ Đặc Biệt Lớp"
+msgstr "Các Chức Năng Đặc Biệt về Tầng Lớp"
 
 #. :src: bpy.types.GPENCIL_MT_material_active
 msgid "Change Active Material"
@@ -53247,7 +53247,7 @@ msgstr "Di Chuyển đến Tầng Lớp"
 
 #. :src: bpy.types.GRAPH_MT_channel_context_menu
 msgid "F-Curve Channel Context Menu"
-msgstr "Trình Đơn Ngữ Cảnh Kênh Đường Cong-F"
+msgstr "Trình Đơn Ngữ Cảnh Kênh của Đường Cong-F"
 
 #. :src: bpy.types.GRAPH_MT_context_menu
 msgid "F-Curve Context Menu"
@@ -53255,7 +53255,7 @@ msgstr "Trình Đơn Ngữ Cảnh Đường Cong-F"
 
 #. :src: bpy.types.IMAGE_MT_mask_context_menu
 msgid "Mask Context Menu"
-msgstr "Trình Đơn Ngữ Cảnh Màn Chắn Lọc"
+msgstr "Trình Đơn Ngữ Cảnh của Màn Chắn Lọc"
 
 #. :src: bpy.types.IMAGE_MT_select_linked
 #. :src: bpy.types.SEQUENCER_MT_select_linked
@@ -53321,7 +53321,7 @@ msgstr "Chọn cái Kết Nối"
 #. :src: bpy.types.UV_OT_sphere_project.align
 #: source/blender/editors/transform/transform_mode_align.c:64
 msgid "Align"
-msgstr "Canh/Thẳng Hàng"
+msgstr "Căn Chỉnh"
 
 #. :src: bpy.types.IMAGE_MT_uvs_context_menu
 msgid "UV Context Menu"
@@ -53667,7 +53667,7 @@ msgstr "Các Chức Năng Đặc Biệt về Hệ Thống Hạt"
 
 #. :src: bpy.types.RENDER_MT_framerate_presets
 msgid "Frame Rate Presets"
-msgstr "Cấu Hình về Tần Số Khung Hình"
+msgstr "Sắp Đặt Sẵn về Tần Số Khung Hình"
 
 #. :src: bpy.types.RENDER_MT_lineset_context_menu
 msgid "Lineset Specials"
