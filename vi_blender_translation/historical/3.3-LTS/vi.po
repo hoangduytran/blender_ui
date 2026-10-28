@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-28 13:58+0000\n"
+"PO-Revision-Date: 2026-10-28 14:04+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -51731,7 +51731,7 @@ msgstr "Dải"
 
 #. :src: bpy.types.SEQUENCER_MT_strip_lock_mute
 msgid "Lock/Mute"
-msgstr "Khóa/Giải Hoạt/Chặn Âm Thanh"
+msgstr "Khóa/Giải Hoạt"
 
 #. :src: bpy.types.SEQUENCER_MT_strip_movie
 #. :src: bpy.types.ThemeSequenceEditor.movie_strip
@@ -52004,7 +52004,7 @@ msgstr "Chọn Toàn Bộ theo Đặc Điểm"
 
 #. :src: bpy.types.VIEW3D_MT_edit_mesh_select_loops
 msgid "Select Loops"
-msgstr "Chọn Vòng Mạch"
+msgstr "Chọn Vòng Cạnh"
 
 #. :src: bpy.types.VIEW3D_MT_edit_mesh_select_mode
 msgid "Mesh Select Mode"
@@ -52030,7 +52030,7 @@ msgstr "Khởi Thủy các Tập Hợp Mặt"
 
 #. :src: bpy.types.VIEW3D_MT_gpencil_autoweights
 msgid "Generate Weights"
-msgstr "Chế Tạo Quyền Lượng"
+msgstr "Tạo Trọng Số"
 
 #. :src: bpy.types.VIEW3D_MT_hook
 msgid "Hooks"
@@ -52145,7 +52145,7 @@ msgstr "Điêu Khắc: Đặt Điểm Tựa"
 #. :src: bpy.types.VIEW3D_MT_tools_projectpaint_clone
 #. :src: bpy.types.VIEW3D_MT_tools_projectpaint_uvlayer
 msgid "Clone Layer"
-msgstr "Rập Khuôn Tầng"
+msgstr "Tầng Rập Khuôn"
 
 #. :src: bpy.types.VIEW3D_MT_uv_map
 msgid "UV Mapping"
@@ -52228,7 +52228,7 @@ msgstr "Trọng lượng bộ điều chỉnh bo tròn sử dụng"
 
 #. :src: bpy.types.MeshEdge.crease
 msgid "Weight used by the Subdivision Surface modifier for creasing"
-msgstr "Trọng lượng mà bộ điều chỉnh Phân Hóa Mặt sẽ sử dụng để tạo nếp gấp"
+msgstr "Trọng số mà bộ điều chỉnh Bề Mặt Phân Hóa sẽ sử dụng để tạo nếp gấp"
 
 #. :src: bpy.types.MeshEdge.index
 msgid "Index of this edge"
@@ -52246,16 +52246,16 @@ msgstr "Cạnh rời ra"
 
 #. :src: bpy.types.MeshEdge.use_edge_sharp
 msgid "Sharp edge for the Edge Split modifier"
-msgstr "Cạnh sắc/nhọn cho bộ điều chỉnh Phân Cạnh"
+msgstr "Cạnh sắc/nhọn cho bộ điều chỉnh Phân Tách Cạnh"
 
 #. :src: bpy.types.MeshEdge.use_freestyle_mark
 #. :src: bpy.types.ThemeView3D.freestyle_edge_mark
 msgid "Freestyle Edge Mark"
-msgstr "Chỉ Dấu Cạnh PCTD"
+msgstr "Chỉ Dấu Cạnh Freestyle"
 
 #. :src: bpy.types.MeshEdge.use_freestyle_mark
 msgid "Edge mark for Freestyle line rendering"
-msgstr "Dấu chỉ cạnh để kết xuất nét vẽ Phong Cách Tự Do (PCTD)"
+msgstr "Dấu chỉ cạnh để kết xuất đường nét Freestyle"
 
 #. :src: bpy.types.MeshEdge.use_seam
 #. :src: bpy.types.DecimateModifier.delimit:'SEAM'
@@ -52288,15 +52288,15 @@ msgstr "Bộ sưu tập các cạnh của khung lưới"
 
 #. :src: bpy.types.MeshFaceMap
 msgid "Int Property"
-msgstr "Đặc Trừng Số Nguyên"
+msgstr "Tính Chất Số Nguyên"
 
 #. :src: bpy.types.MeshFaceMapLayer
 msgid "Mesh Face Map Layer"
-msgstr "Lớp Bản Đồ Mặt Mạng Lưới"
+msgstr "Tầng Lớp Ánh Xạ Mặt Khung Lưới"
 
 #. :src: bpy.types.MeshFaceMapLayer
 msgid "Per-face map index"
-msgstr "Chỉ số bản đồ từng mặt"
+msgstr "Chỉ số ánh xạ của từng mặt"
 
 #. :src: bpy.types.MeshFaceMapLayer.name
 msgid "Name of face map layer"
@@ -52316,7 +52316,7 @@ msgstr "Lớp Bản Đồ Mặt Hoạt Động"
 
 #. :src: bpy.types.MeshLoop
 msgid "Mesh Loop"
-msgstr "Mạch Lưới"
+msgstr "Vòng Mạch của Khung Lưới"
 
 #. :src: bpy.types.MeshLoop
 msgid "Loop in a Mesh data-block"
@@ -52328,7 +52328,7 @@ msgstr "Song Tiếp Tuyến"
 
 #. :src: bpy.types.MeshLoop.bitangent
 msgid "Bitangent vector of this vertex for this polygon (must be computed beforehand using calc_tangents, use it only if really needed, slower access than bitangent_sign)"
-msgstr "Vectơ nhị tiếp tuyến của đỉnh của đa giác này (yêu cầu tính trước bằng cacl_tangents, chỉ dùng nó nếu cần thiết, được đến chậm hơn bitangent_sign)"
+msgstr "Vectơ nhị tiếp tuyến của điểm đỉnh này đối với đa giác này; phải được tính trước bằng calc_tangents. Chỉ sử dụng nếu thực sự cần thiết, vì truy cập chậm hơn bitangent_sign"
 
 #. :src: bpy.types.MeshLoop.bitangent_sign
 msgid "Bitangent Sign"
@@ -52336,7 +52336,7 @@ msgstr "Dấu Song Tiếp Tuyến"
 
 #. :src: bpy.types.MeshLoop.bitangent_sign
 msgid "Sign of the bitangent vector of this vertex for this polygon (must be computed beforehand using calc_tangents, bitangent = bitangent_sign * cross(normal, tangent))"
-msgstr "Dấu của véctơ song tiếp tuyến của điểm đỉnh này cho đa giác này (phải được tính trước bằng calc_tangents [tính các tiếp tuyến], bitangent [song tiếp tuyến] = bitangent_sign [dấu song tiếp tuyến] * cross [tích có hướng](normal [pháp tuyến], tangent [tiếp tuyến]))"
+msgstr "Dấu của véctơ song tiếp tuyến của điểm đỉnh này cho đa giác này (phải được tính trước bằng calc_tangents [tính các tiếp tuyến], bitangent = bitangent_sign * cross(normal, tangent))"
 
 #. :src: bpy.types.MeshLoop.edge_index
 msgid "Edge index"
@@ -52348,11 +52348,11 @@ msgstr "Chỉ số của vòng mạch này"
 
 #. :src: bpy.types.MeshLoop.normal
 msgid "Local space unit length split normal vector of this vertex for this polygon (must be computed beforehand using calc_normals_split or calc_tangents)"
-msgstr "Véctơ pháp tuyến phân tách trong đơn vị không gian địa phương của điểm đỉnh cho đa giác này (phải tính toán trước dùng hàm calc_normals_split hoặc hàm calc_tangents)"
+msgstr "Vector pháp tuyến phân tách có độ dài đơn vị trong không gian cục bộ của điểm đỉnh này đối với đa giác này (phải được tính toán trước bằng calc_normals_split [tính toán các pháp tuyến phân tách] hoặc calc_tangents [tính toán các tiếp tuyến])"
 
 #. :src: bpy.types.MeshLoop.tangent
 msgid "Local space unit length tangent vector of this vertex for this polygon (must be computed beforehand using calc_tangents)"
-msgstr "Véctơ tiếp tuyến trong đơn vị không gian địa phương của điểm đỉnh cho đa giác này (phải tính toán trước dùng hàm calc_tangents)"
+msgstr "Vector tiếp tuyến có độ dài đơn vị trong không gian cục bộ của điểm đỉnh này đối với đa giác này (phải được tính toán trước bằng calc_tangents [tính toán các tiếp tuyến])"
 
 #. :src: bpy.types.MeshLoop.vertex_index
 msgid "Vertex index"
@@ -52402,7 +52402,7 @@ msgstr "Tam Giác của Mạch Lưới"
 
 #. :src: bpy.types.MeshLoopTriangle
 msgid "Tessellated triangle in a Mesh data-block"
-msgstr "Tam giác phân lưới tổ ong trong khối dữ liệu của Khung Lưới"
+msgstr "Tam giác được tạo bởi phép tam giác hóa trong một khối dữ liệu Khung Lưới"
 
 #. :src: bpy.types.MeshLoopTriangle.area
 msgid "Triangle Area"
