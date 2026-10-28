@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-28 12:53+0000\n"
+"PO-Revision-Date: 2026-10-28 12:54+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -43331,7 +43331,7 @@ msgstr "Kiểu chuyển tiếp mức lũy thừa (đột ngột)"
 #. :src: bpy.types.GRAPH_OT_interpolation_type.type:'CIRC'
 #. :src: bpy.types.PreferencesEdit.keyframe_new_interpolation_type:'CIRC'
 msgid "Circular easing (strongest and most dynamic)"
-msgstr "Chậm rãi vòng tròn (mạnh nhất và năng động nhất)"
+msgstr "Kiểu chuyển tiếp vòng tròn (mạnh nhất và năng động nhất)"
 
 #. :src: bpy.types.Keyframe.interpolation:'BACK'
 #. :src: bpy.types.ACTION_OT_interpolation_type.type:'BACK'
@@ -43339,7 +43339,7 @@ msgstr "Chậm rãi vòng tròn (mạnh nhất và năng động nhất)"
 #. :src: bpy.types.GRAPH_OT_interpolation_type.type:'BACK'
 #. :src: bpy.types.PreferencesEdit.keyframe_new_interpolation_type:'BACK'
 msgid "Cubic easing with overshoot and settle"
-msgstr "Chậm rãi lập phương với sự cường điệu hóa và ổn định lại"
+msgstr "Kiểu chuyển tiếp lập phương với sự cường điệu hóa và ổn định lại"
 
 #. :src: bpy.types.Keyframe.interpolation:'BOUNCE'
 #. :src: bpy.types.ACTION_OT_interpolation_type.type:'BOUNCE'
@@ -43347,7 +43347,7 @@ msgstr "Chậm rãi lập phương với sự cường điệu hóa và ổn đ�
 #. :src: bpy.types.GRAPH_OT_interpolation_type.type:'BOUNCE'
 #. :src: bpy.types.PreferencesEdit.keyframe_new_interpolation_type:'BOUNCE'
 msgid "Bounce"
-msgstr "Ngược Trở Lại"
+msgstr "Bật Nẩy"
 
 #. :src: bpy.types.Keyframe.interpolation:'BOUNCE'
 #. :src: bpy.types.ACTION_OT_interpolation_type.type:'BOUNCE'
@@ -43378,7 +43378,7 @@ msgstr "Chu Kỳ"
 #. :src: bpy.types.Keyframe.period
 #. :src: bpy.types.GPENCIL_OT_interpolate_sequence.period
 msgid "Time between bounces for elastic easing"
-msgstr "Thời gian giữa các lần bật nẩy để làm chậm rãi sự đàn hồi lại"
+msgstr "Thời gian giữa các lần bật nẩy cho kiểu chuyển tiếp đàn hồi"
 
 #. :src: bpy.types.Keyframe.select_left_handle
 msgid "Left handle selection status"
@@ -43433,7 +43433,7 @@ msgstr "Lược tả của Bộ Khóa"
 
 #. :src: bpy.types.KeyingSet.bl_idname
 msgid "If this is set, the Keying Set gets a custom ID, otherwise it takes the name of the class used to define the Keying Set (for example, if the class name is \"BUILTIN_KSI_location\", and bl_idname is not set by the script, then bl_idname = \"BUILTIN_KSI_location\")"
-msgstr "Nếu đặt cái này, Bộ Khóa sẽ được gắn một ID tùy chỉnh, nếu không, nó sẽ lấy tên của lớp vốn dùng để xác định bộ Khóa (chẳng hạn, nếu tên lớp là \"BUILTIN_KSI_location\", và bl_idname chưa được xác định trong tập lệnh, thì bl_idname = \"BUILTIN_KSI_location\")"
+msgstr "Nếu đặt cái này, Bộ Khóa sẽ được gắn một ID tùy chỉnh, nếu không, nó sẽ lấy tên của lớp vốn dùng để xác định Bộ Khóa (chẳng hạn, nếu tên lớp là \"BUILTIN_KSI_location\", và bl_idname chưa được xác định trong tập lệnh, thì bl_idname = \"BUILTIN_KSI_location\")"
 
 #. :src: bpy.types.KeyingSet.bl_label
 msgid "UI Name"
@@ -43441,7 +43441,7 @@ msgstr "Tên UI"
 
 #. :src: bpy.types.KeyingSet.is_path_absolute
 msgid "Keying Set defines specific paths/settings to be keyframed (i.e. is not reliant on context info)"
-msgstr "Bộ Khóa xác định đường dẫn/sắp đặt sẽ được khóa hóa (tức là không nhờ vào thông tin ngữ cảnh)"
+msgstr "Bộ Khóa xác định đường dẫn/sắp đặt sẽ được khung khóa hóa (tức là không nhờ vào thông tin ngữ cảnh)"
 
 #. :src: bpy.types.KeyingSet.paths
 msgid "Paths"
