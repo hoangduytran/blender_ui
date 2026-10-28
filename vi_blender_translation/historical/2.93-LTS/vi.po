@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-28 21:32+0000\n"
+"PO-Revision-Date: 2026-10-28 21:37+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -54595,7 +54595,7 @@ msgstr "Ảnh Hưởng Xoay Chiều"
 
 #. :src: bpy.types.MovieTrackingStabilization.influence_rotation
 msgid "Influence of stabilization algorithm on footage rotation"
-msgstr "Sự ảnh hưởng của thuật toán chống rung đối với sự xoay chiều của đoạn phim"
+msgstr "Sự ảnh hưởng của thuật toán ổn định hóa đối với xoay chiều của đoạn phim"
 
 #. :src: bpy.types.MovieTrackingStabilization.influence_scale
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:264
@@ -54604,7 +54604,7 @@ msgstr "Ảnh Hưởng Tỷ Lệ"
 
 #. :src: bpy.types.MovieTrackingStabilization.influence_scale
 msgid "Influence of stabilization algorithm on footage scale"
-msgstr "Sự ảnh hưởng của thuật toán chống rung đối với tỷ lệ của đoạn phim"
+msgstr "Sự ảnh hưởng của thuật toán ổn định hóa đối với tỷ lệ của đoạn phim"
 
 #. :src: bpy.types.MovieTrackingStabilization.rotation_tracks
 msgid "Rotation Tracks"
@@ -54613,7 +54613,7 @@ msgstr "Các Giám Sát Xoay Chiều"
 #. :src: bpy.types.MovieTrackingStabilization.rotation_tracks
 #. :src: bpy.types.MovieTrackingStabilization.tracks
 msgid "Collection of tracks used for 2D stabilization (translation)"
-msgstr "Bộ sưu tập các dấu giám sát sử dụng cho quá trình chống rung 2D (dịch chuyển)"
+msgstr "Bộ sưu tập các dấu giám sát sử dụng cho quá trình ổn định hóa 2D (dịch chuyển)"
 
 #. :src: bpy.types.MovieTrackingStabilization.scale_max
 msgid "Maximal Scale"
@@ -54629,7 +54629,7 @@ msgstr "Hiển Thị các Giám Sát"
 
 #. :src: bpy.types.MovieTrackingStabilization.show_tracks_expanded
 msgid "Show UI list of tracks participating in stabilization"
-msgstr "Hiển thị danh sách Giao Diện Người Dùng các giám sát đang tham gia trong quá trình chống rung"
+msgstr "Hiển thị danh sách Giao Diện Người Dùng các dấu giám sát đang tham gia trong quá trình ổn định hóa"
 
 #. :src: bpy.types.MovieTrackingStabilization.target_position
 msgid "Expected Position"
@@ -54645,7 +54645,7 @@ msgstr "Xoay Chiều Dự Kiến"
 
 #. :src: bpy.types.MovieTrackingStabilization.target_rotation
 msgid "Rotation present on original shot, will be compensated (e.g. for deliberate tilting)"
-msgstr "Sự xoay chiều vốn tồn tại trong cú máy gốc, sẽ được đền bù (ví dụ: đối với những cú quay xoay theo phương thẳng đứng cố ý)"
+msgstr "Xoay chiều vốn tồn tại trong cú máy gốc, sẽ được đền bù (ví dụ: đối với những cú quay xoay theo phương thẳng đứng cố ý)"
 
 #. :src: bpy.types.MovieTrackingStabilization.target_scale
 msgid "Expected Scale"
@@ -54661,11 +54661,11 @@ msgstr "Các Giám Sát Dịch Chuyển"
 
 #. :src: bpy.types.MovieTrackingStabilization.use_2d_stabilization
 msgid "Use 2D Stabilization"
-msgstr "Dùng phép chống rung 2D"
+msgstr "Sử Dụng Phép Ổn Định Hóa 2D"
 
 #. :src: bpy.types.MovieTrackingStabilization.use_2d_stabilization
 msgid "Use 2D stabilization for footage"
-msgstr "Dùng phép chống rung 2D cho đoạn phim"
+msgstr "Sử dụng phép ổn định hóa 2D cho đoạn phim"
 
 #. :src: bpy.types.MovieTrackingStabilization.use_autoscale
 msgid "Autoscale"
@@ -54673,7 +54673,7 @@ msgstr "Tự Động Đổi Tỷ Lệ"
 
 #. :src: bpy.types.MovieTrackingStabilization.use_autoscale
 msgid "Automatically scale footage to cover unfilled areas when stabilizing"
-msgstr "Tự động đổi tỷ lệ đoạn phim để tô kín những vùng trống khi chống rung"
+msgstr "Tự động đổi tỷ lệ đoạn phim để tô kín những vùng trống khi ổn định hóa"
 
 #. :src: bpy.types.MovieTrackingStabilization.use_stabilize_rotation
 msgid "Stabilize Rotation"
@@ -54681,7 +54681,7 @@ msgstr "Ổn Định Hóa Xoay Chiều"
 
 #. :src: bpy.types.MovieTrackingStabilization.use_stabilize_rotation
 msgid "Stabilize detected rotation around center of frame"
-msgstr "Ổn định hóa sự xoay chiều phát hiện được quanh tâm của khung hình"
+msgstr "Ổn định hóa xoay chiều phát hiện thấy quanh tâm của khung hình"
 
 #. :src: bpy.types.MovieTrackingStabilization.use_stabilize_scale
 msgid "Stabilize Scale"
@@ -54693,7 +54693,7 @@ msgstr "Bù trừ bất cứ sự thay đổi tỷ lệ tương đối với tâ
 
 #. :src: bpy.types.MovieTrackingTrack
 msgid "Movie tracking track data"
-msgstr "Dữ liệu về giám sát theo dõi phim"
+msgstr "Dữ liệu về dấu giám sát phim"
 
 #. :src: bpy.types.MovieTrackingTrack
 msgid "Match-moving track data for tracking"
@@ -54701,11 +54701,11 @@ msgstr "Dữ liệu theo dõi chuyển động cho quá trình giám sát"
 
 #. :src: bpy.types.MovieTrackingTrack.average_error
 msgid "Average error of re-projection"
-msgstr "Sai số trung bình của quá trình tái phóng chiếu"
+msgstr "Sai số trung bình của quá trình tái chiếu"
 
 #. :src: bpy.types.MovieTrackingTrack.bundle
 msgid "Bundle"
-msgstr "Gói"
+msgstr "Bộ Điểm"
 
 #. :src: bpy.types.MovieTrackingTrack.bundle
 msgid "Position of bundle reconstructed from this track"
@@ -54787,11 +54787,11 @@ msgstr "Sử dụng bước tiền giám sát chỉ bằng dịch chuyển, theo
 #. :src: bpy.types.Node.use_custom_color
 #: scripts/startup/bl_ui/properties_animviz.py:119
 msgid "Custom Color"
-msgstr "Màu Tùy Chọn"
+msgstr "Màu Tùy Chỉnh"
 
 #. :src: bpy.types.MovieTrackingTrack.use_custom_color
 msgid "Use custom color instead of theme-defined"
-msgstr "Dùng màu tùy chọn thay vì màu chỉ định trong Bộ Màu Kiểu Mẫu"
+msgstr "Sử dụng màu tùy chỉnh thay vì màu chỉ định trong Bộ Màu Kiểu Mẫu"
 
 #. :src: bpy.types.MovieTrackingTrack.use_grayscale_preview
 msgid "Display what the tracking algorithm sees in the preview"
@@ -54807,11 +54807,11 @@ msgstr "Ảnh hưởng của giám sát này vào giải nghiệm cuối cùng"
 
 #. :src: bpy.types.MovieTrackingTrack.weight_stab
 msgid "Stab Weight"
-msgstr "Trọng Lượng Chống Rung"
+msgstr "Trọng Số Ổn Định Hóa"
 
 #. :src: bpy.types.MovieTrackingTrack.weight_stab
 msgid "Influence of this track on 2D stabilization"
-msgstr "Ảnh hưởng của dấu giám sát này trong quá trình chống rung 2D"
+msgstr "Ảnh hưởng của dấu giám sát này trong quá trình ổn định hóa 2D"
 
 #. :src: bpy.types.NlaStrip
 msgid "NLA Strip"
@@ -54847,7 +54847,7 @@ msgstr "Dải NLA đang hoạt động"
 
 #. :src: bpy.types.NlaStrip.blend_in
 msgid "Number of frames at start of strip to fade in influence"
-msgstr "Số khung hình ở đầu dải phim để làm rõ dần ảnh hưởng"
+msgstr "Số khung hình ở đầu dải để làm rõ dần ảnh hưởng"
 
 #. :src: bpy.types.NlaStrip.blend_type
 #: source/blender/editors/space_nla/nla_buttons.c:319
@@ -54856,19 +54856,19 @@ msgstr "Pha Trộn"
 
 #. :src: bpy.types.NlaStrip.blend_type
 msgid "Method used for combining strip's result with accumulated result"
-msgstr "Phương pháp để kết hợp kết quả của dải phim với những kết quả đã tích tụ"
+msgstr "Phương pháp để kết hợp kết quả của dải với những kết quả đã tích tụ"
 
 #. :src: bpy.types.NlaStrip.extrapolation
 msgid "Action to take for gaps past the strip extents"
-msgstr "Hành động sẽ sử dụng cho những đoạn trống bên ngoài ranh giới của dải phim"
+msgstr "Hành động sẽ sử dụng cho những đoạn trống bên ngoài ranh giới của dải"
 
 #. :src: bpy.types.NlaStrip.fcurves
 msgid "F-Curves for controlling the strip's influence and timing"
-msgstr "Đường Cong-F để điều khiển ảnh hưởng và thời gian của dải phim"
+msgstr "Đường Cong-F để điều khiển ảnh hưởng và thời gian của dải"
 
 #. :src: bpy.types.NlaStrip.influence
 msgid "Amount the strip contributes to the current result"
-msgstr "Lượng đóng góp của dải phim vào kết quả hiện tại"
+msgstr "Lượng đóng góp của dải vào kết quả hiện tại"
 
 #. :src: bpy.types.NlaStrip.modifiers
 msgid "Modifiers affecting all the F-Curves in the referenced Action"
@@ -54905,11 +54905,11 @@ msgstr "Dải NLA đã được chọn"
 
 #. :src: bpy.types.NlaStrip.strip_time
 msgid "Strip Time"
-msgstr "Thời Gian của Dải Phim"
+msgstr "Thời Gian của Dải"
 
 #. :src: bpy.types.NlaStrip.strip_time
 msgid "Frame of referenced Action to evaluate"
-msgstr "Khung hình của Hành Động tham chiếu để ước tính"
+msgstr "Khung hình của Hành Động tham chiếu để tính toán"
 
 #. :src: bpy.types.NlaStrip.strips
 #. :src: bpy.types.NlaTrack.strips
@@ -54919,11 +54919,11 @@ msgstr "Dải NLA"
 
 #. :src: bpy.types.NlaStrip.strips
 msgid "NLA Strips that this strip acts as a container for (if it is of type Meta)"
-msgstr "Các dải NLA mà dải này đóng vai trò làm vùng chứa cho chúng (nếu nó thuộc loại Siêu Đối Tượng (Meta))"
+msgstr "Các dải NLA mà dải này đóng vai trò làm vùng chứa cho chúng (nếu nó thuộc loại Siêu Dải (Meta))"
 
 #. :src: bpy.types.NlaStrip.type
 msgid "Type of NLA Strip"
-msgstr "Thể Loại Dải NLA"
+msgstr "Thể loại Dải NLA"
 
 #. :src: bpy.types.NlaStrip.type:'CLIP'
 #: source/blender/editors/space_nla/nla_buttons.c:633
@@ -54932,11 +54932,11 @@ msgstr "Đoạn Quay Hành Động"
 
 #. :src: bpy.types.NlaStrip.type:'CLIP'
 msgid "NLA Strip references some Action"
-msgstr "Dải NLA tham chiếu một số Hành Động nào đó"
+msgstr "Dải NLA tham chiếu một Hành Động nào đó"
 
 #. :src: bpy.types.NlaStrip.type:'TRANSITION'
 msgid "NLA Strip 'transitions' between adjacent strips"
-msgstr "Dải NLA 'chuyển cảnh' giữa các đoạn kề cạnh"
+msgstr "Dải NLA 'chuyển cảnh' giữa các dải kề cạnh"
 
 #. :src: bpy.types.NlaStrip.type:'META'
 #. :src: bpy.types.SpaceView3D.show_object_select_meta
@@ -54968,11 +54968,11 @@ msgstr "Sắp đặt về ảnh hưởng sẽ do Đường Cong-F điều khiể
 #. :src: bpy.types.NlaStrip.use_animated_time
 #: source/blender/editors/space_nla/nla_buttons.c:658
 msgid "Animated Strip Time"
-msgstr "Thời Gian Đoạn Hoạt Họa"
+msgstr "Thời Gian của Dải Hoạt Họa"
 
 #. :src: bpy.types.NlaStrip.use_animated_time
 msgid "Strip time is controlled by an F-Curve rather than automatically determined"
-msgstr "Thời gian của đoạn sẽ do Đường Cong-F điều khiển, thay vì được xác định tự động"
+msgstr "Thời gian của dải sẽ do Đường Cong-F điều khiển, thay vì được xác định tự động"
 
 #. :src: bpy.types.NlaStrip.use_animated_time_cyclic
 msgid "Cyclic Strip Time"
@@ -55000,7 +55000,7 @@ msgstr "Đồng Bộ Chiều Dài của Hành Động"
 
 #. :src: bpy.types.NlaStrip.use_sync_length
 msgid "Update range of frames referenced from action after tweaking strip and its keyframes"
-msgstr "Cập nhật phạm vi các khung hình được tham chiếu từ hành động sau khi chỉnh sửa đoạn và các khung khóa của nó"
+msgstr "Cập nhật phạm vi các khung hình được tham chiếu từ hành động sau khi chỉnh sửa dải và các khung khóa của nó"
 
 #. :src: bpy.types.NlaStripFCurves
 msgid "NLA-Strip F-Curves"
@@ -55008,7 +55008,7 @@ msgstr "Các Đường Cong-F của Dải-NLA"
 
 #. :src: bpy.types.NlaStripFCurves
 msgid "Collection of NLA strip F-Curves"
-msgstr "Bộ sưu tập các Đường Cong-F của NLA"
+msgstr "Bộ sưu tập các Đường Cong-F của dải NLA"
 
 #. :src: bpy.types.NlaStrips
 msgid "Nla Strips"
@@ -55016,7 +55016,7 @@ msgstr "Các Dải NLA"
 
 #. :src: bpy.types.NlaStrips
 msgid "Collection of Nla Strips"
-msgstr "Tập Hợp các Dải NLA"
+msgstr "Tập hợp các Dải NLA"
 
 #. :src: bpy.types.NlaTrack
 msgid "NLA Track"
@@ -55032,11 +55032,11 @@ msgstr "Rãnh NLA đang hoạt động"
 
 #. :src: bpy.types.NlaTrack.is_solo
 msgid "Solo"
-msgstr "Độc Tấu"
+msgstr "Đơn Lập"
 
 #. :src: bpy.types.NlaTrack.is_solo
 msgid "NLA Track is evaluated itself (i.e. active Action and all other NLA Tracks in the same AnimData block are disabled)"
-msgstr "Rãnh NLA tự tính toán bản thân mình (ví dụ: Hành Động đang hoạt động và toàn bộ các rãnh NLA khác trong cùng khối AnimData (Dữ Liệu Hoạt Họa) đều bị tắt - vô hiệu hóa)"
+msgstr "Rãnh NLA được tính toán riêng một mình (tức là: Hành Động đang hoạt động và toàn bộ các rãnh NLA khác trong cùng khối AnimData (Dữ Liệu Hoạt Họa) đều bị tắt - vô hiệu hóa)"
 
 #. :src: bpy.types.NlaTrack.lock
 msgid "NLA Track is locked"
@@ -55072,7 +55072,7 @@ msgstr "Duyệt Trước Hoạt Động"
 
 #. :src: bpy.types.Node.active_preview
 msgid "Node is previewed in other editor"
-msgstr "Giao điểm có dự khạn trong một bộ biên tập khác"
+msgstr "Nút được duyệt trước trong một trình biên soạn khác"
 
 #. :src: bpy.types.Node.bl_icon
 msgid "The node icon"
@@ -55093,11 +55093,11 @@ msgstr "Kiểu nút tĩnh (lỗi thời, dùng cẩn thận)"
 #. :src: bpy.types.Node.bl_static_type:'CUSTOM'
 #. :src: bpy.types.Node.type:'CUSTOM'
 msgid "Custom Node"
-msgstr "Nút Tự Tạo"
+msgstr "Nút Tùy Chỉnh"
 
 #. :src: bpy.types.Node.color
 msgid "Custom color of the node body"
-msgstr "Màu tùy chọn của thân nút"
+msgstr "Màu tùy chỉnh của thân nút"
 
 #. :src: bpy.types.Node.dimensions
 msgid "Absolute bounding box dimensions of the node"
@@ -55153,7 +55153,7 @@ msgstr "Loại nút (lỗi thời, dùng bl_static_type hay bl_idname cho các c
 
 #. :src: bpy.types.Node.use_custom_color
 msgid "Use custom color for the node"
-msgstr "Dùng màu tùy chọn cho nút"
+msgstr "Sử dụng màu tùy chỉnh cho nút"
 
 #. :src: bpy.types.Node.width
 msgid "Width of the node"
@@ -55173,7 +55173,7 @@ msgstr "Nhóm Tùy Chỉnh"
 
 #. :src: bpy.types.NodeCustomGroup
 msgid "Base node type for custom registered node group types"
-msgstr "Thể loại nút cơ sở cho các loại nhóm nút tùy chỉnh đã đăng ký"
+msgstr "Kiểu nút cơ sở cho các kiểu nhóm nút tùy chỉnh đã đăng ký"
 
 #. :src: bpy.types.NodeCustomGroup.interface
 #. :src: bpy.types.CompositorNodeCustomGroup.interface
@@ -55218,7 +55218,7 @@ msgstr "Nút Tổng Hợp"
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.type:'ALPHA_OVER'
 #. :src: bpy.types.Sequence.blend_type:'ALPHA_OVER'
 msgid "Alpha Over"
-msgstr "Phủ Alpha Lên Trên"
+msgstr "Alpha Chồng Lên"
 
 #. :src: bpy.types.CompositorNodeAlphaOver.use_premultiply
 #. :src: bpy.types.CompositorNodeBrightContrast.use_premultiply
@@ -55284,11 +55284,11 @@ msgstr "Kích Thước Tương Đối Y"
 #. :src: bpy.types.SpacePreferences.filter_type
 #: scripts/startup/bl_ui/properties_texture.py:382
 msgid "Filter Type"
-msgstr "Kiểu/Thể Loại Bộ/Thanh Lọc"
+msgstr "Loại Bộ Lọc"
 
 #. :src: bpy.types.CompositorNodeBlur.filter_type:'TENT'
 msgid "Tent"
-msgstr "Hình Lều (Tent)"
+msgstr "Hình Lều"
 
 #. :src: bpy.types.CompositorNodeBlur.filter_type:'FAST_GAUSS'
 msgid "Fast Gaussian"
@@ -55406,7 +55406,7 @@ msgstr "Chiều cao của hộp"
 #. :src: bpy.types.CompositorNodeBoxMask.mask_type
 #. :src: bpy.types.CompositorNodeEllipseMask.mask_type
 msgid "Mask Type"
-msgstr "Loại Mặt Nạ"
+msgstr "Thể Loại Màn Chắn Lọc"
 
 #. :src: bpy.types.CompositorNodeBoxMask.mask_type:'NOT'
 #. :src: bpy.types.CompositorNodeEllipseMask.mask_type:'NOT'
@@ -55442,7 +55442,7 @@ msgstr "Duy trì alpha nhân trước của hình ảnh xuất"
 
 #. :src: bpy.types.CompositorNodeChannelMatte
 msgid "Channel Key"
-msgstr "Tách Nền theo Kênh"
+msgstr "Khóa Hóa theo Kênh"
 
 #. :src: bpy.types.CompositorNodeChannelMatte.color_space:'RGB'
 #. :src: bpy.types.CompositorNodeDistanceMatte.channel:'RGB'
@@ -55493,7 +55493,7 @@ msgstr "Thuật toán sử dụng để hạn chế kênh"
 #. :src: bpy.types.View3DShading.color_type:'SINGLE'
 #. :src: bpy.types.View3DShading.wireframe_color_type:'SINGLE'
 msgid "Single"
-msgstr "Đơn/Một"
+msgstr "Đơn"
 
 #. :src: bpy.types.CompositorNodeChannelMatte.limit_method:'SINGLE'
 msgid "Limit by single channel"
@@ -55514,7 +55514,7 @@ msgstr "Kênh sử dụng để xác định lớp lồng"
 
 #. :src: bpy.types.CompositorNodeChromaMatte
 msgid "Chroma Key"
-msgstr "Lọc Màu"
+msgstr "Khóa Hóa theo Sắc Độ"
 
 #. :src: bpy.types.CompositorNodeChromaMatte.gain
 msgid "Alpha falloff"
@@ -55629,11 +55629,11 @@ msgstr "Độ tương phản của các điểm nhấn"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.highlights_gain
 msgid "Highlights Gain"
-msgstr "Gia Lượng của Điểm Nhấn"
+msgstr "Khuếch Đại của Điểm Nhấn"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.highlights_gain
 msgid "Highlights gain"
-msgstr "Gia lượng của điểm nhấn"
+msgstr "Khuếch đại của điểm nhấn"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.highlights_gamma
 msgid "Highlights Gamma"
@@ -55641,7 +55641,7 @@ msgstr "Gamma Điểm Nhấn"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.highlights_gamma
 msgid "Highlights gamma"
-msgstr "Gamma (sắc thái trung gian) của điểm nhấn"
+msgstr "Gamma (sắc thái trung độ) của điểm nhấn"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.highlights_lift
 msgid "Highlights Lift"
@@ -55669,11 +55669,11 @@ msgstr "Độ tương phản chính"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.master_gain
 msgid "Master Gain"
-msgstr "Độ Gia Lượng Chính"
+msgstr "Độ Khuếch Đại Chính"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.master_gain
 msgid "Master gain"
-msgstr "Độ gia lượng chính"
+msgstr "Độ khuếch đại chính"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.master_gamma
 msgid "Master Gamma"
@@ -55709,7 +55709,7 @@ msgstr "Độ tương phản của sắc thái trung độ"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_end
 msgid "Midtones End"
-msgstr "Kết Trung Sắc"
+msgstr "Kết Thúc Trung Độ"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_end
 msgid "End of midtones"
@@ -55717,11 +55717,11 @@ msgstr "Điểm kết thúc của sắc thái trung độ"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gain
 msgid "Midtones Gain"
-msgstr "Gia Lượng Trung Độ"
+msgstr "Khuếch Đại Trung Độ"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gain
 msgid "Midtones gain"
-msgstr "Gia lượng của sắc thái trung độ"
+msgstr "Khuếch đại của sắc thái trung độ"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gamma
 msgid "Midtones Gamma"
@@ -55749,7 +55749,7 @@ msgstr "Độ bão hòa (độ tươi) của sắc thái trung độ"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_start
 msgid "Midtones Start"
-msgstr "Khởi Trung Sắc"
+msgstr "Khởi Đầu Trung Độ"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_start
 msgid "Start of midtones"
@@ -55769,11 +55769,11 @@ msgstr "Độ tương phản của bóng tối"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.shadows_gain
 msgid "Shadows Gain"
-msgstr "Gia Lượng của Bóng Tối"
+msgstr "Khuếch Đại của Bóng Tối"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.shadows_gain
 msgid "Shadows gain"
-msgstr "Gia lượng của bóng tối"
+msgstr "Khuếch đại của bóng tối"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.shadows_gamma
 msgid "Shadows Gamma"
@@ -55801,7 +55801,7 @@ msgstr "Độ bão hòa của bóng tối"
 
 #. :src: bpy.types.CompositorNodeColorMatte
 msgid "Color Key"
-msgstr "Khóa Màu"
+msgstr "Khóa Hóa theo Màu"
 
 #. :src: bpy.types.CompositorNodeColorMatte.color_hue
 msgid "H"
@@ -55809,7 +55809,7 @@ msgstr "H"
 
 #. :src: bpy.types.CompositorNodeColorMatte.color_hue
 msgid "Hue tolerance for colors to be considered a keying color"
-msgstr "Sai số cho phép về sắc thể cho các màu được chấp nhận là màu khóa"
+msgstr "Sai số cho phép về sắc thái cho các màu được chấp nhận là màu khóa"
 
 #. :src: bpy.types.CompositorNodeColorMatte.color_saturation
 msgid "S"
@@ -55821,7 +55821,7 @@ msgstr "Giới hạn độ tươi cho màu"
 
 #. :src: bpy.types.CompositorNodeColorMatte.color_value
 msgid "Value tolerance for the color"
-msgstr "Giá trị chênh lệch cho màu"
+msgstr "Sai Số Cho Phép về Giá Trị của màu"
 
 #. :src: bpy.types.CompositorNodeColorSpill
 msgid "Color Spill"
@@ -56231,7 +56231,7 @@ msgstr "Tỷ Lệ Z"
 
 #. :src: bpy.types.CompositorNodeDefocus.z_scale
 msgid "Scale the Z input when not using a z-buffer, controls maximum blur designated by the color white or input value 1"
-msgstr "Tỷ lệ đầu vào Z, khi không sử dụng bộ đệm Z, để điều chế độ nhòe mờ tối đa được chỉ định bởi độ trắng của màu sắc, hoặc giá trị đầu vào bằng 1"
+msgstr "Đổi tỷ lệ đầu vào Z khi không sử dụng bộ đệm Z, điều khiển độ nhòe mờ tối đa được chỉ định bởi màu trắng hoặc giá trị đầu vào bằng 1"
 
 #. :src: bpy.types.CompositorNodeDenoise
 msgid "Denoise"
@@ -56243,7 +56243,7 @@ msgstr "HDR"
 
 #. :src: bpy.types.CompositorNodeDenoise.use_hdr
 msgid "Process HDR images"
-msgstr "Xữ lý ảnh Phạm Vi Động Lý Rộng"
+msgstr "Xử lý các hình ảnh HDR (Phạm Vi Động Lý Rộng)"
 
 #. :src: bpy.types.CompositorNodeDespeckle
 msgid "Despeckle"
@@ -56263,7 +56263,7 @@ msgstr "Giới hạn mà số lượng điểm ảnh kề cận nhất định p
 
 #. :src: bpy.types.CompositorNodeDiffMatte
 msgid "Difference Key"
-msgstr "Khóa Hóa Hiệu"
+msgstr "Khóa Hóa theo Chênh Lệch"
 
 #. :src: bpy.types.CompositorNodeDiffMatte.falloff
 #. :src: bpy.types.CompositorNodeDistanceMatte.falloff
@@ -56282,7 +56282,7 @@ msgstr "Giãn Ra/Xói Mòn"
 
 #. :src: bpy.types.CompositorNodeDilateErode.distance
 msgid "Distance to grow/shrink (number of iterations)"
-msgstr "Khoảng cách để giãn ra/thu vào (số lần nhắc lại)"
+msgstr "Khoảng cách để giãn ra/thu vào (số lần lặp lại)"
 
 #. :src: bpy.types.CompositorNodeDilateErode.edge
 msgid "Edge to inset"
@@ -56321,7 +56321,7 @@ msgstr "Tràn Ra"
 
 #. :src: bpy.types.CompositorNodeDoubleEdgeMask.edge_mode:'BLEED_OUT'
 msgid "Allow mask pixels to bleed along edges"
-msgstr "Cho phép các điểm ảnh màn chắn tràn ra dọc theo các cạnh"
+msgstr "Cho phép các điểm ảnh của màn chắn lọc tràn ra dọc theo các cạnh"
 
 #. :src: bpy.types.CompositorNodeDoubleEdgeMask.edge_mode:'KEEP_IN'
 msgid "Keep In"
@@ -56329,7 +56329,7 @@ msgstr "Giữ Nằm Trong"
 
 #. :src: bpy.types.CompositorNodeDoubleEdgeMask.edge_mode:'KEEP_IN'
 msgid "Restrict mask pixels from touching edges"
-msgstr "Hạn chế các điểm ảnh màn chắn chạm vào các cạnh"
+msgstr "Hạn chế các điểm ảnh của màn chắn lọc chạm vào các cạnh"
 
 #. :src: bpy.types.CompositorNodeDoubleEdgeMask.inner_mode
 msgid "Inner Edge Mode"
@@ -56337,7 +56337,7 @@ msgstr "Chế Độ Cạnh Trong"
 
 #. :src: bpy.types.CompositorNodeDoubleEdgeMask.inner_mode:'ALL'
 msgid "All pixels on inner mask edge are considered during mask calculation"
-msgstr "Dùng toàn bộ các điểm ảnh tại cạnh trong của màn chắn là được cân nhắc trong khi tính toán màn chắn"
+msgstr "Toàn bộ các điểm ảnh tại cạnh trong của màn chắn lọc đều được cân nhắc trong khi tính toán màn chắn lọc"
 
 #. :src: bpy.types.CompositorNodeDoubleEdgeMask.inner_mode:'ADJACENT_ONLY'
 msgid "Adjacent Only"
@@ -56345,11 +56345,11 @@ msgstr "Duy Kề Cạnh"
 
 #. :src: bpy.types.CompositorNodeDoubleEdgeMask.inner_mode:'ADJACENT_ONLY'
 msgid "Only inner mask pixels adjacent to outer mask pixels are considered during mask calculation"
-msgstr "Chỉ các điểm ảnh của màn chắn trong nằm kề cạnh các điểm ảnh của màn chắn ngoài là được cân nhắc trong khi tính toán màn chắn"
+msgstr "Chỉ những điểm ảnh của màn chắn lọc bên trong nằm kề cạnh các điểm ảnh của màn chắn lọc bên ngoài mới được cân nhắc trong khi tính toán màn chắn lọc"
 
 #. :src: bpy.types.CompositorNodeEllipseMask
 msgid "Ellipse Mask"
-msgstr "Màn Chắn Lọc hình Elip"
+msgstr "Màn Chắn Lọc Hình Elip"
 
 #. :src: bpy.types.CompositorNodeEllipseMask.height
 msgid "Height of the ellipse"
@@ -56454,7 +56454,7 @@ msgstr "Điều Biến Màu"
 
 #. :src: bpy.types.CompositorNodeGlare.color_modulation
 msgid "Amount of Color Modulation, modulates colors of streaks and ghosts for a spectral dispersion effect"
-msgstr "Lượng chuyển điệu màu, chuyển điệu màu của các vệt sáng và ảo ảnh cho hiệu ứng tán sắc quang phổ"
+msgstr "Lượng Điều Biến Màu, điều biến màu sắc của các vệt sáng và ảo ảnh cho hiệu ứng tán sắc quang phổ"
 
 #. :src: bpy.types.CompositorNodeGlare.fade
 msgid "Streak fade-out factor"
@@ -56483,7 +56483,7 @@ msgstr "Hình Ngôi Sao Đơn Giản"
 
 #. :src: bpy.types.CompositorNodeGlare.mix
 msgid "-1 is original image only, 0 is exact 50/50 mix, 1 is processed image only"
-msgstr "-1 là hình ảnh gốc, 0 là pha trộn 50/50, 1 là chỉ hình ảnh đã được xử lý mà thôi"
+msgstr "-1 là chỉ hình ảnh gốc mà thôi, 0 là hòa trộn chính xác 50/50, 1 là chỉ hình ảnh đã được xử lý mà thôi"
 
 #. :src: bpy.types.CompositorNodeGlare.quality
 msgid "If not set to high quality, the effect will be applied to a low-res copy of the source image"
@@ -56491,7 +56491,7 @@ msgstr "Nếu không đặt là chất lượng cao thì hiệu ứng sẽ đư�
 
 #. :src: bpy.types.CompositorNodeGlare.size
 msgid "Glow/glare size (not actual size; relative to initial size of bright area of pixels)"
-msgstr "Kích thước vùng hừng sáng/ánh chói lòa (không phải kích thước thực; tương đối với kích thước ban đầu của vùng các điểm ảnh sáng bừng)"
+msgstr "Kích thước vùng hừng sáng/lóe sáng (không phải kích thước thực; tương đối với kích thước ban đầu của vùng các điểm ảnh sáng hừng lên)"
 
 #. :src: bpy.types.CompositorNodeGlare.streaks
 msgid "Total number of streaks"
@@ -56499,7 +56499,7 @@ msgstr "Số lượng vệt sáng"
 
 #. :src: bpy.types.CompositorNodeGlare.threshold
 msgid "The glare filter will only be applied to pixels brighter than this value"
-msgstr "Chỉ áp dụng bộ lọc ánh chói lòa vào các điểm ảnh sáng hơn giá trị này"
+msgstr "Chỉ áp dụng bộ lọc lóe sáng vào các điểm ảnh sáng hơn giá trị này mà thôi"
 
 #. :src: bpy.types.CompositorNodeGlare.use_rotate_45
 msgid "Rotate 45"
@@ -56513,15 +56513,15 @@ msgstr "Bộ lọc ngôi sao đơn giản: xoay chiều 45 độ"
 #. :src: bpy.types.SEQUENCER_OT_strip_modifier_add.type:'HUE_CORRECT'
 #. :src: bpy.types.SequenceModifier.type:'HUE_CORRECT'
 msgid "Hue Correct"
-msgstr "Chỉnh Sắc Màu"
+msgstr "Chỉnh Sắc Thái"
 
 #. :src: bpy.types.CompositorNodeHueSat
 msgid "Hue Saturation Value"
-msgstr "Sắc Thể, Độ Bão Hòa, Giá Trị"
+msgstr "Sắc Thái, Độ Bão Hòa, Giá Trị"
 
 #. :src: bpy.types.CompositorNodeIDMask
 msgid "ID Mask"
-msgstr "Chắn Lọc ID"
+msgstr "Màn Chắn Lọc ID"
 
 #. :src: bpy.types.CompositorNodeIDMask.index
 msgid "Pass index number to convert to alpha"
@@ -56529,7 +56529,7 @@ msgstr "Chỉ số lượt để chuyển đổi thành alpha"
 
 #. :src: bpy.types.CompositorNodeIDMask.use_antialiasing
 msgid "Apply an anti-aliasing filter to the mask"
-msgstr "Áp dụng bộ lọc khử răng cưa vào màn chắn"
+msgstr "Áp dụng bộ lọc khử răng cưa vào màn chắn lọc"
 
 #. :src: bpy.types.CompositorNodeImage.use_straight_alpha_output
 msgid "Straight Alpha Output"
@@ -56537,7 +56537,7 @@ msgstr "Xuất Alpha Thẳng"
 
 #. :src: bpy.types.CompositorNodeImage.use_straight_alpha_output
 msgid "Put node output buffer to straight alpha instead of premultiplied"
-msgstr "Đệm ngỏ ra của giao điểm được thẳng thành vào độ đục thay thế nhân trước"
+msgstr "Chuyển bộ đệm đầu ra của nút sang alpha thẳng thay vì alpha nhân trước"
 
 #. :src: bpy.types.CompositorNodeInpaint
 msgid "Inpaint"
