@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-10-28 14:05+0000\n"
+"PO-Revision-Date: 2026-10-28 14:09+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -56705,7 +56705,7 @@ msgstr "Diện tích của tam giác này"
 
 #. :src: bpy.types.MeshLoopTriangle.index
 msgid "Index of this loop triangle"
-msgstr "Chỉ mục của tam giác được tạo từ vòng mạch này"
+msgstr "Chỉ mục của tam giác được tạo từ các vòng mạch này"
 
 #. :src: bpy.types.MeshLoopTriangle.loops
 msgid "Indices of mesh loops that make up the triangle"
@@ -56721,7 +56721,7 @@ msgstr "Pháp Tuyến của Tam Giác"
 
 #. :src: bpy.types.MeshLoopTriangle.normal
 msgid "Local space unit length normal vector for this triangle"
-msgstr "Véctơ pháp tuyến, đơn vị chiều dài trong không gian cục bộ, cho tam giác này"
+msgstr "Vector pháp tuyến có độ dài đơn vị trong không gian cục bộ của tam giác này"
 
 #. :src: bpy.types.MeshLoopTriangle.polygon_index
 msgid "Polygon"
@@ -56777,7 +56777,7 @@ msgstr "Vòng Mạch của Khung Lưới"
 
 #. :src: bpy.types.MeshLoops
 msgid "Collection of mesh loops"
-msgstr "Bộ sưu tập các vòng khung lưới"
+msgstr "Bộ sưu tập các vòng mạch của khung lưới"
 
 #. :src: bpy.types.MeshNormalValue
 msgid "Mesh Normal Vector"
@@ -56847,11 +56847,11 @@ msgstr "Véctơ pháp tuyến, đơn vị chiều dài trong không gian cục b
 #. :src: bpy.types.ThemeImageEditor.freestyle_face_mark
 #. :src: bpy.types.ThemeView3D.freestyle_face_mark
 msgid "Freestyle Face Mark"
-msgstr "Dấu Chỉ Bề Mặt PCTD"
+msgstr "Dấu Chỉ Bề Mặt Freestyle"
 
 #. :src: bpy.types.MeshPolygon.use_freestyle_mark
 msgid "Face mark for Freestyle line rendering"
-msgstr "Dấu chỉ bề mặt dành cho kết xuất đường nét Phong Cách Tự Do (PCTD)"
+msgstr "Dấu chỉ bề mặt dành cho kết xuất đường nét Freestyle"
 
 #. :src: bpy.types.MeshPolygons
 msgid "Mesh Polygons"
@@ -56893,7 +56893,7 @@ msgstr "Gốc/Phép Căn"
 
 #. :src: bpy.types.MeshSkinVertex.use_root
 msgid "Vertex is a root for rotation calculations and armature generation, setting this flag does not clear other roots in the same mesh island"
-msgstr "Điểm đỉnh là gốc cho các tính toán về sự xoay chiều và sự sinh tạo khung rối. Việc bật cờ hiệu này không xóa các gốc khác trong cùng hải đảo của khung lưới"
+msgstr "Điểm đỉnh là gốc cho các tính toán về xoay chiều và sự sinh tạo khung rối. Việc bật cờ hiệu này không xóa các gốc khác trong cùng hải đảo khung lưới đi"
 
 #. :src: bpy.types.MeshSkinVertexLayer
 msgid "Mesh Skin Vertex Layer"
