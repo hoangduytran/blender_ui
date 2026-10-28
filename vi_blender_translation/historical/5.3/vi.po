@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-10-28 18:23+0000\n"
+"PO-Revision-Date: 2026-10-28 18:25+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -70555,11 +70555,11 @@ msgstr "Khoảng cách nào tới đối tượng mục tiêu để sử dụng"
 
 #. :src: bpy.types.VertexWeightProximityModifier.proximity_mode:'OBJECT'
 msgid "Use distance between affected and target objects"
-msgstr "Dùng khoảng cách giữa cái bị ảnh hưởng đến đối tượng mục tiêu"
+msgstr "Sử dụng khoảng cách giữa đối tượng bị ảnh hưởng và đối tượng mục tiêu"
 
 #. :src: bpy.types.VertexWeightProximityModifier.proximity_mode:'GEOMETRY'
 msgid "Use distance between affected object's vertices and target object, or target object's geometry"
-msgstr "Dùng khoảng cách giữa điểm đỉnh của cái bị ảnh hưởng và đối tượng mục tiêu, hoặc hình học của mục tiêu"
+msgstr "Sử dụng khoảng cách giữa các điểm đỉnh của đối tượng bị ảnh hưởng và đối tượng mục tiêu, hoặc hình học của đối tượng mục tiêu"
 
 #. :src: bpy.types.VertexWeightProximityModifier.target
 msgid "Object to calculate vertices distances from"
@@ -70662,7 +70662,7 @@ msgstr "Bộ điều chỉnh tạo hiệu ứng sóng"
 
 #. :src: bpy.types.WaveModifier.damping_time
 msgid "Damping Time"
-msgstr "Thời Gian Suy Giảm"
+msgstr "Thời Gian Giảm Chấn"
 
 #. :src: bpy.types.WaveModifier.damping_time
 msgid "Number of frames in which the wave damps out after it dies"
@@ -70690,7 +70690,7 @@ msgstr "Độ Hẹp"
 
 #. :src: bpy.types.WaveModifier.narrowness
 msgid "Distance between the top and the base of a wave, the higher the value, the more narrow the wave"
-msgstr "Khoảng cách từ đỉnh và đáy của sóng, giá trị càng cao thì sóng càng hẹp"
+msgstr "Khoảng cách giữa đỉnh và đáy của sóng, giá trị càng cao thì sóng càng hẹp"
 
 #. :src: bpy.types.WaveModifier.speed
 msgid "Speed of the wave, towards the starting point when negative"
@@ -70727,7 +70727,7 @@ msgstr "Khung hình khởi đầu (đối với tốc độ là số dương) ho
 
 #. :src: bpy.types.WaveModifier.use_cyclic
 msgid "Cyclic wave effect"
-msgstr "Hiệu ứng sóng nhắc lại theo chu kỳ"
+msgstr "Hiệu ứng sóng tuần hoàn"
 
 #. :src: bpy.types.WaveModifier.use_normal
 msgid "Displace along normals"
@@ -70759,11 +70759,11 @@ msgstr "Cho phép dời hình dọc theo hướng pháp tuyến Z"
 
 #. :src: bpy.types.WaveModifier.use_x
 msgid "X axis motion"
-msgstr "Chuyển động của trục X"
+msgstr "Chuyển động theo trục X"
 
 #. :src: bpy.types.WaveModifier.use_y
 msgid "Y axis motion"
-msgstr "Chuyển động của trục Y"
+msgstr "Chuyển động theo trục Y"
 
 #. :src: bpy.types.WaveModifier.vertex_group
 msgid "Vertex group name for modulating the wave"
@@ -70820,15 +70820,15 @@ msgstr "Các pháp tuyến sinh tạo được cân trọng bởi cả hai diệ
 #. :src: bpy.types.WeightedNormalModifier.thresh
 #. :src: bpy.types.MESH_OT_average_normals.threshold
 msgid "Threshold value for different weights to be considered equal"
-msgstr "Giá trị giới hạn để cân nhắc các trọng lượng khác biệt là tương đồng"
+msgstr "Giá trị ngưỡng để coi các trọng số khác nhau là bằng nhau"
 
 #. :src: bpy.types.WeightedNormalModifier.use_face_influence
 msgid "Face Influence"
-msgstr "Tác Động Mặt"
+msgstr "Ảnh Hưởng của Mặt"
 
 #. :src: bpy.types.WeightedNormalModifier.use_face_influence
 msgid "Use influence of face for weighting"
-msgstr "Sử dụng tác động của mặt để cân trọng"
+msgstr "Sử dụng ảnh hưởng của mặt để cân trọng"
 
 #. :src: bpy.types.WeightedNormalModifier.vertex_group
 msgid "Vertex group name for modifying the selected areas"
@@ -70868,11 +70868,11 @@ msgstr "Duy hợp nhất dọc theo cạnh mà thôi"
 
 #. :src: bpy.types.WireframeModifier
 msgid "Wireframe Modifier"
-msgstr "Bộ Điều Chỉnh Mạch Lưới"
+msgstr "Bộ Điều Chỉnh Khung Dây"
 
 #. :src: bpy.types.WireframeModifier
 msgid "Wireframe effect modifier"
-msgstr "Bộ điều chỉnh mạch lưới"
+msgstr "Bộ điều chỉnh hiệu ứng mạch lưới"
 
 #. :src: bpy.types.WireframeModifier.crease_weight
 msgid "Crease weight (if active)"
@@ -70963,11 +70963,11 @@ msgstr "Khung hình đầu của phạm vi lưu trữ"
 
 #. :src: bpy.types.MotionPath.is_modified
 msgid "Edit Path"
-msgstr "Biên Soạn Đường Dẫn"
+msgstr "Biên Soạn Đường Chuyển Động"
 
 #. :src: bpy.types.MotionPath.is_modified
 msgid "Path is being edited"
-msgstr "Đường dẫn đang được biên soạn"
+msgstr "Đường chuyển động đang được biên soạn"
 
 #. :src: bpy.types.MotionPath.length
 msgid "Number of frames cached"
@@ -71018,7 +71018,7 @@ msgstr "Màu Tùy Chỉnh"
 
 #. :src: bpy.types.MotionPath.use_custom_color
 msgid "Use custom color for this motion path"
-msgstr "Dùng màu tùy chọn cho đường chuyển động này"
+msgstr "Sử dụng màu tùy chỉnh cho đường chuyển động này"
 
 #. :src: bpy.types.MotionPathVert
 msgid "Motion Path Cache Point"
@@ -71042,23 +71042,23 @@ msgstr "Tham số về bản đại diện cho đoạn phim"
 
 #. :src: bpy.types.MovieClipProxy.build_100
 msgid "Build proxy resolution 100% of the original footage dimension"
-msgstr "Xây dựng đại diện với độ phân giải bằng 100% kích thước của đoạn phim gốc"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 100% kích thước của đoạn phim gốc"
 
 #. :src: bpy.types.MovieClipProxy.build_25
 msgid "Build proxy resolution 25% of the original footage dimension"
-msgstr "Xây dựng đại diện với độ phân giải bằng 25% kích thước của đoạn phim gốc"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 25% kích thước của đoạn phim gốc"
 
 #. :src: bpy.types.MovieClipProxy.build_50
 msgid "Build proxy resolution 50% of the original footage dimension"
-msgstr "Xây dựng đại diện với độ phân giải bằng 50% kích thước của đoạn phim gốc"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 50% kích thước của đoạn phim gốc"
 
 #. :src: bpy.types.MovieClipProxy.build_75
 msgid "Build proxy resolution 75% of the original footage dimension"
-msgstr "Xây dựng đại diện với độ phân giải bằng 75% kích thước của đoạn phim gốc"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 75% kích thước của đoạn phim gốc"
 
 #. :src: bpy.types.MovieClipProxy.build_undistorted_100
 msgid "Build proxy resolution 100% of the original undistorted footage dimension"
-msgstr "Xây dựng đại diện với độ phân giải bằng 100% kích thước của đoạn phim gốc chưa biến dạng"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 100% kích thước của đoạn phim gốc đã khử biến dạng (chưa biến dạng)"
 
 #. :src: bpy.types.MovieClipProxy.build_undistorted_25
 msgid "Build proxy resolution 25% of the original undistorted footage dimension"
