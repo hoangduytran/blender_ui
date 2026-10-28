@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-28 14:05+0000\n"
+"PO-Revision-Date: 2026-10-28 14:09+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -52414,7 +52414,7 @@ msgstr "Diện tích của tam giác này"
 
 #. :src: bpy.types.MeshLoopTriangle.index
 msgid "Index of this loop triangle"
-msgstr "Chỉ mục của tam giác được tạo từ vòng mạch này"
+msgstr "Chỉ mục của tam giác được tạo từ các vòng mạch này"
 
 #. :src: bpy.types.MeshLoopTriangle.loops
 msgid "Indices of mesh loops that make up the triangle"
@@ -52430,7 +52430,7 @@ msgstr "Pháp Tuyến của Tam Giác"
 
 #. :src: bpy.types.MeshLoopTriangle.normal
 msgid "Local space unit length normal vector for this triangle"
-msgstr "Véctơ pháp tuyến, đơn vị chiều dài trong không gian cục bộ, cho tam giác này"
+msgstr "Vector pháp tuyến có độ dài đơn vị trong không gian cục bộ của tam giác này"
 
 #. :src: bpy.types.MeshLoopTriangle.polygon_index
 msgid "Polygon"
@@ -52438,7 +52438,7 @@ msgstr "Đa Giác"
 
 #. :src: bpy.types.MeshLoopTriangle.polygon_index
 msgid "Index of mesh polygon that the triangle is a part of"
-msgstr "Chỉ số của đa giác mạn lưới thì tam giác được làm thành phần"
+msgstr "Chỉ số của đa giác khung lưới mà tam giác này được tạo ra từ đó"
 
 #. :src: bpy.types.MeshLoopTriangle.split_normals
 msgid "Split Normals"
@@ -52446,7 +52446,7 @@ msgstr "Pháp Tuyến Tách Phân"
 
 #. :src: bpy.types.MeshLoopTriangle.split_normals
 msgid "Local space unit length split normals vectors of the vertices of this triangle (must be computed beforehand using calc_normals_split or calc_tangents)"
-msgstr "Vectơ pháp tuyến chẻ trong không gian địa phương đơn vị hóa của các đỉnh của tam giác này (yêu cầu tính trước bằng calc_normals_split hay calc_tangents)"
+msgstr "Các vector pháp tuyến phân tách có độ dài đơn vị trong không gian cục bộ của các điểm đỉnh của tam giác lưới này (phải được tính toán trước bằng calc_normals_split [tính toán các pháp tuyến phân tách] hoặc calc_tangents [tính toán các tiếp tuyến])"
 
 #. :src: bpy.types.MeshLoopTriangle.vertices
 msgid "Indices of triangle vertices"
@@ -52462,7 +52462,7 @@ msgstr "Vòng Mạch của Khung Lưới"
 
 #. :src: bpy.types.MeshLoops
 msgid "Collection of mesh loops"
-msgstr "Bộ sưu tập các vòng khung lưới"
+msgstr "Bộ sưu tập các vòng mạch của khung lưới"
 
 #. :src: bpy.types.MeshNormalValue
 msgid "Mesh Normal Vector"
@@ -52474,15 +52474,15 @@ msgstr "Vectơ trong một mảng pháp tuyến khung lưới"
 
 #. :src: bpy.types.MeshPaintMaskLayer
 msgid "Mesh Paint Mask Layer"
-msgstr "Tầng Màn Chắn Sơn của Khung Lưới"
+msgstr "Tầng Màn Chắn Lọc Sơn của Khung Lưới"
 
 #. :src: bpy.types.MeshPaintMaskLayer
 msgid "Per-vertex paint mask data"
-msgstr "Dữ liệu màn chắn sơn của mỗi điểm đỉnh"
+msgstr "Dữ liệu màn chắn lọc sơn của mỗi điểm đỉnh"
 
 #. :src: bpy.types.MeshPaintMaskProperty
 msgid "Mesh Paint Mask Property"
-msgstr "Tính Chất Màn Chắn Sơn của Khung Lưới"
+msgstr "Tính Chất Màn Chắn Lọc Sơn của Khung Lưới"
 
 #. :src: bpy.types.MeshPaintMaskProperty
 msgid "Floating-point paint mask value"
@@ -52542,17 +52542,17 @@ msgstr "Pháp Tuyến Đa Giác"
 
 #. :src: bpy.types.MeshPolygon.normal
 msgid "Local space unit length normal vector for this polygon"
-msgstr "Véctơ pháp tuyến đơn vị chiều dài trong không gian địa phương cho đa giác này"
+msgstr "Véctơ pháp tuyến có độ dài đơn vị trong không gian cục bộ của đa giác này"
 
 #. :src: bpy.types.MeshPolygon.use_freestyle_mark
 #. :src: bpy.types.ThemeImageEditor.freestyle_face_mark
 #. :src: bpy.types.ThemeView3D.freestyle_face_mark
 msgid "Freestyle Face Mark"
-msgstr "Dấu Chỉ Bề Mặt PCTD"
+msgstr "Dấu Chỉ Bề Mặt Freestyle"
 
 #. :src: bpy.types.MeshPolygon.use_freestyle_mark
 msgid "Face mark for Freestyle line rendering"
-msgstr "Dấu chỉ bề mặt dành cho kết xuất đường nét Phong Cách Tự Do (PCTD)"
+msgstr "Dấu chỉ bề mặt dành cho kết xuất đường nét Freestyle"
 
 #. :src: bpy.types.MeshPolygonFloatProperty
 msgid "Mesh Polygon Float Property"
@@ -52561,7 +52561,7 @@ msgstr "Tính Chất Số Thực (Float) của Đa Giác Khung Lưới"
 #. :src: bpy.types.MeshPolygonFloatProperty
 #. :src: bpy.types.MeshVertexFloatProperty
 msgid "User defined floating-point number value in a float properties layer"
-msgstr "Số thật dấu phẩy động người dùng được xác định trong một lớp đặc tính số thật"
+msgstr "Giá trị số thực dấu phẩy động do người dùng định nghĩa trong một tầng tính chất số thực"
 
 #. :src: bpy.types.MeshPolygonFloatPropertyLayer
 msgid "Mesh Polygon Float Property Layer"
@@ -52570,7 +52570,7 @@ msgstr "Tầng Tính Chất Số Thực (Float) của Đa Giác Khung Lưới"
 #. :src: bpy.types.MeshPolygonFloatPropertyLayer
 #. :src: bpy.types.MeshVertexFloatPropertyLayer
 msgid "User defined layer of floating-point number values"
-msgstr "Lớp người dùng được xác định có giá trị số thật dấu phẩy động"
+msgstr "Tầng giá trị số thực dấu phẩy động do người dùng định nghĩa"
 
 #. :src: bpy.types.MeshPolygonIntProperty
 msgid "Mesh Polygon Int Property"
@@ -52588,7 +52588,7 @@ msgstr "Tầng Tính Chất Số Nguyên (Int) của Đa Giác Khung Lưới"
 #. :src: bpy.types.MeshPolygonIntPropertyLayer
 #. :src: bpy.types.MeshVertexIntPropertyLayer
 msgid "User defined layer of integer number values"
-msgstr "Tầng người dùng xác định các giá trị số nguyên"
+msgstr "Tầng do người dùng xác định, chứa các giá trị số nguyên"
 
 #. :src: bpy.types.MeshPolygonStringProperty
 msgid "Mesh Polygon String Property"
@@ -52606,7 +52606,7 @@ msgstr "Tầng Tính Chất Chuỗi Ký Tự của Đa Giác Khung Lưới"
 #. :src: bpy.types.MeshPolygonStringPropertyLayer
 #. :src: bpy.types.MeshVertexStringPropertyLayer
 msgid "User defined layer of string text values"
-msgstr "Tầng người dùng xác định các giá trị chuỗi ký tự"
+msgstr "Tầng do người dùng xác định, chứa các giá trị chuỗi ký tự"
 
 #. :src: bpy.types.MeshPolygons
 msgid "Mesh Polygons"
@@ -52643,7 +52643,7 @@ msgstr "Nếu điểm đỉnh có nhiều cạnh nằm kề, nó sẽ bị vỏ 
 
 #. :src: bpy.types.MeshSkinVertex.use_root
 msgid "Vertex is a root for rotation calculations and armature generation, setting this flag does not clear other roots in the same mesh island"
-msgstr "Điểm đỉnh là gốc cho các tính toán về sự xoay chiều và sự sinh tạo khung rối. Việc bật cờ hiệu này không xóa các gốc khác trong cùng hải đảo của khung lưới"
+msgstr "Điểm đỉnh là gốc cho các tính toán về xoay chiều và sự sinh tạo khung rối. Việc bật cờ hiệu này không xóa các gốc khác trong cùng hải đảo khung lưới đi"
 
 #. :src: bpy.types.MeshSkinVertexLayer
 msgid "Mesh Skin Vertex Layer"
