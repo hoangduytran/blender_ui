@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-28 18:42+0000\n"
+"PO-Revision-Date: 2026-10-28 21:31+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -53535,11 +53535,11 @@ msgstr "Xây dựng bản đại diện với độ phân giải bằng 25% kíc
 
 #. :src: bpy.types.MovieClipProxy.build_undistorted_50
 msgid "Build proxy resolution 50% of the original undistorted footage dimension"
-msgstr "Xây dựng đại diện với độ phân giải bằng 50% kích thước của đoạn phim gốc chưa biến dạng"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 50% kích thước của đoạn phim gốc đã khử biến dạng"
 
 #. :src: bpy.types.MovieClipProxy.build_undistorted_75
 msgid "Build proxy resolution 75% of the original undistorted footage dimension"
-msgstr "Xây dựng đại diện với độ phân giải bằng 75% kích thước nguyên thủy của đoạn phim gốc chưa biến dạng"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 75% kích thước của đoạn phim gốc đã khử biến dạng"
 
 #. :src: bpy.types.MovieClipProxy.directory
 #. :src: bpy.types.SequenceProxy.directory
@@ -53586,7 +53586,7 @@ msgstr "Nội suy một mã thời gian toàn cầu dùng ngày tháng thu và t
 
 #. :src: bpy.types.MovieClipProxy.timecode:'FREE_RUN_NO_GAPS'
 msgid "Free Run No Gaps"
-msgstr "Vận Hành Tự Do Không Cách Trống"
+msgstr "Vận Hành Tự Do Không Có Khoảng Trống"
 
 #. :src: bpy.types.MovieClipProxy.timecode:'FREE_RUN_NO_GAPS'
 msgid "Record run, but ignore timecode, changes in framerate or dropouts"
@@ -53630,11 +53630,11 @@ msgstr "Kết Xuất Không Biến Dạng"
 
 #. :src: bpy.types.MovieClipUser.use_render_undistorted
 msgid "Render preview using undistorted proxy"
-msgstr "Duyệt trước kết xuất dùng đại diện chưa bị biến dạng"
+msgstr "Kết xuất duyệt trước dùng bản đại diện đã khử biến dạng"
 
 #. :src: bpy.types.MovieReconstructedCamera
 msgid "Movie tracking reconstructed camera data"
-msgstr "Quá trình giám sát phim khôi phục dữ liệu máy quay"
+msgstr "Dữ liệu máy quay phim được khôi phục của giám sát phim"
 
 #. :src: bpy.types.MovieReconstructedCamera
 msgid "Match-moving reconstructed camera data from tracker"
@@ -53657,7 +53657,7 @@ msgstr "Dữ liệu giám sát phim"
 
 #. :src: bpy.types.MovieTracking
 msgid "Match-moving data for tracking"
-msgstr "Dữ liệu kiểm soát chuyển động để giám sát"
+msgstr "Dữ liệu theo dõi chuyển động để giám sát"
 
 #. :src: bpy.types.MovieTracking.active_object_index
 msgid "Active Object Index"
@@ -53675,7 +53675,7 @@ msgstr "Bộ sưu tập các đối tượng trong đối tượng dữ liệu g
 #. :src: bpy.types.MovieTrackingObject.plane_tracks
 #. :src: bpy.types.MovieTrackingObjectPlaneTracks
 msgid "Plane Tracks"
-msgstr "Giám Sát Bình Diện"
+msgstr "Các Giám Sát Bình Diện"
 
 #. :src: bpy.types.MovieTracking.plane_tracks
 #. :src: bpy.types.MovieTrackingObject.plane_tracks
@@ -53695,11 +53695,11 @@ msgstr "Bộ sưu tập các dấu giám sát trong đối tượng dữ liệu 
 
 #. :src: bpy.types.MovieTrackingCamera
 msgid "Movie tracking camera data"
-msgstr "Dữ liệu máy quay trong việc giám sát phim"
+msgstr "Dữ liệu máy quay phim trong việc giám sát phim"
 
 #. :src: bpy.types.MovieTrackingCamera
 msgid "Match-moving camera data for tracking"
-msgstr "Dữ liệu kiểm soát chuyển động của máy quay phim để giám sát"
+msgstr "Dữ liệu theo dõi chuyển động của máy quay phim để giám sát"
 
 #. :src: bpy.types.MovieTrackingCamera.brown_k1
 #. :src: bpy.types.MovieTrackingCamera.division_k1
@@ -53811,15 +53811,15 @@ msgstr "Tiêu cự thấu kính của máy quay phim"
 
 #. :src: bpy.types.MovieTrackingCamera.k1
 msgid "First coefficient of third order polynomial radial distortion"
-msgstr "Hệ số thứ nhất của quang sai biến dạng đa thức bậc ba"
+msgstr "Hệ số thứ nhất của biến dạng tỏa tròn đa thức bậc ba"
 
 #. :src: bpy.types.MovieTrackingCamera.k2
 msgid "Second coefficient of third order polynomial radial distortion"
-msgstr "Hệ số thứ hai của quang sai biến dạng đa thức bậc ba"
+msgstr "Hệ số thứ hai của biến dạng tỏa tròn đa thức bậc ba"
 
 #. :src: bpy.types.MovieTrackingCamera.k3
 msgid "Third coefficient of third order polynomial radial distortion"
-msgstr "Hệ số thứ ba của quang sai biến dạng đa thức bậc ba"
+msgstr "Hệ số thứ ba của biến dạng tỏa tròn đa thức bậc ba"
 
 #. :src: bpy.types.MovieTrackingCamera.nuke_k1
 msgid "First coefficient of second order Nuke distortion"
@@ -53835,7 +53835,7 @@ msgstr "Tỷ Lệ Tương Quan của Điểm Ảnh"
 
 #. :src: bpy.types.MovieTrackingCamera.pixel_aspect
 msgid "Pixel aspect ratio"
-msgstr "Tỷ lệ cân xứng của điểm ảnh"
+msgstr "Tỷ lệ tương quan của điểm ảnh"
 
 #. :src: bpy.types.MovieTrackingCamera.principal
 msgid "Principal Point"
@@ -53886,7 +53886,7 @@ msgstr "Bảng Hành Động Giám Sát Phim"
 
 #. :src: bpy.types.MovieTrackingDopesheet
 msgid "Match-moving dopesheet data"
-msgstr "Dữ liệu bảng hành động kiểm soát chuyển động"
+msgstr "Dữ liệu bảng hành động theo dõi chuyển động"
 
 #. :src: bpy.types.MovieTrackingDopesheet.show_hidden
 #. :src: bpy.types.SpaceClipEditor.show_graph_hidden
@@ -53925,11 +53925,11 @@ msgstr "Tổng Số"
 
 #. :src: bpy.types.MovieTrackingDopesheet.sort_method:'TOTAL'
 msgid "Sort channels by overall amount of tracked segments"
-msgstr "Sắp thứ tự bằng tổng lượng các đoạn được giám sát"
+msgstr "Sắp thứ tự các kênh theo tổng lượng các phân đoạn giám sát"
 
 #. :src: bpy.types.MovieTrackingDopesheet.sort_method:'AVERAGE_ERROR'
 msgid "Sort channels by average reprojection error of tracks after solve"
-msgstr "Sắp xếp các kênh theo thứ tự của sai số tái dự phóng trung bình ở hậu kỳ giải nghiệm giám sát"
+msgstr "Sắp xếp các kênh theo sai số tái chiếu trung bình của các dấu giám sát sau khi giải nghiệm"
 
 #. :src: bpy.types.MovieTrackingDopesheet.use_invert_sort
 msgid "Invert Dopesheet Sort"
@@ -53945,7 +53945,7 @@ msgstr "Dữ liệu dấu mốc giám sát phim"
 
 #. :src: bpy.types.MovieTrackingMarker
 msgid "Match-moving marker data for tracking"
-msgstr "Dữ liệu về dấu mốc kiểm soát chuyển động trong giám sát"
+msgstr "Dữ liệu về dấu mốc theo dõi chuyển động trong giám sát"
 
 #. :src: bpy.types.MovieTrackingMarker.co
 msgid "Marker position at frame in normalized coordinates"
@@ -53970,7 +53970,7 @@ msgstr "Khung Hộp Viền Mẫu"
 
 #. :src: bpy.types.MovieTrackingMarker.pattern_bound_box
 msgid "Pattern area bounding box in normalized coordinates"
-msgstr "Khung hộp viền hình mẫu trong tọa độ đã được bình thường hóa"
+msgstr "Khung hộp viền kiểu mẫu trong tọa độ đã được bình thường hóa"
 
 #. :src: bpy.types.MovieTrackingMarker.pattern_corners
 msgid "Pattern Corners"
@@ -53982,7 +53982,7 @@ msgstr "Mảng các tọa độ đại diện cho các góc của kiểu mẫu t
 
 #. :src: bpy.types.MovieTrackingMarker.search_max
 msgid "Search Max"
-msgstr "Tìm Kiếm Tối Đa"
+msgstr "Cực Đại của Vùng Tìm Kiếm"
 
 #. :src: bpy.types.MovieTrackingMarker.search_max
 msgid "Right-bottom corner of search area in normalized coordinates relative to marker position"
@@ -53990,7 +53990,7 @@ msgstr "Góc dưới bên phải của vùng tìm kiếm trong tọa độ đã 
 
 #. :src: bpy.types.MovieTrackingMarker.search_min
 msgid "Search Min"
-msgstr "Tìm Kiếm Tối Thiểu"
+msgstr "Cực Tiểu của Vùng Tìm Kiếm"
 
 #. :src: bpy.types.MovieTrackingMarker.search_min
 msgid "Left-bottom corner of search area in normalized coordinates relative to marker position"
@@ -54051,7 +54051,7 @@ msgstr "Bộ sưu tập các giám sát bình diện"
 #. :src: bpy.types.MovieTrackingTracks.active
 #. :src: bpy.types.NlaTracks.active
 msgid "Active Track"
-msgstr "Rãnh/Giám-Sát Đang Hoạt Động"
+msgstr "Giám Sát đang Hoạt Động"
 
 #. :src: bpy.types.MovieTrackingObjectPlaneTracks.active
 #. :src: bpy.types.MovieTrackingObjectTracks.active
@@ -54067,7 +54067,7 @@ msgstr "Các Giám Sát Phim"
 #. :src: bpy.types.MovieTrackingObjectTracks
 #. :src: bpy.types.MovieTrackingTracks
 msgid "Collection of movie tracking tracks"
-msgstr "Bộ sưu tập các dấu giám sát theo dõi phim"
+msgstr "Bộ sưu tập các dấu giám sát phim"
 
 #. :src: bpy.types.MovieTrackingObjects
 msgid "Movie Objects"
@@ -54075,7 +54075,7 @@ msgstr "Các Đối Tượng Phim"
 
 #. :src: bpy.types.MovieTrackingObjects
 msgid "Collection of movie tracking objects"
-msgstr "Bộ sưu tập các đối tượng giám sát theo dõi phim"
+msgstr "Bộ sưu tập các đối tượng giám sát phim"
 
 #. :src: bpy.types.MovieTrackingObjects.active
 msgid "Active object in this tracking data object"
@@ -54167,7 +54167,7 @@ msgstr "Giám Sát Bình Diện đang Hoạt Động"
 
 #. :src: bpy.types.MovieTrackingPlaneTracks.active
 msgid "Active plane track in this tracking data object"
-msgstr "Giám sát mặt phẳng đang hoạt động trong đối tượng dữ liệu giám sát này"
+msgstr "Giám sát bình diện đang hoạt động trong đối tượng dữ liệu giám sát này"
 
 #. :src: bpy.types.MovieTrackingReconstructedCameras
 msgid "Reconstructed Cameras"
@@ -54188,7 +54188,7 @@ msgstr "Dữ liệu khôi phục của quá trình theo dõi chuyển động t�
 
 #. :src: bpy.types.MovieTrackingReconstruction.is_valid
 msgid "Reconstructed"
-msgstr "Khôi Phục"
+msgstr "Đã Khôi Phục"
 
 #. :src: bpy.types.MovieTrackingReconstruction.is_valid
 msgid "Is tracking data contains valid reconstruction information"
@@ -54235,11 +54235,11 @@ msgstr "Xóa các phân đoạn giám sát không hoàn chỉnh"
 #. :src: bpy.types.MovieTrackingSettings.clean_error
 #. :src: bpy.types.CLIP_OT_clean_tracks.error
 msgid "Reprojection Error"
-msgstr "Sai Số Tái Phóng Chiếu"
+msgstr "Sai Số Tái Chiếu"
 
 #. :src: bpy.types.MovieTrackingSettings.clean_error
 msgid "Effect on tracks which have a larger re-projection error"
-msgstr "Tác động đến những giám sát có sai số tái phóng chiếu lớn hơn"
+msgstr "Tác động đến những giám sát có sai số tái chiếu lớn hơn"
 
 #. :src: bpy.types.MovieTrackingSettings.clean_frames
 #. :src: bpy.types.CLIP_OT_clean_tracks.frames
@@ -54248,7 +54248,7 @@ msgstr "Khung Hình được Giám Sát"
 
 #. :src: bpy.types.MovieTrackingSettings.clean_frames
 msgid "Effect on tracks which are tracked less than the specified amount of frames"
-msgstr "Tác động đến những giám sát có số lượng khung hình truy lùng nhỏ hơn số lượng chỉ định"
+msgstr "Tác động đến những giám sát có số lượng khung hình được giám sát nhỏ hơn số lượng chỉ định"
 
 #. :src: bpy.types.MovieTrackingSettings.default_correlation_min
 #. :src: bpy.types.MovieTrackingTrack.correlation_min
@@ -54276,7 +54276,7 @@ msgstr "Khoảng cách mặc định từ ranh giới hình ảnh mà dấu mố
 #. :src: bpy.types.MovieTrackingSettings.default_motion_model
 #. :src: bpy.types.MovieTrackingTrack.motion_model
 msgid "Motion Model"
-msgstr "Mô hình chuyển động"
+msgstr "Mô Hình Chuyển Động"
 
 #. :src: bpy.types.MovieTrackingSettings.default_motion_model
 #. :src: bpy.types.MovieTrackingTrack.motion_model
@@ -54321,12 +54321,12 @@ msgstr "So Khớp Mẫu"
 #. :src: bpy.types.MovieTrackingSettings.default_pattern_match
 #. :src: bpy.types.MovieTrackingTrack.pattern_match
 msgid "Track pattern from given frame when tracking marker to next frame"
-msgstr "Mẫu giám sát từ khung hình đã cho, khi theo dõi dấu mốc tới khung hình tiếp theo"
+msgstr "Giám sát kiểu mẫu từ khung hình đã cho, khi giám sát dấu mốc tới khung hình tiếp theo"
 
 #. :src: bpy.types.MovieTrackingSettings.default_pattern_match:'KEYFRAME'
 #. :src: bpy.types.MovieTrackingTrack.pattern_match:'KEYFRAME'
 msgid "Track pattern from keyframe to next frame"
-msgstr "Mẫu giám sát từ khung khóa tới khung hình tiếp theo"
+msgstr "Giám sát kiểu mẫu từ khung khóa tới khung hình tiếp theo"
 
 #. :src: bpy.types.MovieTrackingSettings.default_pattern_match:'PREV_FRAME'
 #. :src: bpy.types.MovieTrackingTrack.pattern_match:'PREV_FRAME'
@@ -54348,7 +54348,7 @@ msgstr "Kích thước diện tích của kiểu mẫu cho những giám sát m�
 
 #. :src: bpy.types.MovieTrackingSettings.default_search_size
 msgid "Search Size"
-msgstr "Kích Thước Lùng Tìm"
+msgstr "Kích Thước Tìm Kiếm"
 
 #. :src: bpy.types.MovieTrackingSettings.default_search_size
 msgid "Size of search area for newly created tracks"
@@ -54360,11 +54360,11 @@ msgstr "Tác động của dấu giám sát mới kiến tạo vào giải nghi�
 
 #. :src: bpy.types.MovieTrackingSettings.distance
 msgid "Distance between two bundles used for scene scaling"
-msgstr "Khoảng cách giữa hai nhóm điểm, sử dụng để đổi tỷ lệ cảnh"
+msgstr "Khoảng cách giữa hai bộ điểm, sử dụng để đổi tỷ lệ cảnh"
 
 #. :src: bpy.types.MovieTrackingSettings.object_distance
 msgid "Distance between two bundles used for object scaling"
-msgstr "Khoảng cách giữa hai nhóm điểm, sử dụng để đổi tỷ lệ của đối tượng"
+msgstr "Khoảng cách giữa hai bộ điểm, sử dụng để đổi tỷ lệ của đối tượng"
 
 #. :src: bpy.types.MovieTrackingSettings.refine_intrinsics_focal_length
 msgid "Refine Focal Length"
@@ -54413,7 +54413,7 @@ msgstr "Giám sát với tốc độ nhanh nhất có thể"
 #. :src: bpy.types.MovieTrackingSettings.speed:'DOUBLE'
 #. :src: bpy.types.VolumeGrid.data_type:'DOUBLE'
 msgid "Double"
-msgstr "Kép/Đôi/Double"
+msgstr "Đôi"
 
 #. :src: bpy.types.MovieTrackingSettings.speed:'DOUBLE'
 msgid "Track with double speed"
@@ -54452,7 +54452,7 @@ msgstr "Tiền Xử Lý"
 
 #. :src: bpy.types.MovieTrackingSettings.use_default_brute
 msgid "Use a brute-force translation-only initialization when tracking"
-msgstr "Sử dụng sự khởi thủy cưỡng chế (vét cạn), chỉ quan tâm đến dịch chuyển, trong quá trình giám sát"
+msgstr "Sử dụng bước khởi tạo vét cạn, chỉ quan tâm đến dịch chuyển, trong quá trình giám sát"
 
 #. :src: bpy.types.MovieTrackingSettings.use_default_green_channel
 #. :src: bpy.types.MovieTrackingTrack.use_green_channel
@@ -54509,15 +54509,15 @@ msgstr "Chuyển Động của Chân Máy Quay"
 
 #. :src: bpy.types.MovieTrackingSettings.use_tripod_solver
 msgid "Use special solver to track a stable camera position, such as a tripod"
-msgstr "Dùng bộ giải nghiệm đặc biệt để giám sát vị trí máy quay ổn định, như nằm trên một chân đế vậy"
+msgstr "Sử dụng bộ giải nghiệm đặc biệt để giám sát vị trí máy quay phim ổn định, như nằm trên một giá ba chân vậy"
 
 #. :src: bpy.types.MovieTrackingStabilization
 msgid "Movie tracking stabilization data"
-msgstr "Dữ liệu chống rung trong quá trình giám sát phim"
+msgstr "Dữ liệu ổn định hóa trong quá trình giám sát phim"
 
 #. :src: bpy.types.MovieTrackingStabilization
 msgid "2D stabilization based on tracking markers"
-msgstr "Chống rung 2D dùng các dấu giám sát"
+msgstr "Ổn định hóa 2D dùng các dấu giám sát"
 
 #. :src: bpy.types.MovieTrackingStabilization.active_rotation_track_index
 msgid "Active Rotation Track Index"
@@ -54525,7 +54525,7 @@ msgstr "Chỉ Số Giám Sát Xoay Chiều đang Hoạt Động"
 
 #. :src: bpy.types.MovieTrackingStabilization.active_rotation_track_index
 msgid "Index of active track in rotation stabilization tracks list"
-msgstr "Chỉ số của giám sát đang hoạt động trong danh sách các dấu mốc giám sát chống rung xoay chiều"
+msgstr "Chỉ số của dấu giám sát đang hoạt động trong danh sách các dấu giám sát ổn định hóa xoay chiều"
 
 #. :src: bpy.types.MovieTrackingStabilization.active_track_index
 msgid "Active Track Index"
@@ -54533,7 +54533,7 @@ msgstr "Chỉ Số Giám Sát đang Hoạt Động"
 
 #. :src: bpy.types.MovieTrackingStabilization.active_track_index
 msgid "Index of active track in translation stabilization tracks list"
-msgstr "Chỉ số của giám sát đang hoạt động trong danh sách các dấu mốc giám sát chống rung dịch chuyển"
+msgstr "Chỉ số của dấu giám sát đang hoạt động trong danh sách các dấu giám sát ổn định hóa dịch chuyển"
 
 #. :src: bpy.types.MovieTrackingStabilization.anchor_frame
 msgid "Anchor Frame"
@@ -54541,7 +54541,7 @@ msgstr "Khung Hình Tham Chiếu"
 
 #. :src: bpy.types.MovieTrackingStabilization.anchor_frame
 msgid "Reference point to anchor stabilization (other frames will be adjusted relative to this frame's position)"
-msgstr "Điểm tham chiếu để neo chốt vào trong quá trình chống rung (các khung hình khác sẽ được điều chỉnh tương đối với vị trí của khung hình này)"
+msgstr "Điểm tham chiếu để neo chốt vào trong quá trình ổn định hóa (các khung hình khác sẽ được điều chỉnh tương đối với vị trí của khung hình này)"
 
 #. :src: bpy.types.MovieTrackingStabilization.filter_type
 #. :src: bpy.types.MESH_OT_inset.use_interpolate
