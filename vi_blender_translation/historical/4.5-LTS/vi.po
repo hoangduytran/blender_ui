@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-10-28 12:57+0000\n"
+"PO-Revision-Date: 2026-10-28 13:00+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -52202,7 +52202,7 @@ msgstr "Toàn Bộ Mảng"
 
 #. :src: bpy.types.KeyingSetPath.use_entire_array
 msgid "When an 'array/vector' type is chosen (Location, Rotation, Color, etc.), entire array is to be used"
-msgstr "Khi một thể loại 'mảng/vectơ' được chọn (Vị Trí, Xoay Chiều, Màu Sắc, v.v.), thì toàn bộ mảng sẽ được sử dụng"
+msgstr "Khi một kiểu 'mảng/vectơ' được chọn (Vị Trí, Xoay Chiều, Màu Sắc, v.v.) thì toàn bộ mảng sẽ được sử dụng"
 
 #. :src: bpy.types.KeyingSetPaths
 msgid "Keying set paths"
@@ -52224,7 +52224,7 @@ msgstr "Bộ Khóa đang Hoạt Động"
 #. :src: bpy.types.KeyingSets.active
 #. :src: bpy.types.KeyingSetsAll.active
 msgid "Active Keying Set used to insert/delete keyframes"
-msgstr "Bộ Khóa đang Hoạt Động dùng để cộng thêm/xóa các khung khóa"
+msgstr "Bộ Khóa đang Hoạt Động dùng để chèn thêm/xóa các khung khóa"
 
 #. :src: bpy.types.KeyingSetPaths.active_index
 msgid "Active Path Index"
@@ -52275,7 +52275,7 @@ msgstr "Vị Trí Biến Dạng"
 
 #. :src: bpy.types.LatticePoint.groups
 msgid "Weights for the vertex groups this point is member of"
-msgstr "Trọng lượng của các nhóm điểm đỉnh mà điểm này là một thành viên trong đó"
+msgstr "Trọng số của các nhóm điểm đỉnh mà điểm này là một thành viên trong đó"
 
 #. :src: bpy.types.LatticePoint.select
 msgid "Point selected"
@@ -52425,23 +52425,23 @@ msgstr "Bộ điều chỉnh màu để thay đổi màu nét"
 
 #. :src: bpy.types.LineStyleGeometryModifiers
 msgid "Geometry modifiers for changing line geometries"
-msgstr "Bộ điều chỉnh hình dạng để thay đổi hình dạng của đường nét"
+msgstr "Bộ điều chỉnh hình học để thay đổi hình học của đường nét"
 
 #. :src: bpy.types.LineStyleModifier
 msgid "Line Style Modifier"
-msgstr "Bộ Điều Chỉnh Phong Cách Nét"
+msgstr "Bộ Điều Chỉnh Phong Cách Đường Nét"
 
 #. :src: bpy.types.LineStyleModifier
 msgid "Base type to define modifiers"
-msgstr "Loại cơ sở để xác định các bộ điều chỉnh"
+msgstr "Kiểu cơ sở để xác định các bộ điều chỉnh"
 
 #. :src: bpy.types.LineStyleAlphaModifier
 msgid "Line Style Alpha Modifier"
-msgstr "Bộ Điều Chỉnh Alpha Phong Cách Nét"
+msgstr "Bộ Điều Chỉnh Alpha Phong Cách Đường Nét"
 
 #. :src: bpy.types.LineStyleAlphaModifier
 msgid "Base type to define alpha transparency modifiers"
-msgstr "Loại cơ sở để xác định các bộ điều chỉnh độ trong suốt của alpha"
+msgstr "Kiểu cơ sở để xác định các bộ điều chỉnh độ trong suốt của alpha"
 
 #. :src: bpy.types.LineStyleAlphaModifier.name
 #. :src: bpy.types.LineStyleColorModifier.name
@@ -52917,7 +52917,7 @@ msgstr "Khoảng Cách Từ Đối Tượng"
 #. :src: bpy.types.LineStyleThicknessModifier_Noise.use
 #. :src: bpy.types.LineStyleThicknessModifier_Tangent.use
 msgid "Enable or disable this modifier during stroke rendering"
-msgstr "Bật hay tắt bộ điều chỉnh này khi kết xuất đường nét"
+msgstr "Bật hay tắt bộ điều chỉnh này khi kết xuất nét vẽ"
 
 #. :src: bpy.types.LineStyleAlphaModifier_CreaseAngle
 msgid "Alpha transparency based on the angle between two adjacent faces"
@@ -52955,7 +52955,7 @@ msgstr "Góc tối thiểu để sửa đổi độ dày"
 
 #. :src: bpy.types.LineStyleAlphaModifier_Curvature_3D
 msgid "Alpha transparency based on the radial curvature of 3D mesh surfaces"
-msgstr "Độ trong Alpha dựa trên độ cong tỏa tròn của bề mặt khung lưới 3D"
+msgstr "Độ trong suốt của alpha dựa trên độ cong tỏa tròn của bề mặt khung lưới 3D"
 
 #. :src: bpy.types.LineStyleAlphaModifier_Curvature_3D.curvature_max
 #. :src: bpy.types.LineStyleColorModifier_Curvature_3D.curvature_max
@@ -53058,19 +53058,19 @@ msgstr "Xác định thuộc tính nào của nguyên vật liệu để sử d�
 #. :src: bpy.types.LineStyleColorModifier_Material.material_attribute:'LINE_R'
 #. :src: bpy.types.LineStyleThicknessModifier_Material.material_attribute:'LINE_R'
 msgid "Line Color Red"
-msgstr "Kênh Đỏ của Đường Nét"
+msgstr "Kênh Đỏ của Màu Đường Nét"
 
 #. :src: bpy.types.LineStyleAlphaModifier_Material.material_attribute:'LINE_G'
 #. :src: bpy.types.LineStyleColorModifier_Material.material_attribute:'LINE_G'
 #. :src: bpy.types.LineStyleThicknessModifier_Material.material_attribute:'LINE_G'
 msgid "Line Color Green"
-msgstr "Kênh Lục của Đường Nét"
+msgstr "Kênh Lục của Màu Đường Nét"
 
 #. :src: bpy.types.LineStyleAlphaModifier_Material.material_attribute:'LINE_B'
 #. :src: bpy.types.LineStyleColorModifier_Material.material_attribute:'LINE_B'
 #. :src: bpy.types.LineStyleThicknessModifier_Material.material_attribute:'LINE_B'
 msgid "Line Color Blue"
-msgstr "Kênh Lam của Đường Nét"
+msgstr "Kênh Lam của Màu Đường Nét"
 
 #. :src: bpy.types.LineStyleAlphaModifier_Material.material_attribute:'LINE_A'
 #. :src: bpy.types.LineStyleColorModifier_Material.material_attribute:'LINE_A'
@@ -53144,15 +53144,15 @@ msgstr "Mầm để tạo nhiễu"
 
 #. :src: bpy.types.LineStyleAlphaModifier_Tangent
 msgid "Alpha transparency based on the direction of the stroke"
-msgstr "Độ trong suốt của alpha dựa vào định hướng của nét"
+msgstr "Độ trong suốt của alpha dựa vào định hướng của nét vẽ"
 
 #. :src: bpy.types.LineStyleColorModifier
 msgid "Line Style Color Modifier"
-msgstr "Bộ Điều Chỉnh Màu Sắc của Phong Cách Nét"
+msgstr "Bộ Điều Chỉnh Màu Sắc của Phong Cách Đường Nét"
 
 #. :src: bpy.types.LineStyleColorModifier
 msgid "Base type to define line color modifiers"
-msgstr "Loại cơ sở để xác định bộ điều chỉnh màu nét"
+msgstr "Kiểu cơ sở để xác định bộ điều chỉnh màu nét"
 
 #. :src: bpy.types.LineStyleColorModifier_AlongStroke
 msgid "Change line color along stroke"
