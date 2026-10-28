@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-28 13:17+0000\n"
+"PO-Revision-Date: 2026-10-28 13:20+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -49901,7 +49901,7 @@ msgstr "Đầu Nét Vẽ"
 
 #. :src: bpy.types.LineStyleGeometryModifier_2DTransform.pivot:'END'
 msgid "Stroke End"
-msgstr "Cuối Nét"
+msgstr "Cuối Nét Vẽ"
 
 #. :src: bpy.types.LineStyleGeometryModifier_2DTransform.pivot:'PARAM'
 #. :src: bpy.types.LineStyleGeometryModifier_2DTransform.pivot_u
@@ -49914,7 +49914,7 @@ msgstr "Điểm 2D Tuyệt Đối"
 
 #. :src: bpy.types.LineStyleGeometryModifier_2DTransform.pivot_u
 msgid "Pivot in terms of the stroke point parameter u (0 <= u <= 1)"
-msgstr "Điểm tham số cho nét vẽ dùng làm điểm tựa u (0 ≤ u ≤ 1)"
+msgstr "Điểm tựa tính theo tham số điểm u của nét vẽ (0 <= u <= 1)"
 
 #. :src: bpy.types.LineStyleGeometryModifier_2DTransform.pivot_x
 #: scripts/startup/bl_ui/properties_freestyle.py:1137
@@ -49943,38 +49943,38 @@ msgstr "Hệ số tỷ lệ áp dụng dọc theo trục Y"
 
 #. :src: bpy.types.LineStyleGeometryModifier_BackboneStretcher
 msgid "Stretch the beginning and the end of stroke backbone"
-msgstr "Kéo giãn đầu và cuối của đuôi nét vẽ"
+msgstr "Kéo giãn đầu và cuối đường cơ sở của nét vẽ"
 
 #. :src: bpy.types.LineStyleGeometryModifier_BackboneStretcher.backbone_length
 #. :src: bpy.types.LineStyleGeometryModifier_Blueprint.backbone_length
 #: scripts/startup/bl_ui/properties_freestyle.py:1119
 msgid "Backbone Length"
-msgstr "Độ Dài Đuôi"
+msgstr "Độ Dài Đường Cơ Sở"
 
 #. :src: bpy.types.LineStyleGeometryModifier_BackboneStretcher.backbone_length
 #. :src: bpy.types.LineStyleGeometryModifier_Blueprint.backbone_length
 msgid "Amount of backbone stretching"
-msgstr "Độ dài để kéo đuôi ra"
+msgstr "Mức độ kéo giãn đường cơ sở"
 
 #. :src: bpy.types.LineStyleGeometryModifier_BezierCurve
 msgid "Replace stroke backbone geometry by a Bezier curve approximation of the original backbone geometry"
-msgstr "Thay thế hình dạng các nét khung cốt bằng một đường cong Bezier với hình dạng ước chừng hình thể của khung cốt gốc"
+msgstr "Thay thế hình học đường cơ sở của nét bằng một đường cong Bézier xấp xỉ hình học đường cơ sở nguyên bản"
 
 #. :src: bpy.types.LineStyleGeometryModifier_BezierCurve.error
 msgid "Maximum distance allowed between the new Bezier curve and the original backbone geometry"
-msgstr "Khoảng cách tối đa cho phép giữa đường cong Bezier mới và hình dạng khung cốt gốc"
+msgstr "Khoảng cách tối đa cho phép giữa đường cong Bézier mới và hình học đường cơ sở nguyên bản"
 
 #. :src: bpy.types.LineStyleGeometryModifier_Blueprint
 msgid "Produce a blueprint using circular, elliptic, and square contour strokes"
-msgstr "Kiến tạo một bản in lam dùng các đường nét công-tua hình tròn, hình elíp, và hình vuông"
+msgstr "Kiến tạo một bản in lam dùng các nét công-tua hình tròn, hình elíp, và hình vuông"
 
 #. :src: bpy.types.LineStyleGeometryModifier_Blueprint.random_backbone
 msgid "Random Backbone"
-msgstr "Ngẫu Nhiên Hóa Đuôi"
+msgstr "Đường Cơ Sở Ngẫu Nhiên"
 
 #. :src: bpy.types.LineStyleGeometryModifier_Blueprint.random_backbone
 msgid "Randomness of the backbone stretching"
-msgstr "Mức ngẫu nhiên khi kéo dài đuôi"
+msgstr "Mức ngẫu nhiên khi kéo giãn đường cơ sở"
 
 #. :src: bpy.types.LineStyleGeometryModifier_Blueprint.random_center
 msgid "Random Center"
@@ -50020,7 +50020,7 @@ msgstr "Vẽ bản in lam dùng các nét công-tua hình elíp"
 #. :src: bpy.types.LineStyleGeometryModifier_Blueprint.shape:'SQUARES'
 #. :src: bpy.types.MaterialGPencilStyle.mode:'BOX'
 msgid "Squares"
-msgstr "Vuông/Hình Vuông"
+msgstr "Hình Vuông"
 
 #. :src: bpy.types.LineStyleGeometryModifier_Blueprint.shape:'SQUARES'
 msgid "Draw a blueprint using square contour strokes"
@@ -50065,7 +50065,7 @@ msgstr "Mầm để tạo số ngẫu nhiên (nếu âm, nó sẽ dùng thời g
 
 #. :src: bpy.types.LineStyleGeometryModifier_PerlinNoise2D
 msgid "Add two-dimensional Perlin noise to stroke backbone geometry"
-msgstr "Thêm nhiễu Perlin 2D vào nét vẽ hình học đuôi"
+msgstr "Thêm nhiễu Perlin hai chiều vào hình học đường cơ sở của nét vẽ"
 
 #. :src: bpy.types.LineStyleGeometryModifier_Polygonalization
 msgid "Polygonalization"
@@ -50089,7 +50089,7 @@ msgstr "Giá trị mẫu vật mới cho các bộ điều chỉnh tiếp tới"
 
 #. :src: bpy.types.LineStyleGeometryModifier_Simplification
 msgid "Simplify the stroke set"
-msgstr "Đơn giản hóa bộ đường nét"
+msgstr "Đơn giản hóa tập hợp nét vẽ"
 
 #. :src: bpy.types.LineStyleGeometryModifier_Simplification.tolerance
 msgid "Distance below which segments will be merged"
@@ -50151,11 +50151,11 @@ msgstr "Xóa một phần ở đầu và cuối của hình học đuôi của n
 
 #. :src: bpy.types.LineStyleGeometryModifier_TipRemover.tip_length
 msgid "Tip Length"
-msgstr "Chiều Dài Đỉnh Đầu"
+msgstr "Chiều Dài Đầu Nét"
 
 #. :src: bpy.types.LineStyleGeometryModifier_TipRemover.tip_length
 msgid "Length of tips to be removed"
-msgstr "Chiều dài đỉnh đầu để xóa"
+msgstr "Chiều dài đầu nét để xóa"
 
 #. :src: bpy.types.LineStyleThicknessModifier
 msgid "Line Style Thickness Modifier"
@@ -50163,7 +50163,7 @@ msgstr "Bộ Điều Chỉnh Độ Dày Phong Cách Đường Nét"
 
 #. :src: bpy.types.LineStyleThicknessModifier
 msgid "Base type to define line thickness modifiers"
-msgstr "Loại cơ sở để xác định bộ điều chỉnh độ dày đường nét"
+msgstr "Kiểu cơ sở để xác định bộ điều chỉnh độ dày đường nét"
 
 #. :src: bpy.types.LineStyleThicknessModifier_AlongStroke
 msgid "Change line thickness along stroke"
@@ -50195,7 +50195,7 @@ msgstr "Giá Trị Tối Đa"
 #. :src: bpy.types.LineStyleThicknessModifier_DistanceFromObject.value_max
 #. :src: bpy.types.LineStyleThicknessModifier_Material.value_max
 msgid "Maximum output value of the mapping"
-msgstr "Giá trị tối đa của ánh xạ"
+msgstr "Giá trị đầu ra tối đa của ánh xạ"
 
 #. :src: bpy.types.LineStyleThicknessModifier_AlongStroke.value_min
 #. :src: bpy.types.LineStyleThicknessModifier_DistanceFromCamera.value_min
