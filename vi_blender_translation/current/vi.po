@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-10-27 15:06+0000\n"
+"PO-Revision-Date: 2026-10-27 22:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -22796,7 +22796,7 @@ msgstr "Đồng Đều"
 
 #. :src: bpy.types.MaintainVolumeConstraint.mode:'UNIFORM'
 msgid "Volume is preserved when the object is scaled uniformly. Deviations from uniform scale on non-free axes are passed through."
-msgstr "Thể tích sẽ được bảo toàn khi vật thể được đổi tỷ lệ đồng đều. Bỏ qua các thiên lệch khác với tỷ lệ đồng đều trên các trục không tự do."
+msgstr "Thể tích sẽ được bảo toàn khi đối tượng được đổi tỷ lệ đồng đều. Bỏ qua các thiên lệch khác với tỷ lệ đồng đều trên các trục không tự do."
 
 #. :src: bpy.types.MaintainVolumeConstraint.mode:'SINGLE_AXIS'
 #: source/blender/editors/armature/pose_slide.cc:790
@@ -22806,7 +22806,7 @@ msgstr "Đơn Trục"
 
 #. :src: bpy.types.MaintainVolumeConstraint.mode:'SINGLE_AXIS'
 msgid "Volume is preserved when the object is scaled only on the free axis. Non-free axis scaling is passed through."
-msgstr "Thể tích sẽ được bảo toàn khi vật thể chỉ được đổi tỷ lệ trên trục tự do mà thôi. Bỏ qua tỷ lệ hóa của trục không tự do."
+msgstr "Thể tích sẽ được bảo toàn khi đối tượng chỉ được đổi tỷ lệ trên trục tự do mà thôi. Bỏ qua tỷ lệ hóa của trục không tự do."
 
 #. :src: bpy.types.MaintainVolumeConstraint.volume
 msgid "Volume of the bone at rest"
@@ -37934,7 +37934,7 @@ msgstr "Ghi đè các widget"
 
 #. :src: bpy.types.Armature.rigify_force_widget_update
 msgid "Forces Rigify to delete and rebuild all of the generated widget objects. If disabled, widgets that already exist when regenerating will not be replaced to facilitate manual editing"
-msgstr "Bắt buộc Rigify xóa và xây dựng lại toàn bộ các vật thể thành tố điều khiển đã được sinh tạo. Nếu tắt đi thì khi tái tạo giàn điều khiển, các thành tố điều khiển vốn tồn tại sẽ không bị thay thế, nhằm tạo điều kiện cho việc chỉnh sửa thủ công"
+msgstr "Bắt buộc Rigify xóa và xây dựng lại toàn bộ các đối tượng thành tố điều khiển đã được sinh tạo. Nếu tắt đi thì khi tái tạo giàn điều khiển, các thành tố điều khiển vốn tồn tại sẽ không bị thay thế, nhằm tạo điều kiện cho việc chỉnh sửa thủ công"
 
 #. :src: bpy.types.Armature.rigify_mirror_widgets
 msgid "Mirror Widgets"
@@ -45835,11 +45835,11 @@ msgstr "Chế Độ Chiều Dày"
 
 #. :src: bpy.types.Material.thickness_mode
 msgid "Approximation used to model the light interactions inside the object"
-msgstr "Ước tính xấp xỉ được sử dụng để mô hình hóa các tương tác ánh sáng bên trong vật thể"
+msgstr "Ước tính xấp xỉ được sử dụng để mô hình hóa các tương tác ánh sáng bên trong đối tượng"
 
 #. :src: bpy.types.Material.thickness_mode:'SPHERE'
 msgid "Approximate the object as a sphere whose diameter is equal to the thickness defined by the node tree"
-msgstr "Ước tính xấp xỉ vật thể tựa như một hình cầu có đường kính bằng độ dày được xác định bởi cây nút"
+msgstr "Ước tính xấp xỉ đối tượng tựa như một hình cầu có đường kính bằng độ dày được xác định bởi cây nút"
 
 #. :src: bpy.types.Material.thickness_mode:'SLAB'
 msgid "Slab"
@@ -45870,7 +45870,7 @@ msgstr "Đầu Dò Ánh Sáng Thể Tích Loại Bỏ Mặt Sau"
 
 #. :src: bpy.types.Material.use_backface_culling_lightprobe_volume
 msgid "Consider material single sided for light probe volume capture. Additionally helps rejecting probes inside the object to avoid light leaks."
-msgstr "Xem xét nguyên vật liệu đơn mặt dành cho nắm bắt đầu dò ánh sáng thể tích. Ngoài ra, còn giúp loại trừ các dò lùng bên trong vật thể để tránh rò rỉ ánh sáng."
+msgstr "Xem xét nguyên vật liệu đơn mặt dành cho nắm bắt đầu dò ánh sáng thể tích. Ngoài ra, còn giúp loại trừ các dò lùng bên trong đối tượng để tránh rò rỉ ánh sáng."
 
 #. :src: bpy.types.Material.use_backface_culling_shadow
 msgid "Shadow Backface Culling"
@@ -63003,7 +63003,7 @@ msgstr "Thân Mềm"
 #. :src: bpy.types.Modifier.type:'SOFT_BODY'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'SOFT_BODY'
 msgid "Simulate soft deformable objects"
-msgstr "Mô phỏng các vật thể mềm có thể biến dạng"
+msgstr "Mô phỏng các đối tượng mềm có thể biến dạng"
 
 #. :src: bpy.types.Modifier.use_apply_on_spline
 #: source/blender/modifiers/intern/MOD_ui_common.cc:377
@@ -73214,7 +73214,7 @@ msgstr "Lớp Vẽ Lồng Bí Mật"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2
 msgid "Generate matte for individual objects and materials using Cryptomatte render passes"
-msgstr "Tạo màn chắn vẽ lồng cho từng vật thể và nguyên vật liệu bằng cách sử dụng các lượt kết xuất Màn Chắn Vẽ Lồng Bí Mật (Cryptomatte)"
+msgstr "Tạo màn chắn vẽ lồng cho từng đối tượng và nguyên vật liệu bằng cách sử dụng các lượt kết xuất Màn Chắn Vẽ Lồng Bí Mật (Cryptomatte)"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.entries
 msgid "Mattes"
@@ -96873,7 +96873,7 @@ msgstr "Áp Dụng Biến Hóa"
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_space_transform
 #. :src: bpy.types.IMPORT_SCENE_OT_fbx.bake_space_transform
 msgid "Bake space transform into object data, avoids getting unwanted rotations to objects when target space is not aligned with Blender's space (WARNING! experimental option, use at own risk, known to be broken with armatures/animations)"
-msgstr "Nướng biến hóa không gian vào dữ liệu vật thể, tránh xoay chiều không mong muốn đối với các đối tượng khi không gian mục tiêu không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm, tự mình gánh chịu kết quả nếu cứ sử dụng, đã từng gây ra hỏng hóc với các hoạt họa, các khung rối)"
+msgstr "Nướng biến hóa không gian vào dữ liệu đối tượng, tránh xoay chiều không mong muốn đối với các đối tượng khi không gian mục tiêu không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm, tự mình gánh chịu kết quả nếu cứ sử dụng, đã từng gây ra hỏng hóc với các hoạt họa, các khung rối)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.batch_mode
 msgid "Batch Mode"
@@ -97660,7 +97660,7 @@ msgstr "Thực Thể GPU"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_gpu_instances
 msgid "Export using EXT_mesh_gpu_instancing. Limited to children of a given Empty. Multiple materials might be omitted"
-msgstr "Xuất khẩu dùng EXT_mesh_gpu_instancing (trình mở rộng thực thể hóa khung lưới dùng GPU). Giới hạn ở các con cái của một vật thể trống rỗng đã cho. Nhiều nguyên vật liệu có thể sẽ bị bỏ qua"
+msgstr "Xuất khẩu dùng EXT_mesh_gpu_instancing (trình mở rộng thực thể hóa khung lưới dùng GPU). Giới hạn ở các con cái của một đối tượng trống rỗng đã cho. Nhiều nguyên vật liệu có thể sẽ bị bỏ qua"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_hierarchy_flatten_bones
 msgid "Flatten Bone Hierarchy"
@@ -111527,7 +111527,7 @@ msgstr "Khung Lưới từ các đối tượng Đường Cong, Bề Mặt, Siê
 
 #. :src: bpy.types.OBJECT_OT_convert.target:'POINTCLOUD'
 msgid "Point Cloud from Mesh objects"
-msgstr "Đám Mây Điểm từ vật thể Khung Lưới"
+msgstr "Đám Mây Điểm từ đối tượng Khung Lưới"
 
 #. :src: bpy.types.OBJECT_OT_convert.target:'CURVES'
 msgid "Curves from evaluated curve data"
@@ -137400,7 +137400,7 @@ msgstr "Mục được Chọn"
 
 #. :src: bpy.types.PreferencesInput.ndof_orbit_center_selected
 msgid "Selected Item forces the orbit center to only take the currently selected objects into account."
-msgstr "Sử dụng mục đã chọn sẽ buộc tâm quỹ đạo chỉ tính đến các vật thể hiện đang được chọn mà thôi."
+msgstr "Sử dụng mục đã chọn sẽ buộc tâm quỹ đạo chỉ tính đến các đối tượng hiện đang được chọn mà thôi."
 
 #. :src: bpy.types.PreferencesInput.ndof_panx_invert_axis
 msgid "Invert X Axis"
@@ -141880,7 +141880,7 @@ msgstr "Số Bước Tối Đa"
 
 #. :src: bpy.types.CyclesRenderSettings.volume_max_steps
 msgid "Maximum number of steps through the volume before giving up, to avoid extremely long render times with big objects or small step sizes"
-msgstr "Số bước tối đa đi xuyên qua thể tích trước khi bỏ cuộc, để tránh thời gian kết xuất quá dài với vật thể lớn hoặc kích thước bước nhỏ"
+msgstr "Số bước tối đa đi xuyên qua thể tích trước khi bỏ cuộc, để tránh thời gian kết xuất quá dài với đối tượng lớn hoặc kích thước bước nhỏ"
 
 #. :src: bpy.types.CyclesRenderSettings.volume_preview_step_rate
 #. :src: bpy.types.CyclesRenderSettings.volume_step_rate
@@ -144360,7 +144360,7 @@ msgstr "Chỉ hiển thị các cạnh của hình học mà không tô bóng b�
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview:'SOLID'
 #. :src: bpy.types.View3DShading.type:'SOLID'
 msgid "Display objects with flat lighting and basic surface shading"
-msgstr "Hiển thị các vật thể với ánh sáng phẳng và tô bóng bề mặt cơ bản"
+msgstr "Hiển thị các đối tượng với ánh sáng phẳng và tô bóng bề mặt cơ bản"
 
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview:'MATERIAL'
 #. :src: bpy.types.View3DShading.type:'MATERIAL'
@@ -145857,7 +145857,7 @@ msgstr "Chiếu Sáng Toàn Cầu"
 
 #. :src: bpy.types.SceneEEVEE.fast_gi_method:'GLOBAL_ILLUMINATION'
 msgid "Compute global illumination taking into account light bouncing off surrounding objects"
-msgstr "Tính toán độ chiếu sáng toàn cầu, cân nhắc đến ánh sáng phản chiếu từ các vật thể xung quanh"
+msgstr "Tính toán độ chiếu sáng toàn cầu, cân nhắc đến ánh sáng phản chiếu từ các đối tượng xung quanh"
 
 #. :src: bpy.types.SceneEEVEE.fast_gi_quality
 msgid "Trace Precision"
@@ -147599,7 +147599,7 @@ msgstr "Chiều Dài Lực Đàn Hồi"
 
 #. :src: bpy.types.SoftBodySettings.spring_length
 msgid "Alter spring length to shrink/blow up (unit %) 0 to disable"
-msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm vật thể co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
+msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm đối tượng co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
 
 #. :src: bpy.types.SoftBodySettings.step_max
 msgid "Maximal # solver steps/frame"
@@ -150289,7 +150289,7 @@ msgstr "Cho phép lựa chọn các đường cong tóc"
 #. :src: bpy.types.SpaceView3D.show_object_select_empty
 #. :src: bpy.types.XrSessionSettings.show_object_select_empty
 msgid "Allow selection of empties"
-msgstr "Cho phép lựa chọn vật thể trống rỗng"
+msgstr "Cho phép lựa chọn đối tượng trống rỗng"
 
 #. :src: bpy.types.SpaceView3D.show_object_select_font
 #. :src: bpy.types.XrSessionSettings.show_object_select_font
@@ -150385,7 +150385,7 @@ msgstr "Hiển thị đường cong tóc"
 #. :src: bpy.types.SpaceView3D.show_object_viewport_empty
 #. :src: bpy.types.XrSessionSettings.show_object_viewport_empty
 msgid "Show empties"
-msgstr "Hiển thị vật thể trống rỗng"
+msgstr "Hiển thị đối tượng trống rỗng"
 
 #. :src: bpy.types.SpaceView3D.show_object_viewport_font
 #. :src: bpy.types.XrSessionSettings.show_object_viewport_font
@@ -179068,7 +179068,7 @@ msgstr "Xóa các khung khóa khỏi các đối tượng đã chọn nhé?"
 #: source/blender/editors/animation/keyframing.cc:1107
 #, python-brace-format
 msgid "No keyframes removed from {} strip(s)"
-msgstr "Không có khung khóa nào bị xóa khỏi {} dải"
+msgstr "Không có khung khóa nào được xóa đi trong cả {} dải."
 
 #: source/blender/editors/animation/keyframing.cc:1114
 #, python-brace-format
@@ -183898,7 +183898,7 @@ msgstr "Không thể thuyên chuyển dữ liệu khung lưới sang %d đối t
 
 #: source/blender/editors/object/object_edit.cc:1332
 msgid "Calculate Object Motion Paths"
-msgstr "Tính Đường Chuyển Động của Vật Thể"
+msgstr "Tính Đường Chuyển Động của Đối Tượng"
 
 #: source/blender/editors/object/object_edit.cc:2370
 msgid "Move to New Collection"
@@ -184926,11 +184926,11 @@ msgstr "Không có Thế Giới Thân Cứng nào để thêm Ràng Buộc Thân
 
 #: source/blender/editors/physics/rigidbody_constraint.cc:139
 msgid "No object in the scene to add Rigid Body Constraint to"
-msgstr "Không có đối tượng nào trong cảnh để thêm ràng buộc vật thể cứng vào"
+msgstr "Không có đối tượng nào trong cảnh để thêm ràng buộc đối tượng cứng vào"
 
 #: source/blender/editors/physics/rigidbody_constraint.cc:190
 msgid "No object in the scene to remove Rigid Body Constraint from"
-msgstr "Không có đối tượng nào trong cảnh để gỡ bỏ ràng buộc vật thể cứng khỏi"
+msgstr "Không có đối tượng nào trong cảnh để gỡ bỏ ràng buộc đối tượng cứng khỏi"
 
 #: source/blender/editors/physics/rigidbody_constraint.cc:86
 #, python-format
@@ -190355,7 +190355,7 @@ msgstr "Không thể bay lượn khi dịch chuyển góc nhìn bị khóa"
 
 #: source/blender/editors/space_view3d/view3d_navigate_fly.cc:361
 msgid "Cannot fly an object with effective constraints"
-msgstr "Không thể điều khiển một vật thể khi có các ràng buộc có hiệu lực"
+msgstr "Không thể điều khiển một đối tượng khi có các ràng buộc có hiệu lực"
 
 #: source/blender/editors/space_view3d/view3d_navigate_view_dolly.cc:63
 msgid "Cannot dolly when the view offset is locked"
@@ -197000,7 +197000,7 @@ msgstr "Định dạng không hợp lệ: \"{}\""
 #: source/blender/nodes/function/nodes/node_fn_format_string.cc:635
 #, python-brace-format
 msgid "Type \"{}\" cannot be formatted"
-msgstr "Không thể định dạng kiểu \"{}\""
+msgstr "Không thể định dạng kiểu \"{}\" thành chuỗi ký tự"
 
 #: source/blender/nodes/function/nodes/node_fn_format_string.cc:430
 #, python-brace-format
@@ -201910,7 +201910,7 @@ msgstr "Điều khiển độ trong suốt của bề mặt, với 1.0 là độ
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:82
 msgid "A thin structure with the same material on both sides, useful for modeling thin objects such as window, papers and leaves"
-msgstr "Một cấu trúc mỏng có cùng vật liệu ở cả hai mặt, hữu ích cho việc mô phỏng các vật thể mỏng như cửa sổ, giấy và lá cây"
+msgstr "Một cấu trúc mỏng có cùng vật liệu ở cả hai mặt, hữu ích cho việc mô phỏng các đối tượng mỏng như cửa sổ, giấy và lá cây"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:98
 msgid "Specifies microfacet roughness of the diffuse base (0.0 is perfect lambertian reflection, 1.0 is completely rough)"
@@ -208935,7 +208935,7 @@ msgstr "Hình học bề mặt sử dụng cho co bọc"
 
 #. :src: Socket description from node group Shrinkwrap Hair Curves, file procedural_hair_node_assets.blend
 msgid "Surface object used for shrinkwrap"
-msgstr "Vật thể bề mặt sử dụng cho co bọc"
+msgstr "Đối tượng bề mặt sử dụng cho co bọc"
 
 #. :src: Asset name from file procedural_hair_node_assets.blend
 msgid "Smooth Hair Curves"
