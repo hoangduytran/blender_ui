@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-28 21:37+0000\n"
+"PO-Revision-Date: 2026-10-28 21:42+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -56545,7 +56545,7 @@ msgstr "Phục Hồi Vùng Ảnh"
 
 #. :src: bpy.types.CompositorNodeInpaint.distance
 msgid "Distance to inpaint (number of iterations)"
-msgstr "Khoảng cách sơn nội (số lần lặp lại)"
+msgstr "Khoảng cách phục hồi vùng ảnh (số lần lặp lại)"
 
 #. :src: bpy.types.CompositorNodeInvert.invert_rgb
 #. :src: bpy.types.CompositorNodeRGB
@@ -56577,7 +56577,7 @@ msgstr "Kích thước làm nhòe mờ trước (pre-blur) của sắc độ mà
 
 #. :src: bpy.types.CompositorNodeKeying.clip_black
 msgid "Clip Black"
-msgstr "Màu Đen Tách Biệt"
+msgstr "Cắt Màu Đen"
 
 #. :src: bpy.types.CompositorNodeKeying.clip_black
 msgid "Value of non-scaled matte pixel which considers as fully background pixel"
@@ -56585,7 +56585,7 @@ msgstr "Giá trị của điểm ảnh lớp lồng nguyên cỡ (non-scaled) đ
 
 #. :src: bpy.types.CompositorNodeKeying.clip_white
 msgid "Clip White"
-msgstr "Màu Trắng Tách Biệt"
+msgstr "Cắt Màu Trắng"
 
 #. :src: bpy.types.CompositorNodeKeying.clip_white
 msgid "Value of non-scaled matte pixel which considers as fully foreground pixel"
@@ -56605,7 +56605,7 @@ msgstr "Hệ Số Chống Màu Tràn"
 
 #. :src: bpy.types.CompositorNodeKeying.despill_factor
 msgid "Factor of despilling screen color from image"
-msgstr "Hệ số chống màu tràn của màn hình ra ảnh"
+msgstr "Hệ số chống màu tràn của màu màn hình (phông nền) khỏi hình ảnh"
 
 #. :src: bpy.types.CompositorNodeKeying.dilate_distance
 msgid "Matte dilate/erode side"
@@ -56613,19 +56613,19 @@ msgstr "Cạnh giãn ra/thu vào của lớp lồng"
 
 #. :src: bpy.types.CompositorNodeKeying.edge_kernel_radius
 msgid "Edge Kernel Radius"
-msgstr "Bán Kính của Nhân tính toán Đường Biên"
+msgstr "Bán Kính của Hạt Nhân Đường Biên"
 
 #. :src: bpy.types.CompositorNodeKeying.edge_kernel_radius
 msgid "Radius of kernel used to detect whether pixel belongs to edge"
-msgstr "Bán kính của nhân tính toán, sử dụng để phát hiện xem điểm ảnh có trực thuộc đường biên hay không"
+msgstr "Bán kính của hạt nhân, sử dụng để phát hiện xem điểm ảnh có trực thuộc đường biên hay không"
 
 #. :src: bpy.types.CompositorNodeKeying.edge_kernel_tolerance
 msgid "Edge Kernel Tolerance"
-msgstr "Sai Số trong Nhân tính toán Đường Biên"
+msgstr "Sai Số trong Hạt Nhân Đường Biên"
 
 #. :src: bpy.types.CompositorNodeKeying.edge_kernel_tolerance
 msgid "Tolerance to pixels inside kernel which are treating as belonging to the same plane"
-msgstr "Sai số cho phép đối với các điểm ảnh, nội bên trong nhân tính toán, để xem chúng như nằm trên cùng một mặt phẳng"
+msgstr "Sai số cho phép đối với các điểm ảnh, nội bên trong hạt nhân, để xem chúng như nằm trên cùng một mặt phẳng"
 
 #. :src: bpy.types.CompositorNodeKeying.feather_distance
 msgid "Feather Distance"
@@ -56669,7 +56669,7 @@ msgstr "Chỉ dành cho hệ số biến dạng dương mà thôi: đổi tỷ l
 
 #. :src: bpy.types.CompositorNodeLensdist.use_jitter
 msgid "Enable/disable jittering (faster, but also noisier)"
-msgstr "Bật/tắt biến động (nhanh hơn nhưng nhiễu hơn)"
+msgstr "Bật/tắt rung nhẹ (nhanh hơn nhưng nhiễu hơn)"
 
 #. :src: bpy.types.CompositorNodeLensdist.use_projector
 msgid "Projector"
@@ -56677,7 +56677,7 @@ msgstr "Máy Chiếu"
 
 #. :src: bpy.types.CompositorNodeLensdist.use_projector
 msgid "Enable/disable projector mode (the effect is applied in horizontal direction only)"
-msgstr "Mở/tắt chế độ máy chiếu (chỉ áp dụng hiệu ứng theo chiều ngang mà thôi)"
+msgstr "Bật/tắt chế độ máy chiếu (chỉ áp dụng hiệu ứng theo chiều ngang mà thôi)"
 
 #. :src: bpy.types.CompositorNodeLevels.channel:'COMBINED_RGB'
 msgid "C"
@@ -56701,15 +56701,15 @@ msgstr "Kênh lam"
 
 #. :src: bpy.types.CompositorNodeLevels.channel:'LUMINANCE'
 msgid "L"
-msgstr "Quang Độ"
+msgstr "L"
 
 #. :src: bpy.types.CompositorNodeLevels.channel:'LUMINANCE'
 msgid "Luminance Channel"
-msgstr "Kênh Độ Sáng"
+msgstr "Kênh Độ Chói"
 
 #. :src: bpy.types.CompositorNodeLumaMatte
 msgid "Luminance Key"
-msgstr "Khóa về Độ Sáng (Luminance)"
+msgstr "Khóa về Độ Chói"
 
 #. :src: bpy.types.CompositorNodeMapRange
 #. :src: bpy.types.ShaderNodeMapRange
@@ -56768,12 +56768,12 @@ msgstr "Nguồn Kích Thước"
 
 #. :src: bpy.types.CompositorNodeMask.size_source
 msgid "Where to get the mask size from for aspect/size information"
-msgstr "Nguồn sử dụng để lấy kích thước màn chắn cho thông tin về tỷ lệ tương quan/kích thước"
+msgstr "Nguồn sử dụng để lấy kích thước màn chắn lọc cho thông tin về tỷ lệ tương quan/kích thước"
 
 #. :src: bpy.types.CompositorNodeMask.size_source:'SCENE'
 #. :src: bpy.types.CompositorNodeScale.space:'SCENE_SIZE'
 msgid "Scene Size"
-msgstr "Kích thước cảnh"
+msgstr "Kích Thước Cảnh"
 
 #. :src: bpy.types.CompositorNodeMask.size_source:'FIXED'
 msgid "Use pixel size for the buffer"
@@ -56870,14 +56870,14 @@ msgstr "A lũy thừa B"
 #. :src: bpy.types.ShaderNodeMath.operation:'LOGARITHM'
 #. :src: bpy.types.TextureNodeMath.operation:'LOGARITHM'
 msgid "Logarithm"
-msgstr "Logarít"
+msgstr "Logarit"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'LOGARITHM'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'LOGARITHM'
 #. :src: bpy.types.ShaderNodeMath.operation:'LOGARITHM'
 #. :src: bpy.types.TextureNodeMath.operation:'LOGARITHM'
 msgid "Logarithm A base B"
-msgstr "Logarít A cơ số B"
+msgstr "Lôgarit A cơ số B"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'SQRT'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'SQRT'
@@ -56891,7 +56891,7 @@ msgstr "Căn Bậc Hai của A"
 #. :src: bpy.types.ShaderNodeMath.operation:'INVERSE_SQRT'
 #. :src: bpy.types.TextureNodeMath.operation:'INVERSE_SQRT'
 msgid "Inverse Square Root"
-msgstr "Căn Số Đảo Nghịch"
+msgstr "Căn Bậc Hai Nghịch Đảo"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'INVERSE_SQRT'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'INVERSE_SQRT'
@@ -56997,7 +56997,7 @@ msgstr "1 nếu (A == B) nội trong khoảng dung sai C nếu không thì bằn
 #. :src: bpy.types.ShaderNodeMath.operation:'SMOOTH_MIN'
 #. :src: bpy.types.TextureNodeMath.operation:'SMOOTH_MIN'
 msgid "Smooth Minimum"
-msgstr "Cực Tiểu Mịn"
+msgstr "Mềm Mại Tối Thiểu"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'SMOOTH_MIN'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'SMOOTH_MIN'
@@ -57011,7 +57011,7 @@ msgstr "Tối thiểu từ A và B, với độ làm mịn C"
 #. :src: bpy.types.ShaderNodeMath.operation:'SMOOTH_MAX'
 #. :src: bpy.types.TextureNodeMath.operation:'SMOOTH_MAX'
 msgid "Smooth Maximum"
-msgstr "Cực Đại Mịn"
+msgstr "Mềm Mại Tối Đa"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'SMOOTH_MAX'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'SMOOTH_MAX'
@@ -57032,7 +57032,7 @@ msgstr "Làm tròn số A thành số nguyên gần nhất. Dùng số lớn hơ
 #. :src: bpy.types.ShaderNodeMath.operation:'FLOOR'
 #. :src: bpy.types.TextureNodeMath.operation:'FLOOR'
 msgid "The largest integer smaller than or equal A"
-msgstr "Số nguyên lớn nhất song nhỏ hơn hoặc bằng A"
+msgstr "Số nguyên lớn nhất mà nhỏ hơn hoặc bằng A"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'CEIL'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'CEIL'
@@ -57041,14 +57041,14 @@ msgstr "Số nguyên lớn nhất song nhỏ hơn hoặc bằng A"
 #. :src: bpy.types.ShaderNodeVectorMath.operation:'CEIL'
 #. :src: bpy.types.TextureNodeMath.operation:'CEIL'
 msgid "Ceil"
-msgstr "Nóc"
+msgstr "Làm Tròn Lên"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'CEIL'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'CEIL'
 #. :src: bpy.types.ShaderNodeMath.operation:'CEIL'
 #. :src: bpy.types.TextureNodeMath.operation:'CEIL'
 msgid "The smallest integer greater than or equal A"
-msgstr "Số nguyên nhỏ nhất song lớn hơn hoặc bằng A"
+msgstr "Số nguyên nhỏ nhất mà lớn hơn hoặc bằng A"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'TRUNC'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'TRUNC'
@@ -57064,14 +57064,14 @@ msgstr "Phần số nguyên của A, loại bỏ các con số ở phần thập
 #. :src: bpy.types.ShaderNodeVectorMath.operation:'FRACTION'
 #. :src: bpy.types.TextureNodeMath.operation:'FRACT'
 msgid "Fraction"
-msgstr "Phân Số"
+msgstr "Phần Thập Phân"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'FRACT'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'FRACT'
 #. :src: bpy.types.ShaderNodeMath.operation:'FRACT'
 #. :src: bpy.types.TextureNodeMath.operation:'FRACT'
 msgid "The fraction part of A"
-msgstr "Phần phân số của A"
+msgstr "Phần thập phân của A"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'MODULO'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'MODULO'
@@ -57178,7 +57178,7 @@ msgstr "arctan(A)"
 #. :src: bpy.types.ShaderNodeMath.operation:'ARCTAN2'
 #. :src: bpy.types.TextureNodeMath.operation:'ARCTAN2'
 msgid "Arctan2"
-msgstr "Atan2"
+msgstr "Arctan2"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'ARCTAN2'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'ARCTAN2'
@@ -57234,7 +57234,7 @@ msgstr "tanh(A)"
 #. :src: bpy.types.ShaderNodeMath.operation:'RADIANS'
 #. :src: bpy.types.TextureNodeMath.operation:'RADIANS'
 msgid "To Radians"
-msgstr "Sang Rađian"
+msgstr "Sang Rad"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'RADIANS'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'RADIANS'
@@ -57290,7 +57290,7 @@ msgstr "Đường Dẫn Cơ Sở"
 
 #. :src: bpy.types.CompositorNodeOutputFile.base_path
 msgid "Base output path for the image"
-msgstr "Đường dẫn xuất cơ sở cho hình ảnh"
+msgstr "Đường dẫn đầu ra cơ sở cho hình ảnh"
 
 #. :src: bpy.types.CompositorNodeOutputFile.file_slots
 msgid "File Slots"
@@ -57346,7 +57346,7 @@ msgstr "Các Tầng Kết Xuất"
 
 #. :src: bpy.types.CompositorNodeRotate.filter_type
 msgid "Method to use to filter rotation"
-msgstr "Phương pháp sử dụng để thanh lọc sự xoay chiều"
+msgstr "Phương pháp sử dụng để thanh lọc xoay chiều"
 
 #. :src: bpy.types.CompositorNodeScale.offset_x
 msgid "Offset image horizontally (factor of image size)"
@@ -57362,20 +57362,20 @@ msgstr "Không gian tọa độ để đổi tỷ lệ tương đối với"
 
 #. :src: bpy.types.CompositorNodeSepHSVA
 msgid "Separate HSVA"
-msgstr "Tách phân HSVA"
+msgstr "Tách Riêng HSVA"
 
 #. :src: bpy.types.CompositorNodeSepRGBA
 #. :src: bpy.types.TextureNodeDecompose
 msgid "Separate RGBA"
-msgstr "Tách phân RGBA"
+msgstr "Tách Riêng RGBA"
 
 #. :src: bpy.types.CompositorNodeSepYCCA
 msgid "Separate YCbCrA"
-msgstr "Tách phân YCbCrA"
+msgstr "Tách Riêng YCbCrA"
 
 #. :src: bpy.types.CompositorNodeSepYUVA
 msgid "Separate YUVA"
-msgstr "Tách phân YUVA"
+msgstr "Tách Riêng YUVA"
 
 #. :src: bpy.types.CompositorNodeSetAlpha
 msgid "Set Alpha"
@@ -57395,11 +57395,11 @@ msgstr "Thay Thế Alpha"
 
 #. :src: bpy.types.CompositorNodeSetAlpha.mode:'REPLACE_ALPHA'
 msgid "Replace the input image's alpha channels by the alpha input value"
-msgstr "Thay thế các kênh của ảnh RGBA ngõ vào với giá trị ngõ vào độ đục"
+msgstr "Thay thế kênh alpha của hình ảnh đầu vào bằng giá trị alpha đầu vào"
 
 #. :src: bpy.types.CompositorNodeSplitViewer
 msgid "Split Viewer"
-msgstr "Phân Hình Chiếu"
+msgstr "Quan Sát Phân Hình"
 
 #. :src: bpy.types.CompositorNodeStabilize
 msgid "Stabilize 2D"
@@ -57411,7 +57411,7 @@ msgstr "Phương pháp sử dụng để thanh lọc sự ổn định hóa"
 
 #. :src: bpy.types.CompositorNodeStabilize.invert
 msgid "Invert stabilization to re-introduce motion to the frame"
-msgstr "Đảo nghịch ảnh hưởng của ổn định hóa, hòng làm cho khung chuyển động lại (như cũ)"
+msgstr "Đảo nghịch ảnh hưởng của ổn định hóa, hòng làm cho khung hình chuyển động lại (như cũ)"
 
 #. :src: bpy.types.CompositorNodeSunBeams
 msgid "Sun Beams"
@@ -57455,7 +57455,7 @@ msgstr "Dành cho các chất liệu cơ sở nút: đầu ra nào của nút s�
 
 #. :src: bpy.types.CompositorNodeTonemap
 msgid "Tonemap"
-msgstr "Điều Chỉnh Sắc Thái"
+msgstr "Ánh Xạ Tông Màu"
 
 #. :src: bpy.types.CompositorNodeTonemap.adaptation
 #. :src: bpy.types.SequencerTonemapModifierData.adaptation
@@ -57500,12 +57500,12 @@ msgstr "Thường thì luôn luôn là 1, song có thể sử dụng như một 
 #. :src: bpy.types.CompositorNodeTonemap.tonemap_type
 #. :src: bpy.types.SequencerTonemapModifierData.tonemap_type
 msgid "Tonemap Type"
-msgstr "Phương Pháp Điều Chỉnh Sắc Thái"
+msgstr "Phương Pháp Ánh Xạ Tông Màu"
 
 #. :src: bpy.types.CompositorNodeTonemap.tonemap_type:'RD_PHOTORECEPTOR'
 #. :src: bpy.types.SequencerTonemapModifierData.tonemap_type:'RD_PHOTORECEPTOR'
 msgid "R/D Photoreceptor"
-msgstr "Tế bào cảm nhận ánh sáng - R/D"
+msgstr "Tế Bào Cảm Nhận Ánh Sáng - R/D"
 
 #. :src: bpy.types.CompositorNodeTonemap.tonemap_type:'RH_SIMPLE'
 #. :src: bpy.types.SequencerTonemapModifierData.tonemap_type:'RH_SIMPLE'
@@ -57534,7 +57534,7 @@ msgstr "Khởi Đầu Tương Đối"
 
 #. :src: bpy.types.CompositorNodeTrackPos.position:'RELATIVE_START'
 msgid "Output position of a marker relative to first marker of a track"
-msgstr "Trích xuất vị trí của một dấu mốc tương đối với dấu mốc đầu tiên của một giám sát"
+msgstr "Xuất vị trí của một dấu mốc tương đối với dấu mốc đầu tiên của một giám sát"
 
 #. :src: bpy.types.CompositorNodeTrackPos.position:'RELATIVE_FRAME'
 msgid "Relative Frame"
@@ -57542,7 +57542,7 @@ msgstr "Khung Hình Tương Đối"
 
 #. :src: bpy.types.CompositorNodeTrackPos.position:'RELATIVE_FRAME'
 msgid "Output position of a marker relative to marker at given frame number"
-msgstr "Trích xuất vị trí của dấu mốc tương đối với dấu mốc tại một khung hình số đã cho"
+msgstr "Xuất vị trí của dấu mốc tương đối với dấu mốc tại một khung hình số đã cho"
 
 #. :src: bpy.types.CompositorNodeTrackPos.position:'ABSOLUTE_FRAME'
 msgid "Absolute Frame"
@@ -57550,7 +57550,7 @@ msgstr "Khung Hình Tuyệt Đối"
 
 #. :src: bpy.types.CompositorNodeTrackPos.position:'ABSOLUTE_FRAME'
 msgid "Output absolute position of a marker at given frame number"
-msgstr "Trích xuất vị trí tuyệt đối của dấu mốc tại khung hình số đã cho"
+msgstr "Xuất vị trí tuyệt đối của dấu mốc tại khung hình số đã cho"
 
 #. :src: bpy.types.CompositorNodeTransform.filter_type
 msgid "Method to use to filter transform"
@@ -57635,7 +57635,7 @@ msgstr "Hệ Số Nhòe Mờ"
 
 #. :src: bpy.types.CompositorNodeVecBlur.factor
 msgid "Scaling factor for motion vectors (actually, 'shutter speed', in frames)"
-msgstr "Hệ số đổi tỷ lệ cho các vectơ về chuyển động (thực ra là 'tốc độ cửa chập', trong số khung hình)"
+msgstr "Hệ số đổi tỷ lệ cho các vectơ về chuyển động (thực ra là 'tốc độ cửa chập', tính bằng số khung hình)"
 
 #. :src: bpy.types.CompositorNodeVecBlur.speed_max
 msgid "Max Speed"
@@ -57740,7 +57740,7 @@ msgstr "Ngõ ra là đảo nghịch của ngõ vào"
 
 #. :src: bpy.types.FunctionNodeFloatCompare
 msgid "Float Compare"
-msgstr "So Sánh Số Thật Dấu Phẫy Động"
+msgstr "So Sánh Số Thực Dấu Phẩy Động"
 
 #. :src: bpy.types.FunctionNodeFloatCompare.operation:'LESS_THAN'
 #. :src: bpy.types.GeometryNodeAttributeCompare.operation:'LESS_THAN'
@@ -57777,7 +57777,7 @@ msgstr "'Đúng' khi nguồn đầu vào thứ nhất lớn hơn nguồn đầu 
 #. :src: bpy.types.CURVE_OT_select_similar.compare:'EQUAL'
 #. :src: bpy.types.MESH_OT_select_similar.compare:'EQUAL'
 msgid "Equal"
-msgstr "Bằng Nhau (EQ)"
+msgstr "Bằng Nhau"
 
 #. :src: bpy.types.FunctionNodeFloatCompare.operation:'EQUAL'
 #. :src: bpy.types.GeometryNodeAttributeCompare.operation:'EQUAL'
@@ -57796,7 +57796,7 @@ msgstr "'Đúng' khi cả hai nguồn đầu vào không xấp xỉ bằng nhau"
 
 #. :src: bpy.types.FunctionNodeRandomFloat
 msgid "Random Float"
-msgstr "Dấu Phẫy Động Ngẫu Nhiên"
+msgstr "Số Thực Ngẫu Nhiên"
 
 #. :src: bpy.types.GeometryNode
 #. :src: bpy.types.ThemeNodeEditor.geometry_node
@@ -57858,7 +57858,7 @@ msgstr "Xoay quanh trục Z địa phương"
 
 #. :src: bpy.types.GeometryNodeAttributeClamp
 msgid "Attribute Clamp"
-msgstr "Kẹp Lại Đặc Điểm"
+msgstr "Kẹp Lại Thuộc Tính"
 
 #. :src: bpy.types.GeometryNodeAttributeClamp.operation:'MINMAX'
 #. :src: bpy.types.ShaderNodeClamp.clamp_type:'MINMAX'
@@ -57877,11 +57877,11 @@ msgstr "Hạn chế giá trị giữa tối thiểu và tối đa, đổi chỗ 
 
 #. :src: bpy.types.GeometryNodeAttributeColorRamp
 msgid "Attribute Color Ramp"
-msgstr "Dốc Màu Sắc Đặc Điểm"
+msgstr "Dốc Màu Sắc Thuộc Tính"
 
 #. :src: bpy.types.GeometryNodeAttributeCombineXYZ
 msgid "Attribute Combine XYZ"
-msgstr "Đặc Điểm Gồm XYZ"
+msgstr "Kết Hợp XYZ của Thuộc Tính"
 
 #. :src: bpy.types.GeometryNodeAttributeCombineXYZ.input_type_x
 msgid "Input Type X"
@@ -57897,7 +57897,7 @@ msgstr "Ngõ Vào Loại Z"
 
 #. :src: bpy.types.GeometryNodeAttributeCompare
 msgid "Attribute Compare"
-msgstr "So Sánh Đặc Điểm"
+msgstr "So Sánh Thuộc Tính"
 
 #. :src: bpy.types.GeometryNodeAttributeCompare.input_type_a
 #. :src: bpy.types.GeometryNodeAttributeMath.input_type_a
