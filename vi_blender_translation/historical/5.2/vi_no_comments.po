@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-10-27 15:06+0000\n"
+"PO-Revision-Date: 2026-10-27 22:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -7611,13 +7611,13 @@ msgid "Uniform"
 msgstr "Đồng Đều"
 
 msgid "Volume is preserved when the object is scaled uniformly. Deviations from uniform scale on non-free axes are passed through."
-msgstr "Thể tích sẽ được bảo toàn khi vật thể được đổi tỷ lệ đồng đều. Bỏ qua các thiên lệch khác với tỷ lệ đồng đều trên các trục không tự do."
+msgstr "Thể tích sẽ được bảo toàn khi đối tượng được đổi tỷ lệ đồng đều. Bỏ qua các thiên lệch khác với tỷ lệ đồng đều trên các trục không tự do."
 
 msgid "Single Axis"
 msgstr "Đơn Trục"
 
 msgid "Volume is preserved when the object is scaled only on the free axis. Non-free axis scaling is passed through."
-msgstr "Thể tích sẽ được bảo toàn khi vật thể chỉ được đổi tỷ lệ trên trục tự do mà thôi. Bỏ qua tỷ lệ hóa của trục không tự do."
+msgstr "Thể tích sẽ được bảo toàn khi đối tượng chỉ được đổi tỷ lệ trên trục tự do mà thôi. Bỏ qua tỷ lệ hóa của trục không tự do."
 
 msgid "Volume of the bone at rest"
 msgstr "Thể tích xương khi ở trạng thái nghỉ"
@@ -18947,10 +18947,10 @@ msgid "Thickness Mode"
 msgstr "Chế Độ Chiều Dày"
 
 msgid "Approximation used to model the light interactions inside the object"
-msgstr "Ước tính xấp xỉ được sử dụng để mô hình hóa các tương tác ánh sáng bên trong vật thể"
+msgstr "Ước tính xấp xỉ được sử dụng để mô hình hóa các tương tác ánh sáng bên trong đối tượng"
 
 msgid "Approximate the object as a sphere whose diameter is equal to the thickness defined by the node tree"
-msgstr "Ước tính xấp xỉ vật thể tựa như một hình cầu có đường kính bằng độ dày được xác định bởi cây nút"
+msgstr "Ước tính xấp xỉ đối tượng tựa như một hình cầu có đường kính bằng độ dày được xác định bởi cây nút"
 
 msgid "Slab"
 msgstr "Phiến"
@@ -18968,7 +18968,7 @@ msgid "Light Probe Volume Backface Culling"
 msgstr "Đầu Dò Ánh Sáng Thể Tích Loại Bỏ Mặt Sau"
 
 msgid "Consider material single sided for light probe volume capture. Additionally helps rejecting probes inside the object to avoid light leaks."
-msgstr "Xem xét nguyên vật liệu đơn mặt dành cho nắm bắt đầu dò ánh sáng thể tích. Ngoài ra, còn giúp loại trừ các dò lùng bên trong vật thể để tránh rò rỉ ánh sáng."
+msgstr "Xem xét nguyên vật liệu đơn mặt dành cho nắm bắt đầu dò ánh sáng thể tích. Ngoài ra, còn giúp loại trừ các dò lùng bên trong đối tượng để tránh rò rỉ ánh sáng."
 
 msgid "Shadow Backface Culling"
 msgstr "Loại Bỏ Mặt Sau của Bóng Tối"
@@ -28148,7 +28148,7 @@ msgid "Soft Body"
 msgstr "Thân Mềm"
 
 msgid "Simulate soft deformable objects"
-msgstr "Mô phỏng các vật thể mềm có thể biến dạng"
+msgstr "Mô phỏng các đối tượng mềm có thể biến dạng"
 
 msgid "Apply on Spline"
 msgstr "Áp dụng trên chốt trục"
@@ -34402,7 +34402,7 @@ msgid "Cryptomatte"
 msgstr "Lớp Vẽ Lồng Bí Mật"
 
 msgid "Generate matte for individual objects and materials using Cryptomatte render passes"
-msgstr "Tạo màn chắn vẽ lồng cho từng vật thể và nguyên vật liệu bằng cách sử dụng các lượt kết xuất Màn Chắn Vẽ Lồng Bí Mật (Cryptomatte)"
+msgstr "Tạo màn chắn vẽ lồng cho từng đối tượng và nguyên vật liệu bằng cách sử dụng các lượt kết xuất Màn Chắn Vẽ Lồng Bí Mật (Cryptomatte)"
 
 msgid "Mattes"
 msgstr "Lớp Vẽ Lồng"
@@ -47046,7 +47046,7 @@ msgid "Apply Transform"
 msgstr "Áp Dụng Biến Hóa"
 
 msgid "Bake space transform into object data, avoids getting unwanted rotations to objects when target space is not aligned with Blender's space (WARNING! experimental option, use at own risk, known to be broken with armatures/animations)"
-msgstr "Nướng biến hóa không gian vào dữ liệu vật thể, tránh xoay chiều không mong muốn đối với các đối tượng khi không gian mục tiêu không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm, tự mình gánh chịu kết quả nếu cứ sử dụng, đã từng gây ra hỏng hóc với các hoạt họa, các khung rối)"
+msgstr "Nướng biến hóa không gian vào dữ liệu đối tượng, tránh xoay chiều không mong muốn đối với các đối tượng khi không gian mục tiêu không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm, tự mình gánh chịu kết quả nếu cứ sử dụng, đã từng gây ra hỏng hóc với các hoạt họa, các khung rối)"
 
 msgid "Batch Mode"
 msgstr "Chế Độ Thi Hành Hàng Loạt"
@@ -47567,7 +47567,7 @@ msgid "GPU Instances"
 msgstr "Thực Thể GPU"
 
 msgid "Export using EXT_mesh_gpu_instancing. Limited to children of a given Empty. Multiple materials might be omitted"
-msgstr "Xuất khẩu dùng EXT_mesh_gpu_instancing (trình mở rộng thực thể hóa khung lưới dùng GPU). Giới hạn ở các con cái của một vật thể trống rỗng đã cho. Nhiều nguyên vật liệu có thể sẽ bị bỏ qua"
+msgstr "Xuất khẩu dùng EXT_mesh_gpu_instancing (trình mở rộng thực thể hóa khung lưới dùng GPU). Giới hạn ở các con cái của một đối tượng trống rỗng đã cho. Nhiều nguyên vật liệu có thể sẽ bị bỏ qua"
 
 msgid "Flatten Bone Hierarchy"
 msgstr "Phi Tầng Bậc Xương"
@@ -56433,7 +56433,7 @@ msgid "Mesh from Curve, Surface, Metaball, Text, or Point Cloud objects"
 msgstr "Khung Lưới từ các đối tượng Đường Cong, Bề Mặt, Siêu Cầu, Văn Bản hoặc Đám Mây Điểm"
 
 msgid "Point Cloud from Mesh objects"
-msgstr "Đám Mây Điểm từ vật thể Khung Lưới"
+msgstr "Đám Mây Điểm từ đối tượng Khung Lưới"
 
 msgid "Curves from evaluated curve data"
 msgstr "Đường cong từ dữ liệu đường cong đã tính toán"
@@ -58316,7 +58316,7 @@ msgid "Remove Shape Key"
 msgstr "Xóa Hình Mẫu"
 
 msgid "Remove shape key from the object"
-msgstr "Xóa hình mẫu khỏi vật thể"
+msgstr "Xóa hình mẫu khỏi đối tượng"
 
 msgid "Remove all shape keys"
 msgstr "Xóa toàn bộ các hình mẫu"
@@ -73448,7 +73448,7 @@ msgid "Selected Items"
 msgstr "Mục được Chọn"
 
 msgid "Selected Item forces the orbit center to only take the currently selected objects into account."
-msgstr "Sử dụng mục đã chọn sẽ buộc tâm quỹ đạo chỉ tính đến các vật thể hiện đang được chọn mà thôi."
+msgstr "Sử dụng mục đã chọn sẽ buộc tâm quỹ đạo chỉ tính đến các đối tượng hiện đang được chọn mà thôi."
 
 msgid "Invert X Axis"
 msgstr "Đảo Nghịch Trục X"
@@ -76270,7 +76270,7 @@ msgid "Max Steps"
 msgstr "Số Bước Tối Đa"
 
 msgid "Maximum number of steps through the volume before giving up, to avoid extremely long render times with big objects or small step sizes"
-msgstr "Số bước tối đa đi xuyên qua thể tích trước khi bỏ cuộc, để tránh thời gian kết xuất quá dài với vật thể lớn hoặc kích thước bước nhỏ"
+msgstr "Số bước tối đa đi xuyên qua thể tích trước khi bỏ cuộc, để tránh thời gian kết xuất quá dài với đối tượng lớn hoặc kích thước bước nhỏ"
 
 msgid "Globally adjust detail for volume rendering, on top of automatically estimated step size. Higher values reduce render time, lower values render with more detail"
 msgstr "Điều chỉnh chi tiết toàn cục cho kết xuất thể tích, cộng lên trên kích thước bước vốn được ước lượng tự động. Giá trị cao hơn sẽ giảm thời gian kết xuất; giá trị thấp hơn kết xuất với nhiều chi tiết hơn"
@@ -77916,7 +77916,7 @@ msgid "Display only edges of geometry without surface shading"
 msgstr "Chỉ hiển thị các cạnh của hình học mà không tô bóng bề mặt"
 
 msgid "Display objects with flat lighting and basic surface shading"
-msgstr "Hiển thị các vật thể với ánh sáng phẳng và tô bóng bề mặt cơ bản"
+msgstr "Hiển thị các đối tượng với ánh sáng phẳng và tô bóng bề mặt cơ bản"
 
 msgid "Preview materials using predefined environment lights"
 msgstr "Duyệt trước nguyên vật liệu bằng cách sử dụng đèn môi trường vốn được xác định trước"
@@ -78960,7 +78960,7 @@ msgid "Global Illumination"
 msgstr "Chiếu Sáng Toàn Cầu"
 
 msgid "Compute global illumination taking into account light bouncing off surrounding objects"
-msgstr "Tính toán độ chiếu sáng toàn cầu, cân nhắc đến ánh sáng phản chiếu từ các vật thể xung quanh"
+msgstr "Tính toán độ chiếu sáng toàn cầu, cân nhắc đến ánh sáng phản chiếu từ các đối tượng xung quanh"
 
 msgid "Trace Precision"
 msgstr "Độ Chính Xác trong Dò Tìm"
@@ -80143,7 +80143,7 @@ msgid "Spring Length"
 msgstr "Chiều Dài Lực Đàn Hồi"
 
 msgid "Alter spring length to shrink/blow up (unit %) 0 to disable"
-msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm vật thể co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
+msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm đối tượng co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
 
 msgid "Maximal # solver steps/frame"
 msgstr "Số lượng bước/khung hình tối đa của bộ giải nghiệm"
@@ -81931,7 +81931,7 @@ msgid "Allow selection of hair curves"
 msgstr "Cho phép lựa chọn các đường cong tóc"
 
 msgid "Allow selection of empties"
-msgstr "Cho phép lựa chọn vật thể trống rỗng"
+msgstr "Cho phép lựa chọn đối tượng trống rỗng"
 
 msgid "Allow selection of text objects"
 msgstr "Cho phép lựa chọn đối tượng văn bản"
@@ -81985,7 +81985,7 @@ msgid "Show hair curves"
 msgstr "Hiển thị đường cong tóc"
 
 msgid "Show empties"
-msgstr "Hiển thị vật thể trống rỗng"
+msgstr "Hiển thị đối tượng trống rỗng"
 
 msgid "Show text objects"
 msgstr "Hiển thị đối tượng văn bản"
@@ -104864,7 +104864,7 @@ msgid "Failed to transfer mesh data to %d objects"
 msgstr "Không thể thuyên chuyển dữ liệu khung lưới sang %d đối tượng"
 
 msgid "Calculate Object Motion Paths"
-msgstr "Tính Đường Chuyển Động của Vật Thể"
+msgstr "Tính Đường Chuyển Động của Đối Tượng"
 
 msgid "Move to New Collection"
 msgstr "Di Chuyển sang Bộ Sưu Tập Mới"
@@ -109290,7 +109290,7 @@ msgid "Cannot fly when the view offset is locked"
 msgstr "Không thể bay lượn khi dịch chuyển góc nhìn bị khóa"
 
 msgid "Cannot fly an object with constraints"
-msgstr "Không thể cho vật thể có các ràng buộc bay được"
+msgstr "Không thể cho đối tượng có các ràng buộc bay được"
 
 msgid "Cannot dolly when the view offset is locked"
 msgstr "Không thể lướt được khi dịch chuyển góc nhìn bị khóa"
@@ -109311,7 +109311,7 @@ msgid "Cannot navigate when the view offset is locked"
 msgstr "Không thể di chuyển khi dịch chuyển của góc nhìn bị khóa"
 
 msgid "Cannot navigate an object with constraints"
-msgstr "Không thể di chuyển một vật thể có các ràng buộc"
+msgstr "Không thể di chuyển một đối tượng có các ràng buộc"
 
 msgid "Depth too large"
 msgstr "Độ sâu quá lớn"
@@ -111623,7 +111623,7 @@ msgstr "Đối tượng '%s' không có dữ liệu khung lưới đã tính to�
 
 #, python-format
 msgid "Object '%s' could not create internal data for finding nearest point"
-msgstr "Vật thể '%s' không tạo được dữ liệu nội bộ dùng để lùng tìm điểm gần nhất"
+msgstr "Đối tượng '%s' không tạo được dữ liệu nội bộ dùng để lùng tìm điểm gần nhất"
 
 #, python-format
 msgid "Palette '%s' does not contain color given"
@@ -120584,7 +120584,7 @@ msgid "Surface geometry used for shrinkwrap"
 msgstr "Hình học bề mặt sử dụng cho co bọc"
 
 msgid "Surface object used for shrinkwrap"
-msgstr "Vật thể bề mặt sử dụng cho co bọc"
+msgstr "Đối tượng bề mặt sử dụng cho co bọc"
 
 msgid "Smooth Hair Curves"
 msgstr "Làm Mịn Đường Cong Tóc"

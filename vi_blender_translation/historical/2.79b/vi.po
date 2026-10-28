@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.79 (sub 1) (b'a22af1a84b3')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-27 15:06+0000\n"
+"PO-Revision-Date: 2026-10-28 01:12+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -5263,7 +5263,7 @@ msgstr "Sử Dụng Tính Toán NLA"
 
 #. :src: bpy.types.AnimData.use_nla
 msgid "NLA stack is evaluated when evaluating this block"
-msgstr "Ngăn xếp NLA sẽ được ước tính khi tính toán khối này"
+msgstr "Bao gồm việc tính toán ngăn xếp NLA khi xử lý khối dữ liệu này"
 
 #. :src: bpy.types.AnimData.use_tweak_mode
 msgid "Use NLA Tweak Mode"
@@ -5322,7 +5322,7 @@ msgstr "Vị Trí Nướng"
 
 #. :src: bpy.types.AnimVizMotionPaths.bake_location
 msgid "When calculating Bone Paths, use Head or Tips"
-msgstr "Khi tính toán Đường Chuyển Động của Xương thì sử dụng Đầu hoặc Đuôi"
+msgstr "Khi tính toán Đường Chuyển Động của Xương, sử dụng Đầu hoặc Đuôi"
 
 #. :src: bpy.types.AnimVizMotionPaths.bake_location:'HEADS'
 #. :src: bpy.types.POSE_OT_paths_calculate.bake_location:'HEADS'
@@ -7226,7 +7226,7 @@ msgstr "Phân Tách Nguyên Vật Liệu"
 
 #. :src: bpy.types.BakeSettings.use_split_materials
 msgid "Split external images per material (external only)"
-msgstr "Tách riêng các hình ảnh bên ngoài theo từng vật liệu (chỉ áp dụng cho hình ảnh bên ngoài)"
+msgstr "Tách phân các hình ảnh bên ngoài ra theo từng nguyên vật liệu (chỉ áp dụng cho chế độ lưu bên ngoài)"
 
 #. :src: bpy.types.BakeSettings.width
 msgid "Horizontal dimension of the baking map"
@@ -8857,7 +8857,7 @@ msgstr "Nới Ra Xương-Dẻo"
 #. :src: bpy.types.Bone.bbone_out
 #. :src: bpy.types.EditBone.bbone_out
 msgid "Length of second Bezier Handle (for B-Bones only)"
-msgstr "Độ dài của Tay Cầm Bezier thứ nhì (chỉ dành cho Xương-Dẻo)"
+msgstr "Độ dài của Tay Cầm Bezier thứ nhì (chỉ dành cho Xương-Dẻo thôi)"
 
 #. :src: bpy.types.Bone.bbone_rollin
 #. :src: bpy.types.EditBone.bbone_rollin
@@ -23261,7 +23261,7 @@ msgstr "Tính chất đối tượng người dùng xác định trong động c
 
 #. :src: bpy.types.GameProperty.name
 msgid "Available as GameObject attributes in the game engine's python API"
-msgstr "Có thể dùng như những thuộc tính GameObject (Vật Thể Trò Chơi) trong API Python của động cơ trò chơi"
+msgstr "Có thể dùng như những thuộc tính GameObject (Đối Tượng Trò Chơi) trong API Python của động cơ trò chơi"
 
 #. :src: bpy.types.GameProperty.show_debug
 #. :src: bpy.types.CyclesRender_PT_debug
@@ -25149,7 +25149,7 @@ msgstr "Sử dụng khung hình tùy chỉnh để tìm kiếm dữ liệu trong
 
 #. :src: bpy.types.CacheFile.scale
 msgid "Value by which to enlarge or shrink the object with respect to the world's origin (only applicable through a Transform Cache constraint)"
-msgstr "Giá trị để phóng to hay thu nhỏ đối tượng đối với tọa độ gốc thế giới (chỉ có tác dụng với ràng buộc Bộ Nhớ Đệm Biến Hóa thôi)"
+msgstr "Hệ số phóng to hoặc thu nhỏ đối tượng lấy gốc tọa độ thế giới làm mốc (chỉ có tác dụng thông qua ràng buộc Bộ Nhớ Đệm Biến Hóa)"
 
 #. :src: bpy.types.CacheFile.up_axis
 #. :src: bpy.types.MeshCacheModifier.up_axis
@@ -26279,7 +26279,7 @@ msgstr "Khoảng Trống 1"
 
 #. :src: bpy.types.FreestyleLineStyle.gap1
 msgid "Length of the 1st gap for dashed lines"
-msgstr "Chiều dài khoảng trống thứ 1 của đường gạch ngang"
+msgstr "Chiều dài khoảng trống thứ nhất của đường gạch ngang"
 
 #. :src: bpy.types.FreestyleLineStyle.gap2
 msgid "Gap 2"
@@ -29402,7 +29402,7 @@ msgstr "Dò Tia"
 
 #. :src: bpy.types.Material.transparency_method:'RAYTRACE'
 msgid "Use raytracing for transparent refraction rendering"
-msgstr "Sử dụng dò tia để kết xuất khúc xạ của vật thể có độ trong suốt"
+msgstr "Sử dụng dò tia để kết xuất khúc xạ của đối tượng có độ trong suốt"
 
 #. :src: bpy.types.Material.type
 msgid "Material type defining how the object is rendered"
@@ -29664,7 +29664,7 @@ msgstr "Sắp đặt thể tích của nguyên vật liệu"
 
 #. :src: bpy.types.Mesh
 msgid "Mesh data-block defining geometric surfaces"
-msgstr "Khối dữ liệu Khung Lưới xác định các bề mặt hình học"
+msgstr "Khối dữ liệu khung lưới xác định các bề mặt hình học"
 
 #. :src: bpy.types.Mesh.auto_smooth_angle
 msgid "Auto Smooth Angle"
@@ -29763,7 +29763,7 @@ msgstr "Hiển thị đường khâu mở gói UV"
 
 #. :src: bpy.types.Mesh.show_edge_sharp
 msgid "Draw Sharp"
-msgstr "Hiển Thị Cạnh Sắc"
+msgstr "Vẽ Sắc Nét"
 
 #. :src: bpy.types.Mesh.show_edge_sharp
 msgid "Display sharp edges, used with the Edge Split modifier"
@@ -30265,7 +30265,7 @@ msgstr "Cây nút bao gồm các nút được kết nối, sử dụng khi tô 
 
 #. :src: bpy.types.NodeTree.active_input
 msgid "Active Input"
-msgstr "Đầu Vào đang Sử Dụng"
+msgstr "Đầu Vào đang Hoạt Động"
 
 #. :src: bpy.types.NodeTree.active_input
 msgid "Index of the active input"
@@ -30655,7 +30655,7 @@ msgstr "Độ Xoay Delta (Quaternion)"
 
 #. :src: bpy.types.Object.delta_rotation_quaternion
 msgid "Extra rotation added to the rotation of the object (when using Quaternion rotations)"
-msgstr "Độ xoay bổ sung vào sự xoay chiều của đối tượng (khi dùng cách xoay Quaternion)"
+msgstr "Độ xoay bổ sung vào xoay chiều của đối tượng (khi dùng phương pháp xoay chiều Quaternion)"
 
 #. :src: bpy.types.Object.delta_scale
 #. :src: bpy.types.BUILTIN_KSI_DeltaScale
@@ -30978,7 +30978,7 @@ msgstr "Ma Trận Cung Cấp"
 
 #. :src: bpy.types.Object.matrix_basis
 msgid "Matrix access to location, rotation and scale (including deltas), before constraints and parenting are applied"
-msgstr "Ma trận liên quan đến vị trí, xoay chiều, và tỷ lệ (bao gồm cả các delta), trước khi các ràng buộc và sự phụ huynh hóa được áp dụng"
+msgstr "Ma trận liên quan đến vị trí, xoay chiều, và tỷ lệ (bao gồm cả các delta), trước khi các ràng buộc và phụ huynh hóa được áp dụng"
 
 #. :src: bpy.types.Object.matrix_local
 msgid "Local Matrix"
@@ -32387,7 +32387,7 @@ msgstr "Phản Ứng Viên"
 
 #. :src: bpy.types.ParticleSettings.reactor_factor
 msgid "Let the vector away from the target particle's location give the particle a starting velocity"
-msgstr "Cho phép vectơ hướng ra xa khỏi vị trí của hạt mục tiêu tạo vận tốc khởi đầu cho hạt"
+msgstr "Sử dụng vectơ hướng ra xa vị trí của hạt mục tiêu để xác định vận tốc khởi đầu của hạt"
 
 #. :src: bpy.types.ParticleSettings.regrow_hair
 msgid "Regrow"
@@ -33459,7 +33459,7 @@ msgstr "Góc của Hình Nón Ngoại"
 
 #. :src: bpy.types.Speaker.cone_angle_outer
 msgid "Angle of the outer cone, in degrees, outside this cone the volume is the outer cone volume, between inner and outer cone the volume is interpolated"
-msgstr "Góc độ hình nón ngoại, đơn vị độ, bên ngoài hình nón này, âm lượng là âm lượng của hình nón ngoại. Giữa hình nón nội và ngoại âm lượng sẽ được nội suy"
+msgstr "Góc mở của hình nón ngoài, tính bằng đơn vị độ; bên ngoài hình nón này, âm lượng bằng mức âm lượng hình nón ngoài; giữa hình nón trong và hình nón ngoài thì âm lượng được nội suy"
 
 #. :src: bpy.types.Speaker.cone_volume_outer
 msgid "Outer Cone Volume"
@@ -34025,7 +34025,7 @@ msgstr "Voronoi F1"
 #. :src: bpy.types.WoodTexture.noise_basis:'VORONOI_F1'
 #. :src: bpy.types.PointDensity.noise_basis:'VORONOI_F1'
 msgid "Noise algorithm - Voronoi F1: Returns distance to the closest feature point"
-msgstr "Thuật toán tạo nhiễu - Voronoi F1: Cho khoảng cách tới điểm đặc trưng gần nhất"
+msgstr "Thuật toán tạo nhiễu - Voronoi F1: Cung cấp khoảng cách tới điểm đặc trưng gần nhất"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F2'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F2'
@@ -34047,7 +34047,7 @@ msgstr "Voronoi F2"
 #. :src: bpy.types.WoodTexture.noise_basis:'VORONOI_F2'
 #. :src: bpy.types.PointDensity.noise_basis:'VORONOI_F2'
 msgid "Noise algorithm - Voronoi F2: Returns distance to the 2nd closest feature point"
-msgstr "Thuật toán tạo nhiễu - Voronoi F2: Cho khoảng cách tới điểm đặc trưng gần nhất thứ 2"
+msgstr "Thuật toán tạo nhiễu - Voronoi F2: Cung cấp khoảng cách tới điểm đặc trưng gần nhất thứ 2"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F3'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F3'
@@ -34069,7 +34069,7 @@ msgstr "Voronoi F3"
 #. :src: bpy.types.WoodTexture.noise_basis:'VORONOI_F3'
 #. :src: bpy.types.PointDensity.noise_basis:'VORONOI_F3'
 msgid "Noise algorithm - Voronoi F3: Returns distance to the 3rd closest feature point"
-msgstr "Thuật toán tạo nhiễu - Voronoi F3: Cho khoảng cách tới điểm đặc trưng gần nhất thứ 3"
+msgstr "Thuật toán tạo nhiễu - Voronoi F3: Cung cấp khoảng cách tới điểm đặc trưng gần nhất thứ 3"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F4'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F4'
@@ -34091,7 +34091,7 @@ msgstr "Voronoi F4"
 #. :src: bpy.types.WoodTexture.noise_basis:'VORONOI_F4'
 #. :src: bpy.types.PointDensity.noise_basis:'VORONOI_F4'
 msgid "Noise algorithm - Voronoi F4: Returns distance to the 4th closest feature point"
-msgstr "Thuật toán tạo nhiễu - Voronoi F4: Cho khoảng cách tới điểm đặc trưng gần nhất thứ 4"
+msgstr "Thuật toán tạo nhiễu - Voronoi F4: Cung cấp khoảng cách tới điểm đặc trưng gần nhất thứ 4"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F2_F1'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F2_F1'
@@ -34480,7 +34480,7 @@ msgstr "Sử dụng thông tin kênh alpha trong hình ảnh"
 
 #. :src: bpy.types.ImageTexture.use_calculate_alpha
 msgid "Calculate Alpha"
-msgstr "Tính Alpha"
+msgstr "Tính Toán Alpha"
 
 #. :src: bpy.types.ImageTexture.use_calculate_alpha
 msgid "Calculate an alpha channel based on RGB values in the image"
@@ -35599,7 +35599,7 @@ msgstr "Định dạng của phương tiện đa góc nhìn"
 #. :src: bpy.types.SpaceSequenceEditor.display_mode:'IMAGE'
 #. :src: bpy.types.SpaceSequenceEditor.view_type:'PREVIEW'
 msgid "Image Preview"
-msgstr "Duyệt Trước Hình Ảnh"
+msgstr "Hình Ảnh Duyệt Trước"
 
 #. :src: bpy.types.ImagePreview
 msgid "Preview image and icon"
@@ -41263,7 +41263,7 @@ msgstr "Loại Bỏ Mặt Trái"
 
 #. :src: bpy.types.MaterialGameSettings.use_backface_culling
 msgid "Hide Back of the face in Game Engine "
-msgstr "Ẩn Giấu Mặt Trái của vật thể trong Động Cơ Trò Chơi "
+msgstr "Ẩn Giấu Mặt Trái của đối tượng trong Động Cơ Trò Chơi "
 
 #. :src: bpy.types.MaterialHalo
 msgid "Material Halo"
@@ -46443,7 +46443,7 @@ msgstr "Bộ Điều Chỉnh Co Bọc"
 
 #. :src: bpy.types.ShrinkwrapModifier
 msgid "Shrink wrapping modifier to shrink wrap and object to a target"
-msgstr "Bộ điều chỉnh để co một vật thể lại và bao bọc một mục tiêu"
+msgstr "Bộ điều chỉnh để co một đối tượng lại và bao bọc một mục tiêu"
 
 #. :src: bpy.types.ShrinkwrapModifier.auxiliary_target
 msgid "Auxiliary Target"
@@ -48357,7 +48357,7 @@ msgstr "Giám Sát Bình Diện đang Hoạt Động"
 
 #. :src: bpy.types.MovieTrackingPlaneTracks.active
 msgid "Active plane track in this tracking data object"
-msgstr "Giám sát bình diện đang hoạt động trong đối tượng dữ liệu giám sát này"
+msgstr "Giám sát mặt phẳng đang hoạt động trong đối tượng dữ liệu giám sát này"
 
 #. :src: bpy.types.MovieTrackingReconstructedCameras
 msgid "Reconstructed Cameras"
@@ -60056,7 +60056,7 @@ msgstr "Thể Loại Nút FBXNode cho Khung Rối"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.armature_nodetype
 msgid "FBX type of node (object) used to represent Blender's armatures (use Null one unless you experience issues with other app, other choices may no import back perfectly in Blender...)"
-msgstr "Thể loại nút của FBX (đối tượng) sử dụng để đại biểu cho các khung rối của Blender (Dùng nút Null trừ phi có vấn đề với trình ứng dụng khác. Những lựa chọn khác có thể gây trắc trở trong việc nhập khẩu trở lại Blender…)"
+msgstr "Thể loại nút của FBX (đối tượng) sử dụng để đại biểu cho các khung rối của Blender (Dùng nút Null trừ phi có vấn đề với trình ứng dụng khác. Những lựa chọn khác có thể gây trắc trở trong việc nhập trở lại Blender…)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.armature_nodetype:'NULL'
 #. :src: source/blender/editors/interface/interface_templates.c:1112
@@ -60136,7 +60136,7 @@ msgstr "!THỬ NGHIỆM! Áp Dụng Biến Hóa"
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_space_transform
 #. :src: bpy.types.IMPORT_SCENE_OT_fbx.bake_space_transform
 msgid "Bake space transform into object data, avoids getting unwanted rotations to objects when target space is not aligned with Blender's space (WARNING! experimental option, use at own risks, known broken with armatures/animations)"
-msgstr "Nướng biến hóa không gian vào dữ liệu đối tượng, hòng tránh gặp phải những xoay chiều không mong muốn, đối với các đối tượng khi không gian đích không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm. Nếu sử dụng nó thì bản thân phải tự gánh lấy mọi rủi ro nguy hiểm. Đã từng biết có sự hư hoại xảy ra đối với khung rối/hoạt họa)"
+msgstr "Nướng biến hóa không gian vào dữ liệu đối tượng hòng tránh gặp phải những sự xoay chiều không mong muốn đối với các đối tượng khi không gian đích không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm. Nếu sử dụng nó thì bản thân phải tự gánh lấy mọi rủi ro nguy hiểm. Đã từng biết có sự hư hoại xảy ra đối với cốt/hoạt họa)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.batch_mode:'OFF'
 msgid "Active scene to file"
@@ -69254,7 +69254,7 @@ msgstr "Nhân đôi các đối tượng đã chọn"
 #. :src: bpy.types.OBJECT_OT_duplicate_move
 #. :src: bpy.types.OBJECT_OT_duplicate_move_linked
 msgid "Duplicate selected objects and move them"
-msgstr "Nhân đôi các đối tượng được chọn và di chuyển chúng"
+msgstr "Sao chép đối tượng lựa chọn và di chuyển nó"
 
 #. :src: bpy.types.OBJECT_OT_duplicate_move.OBJECT_OT_duplicate
 #. :src: bpy.types.OBJECT_OT_duplicate_move_linked.OBJECT_OT_duplicate
@@ -69540,7 +69540,7 @@ msgstr "Móc các điểm đỉnh đã chọn vào đối tượng được ch�
 
 #. :src: bpy.types.OBJECT_OT_hook_add_selob.use_bone
 msgid "Assign the hook to the hook objects active bone"
-msgstr "Ấn định móc vào xương đang hoạt động của đối tượng móc"
+msgstr "Chỉ định móc vào xương đang hoạt động của đối tượng móc"
 
 #. :src: bpy.types.OBJECT_OT_hook_assign
 msgctxt "Operator"
@@ -69959,7 +69959,7 @@ msgstr "Hình Mẫu Mới"
 
 #. :src: bpy.types.OBJECT_OT_modifier_apply.apply_as:'SHAPE'
 msgid "Apply deform-only modifier to a new shape on this object"
-msgstr "Áp dụng bộ điều chỉnh chỉ gây biến dạng sang một hình mẫu mới trên đối tượng này"
+msgstr "Áp dụng bộ điều chỉnh chỉ gây biến dạng sang một hình dạng mới trên đối tượng này"
 
 #. :src: bpy.types.OBJECT_OT_modifier_convert
 msgctxt "Operator"
@@ -70686,7 +70686,7 @@ msgstr "Thanh lọc tên bằng ký tự đại diện kiểu unix như '*', '?'
 
 #. :src: bpy.types.OBJECT_OT_select_random
 msgid "Set select on random visible objects"
-msgstr "Ngẫu nhiên chọn đối tượng nhìn thấy được"
+msgstr "Ngẫu nhiên chọn đối tượng có thể thấy"
 
 #. :src: bpy.types.OBJECT_OT_select_same_group
 msgctxt "Operator"
@@ -74290,7 +74290,7 @@ msgstr "Điền Phạm Vi theo Lựa Chọn"
 
 #. :src: bpy.types.SCENE_OT_freestyle_fill_range_by_selection
 msgid "Fill the Range Min/Max entries by the min/max distance between selected mesh objects and the source object "
-msgstr "Điền các mục Phạm Vi Tối Thiểu/Tối Đa bằng khoảng cách tối thiểu/tối đa giữa các đối tượng khung lưới được chọn và đối tượng nguồn "
+msgstr "Nhập các mục Phạm Vi Tối Thiểu/Tối Đa bằng khoảng cách tối thiểu/tối đa giữa đối tượng khung lưới được chọn và đối tượng nguồn "
 
 #. :src: bpy.types.SCENE_OT_freestyle_fill_range_by_selection.name
 msgid "Name of the modifier to work on"
@@ -79592,7 +79592,7 @@ msgstr "Duy các Đối Tượng Có Thể Kết Xuất"
 
 #. :src: bpy.types.WM_OT_alembic_export.renderable_only
 msgid "Export only objects marked renderable in the outliner"
-msgstr "Chỉ xuất khẩu các đối tượng được đánh dấu là có thể kết xuất được trong mục lục mà thôi"
+msgstr "Chỉ xuất các đối tượng được đánh dấu là có thể kết xuất được trong mục lục mà thôi"
 
 #. :src: bpy.types.WM_OT_alembic_export.selected
 msgid "Selected Objects Only"
@@ -79694,7 +79694,7 @@ msgstr "Kiểm Nhận các Khung Lưới"
 
 #. :src: bpy.types.WM_OT_alembic_import.validate_meshes
 msgid "Check imported mesh objects for invalid data (slow)"
-msgstr "Kiểm tra dữ liệu không hợp lệ trong các đối tượng khung lưới được nhập khẩu (chậm)"
+msgstr "Kiểm tra dữ liệu không hợp lệ trong các khung lưới đối tượng được nhập (chậm)"
 
 #. :src: bpy.types.WM_OT_app_template_install
 msgctxt "Operator"
@@ -79896,7 +79896,7 @@ msgstr "Bao Gồm Con Cái"
 
 #. :src: bpy.types.WM_OT_collada_export.include_children
 msgid "Export all children of selected objects (even if not selected)"
-msgstr "Xuất khẩu toàn bộ con cái của các đối tượng được chọn (ngay cả khi không được chọn)"
+msgstr "Xuất toàn bộ con cái của đối tượng được chọn (ngay cả khi không được chọn)"
 
 #. :src: bpy.types.WM_OT_collada_export.include_shapekeys
 msgid "Include Shape Keys"
@@ -82761,7 +82761,7 @@ msgstr "Trọng Số Đối Tượng Sao Chép Hạt"
 
 #. :src: bpy.types.ParticleDupliWeight
 msgid "Weight of a particle dupliobject in a group"
-msgstr "Trọng số của một vật thể sao chép hạt trong một nhóm"
+msgstr "Trọng số của một đối tượng sao chép hạt trong một nhóm"
 
 #. :src: bpy.types.ParticleDupliWeight.count
 msgid "The number of times this object is repeated with respect to other objects"
@@ -84408,7 +84408,7 @@ msgstr "Khi sử dụng quá trình kết xuất thể tích, giả định th�
 
 #. :src: bpy.types.CyclesMaterialSettings.sample_as_light
 msgid "Use multiple importance sampling for this material, disabling may reduce overall noise for large objects that emit little light compared to other light sources"
-msgstr "Sử dụng phương pháp lấy mẫu vật đa cân trọng cho nguyên vật liệu này. Tắt đi thì có thể giảm thiểu nhiễu tổng thể cho các đối tượng lớn phát ra ít ánh sáng so với các nguồn sáng khác"
+msgstr "Dùng phương pháp lấy mẫu vật đa trọng cho nguyên vật liệu này. Tắt đi thì có thể giảm thiểu nhiễu tổng thể cho các đối tượng lớn phát ra ít ánh sáng so với các nguồn sáng khác"
 
 #. :src: bpy.types.CyclesMaterialSettings.use_transparent_shadow
 #. :src: bpy.types.CyclesRenderSettings.use_transparent_shadows
@@ -84492,7 +84492,7 @@ msgstr "Vật Bắt Bóng Tối"
 
 #. :src: bpy.types.CyclesObjectSettings.is_shadow_catcher
 msgid "Only render shadows on this object, for compositing renders into real footage"
-msgstr "Chỉ kết xuất bóng tối cho đối tượng này mà thôi, để tổng hợp các bản kết xuất vào đoạn phim thật"
+msgstr "Chỉ kết xuất bóng tối cho đối tượng này, để tổng hợp các bản kết xuất vào đoạn phim thật"
 
 #. :src: bpy.types.CyclesObjectSettings.motion_steps
 msgid "Motion Steps"
@@ -85953,7 +85953,7 @@ msgstr "Đồng bộ vị trí góc nhìn giữa các góc nhìn bên"
 
 #. :src: bpy.types.RegionView3D.use_box_clip
 msgid "Clip objects based on what's visible in other side views"
-msgstr "Cắt xén hiển thị các đối tượng dựa trên những gì nhìn thấy được trong các hướng nhìn bên khác"
+msgstr "Cắt xén các đối tượng dựa trên cái gì nhìn thấy được trong các góc nhìn bên khác"
 
 #. :src: bpy.types.RegionView3D.view_camera_offset
 msgid "Camera Offset"
@@ -89202,7 +89202,7 @@ msgstr ""
 
 #. :src: bpy.types.SculptToolCapabilities
 msgid "Read-only indications of which brush operations are supported by the current sculpt tool"
-msgstr "Dấu hiệu duy-đọc (Read-only) biểu thị những thao tác nào của đầu bút được công cụ điêu khắc hiện tại hỗ trợ"
+msgstr "Các thuộc tính duy đọc cho biết những thao tác nào của đầu bút được công cụ điêu khắc hiện tại hỗ trợ"
 
 #. :src: bpy.types.SculptToolCapabilities.has_auto_smooth
 msgid "Has Auto Smooth"
@@ -92778,7 +92778,7 @@ msgstr "Chiều Dài Lực Đàn Hồi"
 
 #. :src: bpy.types.SoftBodySettings.spring_length
 msgid "Alter spring length to shrink/blow up (unit %) 0 to disable"
-msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm vật thể co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
+msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm đối tượng co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
 
 #. :src: bpy.types.SoftBodySettings.step_max
 msgid "Max Step"
@@ -95269,7 +95269,7 @@ msgstr "Cùng Một Hình Ảnh"
 
 #. :src: bpy.types.SpaceUVEditor.other_uv_filter:'SAME_IMAGE'
 msgid "Only show others' UV islands whose active image matches image of the active face"
-msgstr "Chỉ hiển thị các hải đảo UV từ những vật thể khác có hình ảnh đang hoạt động tương đồng với hình ảnh của bề mặt đang hoạt động"
+msgstr "Chỉ hiển thị các hải đảo UV từ những đối tượng khác có hình ảnh đang hoạt động tương đồng với hình ảnh của bề mặt đang hoạt động"
 
 #. :src: bpy.types.SpaceUVEditor.show_faces
 msgid "Draw faces over the image"
@@ -95374,7 +95374,7 @@ msgstr "Bắt dính UV vào điểm ảnh trong khi biên soạn"
 
 #. :src: bpy.types.Spline
 msgid "Element of a curve, either NURBS, Bezier or Polyline or a character with text objects"
-msgstr "Thành phần của một đường cong, thuộc loại NURBS, Bézier hoặc Đa Tuyến, hoặc một ký tự đối với các đối tượng văn bản"
+msgstr "Phần tử của một đường cong, hoặc là NURBS (Non-uniform rational basis spline), Bézier, Polyline (nhiều đường/nét), hoặc là ký tự trong đối tượng văn bản"
 
 #. :src: bpy.types.Spline.bezier_points
 msgid "Bezier Points"
@@ -99098,7 +99098,7 @@ msgstr "Căn Chỉnh Đối Tượng Theo"
 
 #. :src: bpy.types.UserPreferencesEdit.object_align
 msgid "When adding objects from a 3D View menu, either align them with that view or with the world"
-msgstr "Khi cộng thêm các đối tượng từ một trình đơn trong Khung Nhìn 3D thì hoặc là căn chỉnh chúng theo khung nhìn đó, hoặc là theo thế giới"
+msgstr "Khi cộng thêm các đối tượng từ một trình đơn trong Khung Nhìn 3D thì hoặc là sắp xếp chúng theo khung nhìn đó, hoặc là theo thế giới"
 
 #. :src: bpy.types.UserPreferencesEdit.object_align:'WORLD'
 msgid "Align newly added objects to the world coordinate system"
@@ -101320,7 +101320,7 @@ msgstr "Sử Dụng Độ Che Khuất Ánh Sáng Môi Trường"
 
 #. :src: bpy.types.WorldLighting.use_ambient_occlusion
 msgid "Use Ambient Occlusion to add shadowing based on distance between objects"
-msgstr "Sử dụng Độ Che Khuất Ánh Sáng Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các đối tượng"
+msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các đối tượng"
 
 #. :src: bpy.types.WorldLighting.use_cache
 msgid "Pixel Cache"
@@ -112958,7 +112958,7 @@ msgstr "Không thể ghi đè lên tập tin xuất khẩu được"
 
 #. :src: source/blender/editors/io/io_collada.c:184
 msgid "No objects selected -- Created empty export file"
-msgstr "Không có đối tượng nào đã được chọn cả -- Tạo tập tin xuất khẩu rỗng vậy"
+msgstr "Không có đối tượng nào được chọn cả -- Đã tạo tập tin xuất rỗng"
 
 #. :src: source/blender/editors/io/io_collada.c:188
 msgid "Error during export (see Console)"
@@ -113447,7 +113447,7 @@ msgstr "Không thể xóa đối tượng '%s' ra khỏi cảnh '%s'. Những đ
 
 #. :src: source/blender/editors/object/object_add.c:1673
 msgid "Converting some linked object/object data, enforcing 'Keep Original' option to True"
-msgstr "Chuyển đổi một số đối tượng kết nối/dữ liệu đối tượng, đảm bảo tùy chọn 'Duy Trì Bản Gốc' là Đúng (True)"
+msgstr "Chuyển đổi một số đối tượng kết nối/dữ liệu đối tượng, đảm bảo tùy chọn 'Giữ Bản Gốc' là Đúng"
 
 #. :src: source/blender/editors/object/object_bake.c:123
 msgid "Baking of multires data only works with an active mesh object"
@@ -114305,7 +114305,7 @@ msgstr "Gỗ"
 
 #. :src: source/blender/editors/physics/rigidbody_object.c:95
 msgid "Can't add Rigid Body to non mesh object"
-msgstr "Không thể cho thêm Thân Cứng vào đối tượng phi khung lưới"
+msgstr "Không thể cộng thêm Thân Cứng vào đối tượng phi khung lưới"
 
 #. :src: source/blender/editors/physics/rigidbody_object.c:103
 msgid "Can't create Rigid Body world"
@@ -117035,7 +117035,7 @@ msgstr " theo trục Z %s"
 
 #. :src: source/blender/editors/transform/transform_conversions.c:302
 msgid "Unsupported object type for text-space transform"
-msgstr "Thể loại đối tượng không được hỗ trợ cho thao tác biến hóa không gian chất liệu"
+msgstr "Thể loại đối tượng chưa được hỗ trợ để biến hóa trong không gian chất liệu"
 
 #. :src: source/blender/editors/transform/transform_conversions.c:308
 msgid "Linked data can't text-space transform"

@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-10-27 15:06+0000\n"
+"PO-Revision-Date: 2026-10-27 22:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -3274,7 +3274,7 @@ msgid "Radius of head of bone (for Envelope deform only)"
 msgstr "Bán kính của đầu xương (chỉ dành cho biến dạng Phong Bao mà thôi)"
 
 msgid "Bone is not visible when it is not in Edit Mode (i.e. in Object or Pose Modes)"
-msgstr "Xương vô hình khi không ở trong Chế Độ Biên Soạn (tức là trong Chế Độ Vật Thể hay Chế Độ Tư Thế)"
+msgstr "Xương vô hình khi không ở trong Chế Độ Biên Soạn (tức là trong Chế Độ Đối Tượng hay Chế Độ Tư Thế)"
 
 msgid "Selectable"
 msgstr "Có Thể Chọn"
@@ -6863,13 +6863,13 @@ msgid "Uniform"
 msgstr "Đồng Đều"
 
 msgid "Volume is preserved when the object is scaled uniformly. Deviations from uniform scale on non-free axes are passed through."
-msgstr "Thể tích sẽ được bảo toàn khi vật thể được đổi tỷ lệ đồng đều. Bỏ qua các thiên lệch khác với tỷ lệ đồng đều trên các trục không tự do."
+msgstr "Thể tích sẽ được bảo toàn khi đối tượng được đổi tỷ lệ đồng đều. Bỏ qua các thiên lệch khác với tỷ lệ đồng đều trên các trục không tự do."
 
 msgid "Single Axis"
 msgstr "Đơn Trục"
 
 msgid "Volume is preserved when the object is scaled only on the free axis. Non-free axis scaling is passed through."
-msgstr "Thể tích sẽ được bảo toàn khi vật thể chỉ được đổi tỷ lệ trên trục tự do mà thôi. Bỏ qua tỷ lệ hóa của trục không tự do."
+msgstr "Thể tích sẽ được bảo toàn khi đối tượng chỉ được đổi tỷ lệ trên trục tự do mà thôi. Bỏ qua tỷ lệ hóa của trục không tự do."
 
 msgid "Volume of the bone at rest"
 msgstr "Thể tích xương khi ở trạng thái nghỉ"
@@ -18334,10 +18334,10 @@ msgid "Thickness Mode"
 msgstr "Chế Độ Chiều Dày"
 
 msgid "Approximation used to model the light interactions inside the object"
-msgstr "Ước tính xấp xỉ được sử dụng để mô hình hóa các tương tác ánh sáng bên trong vật thể"
+msgstr "Ước tính xấp xỉ được sử dụng để mô hình hóa các tương tác ánh sáng bên trong đối tượng"
 
 msgid "Approximate the object as a sphere whose diameter is equal to the thickness defined by the node tree"
-msgstr "Ước tính xấp xỉ vật thể tựa như một hình cầu có đường kính bằng độ dày được xác định bởi cây nút"
+msgstr "Ước tính xấp xỉ đối tượng tựa như một hình cầu có đường kính bằng độ dày được xác định bởi cây nút"
 
 msgid "Slab"
 msgstr "Phiến"
@@ -18355,7 +18355,7 @@ msgid "Light Probe Volume Backface Culling"
 msgstr "Đầu Dò Ánh Sáng Thể Tích Loại Bỏ Mặt Sau"
 
 msgid "Consider material single sided for light probe volume capture. Additionally helps rejecting probes inside the object to avoid light leaks."
-msgstr "Xem xét nguyên vật liệu đơn mặt dành cho nắm bắt đầu dò ánh sáng thể tích. Ngoài ra, còn giúp loại trừ các dò lùng bên trong vật thể để tránh rò rỉ ánh sáng."
+msgstr "Xem xét nguyên vật liệu đơn mặt dành cho nắm bắt đầu dò ánh sáng thể tích. Ngoài ra, còn giúp loại trừ các dò lùng bên trong đối tượng để tránh rò rỉ ánh sáng."
 
 msgid "Shadow Backface Culling"
 msgstr "Loại Bỏ Mặt Sau của Bóng Tối"
@@ -27318,7 +27318,7 @@ msgid "Soft Body"
 msgstr "Thân Mềm"
 
 msgid "Simulate soft deformable objects"
-msgstr "Mô phỏng các vật thể mềm có thể biến dạng"
+msgstr "Mô phỏng các đối tượng mềm có thể biến dạng"
 
 msgid "Apply on Spline"
 msgstr "Áp dụng trên chốt trục"
@@ -33981,7 +33981,7 @@ msgid "Cryptomatte"
 msgstr "Lớp Vẽ Lồng Bí Mật"
 
 msgid "Generate matte for individual objects and materials using Cryptomatte render passes"
-msgstr "Tạo màn chắn vẽ lồng cho từng vật thể và nguyên vật liệu bằng cách sử dụng các lượt kết xuất Màn Chắn Vẽ Lồng Bí Mật (Cryptomatte)"
+msgstr "Tạo màn chắn vẽ lồng cho từng đối tượng và nguyên vật liệu bằng cách sử dụng các lượt kết xuất Màn Chắn Vẽ Lồng Bí Mật (Cryptomatte)"
 
 msgid "Mattes"
 msgstr "Lớp Vẽ Lồng"
@@ -38829,7 +38829,7 @@ msgid "Generate a volumetric point for each particle or vertex of another object
 msgstr "Tạo ra một điểm thể tích cho mỗi hệ thống hạt hoặc điểm đỉnh của một đối tượng khác"
 
 msgid "Object to take point data from"
-msgstr "Vật thể cung cấp dữ liệu điểm"
+msgstr "Đối tượng cung cấp dữ liệu điểm"
 
 msgid "Color Source"
 msgstr "Nguồn Màu Sắc"
@@ -38868,10 +38868,10 @@ msgid "Generate point density from a particle system"
 msgstr "Sinh tạo mật độ điểm từ một hệ thống hạt"
 
 msgid "Object Vertices"
-msgstr "Điểm Đỉnh của Vật Thể"
+msgstr "Điểm Đỉnh của Đối Tượng"
 
 msgid "Generate point density from an object's vertices"
-msgstr "Sinh tạo mật độ điểm từ các điểm đỉnh của một vật thể"
+msgstr "Sinh tạo mật độ điểm từ các điểm đỉnh của một đối tượng"
 
 msgid "Radius from the shaded sample to look for points within"
 msgstr "Bán kính từ mẫu vật được tô bóng để lùng tìm các điểm nội bên trong"
@@ -46870,7 +46870,7 @@ msgid "Apply Transform"
 msgstr "Áp Dụng Biến Hóa"
 
 msgid "Bake space transform into object data, avoids getting unwanted rotations to objects when target space is not aligned with Blender's space (WARNING! experimental option, use at own risk, known to be broken with armatures/animations)"
-msgstr "Nướng biến hóa không gian vào dữ liệu vật thể, tránh xoay chiều không mong muốn đối với các đối tượng khi không gian mục tiêu không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm, tự mình gánh chịu kết quả nếu cứ sử dụng, đã từng gây ra hỏng hóc với các hoạt họa, các khung rối)"
+msgstr "Nướng biến hóa không gian vào dữ liệu đối tượng, tránh xoay chiều không mong muốn đối với các đối tượng khi không gian mục tiêu không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm, tự mình gánh chịu kết quả nếu cứ sử dụng, đã từng gây ra hỏng hóc với các hoạt họa, các khung rối)"
 
 msgid "Batch Mode"
 msgstr "Chế Độ Thi Hành Hàng Loạt"
@@ -47363,7 +47363,7 @@ msgid "GPU Instances"
 msgstr "Thực Thể GPU"
 
 msgid "Export using EXT_mesh_gpu_instancing. Limited to children of a given Empty. Multiple materials might be omitted"
-msgstr "Xuất khẩu dùng EXT_mesh_gpu_instancing (trình mở rộng thực thể hóa khung lưới dùng GPU). Giới hạn ở các con cái của một vật thể trống rỗng đã cho. Nhiều nguyên vật liệu có thể sẽ bị bỏ qua"
+msgstr "Xuất khẩu dùng EXT_mesh_gpu_instancing (trình mở rộng thực thể hóa khung lưới dùng GPU). Giới hạn ở các con cái của một đối tượng trống rỗng đã cho. Nhiều nguyên vật liệu có thể sẽ bị bỏ qua"
 
 msgid "Flatten Bone Hierarchy"
 msgstr "Phi Tầng Bậc Xương"
@@ -57731,7 +57731,7 @@ msgid "Remove Shape Key"
 msgstr "Xóa Hình Mẫu"
 
 msgid "Remove shape key from the object"
-msgstr "Xóa hình mẫu khỏi vật thể"
+msgstr "Xóa hình mẫu khỏi đối tượng"
 
 msgid "Remove all shape keys"
 msgstr "Xóa toàn bộ các hình mẫu"
@@ -66798,13 +66798,13 @@ msgid "Include Children"
 msgstr "Bao Gồm Con Cái"
 
 msgid "Export all children of selected objects (even if not selected)"
-msgstr "Xuất toàn bộ con cái của vật thể được chọn (ngay cả khi không được chọn)"
+msgstr "Xuất toàn bộ con cái của đối tượng được chọn (ngay cả khi không được chọn)"
 
 msgid "Include Shape Keys"
 msgstr "Bao Gồm Hình Mẫu"
 
 msgid "Export all Shape Keys from Mesh Objects"
-msgstr "Xuất toàn bộ các Hình Mẫu từ Vật Thể Khung Lưới"
+msgstr "Xuất toàn bộ các Hình Mẫu từ Đối Tượng Khung Lưới"
 
 msgid "Keep Bind Info"
 msgstr "Lưu Giữ Thông Tin Kết Buộc"
@@ -66885,10 +66885,10 @@ msgid "Export only selected elements"
 msgstr "Chỉ xuất các yếu tố được chọn mà thôi"
 
 msgid "Sort by Object name"
-msgstr "Sắp thứ tự theo tên của Vật Thể"
+msgstr "Sắp thứ tự theo tên của Đối Tượng"
 
 msgid "Sort exported data by Object name"
-msgstr "Sắp thứ tự dữ liệu được xuất ra theo tên của Vật Thể"
+msgstr "Sắp thứ tự dữ liệu được xuất ra theo tên của Đối Tượng"
 
 msgid "Use Blender Profile"
 msgstr "Dùng Hồ Sơ của Blender"
@@ -66897,10 +66897,10 @@ msgid "Export additional Blender specific information (for material, shaders, bo
 msgstr "Xuất các thông tin phụ, đặc trưng của Blender (dành cho nguyên vật liệu, bộ tô bóng, xương, v.v.)"
 
 msgid "Use Object Instances"
-msgstr "Sử Dụng các Thực Thể của Vật Thể"
+msgstr "Sử Dụng các Thực Thể của Đối Tượng"
 
 msgid "Instantiate multiple Objects from same Data"
-msgstr "Thực thể hóa nhiều Vật Thể từ cùng một Dữ Liệu"
+msgstr "Thực thể hóa nhiều Đối Tượng từ cùng một Dữ Liệu"
 
 msgid "Copy textures to same folder where the .dae file is exported"
 msgstr "Sao chép các chất liệu vào cùng một thư mục, nơi tập tin .dae được xuất ra"
@@ -74745,7 +74745,7 @@ msgid "Max Steps"
 msgstr "Số Bước Tối Đa"
 
 msgid "Maximum number of steps through the volume before giving up, to avoid extremely long render times with big objects or small step sizes"
-msgstr "Số bước tối đa đi xuyên qua thể tích trước khi bỏ cuộc, để tránh thời gian kết xuất quá dài với vật thể lớn hoặc kích thước bước nhỏ"
+msgstr "Số bước tối đa đi xuyên qua thể tích trước khi bỏ cuộc, để tránh thời gian kết xuất quá dài với đối tượng lớn hoặc kích thước bước nhỏ"
 
 msgid "Globally adjust detail for volume rendering, on top of automatically estimated step size. Higher values reduce render time, lower values render with more detail"
 msgstr "Điều chỉnh chi tiết toàn cục cho kết xuất thể tích, cộng lên trên kích thước bước vốn được ước lượng tự động. Giá trị cao hơn sẽ giảm thời gian kết xuất; giá trị thấp hơn kết xuất với nhiều chi tiết hơn"
@@ -76369,7 +76369,7 @@ msgid "Display only edges of geometry without surface shading"
 msgstr "Chỉ hiển thị các cạnh của hình học mà không tô bóng bề mặt"
 
 msgid "Display objects with flat lighting and basic surface shading"
-msgstr "Hiển thị các vật thể với ánh sáng phẳng và tô bóng bề mặt cơ bản"
+msgstr "Hiển thị các đối tượng với ánh sáng phẳng và tô bóng bề mặt cơ bản"
 
 msgid "Preview materials using predefined environment lights"
 msgstr "Duyệt trước nguyên vật liệu bằng cách sử dụng đèn môi trường vốn được xác định trước"
@@ -77395,7 +77395,7 @@ msgid "Global Illumination"
 msgstr "Chiếu Sáng Toàn Cầu"
 
 msgid "Compute global illumination taking into account light bouncing off surrounding objects"
-msgstr "Tính toán độ chiếu sáng toàn cầu, cân nhắc đến ánh sáng phản chiếu từ các vật thể xung quanh"
+msgstr "Tính toán độ chiếu sáng toàn cầu, cân nhắc đến ánh sáng phản chiếu từ các đối tượng xung quanh"
 
 msgid "Trace Precision"
 msgstr "Độ Chính Xác trong Dò Tìm"
@@ -78563,7 +78563,7 @@ msgid "Spring Length"
 msgstr "Chiều Dài Lực Đàn Hồi"
 
 msgid "Alter spring length to shrink/blow up (unit %) 0 to disable"
-msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm vật thể co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
+msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm đối tượng co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
 
 msgid "Maximal # solver steps/frame"
 msgstr "Số lượng bước/khung hình tối đa của bộ giải nghiệm"
@@ -80291,7 +80291,7 @@ msgid "Allow selection of hair curves"
 msgstr "Cho phép lựa chọn các đường cong tóc"
 
 msgid "Allow selection of empties"
-msgstr "Cho phép lựa chọn vật thể trống rỗng"
+msgstr "Cho phép lựa chọn đối tượng trống rỗng"
 
 msgid "Allow selection of text objects"
 msgstr "Cho phép lựa chọn đối tượng văn bản"
@@ -80342,7 +80342,7 @@ msgid "Show hair curves"
 msgstr "Hiển thị đường cong tóc"
 
 msgid "Show empties"
-msgstr "Hiển thị vật thể trống rỗng"
+msgstr "Hiển thị đối tượng trống rỗng"
 
 msgid "Show text objects"
 msgstr "Hiển thị đối tượng văn bản"
@@ -83520,7 +83520,7 @@ msgid "Color for indicating Grease Pencil keyframes"
 msgstr "Màu để biểu thị các khung khóa Bút Chì Dầu"
 
 msgid "Object Keyframe"
-msgstr "Khung Khóa Vật Thể"
+msgstr "Khung Khóa Đối Tượng"
 
 msgid "Color for indicating object keyframes"
 msgstr "Màu để biểu thị khung khóa của đối tượng"
@@ -97390,7 +97390,7 @@ msgid "cameras"
 msgstr "Máy Quay Phim"
 
 msgid "Can't initialize cloth"
-msgstr "Không thể khởi thủy vật thể vải vóc được"
+msgstr "Không thể khởi thủy đối tượng vải vóc được"
 
 msgid "Null cloth object"
 msgstr "Đối tượng vải vóc Null (vô nghĩa)"
@@ -97923,7 +97923,7 @@ msgid "Undefined Type"
 msgstr "Loại Bất Định"
 
 msgid "Can't add Rigid Body to non mesh object"
-msgstr "Không thể cộng thêm Thân Cứng vào vật thể phi khung lưới"
+msgstr "Không thể cộng thêm Thân Cứng vào đối tượng phi khung lưới"
 
 msgid "Can't create Rigid Body world"
 msgstr "Không thể kiến tạo thế giới Thân Cứng"
@@ -100550,7 +100550,7 @@ msgid "Can't overwrite export file"
 msgstr "Không thể ghi đè lên tập tin xuất"
 
 msgid "No objects selected -- Created empty export file"
-msgstr "Không có vật thể nào được chọn cả -- Đã tạo tập tin xuất rỗng"
+msgstr "Không có đối tượng nào được chọn cả -- Đã tạo tập tin xuất rỗng"
 
 msgid "Error during export (see Console)"
 msgstr "Lỗi trong khi xuất (xem Bàn Giao Tiếp)"
@@ -101248,7 +101248,7 @@ msgstr "Hình ảnh \"%s\" chưa được khởi thủy ở đối tượng \"%s
 
 #, python-format
 msgid "No active image found in material \"%s\" (%d) for object \"%s\""
-msgstr "Không tìm thấy ảnh đang hoạt động trong nguyên vật liệu \"%s\" (%d) cho vật thể \"%s\""
+msgstr "Không tìm thấy ảnh đang hoạt động trong nguyên vật liệu \"%s\" (%d) cho đối tượng \"%s\""
 
 #, python-format
 msgid "No active image found in material slot (%d) for object \"%s\""
@@ -101256,7 +101256,7 @@ msgstr "Không tìm thấy hình ảnh đang hoạt động trong khe nguyên v�
 
 #, python-format
 msgid "Object \"%s\" is not a mesh or can't be converted to a mesh (Curve, Text, Surface or Metaball)"
-msgstr "Vật thể \"%s\" không phải là một khung lưới, hoặc không thể chuyển đổi thành khung lưới được (Đường Cong, Văn Bản, Bề Mặt, hay Siêu Cầu)"
+msgstr "Đối tượng \"%s\" không phải là một khung lưới, hoặc không thể chuyển đổi thành khung lưới được (Đường Cong, Văn Bản, Bề Mặt, hay Siêu Cầu)"
 
 #, python-format
 msgid "Uninitialized image %s"
@@ -101388,10 +101388,10 @@ msgid "To Active Bone"
 msgstr "Tới Xương Đang Hoạt Động"
 
 msgid "To Active Object"
-msgstr "Tới Vật Thể Đang Hoạt Động"
+msgstr "Tới Đối Tượng Đang Hoạt Động"
 
 msgid "To New Empty Object"
-msgstr "Tới Vật Thể Rỗng Mới"
+msgstr "Tới Đối Tượng Rỗng Mới"
 
 msgid "Without Targets"
 msgstr "Không có Mục Tiêu"
@@ -101474,7 +101474,7 @@ msgid "Skipping object '%s', data '%s' has already been processed with a previou
 msgstr "Bỏ qua đối tượng '%s', dữ liệu '%s' đã được xử lý với một đối tượng trước rồi"
 
 msgid "Calculate Object Motion Paths"
-msgstr "Tính Đường Chuyển Động của Vật Thể"
+msgstr "Tính Đường Chuyển Động của Đối Tượng"
 
 msgid "Move to New Collection"
 msgstr "Di Chuyển sang Bộ Sưu Tập Mới"
@@ -101802,7 +101802,7 @@ msgid "Incorrect context for running object data unlink"
 msgstr "Ngữ cảnh không đúng để thi hành ngắt kết nối dữ liệu đối tượng"
 
 msgid "Can't unlink this object data"
-msgstr "Không thể ngắt kết nối dữ liệu vật thể này"
+msgstr "Không thể ngắt kết nối dữ liệu đối tượng này"
 
 #, python-format
 msgid "Collection '%s' (instantiated by the active object) is not overridable"
@@ -102120,7 +102120,7 @@ msgid "No Rigid Body World to add Rigid Body Constraint to"
 msgstr "Không có Thế Giới Thân Cứng nào để thêm Ràng Buộc Thân Cứng vào cả"
 
 msgid "Object has no Rigid Body Constraint to remove"
-msgstr "Vật thể không có Ràng Buộc Thân Cứng nào để xóa cả"
+msgstr "Đối tượng không có Ràng Buộc Thân Cứng nào để xóa cả"
 
 #, python-format
 msgid "Object '%s' already has a Rigid Body Constraint"
@@ -105265,7 +105265,7 @@ msgid "Cannot fly when the view offset is locked"
 msgstr "Không thể bay lượn khi dịch chuyển góc nhìn bị khóa"
 
 msgid "Cannot fly an object with constraints"
-msgstr "Không thể cho vật thể có các ràng buộc bay được"
+msgstr "Không thể cho đối tượng có các ràng buộc bay được"
 
 msgid "Cannot dolly when the view offset is locked"
 msgstr "Không thể lướt được khi dịch chuyển góc nhìn bị khóa"
@@ -105286,7 +105286,7 @@ msgid "Cannot navigate when the view offset is locked"
 msgstr "Không thể di chuyển khi dịch chuyển của góc nhìn bị khóa"
 
 msgid "Cannot navigate an object with constraints"
-msgstr "Không thể di chuyển một vật thể có các ràng buộc"
+msgstr "Không thể di chuyển một đối tượng có các ràng buộc"
 
 msgid "Depth too large"
 msgstr "Độ sâu quá lớn"
@@ -105405,7 +105405,7 @@ msgid "Linked data can't text-space transform"
 msgstr "Dữ liệu kết nối không thể biến hóa được trong không gian chất liệu"
 
 msgid "Unsupported object type for text-space transform"
-msgstr "Thể loại vật thể chưa được hỗ trợ để biến hóa trong không gian chất liệu"
+msgstr "Thể loại đối tượng chưa được hỗ trợ để biến hóa trong không gian chất liệu"
 
 msgid "(Sharp)"
 msgstr "(Đột Ngột)"
@@ -107361,7 +107361,7 @@ msgstr "Đối tượng '%s' không có dữ liệu khung lưới đã tính to�
 
 #, python-format
 msgid "Object '%s' could not create internal data for finding nearest point"
-msgstr "Vật thể '%s' không tạo được dữ liệu nội bộ dùng để lùng tìm điểm gần nhất"
+msgstr "Đối tượng '%s' không tạo được dữ liệu nội bộ dùng để lùng tìm điểm gần nhất"
 
 #, python-format
 msgid "Palette '%s' does not contain color given"
@@ -113912,7 +113912,7 @@ msgid "Surface geometry used for shrinkwrap"
 msgstr "Hình học bề mặt sử dụng cho co bọc"
 
 msgid "Surface object used for shrinkwrap"
-msgstr "Vật thể bề mặt sử dụng cho co bọc"
+msgstr "Đối tượng bề mặt sử dụng cho co bọc"
 
 msgid "Distance from the surface used for shrinkwrap"
 msgstr "Khoảng cách từ bề mặt sử dụng cho co bọc"

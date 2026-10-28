@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-10-27 15:06+0000\n"
+"PO-Revision-Date: 2026-10-27 22:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -44835,7 +44835,7 @@ msgstr ""
 
 #. :src: bpy.types.Material.use_backface_culling_lightprobe_volume
 msgid "Consider material single sided for light probe volume capture. Additionally helps rejecting probes inside the object to avoid light leaks"
-msgstr "Xem xét nguyên vật liệu đơn mặt cho quá trình nắm bắt đầu dò ánh sáng thể tích. Ngoài ra còn giúp việc loại bỏ các đầu dò bên trong vật thể để tránh những rò rỉ về ánh sáng"
+msgstr "Xem xét nguyên vật liệu đơn mặt cho quá trình nắm bắt đầu dò ánh sáng thể tích. Ngoài ra còn giúp việc loại bỏ các đầu dò bên trong đối tượng để tránh những rò rỉ về ánh sáng"
 
 #. :src: bpy.types.Material.use_backface_culling_shadow
 msgid "Shadow Backface Culling"
@@ -87318,7 +87318,7 @@ msgstr "Áp Dụng Biến Hóa"
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_space_transform
 #. :src: bpy.types.IMPORT_SCENE_OT_fbx.bake_space_transform
 msgid "Bake space transform into object data, avoids getting unwanted rotations to objects when target space is not aligned with Blender's space (WARNING! experimental option, use at own risk, known to be broken with armatures/animations)"
-msgstr "Nướng biến hóa không gian vào dữ liệu vật thể, tránh xoay chiều không mong muốn đối với các đối tượng khi không gian mục tiêu không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm, tự mình gánh chịu kết quả nếu cứ sử dụng, đã từng gây ra hỏng hóc với các hoạt họa, các khung rối)"
+msgstr "Nướng biến hóa không gian vào dữ liệu đối tượng, tránh xoay chiều không mong muốn đối với các đối tượng khi không gian mục tiêu không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm, tự mình gánh chịu kết quả nếu cứ sử dụng, đã từng gây ra hỏng hóc với các hoạt họa, các khung rối)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.batch_mode
 msgid "Batch Mode"
@@ -88072,7 +88072,7 @@ msgstr "Thực Thể GPU"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_gpu_instances
 msgid "Export using EXT_mesh_gpu_instancing. Limited to children of a given Empty. Multiple materials might be omitted"
-msgstr "Xuất khẩu dùng EXT_mesh_gpu_instancing (trình mở rộng thực thể hóa khung lưới dùng GPU). Giới hạn ở các con cái của một vật thể trống rỗng đã cho. Nhiều chất liệu có thể sẽ bị bỏ qua"
+msgstr "Xuất khẩu dùng EXT_mesh_gpu_instancing (trình mở rộng thực thể hóa khung lưới dùng GPU). Giới hạn ở các con cái của một đối tượng trống rỗng đã cho. Nhiều chất liệu có thể sẽ bị bỏ qua"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_hierarchy_flatten_bones
 msgid "Flatten Bone Hierarchy"
@@ -138538,7 +138538,7 @@ msgstr "Chiều Dài Lực Đàn Hồi"
 
 #. :src: bpy.types.SoftBodySettings.spring_length
 msgid "Alter spring length to shrink/blow up (unit %) 0 to disable"
-msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm vật thể co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
+msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm đối tượng co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
 
 #. :src: bpy.types.SoftBodySettings.step_max
 msgid "Maximal # solver steps/frame"
@@ -141003,7 +141003,7 @@ msgstr "Cho phép lựa chọn các đường cong tóc"
 #. :src: bpy.types.SpaceView3D.show_object_select_empty
 #. :src: bpy.types.XrSessionSettings.show_object_select_empty
 msgid "Allow selection of empties"
-msgstr "Cho phép lựa chọn vật thể trống rỗng"
+msgstr "Cho phép lựa chọn đối tượng trống rỗng"
 
 #. :src: bpy.types.SpaceView3D.show_object_select_font
 #. :src: bpy.types.XrSessionSettings.show_object_select_font
@@ -141083,7 +141083,7 @@ msgstr "Hiển thị đường cong tóc"
 #. :src: bpy.types.SpaceView3D.show_object_viewport_empty
 #. :src: bpy.types.XrSessionSettings.show_object_viewport_empty
 msgid "Show empties"
-msgstr "Hiển thị vật thể trống rỗng"
+msgstr "Hiển thị đối tượng trống rỗng"
 
 #. :src: bpy.types.SpaceView3D.show_object_viewport_font
 #. :src: bpy.types.XrSessionSettings.show_object_viewport_font
@@ -163763,9 +163763,8 @@ msgid "GreasePencil"
 msgstr "BútChìDầu"
 
 #: source/blender/blenkernel/intern/object.cc:1077
-#, fuzzy
 msgid "objects"
-msgstr "Vật Thể"
+msgstr "Đối Tượng"
 
 #: source/blender/blenkernel/intern/packedFile.cc:297
 msgid "No new files have been packed"
@@ -184864,7 +184863,7 @@ msgstr "Hình học bề mặt sử dụng cho co bọc"
 
 #. :src: Socket description from node group Shrinkwrap Hair Curves, file procedural_hair_node_assets.blend
 msgid "Surface object used for shrinkwrap"
-msgstr "Vật thể bề mặt sử dụng cho co bọc"
+msgstr "Đối tượng bề mặt sử dụng cho co bọc"
 
 #. :src: Socket description from node group Shrinkwrap Hair Curves, file procedural_hair_node_assets.blend
 msgid "Distance from the surface used for shrinkwrap"

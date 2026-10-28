@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-27 15:06+0000\n"
+"PO-Revision-Date: 2026-10-27 22:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -2367,7 +2367,7 @@ msgid "Radius of head of bone (for Envelope deform only)"
 msgstr "Bán kính của đầu xương (chỉ dành cho biến dạng Phong Bao mà thôi)"
 
 msgid "Bone is not visible when it is not in Edit Mode (i.e. in Object or Pose Modes)"
-msgstr "Xương vô hình khi không ở trong Chế Độ Biên Soạn (tức là trong Chế Độ Vật Thể hay Chế Độ Tư Thế)"
+msgstr "Xương vô hình khi không ở trong Chế Độ Biên Soạn (tức là trong Chế Độ Đối Tượng hay Chế Độ Tư Thế)"
 
 msgid "Selectable"
 msgstr "Có Thể Chọn"
@@ -4164,7 +4164,7 @@ msgid "Enabled"
 msgstr "Bật"
 
 msgid "Enable this objects as a collider for physics systems"
-msgstr "Cho phép vật thể này va đập trong các hệ thống vật lý"
+msgstr "Cho phép đối tượng này va đập trong các hệ thống vật lý"
 
 msgid "Single Sided"
 msgstr "Đơn Bên"
@@ -5644,13 +5644,13 @@ msgid "Uniform"
 msgstr "Đồng Đều"
 
 msgid "Volume is preserved when the object is scaled uniformly. Deviations from uniform scale on non-free axes are passed through"
-msgstr "Thể tích được giữ nguyên khi vật thể được phóng to đều. Sự chênh lệch từ phóng to đều của trục không tứ do được đưa qua"
+msgstr "Thể tích được giữ nguyên khi đối tượng được phóng to đều. Sự chênh lệch từ phóng to đều của trục không tứ do được đưa qua"
 
 msgid "Single Axis"
 msgstr "Đơn Trục"
 
 msgid "Volume is preserved when the object is scaled only on the free axis. Non-free axis scaling is passed through"
-msgstr "Thể tích được giữ nguyên khi vật thể chỉ được phóng to hướng trục tự do. Phóng to trục không tứ do được đưa qua"
+msgstr "Thể tích được giữ nguyên khi đối tượng chỉ được phóng to hướng trục tự do. Phóng to trục không tứ do được đưa qua"
 
 msgid "Volume of the bone at rest"
 msgstr "Thể tích xương khi ở trạng thái nghỉ"
@@ -5740,13 +5740,13 @@ msgid "Usually only 1 to 3 are needed"
 msgstr "Thường chỉ cần 1 đến 3 cái"
 
 msgid "Target Objects"
-msgstr "Vật Thể Mục Tiêu"
+msgstr "Đối Tượng Mục Tiêu"
 
 msgid "Script"
 msgstr "Tập Lệnh"
 
 msgid "The text object that contains the Python script"
-msgstr "Vật thể văn bản có chứa tập lệnh Python"
+msgstr "Đối tượng văn bản có chứa tập lệnh Python"
 
 msgid "Use Targets"
 msgstr "Sử Dụng Mục Tiêu"
@@ -6157,7 +6157,7 @@ msgid "Map To"
 msgstr "Ánh Xạ Tới"
 
 msgid "The transformation type to affect of the constrained object"
-msgstr "Thể loại biến hóa để tác động lên vật thể bị ràng buộc"
+msgstr "Thể loại biến hóa để tác động lên đối tượng bị ràng buộc"
 
 msgid "Map To X From"
 msgstr "Ánh Xạ Tới X Từ"
@@ -8856,7 +8856,7 @@ msgid "Active Face Map"
 msgstr "Bản Đồ Mặt Hoạt Động"
 
 msgid "Face maps of the object"
-msgstr "Bản đồ mặt của vật thể"
+msgstr "Bản đồ mặt của đối tượng"
 
 msgid "Active Face Map Index"
 msgstr "Chi Số Bản Đồ Mặt Hoạt Động"
@@ -9759,7 +9759,7 @@ msgid "Append (Reuse Data)"
 msgstr "Bổ Sung (Tái Dụng Dữ Liệu)"
 
 msgid "Import the assets as copied data-block while avoiding multiple copies of nested, typically heavy data. For example the textures of a material asset, or the mesh of an object asset, don't have to be copied every time this asset is imported. The instances of the asset share the data instead"
-msgstr "Khi nhập tích sản dùng cục dữ liệu được chép để tránh có nhiều bản sao của dữ liệu đệ quy, thường xuyên nặng nề. Ví dụ không cần chép các chất liệu của một tích sản vật liệu hay mạng lưới của một tích sản vật thể mỗi khi nhập tích sản này. Cho các thực thể của tích sản được chia sẻ dữ liệu"
+msgstr "Khi nhập tích sản dùng cục dữ liệu được chép để tránh có nhiều bản sao của dữ liệu đệ quy, thường xuyên nặng nề. Ví dụ không cần chép các chất liệu của một tích sản vật liệu hay mạng lưới của một tích sản đối tượng mỗi khi nhập tích sản này. Cho các thực thể của tích sản được chia sẻ dữ liệu"
 
 msgid "Float2 Attribute Value"
 msgstr "Giá Trị Thuộc Tính Float2"
@@ -10929,7 +10929,7 @@ msgid "Set particle size in simulation cells or use nearest cell"
 msgstr "Đặt kích thước hạt trong các ô mô phỏng hoặc dùng ô gần nhất"
 
 msgid "Treat this object as a planar and unclosed mesh. Fluid will only be emitted from the mesh surface and based on the surface emission value"
-msgstr "Cở xở với vật thể này như nó là một mạng lưới không đóng và mặt phẳng. Chỉ phát chất lỏng từ bề mặt mạng lưới tùy giá trị phát xạ của bề mặt"
+msgstr "Cở xở với đối tượng này như nó là một mạng lưới không đóng và mặt phẳng. Chỉ phát chất lỏng từ bề mặt mạng lưới tùy giá trị phát xạ của bề mặt"
 
 msgid "Use Texture"
 msgstr "Chất Liệu"
@@ -11502,7 +11502,7 @@ msgid "Is Parented"
 msgstr "Có Phụ Huynh Không"
 
 msgid "True when the layer parent object is set"
-msgstr "Giá trị 'Đúng' khi vật thể phụ huynh của tầng đã được sắp đặt"
+msgstr "Giá trị 'Đúng' khi đối tượng phụ huynh của tầng đã được sắp đặt"
 
 msgid "Ruler"
 msgstr "Thước Đo"
@@ -11574,7 +11574,7 @@ msgid "Type of parent relation"
 msgstr "Loại quan hệ phụ huynh"
 
 msgid "The layer is parented to an object"
-msgstr "Tầng có một vật thể làm phụ huynh"
+msgstr "Tầng có một đối tượng làm phụ huynh"
 
 msgid "The layer is parented to a bone"
 msgstr "Tầng có một xương làm phụ huynh"
@@ -12233,7 +12233,7 @@ msgid "Input properties of an Gizmo"
 msgstr "Đặc tính ngõ vào của một Đồ Đạc"
 
 msgid "Modifier affecting the Grease Pencil object"
-msgstr "Bộ điều chỉnh đang ảnh hướng vật thể Bút Sáp"
+msgstr "Bộ điều chỉnh đang ảnh hướng đối tượng Bút Sáp"
 
 msgid "Override Modifier"
 msgstr "Bộ Điều Chỉnh của Vượt Quyền"
@@ -12281,7 +12281,7 @@ msgid "Vertex Weight Proximity"
 msgstr "Độ Tiếp Cận Thay Đổi Trọng Lượng Điểm Đỉnh"
 
 msgid "Generate Vertex Weights base on distance to object"
-msgstr "Chế tạo Quyền Lượng Đỉnh tùy khoảng cách đến vật thể"
+msgstr "Chế tạo Quyền Lượng Đỉnh tùy khoảng cách đến đối tượng"
 
 msgid "Array"
 msgstr "Mảng"
@@ -12482,7 +12482,7 @@ msgid "Enable offset"
 msgstr "Bật Dịch Chuyển"
 
 msgid "Enable object offset"
-msgstr "Bật dịch nới vật thể"
+msgstr "Bật dịch nới đối tượng"
 
 msgid "Shift"
 msgstr "Xê Dịch"
@@ -12918,7 +12918,7 @@ msgid "Crease Threshold"
 msgstr "Ngưỡng Nếp Gấp"
 
 msgid "Angles smaller than this will be treated as creases. Crease angle priority: object line art crease override > mesh auto smooth angle > line art default crease"
-msgstr "Xem góc nhỏ hơn số này là nhăn. Độ ưu tiên góc nhăn: vượt quyền nghệ thuật của vật thể > góc tự động mịn hóa mạng lưới > nhăn mặc định của nghệ thuật"
+msgstr "Xem góc nhỏ hơn số này là nhăn. Độ ưu tiên góc nhăn: vượt quyền nghệ thuật của đối tượng > góc tự động mịn hóa mạng lưới > nhăn mặc định của nghệ thuật"
 
 msgid "Invert Vertex Group"
 msgstr "Đảo Nghịch Nhóm Điểm Đỉnh"
@@ -13023,7 +13023,7 @@ msgid "Camera Object"
 msgstr "Đối Tượng Máy Quay Phim"
 
 msgid "Use specified camera object for generating line art"
-msgstr "Dùng vật thể máy quay phim cho chế tạo đồ họa đường nét"
+msgstr "Dùng đối tượng máy quay phim cho chế tạo đồ họa đường nét"
 
 msgid "Generate strokes from the objects in this collection"
 msgstr "Sinh tạo nét vẽ từ các đối tượng trong bộ sưu tập này"
@@ -13254,7 +13254,7 @@ msgid "Instanced Objects"
 msgstr "Đối Tượng đã được Thực Thể Hóa"
 
 msgid "Support particle objects and face/vertex instances to show in line art"
-msgstr "Hỗ trợ vật thể hạt và thực thể mặt.đỉnh để hiện nghệ thuật đường nét"
+msgstr "Hỗ trợ đối tượng hạt và thực thể mặt.đỉnh để hiện nghệ thuật đường nét"
 
 msgid "Offset Towards Custom Camera"
 msgstr "Dịch Chuyển Về Phía Máy Quay Phim Tùy Chỉnh"
@@ -13755,7 +13755,7 @@ msgid "Factor for tinting"
 msgstr "Hệ số nhuốm màu"
 
 msgid "Parent object to define the center of the effect"
-msgstr "Vật thể phụ huynh cho chỉ định trung tâm của hiệu ứng"
+msgstr "Đối tượng phụ huynh cho chỉ định trung tâm của hiệu ứng"
 
 msgid "Defines the maximum distance of the effect"
 msgstr "Chỉ định khoảng cách cực đại của hiệu ứng"
@@ -15529,7 +15529,7 @@ msgid "Use Render Engine Procedural"
 msgstr "Sử Dụng Qúa Trình Động Cơ Kết Xuất"
 
 msgid "Display boxes in the viewport as placeholders for the objects, Cycles will use a procedural to load the objects during viewport rendering in experimental mode, other render engines will also receive a placeholder and should take care of loading the Alembic data themselves if possible"
-msgstr "Hiển thị hộp trong màn chiếu cho chứa chổ cho các vật thể. Cycles sẽ dùng một qúa trình cho nạp vật thể khi kết xuất màn chiếu trong chế độ thử nghiệm, những động cơ kết xuất khác sẽ cũng nhận một hộp chứa chổ và nên tự lo về nạp dữ liệu Alembic nếu có thể"
+msgstr "Hiển thị hộp trong màn chiếu cho chứa chổ cho các đối tượng. Cycles sẽ dùng một qúa trình cho nạp đối tượng khi kết xuất màn chiếu trong chế độ thử nghiệm, những động cơ kết xuất khác sẽ cũng nhận một hộp chứa chổ và nên tự lo về nạp dữ liệu Alembic nếu có thể"
 
 msgid "Velocity Attribute"
 msgstr "Thuộc Tính Tốc Độ"
@@ -16168,7 +16168,7 @@ msgid "Text Horizontal Align"
 msgstr "Canh Hàng Chiều Ngang"
 
 msgid "Text horizontal align from the object center"
-msgstr "Canh hàng chiều ngang văn bản từ tâm của vật thể"
+msgstr "Canh hàng chiều ngang văn bản từ tâm của đối tượng"
 
 msgid "Align text to the left"
 msgstr "Căn chỉnh về trái"
@@ -16195,7 +16195,7 @@ msgid "Text Vertical Align"
 msgstr "Canh Hàng Chiều Dọc"
 
 msgid "Text vertical align from the object center"
-msgstr "Canh hàng văn bản chiều dọc từ tâm của vật thể"
+msgstr "Canh hàng văn bản chiều dọc từ tâm của đối tượng"
 
 msgid "Top Base-Line"
 msgstr "Đỉnh dùng Đường Chân"
@@ -17897,7 +17897,7 @@ msgid "Visibility Collection"
 msgstr "Bộ Sưu Tập trong Tầm Nhìn"
 
 msgid "Restrict objects visible for this probe"
-msgstr "Hạn chế vật thể hiển thị cho ánh sáng kế này"
+msgstr "Hạn chế đối tượng hiển thị cho ánh sáng kế này"
 
 msgid "Mask data-block defining mask for compositing"
 msgstr "Khối dữ liệu Màn Chắn Lọc định nghĩa màn chắn lọc cho quá trình tổng hợp"
@@ -18047,7 +18047,7 @@ msgid "Refraction Depth"
 msgstr "Chiều Sâu Khúc Xạ"
 
 msgid "Approximate the thickness of the object to compute two refraction events (0 is disabled)"
-msgstr "Xấp xỉ chiều dày của vật thể để tính hai sự kiện khúc xạ (0 = tắt)"
+msgstr "Xấp xỉ chiều dày của đối tượng để tính hai sự kiện khúc xạ (0 = tắt)"
 
 msgid "Roughness"
 msgstr "Độ Thô Ráp"
@@ -18203,7 +18203,7 @@ msgid "Voxel Size"
 msgstr "Kích Thước Thể Tích Tử"
 
 msgid "Size of the voxel in object space used for volume evaluation. Lower values preserve finer details"
-msgstr "Kích cỡ của thể tích tử trong không gian vật thể được sử dụng cho tính toán thể tích. Giá trị thấp giữ lại chi tiết nhỏ nhiều hơn"
+msgstr "Kích cỡ của thể tích tử trong không gian đối tượng được sử dụng cho tính toán thể tích. Giá trị thấp giữ lại chi tiết nhỏ nhiều hơn"
 
 msgid "Sculpt Vertex Colors"
 msgstr "Màu Đỉnh Khắc"
@@ -18728,7 +18728,7 @@ msgid "Settings for using the object as a collider in physics simulation"
 msgstr "Các sắp đặt dành cho việc sử dụng đối tượng làm vật va đập trong mô phỏng vật lý"
 
 msgid "Object color and alpha, used when faces have the ObColor mode enabled"
-msgstr "Màu và alpha của vật thể, sử dụng khi chế độ màu của vật thể được áp dụng cho các bề mặt"
+msgstr "Màu và alpha của đối tượng, sử dụng khi chế độ màu của đối tượng được áp dụng cho các bề mặt"
 
 msgid "Constraints"
 msgstr "Ràng Buộc"
@@ -18885,7 +18885,7 @@ msgid "Both"
 msgstr "Cả Hai"
 
 msgid "Maps of faces of the object"
-msgstr "Bản đồ mặt của vật thể"
+msgstr "Bản đồ mặt của đối tượng"
 
 msgid "Settings for using the object as a field in physics simulation"
 msgstr "Sắp đặt cho đối tượng được sử dụng làm trường lực trong mô phỏng vật lý"
@@ -18894,7 +18894,7 @@ msgid "Grease Pencil Modifiers"
 msgstr "Bộ Điều Chỉnh Bút Sáp"
 
 msgid "Modifiers affecting the data of the grease pencil object"
-msgstr "Bộ điều chỉnh đang ảnh hưởng dữ liệu của vật thể bút sáp"
+msgstr "Bộ điều chỉnh đang ảnh hưởng dữ liệu của đối tượng bút sáp"
 
 msgid "Instance Collection"
 msgstr "Tạo Thực Thể Bộ Sưu Tập"
@@ -18948,7 +18948,7 @@ msgid "Shadow Catcher"
 msgstr "Vật Bắt Bóng Tối"
 
 msgid "Only render shadows and reflections on this object, for compositing renders into real footage. Objects with this setting are considered to already exist in the footage, objects without it are synthetic objects being composited into it"
-msgstr "Chỉ kết xuất bóng tối và phản xạ trên vật thể này, cho ghép kết xuất vào phim quay thật. Những vật thể có cài đặt này được chấp nhận là đang tồn tại trong phim quay thật, những vật thể thiếu nó là vật thể nhận tạo đang ghép vào phim."
+msgstr "Chỉ kết xuất bóng tối và phản xạ trên đối tượng này, cho ghép kết xuất vào phim quay thật. Những đối tượng có cài đặt này được chấp nhận là đang tồn tại trong phim quay thật, những đối tượng thiếu nó là đối tượng nhận tạo đang ghép vào phim."
 
 msgid "Lightgroup"
 msgstr "Nhóm Ánh Sáng"
@@ -18957,7 +18957,7 @@ msgid "Lightgroup that the object belongs to"
 msgstr "Nhóm ánh sáng mà đối tượng trực thuộc"
 
 msgid "Line art settings for the object"
-msgstr "Cài đạt nghệ thuật đường nét cho vật thể"
+msgstr "Cài đạt nghệ thuật đường nét cho đối tượng"
 
 msgid "Location of the object"
 msgstr "Vị trí của đối tượng"
@@ -19237,7 +19237,7 @@ msgid "Shape Key Lock"
 msgstr "Khóa Hình Mẫu"
 
 msgid "Always show the current shape for this object"
-msgstr "Lần nào hiện hình dạng hiện tại cho vật thể này"
+msgstr "Lần nào hiện hình dạng hiện tại cho đối tượng này"
 
 msgid "Display Texture Space"
 msgstr "Hiển Thị Không Gian Chất Liệu"
@@ -19301,7 +19301,7 @@ msgid "Use alpha blending instead of alpha test (can produce sorting artifacts)"
 msgstr "Sử dụng pha trộn alpha thay vì thử nghiệm alpha (alpha test) (có thể gây ra giả tượng sắp xếp)"
 
 msgid "Lights affect grease pencil object"
-msgstr "Các đèn được ảnh hưởng vật thể bút sáp"
+msgstr "Các đèn được ảnh hưởng đối tượng bút sáp"
 
 msgid "Scale to Face Sizes"
 msgstr "Tỷ Lệ Hóa tới Kích Thước Mặt"
@@ -20418,7 +20418,7 @@ msgid "Only Keyframes from Selected Channels"
 msgstr "Duy Khung Khóa Từ các Kênh được Chọn"
 
 msgid "Consider keyframes for active object and/or its selected bones only (in timeline and when jumping between keyframes)"
-msgstr "Chỉ quan tâm các bức ảnh mẫu cho vật thể hoạt động và/hay xương của nó được chọn (trong thời biểu và khi nhảy giữa bức ảnh mẫu)"
+msgstr "Chỉ quan tâm các bức ảnh mẫu cho đối tượng hoạt động và/hay xương của nó được chọn (trong thời biểu và khi nhảy giữa bức ảnh mẫu)"
 
 msgid "Show Subframe"
 msgstr "Hiển Thị Phân Khung Hình"
@@ -29741,7 +29741,7 @@ msgid "Display Hidden"
 msgstr "Hiển Thị Ẩn Giấu"
 
 msgid "Include channels from objects/bone that aren't visible"
-msgstr "Bao gồm các kênh từ những vật thể/xương không nhìn thấy được"
+msgstr "Bao gồm các kênh từ những đối tượng/xương không nhìn thấy được"
 
 msgid "Dopesheet Sort Field"
 msgstr "Trường Sắp Thứ Tự của Bảng Hành Động"
@@ -29939,7 +29939,7 @@ msgid "Active Plane Track"
 msgstr "Giám Sát Bình Diện đang Hoạt Động"
 
 msgid "Active plane track in this tracking data object"
-msgstr "Giám sát mặt phẳng đang hoạt động trong vật thể dữ liệu giám sát này"
+msgstr "Giám sát mặt phẳng đang hoạt động trong đối tượng dữ liệu giám sát này"
 
 msgid "Reconstructed Cameras"
 msgstr "Máy Quay Phim được Khôi Phục"
@@ -34649,10 +34649,10 @@ msgid "Generate fractal Perlin noise"
 msgstr "Tạo nhiễu phân dạng Perlin"
 
 msgid "Generate a volumetric point for each particle or vertex of another object"
-msgstr "Chế tạo một điểm thể tích cho mỗi hạt hoặc đỉnh của một vật thể khác"
+msgstr "Chế tạo một điểm thể tích cho mỗi hạt hoặc đỉnh của một đối tượng khác"
 
 msgid "Object to take point data from"
-msgstr "Vật thể cung cấp dữ liệu điểm"
+msgstr "Đối tượng cung cấp dữ liệu điểm"
 
 msgid "Color Source"
 msgstr "Nguồn Màu Sắc"
@@ -34691,10 +34691,10 @@ msgid "Generate point density from a particle system"
 msgstr "Sinh tạo mật độ điểm từ một hệ thống hạt"
 
 msgid "Object Vertices"
-msgstr "Điểm Đỉnh của Vật Thể"
+msgstr "Điểm Đỉnh của Đối Tượng"
 
 msgid "Generate point density from an object's vertices"
-msgstr "Sinh tạo mật độ điểm từ các điểm đỉnh của một vật thể"
+msgstr "Sinh tạo mật độ điểm từ các điểm đỉnh của một đối tượng"
 
 msgid "Radius from the shaded sample to look for points within"
 msgstr "Bán kính từ mẫu vật được tô bóng để lùng tìm các điểm nội bên trong"
@@ -35571,7 +35571,7 @@ msgid "Object Base"
 msgstr "Cơ Sở Đối Tượng"
 
 msgid "An object instance in a render layer"
-msgstr "Một thực thể vật thể trong một lớp kết xuất"
+msgstr "Một thực thể đối tượng trong một lớp kết xuất"
 
 msgid "Object this base links to"
 msgstr "Đối tượng mà cơ sở này kết nối với"
@@ -35595,7 +35595,7 @@ msgid "Object cast shadows in the 3D viewport"
 msgstr "Đối tượng ngả bóng tối trong cổng nhìn 3D"
 
 msgid "Object Grease Pencil Modifiers"
-msgstr "Bộ Điều Chỉnh Bút Sáp Vật Thể"
+msgstr "Bộ Điều Chỉnh Bút Sáp Đối Tượng"
 
 msgid "Collection of object grease pencil modifiers"
 msgstr "Sưu tập bộ điều chỉnh bút sáp vật thề"
@@ -35604,13 +35604,13 @@ msgid "Object Line Art"
 msgstr "Line Art cho Đối Tượng"
 
 msgid "Object line art settings"
-msgstr "Cài đặt vật thể nghệ thuật đường nét"
+msgstr "Cài đặt đối tượng nghệ thuật đường nét"
 
 msgid "Angles smaller than this will be treated as creases"
 msgstr "Những góc nhỏ hơn giá trị này sẽ được coi là các nếp nhăn"
 
 msgid "How to use this object in line art calculation"
-msgstr "Làm sao dùng vật thể này cho tính toán nghệ thuật đường nét"
+msgstr "Làm sao dùng đối tượng này cho tính toán nghệ thuật đường nét"
 
 msgid "Inherit"
 msgstr "Thừa Kế"
@@ -38361,7 +38361,7 @@ msgid "Add Selected to Active Collection"
 msgstr "Thêm Được Chọn Vào Sưu Tập Hoạt Động"
 
 msgid "Add the object to an object collection that contains the active object"
-msgstr "Thêm vật thể vào một sưu tập vật thể có sở hữu vật thể hoạt động"
+msgstr "Thêm đối tượng vào một sưu tập đối tượng có sở hữu đối tượng hoạt động"
 
 msgid "The collection to add other selected objects to"
 msgstr "Bộ sưu tập để thêm những đối tượng được chọn khác vào"
@@ -39613,7 +39613,7 @@ msgid "Export PLY"
 msgstr "Xuất Khẩu PLY"
 
 msgid "Export as a Stanford PLY with normals, vertex colors and texture coordinates"
-msgstr "Xuất một vật thể trong tập tin PLY Stanford, có màu, và tọa độ chất liệu"
+msgstr "Xuất một đối tượng trong tập tin PLY Stanford, có màu, và tọa độ chất liệu"
 
 msgid "X Forward"
 msgstr "X Hướng Trước"
@@ -39698,7 +39698,7 @@ msgid "All data in one file"
 msgstr "Toàn bộ các dữ liệu trong một tập tin"
 
 msgid "Each object as a file"
-msgstr "Mỗi vật thể thành một tập tin"
+msgstr "Mỗi đối tượng thành một tập tin"
 
 msgid "Global Space"
 msgstr "Không Gian Toàn Cầu"
@@ -39768,7 +39768,7 @@ msgid "Armature FBXNode Type"
 msgstr "Thể loại nút FBXNode cho Khung Rối"
 
 msgid "FBX type of node (object) used to represent Blender's armatures (use Null one unless you experience issues with other app, other choices may no import back perfectly in Blender...)"
-msgstr "Thể loại nút của FBX (vật thể) sử dụng để đại biểu cho các khung rối của Blender (Dùng nút Null trừ phi có vấn đề với trình ứng dụng khác. Những lựa chọn khác có thể gây trắc trở trong việc nhập trở lại Blender…)"
+msgstr "Thể loại nút của FBX (đối tượng) sử dụng để đại biểu cho các khung rối của Blender (Dùng nút Null trừ phi có vấn đề với trình ứng dụng khác. Những lựa chọn khác có thể gây trắc trở trong việc nhập trở lại Blender…)"
 
 msgid "Null"
 msgstr "Null"
@@ -39825,7 +39825,7 @@ msgid "Apply Transform"
 msgstr "Áp Dụng Biến Hóa"
 
 msgid "Bake space transform into object data, avoids getting unwanted rotations to objects when target space is not aligned with Blender's space (WARNING! experimental option, use at own risks, known broken with armatures/animations)"
-msgstr "Nướng biến hóa không gian vào dữ liệu vật thể hòng tránh gặp phải những sự xoay chiều không mong muốn đối với các vật thể khi không gian đích không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm. Nếu sử dụng nó thì bản thân phải tự gánh lấy mọi rủi ro nguy hiểm. Đã từng biết có sự hư hoại xảy ra đối với cốt/hoạt họa)"
+msgstr "Nướng biến hóa không gian vào dữ liệu đối tượng hòng tránh gặp phải những sự xoay chiều không mong muốn đối với các đối tượng khi không gian đích không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm. Nếu sử dụng nó thì bản thân phải tự gánh lấy mọi rủi ro nguy hiểm. Đã từng biết có sự hư hoại xảy ra đối với cốt/hoạt họa)"
 
 msgid "Active scene to file"
 msgstr "Cảnh đang hoạt động thành một tập tin"
@@ -40310,7 +40310,7 @@ msgid "OBJ Groups"
 msgstr "Nhóm OBJ"
 
 msgid "Export Blender objects as OBJ groups"
-msgstr "Xuất vật thể Blender bằng nhóm OBJ"
+msgstr "Xuất đối tượng Blender bằng nhóm OBJ"
 
 msgid "Keep Vertex Order"
 msgstr "Giữ Thứ Tự Điểm Đỉnh"
@@ -40319,10 +40319,10 @@ msgid "Write out an OBJ for each frame"
 msgstr "Ghi một tập tin OBJ cho mỗi khung hình"
 
 msgid "OBJ Objects"
-msgstr "Vật Thể OBJ"
+msgstr "Đối Tượng OBJ"
 
 msgid "Export Blender objects as OBJ objects"
-msgstr "Xuất vật thể Blender bằng vật thể OBJ"
+msgstr "Xuất đối tượng Blender bằng đối tượng OBJ"
 
 msgid "Include Edges"
 msgstr "Bao Gồm các Cạnh"
@@ -40401,7 +40401,7 @@ msgid "Export parent child relationships"
 msgstr "Xuất các quan hệ giữa phụ huynh và con cái"
 
 msgid "Use transformed mesh data from each object"
-msgstr "Sử dụng dữ liệu khung lưới biến hóa từ mỗi vật thể"
+msgstr "Sử dụng dữ liệu khung lưới biến hóa từ mỗi đối tượng"
 
 msgid "Write normals with geometry"
 msgstr "Viết ra các pháp tuyến với hình học"
@@ -41271,7 +41271,7 @@ msgid "Bake Object Transform to Grease Pencil"
 msgstr "Nướng Biến Hóa của Đối Tượng thành Bút Chì Dầu"
 
 msgid "Bake grease pencil object transform to grease pencil keyframes"
-msgstr "Nướng biến hóa vật thể bút sáp đến bức ảnh mẫu bút sáp"
+msgstr "Nướng biến hóa đối tượng bút sáp đến bức ảnh mẫu bút sáp"
 
 msgid "The end frame of animation"
 msgstr "Khung hình cuối cùng của hoạt họa"
@@ -41383,7 +41383,7 @@ msgid "Convert Grease Pencil"
 msgstr "Chuyển Đổi Bút Chì Dầu"
 
 msgid "Convert the active Grease Pencil layer to a new Curve Object"
-msgstr "Chuyển đổi tầng Bút Chì Dầu đang hoạt động thành một Vật Thể Đường Cong mới"
+msgstr "Chuyển đổi tầng Bút Chì Dầu đang hoạt động thành một Đối Tượng Đường Cong mới"
 
 msgid "Bevel resolution when depth is non-zero"
 msgstr "Độ phân giải cạnh tròn khi độ sâu khác không"
@@ -41733,10 +41733,10 @@ msgstr "Ẩn giấu các tầng chưa được chọn, thay vì các tầng đã
 
 msgctxt "Operator"
 msgid "Generate Grease Pencil Object using image as source"
-msgstr "Chế tạo Vật Thể Bút Sáp bằng dùng ảnh làm nguồn"
+msgstr "Chế tạo Đối Tượng Bút Sáp bằng dùng ảnh làm nguồn"
 
 msgid "Generate a Grease Pencil Object using Image as source"
-msgstr "Chế tạo một Vật Thể Bút Sáp bằng dùng Ảnh làm nguồn"
+msgstr "Chế tạo một Đối Tượng Bút Sáp bằng dùng Ảnh làm nguồn"
 
 msgid "Generate Mask"
 msgstr "Chế Tạo Mặt Nạ"
@@ -42666,7 +42666,7 @@ msgid "Separate Strokes"
 msgstr "Chẻ Các Nét"
 
 msgid "Separate the selected strokes or layer in a new grease pencil object"
-msgstr "Chẻ nét được chọn hoặc lớp thành một vật thể bút sáp mới"
+msgstr "Chẻ nét được chọn hoặc lớp thành một đối tượng bút sáp mới"
 
 msgid "Selected Points"
 msgstr "Điểm được Chọn"
@@ -44142,10 +44142,10 @@ msgid "Surround smooth groups by sharp edges"
 msgstr "Bao quanh các nhóm mịn bằng các cạnh sắc/nhọn"
 
 msgid "Import OBJ Groups into Blender Objects"
-msgstr "Nhập các Nhóm OBJ vào trong các Vật Thể của Blender"
+msgstr "Nhập các Nhóm OBJ vào trong các Đối Tượng của Blender"
 
 msgid "Import OBJ Objects into Blender Objects"
-msgstr "Nhập các Vật Thể OBJ vào trong các Vật Thể của Blender"
+msgstr "Nhập các Đối Tượng OBJ vào trong các Đối Tượng của Blender"
 
 msgctxt "Operator"
 msgid "Import X3D/VRML2"
@@ -45274,7 +45274,7 @@ msgid "Face Set Extract"
 msgstr "Trích Xuất Tập Hợp Mặt"
 
 msgid "Create a new mesh object from the selected Face Set"
-msgstr "Chế tạo một vật thể mạng lưới mới từ Tập Mặt được chọn"
+msgstr "Chế tạo một đối tượng mạng lưới mới từ Tập Mặt được chọn"
 
 msgid "Add Boundary Loop"
 msgstr "Thêm Vòng Mạch Ranh Giới"
@@ -46115,10 +46115,10 @@ msgstr "Kiến tạo khung lưới hình cầu UV (Kinh/Vĩ tuyến)"
 
 msgctxt "Operator"
 msgid "Align (rotate) object to XY plane"
-msgstr "Sắp Xếp (xoay) vật thể đến mặt phẳng X"
+msgstr "Sắp Xếp (xoay) đối tượng đến mặt phẳng X"
 
 msgid "Rotates entire object (not mesh) so the selected faces/vertices lie, on average, parallel to the XY plane (it does not adjust Z location)"
-msgstr "Xoay toàn bộ vật thể (không phải mạng lưới) cho các mặt/đỉnh được chọn nằm (trung bình) song song trên mặt phẳng XY (nó không chỉnh vị trí Z)"
+msgstr "Xoay toàn bộ đối tượng (không phải mạng lưới) cho các mặt/đỉnh được chọn nằm (trung bình) song song trên mặt phẳng XY (nó không chỉnh vị trí Z)"
 
 msgctxt "Operator"
 msgid "3D-Print Check All"
@@ -46201,7 +46201,7 @@ msgid "3D-Print Export"
 msgstr "In 3D - Xuất"
 
 msgid "Export selected objects using 3D-Print settings"
-msgstr "Xuất các vật thể được chọn bằng cài đặt In 3D"
+msgstr "Xuất các đối tượng được chọn bằng cài đặt In 3D"
 
 msgctxt "Operator"
 msgid "3D-Print Info Area"
@@ -46222,7 +46222,7 @@ msgid "Scale to Bounds"
 msgstr "Tỷ Lệ Hóa cho Khít Ranh Giới"
 
 msgid "Scale edit-mesh or selected-objects to fit within a maximum length"
-msgstr "Đổi tỷ lệ khung lưới biên soạn, hoặc vật thể được chọn, để khít vừa một chiều dài tối đa"
+msgstr "Đổi tỷ lệ khung lưới biên soạn, hoặc đối tượng được chọn, để khít vừa một chiều dài tối đa"
 
 msgid "Length Limit"
 msgstr "Giới Hạn Chiều Dài"
@@ -46232,7 +46232,7 @@ msgid "Scale to Volume"
 msgstr "Tỷ Lệ Hóa thành Thể Tích"
 
 msgid "Scale edit-mesh or selected-objects to a set volume"
-msgstr "Đổi tỷ lệ khung lưới biên soạn, hoặc vật thể được chọn, thành một thể tích nhất định"
+msgstr "Đổi tỷ lệ khung lưới biên soạn, hoặc đối tượng được chọn, thành một thể tích nhất định"
 
 msgctxt "Operator"
 msgid "3D-Print Select Report"
@@ -46995,7 +46995,7 @@ msgid "Clear Constraints"
 msgstr "Xóa Ràng Buộc"
 
 msgid "Remove all constraints from keyed object/bones, and do 'visual' keying"
-msgstr "Xóa toàn bộ các ràng buộc khỏi vật thể/xương đã được khóa hóa, và thi hành khung khóa hóa 'trực quan'"
+msgstr "Xóa toàn bộ các ràng buộc khỏi đối tượng/xương đã được khóa hóa, và thi hành khung khóa hóa 'trực quan'"
 
 msgid "Clear Parents"
 msgstr "Xóa Phụ Huynh"
@@ -48096,7 +48096,7 @@ msgid "Clear Object Constraints"
 msgstr "Xóa các Ràng Buộc của Đối Tượng"
 
 msgid "Clear all the constraints for the active object only"
-msgstr "Xóa hết ràng buộc chỉ cho vật thể hoạt động"
+msgstr "Xóa hết ràng buộc chỉ cho đối tượng hoạt động"
 
 msgctxt "Operator"
 msgid "Copy Constraints to Selected Objects"
@@ -48128,7 +48128,7 @@ msgid "Curve from Mesh or Text objects"
 msgstr "Đường Cong từ các đối tượng Khung Lưới hoặc Văn Bản"
 
 msgid "Mesh from Curve, Surface, Metaball, or Text objects"
-msgstr "Mạng lưới từ vật thể Đường Cong, Bề Mặt, Siêu Cầu, hay Văn Bản"
+msgstr "Mạng lưới từ đối tượng Đường Cong, Bề Mặt, Siêu Cầu, hay Văn Bản"
 
 msgid "Grease Pencil from Curve or Mesh objects"
 msgstr "Bút Chì Dầu từ các đối tượng Đường Cong hoặc Khung Lưới"
@@ -48328,7 +48328,7 @@ msgid "Add Face Map"
 msgstr "Thêm Bản Đồ Mặt"
 
 msgid "Add a new face map to the active object"
-msgstr "Thêm một bản đồ mặt cho vật thể hoạt động"
+msgstr "Thêm một bản đồ mặt cho đối tượng hoạt động"
 
 msgctxt "Operator"
 msgid "Assign Face Map"
@@ -48359,7 +48359,7 @@ msgid "Remove Face Map"
 msgstr "Xoá Bản Đồ Mặt"
 
 msgid "Remove a face map from the active object"
-msgstr "Xóa một bản đồ mặt từ vật thể hoạt động"
+msgstr "Xóa một bản đồ mặt từ đối tượng hoạt động"
 
 msgctxt "Operator"
 msgid "Remove from Face Map"
@@ -48410,10 +48410,10 @@ msgid "Stroke offset for the line art modifier"
 msgstr "Cách nới nét cho bộ điều chỉnh đường nghệ thuật"
 
 msgid "Defines how the strokes are ordered in 3D space for objects not displayed 'In Front')"
-msgstr "Chỉ định phương pháp cho sắp xếp thứ tự trong không gian 3D cho vật thể không hiển thị 'Phía Trước'"
+msgstr "Chỉ định phương pháp cho sắp xếp thứ tự trong không gian 3D cho đối tượng không hiển thị 'Phía Trước'"
 
 msgid "Create an empty grease pencil object"
-msgstr "Chế tạo một vật thể bút sáp trống rỗng"
+msgstr "Chế tạo một đối tượng bút sáp trống rỗng"
 
 msgid "Create a simple stroke with basic colors"
 msgstr "Kiến Tạo một nét vẽ với những màu cơ bản"
@@ -48422,7 +48422,7 @@ msgid "Monkey"
 msgstr "Đầu Khỉ"
 
 msgid "Construct a Suzanne grease pencil object"
-msgstr "Xây dựng một vật thể bút sáp con khỉ"
+msgstr "Xây dựng một đối tượng bút sáp con khỉ"
 
 msgid "Scene Line Art"
 msgstr "Nghệ Thuật Đường Nét Cảnh"
@@ -48437,7 +48437,7 @@ msgid "Quickly set up line art for the active collection"
 msgstr "Chuẩn bị nhanh nghệ thuật đường nét cho sưu tập hoạt động"
 
 msgid "Quickly set up line art for the active object"
-msgstr "Chuẩn bị nhanh nghệ thuật đường nét cho vật thể hoạt động"
+msgstr "Chuẩn bị nhanh nghệ thuật đường nét cho đối tượng hoạt động"
 
 msgid "Show In Front"
 msgstr "Hiển Thị Ở Đằng Trước"
@@ -48446,14 +48446,14 @@ msgid "Show line art grease pencil in front of everything"
 msgstr "Hiện nghệ thuật bút sáp trước mỗi thứ"
 
 msgid "Use lights for this grease pencil object"
-msgstr "Dùng các đèn cho vật thể bút sáp này"
+msgstr "Dùng các đèn cho đối tượng bút sáp này"
 
 msgctxt "Operator"
 msgid "Add Modifier"
 msgstr "Thêm Bộ Điều Chỉnh"
 
 msgid "Add a procedural operation/effect to the active grease pencil object"
-msgstr "Thêm một tương tác/hiệu ứng thủ tục cho vật thể bút sáp hoạt động"
+msgstr "Thêm một tương tác/hiệu ứng thủ tục cho đối tượng bút sáp hoạt động"
 
 msgctxt "Operator"
 msgid "Apply Modifier"
@@ -48472,13 +48472,13 @@ msgid "Object Data"
 msgstr "Dữ Liệu Đối Tượng (Object Data)"
 
 msgid "Apply modifier to the object's data"
-msgstr "Áp dụng bộ điều chỉnh vào dữ liệu của vật thể"
+msgstr "Áp dụng bộ điều chỉnh vào dữ liệu của đối tượng"
 
 msgid "New Shape"
 msgstr "Hình Dạng Mới"
 
 msgid "Apply deform-only modifier to a new shape on this object"
-msgstr "Áp dụng bộ điều chỉnh chỉ gây biến dạng sang một hình dạng mới trên vật thể này"
+msgstr "Áp dụng bộ điều chỉnh chỉ gây biến dạng sang một hình dạng mới trên đối tượng này"
 
 msgctxt "Operator"
 msgid "Copy Modifier"
@@ -48523,7 +48523,7 @@ msgid "Remove Grease Pencil Modifier"
 msgstr "Xóa Bộ Điều Chỉnh Bút Sáp"
 
 msgid "Remove a modifier from the active grease pencil object"
-msgstr "Xóa một bộ điều chỉnh từ vật thể bút sáp hoạt động"
+msgstr "Xóa một bộ điều chỉnh từ đối tượng bút sáp hoạt động"
 
 msgctxt "Operator"
 msgid "Hide Collection"
@@ -48583,7 +48583,7 @@ msgid "Hook selected vertices to the first selected object"
 msgstr "Móc các điểm đỉnh đã chọn vào đối tượng được chọn đầu tiên"
 
 msgid "Assign the hook to the hook objects active bone"
-msgstr "Chỉ định móc vào xương đang hoạt động của vật thể móc"
+msgstr "Chỉ định móc vào xương đang hoạt động của đối tượng móc"
 
 msgctxt "Operator"
 msgid "Assign to Hook"
@@ -48666,7 +48666,7 @@ msgid "Join as Shapes"
 msgstr "Hội Nhập thành các Hình Dạng"
 
 msgid "Copy the current resulting shape of another selected object to this one"
-msgstr "Chép hình dạng kết qủa hiện tại của một vật thể khác được chọn truyền đến vật thể này"
+msgstr "Chép hình dạng kết qủa hiện tại của một đối tượng khác được chọn truyền đến đối tượng này"
 
 msgctxt "Operator"
 msgid "Transfer UV Maps"
@@ -48710,28 +48710,28 @@ msgid "Bake Line Art"
 msgstr "Nướng Line Art"
 
 msgid "Bake Line Art for current GPencil object"
-msgstr "Nướng Nghệ Thuật Đường Nét của vật thể Bút Sáp hiện tại"
+msgstr "Nướng Nghệ Thuật Đường Nét của đối tượng Bút Sáp hiện tại"
 
 msgctxt "Operator"
 msgid "Bake Line Art (All)"
 msgstr "Nướng Nghệ Thuật Đường Nét (Hết)"
 
 msgid "Bake all Grease Pencil objects that have a line art modifier"
-msgstr "Nướng hết vật thể Bút Sáp có một bộ điều chỉnh nghệ thuật đường nét"
+msgstr "Nướng hết đối tượng Bút Sáp có một bộ điều chỉnh nghệ thuật đường nét"
 
 msgctxt "Operator"
 msgid "Clear Baked Line Art"
 msgstr "Xóa Line Art Đã Nướng"
 
 msgid "Clear all strokes in current GPencil object"
-msgstr "Xóa hết nét trong vật thể Bút Sáp hiện tại"
+msgstr "Xóa hết nét trong đối tượng Bút Sáp hiện tại"
 
 msgctxt "Operator"
 msgid "Clear Baked Line Art (All)"
 msgstr "Xóa Nghệ Thuật Đường Nét Đã Nướng (Hết)"
 
 msgid "Clear all strokes in all Grease Pencil objects that have a line art modifier"
-msgstr "Xóa hết nét trong hết vật thể Bút Sáp có một bộ điều chỉnh nghệ thuật đường nét"
+msgstr "Xóa hết nét trong hết đối tượng Bút Sáp có một bộ điều chỉnh nghệ thuật đường nét"
 
 msgid "Link objects to a collection"
 msgstr "Kết nối các đối tượng vào một bộ sưu tập"
@@ -48750,7 +48750,7 @@ msgid "Load Background Image"
 msgstr "Nhập Ảnh Nền"
 
 msgid "Add a reference image into the background behind objects"
-msgstr "Thêm một ảnh tham chiếu vào nền phía sau vật thể"
+msgstr "Thêm một ảnh tham chiếu vào nền phía sau đối tượng"
 
 msgid "Align to View"
 msgstr "Canh hàng theo (đối mặt với) góc nhìn"
@@ -48760,7 +48760,7 @@ msgid "Load Reference Image"
 msgstr "Nhập Ảnh Tham Chiếu"
 
 msgid "Add a reference image into the scene between objects"
-msgstr "Thêm một ảnh tham chiếu vào cảnh giữa vật thể"
+msgstr "Thêm một ảnh tham chiếu vào cảnh giữa đối tượng"
 
 msgctxt "Operator"
 msgid "Clear Location"
@@ -49307,10 +49307,10 @@ msgid "Clear Object Paths"
 msgstr "Xóa Đường Chuyển Động của Đối Tượng"
 
 msgid "Clear path caches for all objects, hold Shift key for selected objects only"
-msgstr "Xóa bộ nhớ đệm đường chuyển động cho toàn bộ các vật thể, bấm phím Shift để chỉ xóa vật thể được chọn mà thôi"
+msgstr "Xóa bộ nhớ đệm đường chuyển động cho toàn bộ các đối tượng, bấm phím Shift để chỉ xóa đối tượng được chọn mà thôi"
 
 msgid "Only clear paths from selected objects"
-msgstr "Chỉ xóa các đường chuyển động của vật thể được chọn"
+msgstr "Chỉ xóa các đường chuyển động của đối tượng được chọn"
 
 msgctxt "Operator"
 msgid "Update Object Paths"
@@ -49434,7 +49434,7 @@ msgid "Quick Fur"
 msgstr "Hiệu Ứng Lông Nhanh"
 
 msgid "Add fur setup to the selected objects"
-msgstr "Thêm cài đặt lông cho vật thể được chọn"
+msgstr "Thêm cài đặt lông cho đối tượng được chọn"
 
 msgid "Fur Density"
 msgstr "Tỷ Trọng của Lông"
@@ -49551,7 +49551,7 @@ msgstr "Xóa cả tỷ lệ delta trong khi xóa tỷ lệ biến hóa bình th�
 
 msgctxt "Operator"
 msgid "Scatter Objects"
-msgstr "Rải Ra Vật Thể"
+msgstr "Rải Ra Đối Tượng"
 
 msgid "Change selection of all visible objects in scene"
 msgstr "Đổi sự lựa chọn của toàn bộ các đối tượng nhìn thấy được trong cảnh"
@@ -49641,7 +49641,7 @@ msgid "Name filter using '*', '?' and '[abc]' unix style wildcards"
 msgstr "Thanh lọc tên bằng ký tự đại diện kiểu unix như '*', '?' và '[abc]'"
 
 msgid "Set select on random visible objects"
-msgstr "Ngẫu nhiên chọn vật thể có thể thấy"
+msgstr "Ngẫu nhiên chọn đối tượng có thể thấy"
 
 msgctxt "Operator"
 msgid "Select Same Collection"
@@ -49774,7 +49774,7 @@ msgid "Remove Grease Pencil Effect"
 msgstr "Xóa Hiệu Ứng Bút Chì Dầu"
 
 msgid "Remove a effect from the active grease pencil object"
-msgstr "Xóa một hiệu ứng từ vật thể bút sáp hoạt động"
+msgstr "Xóa một hiệu ứng từ đối tượng bút sáp hoạt động"
 
 msgctxt "Operator"
 msgid "Add Shape Key"
@@ -49815,7 +49815,7 @@ msgid "Remove Shape Key"
 msgstr "Xóa Hình Mẫu"
 
 msgid "Remove shape key from the object"
-msgstr "Xóa hình mẫu khỏi vật thể"
+msgstr "Xóa hình mẫu khỏi đối tượng"
 
 msgid "Remove all shape keys"
 msgstr "Xóa toàn bộ các hình mẫu"
@@ -50008,7 +50008,7 @@ msgid "Snap selected item(s) to the mouse location"
 msgstr "Bắt dính (các) phần tử được chọn vào vị trí chuột"
 
 msgid "Object name to place (uses the active object when this and 'session_uuid' are unset)"
-msgstr "Tên vật thể cho đặt (nó dùng vật thể hoạt động khi cáy này và 'uuid_phiênChạy' chưa được đặt)"
+msgstr "Tên đối tượng cho đặt (nó dùng đối tượng hoạt động khi cáy này và 'uuid_phiênChạy' chưa được đặt)"
 
 msgid "Session UUID of the object to place (uses the active object when this and 'name' are unset)"
 msgstr "UUID của phiên sử dụng của đối tượng cần đặt vào (sử dụng đối tượng đang hoạt động khi cái này và 'tên' (name) chưa được đặt)"
@@ -51914,7 +51914,7 @@ msgid "New Legacy Pose Library"
 msgstr "Thư Viện Dạng Lỗi Thời Đứng Mới"
 
 msgid "Deprecated, will be removed in Blender 3.3. Add New Legacy Pose Library to active Object"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Thêm Thư Viện Dạng Đứng Lỗi Thời Mới cho Vật Thể hoạt động"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Thêm Thư Viện Dạng Đứng Lỗi Thời Mới cho Đối Tượng hoạt động"
 
 msgctxt "Operator"
 msgid "Paste As New Asset"
@@ -51994,7 +51994,7 @@ msgid "Unlink Legacy Pose Library"
 msgstr "Gỡ Liên Kết Thư Viện Dạng Đứng Lỗi Thời"
 
 msgid "Deprecated, will be removed in Blender 3.3. Remove Legacy Pose Library from active Object"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Xóa Thư Viện Dạng Đứng Lỗi Thời từ Vật Thể hoạt động"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Xóa Thư Viện Dạng Đứng Lỗi Thời từ Đối Tượng hoạt động"
 
 msgctxt "Operator"
 msgid "Apply Pose as Rest Pose"
@@ -53098,7 +53098,7 @@ msgid "Fill Range by Selection"
 msgstr "Tính Toán Phạm Vi theo Lựa Chọn"
 
 msgid "Fill the Range Min/Max entries by the min/max distance between selected mesh objects and the source object "
-msgstr "Nhập các mục Phạm Vi Tối Thiểu/Tối Đa bằng khoảng cách tối thiểu/tối đa giữa vật thể khung lưới được chọn và vật thể nguồn "
+msgstr "Nhập các mục Phạm Vi Tối Thiểu/Tối Đa bằng khoảng cách tối thiểu/tối đa giữa đối tượng khung lưới được chọn và đối tượng nguồn "
 
 msgid "Name of the modifier to work on"
 msgstr "Tên của bộ điều chỉnh để tiến hành"
@@ -57613,7 +57613,7 @@ msgid "Copy Objects"
 msgstr "Sao Chép Đối Tượng"
 
 msgid "Selected objects are copied to the clipboard"
-msgstr "Vật thể được chọn được chép vào bảng dán"
+msgstr "Đối tượng được chọn được chép vào bảng dán"
 
 msgctxt "Operator"
 msgid "Set 3D Cursor"
@@ -57849,7 +57849,7 @@ msgid "Paste Objects"
 msgstr "Dán Đối Tượng"
 
 msgid "Objects from the clipboard are pasted"
-msgstr "Vật thể từ bảng dán được dán"
+msgstr "Đối tượng từ bảng dán được dán"
 
 msgid "Put pasted objects in the active collection"
 msgstr "Đặt các đối tượng đã dán vào trong bộ sưu tập đang hoạt động"
@@ -58434,10 +58434,10 @@ msgid "Export color attributes"
 msgstr "Xuất khẩu thuộc tính màu"
 
 msgid "Visible Objects Only"
-msgstr "Chỉ Các Vật Thể Hiển Thị"
+msgstr "Chỉ Các Đối Tượng Hiển Thị"
 
 msgid "Export only objects that are visible"
-msgstr "Chỉ xuất các vật thể hiển thị"
+msgstr "Chỉ xuất các đối tượng hiển thị"
 
 msgid "Transform Samples"
 msgstr "Lượng Mẫu Vật Biến Hóa"
@@ -58477,7 +58477,7 @@ msgid "Validate Meshes"
 msgstr "Kiểm Nhận các Khung Lưới"
 
 msgid "Check imported mesh objects for invalid data (slow)"
-msgstr "Kiểm tra dữ liệu không hợp lệ trong các khung lưới vật thể được nhập (chậm)"
+msgstr "Kiểm tra dữ liệu không hợp lệ trong các khung lưới đối tượng được nhập (chậm)"
 
 msgctxt "Operator"
 msgid "Append"
@@ -58592,7 +58592,7 @@ msgid "Apply Global Orientation"
 msgstr "Áp Dụng Định Hướng Toàn Cầu"
 
 msgid "Rotate all root objects to match the global orientation settings otherwise set the global orientation per Collada asset"
-msgstr "Xoay hết vật thể rễ cho giống cài đặt định hướng toàn cầu, nếu không, đặt định hướng toàn cầu từng tích sản Collada"
+msgstr "Xoay hết đối tượng rễ cho giống cài đặt định hướng toàn cầu, nếu không, đặt định hướng toàn cầu từng tích sản Collada"
 
 msgid "Apply modifiers to exported mesh (non destructive))"
 msgstr "Áp dụng các bộ điều chỉnh vào khung lưới được xuất ra (không phá hủy (an toàn))"
@@ -58604,7 +58604,7 @@ msgid "Only export deforming bones with armatures"
 msgstr "Chỉ xuất các xương biến dạng với khung rối"
 
 msgid "Transformation type for translation, scale and rotation. Note: The Animation transformation type in the Anim Tab is always equal to the Object transformation type in the Geom tab"
-msgstr "Lọai biến hóa cho dịch, phóng to và xoay. Lưu Ý: Loại biến hóa Hoạt Hình trong Nhãn Hoạt Hình lần nào cũng bằng loại biến hóa Vật Thể trong nhãn Hình Dạng"
+msgstr "Lọai biến hóa cho dịch, phóng to và xoay. Lưu Ý: Loại biến hóa Hoạt Hình trong Nhãn Hoạt Hình lần nào cũng bằng loại biến hóa Đối Tượng trong nhãn Hình Dạng"
 
 msgid "Use <matrix> representation for exported transformations"
 msgstr "Dùng biểu diễn <ma trận> cho biến hóa được xuất"
@@ -58709,13 +58709,13 @@ msgid "Include Children"
 msgstr "Bao Gồm Con Cái"
 
 msgid "Export all children of selected objects (even if not selected)"
-msgstr "Xuất toàn bộ con cái của vật thể được chọn (ngay cả khi không được chọn)"
+msgstr "Xuất toàn bộ con cái của đối tượng được chọn (ngay cả khi không được chọn)"
 
 msgid "Include Shape Keys"
 msgstr "Bao Gồm Hình Mẫu"
 
 msgid "Export all Shape Keys from Mesh Objects"
-msgstr "Xuất toàn bộ các Hình Mẫu từ Vật Thể Khung Lưới"
+msgstr "Xuất toàn bộ các Hình Mẫu từ Đối Tượng Khung Lưới"
 
 msgid "Keep Bind Info"
 msgstr "Lưu Giữ Thông Tin Kết Buộc"
@@ -58793,10 +58793,10 @@ msgid "Export only selected elements"
 msgstr "Chỉ xuất các yếu tố được chọn mà thôi"
 
 msgid "Sort by Object name"
-msgstr "Sắp thứ tự theo tên của Vật Thể"
+msgstr "Sắp thứ tự theo tên của Đối Tượng"
 
 msgid "Sort exported data by Object name"
-msgstr "Sắp thứ tự dữ liệu được xuất ra theo tên của Vật Thể"
+msgstr "Sắp thứ tự dữ liệu được xuất ra theo tên của Đối Tượng"
 
 msgid "Use Blender Profile"
 msgstr "Dùng Hồ Sơ của Blender"
@@ -58805,10 +58805,10 @@ msgid "Export additional Blender specific information (for material, shaders, bo
 msgstr "Xuất các thông tin phụ, đặc trưng của Blender (dành cho nguyên vật liệu, bộ tô bóng, xương, v.v.)"
 
 msgid "Use Object Instances"
-msgstr "Sử Dụng các Thực Thể của Vật Thể"
+msgstr "Sử Dụng các Thực Thể của Đối Tượng"
 
 msgid "Instantiate multiple Objects from same Data"
-msgstr "Thực thể hóa nhiều Vật Thể từ cùng một Dữ Liệu"
+msgstr "Thực thể hóa nhiều Đối Tượng từ cùng một Dữ Liệu"
 
 msgid "Copy textures to same folder where the .dae file is exported"
 msgstr "Sao chép các chất liệu vào cùng một thư mục, nơi tập tin .dae được xuất ra"
@@ -59345,7 +59345,7 @@ msgid "Copy the file to the destination path"
 msgstr "Sao chép tập tin vào đường dẫn đích"
 
 msgid "Upscale the object by this factor"
-msgstr "Phóng to vật thể bằng hệ số này"
+msgstr "Phóng to đối tượng bằng hệ số này"
 
 msgid "Generate Bitflags for Smooth Groups"
 msgstr "Chế tạo Cờ Bit Mịn cho Nhóm Mịn"
@@ -60164,7 +60164,7 @@ msgid "Visible Only"
 msgstr "Chỉ Được Hiển Thị"
 
 msgid "Only export visible objects. Invisible parents of exported objects are exported as empty transforms"
-msgstr "Chỉ xuất các vật thể được hiển thị. Xuất các phụ huynh ẩn của vật thể đang xuất bằng biến hóa trống rỗng"
+msgstr "Chỉ xuất các đối tượng được hiển thị. Xuất các phụ huynh ẩn của đối tượng đang xuất bằng biến hóa trống rỗng"
 
 msgctxt "Operator"
 msgid "Import USD"
@@ -60186,7 +60186,7 @@ msgid "Import Instance Proxies"
 msgstr "Nhập Đại Lý Thực Thể"
 
 msgid "Create unique Blender objects for USD instances"
-msgstr "Chế tạo vật thể đặc đáo Blender cho các thực thể USD"
+msgstr "Chế tạo đối tượng đặc đáo Blender cho các thực thể USD"
 
 msgid "Import proxy geometry"
 msgstr "Nhập Khẩu hình học đại diện"
@@ -60240,7 +60240,7 @@ msgid "Path Mask"
 msgstr "Chắn Lọc Đường Dẫn"
 
 msgid "Import only the subset of the USD scene rooted at the given primitive"
-msgstr "Chỉ nhập một phần của tập hợp của cảnh USD có rễ tại vật thể cơ bản"
+msgstr "Chỉ nhập một phần của tập hợp của cảnh USD có rễ tại đối tượng cơ bản"
 
 msgid "Read mesh color attributes"
 msgstr "Đọc các thuộc tính màu của khung lưới"
@@ -60869,13 +60869,13 @@ msgid "Show Face Sets"
 msgstr "Hiện Tập Hợp Mặt"
 
 msgid "Show Face Sets as overlay on object"
-msgstr "Hiện Tập Hợp Mặt bằng vật thể che trên"
+msgstr "Hiện Tập Hợp Mặt bằng đối tượng che trên"
 
 msgid "Show Mask"
 msgstr "Hiện Mặt Nạ"
 
 msgid "Show mask as overlay on object"
-msgstr "Hiện mặt nạ như vật thể che"
+msgstr "Hiện mặt nạ như đối tượng che"
 
 msgid "Source and destination for symmetrize operator"
 msgstr "Nguồn và đích cho thao tác đối xứng"
@@ -60959,7 +60959,7 @@ msgid "Viewport Sampling Presets"
 msgstr "Sắp Đặt Sẵn về Mẫu Vật Cổng Nhìn"
 
 msgid "View Object Types"
-msgstr "Loại Vật Thể Màn"
+msgstr "Loại Đối Tượng Màn"
 
 msgid "Asset Metadata"
 msgstr "Siêu Dữ Liệu của Tài Sản"
@@ -61410,7 +61410,7 @@ msgid "Scale by Face Size"
 msgstr "Tỷ Lệ Hóa theo Kích Thước Mặt"
 
 msgid "Object Scatter"
-msgstr "Rải Ra Vật Thể"
+msgstr "Rải Ra Đối Tượng"
 
 msgid "Boid Brain"
 msgstr "Bộ Não của Quần Thể"
@@ -63198,7 +63198,7 @@ msgid "Pose Matrix"
 msgstr "Ma Trận Tư Thế"
 
 msgid "Final 4x4 matrix after constraints and drivers are applied (object space)"
-msgstr "Ma trận 4x4 cuối cùng sau khi các ràng buộc và điều vận đã được áp dụng (không gian vật thể)"
+msgstr "Ma trận 4x4 cuối cùng sau khi các ràng buộc và điều vận đã được áp dụng (không gian đối tượng)"
 
 msgid "Alternative access to location/scale/rotation relative to the parent and own rest bone"
 msgstr "Hình thức khác để truy cập vị trí/tỷ lệ/xoay chiều tương đối với phụ huynh và xương ở trạng thái nghỉ của bản thân"
@@ -63508,7 +63508,7 @@ msgid "Duplicate GPencil"
 msgstr "Sao Chép Bút Sáp"
 
 msgid "Causes grease pencil data to be duplicated with the object"
-msgstr "Chép lại dữ liệu bút sáp với vật thể"
+msgstr "Chép lại dữ liệu bút sáp với đối tượng"
 
 msgid "Duplicate Lattice"
 msgstr "Nhân Đôi Lưới Rào"
@@ -64526,7 +64526,7 @@ msgid "GPU Depth Picking"
 msgstr "Chọn Bằng Độ Sâu OpenGL"
 
 msgid "When making a selection in 3D View, use the GPU depth buffer to ensure the frontmost object is selected first"
-msgstr "Khi chọn đồ trong màn 3D, dùng đệm độ sâu GPU để làm chắc vật thể phía trước nhất được chọn trước"
+msgstr "Khi chọn đồ trong màn 3D, dùng đệm độ sâu GPU để làm chắc đối tượng phía trước nhất được chọn trước"
 
 msgid "Use Disk Cache"
 msgstr "Dùng Đệm Chứa Đĩa"
@@ -64544,13 +64544,13 @@ msgid "VBO Collection Rate"
 msgstr "Tần Số Thu Lượm VBO"
 
 msgid "Number of seconds between each run of the GL Vertex buffer object garbage collector"
-msgstr "Số lượng giây giữa mỗi lần được chạy bộ gồm rác Vật Thể Đệm Đỉnh GL"
+msgstr "Số lượng giây giữa mỗi lần được chạy bộ gồm rác Đối Tượng Đệm Đỉnh GL"
 
 msgid "VBO Time Out"
 msgstr "Thời Hạn của VBO"
 
 msgid "Time since last access of a GL Vertex buffer object in seconds after which it is freed (set to 0 to keep vbo allocated)"
-msgstr "Thời gian từ lần cuối được dùng một Vật Thể Đệm Đỉnh GL sau nó được thả (đơn vị giây, đặc = 0 cho giữ Vật Thể Đệm Đỉnh)"
+msgstr "Thời gian từ lần cuối được dùng một Đối Tượng Đệm Đỉnh GL sau nó được thả (đơn vị giây, đặc = 0 cho giữ Đối Tượng Đệm Đỉnh)"
 
 msgid "Viewport Anti-Aliasing"
 msgstr "Khử Răng Cưa Khung Chiếu"
@@ -65321,7 +65321,7 @@ msgid "When using volume rendering, assume volume has the same density everywher
 msgstr "Khi sử dụng quá trình kết xuất thể tích, giả định thể tích có tỷ trọng đồng đều ở khắp nơi (không sử dụng bất cứ chất liệu nào), để kết xuất nhanh hơn"
 
 msgid "Use multiple importance sampling for this material, disabling may reduce overall noise for large objects that emit little light compared to other light sources"
-msgstr "Dùng phương pháp lấy mẫu vật đa trọng cho nguyên vật liệu này. Tắt đi thì có thể giảm thiểu nhiễu tổng thể cho các vật thể lớn phát ra ít ánh sáng so với các nguồn sáng khác"
+msgstr "Dùng phương pháp lấy mẫu vật đa trọng cho nguyên vật liệu này. Tắt đi thì có thể giảm thiểu nhiễu tổng thể cho các đối tượng lớn phát ra ít ánh sáng so với các nguồn sáng khác"
 
 msgid "Transparent Shadows"
 msgstr "Bóng Tối Trong Suốt"
@@ -66065,7 +66065,7 @@ msgid "Max Steps"
 msgstr "Số Bước Tối Đa"
 
 msgid "Maximum number of steps through the volume before giving up, to avoid extremely long render times with big objects or small step sizes"
-msgstr "Số bước tối đa đi xuyên qua thể tích trước khi bỏ cuộc, để tránh thời gian kết xuất quá dài với vật thể lớn hoặc kích thước bước nhỏ"
+msgstr "Số bước tối đa đi xuyên qua thể tích trước khi bỏ cuộc, để tránh thời gian kết xuất quá dài với đối tượng lớn hoặc kích thước bước nhỏ"
 
 msgid "Globally adjust detail for volume rendering, on top of automatically estimated step size. Higher values reduce render time, lower values render with more detail"
 msgstr "Điều chỉnh chi tiết toàn cục cho kết xuất thể tích, cộng lên trên kích thước bước vốn được ước lượng tự động. Giá trị cao hơn sẽ giảm thời gian kết xuất; giá trị thấp hơn kết xuất với nhiều chi tiết hơn"
@@ -66185,22 +66185,22 @@ msgid "When using adaptive sampling highlight pixels which are being sampled"
 msgstr "Khi sử dụng lấy mẫu vật tùy ứng thì tô sáng các điểm ảnh đang được lấy mẫu"
 
 msgid "Object visibility for camera rays"
-msgstr "Tầm nhìn của vật thể đối với các tia xạ của máy quay phim"
+msgstr "Tầm nhìn của đối tượng đối với các tia xạ của máy quay phim"
 
 msgid "Object visibility for diffuse reflection rays"
-msgstr "Tầm nhìn của vật thể đối với các tia khuếch tán"
+msgstr "Tầm nhìn của đối tượng đối với các tia khuếch tán"
 
 msgid "Object visibility for glossy reflection rays"
-msgstr "Tầm nhìn của vật thể đối với các tia phản quang ánh bóng bẩy"
+msgstr "Tầm nhìn của đối tượng đối với các tia phản quang ánh bóng bẩy"
 
 msgid "Object visibility for volume scatter rays"
-msgstr "Tầm nhìn của vật thể đối với các tia tán xạ thể tích"
+msgstr "Tầm nhìn của đối tượng đối với các tia tán xạ thể tích"
 
 msgid "Object visibility for shadow rays"
-msgstr "Tầm nhìn của vật thể đối với các tia về bóng tối"
+msgstr "Tầm nhìn của đối tượng đối với các tia về bóng tối"
 
 msgid "Object visibility for transmission rays"
-msgstr "Tầm nhìn của vật thể đối với các tia truyền xạ"
+msgstr "Tầm nhìn của đối tượng đối với các tia truyền xạ"
 
 msgid "When using volume rendering, assume volume has the same density everywhere(not using any textures), for faster rendering"
 msgstr "Khi sử dụng kết xuất thể tích, giả định là thể tích có tỷ trọng đồng đều ở khắp nơi (không dùng bất cứ chất liệu nào), để kết xuất được nhanh hơn"
@@ -66332,7 +66332,7 @@ msgid "Python expression to be evaluated as the initial node setting"
 msgstr "Biểu thức Python để tính toán tựa như sắp đặt khởi đầu của nút"
 
 msgid "The amount of objects per unit on the line"
-msgstr "Lượng vật thể từng đơn vị ở trên đường"
+msgstr "Lượng đối tượng từng đơn vị ở trên đường"
 
 msgid "Normal Offset"
 msgstr "Dịch Chuyển của Pháp Tuyến"
@@ -66341,7 +66341,7 @@ msgid "Distance from the surface"
 msgstr "Khoảng cách từ bề mặt"
 
 msgid "Maximum distance of the objects to the line"
-msgstr "Khoảng cách cực đại của vật thể từ đường"
+msgstr "Khoảng cách cực đại của đối tượng từ đường"
 
 msgid "Random Scale Percentage"
 msgstr "Phần Trăm Phóng To Ngẫu Nhiên"
@@ -66350,10 +66350,10 @@ msgid "Increase to get a larger range of sizes"
 msgstr "Tăng lên cho được một phạm vi rộng hơn"
 
 msgid "Maximum rotation of the generated objects"
-msgstr "Xoay cực đại của vật thể được chế tạo"
+msgstr "Xoay cực đại của đối tượng được chế tạo"
 
 msgid "Size of the generated objects"
-msgstr "Kích cỡ của vật thể được chế tạo"
+msgstr "Kích cỡ của đối tượng được chế tạo"
 
 msgid "Change it to get a different scatter pattern"
 msgstr "Đổi nó cho được một dạng rải ra khác"
@@ -66431,7 +66431,7 @@ msgid "Fill Contours"
 msgstr "Tô Nét Đồng Mức"
 
 msgid "Fill the contour with the object's material color"
-msgstr "Tô đầy nét đồng mức với màu vật liệu của vật thể"
+msgstr "Tô đầy nét đồng mức với màu vật liệu của đối tượng"
 
 msgid "Split at Invisible"
 msgstr "Chẻ tại Vô Hình"
@@ -66800,7 +66800,7 @@ msgid "Bias"
 msgstr "Thiên Lệch"
 
 msgid "Bias towards faces further away from the object (in blender units)"
-msgstr "Thiên lệch về phía các bề mặt nằm xa hơn vật thể (trong đơn vị Blender)"
+msgstr "Thiên lệch về phía các bề mặt nằm xa hơn đối tượng (trong đơn vị Blender)"
 
 msgid "Algorithm to generate the margin"
 msgstr "Giải thuật cho chế tạo lề"
@@ -67004,7 +67004,7 @@ msgid "Display method used in the sequencer view"
 msgstr "Phương pháp hiển thị sử dụng trong góc nhìn của trình phối hình"
 
 msgid "Display the object as wire edges"
-msgstr "Hiển thị vật thể như các mạch lưới"
+msgstr "Hiển thị đối tượng như các mạch lưới"
 
 msgid "Display in solid mode"
 msgstr "Hiển thị trong chế độ rắn"
@@ -67922,7 +67922,7 @@ msgid "Attenuation constant"
 msgstr "Hằng số suy yếu"
 
 msgid "Distance of object that contribute to the Cavity/Edge effect"
-msgstr "Khoảng cách của vật thể được góp phần cho hiệu ứng Hang/Cạnh"
+msgstr "Khoảng cách của đối tượng được góp phần cho hiệu ứng Hang/Cạnh"
 
 msgid "Number of samples"
 msgstr "Số lượng mẫu vật"
@@ -68219,7 +68219,7 @@ msgid "Bounces Approximation"
 msgstr "Xấp Xỉ Nhồi"
 
 msgid "An approximation to simulate light bounces giving less occlusion on brighter objects"
-msgstr "Một xấp xỉ để mô phỏng nhồi ánh sáng, giảm che khuất cho vật thể sáng"
+msgstr "Một xấp xỉ để mô phỏng nhồi ánh sáng, giảm che khuất cho đối tượng sáng"
 
 msgid "Enable motion blur effect (only in camera view)"
 msgstr "Bật hiệu ứng mờ hóa (chỉ cho màn máy quay phim)"
@@ -69600,7 +69600,7 @@ msgid "Collection of Sequences"
 msgstr "Tập Hợp các Trình Tự"
 
 msgid "Effect affecting the grease pencil object"
-msgstr "Hiệu ứng được ảnh hưởng vật thể bút sáp"
+msgstr "Hiệu ứng được ảnh hưởng đối tượng bút sáp"
 
 msgid "Effect name"
 msgstr "Tên của hiệu ứng"
@@ -70029,7 +70029,7 @@ msgid "Tweak timing for physics to control frequency and speed"
 msgstr "Hiệu chỉnh thời gian cho bộ vật lý điều khiển tần số và tốc độ"
 
 msgid "Alter spring length to shrink/blow up (unit %) 0 to disable"
-msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm vật thể co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
+msgstr "Điều chỉnh chiều dài của lực đàn hồi hòng làm đối tượng co lại/phình to (theo đơn vị phần trăm %). Đặt bằng 0 để tắt đi"
 
 msgid "Maximal # solver steps/frame"
 msgstr "Số lượng bước/khung hình tối đa của bộ giải nghiệm"
@@ -71946,7 +71946,7 @@ msgid "Opacity of UV overlays"
 msgstr "Độ đục của lớp vẽ UV phủ chồng lên"
 
 msgid "Element of a curve, either NURBS, Bezier or Polyline or a character with text objects"
-msgstr "Phần tử của một đường cong, hoặc là NURBS (Non-uniform rational basis spline), Bézier, Polyline (nhiều đường/nét), hoặc là ký tự trong vật thể văn bản"
+msgstr "Phần tử của một đường cong, hoặc là NURBS (Non-uniform rational basis spline), Bézier, Polyline (nhiều đường/nét), hoặc là ký tự trong đối tượng văn bản"
 
 msgid "Bezier Points"
 msgstr "Bộ Điểm của Bézier"
@@ -72177,7 +72177,7 @@ msgid "Path where the spherical harmonics cache is stored"
 msgstr "Dương dẫn đến chỗ đệm chứa giao động hình cầu"
 
 msgid "Lights user to display objects in solid draw mode"
-msgstr "Nguồn ánh sáng dùng để hiển thị các vật thể trong chế độ vẽ khối lập thể"
+msgstr "Nguồn ánh sáng dùng để hiển thị các đối tượng trong chế độ vẽ khối lập thể"
 
 msgid "Collection of studio lights"
 msgstr "Bộ Sưu Tập các Bố Trí Ánh Sáng Studio"
@@ -73722,10 +73722,10 @@ msgid "Color for indicating Grease Pencil keyframes"
 msgstr "Màu để biểu thị các khung khóa Bút Chì Dầu"
 
 msgid "Object Keyframe"
-msgstr "Khung Khóa Vật Thể"
+msgstr "Khung Khóa Đối Tượng"
 
 msgid "Color for indicating object keyframes"
-msgstr "Màu cho chỉ rõ bức ảnh mẫu của vật thể"
+msgstr "Màu cho chỉ rõ bức ảnh mẫu của đối tượng"
 
 msgid "View Overlay"
 msgstr "Lớp Lồng Khung Nhìn"
@@ -73839,7 +73839,7 @@ msgid "Auto-Keying Mode"
 msgstr "Chế Độ Tạo Khung Khóa Tự Động"
 
 msgid "Mode of automatic keyframe insertion for Objects, Bones and Masks"
-msgstr "Chế độ cho tự động chèn bức ảnh mẫu cho Vật Thể, Xương, và Mặt Nạ"
+msgstr "Chế độ cho tự động chèn bức ảnh mẫu cho Đối Tượng, Xương, và Mặt Nạ"
 
 msgid "Add & Replace"
 msgstr "Thêm & Thay Thế"
@@ -74074,7 +74074,7 @@ msgid "Auto Keying"
 msgstr "Tự Động Tạo Khung Khóa"
 
 msgid "Automatic keyframe insertion for Objects, Bones and Masks"
-msgstr "Tự động chèn bức ảnh mẫu cho Vật Thể, Xương, và Mặt Nạ"
+msgstr "Tự động chèn bức ảnh mẫu cho Đối Tượng, Xương, và Mặt Nạ"
 
 msgid "Auto Keyframe Insert Keying Set"
 msgstr "Bộ Khóa Tự Động Chèn Thêm"
@@ -74161,7 +74161,7 @@ msgid "Snap onto Edited"
 msgstr "Bắt Dính vào cái Chỉnh Sửa"
 
 msgid "Snap onto non-active objects in Edit Mode (Edit Mode Only)"
-msgstr "Hút dính đến vật thể không hoạt động trong Chế Độ Biên Tập (chỉ Chế Độ Biên Tập)"
+msgstr "Hút dính đến đối tượng không hoạt động trong Chế Độ Biên Tập (chỉ Chế Độ Biên Tập)"
 
 msgid "Absolute Grid Snap"
 msgstr "Bám Dính vào Đồ Thị Tuyệt Đối"
@@ -74176,7 +74176,7 @@ msgid "Snap onto Non-edited"
 msgstr "Bắt Dính vào cái Không Chỉnh Sửa"
 
 msgid "Snap onto objects not in Edit Mode (Edit Mode Only)"
-msgstr "hút Dính đếng vật thể không nhập Chế Độ Biên Tập (chỉ Chế Độ Biên Tập)"
+msgstr "hút Dính đếng đối tượng không nhập Chế Độ Biên Tập (chỉ Chế Độ Biên Tập)"
 
 msgid "Snap Peel Object"
 msgstr "Bắt Dính vào Đối Tượng Bóc"
@@ -74185,7 +74185,7 @@ msgid "Consider objects as whole when finding volume center"
 msgstr "Cân nhắc các đối tượng như một tổng thể khi lùng tìm trung tâm thể tích"
 
 msgid "Project individual elements on the surface of other objects"
-msgstr "Phóng chiếu từng phần tử một lên bề mặt của các vật thể khác"
+msgstr "Phóng chiếu từng phần tử một lên bề mặt của các đối tượng khác"
 
 msgid "Use Snap for Rotation"
 msgstr "Bắt Dính trong Xoay Chiều"
@@ -75697,7 +75697,7 @@ msgid "Use Ambient Occlusion"
 msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường"
 
 msgid "Use Ambient Occlusion to add shadowing based on distance between objects"
-msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các vật thể"
+msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các đối tượng"
 
 msgid "World Mist"
 msgstr "Sương Mù Thế Giới"
@@ -76389,7 +76389,7 @@ msgstr "Nút:"
 
 msgctxt "Operator"
 msgid "Object:"
-msgstr "Vật Thể:"
+msgstr "Đối Tượng:"
 
 msgctxt "Operator"
 msgid "Outliner:"
@@ -78261,7 +78261,7 @@ msgid "Add a new Variant Slot"
 msgstr "Thêm một Khe Biến Thể mới"
 
 msgid "Multiple selected objects. Only the active one will be evaluated"
-msgstr "Nhiều vật thể được chọn. Chỉ cái đang hoạt động sẽ được tính toán mà thôi"
+msgstr "Nhiều đối tượng được chọn. Chỉ cái đang hoạt động sẽ được tính toán mà thôi"
 
 msgid "Triangulated  faces"
 msgstr "Các mặt được tam giác hóa"
@@ -78273,19 +78273,19 @@ msgid "Scaled by "
 msgstr "Đã Phong to "
 
 msgid "Object has zero volume"
-msgstr "Vật thể không có thể tích"
+msgstr "Đối tượng không có thể tích"
 
 msgid "Object has zero bounds"
-msgstr "Vật thể không có ranh giới"
+msgstr "Đối tượng không có ranh giới"
 
 msgid "Report is out of date, re-run check"
 msgstr "Báo cáo đã lỗi thời, xin kiểm tra lại"
 
 msgid "Skipping object. No faces selected"
-msgstr "Bỏ qua vật thể. Không có mặt nào được chọn"
+msgstr "Bỏ qua đối tượng. Không có mặt nào được chọn"
 
 msgid "Skipping some objects. No faces selected. See terminal"
-msgstr "Bỏ qua vài vật thể. Không có mặt nào được chọn. Xem diện điều khiển"
+msgstr "Bỏ qua vài đối tượng. Không có mặt nào được chọn. Xem diện điều khiển"
 
 msgid "Statistics"
 msgstr "Thống Kê"
@@ -78352,7 +78352,7 @@ msgid "Result"
 msgstr "Kết Quả"
 
 msgid "Select objects to scatter and a target object"
-msgstr "Chọn các vật thể để rải ra và một vật thể mục đích"
+msgstr "Chọn các đối tượng để rải ra và một đối tượng mục đích"
 
 msgctxt "Operator"
 msgid "Apply Pose"
@@ -78737,7 +78737,7 @@ msgid "No camera found"
 msgstr "Không tìm thấy có máy quay phim nào"
 
 msgid "Other object is not a mesh"
-msgstr "Vật thể kia không phải là mạng lưới"
+msgstr "Đối tượng kia không phải là mạng lưới"
 
 msgid "Other object has no shape key"
 msgstr "Đối tượng kia không có hình mẫu"
@@ -78762,22 +78762,22 @@ msgstr "Mong đợi sự tồn tại của một đối tượng khung lưới k
 
 #, python-format
 msgid "No animation data to convert on object: %r"
-msgstr "Vật thể không có dữ liệu hoạt hình để biến đổi: %r"
+msgstr "Đối tượng không có dữ liệu hoạt hình để biến đổi: %r"
 
 msgid "Modifiers cannot be added to object: "
-msgstr "Không thể thêm bộ điều chỉnh cho vật thể: "
+msgstr "Không thể thêm bộ điều chỉnh cho đối tượng: "
 
 #, python-format
 msgid "Object '%r' already has '%r' F-Curve(s). Remove these before trying again"
-msgstr "Vật thể '%r' đã có '%r' Cong-F rồi. Xóa các đường cong này trước thử lần nữa"
+msgstr "Đối tượng '%r' đã có '%r' Cong-F rồi. Xóa các đường cong này trước thử lần nữa"
 
 #, python-format
 msgid "Object: %s, Mesh: '%s' has %d loops (for %d faces), expected %d"
-msgstr "Vật thể: %s, Mạng lưới '%s' có %d vòng lặp (cho %d mặt), định có %d"
+msgstr "Đối tượng: %s, Mạng lưới '%s' có %d vòng lặp (cho %d mặt), định có %d"
 
 #, python-format
 msgid "Could not add a new UV map to object '%s' (Mesh '%s')"
-msgstr "Không thêm được một bản đồ UV mới cho vật thể '%s' (Mạng Lưới '%s')"
+msgstr "Không thêm được một bản đồ UV mới cho đối tượng '%s' (Mạng Lưới '%s')"
 
 msgid "No objects with bound-box selected"
 msgstr "Không có đối tượng nào có khung hộp viền được chọn cả"
@@ -78796,7 +78796,7 @@ msgstr "Được xây dựng không có bộ điều chỉnh Chất Lỏng trong
 
 #, python-format
 msgid "Object %r already has a particle system"
-msgstr "Vật thể %r đã có một hệ thống hạt rồi"
+msgstr "Đối tượng %r đã có một hệ thống hạt rồi"
 
 msgid "New Preset"
 msgstr "Sắp Đặt Sẵn Mới"
@@ -82098,7 +82098,7 @@ msgid "No active viewer node"
 msgstr "Không có giao điểm màn chiếu hoạt động"
 
 msgid "<no object>"
-msgstr "<không vật thể>"
+msgstr "<không đối tượng>"
 
 msgctxt "Text"
 msgid "Case"
@@ -83654,7 +83654,7 @@ msgid "Camera to View"
 msgstr "Hướng Máy Quay Phim vào Góc Nhìn"
 
 msgid "Object Types Visibility"
-msgstr "Sự Hiển Thị Loại Vật Thể"
+msgstr "Sự Hiển Thị Loại Đối Tượng"
 
 msgid "Object Gizmos"
 msgstr "Gizmo Đối Tượng"
@@ -84556,7 +84556,7 @@ msgid "Path '%s' cannot be made relative"
 msgstr "Đường dẫn '%s' không thể đổi thành tương đối được"
 
 msgid "Can't initialize cloth"
-msgstr "Không thể khởi thủy vật thể vải vóc được"
+msgstr "Không thể khởi thủy đối tượng vải vóc được"
 
 msgid "Null cloth object"
 msgstr "Đối tượng vải vóc Null (vô nghĩa)"
@@ -84812,15 +84812,15 @@ msgstr "Thể Loại Nút Cây Chưa Xác Định Rõ Ràng"
 
 #, python-format
 msgid "Non-Empty object '%s' cannot duplicate collection '%s' anymore in Blender 2.80, removed instancing"
-msgstr "Vật Thể không phải Vật Thể Rỗng '%s' không thể sao chép nữa sưu tập '%s' trong Blender 2.80"
+msgstr "Đối Tượng không phải Đối Tượng Rỗng '%s' không thể sao chép nữa sưu tập '%s' trong Blender 2.80"
 
 #, python-format
 msgid "Proxy lost from  object %s lib %s"
-msgstr "Đại lý bị mật từ vật thể %s thư viện %s"
+msgstr "Đại lý bị mật từ đối tượng %s thư viện %s"
 
 #, python-format
 msgid "Proxy lost from  object %s lib <NONE>"
-msgstr "Đại lý bị mật từ vật thể %s thư <KHÔNG CÓ>"
+msgstr "Đại lý bị mật từ đối tượng %s thư <KHÔNG CÓ>"
 
 #, python-format
 msgid "Can't find object data of %s lib %s"
@@ -84952,7 +84952,7 @@ msgid "Undefined Type"
 msgstr "Loại Bất Định"
 
 msgid "Can't add Rigid Body to non mesh object"
-msgstr "Không thể cộng thêm Thân Cứng vào vật thể phi khung lưới"
+msgstr "Không thể cộng thêm Thân Cứng vào đối tượng phi khung lưới"
 
 msgid "Can't create Rigid Body world"
 msgstr "Không thể kiến tạo thế giới Thân Cứng"
@@ -85550,7 +85550,7 @@ msgid "Marker offset %s"
 msgstr "Dịch chuyển dấu mốc %s"
 
 msgid "Selecting the camera is only supported in object mode"
-msgstr "Chỉ hỗ trợ chọn máy quay phim trong chế độ vật thể"
+msgstr "Chỉ hỗ trợ chọn máy quay phim trong chế độ đối tượng"
 
 msgid "Scene not found"
 msgstr "Không tìm thấy cảnh nào cả"
@@ -85862,7 +85862,7 @@ msgid "No action to validate"
 msgstr "Không có hành động nào để kiểm chứng cả"
 
 msgid "Object does not have pose lib data"
-msgstr "Vật thể không có dữ liệu thư viện về tư thế"
+msgstr "Đối tượng không có dữ liệu thư viện về tư thế"
 
 msgid "Invalid index for pose"
 msgstr "Chỉ số tư thế bất hợp lệ"
@@ -85871,7 +85871,7 @@ msgid "Pose lib is only for armatures in pose mode"
 msgstr "Thư viện tư thế chỉ dành cho các khung rối trong chế độ tư thế mà thôi"
 
 msgid "Object does not have a valid pose lib"
-msgstr "Vật thể không có thư viện tư thế hợp lệ"
+msgstr "Đối tượng không có thư viện tư thế hợp lệ"
 
 msgid "Pose lib had no active pose"
 msgstr "Thư viện tư thế không có tư thế nào đang hoạt động cả"
@@ -86255,19 +86255,19 @@ msgid "Grey"
 msgstr "Màu Ghi"
 
 msgid "Unable to add a new Armature modifier to object"
-msgstr "Không được thêm một bộ điều chỉnh Cốt mới đến vật thể"
+msgstr "Không được thêm một bộ điều chỉnh Cốt mới đến đối tượng"
 
 msgid "The existing Armature modifier is already using a different Armature object"
-msgstr "Bộ điều chỉnh đang tồn tại đang dùng một vật thể Cốt khác rồi"
+msgstr "Bộ điều chỉnh đang tồn tại đang dùng một đối tượng Cốt khác rồi"
 
 msgid "The grease pencil object need an Armature modifier"
-msgstr "Vật thể bút sáp cần một bộ điều chỉnh Cốt"
+msgstr "Đối tượng bút sáp cần một bộ điều chỉnh Cốt"
 
 msgid "Armature modifier is not valid or wrong defined"
 msgstr "Cụ sử đổi Cốt không hợp lệ hay được chỉ định không đúng"
 
 msgid "No Armature object in the view layer"
-msgstr "Không có vật thể Cốt trong lớp màn chiếu"
+msgstr "Không có đối tượng Cốt trong lớp màn chiếu"
 
 msgid "No Grease Pencil data to work on"
 msgstr "Không có dữ liệu Bút Chì Dầu để thao tác trên đó"
@@ -86276,7 +86276,7 @@ msgid "Current Grease Pencil strokes have no valid timing data, most timing opti
 msgstr "Nét vẽ Bút Chì Dầu hiện tại không có dữ liệu thời định hợp lệ nào tồn tại cả. Đại đa số các tùy chọn về thời định sẽ bị ẩn giấu đi!"
 
 msgid "Object created"
-msgstr "Vật thể được chế tạo"
+msgstr "Đối tượng được chế tạo"
 
 msgid "Nowhere for grease pencil data to go"
 msgstr "Không có chỗ nào để dữ liệu Bút Chì Dầu di chuyển cả"
@@ -86297,10 +86297,10 @@ msgid "Current Vertex Group is locked"
 msgstr "Nhóm Đỉnh Hiện Tại bị khóa"
 
 msgid "Apply all rotations before join objects"
-msgstr "Áp dụng hết xoay trước nối lại vật thể"
+msgstr "Áp dụng hết xoay trước nối lại đối tượng"
 
 msgid "Active object is not a selected grease pencil"
-msgstr "Vật thể hoạt động không phải là một bút sáp được chọn"
+msgstr "Đối tượng hoạt động không phải là một bút sáp được chọn"
 
 msgid "No active color to isolate"
 msgstr "Không có màu nào đang hoạt động để cô lập hóa được"
@@ -86309,10 +86309,10 @@ msgid "No Grease Pencil data"
 msgstr "Không có dữ liệu Bút Chì Dầu"
 
 msgid "Unable to add a new Lattice modifier to object"
-msgstr "Không thể thêm một bộ điều chỉnh Lưới Rào mới cho vật thể"
+msgstr "Không thể thêm một bộ điều chỉnh Lưới Rào mới cho đối tượng"
 
 msgid "The existing Lattice modifier is already using a different Lattice object"
-msgstr "Bộ điều chỉnh Lưới Rào đang tồn tại đang dùng một vật thể Lưới Rào khác rồi"
+msgstr "Bộ điều chỉnh Lưới Rào đang tồn tại đang dùng một đối tượng Lưới Rào khác rồi"
 
 msgid "Unable to find layer to add"
 msgstr "Không tìm thấy tầng lớp để cho thêm vào"
@@ -86359,7 +86359,7 @@ msgid "No active frame(s) to delete"
 msgstr "Không có khung hình nào đang hoạt động để xóa cả"
 
 msgid "Cannot separate an object with one layer only"
-msgstr "Không thể chia riêng một vật thể chỉ có một lớp"
+msgstr "Không thể chia riêng một đối tượng chỉ có một lớp"
 
 msgid "Nothing selected"
 msgstr "Chưa chọn cái gì cả"
@@ -86437,10 +86437,10 @@ msgid "Merged %d materials of %d"
 msgstr "Đã gồm các vật liệu %d của %d"
 
 msgid "No valid object selected"
-msgstr "Chưa chọn vật thể nào hợp lệ"
+msgstr "Chưa chọn đối tượng nào hợp lệ"
 
 msgid "Target object not a grease pencil, ignoring!"
-msgstr "Vật thể mục tiêu không phải là bút sáp, đang bỏ qua!"
+msgstr "Đối tượng mục tiêu không phải là bút sáp, đang bỏ qua!"
 
 msgid "Target object library-data, ignoring!"
 msgstr "Đối tượng mục tiêu dữ liệu-thư viện, bỏ qua!"
@@ -86494,10 +86494,10 @@ msgid "Curve: ESC to cancel, Enter/MMB to confirm, WHEEL/+- to adjust subdivisio
 msgstr "Đường Cong: ESC hủy, Enter/NCG chấp nhận, NÚT CUỘN/+- chỉnh số phân hóa, Shift làm vuông, Alt di chuyển đến trung tâm, E: kéo ra"
 
 msgid "Primitives can only be added in Draw or Edit modes"
-msgstr "Chỉ được thêm vật thể cơ bản trong chế độ Vẽ hay Biên Tập"
+msgstr "Chỉ được thêm đối tượng cơ bản trong chế độ Vẽ hay Biên Tập"
 
 msgid "Primitives cannot be added as active layer is locked or hidden"
-msgstr "Không thể thêm vật thể cơ bản khi lớp hoạt động bị khóa hay ẩn"
+msgstr "Không thể thêm đối tượng cơ bản khi lớp hoạt động bị khóa hay ẩn"
 
 #, python-format
 msgid "GPencil Sculpt: %s Stroke  | LMB to paint | RMB/Escape to Exit | Ctrl to Invert Action | Wheel Up/Down for Size  | Shift-Wheel Up/Down for Strength"
@@ -87241,7 +87241,7 @@ msgid "Only"
 msgstr "Chỉ"
 
 msgid "Object Options"
-msgstr "Tùy Chọn Vật Thể"
+msgstr "Tùy Chọn Đối Tượng"
 
 msgid "Use Schema"
 msgstr "Dùng Kế Hoạch Phân Hóa của Alembic"
@@ -87286,7 +87286,7 @@ msgid "Can't overwrite export file"
 msgstr "Không thể ghi đè lên tập tin xuất"
 
 msgid "No objects selected -- Created empty export file"
-msgstr "Không có vật thể nào được chọn cả -- Đã tạo tập tin xuất rỗng"
+msgstr "Không có đối tượng nào được chọn cả -- Đã tạo tập tin xuất rỗng"
 
 msgid "Error during export (see Console)"
 msgstr "Lỗi trong khi xuất (xem Bàn Giao Tiếp)"
@@ -87498,7 +87498,7 @@ msgstr "Không có nhóm điểm đỉnh nào trong số các điểm đỉnh đ
 
 #, python-format
 msgid "%s: confirm, %s: cancel, %s: point to mouse (%s), %s: point to Pivot, %s: point to object origin, %s: reset normals, %s: set & point to 3D cursor, %s: select & point to mesh item, %s: invert normals (%s), %s: spherize (%s), %s: align (%s)"
-msgstr "%s: chấp nhận, %s: hủy, %s: chỉ đến chuột (%s), %s: chỉ đến Điểm Tựa, %s: chỉ đến gốc tọa độ vật thể, %s: đặt lại pháp tuyến, %s: đặt và chỉ đến con trỏ 3D, %s: chọn và chỉ đến mặt hàng mạng lưới, %s: lật pháp tuyến (%s), %s: hình cầu hóa (%s), %s: sắp xếp (%s)"
+msgstr "%s: chấp nhận, %s: hủy, %s: chỉ đến chuột (%s), %s: chỉ đến Điểm Tựa, %s: chỉ đến gốc tọa độ đối tượng, %s: đặt lại pháp tuyến, %s: đặt và chỉ đến con trỏ 3D, %s: chọn và chỉ đến mặt hàng mạng lưới, %s: lật pháp tuyến (%s), %s: hình cầu hóa (%s), %s: sắp xếp (%s)"
 
 msgid "Invalid selection order"
 msgstr "Trật tự lựa chọn không hợp lệ"
@@ -87875,7 +87875,7 @@ msgstr "Hình ảnh \"%s\" chưa được khởi thủy ở đối tượng \"%s
 
 #, python-format
 msgid "No active image found in material \"%s\" (%d) for object \"%s\""
-msgstr "Không tìm thấy ảnh đang hoạt động trong nguyên vật liệu \"%s\" (%d) cho vật thể \"%s\""
+msgstr "Không tìm thấy ảnh đang hoạt động trong nguyên vật liệu \"%s\" (%d) cho đối tượng \"%s\""
 
 #, python-format
 msgid "No active image found in material slot (%d) for object \"%s\""
@@ -87883,7 +87883,7 @@ msgstr "Không tìm thấy hình ảnh đang hoạt động trong khe nguyên v�
 
 #, python-format
 msgid "Object \"%s\" is not a mesh or can't be converted to a mesh (Curve, Text, Surface or Metaball)"
-msgstr "Vật thể \"%s\" không phải là một khung lưới, hoặc không thể chuyển đổi thành khung lưới được (Đường Cong, Văn Bản, Bề Mặt, hay Siêu Cầu)"
+msgstr "Đối tượng \"%s\" không phải là một khung lưới, hoặc không thể chuyển đổi thành khung lưới được (Đường Cong, Văn Bản, Bề Mặt, hay Siêu Cầu)"
 
 #, python-format
 msgid "Uninitialized image %s"
@@ -87929,7 +87929,7 @@ msgid "Could not add the collection because of dependency cycle detected"
 msgstr "Không thể thêm bộ sưu tập bởi vì đã phát hiện ra có sự tuần hoàn vòng tròn xảy ra đối với các phần tử phụ thuộc"
 
 msgid "Cannot remove an object from a linked or library override collection"
-msgstr "Không thể xóa một vật thể từ một sưu tập được kết nối hoặc đồ vượt quyền thư viện"
+msgstr "Không thể xóa một đối tượng từ một sưu tập được kết nối hoặc đồ vượt quyền thư viện"
 
 msgid "Cannot unlink a library override collection which is not the root of its override hierarchy"
 msgstr "Không thể ngắt liên kết bộ sưu tập vượt quyền thư viện không phải là gốc của hệ thống thứ bậc vượt quyền của nó được"
@@ -87941,10 +87941,10 @@ msgid "To Active Bone"
 msgstr "Tới Xương Đang Hoạt Động"
 
 msgid "To Active Object"
-msgstr "Tới Vật Thể Đang Hoạt Động"
+msgstr "Tới Đối Tượng Đang Hoạt Động"
 
 msgid "To New Empty Object"
-msgstr "Tới Vật Thể Rỗng Mới"
+msgstr "Tới Đối Tượng Rỗng Mới"
 
 msgid "Without Targets"
 msgstr "Không có Mục Tiêu"
@@ -88036,7 +88036,7 @@ msgid "Unexpected error, collection not found"
 msgstr "Lỗi không lường trước được đã xảy ra, không tìm thấy bộ sưu tập"
 
 msgid "Cannot add objects to a library override collection"
-msgstr "Không thể thêm vật thể vào một sưu tập đồ vượt quyền cho thư viện"
+msgstr "Không thể thêm đối tượng vào một sưu tập đồ vượt quyền cho thư viện"
 
 msgid "No objects selected"
 msgstr "Không có đối tượng nào được chọn cả"
@@ -88088,11 +88088,11 @@ msgstr "Đã áp dụng bộ điều chỉnh: %s"
 
 #, python-format
 msgid "Source object '%s' is not a grease pencil object"
-msgstr "Vật thể nguồn '%s' không phải là vật thể bút sáp"
+msgstr "Đối tượng nguồn '%s' không phải là đối tượng bút sáp"
 
 #, python-format
 msgid "Destination object '%s' is not a grease pencil object"
-msgstr "Vật thể địch '%s' không phải là vật thể bút sáp"
+msgstr "Đối tượng địch '%s' không phải là đối tượng bút sáp"
 
 msgid "Cannot edit modifiers coming from linked data in a library override"
 msgstr "Không thể biên soạn bộ điều chỉnh đến từ dữ liệu kết nối nằm trong một đối tượng vượt quyền thư viện"
@@ -88278,7 +88278,7 @@ msgid "Incorrect context for running object data unlink"
 msgstr "Ngữ cảnh không đúng để thi hành ngắt kết nối dữ liệu đối tượng"
 
 msgid "Can't unlink this object data"
-msgstr "Không thể ngắt kết nối dữ liệu vật thể này"
+msgstr "Không thể ngắt kết nối dữ liệu đối tượng này"
 
 #, python-format
 msgid "Collection '%s' (instantiated by the active object) is not overridable"
@@ -88365,7 +88365,7 @@ msgid "Cannot apply to a multi user armature"
 msgstr "Không thể áp dụng vào khung rối có nhiều người dùng"
 
 msgid "Grease Pencil Object does not support this set origin option"
-msgstr "Vật Thể Bút Sáp không hỗ trợ tùy chọn cho đặt gốc tọa độ này"
+msgstr "Đối Tượng Bút Sáp không hỗ trợ tùy chọn cho đặt gốc tọa độ này"
 
 msgid "Curves Object does not support this set origin operation"
 msgstr "Đối Tượng Đường Cong không hỗ trợ thao tác đặt tọa độ gốc này"
@@ -88376,7 +88376,7 @@ msgstr "Phông chỉ có thể đổi tỷ lệ được: \"%s\""
 
 #, python-format
 msgid "Can't apply to a GP data-block where all layers are parented: Object \"%s\", %s \"%s\", aborting"
-msgstr "Không thể áp dụng với một cục dữ liệu bút sáp khi hết lớp có phụ huynh: Vật thể \"%s\", %s \"%s\", đang hủy"
+msgstr "Không thể áp dụng với một cục dữ liệu bút sáp khi hết lớp có phụ huynh: Đối tượng \"%s\", %s \"%s\", đang hủy"
 
 #, python-format
 msgid "Area Lights can only have scale applied: \"%s\""
@@ -88420,7 +88420,7 @@ msgstr "hết và đảo nghich được chưa chọn"
 
 #, python-format
 msgid "%s %s vertex groups of the active object"
-msgstr "%s %s nhóm điểm của vật thể hoạt động"
+msgstr "%s %s nhóm điểm của đối tượng hoạt động"
 
 msgid "No vertex groups to operate on"
 msgstr "Không có nhóm điểm đỉnh nào để tiến hành cả"
@@ -88462,10 +88462,10 @@ msgid "Object has no vertex groups"
 msgstr "Đối tượng không có nhóm điểm đỉnh"
 
 msgid "Only mesh objects are supported"
-msgstr "Chỉ vật thể mạng lưới được hỗ trợ"
+msgstr "Chỉ đối tượng mạng lưới được hỗ trợ"
 
 msgid "The active mesh object has no vertex group data"
-msgstr "Vật thể mạng lưới hoạt động không có dữ liệu nhóm đỉnh"
+msgstr "Đối tượng mạng lưới hoạt động không có dữ liệu nhóm đỉnh"
 
 msgid "Vertex select needs to be enabled in weight paint mode"
 msgstr "Cần phải bật khả năng lựa chọn điểm đỉnh trong chế độ sơn trọng lượng lên"
@@ -88538,7 +88538,7 @@ msgid "No Rigid Body World to add Rigid Body Constraint to"
 msgstr "Không có Thế Giới Thân Cứng nào để thêm Ràng Buộc Thân Cứng vào cả"
 
 msgid "Object has no Rigid Body Constraint to remove"
-msgstr "Vật thể không có Ràng Buộc Thân Cứng nào để xóa cả"
+msgstr "Đối tượng không có Ràng Buộc Thân Cứng nào để xóa cả"
 
 #, python-format
 msgid "Object '%s' already has a Rigid Body Constraint"
@@ -89947,7 +89947,7 @@ msgid "Could not add node object"
 msgstr "Không thể thêm đối tượng nút"
 
 msgid "Could not find node object socket"
-msgstr "Không thể thêm giao điểm vật thể ổ cắm"
+msgstr "Không thể thêm giao điểm đối tượng ổ cắm"
 
 msgid "Could not add node collection"
 msgstr "Không thể thêm bộ sưu tập nút"
@@ -90221,7 +90221,7 @@ msgid "Move inside collection (Ctrl to link)"
 msgstr "Di chuyển vào trong bộ sưu tập (Ctrl để kết nối)"
 
 msgid "Can't edit library linked or non-editable override object(s)"
-msgstr "Không thể biện tập vật thể được thư viện liên kết hay vượt quyền không thể biên tập"
+msgstr "Không thể biện tập đối tượng được thư viện liên kết hay vượt quyền không thể biên tập"
 
 msgid "Use view layer for rendering"
 msgstr "Dùng Tầng Góc Nhìn để kết xuất"
@@ -90274,37 +90274,37 @@ msgid ""
 "Temporarily hide in viewport\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tạm thời ẩn trong màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và vật thể"
+msgstr "Tạm thời ẩn trong màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
 
 msgid ""
 "Mask out objects in collection from view layer\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections"
-msgstr "Dùng mặt nạ để trừ loại vật thể trong sưu tập từ lớp hiển thị* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và vật thể"
+msgstr "Dùng mặt nạ để trừ loại đối tượng trong sưu tập từ lớp hiển thị* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
 
 msgid ""
 "Objects in collection only contribute indirectly (through shadows and reflections) in the view layer\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections"
-msgstr "Vật thể trong sưu tập chỉ góp phần kiểu gián tiếp (bằng bóng tối và phản xạ) trong lớp hiển thị* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và vật thể"
+msgstr "Đối tượng trong sưu tập chỉ góp phần kiểu gián tiếp (bằng bóng tối và phản xạ) trong lớp hiển thị* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
 
 msgid ""
 "Globally disable in viewports\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt trong hết màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và vật thể"
+msgstr "Tắt trong hết màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
 
 msgid ""
 "Globally disable in renders\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt trong hết kết xuất* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và vật thể"
+msgstr "Tắt trong hết kết xuất* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
 
 msgid ""
 "Disable selection in viewport\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt sự lựa chọn trong màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và vật thể"
+msgstr "Tắt sự lựa chọn trong màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
 
 msgid "Number of users of this data-block"
 msgstr "Số lượng người dùng của khối dữ liệu này"
@@ -90325,7 +90325,7 @@ msgid ""
 "Change the object in the current mode\n"
 "* Ctrl to add to the current mode"
 msgstr ""
-"Đổi vật thể trong chế độ hiện tại\n"
+"Đổi đối tượng trong chế độ hiện tại\n"
 "* Ctrl để thêm vào chế độ hịan tại"
 
 msgid "Can't edit library or non-editable override data"
@@ -90962,13 +90962,13 @@ msgid "Cannot fly when the view offset is locked"
 msgstr "Không thể bay lượn khi dịch chuyển góc nhìn bị khóa"
 
 msgid "Cannot fly an object with constraints"
-msgstr "Không thể cho vật thể có các ràng buộc bay được"
+msgstr "Không thể cho đối tượng có các ràng buộc bay được"
 
 msgid "Cannot navigate when the view offset is locked"
 msgstr "Không thể di chuyển khi dịch chuyển của góc nhìn bị khóa"
 
 msgid "Cannot navigate an object with constraints"
-msgstr "Không thể di chuyển một vật thể có các ràng buộc"
+msgstr "Không thể di chuyển một đối tượng có các ràng buộc"
 
 msgid "Depth too large"
 msgstr "Độ sâu quá lớn"
@@ -91075,7 +91075,7 @@ msgid "Linked data can't text-space transform"
 msgstr "Dữ liệu kết nối không thể biến hóa được trong không gian chất liệu"
 
 msgid "Unsupported object type for text-space transform"
-msgstr "Thể loại vật thể chưa được hỗ trợ để biến hóa trong không gian chất liệu"
+msgstr "Thể loại đối tượng chưa được hỗ trợ để biến hóa trong không gian chất liệu"
 
 msgid "(Sharp)"
 msgstr "(Đột Ngột)"
@@ -91650,7 +91650,7 @@ msgid "TimeOffset"
 msgstr "DịchThờiGian"
 
 msgid "All line art objects are now cleared"
-msgstr "Đã xóa hết vật thể đường nét"
+msgstr "Đã xóa hết đối tượng đường nét"
 
 msgid "AaBbCc"
 msgstr "AaBbCc"
@@ -91856,11 +91856,11 @@ msgstr "Bộ sưu tập '%s' không phải là một ID gốc"
 
 #, python-format
 msgid "Could not (un)link the object '%s' because the collection '%s' is overridden"
-msgstr "Không thể (gỡ) liên kết cho vật thể '%s' vì sưu tập '%s' được vượt quyền."
+msgstr "Không thể (gỡ) liên kết cho đối tượng '%s' vì sưu tập '%s' được vượt quyền."
 
 #, python-format
 msgid "Could not (un)link the object '%s' because the collection '%s' is linked"
-msgstr "Không thể (gỡ) liên kết cho vật thể '%s' vì sưu tập '%s' được liên kết."
+msgstr "Không thể (gỡ) liên kết cho đối tượng '%s' vì sưu tập '%s' được liên kết."
 
 #, python-format
 msgid "Object '%s' already in collection '%s'"
@@ -92062,7 +92062,7 @@ msgid "unable to load movie clip"
 msgstr "không nạp được đoạn phim"
 
 msgid "Can not create object in main database with an evaluated data data-block"
-msgstr "Không thể chế tạo vật thể trong cơ sở dữ liệu chánh với một cục dữ liệu được tính toán"
+msgstr "Không thể chế tạo đối tượng trong cơ sở dữ liệu chánh với một cục dữ liệu được tính toán"
 
 msgid "Object does not have geometry data"
 msgstr "Đối tượng không có dữ liệu hình học"
@@ -92226,7 +92226,7 @@ msgid "Only empty objects support collection instances"
 msgstr "Chỉ có các đối tượng rỗng là hỗ trợ các thực thể bộ sưu tập mà thôi"
 
 msgid "Cannot set instance-collection as object belongs in group being instanced, thus causing a cycle"
-msgstr "Không thể đặt được sưu tập vì vật thể là của nhóm đang thực thể, và sẽ tạo một chu trình"
+msgstr "Không thể đặt được sưu tập vì đối tượng là của nhóm đang thực thể, và sẽ tạo một chu trình"
 
 msgid "VertexGroup.add(): cannot be called while object is in edit mode"
 msgstr "VertexGroup.add(): (Nhóm Điểm Đỉnh.thêm) không thể thi hành trong khi đối tượng đang ở trong Chế Độ Biên Soạn"
@@ -92238,7 +92238,7 @@ msgid "Vertex not in group"
 msgstr "Điểm đỉnh không nằm trong nhóm"
 
 msgid "FaceMap.add(): cannot be called while object is in edit mode"
-msgstr "FaceMap.add(): không thể dùng khi vật thể đang ở trong chế độ biên tập"
+msgstr "FaceMap.add(): không thể dùng khi đối tượng đang ở trong chế độ biên tập"
 
 #, python-format
 msgid "VertexGroup '%s' not found in object '%s'"
@@ -92266,7 +92266,7 @@ msgstr "Nhóm Biến Dạng (DeformGroup) '%s' không nằm trong đối tượn
 
 #, python-format
 msgid "Face map '%s' not in object '%s'"
-msgstr "Bản độ mạt '%s' không ở trong vật thể '%s'"
+msgstr "Bản độ mạt '%s' không ở trong đối tượng '%s'"
 
 msgid "Viewport not in local view"
 msgstr "Cổng nhìn không nằm trong Góc Nhìn Cục Bộ"
@@ -92297,11 +92297,11 @@ msgstr "Chỉ số điểm đỉnh không hợp lệ tồn tại trong danh sác
 
 #, python-format
 msgid "Object '%s' can't be selected because it is not in View Layer '%s'!"
-msgstr "Không thể chọn vật thể '%s' vì nó không ở trong Màn Hiển Thị '%s'!"
+msgstr "Không thể chọn đối tượng '%s' vì nó không ở trong Màn Hiển Thị '%s'!"
 
 #, python-format
 msgid "Object '%s' can't be hidden because it is not in View Layer '%s'!"
-msgstr "Không thể giấu vật thể '%s' vì nó không ở trong Màn Hiển Thị '%s'!"
+msgstr "Không thể giấu đối tượng '%s' vì nó không ở trong Màn Hiển Thị '%s'!"
 
 #, python-format
 msgid "Object %s not in view layer %s"
@@ -92333,11 +92333,11 @@ msgstr "Đối tượng '%s' không có dữ liệu khung lưới đã tính to�
 
 #, python-format
 msgid "Object '%s' could not create internal data for finding nearest point"
-msgstr "Vật thể '%s' không tạo được dữ liệu nội bộ dùng để lùng tìm điểm gần nhất"
+msgstr "Đối tượng '%s' không tạo được dữ liệu nội bộ dùng để lùng tìm điểm gần nhất"
 
 #, python-format
 msgid "Object '%s' is not valid for this operation! Only curves are supported"
-msgstr "Vật thể '%s' không hợp lệ cho thao tác này! Chỉ được hỗ trợ đường cong"
+msgstr "Đối tượng '%s' không hợp lệ cho thao tác này! Chỉ được hỗ trợ đường cong"
 
 #, python-format
 msgid "Palette '%s' does not contain color given"
@@ -92364,7 +92364,7 @@ msgstr "Không thể biên tập nhóm xương cho đại lý hoặc đồ vư�
 
 #, python-format
 msgid "Bone group '%s' not found in this object"
-msgstr "Không tìm thấy nhóm xương '%s' trong vật thể này"
+msgstr "Không tìm thấy nhóm xương '%s' trong đối tượng này"
 
 #, python-format
 msgid "Constraint '%s' not found in pose bone '%s'"
@@ -92660,7 +92660,7 @@ msgid "The amount of copies is too high, we cannot generate the amount of geomet
 msgstr "Số lượng bản sao quá cao, chúng ta không thể tạo ra số lượng hình học mà nó yêu cầu được"
 
 msgid "Enable 'Auto Smooth' in Object Data Properties"
-msgstr "Bật 'Tự Động Mịn Hoá' trong Đặc Tính Dữ Liệu Vật Thể"
+msgstr "Bật 'Tự Động Mịn Hoá' trong Đặc Tính Dữ Liệu Đối Tượng"
 
 msgid "Cannot execute, intersect only available using exact solver"
 msgstr "Không thể thực thi, sự giao cắt chỉ cho phép khi sử dụng bộ giải nghiệm chính xác mà thôi"
