@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-10-28 18:08+0000\n"
+"PO-Revision-Date: 2026-10-28 18:13+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -55880,7 +55880,7 @@ msgstr "Sử dụng trọng số nhóm điểm đỉnh để quyết định bo 
 #. :src: bpy.types.BevelModifier.loop_slide
 #. :src: bpy.types.MESH_OT_bevel.loop_slide
 msgid "Loop Slide"
-msgstr "Trượt Đẩy theo Mạch Lưới"
+msgstr "Trượt Đẩy theo Vòng Cạnh"
 
 #. :src: bpy.types.BevelModifier.loop_slide
 msgid "Prefer sliding along edges to having even widths"
@@ -56017,7 +56017,7 @@ msgstr "Lượng là khoảng cách tuyệt đối dọc theo cạnh kề bên"
 
 #. :src: bpy.types.BevelModifier.profile
 msgid "The profile shape (0.5 = round)"
-msgstr "Hình dạng mặt cắt (0.5 = tròn)"
+msgstr "Hình dạng mặt cắt (0.5 = tròn)"
 
 #. :src: bpy.types.BevelModifier.profile_type
 #. :src: bpy.types.MESH_OT_bevel.profile_type
@@ -56050,7 +56050,7 @@ msgstr "Số lượng phân đoạn để làm cong các cạnh/điểm đỉnh"
 
 #. :src: bpy.types.BevelModifier.spread
 msgid "Spread distance for inner miter arcs"
-msgstr "Khoảng cách ảnh hưởng của các vòng cung cho đường cắt góc bên trong"
+msgstr "Khoảng cách lan tỏa của các vòng cung cho đường cắt góc bên trong"
 
 #. :src: bpy.types.BevelModifier.use_clamp_overlap
 #. :src: bpy.types.MESH_OT_bevel.clamp_overlap
@@ -56092,11 +56092,11 @@ msgstr "Lấp Kín Khung Lưới Đồ Thị"
 #. :src: bpy.types.BevelModifier.vmesh_method:'ADJ'
 #. :src: bpy.types.MESH_OT_bevel.vmesh_method:'ADJ'
 msgid "Default patterned fill"
-msgstr "Kiểu mẫu tô kín mặc định"
+msgstr "Lấp kín theo kiểu mẫu mặc định"
 
 #. :src: bpy.types.BevelModifier.vmesh_method:'CUTOFF'
 msgid "A cut-off at the end of each profile before the intersection"
-msgstr "Điểm ngắt tại đầu cuối của mỗi mặt cắt trước điểm giao nhau"
+msgstr "Cắt bỏ tại đầu cuối của mỗi mặt cắt trước điểm giao cắt"
 
 #. :src: bpy.types.BevelModifier.width
 #. :src: bpy.types.MESH_OT_bevel.offset
@@ -56133,7 +56133,7 @@ msgstr "Sử dụng các đối tượng trong bộ sưu tập này cho phép to
 #: scripts/addons/cycles/ui.py:950
 #: source/blender/blenkernel/intern/report.c:27
 msgid "Debug"
-msgstr "Hiệu Chỉnh Lỗi"
+msgstr "Gỡ Lỗi"
 
 #. :src: bpy.types.BooleanModifier.debug_options
 msgid "Debugging options, only when started with '-d'"
@@ -56290,7 +56290,7 @@ msgstr "Ngẫu Nhiên Hóa"
 
 #. :src: bpy.types.BuildModifier.use_random_order
 msgid "Randomize the faces or edges during build"
-msgstr "Ngẫu nhiên hóa vị trí các mặt hoặc cạnh trong khi xây dựng"
+msgstr "Ngẫu nhiên hóa thứ tự các mặt hoặc cạnh trong khi xây dựng"
 
 #. :src: bpy.types.BuildModifier.use_reverse
 #. :src: bpy.types.NlaStrip.use_reverse
@@ -56315,11 +56315,11 @@ msgstr "Hình dạng đối tượng mục tiêu"
 
 #. :src: bpy.types.CastModifier.cast_type:'CUBOID'
 msgid "Cuboid"
-msgstr "Hình Lập Phương"
+msgstr "Hình Hộp"
 
 #. :src: bpy.types.CastModifier.object
 msgid "Control object: if available, its location determines the center of the effect"
-msgstr "Vật điều khiển: nếu có thì vị trí của nó sẽ quyết định điểm tâm của hiệu ứng"
+msgstr "Đối tượng điều khiển: nếu có thì vị trí của nó sẽ quyết định điểm tâm của hiệu ứng"
 
 #. :src: bpy.types.CastModifier.radius
 msgid "Only deform vertices within this distance from the center of the effect (leave as 0 for infinite.)"
@@ -56403,7 +56403,7 @@ msgstr "Sắp Đặt"
 
 #. :src: bpy.types.CorrectiveSmoothModifier
 msgid "Corrective Smooth Modifier"
-msgstr "Bộ Điều Chỉnh Dùng Sự Làm Mịn để Sửa Lỗi"
+msgstr "Bộ Điều Chỉnh Làm Mịn để Sửa Sai"
 
 #. :src: bpy.types.CorrectiveSmoothModifier
 msgid "Correct distortion caused by deformation"
@@ -56452,7 +56452,7 @@ msgstr "Dùng tọa độ đỉnh trói cho làm vị trí nghỉ ngơi"
 
 #. :src: bpy.types.CorrectiveSmoothModifier.scale
 msgid "Compensate for scale applied by other modifiers"
-msgstr "Đền bù cho tỷ lệ mà các bộ điều chỉnh đã áp dụng"
+msgstr "Đền bù cho tỷ lệ mà các bộ điều chỉnh khác đã áp dụng"
 
 #. :src: bpy.types.CorrectiveSmoothModifier.smooth_type
 msgid "Smooth Type"
@@ -56468,7 +56468,7 @@ msgstr "Dùng trung bình của các điểm đỉnh-cạnh kề bên"
 
 #. :src: bpy.types.CorrectiveSmoothModifier.smooth_type:'LENGTH_WEIGHTED'
 msgid "Length Weight"
-msgstr "Trọng Lượng tùy Chiều Dài"
+msgstr "Trọng Số tùy Chiều Dài"
 
 #. :src: bpy.types.CorrectiveSmoothModifier.smooth_type:'LENGTH_WEIGHTED'
 msgid "Use the average of adjacent edge-vertices weighted by their length"
@@ -56564,7 +56564,7 @@ msgstr "Thuyên chuyển trọng lượng bo tròn sang"
 #. :src: bpy.types.VIEWLAYER_PT_freestyle
 #. :src: bpy.types.ViewLayer.use_freestyle
 msgid "Freestyle"
-msgstr "Phong Cách Tự Do"
+msgstr "Freestyle"
 
 #. :src: bpy.types.DataTransferModifier.data_types_edges:'FREESTYLE_EDGE'
 #. :src: bpy.types.OBJECT_OT_data_transfer.data_type:'FREESTYLE_EDGE'
@@ -56574,7 +56574,7 @@ msgstr "Thuyên chuyển dấu chỉ cạnh Freestyle"
 
 #. :src: bpy.types.DataTransferModifier.data_types_loops
 msgid "Face Corner Data Types"
-msgstr "Loại Dữ Liệu Góc Mặt"
+msgstr "Kiểu Dữ Liệu Góc Mặt"
 
 #. :src: bpy.types.DataTransferModifier.data_types_loops
 msgid "Which face corner data layers to transfer"
@@ -56732,7 +56732,7 @@ msgstr "Độ Chính Xác về các Hải Đảo"
 
 #. :src: bpy.types.DataTransferModifier.islands_precision
 msgid "Factor controlling precision of islands handling (typically, 0.1 should be enough, higher values can make things really slow)"
-msgstr "Hệ số điều khiển độ chính xác trong việc xử lý các hải đảo (thông thường 0,1 là đủ, giá trị cao hơn có thể làm cho mọi việc trở nên rất chậm chạp)"
+msgstr "Hệ số điều khiển độ chính xác trong việc xử lý các hải đảo (thông thường 0.1 là đủ, giá trị cao hơn có thể làm cho mọi việc trở nên rất chậm chạp)"
 
 #. :src: bpy.types.DataTransferModifier.layers_uv_select_dst
 #. :src: bpy.types.DataTransferModifier.layers_vcol_loop_select_dst
@@ -56835,7 +56835,7 @@ msgstr "Chỉ thuyên chuyển tầng dữ liệu đang hoạt động mà thôi
 #. :src: bpy.types.OBJECT_OT_data_transfer.layers_select_src:'ALL'
 #. :src: bpy.types.OBJECT_OT_datalayout_transfer.layers_select_src:'ALL'
 msgid "All Layers"
-msgstr "Toàn bộ các Tầng"
+msgstr "Toàn Bộ các Tầng Lớp"
 
 #. :src: bpy.types.DataTransferModifier.layers_uv_select_src:'ALL'
 #. :src: bpy.types.DataTransferModifier.layers_vcol_loop_select_src:'ALL'
@@ -56946,7 +56946,7 @@ msgstr "Mặt Phóng Chiếu được Nội Suy"
 #. :src: bpy.types.DataTransferModifier.loop_mapping:'POLYINTERP_LNORPROJ'
 #. :src: bpy.types.OBJECT_OT_data_transfer.loop_mapping:'POLYINTERP_LNORPROJ'
 msgid "Copy from interpolated corners of the source polygon hit by corner normal projection"
-msgstr "Sao chép từ các góc nội suy của đa giác nguồn mà dự phóng pháp tuyến góc đập vào"
+msgstr "Sao chép từ các góc nội suy của đa giác nguồn mà phép phóng chiếu pháp tuyến góc đập vào"
 
 #. :src: bpy.types.DataTransferModifier.max_distance
 #. :src: bpy.types.OBJECT_OT_data_transfer.max_distance
@@ -56966,7 +56966,7 @@ msgstr "Khoảng cách tối đa cho phép giữa phần tử nguồn và đích
 
 #. :src: bpy.types.DataTransferModifier.mix_factor
 msgid "Factor to use when applying data to destination (exact behavior depends on mix mode, multiplied with weights from vertex group when defined)"
-msgstr "Hệ số để sử dụng khi áp dụng dữ liệu vào đích (Thực tế xử hành thế nào còn tùy vào chế độ hòa trộn. Nhân với trọng lượng từ nhóm điểm đỉnh nếu được định đặt)"
+msgstr "Hệ số để sử dụng khi áp dụng dữ liệu vào đích (thực tế xử lý thế nào còn tùy vào chế độ hòa trộn, nhân với trọng số từ nhóm điểm đỉnh nếu được định đặt)"
 
 #. :src: bpy.types.DataTransferModifier.mix_mode
 #. :src: bpy.types.OBJECT_OT_data_transfer.mix_mode
@@ -56976,47 +56976,47 @@ msgstr "Phương pháp tác động các phần tử ở đích dùng các giá 
 #. :src: bpy.types.DataTransferModifier.mix_mode:'REPLACE'
 #. :src: bpy.types.OBJECT_OT_data_transfer.mix_mode:'REPLACE'
 msgid "Overwrite all elements' data"
-msgstr "Viết đè lên dữ liệu của các phần tử"
+msgstr "Viết đè lên dữ liệu của toàn bộ các phần tử"
 
 #. :src: bpy.types.DataTransferModifier.mix_mode:'ABOVE_THRESHOLD'
 #. :src: bpy.types.OBJECT_OT_data_transfer.mix_mode:'ABOVE_THRESHOLD'
 msgid "Above Threshold"
-msgstr "Trên Giới Hạn"
+msgstr "Trên Ngưỡng"
 
 #. :src: bpy.types.DataTransferModifier.mix_mode:'ABOVE_THRESHOLD'
 #. :src: bpy.types.OBJECT_OT_data_transfer.mix_mode:'ABOVE_THRESHOLD'
 msgid "Only replace destination elements where data is above given threshold (exact behavior depends on data type)"
-msgstr "Chỉ thay thế các phần tử ở đích khi dữ liệu lớn hơn giới hạn đã cho (thực tế xử lý thế nào còn tùy vào kiểu dữ liệu)"
+msgstr "Chỉ thay thế các phần tử ở đích khi dữ liệu lớn hơn ngưỡng đã cho (thực tế xử lý thế nào còn tùy vào kiểu dữ liệu)"
 
 #. :src: bpy.types.DataTransferModifier.mix_mode:'BELOW_THRESHOLD'
 #. :src: bpy.types.OBJECT_OT_data_transfer.mix_mode:'BELOW_THRESHOLD'
 msgid "Below Threshold"
-msgstr "Dưới Giới Hạn"
+msgstr "Dưới Ngưỡng"
 
 #. :src: bpy.types.DataTransferModifier.mix_mode:'BELOW_THRESHOLD'
 #. :src: bpy.types.OBJECT_OT_data_transfer.mix_mode:'BELOW_THRESHOLD'
 msgid "Only replace destination elements where data is below given threshold (exact behavior depends on data type)"
-msgstr "Chỉ thay thế các phần tử ở đích khi dữ liệu thấp hơn giới hạn đã cho (thực tế xử lý thế nào còn tùy vào kiểu dữ liệu)"
+msgstr "Chỉ thay thế các phần tử ở đích khi dữ liệu thấp hơn ngưỡng đã cho (thực tế xử lý thế nào còn tùy vào kiểu dữ liệu)"
 
 #. :src: bpy.types.DataTransferModifier.mix_mode:'MIX'
 #. :src: bpy.types.OBJECT_OT_data_transfer.mix_mode:'MIX'
 msgid "Mix source value into destination one, using given threshold as factor"
-msgstr "Hòa trộn giá trị nguồn với cái ở đích, dùng giới hạn đã định làm hệ số"
+msgstr "Hòa trộn giá trị nguồn với cái ở đích, dùng ngưỡng đã định làm hệ số"
 
 #. :src: bpy.types.DataTransferModifier.mix_mode:'ADD'
 #. :src: bpy.types.OBJECT_OT_data_transfer.mix_mode:'ADD'
 msgid "Add source value to destination one, using given threshold as factor"
-msgstr "Cộng giá trị nguồn vào cái ở đích, dùng giới hạn đã định làm hệ số"
+msgstr "Cộng giá trị nguồn vào cái ở đích, dùng ngưỡng đã định làm hệ số"
 
 #. :src: bpy.types.DataTransferModifier.mix_mode:'SUB'
 #. :src: bpy.types.OBJECT_OT_data_transfer.mix_mode:'SUB'
 msgid "Subtract source value to destination one, using given threshold as factor"
-msgstr "Khấu Trừ giá trị nguồn khỏi cái ở đích, dùng giới hạn đã định làm hệ số"
+msgstr "Trừ giá trị nguồn khỏi cái ở đích, dùng ngưỡng đã định làm hệ số"
 
 #. :src: bpy.types.DataTransferModifier.mix_mode:'MUL'
 #. :src: bpy.types.OBJECT_OT_data_transfer.mix_mode:'MUL'
 msgid "Multiply source value to destination one, using given threshold as factor"
-msgstr "Nhân giá trị nguồn với cái ở đích, dùng giới hạn đã định làm hệ số"
+msgstr "Nhân giá trị nguồn với cái ở đích, dùng ngưỡng đã định làm hệ số"
 
 #. :src: bpy.types.DataTransferModifier.object
 msgid "Source Object"
@@ -57059,7 +57059,7 @@ msgstr "Sao chép từ đa giác nguồn có pháp tuyến gần nhất với c�
 #. :src: bpy.types.DataTransferModifier.poly_mapping:'POLYINTERP_PNORPROJ'
 #. :src: bpy.types.OBJECT_OT_data_transfer.poly_mapping:'POLYINTERP_PNORPROJ'
 msgid "Interpolate all source polygons intersected by the projection of destination one along its own normal"
-msgstr "Nội suy toàn bộ các đa giác nguồn bị giao cắt bởi sự dự phóng của đích, dọc theo pháp tuyến của riêng của nó"
+msgstr "Nội suy toàn bộ các đa giác nguồn bị giao cắt bởi phép phóng chiếu của đích, dọc theo pháp tuyến riêng của nó"
 
 #. :src: bpy.types.DataTransferModifier.ray_radius
 #. :src: bpy.types.OBJECT_OT_data_transfer.ray_radius
@@ -57098,7 +57098,7 @@ msgstr "Duy Hình Học Lân Cận"
 #. :src: bpy.types.DataTransferModifier.use_max_distance
 #. :src: bpy.types.OBJECT_OT_data_transfer.use_max_distance
 msgid "Source elements must be closer than given distance from destination one"
-msgstr "Các thành phần nguồn cần phải gần hơn khoảng cách đã cho với cái ở đích"
+msgstr "Các phần tử nguồn cần phải gần hơn khoảng cách đã cho với cái ở đích"
 
 #. :src: bpy.types.DataTransferModifier.use_object_transform
 #. :src: bpy.types.OBJECT_OT_data_transfer.use_object_transform
@@ -57108,7 +57108,7 @@ msgstr "Biến Hóa Đối Tượng"
 #. :src: bpy.types.DataTransferModifier.use_object_transform
 #. :src: bpy.types.OBJECT_OT_data_transfer.use_object_transform
 msgid "Evaluate source and destination meshes in global space"
-msgstr "Ước tính khung lưới nguồn và đích trong không gian toàn cầu"
+msgstr "Tính toán khung lưới nguồn và đích trong không gian toàn cầu"
 
 #. :src: bpy.types.DataTransferModifier.use_poly_data
 msgid "Enable face data transfer"
@@ -57176,7 +57176,7 @@ msgstr "Sao chép từ các giá trị nội suy của các điểm đỉnh, t�
 #. :src: bpy.types.DataTransferModifier.vert_mapping:'POLYINTERP_VNORPROJ'
 #. :src: bpy.types.OBJECT_OT_data_transfer.vert_mapping:'POLYINTERP_VNORPROJ'
 msgid "Copy from interpolated values of vertices from point on closest face hit by normal-projection"
-msgstr "Sao chép từ các giá trị nội suy của các điểm đỉnh, từ điểm trên mặt gần nhất mà dự phóng pháp tuyến đập vào"
+msgstr "Sao chép từ các giá trị nội suy của các điểm đỉnh, từ điểm trên mặt gần nhất mà phép phóng chiếu pháp tuyến đập vào"
 
 #. :src: bpy.types.DataTransferModifier.vertex_group
 #. :src: bpy.types.WeldModifier.vertex_group
@@ -57332,7 +57332,7 @@ msgstr "Hòa tan các điểm đỉnh nằm giữa các ranh giới mặt (duy c
 #: source/blender/modifiers/intern/MOD_decimate.cc:235
 #: source/blender/modifiers/intern/MOD_skin.cc:2031
 msgid "Symmetry"
-msgstr "Đối xứng"
+msgstr "Đối Xứng"
 
 #. :src: bpy.types.DecimateModifier.use_symmetry
 #. :src: bpy.types.MESH_OT_decimate.use_symmetry
