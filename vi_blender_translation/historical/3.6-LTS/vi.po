@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-10-28 18:13+0000\n"
+"PO-Revision-Date: 2026-10-28 18:18+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -32081,7 +32081,7 @@ msgstr "Bề dầy nét cho các nét được chế tạo"
 #. :src: bpy.types.ParticleInstanceModifier.use_preserve_shape
 #. :src: bpy.types.GPENCIL_OT_stroke_outline.keep
 msgid "Keep Shape"
-msgstr "Duy Trì Hình Thể"
+msgstr "Duy Trì Hình Dạng"
 
 #. :src: bpy.types.OutlineGpencilModifier.use_keep_shape
 msgid "Try to keep global shape"
@@ -32137,7 +32137,7 @@ msgstr "Mức Phân Hóa"
 #. :src: bpy.types.ShrinkwrapGpencilModifier.subsurf_levels
 #. :src: bpy.types.ShrinkwrapModifier.subsurf_levels
 msgid "Number of subdivisions that must be performed before extracting vertices' positions and normals"
-msgstr "Số lần phân chia cần làm trước khi chiết suất các vị trí và pháp tuyến của những điểm đỉnh"
+msgstr "Số lần phân chia cần làm trước khi chiết xuất các vị trí và pháp tuyến của những điểm đỉnh"
 
 #. :src: bpy.types.ShrinkwrapGpencilModifier.target
 #. :src: bpy.types.ShrinkwrapModifier.target
@@ -44162,7 +44162,7 @@ msgstr ""
 #. :src: bpy.types.Scene.addon_copy_global_transform_mirror_ob
 #. :src: bpy.types.MirrorModifier.mirror_object
 msgid "Mirror Object"
-msgstr "Đối Tượng Phản Chiếu Đối Xứng"
+msgstr "Đối Tượng Làm Mốc Phản Chiếu Đối Xứng"
 
 #. :src: bpy.types.Scene.addon_copy_global_transform_mirror_ob
 msgid "Object to mirror over. Leave empty and name a bone to always mirror over that bone of the active armature"
@@ -57358,19 +57358,19 @@ msgstr "Bộ điều chỉnh dời hình"
 
 #. :src: bpy.types.DisplaceModifier.direction:'X'
 msgid "Use the texture's intensity value to displace in the X direction"
-msgstr "Dùng giá trị cường độ ánh sáng của chất liệu để dời hình trong hướng X"
+msgstr "Sử dụng giá trị cường độ của chất liệu để dời hình trong hướng X"
 
 #. :src: bpy.types.DisplaceModifier.direction:'Y'
 msgid "Use the texture's intensity value to displace in the Y direction"
-msgstr "Dùng giá trị cường độ ánh sáng của chất liệu để dời hình trong hướng Y"
+msgstr "Sử dụng giá trị cường độ của chất liệu để dời hình trong hướng Y"
 
 #. :src: bpy.types.DisplaceModifier.direction:'Z'
 msgid "Use the texture's intensity value to displace in the Z direction"
-msgstr "Dùng giá trị cường độ ánh sáng của chất liệu để dời hình trong hướng Z"
+msgstr "Sử dụng giá trị cường độ của chất liệu để dời hình trong hướng Z"
 
 #. :src: bpy.types.DisplaceModifier.direction:'NORMAL'
 msgid "Use the texture's intensity value to displace along the vertex normal"
-msgstr "Dùng giá trị cường độ ánh sáng của chất liệu để dời hình dọc theo hướng pháp tuyến điểm đỉnh"
+msgstr "Sử dụng giá trị cường độ của chất liệu để dời hình dọc theo hướng pháp tuyến điểm đỉnh"
 
 #. :src: bpy.types.DisplaceModifier.direction:'CUSTOM_NORMAL'
 #. :src: bpy.types.MESH_OT_average_normals.average_type:'CUSTOM_NORMAL'
@@ -57379,7 +57379,7 @@ msgstr "Pháp Tuyến Tùy Chỉnh"
 
 #. :src: bpy.types.DisplaceModifier.direction:'CUSTOM_NORMAL'
 msgid "Use the texture's intensity value to displace along the (averaged) custom normal (falls back to vertex)"
-msgstr "Dùng giá trị cường độ ánh sáng của chất liệu để dời hình theo hướng pháp tuyến tùy chỉnh (tính trung bình) - (dùng điểm đỉnh làm nguồn dự phòng để quay trở về nếu cần)"
+msgstr "Sử dụng giá trị cường độ của chất liệu để dời hình theo hướng pháp tuyến tùy chỉnh (tính trung bình) (nếu không có thì dùng pháp tuyến điểm đỉnh)"
 
 #. :src: bpy.types.DisplaceModifier.direction:'RGB_TO_XYZ'
 msgid "RGB to XYZ"
@@ -57401,7 +57401,7 @@ msgstr "Giá trị mà nguyên vật liệu không gây ra sự dời hình"
 
 #. :src: bpy.types.DisplaceModifier.space:'LOCAL'
 msgid "Direction is defined in local coordinates"
-msgstr "Chiều hướng được xác định trong tọa độ địa phương"
+msgstr "Chiều hướng được xác định trong tọa độ cục bộ"
 
 #. :src: bpy.types.DisplaceModifier.space:'GLOBAL'
 msgid "Direction is defined in global coordinates"
@@ -57409,7 +57409,7 @@ msgstr "Chiều hướng được xác định trong tọa độ toàn cầu"
 
 #. :src: bpy.types.DisplaceModifier.strength
 msgid "Amount to displace geometry"
-msgstr "Mức độ dịch chuyển hình học"
+msgstr "Lượng dời hình áp dụng cho hình học"
 
 #. :src: bpy.types.DisplaceModifier.texture_coords
 #. :src: bpy.types.VertexWeightEditModifier.mask_tex_mapping
@@ -57427,7 +57427,7 @@ msgstr "Tọa Độ Chất Liệu"
 #. :src: bpy.types.WarpModifier.texture_coords:'LOCAL'
 #. :src: bpy.types.WaveModifier.texture_coords:'LOCAL'
 msgid "Use the local coordinate system for the texture coordinates"
-msgstr "Dùng hệ thống tọa độ địa phương cho tọa độ chất liệu"
+msgstr "Sử dụng hệ thống tọa độ cục bộ cho tọa độ chất liệu"
 
 #. :src: bpy.types.DisplaceModifier.texture_coords:'GLOBAL'
 #. :src: bpy.types.VolumeDisplaceModifier.texture_map_mode:'GLOBAL'
@@ -57441,7 +57441,7 @@ msgstr "Dùng hệ thống tọa độ toàn cầu cho tọa độ chất liệu
 #. :src: bpy.types.WarpModifier.texture_coords:'OBJECT'
 #. :src: bpy.types.WaveModifier.texture_coords:'OBJECT'
 msgid "Use the linked object's local coordinate system for the texture coordinates"
-msgstr "Dùng tọa độ địa phương của đối tượng kết nối cho tọa độ chất liệu"
+msgstr "Sử dụng tọa độ cục bộ của đối tượng kết nối cho tọa độ chất liệu"
 
 #. :src: bpy.types.DisplaceModifier.texture_coords:'UV'
 #. :src: bpy.types.WarpModifier.texture_coords:'UV'
@@ -57572,7 +57572,7 @@ msgstr "Làm sạch các cạnh của nhóm điểm đỉnh"
 #. :src: bpy.types.ParticleInstanceModifier.show_alive
 #. :src: bpy.types.Particle.alive_state:'ALIVE'
 msgid "Alive"
-msgstr "Hoạt Động"
+msgstr "Còn Sống"
 
 #. :src: bpy.types.ExplodeModifier.show_alive
 msgid "Show mesh when particles are alive"
@@ -57631,7 +57631,7 @@ msgstr "Chỉ Số Điểm Đỉnh"
 
 #. :src: bpy.types.HookModifier.vertex_indices
 msgid "Indices of vertices bound to the modifier. For bezier curves, handles count as additional vertices"
-msgstr "Chỉ số đỉnh được hạn chế bởi bộ điều chỉnh. Cho cong Bezier, tay cầm cũng là đỉnh được đếm"
+msgstr "Chỉ số các điểm đỉnh được kết buộc vào bộ điều chỉnh. Với đường cong Bezier, các tay cầm được tính là các điểm đỉnh bổ sung"
 
 #. :src: bpy.types.LaplacianDeformModifier
 msgid "Laplacian Deform Modifier"
@@ -57645,15 +57645,15 @@ msgstr "Bộ điều chỉnh biến dạng khung lưới"
 #. :src: bpy.types.MeshDeformModifier.is_bound
 #. :src: bpy.types.SurfaceDeformModifier.is_bound
 msgid "Bound"
-msgstr "Liên Kết"
+msgstr "Đã Kết Buộc"
 
 #. :src: bpy.types.LaplacianDeformModifier.is_bind
 msgid "Whether geometry has been bound to anchors"
-msgstr "Hình học của đối tượng đã được liên kết với các mấu neo chốt hay chưa"
+msgstr "Hình học của đối tượng đã được kết buộc với các mấu neo chốt hay chưa"
 
 #. :src: bpy.types.LaplacianDeformModifier.vertex_group
 msgid "Anchor Weights"
-msgstr "Trọng Lượng Neo"
+msgstr "Trọng Số Neo"
 
 #. :src: bpy.types.LaplacianDeformModifier.vertex_group
 msgid "Name of Vertex Group which determines Anchors"
@@ -57730,7 +57730,7 @@ msgstr "Dùng các điểm đỉnh không thuộc khu vực đã định"
 
 #. :src: bpy.types.MaskModifier.threshold
 msgid "Weights over this threshold remain"
-msgstr "Những trọng lượng vượt quá giới hạn này sẽ giữ nguyên"
+msgstr "Những trọng số vượt quá ngưỡng này sẽ giữ nguyên"
 
 #. :src: bpy.types.MaskModifier.use_smooth
 msgid "Use vertex group weights to cut faces at the weight contour"
@@ -57739,7 +57739,7 @@ msgstr "Dùng trọng lượng của nhóm điểm đỉnh để cắt các mặ
 #. :src: bpy.types.MeshCacheModifier
 #. :src: bpy.types.MeshSequenceCacheModifier
 msgid "Cache Modifier"
-msgstr "Bộ Chỉnh Sửa Bộ Nhớ Đệm"
+msgstr "Bộ Điều Chỉnh Bộ Nhớ Đệm"
 
 #. :src: bpy.types.MeshCacheModifier
 #. :src: bpy.types.MeshSequenceCacheModifier
@@ -57870,7 +57870,7 @@ msgstr "Bộ điều chỉnh biến dạng khung lưới để làm biến dạn
 
 #. :src: bpy.types.MeshDeformModifier.is_bound
 msgid "Whether geometry has been bound to control cage"
-msgstr "Hình học đã được liên kết với khung lồng điều khiển hay chưa"
+msgstr "Hình học đã được kết buộc với khung lồng điều khiển hay chưa"
 
 #. :src: bpy.types.MeshDeformModifier.object
 #. :src: bpy.types.SurfaceDeformModifier.target
@@ -58040,7 +58040,7 @@ msgstr "Trục Phân Đôi"
 
 #. :src: bpy.types.MirrorModifier.use_bisect_axis
 msgid "Cuts the mesh across the mirror plane"
-msgstr "Cắt khung lưới thông qua bề diện phản chiếu đối xứng"
+msgstr "Cắt khung lưới thông qua bình diện phản chiếu đối xứng"
 
 #. :src: bpy.types.MirrorModifier.use_bisect_flip_axis
 msgid "Bisect Flip Axis"
@@ -58056,7 +58056,7 @@ msgstr "Ngăn ngừa các điểm đỉnh xuyên qua trục phản chiếu đố
 
 #. :src: bpy.types.MirrorModifier.use_mirror_merge
 msgid "Merge vertices within the merge threshold"
-msgstr "Hội nhập các điểm đỉnh trong giới hạn đã định"
+msgstr "Hợp nhất các điểm đỉnh trong giới hạn đã định"
 
 #. :src: bpy.types.MirrorModifier.use_mirror_u
 #: source/blender/modifiers/intern/MOD_mirror.cc:199
@@ -58152,7 +58152,7 @@ msgstr "Độ chuẩn xác của các vị trí điểm đỉnh. Giá trị th�
 #. :src: bpy.types.MultiresModifier.render_levels
 #. :src: bpy.types.SubsurfModifier.render_levels
 msgid "Render Levels"
-msgstr "Những Mức Độ Kết Xuất"
+msgstr "Mức Độ Kết Xuất"
 
 #. :src: bpy.types.MultiresModifier.render_levels
 msgid "The subdivision level visible at render time"
@@ -58302,7 +58302,7 @@ msgstr ""
 
 #. :src: bpy.types.NormalEditModifier
 msgid "Normal Edit Modifier"
-msgstr "Bộ Điều Chỉnh Pháp Tuyến"
+msgstr "Bộ Điều Chỉnh Biên Soạn Pháp Tuyến"
 
 #. :src: bpy.types.NormalEditModifier
 msgid "Modifier affecting/generating custom normals"
@@ -58364,7 +58364,7 @@ msgstr "Định Hướng"
 
 #. :src: bpy.types.NormalEditModifier.mode:'DIRECTIONAL'
 msgid "Normals 'track' (point to) the target object"
-msgstr "Các pháp tuyến 'theo dõi' (hướng về) đối tượng mục tiêu"
+msgstr "Các pháp tuyến 'giám sát' (hướng về) đối tượng mục tiêu"
 
 #. :src: bpy.types.NormalEditModifier.no_polynors_fix
 msgid "Lock Polygon Normals"
@@ -58372,7 +58372,7 @@ msgstr "Khóa Pháp Tuyến của Đa Giác"
 
 #. :src: bpy.types.NormalEditModifier.no_polynors_fix
 msgid "Do not flip polygons when their normals are not consistent with their newly computed custom vertex normals"
-msgstr "Không được đảo lật các đa giác khi các pháp tuyến của chúng không nhất quán với những pháp tuyến điểm đỉnh tùy chỉnh được tính toán"
+msgstr "Không được đảo lật các đa giác khi các pháp tuyến của chúng không nhất quán với những pháp tuyến điểm đỉnh tùy chỉnh vừa mới được tính toán"
 
 #. :src: bpy.types.NormalEditModifier.offset
 msgid "Offset from object's center"
@@ -58388,7 +58388,7 @@ msgstr "Pháp Tuyến Song Song"
 
 #. :src: bpy.types.NormalEditModifier.use_direction_parallel
 msgid "Use same direction for all normals, from origin to target's center (Directional mode only)"
-msgstr "Các pháp tuyến đều có cùng một định hướng, từ tọa độ gốc đến tâm của mục tiêu (chỉ cho chế độ Định Hướng mà thôi)"
+msgstr "Sử dụng cùng một hướng cho mọi pháp tuyến, từ tọa độ gốc đến tâm của mục tiêu (chỉ cho chế độ Định Hướng mà thôi)"
 
 #. :src: bpy.types.NormalEditModifier.vertex_group
 #. :src: bpy.types.SurfaceDeformModifier.vertex_group
@@ -58433,7 +58433,7 @@ msgstr "Chiều Dài Đà Gió"
 
 #. :src: bpy.types.OceanModifier.fetch_jonswap
 msgid "This is the distance from a lee shore, called the fetch, or the distance over which the wind blows with constant velocity. Used by 'JONSWAP' and 'TMA' models"
-msgstr "Khoảng cách gió được bay vào từ một bờ hay khoảng cách gió bay được vận tốc hằng số. Mô hình 'JONSWAP' và 'TMA' dùng nó"
+msgstr "Đây là khoảng cách tính từ một bờ khuất gió, gọi là đà gió, hay là khoảng cách mà trên đó gió thổi với vận tốc không đổi. Được dùng bởi các mô hình 'JONSWAP' [Joint North Sea Wave Project: Dự Án Hợp Tác Quan Sát Sóng Biển Bắc] và 'TMA' [Texel-Marsen-Arsloe]"
 
 #. :src: bpy.types.OceanModifier.filepath
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:405
@@ -58494,7 +58494,7 @@ msgstr "Sinh tạo hình học bề mặt đại dương với độ phân giả
 
 #. :src: bpy.types.OceanModifier.geometry_mode:'DISPLACE'
 msgid "Displace existing geometry according to simulation"
-msgstr "Dịch chuyển hình học hiện có tùy theo sự mô phỏng"
+msgstr "Dời hình phần hình học hiện có tùy theo sự mô phỏng"
 
 #. :src: bpy.types.OceanModifier.invert_spray
 msgid "Invert Spray"
@@ -58550,7 +58550,7 @@ msgstr "Độ phân giải của bề mặt được sinh tạo cho kết xuất
 
 #. :src: bpy.types.OceanModifier.sharpen_peak_jonswap
 msgid "Sharpen peak"
-msgstr "Bén hóa tốc đỉnh"
+msgstr "Làm cho đỉnh sắc nhọn"
 
 #. :src: bpy.types.OceanModifier.sharpen_peak_jonswap
 msgid "Peak sharpening for 'JONSWAP' and 'TMA' models"
@@ -58661,7 +58661,7 @@ msgstr "Căn Chỉnh Sóng"
 
 #. :src: bpy.types.OceanModifier.wave_alignment
 msgid "How much the waves are aligned to each other"
-msgstr "Các con sóng sắp hàng với nhau là bao nhiêu"
+msgstr "Mức độ các con sóng sắp hàng với nhau"
 
 #. :src: bpy.types.OceanModifier.wave_direction
 msgid "Wave Direction"
@@ -58697,11 +58697,11 @@ msgstr "Tốc độ gió"
 
 #. :src: bpy.types.ParticleInstanceModifier
 msgid "ParticleInstance Modifier"
-msgstr "Bộ Điều Chỉnh Tạo Thực Thể Hạt"
+msgstr "Bộ Điều Chỉnh Thực Thể Hóa Hạt"
 
 #. :src: bpy.types.ParticleInstanceModifier
 msgid "Particle system instancing modifier"
-msgstr "Bộ điều chỉnh tạo thực thể hệ thống hạt"
+msgstr "Bộ điều chỉnh thực thể hóa hệ thống hạt"
 
 #. :src: bpy.types.ParticleInstanceModifier.axis
 #. :src: bpy.types.UVWarpModifier.axis_u
@@ -58743,7 +58743,7 @@ msgstr "Chỉ Số của Hệ Thống Hạt"
 
 #. :src: bpy.types.ParticleInstanceModifier.position
 msgid "Position along path"
-msgstr "Vị trí dọc theo đường đi"
+msgstr "Vị trí dọc theo đường dẫn"
 
 #. :src: bpy.types.ParticleInstanceModifier.random_position
 msgid "Random Position"
@@ -58751,15 +58751,15 @@ msgstr "Vị Trí Ngẫu Nhiên"
 
 #. :src: bpy.types.ParticleInstanceModifier.random_position
 msgid "Randomize position along path"
-msgstr "Ngẫu nhiên hóa vị trí trên đường đi"
+msgstr "Ngẫu nhiên hóa vị trí trên đường dẫn"
 
 #. :src: bpy.types.ParticleInstanceModifier.random_rotation
 msgid "Randomize rotation around path"
-msgstr "Ngẫu nhiên hóa sự xoay chiều chung quanh đường đi"
+msgstr "Ngẫu nhiên hóa xoay chiều chung quanh đường dẫn"
 
 #. :src: bpy.types.ParticleInstanceModifier.rotation
 msgid "Rotation around path"
-msgstr "Sự xoay chiều quanh đường đi"
+msgstr "Xoay chiều quanh đường dẫn"
 
 #. :src: bpy.types.ParticleInstanceModifier.show_alive
 msgid "Show instances when particles are alive"
@@ -58848,15 +58848,15 @@ msgstr "Con Cái"
 
 #. :src: bpy.types.ParticleInstanceModifier.use_children
 msgid "Create instances from child particles"
-msgstr "Kiến Tạo thực thể từ các hạt con cái"
+msgstr "Kiến tạo thực thể từ các hạt con cái"
 
 #. :src: bpy.types.ParticleInstanceModifier.use_normal
 msgid "Create instances from normal particles"
-msgstr "Kiến Tạo thực thể từ các hạt bình thường"
+msgstr "Kiến tạo thực thể từ các hạt bình thường"
 
 #. :src: bpy.types.ParticleInstanceModifier.use_path
 msgid "Create instances along particle paths"
-msgstr "Kiến Tạo các thực thể dọc theo đường đi của hạt"
+msgstr "Kiến tạo các thực thể dọc theo đường dẫn của hạt"
 
 #. :src: bpy.types.ParticleInstanceModifier.use_preserve_shape
 msgid "Don't stretch the object"
@@ -58892,7 +58892,7 @@ msgstr "Bộ Điều Chỉnh Kiến Tạo Lại Khung Lưới"
 
 #. :src: bpy.types.RemeshModifier
 msgid "Generate a new surface with regular topology that follows the shape of the input mesh"
-msgstr "Sinh tạo bề mặt mới với cấu trúc liên kết thông thường dựa vào hình dạng của khung lưới cung cấp"
+msgstr "Sinh tạo bề mặt mới với cấu trúc liên kết đều đặn, bám theo hình dạng của khung lưới cung cấp"
 
 #. :src: bpy.types.RemeshModifier.mode:'BLOCKS'
 msgid "Blocks"
@@ -58900,19 +58900,19 @@ msgstr "Khối Lập Thể"
 
 #. :src: bpy.types.RemeshModifier.mode:'BLOCKS'
 msgid "Output a blocky surface with no smoothing"
-msgstr "Sản xuất bề mặt bằng khối lập thể và không làm mịn"
+msgstr "Xuất ra bề mặt bằng khối lập thể và không làm mịn"
 
 #. :src: bpy.types.RemeshModifier.mode:'SMOOTH'
 msgid "Output a smooth surface with no sharp-features detection"
-msgstr "Sản xuất bề mặt mịn, song bỏ qua các đặc điểm sắc cạnh"
+msgstr "Xuất ra bề mặt mịn, song bỏ qua các đặc điểm sắc cạnh"
 
 #. :src: bpy.types.RemeshModifier.mode:'SHARP'
 msgid "Output a surface that reproduces sharp edges and corners from the input mesh"
-msgstr "Sản xuất một bề mặt tái tạo các cạnh và góc sắc nhọn từ khung lưới được cung cấp"
+msgstr "Xuất ra một bề mặt tái tạo các cạnh và góc sắc nhọn từ khung lưới được cung cấp"
 
 #. :src: bpy.types.RemeshModifier.mode:'VOXEL'
 msgid "Output a mesh corresponding to the volume of the original mesh"
-msgstr "Tạo ra một khung lưới tương ứng với thể tích của khung lưới gốc"
+msgstr "Xuất ra một khung lưới tương ứng với thể tích của khung lưới gốc"
 
 #. :src: bpy.types.RemeshModifier.octree_depth
 msgid "Octree Depth"
@@ -58958,7 +58958,7 @@ msgstr "Tô Bóng Mịn Màng"
 #. :src: bpy.types.SkinModifier.use_smooth_shade
 #. :src: bpy.types.VolumeToMeshModifier.use_smooth_shade
 msgid "Output faces with smooth shading rather than flat shaded"
-msgstr "Sản xuất các mặt với sự tô bóng mịn màng, thay vì tô bóng phẳng bẹt"
+msgstr "Xuất ra các mặt với sự tô bóng mịn màng, thay vì tô bóng phẳng bẹt"
 
 #. :src: bpy.types.ScrewModifier
 msgid "Screw Modifier"
@@ -58999,7 +58999,7 @@ msgstr "Khoảng cách giữa các vòng xoay dọc theo hướng của trục"
 
 #. :src: bpy.types.ScrewModifier.use_merge_vertices
 msgid "Merge adjacent vertices (screw offset must be zero)"
-msgstr "Hội nhập các điểm đỉnh kề cạnh (khoảng cách giữa các vòng xoay phải là 0)"
+msgstr "Hợp nhất các điểm đỉnh kề cạnh (khoảng cách giữa các vòng xoay phải là 0)"
 
 #. :src: bpy.types.ScrewModifier.use_normal_calculate
 msgid "Calculate Order"
@@ -59019,7 +59019,7 @@ msgstr "Đối Tượng Xoáy Ốc"
 
 #. :src: bpy.types.ScrewModifier.use_object_screw_offset
 msgid "Use the distance between the objects to make a screw"
-msgstr "Dùng khoảng cách giữa các đối tượng để tạo đường xoáy vít"
+msgstr "Sử dụng khoảng cách giữa các đối tượng để tạo đường xoáy ốc"
 
 #. :src: bpy.types.ScrewModifier.use_stretch_u
 msgid "Stretch U"
@@ -59053,7 +59053,7 @@ msgstr "Góc độ biến dạng"
 
 #. :src: bpy.types.SimpleDeformModifier.deform_axis
 msgid "Deform around local axis"
-msgstr "Biến dạng quanh trục địa phương"
+msgstr "Biến dạng quanh trục cục bộ"
 
 #. :src: bpy.types.SimpleDeformModifier.deform_method
 #, fuzzy
@@ -59118,7 +59118,7 @@ msgstr "Giới Hạn"
 
 #. :src: bpy.types.SimpleDeformModifier.limits
 msgid "Lower/Upper limits for deform"
-msgstr "Giới hạn Trên/Dưới cho sự biến dạng"
+msgstr "Giới hạn Dưới/Trên cho sự biến dạng"
 
 #. :src: bpy.types.SimpleDeformModifier.lock_x
 msgid "Do not allow deformation along the X axis"
@@ -59144,7 +59144,7 @@ msgstr "Tọa Độ Gốc"
 
 #. :src: bpy.types.SimpleDeformModifier.origin
 msgid "Offset the origin and orientation of the deformation"
-msgstr "Dịch chuyển tọa độ gốc và chiều hướng của sự biến dạng"
+msgstr "Dịch chuyển tọa độ gốc và định hướng của sự biến dạng"
 
 #. :src: bpy.types.SkinModifier
 msgid "Skin Modifier"
@@ -59184,7 +59184,7 @@ msgstr "Bộ điều chỉnh mô phỏng thân mềm"
 
 #. :src: bpy.types.SoftBodyModifier.point_cache
 msgid "Soft Body Point Cache"
-msgstr "Bộ Đệm Nhớ Điểm của Thân Mềm"
+msgstr "Bộ Nhớ Đệm Điểm của Thân Mềm"
 
 #. :src: bpy.types.SolidifyModifier
 msgid "Solidify Modifier"
@@ -59192,7 +59192,7 @@ msgstr "Bộ Điều Chỉnh Đắp Dày"
 
 #. :src: bpy.types.SolidifyModifier
 msgid "Create a solid skin, compensating for sharp angles"
-msgstr "Kiến Tạo nên một lớp da bọc đặc kín, bù trừ cho các góc sắc nhọn"
+msgstr "Kiến tạo nên một lớp da bọc đặc kín, bù trừ cho các góc sắc nhọn"
 
 #. :src: bpy.types.SolidifyModifier.bevel_convex
 msgid "Bevel Convex"
@@ -59224,7 +59224,7 @@ msgstr "Nếp Gấp ở Viền"
 
 #. :src: bpy.types.SolidifyModifier.edge_crease_rim
 msgid "Assign a crease to the edges making up the rim"
-msgstr "Ấn định một nếp gấp vào các cạnh cấu hình thành mép viền"
+msgstr "Ấn định một nếp gấp vào các cạnh cấu thành mép viền"
 
 #. :src: bpy.types.SolidifyModifier.invert_vertex_group
 msgid "Vertex Group Invert"
