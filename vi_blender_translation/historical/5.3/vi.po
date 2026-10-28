@@ -12925,7 +12925,7 @@ msgstr "Bộ sưu tập này đã được cho thêm vào thông qua vượt quy
 #. :src: bpy.types.BoneCollection.is_solo
 #. :src: bpy.types.NlaTrack.is_solo
 msgid "Solo"
-msgstr "Độc Tấu"
+msgstr "Đơn Lập"
 
 #. :src: bpy.types.BoneCollection.is_solo
 msgid "Show only this bone collection, and others also marked as 'solo'"
@@ -71062,15 +71062,15 @@ msgstr "Xây dựng bản đại diện với độ phân giải bằng 100% kí
 
 #. :src: bpy.types.MovieClipProxy.build_undistorted_25
 msgid "Build proxy resolution 25% of the original undistorted footage dimension"
-msgstr "Xây dựng đại diện với độ phân giải bằng 25% kích thước của đoạn phim gốc chưa biến dạng"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 25% kích thước của đoạn phim gốc đã khử biến dạng"
 
 #. :src: bpy.types.MovieClipProxy.build_undistorted_50
 msgid "Build proxy resolution 50% of the original undistorted footage dimension"
-msgstr "Xây dựng đại diện với độ phân giải bằng 50% kích thước của đoạn phim gốc chưa biến dạng"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 50% kích thước của đoạn phim gốc đã khử biến dạng"
 
 #. :src: bpy.types.MovieClipProxy.build_undistorted_75
 msgid "Build proxy resolution 75% of the original undistorted footage dimension"
-msgstr "Xây dựng đại diện với độ phân giải bằng 75% kích thước nguyên thủy của đoạn phim gốc chưa biến dạng"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 75% kích thước của đoạn phim gốc đã khử biến dạng"
 
 #. :src: bpy.types.MovieClipProxy.directory
 #. :src: bpy.types.StripProxy.directory
@@ -71119,11 +71119,11 @@ msgstr "Kết Xuất Không Biến Dạng"
 
 #. :src: bpy.types.MovieClipUser.use_render_undistorted
 msgid "Render preview using undistorted proxy"
-msgstr "Duyệt trước kết xuất dùng đại diện chưa bị biến dạng"
+msgstr "Kết xuất duyệt trước dùng bản đại diện đã khử biến dạng"
 
 #. :src: bpy.types.MovieReconstructedCamera
 msgid "Movie tracking reconstructed camera data"
-msgstr "Quá trình giám sát phim khôi phục dữ liệu máy quay"
+msgstr "Dữ liệu máy quay phim được khôi phục của giám sát phim"
 
 #. :src: bpy.types.MovieReconstructedCamera
 msgid "Match-moving reconstructed camera data from tracker"
@@ -71146,7 +71146,7 @@ msgstr "Dữ liệu giám sát phim"
 
 #. :src: bpy.types.MovieTracking
 msgid "Match-moving data for tracking"
-msgstr "Dữ liệu kiểm soát chuyển động để giám sát"
+msgstr "Dữ liệu theo dõi chuyển động để giám sát"
 
 #. :src: bpy.types.MovieTracking.active_object_index
 msgid "Active Object Index"
@@ -71164,7 +71164,7 @@ msgstr "Bộ sưu tập các đối tượng trong đối tượng dữ liệu g
 #. :src: bpy.types.MovieTrackingObject.plane_tracks
 #. :src: bpy.types.MovieTrackingObjectPlaneTracks
 msgid "Plane Tracks"
-msgstr "Giám Sát Bình Diện"
+msgstr "Các Giám Sát Bình Diện"
 
 #. :src: bpy.types.MovieTracking.plane_tracks
 msgid "Collection of plane tracks in this tracking data object. Deprecated, use objects[name].plane_tracks"
@@ -71182,11 +71182,11 @@ msgstr "Bộ sưu tập các giám sát trong đối tượng dữ liệu giám 
 
 #. :src: bpy.types.MovieTrackingCamera
 msgid "Movie tracking camera data"
-msgstr "Dữ liệu máy quay trong việc giám sát phim"
+msgstr "Dữ liệu máy quay phim trong việc giám sát phim"
 
 #. :src: bpy.types.MovieTrackingCamera
 msgid "Match-moving camera data for tracking"
-msgstr "Dữ liệu kiểm soát chuyển động của máy quay phim để giám sát"
+msgstr "Dữ liệu theo dõi chuyển động của máy quay phim để giám sát"
 
 #. :src: bpy.types.MovieTrackingCamera.brown_k1
 #. :src: bpy.types.MovieTrackingCamera.division_k1
@@ -71304,15 +71304,15 @@ msgstr "Tiêu cự thấu kính của máy quay phim"
 
 #. :src: bpy.types.MovieTrackingCamera.k1
 msgid "First coefficient of third order polynomial radial distortion"
-msgstr "Hệ số thứ nhất của quang sai biến dạng đa thức bậc ba"
+msgstr "Hệ số thứ nhất của biến dạng tỏa tròn đa thức bậc ba"
 
 #. :src: bpy.types.MovieTrackingCamera.k2
 msgid "Second coefficient of third order polynomial radial distortion"
-msgstr "Hệ số thứ hai của quang sai biến dạng đa thức bậc ba"
+msgstr "Hệ số thứ hai của biến dạng tỏa tròn đa thức bậc ba"
 
 #. :src: bpy.types.MovieTrackingCamera.k3
 msgid "Third coefficient of third order polynomial radial distortion"
-msgstr "Hệ số thứ ba của quang sai biến dạng đa thức bậc ba"
+msgstr "Hệ số thứ ba của biến dạng tỏa tròn đa thức bậc ba"
 
 #. :src: bpy.types.MovieTrackingCamera.nuke_k1
 msgid "First coefficient of second order Nuke distortion"
@@ -71336,7 +71336,7 @@ msgstr "Tỷ Lệ Tương Quan của Điểm Ảnh"
 
 #. :src: bpy.types.MovieTrackingCamera.pixel_aspect
 msgid "Pixel aspect ratio"
-msgstr "Tỷ lệ cân xứng của điểm ảnh"
+msgstr "Tỷ lệ tương quan của điểm ảnh"
 
 #. :src: bpy.types.MovieTrackingCamera.principal_point
 #. :src: bpy.types.MovieTrackingCamera.principal_point_pixels
@@ -71394,7 +71394,7 @@ msgstr "Bảng Hành Động Giám Sát Phim"
 
 #. :src: bpy.types.MovieTrackingDopesheet
 msgid "Match-moving dopesheet data"
-msgstr "Dữ liệu bảng hành động kiểm soát chuyển động"
+msgstr "Dữ liệu bảng hành động theo dõi chuyển động"
 
 #. :src: bpy.types.MovieTrackingDopesheet.show_hidden
 #. :src: bpy.types.SpaceClipEditor.show_graph_hidden
@@ -71440,7 +71440,7 @@ msgstr "Sắp thứ tự bằng tổng lượng các đoạn được giám sát
 
 #. :src: bpy.types.MovieTrackingDopesheet.sort_method:'AVERAGE_ERROR'
 msgid "Sort channels by average reprojection error of tracks after solve"
-msgstr "Sắp xếp các kênh theo thứ tự của sai số tái dự phóng trung bình ở hậu kỳ giải nghiệm giám sát"
+msgstr "Sắp xếp các kênh theo sai số tái chiếu trung bình của các dấu giám sát sau khi giải nghiệm"
 
 #. :src: bpy.types.MovieTrackingDopesheet.sort_method:'START'
 msgid "Sort channels by first frame number"
@@ -71464,7 +71464,7 @@ msgstr "Dữ liệu dấu mốc giám sát phim"
 
 #. :src: bpy.types.MovieTrackingMarker
 msgid "Match-moving marker data for tracking"
-msgstr "Dữ liệu về dấu mốc kiểm soát chuyển động trong giám sát"
+msgstr "Dữ liệu về dấu mốc theo dõi chuyển động trong giám sát"
 
 #. :src: bpy.types.MovieTrackingMarker.co
 msgid "Marker position at frame in normalized coordinates"
@@ -71489,7 +71489,7 @@ msgstr "Khung Hộp Viền Mẫu"
 
 #. :src: bpy.types.MovieTrackingMarker.pattern_bound_box
 msgid "Pattern area bounding box in normalized coordinates"
-msgstr "Khung hộp viền hình mẫu trong tọa độ đã được bình thường hóa"
+msgstr "Khung hộp viền kiểu mẫu trong tọa độ đã được bình thường hóa"
 
 #. :src: bpy.types.MovieTrackingMarker.pattern_corners
 msgid "Pattern Corners"
@@ -71501,7 +71501,7 @@ msgstr "Mảng các tọa độ đại diện cho các góc của kiểu mẫu t
 
 #. :src: bpy.types.MovieTrackingMarker.search_max
 msgid "Search Max"
-msgstr "Tìm Kiếm Tối Đa"
+msgstr "Cực Đại của Vùng Tìm Kiếm"
 
 #. :src: bpy.types.MovieTrackingMarker.search_max
 msgid "Right-bottom corner of search area in normalized coordinates relative to marker position"
@@ -71509,7 +71509,7 @@ msgstr "Góc dưới bên phải của vùng tìm kiếm trong tọa độ đã 
 
 #. :src: bpy.types.MovieTrackingMarker.search_min
 msgid "Search Min"
-msgstr "Tìm Kiếm Tối Thiểu"
+msgstr "Cực Tiểu của Vùng Tìm Kiếm"
 
 #. :src: bpy.types.MovieTrackingMarker.search_min
 msgid "Left-bottom corner of search area in normalized coordinates relative to marker position"
@@ -71593,7 +71593,7 @@ msgstr "Các Giám Sát Phim"
 #. :src: bpy.types.MovieTrackingObjectTracks
 #. :src: bpy.types.MovieTrackingTracks
 msgid "Collection of movie tracking tracks"
-msgstr "Bộ sưu tập các dấu giám sát theo dõi phim"
+msgstr "Bộ sưu tập các dấu giám sát phim"
 
 #. :src: bpy.types.MovieTrackingObjects
 msgid "Movie Objects"
@@ -71601,7 +71601,7 @@ msgstr "Các Đối Tượng Phim"
 
 #. :src: bpy.types.MovieTrackingObjects
 msgid "Collection of movie tracking objects"
-msgstr "Bộ sưu tập các đối tượng giám sát theo dõi phim"
+msgstr "Bộ sưu tập các đối tượng giám sát phim"
 
 #. :src: bpy.types.MovieTrackingObjects.active
 msgid "Active object in this tracking data object"
@@ -71717,7 +71717,7 @@ msgstr "Dữ liệu khôi phục của quá trình theo dõi chuyển động t�
 
 #. :src: bpy.types.MovieTrackingReconstruction.is_valid
 msgid "Reconstructed"
-msgstr "Khôi Phục"
+msgstr "Đã Khôi Phục"
 
 #. :src: bpy.types.MovieTrackingReconstruction.is_valid
 msgid "Whether the tracking data contains valid reconstruction information"
@@ -71764,11 +71764,11 @@ msgstr "Xóa các phân đoạn giám sát không hoàn chỉnh"
 #. :src: bpy.types.MovieTrackingSettings.clean_error
 #. :src: bpy.types.CLIP_OT_clean_tracks.error
 msgid "Reprojection Error"
-msgstr "Sai Số Tái Phóng Chiếu"
+msgstr "Sai Số Tái Chiếu"
 
 #. :src: bpy.types.MovieTrackingSettings.clean_error
 msgid "Effect on tracks which have a larger re-projection error"
-msgstr "Tác động đến những giám sát có sai số tái phóng chiếu lớn hơn"
+msgstr "Tác động đến những giám sát có sai số tái chiếu lớn hơn"
 
 #. :src: bpy.types.MovieTrackingSettings.clean_frames
 #. :src: bpy.types.CLIP_OT_clean_tracks.frames
@@ -71777,7 +71777,7 @@ msgstr "Khung Hình được Giám Sát"
 
 #. :src: bpy.types.MovieTrackingSettings.clean_frames
 msgid "Effect on tracks which are tracked less than the specified amount of frames"
-msgstr "Tác động đến những giám sát có số lượng khung hình truy lùng nhỏ hơn số lượng chỉ định"
+msgstr "Tác động đến những giám sát có số lượng khung hình được giám sát nhỏ hơn số lượng chỉ định"
 
 #. :src: bpy.types.MovieTrackingSettings.default_correlation_min
 #. :src: bpy.types.MovieTrackingTrack.correlation_min
@@ -71805,7 +71805,7 @@ msgstr "Khoảng cách mặc định từ ranh giới hình ảnh mà dấu mố
 #. :src: bpy.types.MovieTrackingSettings.default_motion_model
 #. :src: bpy.types.MovieTrackingTrack.motion_model
 msgid "Motion Model"
-msgstr "Mô hình chuyển động"
+msgstr "Mô Hình Chuyển Động"
 
 #. :src: bpy.types.MovieTrackingSettings.default_motion_model
 #. :src: bpy.types.MovieTrackingTrack.motion_model
@@ -71855,12 +71855,12 @@ msgstr "So Khớp Mẫu"
 #. :src: bpy.types.MovieTrackingSettings.default_pattern_match
 #. :src: bpy.types.MovieTrackingTrack.pattern_match
 msgid "Track pattern from given frame when tracking marker to next frame"
-msgstr "Mẫu giám sát từ khung hình đã cho, khi theo dõi dấu mốc tới khung hình tiếp theo"
+msgstr "Giám sát kiểu mẫu từ khung hình đã cho, khi giám sát dấu mốc tới khung hình tiếp theo"
 
 #. :src: bpy.types.MovieTrackingSettings.default_pattern_match:'KEYFRAME'
 #. :src: bpy.types.MovieTrackingTrack.pattern_match:'KEYFRAME'
 msgid "Track pattern from keyframe to next frame"
-msgstr "Mẫu giám sát từ khung khóa tới khung hình tiếp theo"
+msgstr "Giám sát kiểu mẫu từ khung khóa tới khung hình tiếp theo"
 
 #. :src: bpy.types.MovieTrackingSettings.default_pattern_match:'PREV_FRAME'
 #. :src: bpy.types.MovieTrackingTrack.pattern_match:'PREV_FRAME'
@@ -71882,7 +71882,7 @@ msgstr "Kích thước diện tích của kiểu mẫu cho những giám sát m�
 
 #. :src: bpy.types.MovieTrackingSettings.default_search_size
 msgid "Search Size"
-msgstr "Kích Thước Lùng Tìm"
+msgstr "Kích Thước Tìm Kiếm"
 
 #. :src: bpy.types.MovieTrackingSettings.default_search_size
 msgid "Size of search area for newly created tracks"
@@ -71894,11 +71894,11 @@ msgstr "Tác động của dấu giám sát mới kiến tạo vào giải nghi�
 
 #. :src: bpy.types.MovieTrackingSettings.distance
 msgid "Distance between two bundles used for scene scaling"
-msgstr "Khoảng cách giữa hai nhóm điểm, sử dụng để đổi tỷ lệ cảnh"
+msgstr "Khoảng cách giữa hai bộ điểm, sử dụng để đổi tỷ lệ cảnh"
 
 #. :src: bpy.types.MovieTrackingSettings.object_distance
 msgid "Distance between two bundles used for object scaling"
-msgstr "Khoảng cách giữa hai nhóm điểm, sử dụng để đổi tỷ lệ của đối tượng"
+msgstr "Khoảng cách giữa hai bộ điểm, sử dụng để đổi tỷ lệ của đối tượng"
 
 #. :src: bpy.types.MovieTrackingSettings.refine_intrinsics_focal_length
 msgid "Refine Focal Length"
@@ -71948,7 +71948,7 @@ msgstr "Giám sát với tốc độ nhanh nhất có thể"
 #. :src: bpy.types.GeometryNodeStoreNamedGrid.data_type:'DOUBLE'
 #. :src: bpy.types.SEQUENCER_OT_strip_modifier_equalizer_redefine.graphs:'DOUBLE'
 msgid "Double"
-msgstr "Kép/Đôi/Double"
+msgstr "Đôi"
 
 #. :src: bpy.types.MovieTrackingSettings.speed:'DOUBLE'
 msgid "Track with double speed"
@@ -71987,7 +71987,7 @@ msgstr "Tiền Xử Lý"
 
 #. :src: bpy.types.MovieTrackingSettings.use_default_brute
 msgid "Use a brute-force translation-only initialization when tracking"
-msgstr "Sử dụng sự khởi thủy cưỡng chế (vét cạn), chỉ quan tâm đến dịch chuyển, trong quá trình giám sát"
+msgstr "Sử dụng bước khởi tạo vét cạn, chỉ quan tâm đến dịch chuyển, trong quá trình giám sát"
 
 #. :src: bpy.types.MovieTrackingSettings.use_default_green_channel
 #. :src: bpy.types.MovieTrackingTrack.use_green_channel
@@ -72042,11 +72042,11 @@ msgstr "Dùng bộ giải nghiệm đặc biệt để giám sát vị trí máy
 
 #. :src: bpy.types.MovieTrackingStabilization
 msgid "Movie tracking stabilization data"
-msgstr "Dữ liệu chống rung trong quá trình giám sát phim"
+msgstr "Dữ liệu ổn định hóa trong quá trình giám sát phim"
 
 #. :src: bpy.types.MovieTrackingStabilization
 msgid "2D stabilization based on tracking markers"
-msgstr "Chống rung 2D dùng các dấu giám sát"
+msgstr "Ổn định hóa 2D dùng các dấu giám sát"
 
 #. :src: bpy.types.MovieTrackingStabilization.active_rotation_track_index
 msgid "Active Rotation Track Index"
@@ -72054,7 +72054,7 @@ msgstr "Chỉ Số Giám Sát Xoay Chiều đang Hoạt Động"
 
 #. :src: bpy.types.MovieTrackingStabilization.active_rotation_track_index
 msgid "Index of active track in rotation stabilization tracks list"
-msgstr "Chỉ số của giám sát đang hoạt động trong danh sách các dấu mốc giám sát chống rung xoay chiều"
+msgstr "Chỉ số của dấu giám sát đang hoạt động trong danh sách các dấu giám sát ổn định hóa xoay chiều"
 
 #. :src: bpy.types.MovieTrackingStabilization.active_track_index
 msgid "Active Track Index"
@@ -72062,7 +72062,7 @@ msgstr "Chỉ Số Giám Sát đang Hoạt Động"
 
 #. :src: bpy.types.MovieTrackingStabilization.active_track_index
 msgid "Index of active track in translation stabilization tracks list"
-msgstr "Chỉ số của giám sát đang hoạt động trong danh sách các dấu mốc giám sát chống rung dịch chuyển"
+msgstr "Chỉ số của dấu giám sát đang hoạt động trong danh sách các dấu giám sát ổn định hóa dịch chuyển"
 
 #. :src: bpy.types.MovieTrackingStabilization.anchor_frame
 msgid "Anchor Frame"
@@ -72070,7 +72070,7 @@ msgstr "Khung Hình Tham Chiếu"
 
 #. :src: bpy.types.MovieTrackingStabilization.anchor_frame
 msgid "Reference point to anchor stabilization (other frames will be adjusted relative to this frame's position)"
-msgstr "Điểm tham chiếu để neo chốt vào trong quá trình chống rung (các khung hình khác sẽ được điều chỉnh tương đối với vị trí của khung hình này)"
+msgstr "Điểm tham chiếu để neo chốt vào trong quá trình ổn định hóa (các khung hình khác sẽ được điều chỉnh tương đối với vị trí của khung hình này)"
 
 #. :src: bpy.types.MovieTrackingStabilization.filter_type
 #. :src: bpy.types.MESH_OT_inset.use_interpolate
@@ -72083,7 +72083,7 @@ msgstr "Nội Suy"
 
 #. :src: bpy.types.MovieTrackingStabilization.filter_type
 msgid "Interpolation to use for sub-pixel shifts and rotations due to stabilization"
-msgstr "Nội suy để sử dụng đối với sự xê dịch của điểm ảnh phụ (sub-pixel) và những sự xoay chiều do chống rung"
+msgstr "Phép nội suy sử dụng cho các dịch chuyển nhỏ hơn một điểm ảnh và các xoay chiều do ổn định hóa"
 
 #. :src: bpy.types.MovieTrackingStabilization.filter_type:'NEAREST'
 msgid "No interpolation, use nearest neighbor pixel"
@@ -72116,15 +72116,15 @@ msgstr "Ảnh Hưởng Vị Trí"
 
 #. :src: bpy.types.MovieTrackingStabilization.influence_location
 msgid "Influence of stabilization algorithm on footage location"
-msgstr "Sự ảnh hưởng của thuật toán chống rung đối với vị trí của đoạn phim"
+msgstr "Sự ảnh hưởng của thuật toán ổn định hóa đối với vị trí của đoạn phim"
 
 #. :src: bpy.types.MovieTrackingStabilization.influence_rotation
 msgid "Rotation Influence"
-msgstr "Ảnh Hưởng sự Xoay Chiều"
+msgstr "Ảnh Hưởng Xoay Chiều"
 
 #. :src: bpy.types.MovieTrackingStabilization.influence_rotation
 msgid "Influence of stabilization algorithm on footage rotation"
-msgstr "Sự ảnh hưởng của thuật toán chống rung đối với sự xoay chiều của đoạn phim"
+msgstr "Sự ảnh hưởng của thuật toán ổn định hóa đối với xoay chiều của đoạn phim"
 
 #. :src: bpy.types.MovieTrackingStabilization.influence_scale
 msgid "Scale Influence"
@@ -72132,7 +72132,7 @@ msgstr "Ảnh Hưởng Tỷ Lệ"
 
 #. :src: bpy.types.MovieTrackingStabilization.influence_scale
 msgid "Influence of stabilization algorithm on footage scale"
-msgstr "Sự ảnh hưởng của thuật toán chống rung đối với tỷ lệ của đoạn phim"
+msgstr "Sự ảnh hưởng của thuật toán ổn định hóa đối với tỷ lệ của đoạn phim"
 
 #. :src: bpy.types.MovieTrackingStabilization.rotation_tracks
 msgid "Rotation Tracks"
@@ -72141,7 +72141,7 @@ msgstr "Các Giám Sát Xoay Chiều"
 #. :src: bpy.types.MovieTrackingStabilization.rotation_tracks
 #. :src: bpy.types.MovieTrackingStabilization.tracks
 msgid "Collection of tracks used for 2D stabilization (translation)"
-msgstr "Bộ sưu tập các dấu giám sát sử dụng cho quá trình chống rung 2D (dịch chuyển)"
+msgstr "Bộ sưu tập các dấu giám sát sử dụng cho quá trình ổn định hóa 2D (dịch chuyển)"
 
 #. :src: bpy.types.MovieTrackingStabilization.scale_max
 msgid "Maximal Scale"
@@ -72157,7 +72157,7 @@ msgstr "Hiển Thị các Giám Sát"
 
 #. :src: bpy.types.MovieTrackingStabilization.show_tracks_expanded
 msgid "Show UI list of tracks participating in stabilization"
-msgstr "Hiển thị danh sách Giao Diện Người Dùng các giám sát đang tham gia trong quá trình chống rung"
+msgstr "Hiển thị danh sách Giao Diện Người Dùng các dấu giám sát đang tham gia trong quá trình ổn định hóa"
 
 #. :src: bpy.types.MovieTrackingStabilization.target_position
 msgid "Expected Position"
@@ -72173,7 +72173,7 @@ msgstr "Xoay Chiều Dự Kiến"
 
 #. :src: bpy.types.MovieTrackingStabilization.target_rotation
 msgid "Rotation present on original shot, will be compensated (e.g. for deliberate tilting)"
-msgstr "Sự xoay chiều vốn tồn tại trong cú máy gốc, sẽ được đền bù (ví dụ: đối với những cú quay xoay theo phương thẳng đứng cố ý)"
+msgstr "Xoay chiều vốn tồn tại trong cú máy gốc, sẽ được đền bù (ví dụ: đối với những cú quay xoay theo phương thẳng đứng cố ý)"
 
 #. :src: bpy.types.MovieTrackingStabilization.target_scale
 msgid "Expected Scale"
@@ -72189,11 +72189,11 @@ msgstr "Các Giám Sát Dịch Chuyển"
 
 #. :src: bpy.types.MovieTrackingStabilization.use_2d_stabilization
 msgid "Use 2D Stabilization"
-msgstr "Dùng phép chống rung 2D"
+msgstr "Sử Dụng Phép Ổn Định Hóa 2D"
 
 #. :src: bpy.types.MovieTrackingStabilization.use_2d_stabilization
 msgid "Use 2D stabilization for footage"
-msgstr "Dùng phép chống rung 2D cho đoạn phim"
+msgstr "Sử dụng phép ổn định hóa 2D cho đoạn phim"
 
 #. :src: bpy.types.MovieTrackingStabilization.use_autoscale
 msgid "Autoscale"
@@ -72221,7 +72221,7 @@ msgstr "Bù trừ bất cứ sự thay đổi tỷ lệ tương đối với tâ
 
 #. :src: bpy.types.MovieTrackingTrack
 msgid "Movie tracking track data"
-msgstr "Dữ liệu về giám sát theo dõi phim"
+msgstr "Dữ liệu về dấu giám sát phim"
 
 #. :src: bpy.types.MovieTrackingTrack
 msgid "Match-moving track data for tracking"
@@ -72233,7 +72233,7 @@ msgstr "Dữ liệu chú thích cho giám sát này"
 
 #. :src: bpy.types.MovieTrackingTrack.average_error
 msgid "Average error of re-projection"
-msgstr "Sai số trung bình của quá trình tái phóng chiếu"
+msgstr "Sai số trung bình của quá trình tái chiếu"
 
 #. :src: bpy.types.MovieTrackingTrack.bundle
 msgctxt "MovieClip"
@@ -72316,11 +72316,11 @@ msgstr "Sử dụng bước tiền giám sát chỉ bằng dịch chuyển, theo
 #. :src: bpy.types.Node.use_custom_color
 #: scripts/startup/bl_ui/properties_animviz.py:109
 msgid "Custom Color"
-msgstr "Màu Tùy Chọn"
+msgstr "Màu Tùy Chỉnh"
 
 #. :src: bpy.types.MovieTrackingTrack.use_custom_color
 msgid "Use custom color instead of theme-defined"
-msgstr "Dùng màu tùy chọn thay vì màu chỉ định trong Bộ Màu Kiểu Mẫu"
+msgstr "Sử dụng màu tùy chỉnh thay vì màu chỉ định trong Bộ Màu Kiểu Mẫu"
 
 #. :src: bpy.types.MovieTrackingTrack.use_grayscale_preview
 msgid "Display what the tracking algorithm sees in the preview"
@@ -72332,11 +72332,11 @@ msgstr "Ảnh hưởng của giám sát này vào giải nghiệm cuối cùng"
 
 #. :src: bpy.types.MovieTrackingTrack.weight_stab
 msgid "Stab Weight"
-msgstr "Trọng Lượng Chống Rung"
+msgstr "Trọng Số Ổn Định Hóa"
 
 #. :src: bpy.types.MovieTrackingTrack.weight_stab
 msgid "Influence of this track on 2D stabilization"
-msgstr "Ảnh hưởng của dấu giám sát này trong quá trình chống rung 2D"
+msgstr "Ảnh hưởng của dấu giám sát này trong quá trình ổn định hóa 2D"
 
 #. :src: bpy.types.MovieTrackingTracks.active
 msgid "Active track in this tracking data object. Deprecated, use objects[name].tracks.active"
@@ -72425,7 +72425,7 @@ msgstr "Dải NLA đang hoạt động"
 
 #. :src: bpy.types.NlaStrip.blend_in
 msgid "Number of frames at start of strip to fade in influence"
-msgstr "Số khung hình ở đầu dải phim để làm rõ dần ảnh hưởng"
+msgstr "Số khung hình ở đầu dải để làm rõ dần ảnh hưởng"
 
 #. :src: bpy.types.NlaStrip.blend_type
 #: source/blender/editors/space_nla/nla_buttons.cc:352
@@ -72434,15 +72434,15 @@ msgstr "Pha Trộn"
 
 #. :src: bpy.types.NlaStrip.blend_type
 msgid "Method used for combining strip's result with accumulated result"
-msgstr "Phương pháp để kết hợp kết quả của dải phim với những kết quả đã tích tụ"
+msgstr "Phương pháp để kết hợp kết quả của dải với những kết quả đã tích tụ"
 
 #. :src: bpy.types.NlaStrip.extrapolation
 msgid "Action to take for gaps past the strip extents"
-msgstr "Hành động sẽ sử dụng cho những đoạn trống bên ngoài ranh giới của dải phim"
+msgstr "Hành động sẽ sử dụng cho những đoạn trống bên ngoài ranh giới của dải"
 
 #. :src: bpy.types.NlaStrip.fcurves
 msgid "F-Curves for controlling the strip's influence and timing"
-msgstr "Đường Cong-F để điều khiển ảnh hưởng và thời gian của dải phim"
+msgstr "Đường Cong-F để điều khiển ảnh hưởng và thời gian của dải"
 
 #. :src: bpy.types.NlaStrip.frame_end_raw
 msgid "End Frame (raw value)"
@@ -72478,7 +72478,7 @@ msgstr "Khung bắt đầu của dải NLA. Lưu Ý: thay đổi giá trị này
 
 #. :src: bpy.types.NlaStrip.influence
 msgid "Amount the strip contributes to the current result"
-msgstr "Lượng đóng góp của dải phim vào kết quả hiện tại"
+msgstr "Lượng đóng góp của dải vào kết quả hiện tại"
 
 #. :src: bpy.types.NlaStrip.last_slot_identifier
 msgid "The identifier of the most recently assigned action slot. The slot identifies which sub-set of the Action is considered to be for this strip, and its identifier is used to find the right slot when assigning an Action."
@@ -72506,11 +72506,11 @@ msgstr "Dải NLA đã được chọn"
 
 #. :src: bpy.types.NlaStrip.strip_time
 msgid "Strip Time"
-msgstr "Thời Gian của Dải Phim"
+msgstr "Thời Gian của Dải"
 
 #. :src: bpy.types.NlaStrip.strip_time
 msgid "Frame of referenced Action to evaluate"
-msgstr "Khung hình của Hành Động tham chiếu để ước tính"
+msgstr "Khung hình của Hành Động tham chiếu để tính toán"
 
 #. :src: bpy.types.NlaStrip.strips
 #. :src: bpy.types.NlaStrips
@@ -72521,11 +72521,11 @@ msgstr "Dải NLA"
 
 #. :src: bpy.types.NlaStrip.strips
 msgid "NLA Strips that this strip acts as a container for (if it is of type Meta)"
-msgstr "Các dải NLA mà dải này đóng vai trò làm vùng chứa cho chúng (nếu nó thuộc loại Siêu Đối Tượng (Meta))"
+msgstr "Các dải NLA mà dải này đóng vai trò làm vùng chứa cho chúng (nếu nó thuộc loại Siêu Dải (Meta))"
 
 #. :src: bpy.types.NlaStrip.type
 msgid "Type of NLA Strip"
-msgstr "Thể Loại Dải NLA"
+msgstr "Thể loại Dải NLA"
 
 #. :src: bpy.types.NlaStrip.type:'CLIP'
 msgctxt "Action"
@@ -72534,7 +72534,7 @@ msgstr "Đoạn Quay Hành Động"
 
 #. :src: bpy.types.NlaStrip.type:'CLIP'
 msgid "NLA Strip references some Action"
-msgstr "Dải NLA tham chiếu một số Hành Động nào đó"
+msgstr "Dải NLA tham chiếu một Hành Động nào đó"
 
 #. :src: bpy.types.NlaStrip.type:'TRANSITION'
 msgctxt "Action"
@@ -72543,7 +72543,7 @@ msgstr "Chuyển Cảnh/Tiếp"
 
 #. :src: bpy.types.NlaStrip.type:'TRANSITION'
 msgid "NLA Strip 'transitions' between adjacent strips"
-msgstr "Dải NLA 'chuyển cảnh' giữa các đoạn kề cạnh"
+msgstr "Dải NLA 'chuyển cảnh' giữa các dải kề cạnh"
 
 #. :src: bpy.types.NlaStrip.type:'META'
 #: source/blender/blenkernel/intern/nla.cc:1951
@@ -72576,11 +72576,11 @@ msgstr "Sắp đặt về ảnh hưởng sẽ do Đường Cong-F điều khiể
 #. :src: bpy.types.NlaStrip.use_animated_time
 #: source/blender/editors/space_nla/nla_buttons.cc:689
 msgid "Animated Strip Time"
-msgstr "Thời Gian Đoạn Hoạt Họa"
+msgstr "Thời Gian của Dải Hoạt Họa"
 
 #. :src: bpy.types.NlaStrip.use_animated_time
 msgid "Strip time is controlled by an F-Curve rather than automatically determined"
-msgstr "Thời gian của đoạn sẽ do Đường Cong-F điều khiển, thay vì được xác định tự động"
+msgstr "Thời gian của dải sẽ do Đường Cong-F điều khiển, thay vì được xác định tự động"
 
 #. :src: bpy.types.NlaStrip.use_animated_time_cyclic
 msgid "Cyclic Strip Time"
@@ -72608,7 +72608,7 @@ msgstr "Đồng Bộ Chiều Dài của Hành Động"
 
 #. :src: bpy.types.NlaStrip.use_sync_length
 msgid "Update range of frames referenced from action after tweaking strip and its keyframes"
-msgstr "Cập nhật phạm vi các khung hình được tham chiếu từ hành động sau khi chỉnh sửa đoạn và các khung khóa của nó"
+msgstr "Cập nhật phạm vi các khung hình được tham chiếu từ hành động sau khi chỉnh sửa dải và các khung khóa của nó"
 
 #. :src: bpy.types.NlaStripFCurves
 msgid "NLA-Strip F-Curves"
@@ -72616,7 +72616,7 @@ msgstr "Các Đường Cong-F của Dải-NLA"
 
 #. :src: bpy.types.NlaStripFCurves
 msgid "Collection of NLA strip F-Curves"
-msgstr "Bộ sưu tập các Đường Cong-F của NLA"
+msgstr "Bộ sưu tập các Đường Cong-F của dải NLA"
 
 #. :src: bpy.types.NlaStrips
 msgid "Collection of NLA Strips"
@@ -72644,7 +72644,7 @@ msgstr "Trong dữ liệu vượt quyền cục bộ, cho dù rãnh NLA này đ�
 
 #. :src: bpy.types.NlaTrack.is_solo
 msgid "NLA Track is evaluated itself (i.e. active Action and all other NLA Tracks in the same AnimData block are disabled)"
-msgstr "Rãnh NLA tự tính toán bản thân mình (ví dụ: Hành Động đang hoạt động và toàn bộ các rãnh NLA khác trong cùng khối AnimData (Dữ Liệu Hoạt Họa) đều bị tắt - vô hiệu hóa)"
+msgstr "Rãnh NLA được tính toán riêng một mình (tức là: Hành Động đang hoạt động và toàn bộ các rãnh NLA khác trong cùng khối AnimData (Dữ Liệu Hoạt Họa) đều bị tắt - vô hiệu hóa)"
 
 #. :src: bpy.types.NlaTrack.lock
 msgid "NLA Track is locked"
@@ -72742,7 +72742,7 @@ msgstr "Khi thay đổi kích thước của nút, nó phải có chiều rộng
 
 #. :src: bpy.types.Node.color
 msgid "Custom color of the node body"
-msgstr "Màu tùy chọn của thân nút"
+msgstr "Màu tùy chỉnh của thân nút"
 
 #. :src: bpy.types.Node.color_tag
 msgid "Node header color tag"
@@ -72836,7 +72836,7 @@ msgstr "Hiển thị nút trong chế độ tô bóng chất liệu của cổng
 
 #. :src: bpy.types.Node.use_custom_color
 msgid "Use custom color for the node"
-msgstr "Dùng màu tùy chọn cho nút"
+msgstr "Sử dụng màu tùy chỉnh cho nút"
 
 #. :src: bpy.types.Node.warning_propagation
 msgid "Warning Propagation"
@@ -72886,7 +72886,7 @@ msgstr "Nhóm Tùy Chỉnh"
 
 #. :src: bpy.types.NodeCustomGroup
 msgid "Base node type for custom registered node group types"
-msgstr "Thể loại nút cơ sở cho các loại nhóm nút tùy chỉnh đã đăng ký"
+msgstr "Kiểu nút cơ sở cho các kiểu nhóm nút tùy chỉnh đã đăng ký"
 
 #. :src: bpy.types.CompositorNode
 msgid "Compositor Node"
@@ -72894,7 +72894,7 @@ msgstr "Nút Tổng Hợp"
 
 #. :src: bpy.types.CompositorNodeAlphaOver
 msgid "Alpha Over"
-msgstr "Phủ Alpha Lên Trên"
+msgstr "Alpha Chồng Lên"
 
 #. :src: bpy.types.CompositorNodeAlphaOver
 msgid "Overlay a foreground image onto a background image"
@@ -72959,7 +72959,7 @@ msgstr "Điều chỉnh độ sáng và độ tương phản"
 
 #. :src: bpy.types.CompositorNodeChannelMatte
 msgid "Channel Key"
-msgstr "Tách Nền theo Kênh"
+msgstr "Khóa Hóa theo Kênh"
 
 #. :src: bpy.types.CompositorNodeChannelMatte
 msgid "Create matte based on differences in color channels"
@@ -72967,7 +72967,7 @@ msgstr "Tạo màn chắn vẽ lồng dựa trên sự khác biệt trong các k
 
 #. :src: bpy.types.CompositorNodeChromaMatte
 msgid "Chroma Key"
-msgstr "Lọc Màu"
+msgstr "Khóa Hóa theo Sắc Độ"
 
 #. :src: bpy.types.CompositorNodeChromaMatte
 msgid "Create matte based on chroma values"
@@ -73004,7 +73004,7 @@ msgstr "Điều chỉnh màu sắc của hình ảnh, phân tách ra thành nhi�
 
 #. :src: bpy.types.CompositorNodeColorMatte
 msgid "Color Key"
-msgstr "Khóa Màu"
+msgstr "Khóa Hóa theo Màu"
 
 #. :src: bpy.types.CompositorNodeColorMatte
 msgid "Create matte using a given color, for green or blue screen footage"
@@ -73402,7 +73402,7 @@ msgstr "Tỷ Lệ Z"
 
 #. :src: bpy.types.CompositorNodeDefocus.z_scale
 msgid "Scale the Z input when not using a z-buffer, controls maximum blur designated by the color white or input value 1"
-msgstr "Tỷ lệ đầu vào Z, khi không sử dụng bộ đệm Z, để điều chế độ nhòe mờ tối đa được chỉ định bởi độ trắng của màu sắc, hoặc giá trị đầu vào bằng 1"
+msgstr "Đổi tỷ lệ đầu vào Z khi không sử dụng bộ đệm Z, điều khiển độ nhòe mờ tối đa được chỉ định bởi màu trắng hoặc giá trị đầu vào bằng 1"
 
 #. :src: bpy.types.CompositorNodeDenoise
 #. :src: bpy.types.CYCLES_RENDER_PT_sampling_render_denoise
@@ -73425,7 +73425,7 @@ msgstr "Làm mịn các vùng của một hình ảnh có nhiễu đáng chú ý
 
 #. :src: bpy.types.CompositorNodeDiffMatte
 msgid "Difference Key"
-msgstr "Khóa Hóa Hiệu"
+msgstr "Khóa Hóa theo Chênh Lệch"
 
 #. :src: bpy.types.CompositorNodeDiffMatte
 msgid "Produce a matte that isolates foreground content by comparing it with a reference background image"
@@ -73461,7 +73461,7 @@ msgstr "Tạo một dốc màu giữa hai màn chắn"
 
 #. :src: bpy.types.CompositorNodeEllipseMask
 msgid "Ellipse Mask"
-msgstr "Màn Chắn Lọc hình Elip"
+msgstr "Màn Chắn Lọc Hình Elip"
 
 #. :src: bpy.types.CompositorNodeEllipseMask
 msgid "Create elliptical mask suitable for use as a simple matte or vignette mask"
@@ -73492,7 +73492,7 @@ msgstr "Thêm hiệu ứng lóa ống kính (lens flares), sương mù (fog) và
 
 #. :src: bpy.types.CompositorNodeHueCorrect
 msgid "Hue Correct"
-msgstr "Chỉnh Sắc Màu"
+msgstr "Chỉnh Sắc Thái"
 
 #. :src: bpy.types.CompositorNodeHueCorrect
 msgid "Adjust hue, saturation, and value with a curve"
@@ -73511,7 +73511,7 @@ msgstr "Áp dụng sự biến hóa màu sắc trong mô hình màu HSV"
 
 #. :src: bpy.types.CompositorNodeIDMask
 msgid "ID Mask"
-msgstr "Chắn Lọc ID"
+msgstr "Màn Chắn Lọc ID"
 
 #. :src: bpy.types.CompositorNodeIDMask
 msgid "Create a matte from an object or material index pass"
@@ -73598,7 +73598,7 @@ msgstr "Tính toán giá trị trung bình và độ lệch chuẩn của các g
 
 #. :src: bpy.types.CompositorNodeLumaMatte
 msgid "Luminance Key"
-msgstr "Khóa về Độ Sáng (Luminance)"
+msgstr "Khóa về Độ Chói"
 
 #. :src: bpy.types.CompositorNodeLumaMatte
 msgid "Create a matte based on luminance (brightness) difference"
@@ -73974,7 +73974,7 @@ msgstr "Sinh tạo giá trị hệ số (từ 0.0 đến 1.0) giữa thời gian
 
 #. :src: bpy.types.CompositorNodeTonemap
 msgid "Tonemap"
-msgstr "Điều Chỉnh Sắc Thái"
+msgstr "Ánh Xạ Tông Màu"
 
 #. :src: bpy.types.CompositorNodeTonemap
 msgid "Map one set of colors to another in order to approximate the appearance of high dynamic range"
@@ -74229,7 +74229,7 @@ msgstr "'Đúng' khi cả hai nguồn đầu vào là sai"
 #. :src: bpy.types.MESH_OT_select_similar.compare:'EQUAL'
 #. :src: bpy.types.UV_OT_select_similar.compare:'EQUAL'
 msgid "Equal"
-msgstr "Bằng Nhau (EQ)"
+msgstr "Bằng Nhau"
 
 #. :src: bpy.types.FunctionNodeBooleanMath.operation:'XNOR'
 msgid "True when both inputs are equal (exclusive nor)"
@@ -79288,7 +79288,7 @@ msgstr "Logarit"
 #. :src: bpy.types.NODE_OT_nw_batch_change.operation:'LOGARITHM'
 #. :src: bpy.types.NODE_OT_nw_merge_nodes.mode:'LOGARITHM'
 msgid "Logarithm A base B"
-msgstr "Logarít A cơ số B"
+msgstr "Lôgarit A cơ số B"
 
 #. :src: bpy.types.ShaderNodeMath.operation:'SQRT'
 #. :src: bpy.types.TextureNodeMath.operation:'SQRT'
@@ -79450,7 +79450,7 @@ msgstr "Làm tròn số A thành số nguyên gần nhất. Dùng số lớn hơ
 #. :src: bpy.types.NODE_OT_nw_batch_change.operation:'FLOOR'
 #. :src: bpy.types.NODE_OT_nw_merge_nodes.mode:'FLOOR'
 msgid "The largest integer smaller than or equal A"
-msgstr "Số nguyên lớn nhất song nhỏ hơn hoặc bằng A"
+msgstr "Số nguyên lớn nhất mà nhỏ hơn hoặc bằng A"
 
 #. :src: bpy.types.ShaderNodeMath.operation:'CEIL'
 #. :src: bpy.types.ShaderNodeVectorMath.operation:'CEIL'
@@ -79466,7 +79466,7 @@ msgstr "Làm Tròn Lên"
 #. :src: bpy.types.NODE_OT_nw_batch_change.operation:'CEIL'
 #. :src: bpy.types.NODE_OT_nw_merge_nodes.mode:'CEIL'
 msgid "The smallest integer greater than or equal A"
-msgstr "Số nguyên nhỏ nhất song lớn hơn hoặc bằng A"
+msgstr "Số nguyên nhỏ nhất mà lớn hơn hoặc bằng A"
 
 #. :src: bpy.types.ShaderNodeMath.operation:'TRUNC'
 #. :src: bpy.types.TextureNodeMath.operation:'TRUNC'
@@ -79489,7 +79489,7 @@ msgstr "Phần Thập Phân"
 #. :src: bpy.types.NODE_OT_nw_batch_change.operation:'FRACT'
 #. :src: bpy.types.NODE_OT_nw_merge_nodes.mode:'FRACT'
 msgid "The fraction part of A"
-msgstr "Phần phân số của A"
+msgstr "Phần thập phân của A"
 
 #. :src: bpy.types.ShaderNodeMath.operation:'MODULO'
 #. :src: bpy.types.TextureNodeMath.operation:'MODULO'
@@ -120296,7 +120296,7 @@ msgstr "Màu Tô Phủ"
 #. :src: bpy.types.CyclesRenderSettings.pixel_filter_type
 #. :src: bpy.types.SpacePreferences.filter_type
 msgid "Filter Type"
-msgstr "Kiểu/Thể Loại Bộ/Thanh Lọc"
+msgstr "Loại Bộ Lọc"
 
 #. :src: bpy.types.SCULPT_OT_color_filter.type:'FILL'
 msgid "Fill with a specific color"
@@ -152831,7 +152831,7 @@ msgstr "Thường thì luôn luôn là 1, song có thể sử dụng như một 
 
 #. :src: bpy.types.SequencerTonemapModifierData.tonemap_type
 msgid "Tonemap Type"
-msgstr "Phương Pháp Điều Chỉnh Sắc Thái"
+msgstr "Phương Pháp Ánh Xạ Tông Màu"
 
 #. :src: bpy.types.SequencerTonemapModifierData.tonemap_type
 msgid "Tone mapping algorithm"
@@ -152840,7 +152840,7 @@ msgstr "Thuật toán ánh xạ tông màu"
 #. :src: bpy.types.SequencerTonemapModifierData.tonemap_type:'RD_PHOTORECEPTOR'
 #: source/blender/nodes/composite/nodes/node_composite_tone_map.cc:26
 msgid "R/D Photoreceptor"
-msgstr "Tế bào cảm nhận ánh sáng - R/D"
+msgstr "Tế Bào Cảm Nhận Ánh Sáng - R/D"
 
 #. :src: bpy.types.SequencerTonemapModifierData.tonemap_type:'RH_SIMPLE'
 #: source/blender/nodes/composite/nodes/node_composite_tone_map.cc:31
