@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-28 18:17+0000\n"
+"PO-Revision-Date: 2026-10-28 18:22+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -52179,7 +52179,7 @@ msgstr "Giới Hạn Hợp Nhất"
 
 #. :src: bpy.types.SolidifyModifier.nonmanifold_merge_threshold
 msgid "Distance within which degenerated geometry is merged"
-msgstr "Khoảng cách mà các hình học suy thoái sẽ được hợp nhất lại, nếu nằm trong đó"
+msgstr "Khoảng cách mà các hình học suy biến sẽ được hợp nhất lại, nếu nằm trong đó"
 
 #. :src: bpy.types.SolidifyModifier.nonmanifold_thickness_mode
 #: source/blender/modifiers/intern/MOD_solidify.c:113
@@ -52229,7 +52229,7 @@ msgstr "Lựa chọn thuật toán sử dụng"
 
 #. :src: bpy.types.SolidifyModifier.solidify_mode:'EXTRUDE'
 msgid "Output a solidified version of a mesh by simple extrusion"
-msgstr "Tạo một phiên bản đắp dày của khung lưới bằng phương pháp đẩy trồi đơn giản"
+msgstr "Xuất ra một phiên bản đắp dày của khung lưới bằng phương pháp đẩy trồi đơn giản"
 
 #. :src: bpy.types.SolidifyModifier.solidify_mode:'NON_MANIFOLD'
 msgid "Complex"
@@ -52255,7 +52255,7 @@ msgstr "Hệ Số Nhóm Điểm Đỉnh"
 #. :src: bpy.types.SolidifyModifier.thickness_vertex_group
 #. :src: bpy.types.WireframeModifier.thickness_vertex_group
 msgid "Thickness factor to use for zero vertex group influence"
-msgstr "Hệ số chiều dày sử dụng để tác động nhóm điểm đỉnh có trọng lượng bằng không"
+msgstr "Hệ số chiều dày sử dụng cho những nơi ảnh hưởng của nhóm điểm đỉnh bằng 0"
 
 #. :src: bpy.types.SolidifyModifier.use_even_offset
 msgid "Even Thickness"
@@ -52271,7 +52271,7 @@ msgstr "Các Mặt Phẳng Bẹt"
 
 #. :src: bpy.types.SolidifyModifier.use_flat_faces
 msgid "Make faces use the minimal vertex weight assigned to their vertices(ensures new faces remain parallel to their original ones, slow, disable when not needed)"
-msgstr "Bắt buộc mặt dùng quyền lượng đỉnh cực tiểu được chỉ định đến các đỉnh (giúp đỡ giữ mặt mới còn song song với mặt ban đầu. Chậm chạp, nên tắt nếu không cần dùng)"
+msgstr "Buộc các mặt sử dụng trọng số điểm đỉnh nhỏ nhất được ấn định cho các điểm đỉnh của chúng (đảm bảo các mặt mới vẫn song song với các mặt ban đầu, chậm, nên tắt đi khi không cần đến)"
 
 #. :src: bpy.types.SolidifyModifier.use_flip_normals
 #. :src: bpy.types.MESH_OT_extrude_context.use_normal_flip
@@ -52296,11 +52296,11 @@ msgstr "Tính toán các pháp tuyến để đạt được độ dày đồng 
 
 #. :src: bpy.types.SolidifyModifier.use_rim
 msgid "Fill Rim"
-msgstr "Phủ Kín Mép Viền"
+msgstr "Lấp Kín Mép Viền"
 
 #. :src: bpy.types.SolidifyModifier.use_rim
 msgid "Create edge loops between the inner and outer surfaces on face edges (slow, disable when not needed)"
-msgstr "Kiến Tạo các vòng cạnh giữa mặt trong và mặt ngoài của các cạnh mặt (chậm, nên tắt đi khi không cần đến)"
+msgstr "Kiến tạo các vòng cạnh giữa mặt trong và mặt ngoài của các cạnh mặt (chậm, nên tắt đi khi không cần đến)"
 
 #. :src: bpy.types.SolidifyModifier.use_rim_only
 msgid "Only Rim"
@@ -52352,15 +52352,15 @@ msgstr "Bộ Điều Chỉnh Biến Dạng Bề Mặt"
 
 #. :src: bpy.types.SurfaceDeformModifier.falloff
 msgid "Interpolation Falloff"
-msgstr "Suy giảm dần của nội suy"
+msgstr "Suy Giảm Dần của Nội Suy"
 
 #. :src: bpy.types.SurfaceDeformModifier.falloff
 msgid "Controls how much nearby polygons influence deformation"
-msgstr "Điều khiển lượng các đa giác lân cận tác động đến sự biến dạng bao nhiêu"
+msgstr "Điều khiển mức độ các đa giác lân cận tác động đến sự biến dạng"
 
 #. :src: bpy.types.SurfaceDeformModifier.is_bound
 msgid "Whether geometry has been bound to target mesh"
-msgstr "Hình học đã được liên kết với khung lưới hay chưa"
+msgstr "Hình học đã được liên kết với khung lưới mục tiêu hay chưa"
 
 #. :src: bpy.types.SurfaceDeformModifier.strength
 msgid "Strength of modifier deformations"
@@ -52504,12 +52504,12 @@ msgstr "Bộ Điều Chỉnh Phóng Chiếu UV"
 
 #. :src: bpy.types.UVProjectModifier
 msgid "UV projection modifier to set UVs from a projector"
-msgstr "Bộ điều chỉnh dự phóng UV để đặt các UV theo máy phóng chiếu"
+msgstr "Bộ điều chỉnh phóng chiếu UV để đặt các UV theo máy phóng chiếu"
 
 #. :src: bpy.types.UVProjectModifier.aspect_x
 #: scripts/startup/bl_ui/properties_output.py:125
 msgid "Aspect X"
-msgstr "Tỷ Lệ X"
+msgstr "Tỷ Lệ Tương Quan X"
 
 #. :src: bpy.types.UVProjectModifier.aspect_x
 msgid "Horizontal aspect ratio (only used for camera projectors)"
@@ -52517,7 +52517,7 @@ msgstr "Tỷ lệ tương quan theo chiều ngang (chỉ được sử dụng ch
 
 #. :src: bpy.types.UVProjectModifier.aspect_y
 msgid "Aspect Y"
-msgstr "Tỷ Lệ Y"
+msgstr "Tỷ Lệ Tương Quan Y"
 
 #. :src: bpy.types.UVProjectModifier.aspect_y
 msgid "Vertical aspect ratio (only used for camera projectors)"
@@ -52582,7 +52582,7 @@ msgstr "Tâm UV"
 
 #. :src: bpy.types.UVWarpModifier.center
 msgid "Center point for rotate/scale"
-msgstr "Điểm trung tâm cho sự xoay chiều/đổi tỷ lệ"
+msgstr "Điểm trung tâm để xoay chiều/đổi tỷ lệ"
 
 #. :src: bpy.types.UVWarpModifier.object_from
 #. :src: bpy.types.WarpModifier.object_from
@@ -52601,15 +52601,15 @@ msgstr "Đối Tượng Đích"
 
 #. :src: bpy.types.UVWarpModifier.offset
 msgid "2D Offset for the warp"
-msgstr "Dịch chuyển 2D trong bố trí kéo"
+msgstr "Độ dịch chuyển 2D cho biến dạng UV"
 
 #. :src: bpy.types.UVWarpModifier.rotation
 msgid "2D Rotation for the warp"
-msgstr "Xoay chiều 2D trong bố trí kéo"
+msgstr "Độ xoay chiều 2D cho biến dạng UV"
 
 #. :src: bpy.types.UVWarpModifier.scale
 msgid "2D Scale for the warp"
-msgstr "Tỷ lệ 2D trong bố trí kéo"
+msgstr "Mức đổi tỷ lệ 2D cho biến dạng UV"
 
 #. :src: bpy.types.UVWarpModifier.uv_layer
 #. :src: bpy.types.OBJECT_OT_bake.uv_layer
@@ -52623,32 +52623,32 @@ msgstr "Tên tầng lớp UV"
 
 #. :src: bpy.types.VertexWeightEditModifier
 msgid "WeightVG Edit Modifier"
-msgstr "Bộ Điều Chỉnh Biên Soạn Trọng Lượng NĐĐ"
+msgstr "Bộ Điều Chỉnh Biên Soạn Trọng Số Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.VertexWeightEditModifier
 msgid "Edit the weights of vertices in a group"
-msgstr "Biên soạn trọng lượng của các điểm đỉnh trong một nhóm (Nhóm Điểm Đỉnh : NĐĐ)"
+msgstr "Biên soạn trọng số của các điểm đỉnh trong một nhóm"
 
 #. :src: bpy.types.VertexWeightEditModifier.add_threshold
 msgid "Add Threshold"
-msgstr "Thêm Ngưỡng"
+msgstr "Ngưỡng Thêm Vào"
 
 #. :src: bpy.types.VertexWeightEditModifier.add_threshold
 msgid "Lower bound for a vertex's weight to be added to the vgroup"
-msgstr "Giới hạn dưới dành cho trọng lượng điểm đỉnh để cộng vào nhóm ĐĐ"
+msgstr "Giới hạn dưới dành cho trọng số điểm đỉnh để cộng vào nhóm điểm đỉnh"
 
 #. :src: bpy.types.VertexWeightEditModifier.default_weight
 msgid "Default Weight"
-msgstr "Trọng Lượng Mặc Định"
+msgstr "Trọng Số Mặc Định"
 
 #. :src: bpy.types.VertexWeightEditModifier.default_weight
 msgid "Default weight a vertex will have if it is not in the vgroup"
-msgstr "Trọng lượng mặc định cho một điểm đỉnh nếu nó không nằm trong nhóm ĐĐ"
+msgstr "Trọng số mặc định cho một điểm đỉnh nếu nó không nằm trong nhóm điểm đỉnh"
 
 #. :src: bpy.types.VertexWeightEditModifier.falloff_type
 #. :src: bpy.types.VertexWeightProximityModifier.falloff_type
 msgid "How weights are mapped to their new values"
-msgstr "Phương pháp ánh xạ trọng lượng thành các giá trị mới của chúng"
+msgstr "Phương pháp ánh xạ trọng số thành các giá trị mới của chúng"
 
 #. :src: bpy.types.VertexWeightEditModifier.falloff_type:'LINEAR'
 #. :src: bpy.types.VertexWeightProximityModifier.falloff_type:'LINEAR'
@@ -52705,7 +52705,7 @@ msgstr "Đảo Ngược Suy Giảm Dần"
 #. :src: bpy.types.VertexWeightEditModifier.invert_falloff
 #. :src: bpy.types.VertexWeightProximityModifier.invert_falloff
 msgid "Invert the resulting falloff weight"
-msgstr "Đảo ngược kết quả suy giảm dần của trọng lượng"
+msgstr "Đảo ngược kết quả suy giảm dần của trọng số"
 
 #. :src: bpy.types.VertexWeightEditModifier.invert_mask_vertex_group
 #. :src: bpy.types.VertexWeightMixModifier.invert_mask_vertex_group
@@ -52716,12 +52716,12 @@ msgstr "Đảo ngược ảnh hưởng chắn lọc của nhóm điểm đỉnh"
 #. :src: bpy.types.VertexWeightEditModifier.map_curve
 #. :src: bpy.types.VertexWeightProximityModifier.map_curve
 msgid "Mapping Curve"
-msgstr "Ánh Xạ Đường Cong"
+msgstr "Đường Cong Ánh Xạ"
 
 #. :src: bpy.types.VertexWeightEditModifier.map_curve
 #. :src: bpy.types.VertexWeightProximityModifier.map_curve
 msgid "Custom mapping curve"
-msgstr "Đường cong ánh xạ tùy biến"
+msgstr "Đường cong ánh xạ tùy chỉnh"
 
 #. :src: bpy.types.VertexWeightEditModifier.mask_constant
 #. :src: bpy.types.VertexWeightMixModifier.mask_constant
@@ -52751,7 +52751,7 @@ msgstr "Dùng tọa độ chất liệu nào để ánh xạ"
 #. :src: bpy.types.VertexWeightMixModifier.mask_tex_mapping:'LOCAL'
 #. :src: bpy.types.VertexWeightProximityModifier.mask_tex_mapping:'LOCAL'
 msgid "Use local generated coordinates"
-msgstr "Dùng tọa độ sinh tạo địa phương"
+msgstr "Sử dụng tọa độ sinh tạo cục bộ"
 
 #. :src: bpy.types.VertexWeightEditModifier.mask_tex_mapping:'GLOBAL'
 #. :src: bpy.types.VertexWeightMixModifier.mask_tex_mapping:'GLOBAL'
@@ -52763,7 +52763,7 @@ msgstr "Dùng tọa độ toàn cầu"
 #. :src: bpy.types.VertexWeightMixModifier.mask_tex_mapping:'OBJECT'
 #. :src: bpy.types.VertexWeightProximityModifier.mask_tex_mapping:'OBJECT'
 msgid "Use local generated coordinates of another object"
-msgstr "Dùng tọa độ sinh tạo địa phương của một đối tượng khác"
+msgstr "Sử dụng tọa độ sinh tạo cục bộ của một đối tượng khác"
 
 #. :src: bpy.types.VertexWeightEditModifier.mask_tex_mapping:'UV'
 #. :src: bpy.types.VertexWeightMixModifier.mask_tex_mapping:'UV'
@@ -52821,11 +52821,11 @@ msgstr "Bình thường hóa các trọng lượng kết quả (nếu không ch�
 
 #. :src: bpy.types.VertexWeightEditModifier.remove_threshold
 msgid "Remove Threshold"
-msgstr "Giới Hạn Loại Bỏ"
+msgstr "Ngưỡng Loại Bỏ"
 
 #. :src: bpy.types.VertexWeightEditModifier.remove_threshold
 msgid "Upper bound for a vertex's weight to be removed from the vgroup"
-msgstr "Giới hạn trên để loại bỏ một trọng lượng điểm đỉnh khỏi nhóm ĐĐ"
+msgstr "Giới hạn trên để loại bỏ một trọng số điểm đỉnh khỏi nhóm điểm đỉnh"
 
 #. :src: bpy.types.VertexWeightEditModifier.use_add
 #: source/blender/modifiers/intern/MOD_weightvgedit.c:325
@@ -52834,36 +52834,36 @@ msgstr "Cộng vào Nhóm"
 
 #. :src: bpy.types.VertexWeightEditModifier.use_add
 msgid "Add vertices with weight over threshold to vgroup"
-msgstr "Cộng các điểm đỉnh với trọng lượng trên giới hạn vào nhóm ĐĐ"
+msgstr "Cộng các điểm đỉnh với trọng số trên ngưỡng vào nhóm điểm đỉnh"
 
 #. :src: bpy.types.VertexWeightEditModifier.use_remove
 #: source/blender/modifiers/intern/MOD_weightvgedit.c:336
 msgid "Group Remove"
-msgstr "Loại Bỏ khỏi Nhóm"
+msgstr "Xóa khỏi Nhóm"
 
 #. :src: bpy.types.VertexWeightEditModifier.use_remove
 msgid "Remove vertices with weight below threshold from vgroup"
-msgstr "Loại bỏ các điểm đỉnh với trọng lượng dưới giới hạn ra khỏi nhóm ĐĐ"
+msgstr "Loại bỏ các điểm đỉnh với trọng số dưới ngưỡng ra khỏi nhóm điểm đỉnh"
 
 #. :src: bpy.types.VertexWeightMixModifier
 msgid "WeightVG Mix Modifier"
-msgstr "Bộ Điều Chỉnh Hòa Trộn Trọng Lượng Nhóm Điểm Đỉnh"
+msgstr "Bộ Điều Chỉnh Hòa Trộn Trọng Số Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.VertexWeightMixModifier.default_weight_a
 msgid "Default Weight A"
-msgstr "Trọng Lượng A Mặc Định"
+msgstr "Trọng Số A Mặc Định"
 
 #. :src: bpy.types.VertexWeightMixModifier.default_weight_a
 msgid "Default weight a vertex will have if it is not in the first A vgroup"
-msgstr "Trọng lượng mặc định một điểm đỉnh sẽ có nếu nó không ở trong nhóm điểm đỉnh A thứ nhất"
+msgstr "Trọng số mặc định một điểm đỉnh sẽ có nếu nó không ở trong nhóm điểm đỉnh A thứ nhất"
 
 #. :src: bpy.types.VertexWeightMixModifier.default_weight_b
 msgid "Default Weight B"
-msgstr "Trọng Lượng B Mặc Định"
+msgstr "Trọng Số B Mặc Định"
 
 #. :src: bpy.types.VertexWeightMixModifier.default_weight_b
 msgid "Default weight a vertex will have if it is not in the second B vgroup"
-msgstr "Trọng lượng mặc định một điểm đỉnh sẽ có nếu nó không ở trong nhóm điểm đỉnh B thứ hai"
+msgstr "Trọng số mặc định một điểm đỉnh sẽ có nếu nó không ở trong nhóm điểm đỉnh B thứ hai"
 
 #. :src: bpy.types.VertexWeightMixModifier.invert_vertex_group_a
 msgid "Invert Weights A"
@@ -52883,35 +52883,35 @@ msgstr "Đảo ngược ảnh hưởng của nhóm điểm đỉnh B"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_mode
 msgid "How weights from vgroup B affect weights of vgroup A"
-msgstr "Trọng lượng từ nhóm B tác động trọng lượng của nhóm A thế nào"
+msgstr "Trọng số từ nhóm B tác động trọng số của nhóm A thế nào"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_mode:'SET'
 msgid "Replace VGroup A's weights by VGroup B's ones"
-msgstr "Thay thế trọng lượng của nhóm A bằng trọng lượng của nhóm B"
+msgstr "Thay thế trọng số của nhóm A bằng trọng số của nhóm B"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_mode:'ADD'
 msgid "Add VGroup B's weights to VGroup A's ones"
-msgstr "Cộng trọng lượng của nhóm B vào trọng lượng của nhóm A"
+msgstr "Cộng trọng số của nhóm B vào trọng số của nhóm A"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_mode:'SUB'
 msgid "Subtract VGroup B's weights from VGroup A's ones"
-msgstr "Khấu Trừ trọng lượng của nhóm B khỏi trọng lượng của nhóm A"
+msgstr "Trừ trọng số của nhóm B khỏi trọng số của nhóm A"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_mode:'MUL'
 msgid "Multiply VGroup A's weights by VGroup B's ones"
-msgstr "Nhân trọng lượng của nhóm A với trọng lượng của nhóm B"
+msgstr "Nhân trọng số của nhóm A với trọng số của nhóm B"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_mode:'DIV'
 msgid "Divide VGroup A's weights by VGroup B's ones"
-msgstr "Chia trọng lượng của nhóm A cho trọng lượng của nhóm B"
+msgstr "Chia trọng số của nhóm A cho trọng số của nhóm B"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_mode:'DIF'
 msgid "Difference between VGroup A's and VGroup B's weights"
-msgstr "Hiệu của trọng lượng nhóm A và nhóm B"
+msgstr "Hiệu của trọng số nhóm A và nhóm B"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_mode:'AVG'
 msgid "Average value of VGroup A's and VGroup B's weights"
-msgstr "Giá trị trung bình của nhóm A và nhóm B"
+msgstr "Giá trị trung bình của trọng số nhóm A và nhóm B"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set
 msgid "Vertex Set"
@@ -52975,11 +52975,11 @@ msgstr "Tên của nhóm điểm đỉnh thứ nhì"
 
 #. :src: bpy.types.VertexWeightProximityModifier
 msgid "WeightVG Proximity Modifier"
-msgstr "Bộ Điều Chỉnh Khoảng Tiếp Cận của Trọng Lượng Nhóm Điểm Đỉnh"
+msgstr "Bộ Điều Chỉnh Khoảng Tiếp Cận của Trọng Số Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.VertexWeightProximityModifier
 msgid "Set the weights of vertices in a group from a target object's distance"
-msgstr "Đặt trọng lượng của các điểm đỉnh trong một nhóm dùng khoảng cách của một đối tượng đích"
+msgstr "Đặt trọng số của các điểm đỉnh trong một nhóm dùng khoảng cách của một đối tượng đích"
 
 #. :src: bpy.types.VertexWeightProximityModifier.max_dist
 msgid "Highest"
@@ -52987,7 +52987,7 @@ msgstr "Cao Nhất"
 
 #. :src: bpy.types.VertexWeightProximityModifier.max_dist
 msgid "Distance mapping to weight 1.0"
-msgstr "Ánh xạ khoảng cách thành trọng lượng 1.0"
+msgstr "Ánh xạ khoảng cách thành trọng số 1.0"
 
 #. :src: bpy.types.VertexWeightProximityModifier.min_dist
 msgid "Lowest"
@@ -52995,7 +52995,7 @@ msgstr "Thấp Nhất"
 
 #. :src: bpy.types.VertexWeightProximityModifier.min_dist
 msgid "Distance mapping to weight 0.0"
-msgstr "Ánh xạ khoảng cách thành trọng lượng 0.0"
+msgstr "Ánh xạ khoảng cách thành trọng số 0.0"
 
 #. :src: bpy.types.VertexWeightProximityModifier.proximity_geometry
 msgid "Proximity Geometry"
@@ -53003,7 +53003,7 @@ msgstr "Hình Học Tiếp Cận"
 
 #. :src: bpy.types.VertexWeightProximityModifier.proximity_geometry
 msgid "Use the shortest computed distance to target object's geometry as weight"
-msgstr "Dùng khoảng cách tính được ngắn nhất đến hình học của đối tượng mục tiêu làm trọng lượng"
+msgstr "Sử dụng khoảng cách tính được ngắn nhất đến hình học của đối tượng mục tiêu làm trọng số"
 
 #. :src: bpy.types.VertexWeightProximityModifier.proximity_geometry:'VERTEX'
 msgid "Compute distance to nearest vertex"
