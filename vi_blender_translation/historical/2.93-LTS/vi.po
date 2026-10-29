@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-29 11:12+0000\n"
+"PO-Revision-Date: 2026-10-29 11:17+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -58437,7 +58437,7 @@ msgstr "Kích Thước Phông Trên Nhãn Hiệu"
 
 #. :src: bpy.types.NodeFrame.label_size
 msgid "Font size to use for displaying the label"
-msgstr "Kích thước phông sử dụng để hiển thị nhãn hiệu"
+msgstr "Kích thước phông sử dụng để hiển thị nhãn"
 
 #. :src: bpy.types.NodeFrame.shrink
 msgid "Shrink the frame to minimal bounding box"
@@ -58482,7 +58482,7 @@ msgstr "Duy Cục Bộ"
 
 #. :src: bpy.types.ShaderNodeAmbientOcclusion.only_local
 msgid "Only consider the object itself when computing AO"
-msgstr "Chỉ cân nhắc bản thân đối tượng khi tính toán AO (Ambient Occlusions: Độ Che Khuất Ánh Sáng Môi Trường)"
+msgstr "Chỉ cân nhắc bản thân đối tượng khi tính toán AO (Ambient Occlusion: Độ Che Khuất Ánh Sáng Môi Trường)"
 
 #. :src: bpy.types.ShaderNodeAmbientOcclusion.samples
 #. :src: bpy.types.ShaderNodeBevel.samples
@@ -58533,7 +58533,7 @@ msgstr "Vật Đen"
 
 #. :src: bpy.types.ShaderNodeBrightContrast
 msgid "Bright Contrast"
-msgstr "Độ Tương Phản/Độ Sáng"
+msgstr "Độ Sáng và Độ Tương Phản"
 
 #. :src: bpy.types.ShaderNodeBsdfAnisotropic
 msgid "Anisotropic BSDF"
@@ -58654,7 +58654,7 @@ msgstr "BSDF Khúc Xạ"
 
 #. :src: bpy.types.ShaderNodeBsdfToon
 msgid "Toon BSDF"
-msgstr "BSDF Hoạt Họa"
+msgstr "BSDF Minh Họa"
 
 #. :src: bpy.types.ShaderNodeBsdfTranslucent
 msgid "Translucent BSDF"
@@ -58703,7 +58703,7 @@ msgstr "Nhóm Tô Bóng Tùy Chỉnh"
 
 #. :src: bpy.types.ShaderNodeCustomGroup
 msgid "Custom Shader Group Node for Python nodes"
-msgstr "Nhóm Tô Bóng Tùy Chỉnh dành cho các nút Python"
+msgstr "Nút Nhóm Tô Bóng Tùy Chỉnh dành cho các nút Python"
 
 #. :src: bpy.types.ShaderNodeDisplacement.space
 #. :src: bpy.types.ShaderNodeVectorDisplacement.space
@@ -58747,7 +58747,7 @@ msgstr "Thông Tin về Tóc"
 
 #. :src: bpy.types.ShaderNodeLayerWeight
 msgid "Layer Weight"
-msgstr "Trọng Lượng Tầng"
+msgstr "Trọng Số Tầng Lớp"
 
 #. :src: bpy.types.ShaderNodeLightFalloff
 msgid "Light Falloff"
@@ -58775,7 +58775,7 @@ msgstr "Biến hóa một điểm"
 #. :src: bpy.types.ShaderNodeMapping.vector_type:'TEXTURE'
 #. :src: bpy.types.TexMapping.vector_type:'TEXTURE'
 msgid "Transform a texture by inverse mapping the texture coordinate"
-msgstr "Biến hóa một chất liệu bằng cách ánh xạ đảo ngược tọa độ chất liệu"
+msgstr "Biến hóa một chất liệu bằng cách ánh xạ nghịch đảo tọa độ chất liệu"
 
 #. :src: bpy.types.ShaderNodeMapping.vector_type:'VECTOR'
 #. :src: bpy.types.TexMapping.vector_type:'VECTOR'
@@ -58785,11 +58785,11 @@ msgstr "Biến hóa một vectơ chỉ hướng. Không quan tâm vị trí"
 #. :src: bpy.types.ShaderNodeMapping.vector_type:'NORMAL'
 #. :src: bpy.types.TexMapping.vector_type:'NORMAL'
 msgid "Transform a unit normal vector. Location is ignored"
-msgstr "Biến hóa một vectơ đơn vị hóa. Không quan tâm vị trí"
+msgstr "Biến hóa một vectơ pháp tuyến đơn vị. Không quan tâm vị trí"
 
 #. :src: bpy.types.ShaderNodeMixRGB
 msgid "MixRGB"
-msgstr "Pha Trộn RGB"
+msgstr "Hòa Trộn RGB"
 
 #. :src: bpy.types.ShaderNodeMixShader
 msgid "Mix Shader"
@@ -58847,7 +58847,7 @@ msgstr "Tên của AOV mà đầu ra này viết vào"
 
 #. :src: bpy.types.ShaderNodeOutputLight
 msgid "Light Output"
-msgstr "Đầu Ra Ánh Sáng"
+msgstr "Đầu Ra Đèn"
 
 #. :src: bpy.types.ShaderNodeOutputLight.is_active_output
 #. :src: bpy.types.ShaderNodeOutputLineStyle.is_active_output
