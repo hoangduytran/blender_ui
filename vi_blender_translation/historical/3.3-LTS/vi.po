@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-29 20:51+0000\n"
+"PO-Revision-Date: 2026-10-29 20:56+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -77040,7 +77040,7 @@ msgstr "Áp Dụng Biến Hóa"
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_space_transform
 #. :src: bpy.types.IMPORT_SCENE_OT_fbx.bake_space_transform
 msgid "Bake space transform into object data, avoids getting unwanted rotations to objects when target space is not aligned with Blender's space (WARNING! experimental option, use at own risks, known broken with armatures/animations)"
-msgstr "Nướng biến hóa không gian vào dữ liệu đối tượng hòng tránh gặp phải những sự xoay chiều không mong muốn đối với các đối tượng khi không gian đích không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm. Nếu sử dụng nó thì bản thân phải tự gánh lấy mọi rủi ro nguy hiểm. Đã từng biết có sự hư hoại xảy ra đối với cốt/hoạt họa)"
+msgstr "Nướng biến hóa không gian vào dữ liệu đối tượng, hòng tránh gặp phải những xoay chiều không mong muốn, đối với các đối tượng khi không gian đích không căn chỉnh với không gian của Blender (CẢNH BÁO! đây là tùy chọn thử nghiệm. Nếu sử dụng nó thì bản thân phải tự gánh lấy mọi rủi ro nguy hiểm. Đã từng biết có sự hư hoại xảy ra đối với khung rối/hoạt họa)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.batch_mode:'OFF'
 msgid "Active scene to file"
@@ -77060,7 +77060,7 @@ msgstr "Bộ Sưu Tập Cảnh"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.batch_mode:'SCENE_COLLECTION'
 msgid "Each collection (including master, non-data-block ones) of each scene as a file, including content from children collections"
-msgstr "Mỗi bộ sưu tập (bao gồm cả các bộ sưu tập chính, không phải khối dữ liệu) của một cảnh là một tập tin, bao gồm cả nội dung của các bộ sưu tập con cái"
+msgstr "Mỗi bộ sưu tập (bao gồm cả các bộ sưu tập chính, không phải khối dữ liệu) của mỗi cảnh là một tập tin, bao gồm cả nội dung của các bộ sưu tập con cái"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.batch_mode:'ACTIVE_SCENE_COLLECTION'
 msgid "Active Scene Collections"
@@ -77089,7 +77089,7 @@ msgstr "Làm Mịn"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.mesh_smooth_type
 msgid "Export smoothing information (prefer 'Normals Only' option if your target importer understand split normals)"
-msgstr "Xuất thông tin làm mịn (nên dùng tùy chọn 'Duy Pháp Tuyến' nếu bộ nhập đích của bạn hiểu được Tách Phân Pháp Tuyến)"
+msgstr "Xuất khẩu thông tin làm mịn (nên dùng tùy chọn 'Duy Pháp Tuyến' nếu trình nhập khẩu đích của bạn hiểu được Tách Phân Pháp Tuyến)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.mesh_smooth_type:'OFF'
 msgid "Normals Only"
@@ -77097,7 +77097,7 @@ msgstr "Duy Pháp Tuyến"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.mesh_smooth_type:'OFF'
 msgid "Export only normals instead of writing edge or face smoothing data"
-msgstr "Chỉ Xuất Khẩu các pháp tuyến thôi, thay vì ghi dữ liệu làm mịn cạnh hoặc mặt"
+msgstr "Chỉ xuất khẩu các pháp tuyến thôi, thay vì ghi dữ liệu làm mịn cạnh hoặc mặt"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.mesh_smooth_type:'FACE'
 msgid "Write face smoothing"
@@ -77148,7 +77148,7 @@ msgstr "Chế Độ Đường Dẫn"
 #. :src: bpy.types.EXPORT_SCENE_OT_x3d.path_mode
 #. :src: bpy.types.WM_OT_obj_export.path_mode
 msgid "Method used to reference paths"
-msgstr "Phương pháp sử dụng để đối chiếu các đường dẫn"
+msgstr "Phương pháp sử dụng để tham chiếu các đường dẫn"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.path_mode:'AUTO'
 #. :src: bpy.types.EXPORT_SCENE_OT_obj.path_mode:'AUTO'
@@ -77245,7 +77245,7 @@ msgstr "Bộ Sưu Tập đang Hoạt Động"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_active_collection
 msgid "Export only objects from the active collection (and its children)"
-msgstr "Duy Xuất Khẩu các đối tượng từ bộ sưu tập đang hoạt động (và các con cái của nó)"
+msgstr "Chỉ xuất khẩu các đối tượng từ bộ sưu tập đang hoạt động (và các con cái của nó)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_armature_deform_only
 msgid "Only Deform Bones"
@@ -77257,11 +77257,11 @@ msgstr "Chỉ ghi các xương biến dạng (và cả những xương không bi
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_batch_own_dir
 msgid "Batch Own Dir"
-msgstr "Đồng Loạt Tạo Thư Mục Cá Nhân"
+msgstr "Đồng Loạt Tạo Thư Mục Riêng"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_batch_own_dir
 msgid "Create a dir for each exported file"
-msgstr "Kiến Tạo một thư mục cho mỗi tập tin xuất khẩu"
+msgstr "Tạo một thư mục cho mỗi tập tin xuất khẩu"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_custom_props
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_extras
@@ -77302,7 +77302,7 @@ msgstr "Tính Chất Tùy Chỉnh"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_custom_props
 msgid "Export custom properties"
-msgstr "Xuất Khẩu các tính chất tùy chỉnh"
+msgstr "Xuất khẩu các tính chất tùy chỉnh"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_mesh_edges
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.use_mesh_edges
@@ -77312,7 +77312,7 @@ msgstr "Các Cạnh Rời Rạc"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_mesh_edges
 msgid "Export loose edges (as two-vertices polygons)"
-msgstr "Xuất Khẩu các cạnh rời rạc (tựa như các đa giác có hai điểm đỉnh)"
+msgstr "Xuất khẩu các cạnh rời rạc (tựa như các đa giác có hai điểm đỉnh)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_mesh_modifiers
 msgid "Apply modifiers to mesh objects (except Armature ones) - WARNING: prevents exporting shape keys"
@@ -77332,7 +77332,7 @@ msgstr "Dùng Siêu Dữ Liệu"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_selection
 msgid "Export selected and visible objects only"
-msgstr "Duy Xuất Khẩu những đối tượng đã chọn và nhìn thấy được mà thôi"
+msgstr "Chỉ xuất khẩu những đối tượng đã chọn và nhìn thấy được mà thôi"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_space_transform
 msgid "Use Space Transform"
@@ -77348,7 +77348,7 @@ msgstr "Xuất Khẩu Bề Mặt Phân Hóa"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_subsurf
 msgid "Export the last Catmull-Rom subdivision modifier as FBX subdivision (does not apply the modifier even if 'Apply Modifiers' is enabled)"
-msgstr "Xuất Khẩu bộ điều chỉnh phân hóa Catmull-Rom cuối cùng thành phân hóa FBX (không áp dụng bộ điều chỉnh, ngay cả khi 'Áp Dụng Bộ Điều Chỉnh' được bật đi chăng nữa)"
+msgstr "Xuất khẩu bộ điều chỉnh phân hóa Catmull-Rom cuối cùng thành phân hóa FBX (không áp dụng bộ điều chỉnh, ngay cả khi 'Áp Dụng Bộ Điều Chỉnh' được bật đi chăng nữa)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_triangles
 #. :src: bpy.types.EXPORT_SCENE_OT_obj.use_triangles
@@ -77382,7 +77382,7 @@ msgstr "Xuất Khẩu glTF 2.0"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf
 msgid "Export scene as glTF 2.0 file"
-msgstr "Xuất Khẩu cảnh ra tập tin glTF 2.0"
+msgstr "Xuất khẩu cảnh ra tập tin glTF 2.0"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_all_influences
 msgid "Include All Bone Influences"
@@ -77390,7 +77390,7 @@ msgstr "Bao Gồm Toàn Bộ các Ảnh Hưởng của Xương"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_all_influences
 msgid "Allow >4 joint vertex influences. Models may appear incorrectly in many viewers"
-msgstr "Cho hơn 4 sự ảnh hưởng của đỉnh khớp. Mô hình có thể hiện không đúng trong nhiều phần mềm hiển thị"
+msgstr "Cho phép >4 ảnh hưởng của khớp lên mỗi điểm đỉnh. Các mô hình có thể hiển thị không đúng trong nhiều trình xem duyệt"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_anim_single_armature
 msgid "Export all Armature Actions"
@@ -77402,7 +77402,7 @@ msgstr "Xuất khẩu toàn bộ các hành động, kết buộc vào đơn th�
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_animations
 msgid "Exports active actions and NLA tracks as glTF animations"
-msgstr "Xuất Khẩu các hành động đang hoạt động và các rãnh NLA làm hoạt họa glTF"
+msgstr "Xuất khẩu các hành động đang hoạt động và các rãnh NLA làm hoạt họa glTF"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_apply
 msgid "Apply modifiers (excluding Armatures) to mesh objects -WARNING: prevents exporting shape keys"
@@ -77410,11 +77410,11 @@ msgstr "Áp dụng các bộ điều chỉnh (ngoại trừ Khung Rối) vào đ
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_cameras
 msgid "Export cameras"
-msgstr "Xuất Khẩu Máy Quay Phim"
+msgstr "Xuất khẩu các máy quay phim"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_colors
 msgid "Export vertex colors with meshes"
-msgstr "Xuất màu đỉnh với mạng lưới"
+msgstr "Xuất khẩu màu điểm đỉnh cùng với các khung lưới"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_copyright
 msgid "Copyright"
@@ -77426,11 +77426,11 @@ msgstr "Bản quyền hợp pháp và các điều kiện dành cho mô hình"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_current_frame
 msgid "Use Current Frame"
-msgstr "Sử Dụng Bức Ảnh Hiện Tại"
+msgstr "Sử Dụng Khung Hình Hiện Tại"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_current_frame
 msgid "Export the scene in the current animation frame"
-msgstr "Xuất cảnh trong bức ảnh hiện tại"
+msgstr "Xuất khẩu cảnh tại khung hình hoạt họa hiện tại"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_def_bones
 msgid "Export Deformation Bones Only"
@@ -77454,11 +77454,11 @@ msgstr "Bit lượng tử hóa tổng quát"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_generic_quantization
 msgid "Quantization bits for generic coordinate values like weights or joints (0 = no quantization)"
-msgstr "Bit lượng tử hóa cho các giá trị tọa độ như quyền lượng hay khớp (0 = không lượng tử hóa)"
+msgstr "Bit lượng tử hóa cho các giá trị tọa độ tổng quát như trọng số hay khớp (0 = không lượng tử hóa)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_mesh_compression_enable
 msgid "Draco mesh compression"
-msgstr "Phương pháp nén mạng lưới Draco"
+msgstr "Phương pháp nén khung lưới Draco"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_mesh_compression_enable
 msgid "Compress mesh using Draco"
@@ -77470,11 +77470,11 @@ msgstr "Mức nén"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_mesh_compression_level
 msgid "Compression level (0 = most speed, 6 = most compression, higher values currently not supported)"
-msgstr "Mức độ nén (0 = tốc độ nhanh chóng, 6=nén nhiều nhất, những giá trị cao hơn thì hiện giờ chưa hỗ trợ)"
+msgstr "Mức độ nén (0 = tốc độ nhanh nhất, 6 = nén nhiều nhất, những giá trị cao hơn thì hiện giờ chưa hỗ trợ)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_normal_quantization
 msgid "Normal quantization bits"
-msgstr "Bit lượng tử hóa bình thường"
+msgstr "Bit lượng tử hóa pháp tuyến"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_draco_normal_quantization
 msgid "Quantization bits for normal values (0 = no quantization)"
@@ -77498,7 +77498,7 @@ msgstr "Số bit lượng tử hóa dành cho các giá trị tọa độ chất
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_extras
 msgid "Export custom properties as glTF extras"
-msgstr "Xuất Khẩu các tính chất tùy chỉnh như các bổ sung của glTF"
+msgstr "Xuất khẩu các tính chất tùy chỉnh như các bổ sung của glTF"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_force_sampling
 msgid "Always Sample Animations"
@@ -77510,7 +77510,7 @@ msgstr "Áp dụng quá trình lấy mẫu vật vào toàn bộ các hoạt h�
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_format
 msgid "Output format and embedding options. Binary is most efficient, but JSON (embedded or separate) may be easier to edit later"
-msgstr "Định dạng ngõ ra và tùy chọn nhét đồ. Nhị phận có hiệu qủa cao nhất, nhưng JSON (được nhét vào hay để riêng) có lẽ dễ biên tập hơn trong tương lai"
+msgstr "Định dạng đầu ra và các tùy chọn nhúng. Định dạng nhị phân có hiệu quả cao nhất, nhưng JSON (được nhúng vào hay để riêng biệt) có lẽ dễ biên tập hơn sau này"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_format:'GLB'
 msgid "glTF Binary (.glb)"
@@ -77518,11 +77518,11 @@ msgstr "glTF Dạng Nhị Phân (.glb)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_format:'GLB'
 msgid "Exports a single file, with all data packed in binary form. Most efficient and portable, but more difficult to edit later"
-msgstr "Xuất khẩu ra một đơn tập tin, với toàn bộ dữ liệu được đóng gói dưới dạng nhị phân. Đây là phương pháp hiệu quả và linh hoạt nhất, song sẽ khó chỉnh sửa hơn sau này"
+msgstr "Xuất khẩu ra một đơn tập tin, với toàn bộ dữ liệu được đóng gói dưới dạng nhị phân. Đây là phương pháp hiệu quả và dễ di chuyển nhất, song sẽ khó chỉnh sửa hơn sau này"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_format:'GLTF_SEPARATE'
 msgid "glTF Separate (.gltf + .bin + textures)"
-msgstr "glTF Tách Rời (.gltf + .bin + chất liệu)"
+msgstr "glTF Riêng Biệt (.gltf + .bin + chất liệu)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_format:'GLTF_SEPARATE'
 msgid "Exports multiple files, with separate JSON, binary and texture data. Easiest to edit later"
