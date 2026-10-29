@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-10-29 21:38+0000\n"
+"PO-Revision-Date: 2026-10-29 21:43+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -90689,7 +90689,7 @@ msgstr "Các Khoảng Ngắt Quãng Tùy Chỉnh"
 
 #. :src: bpy.types.GPENCIL_OT_convert.timing_mode:'CUSTOMGAP'
 msgid "Use the original timing, but with custom gap lengths (in frames)"
-msgstr "Dùng sự bố trí thời gian gốc, song với phân khoảng tùy chọn (trong đơn vị khung hình)"
+msgstr "Sử dụng sự bố trí thời gian gốc, song với phân khoảng tùy chỉnh (trong đơn vị khung hình)"
 
 #. :src: bpy.types.GPENCIL_OT_convert.type
 msgid "Which type of curve to convert to"
@@ -90697,7 +90697,7 @@ msgstr "Thể loại đường cong để chuyển đổi thành"
 
 #. :src: bpy.types.GPENCIL_OT_convert.type:'PATH'
 msgid "Animation path"
-msgstr "Đường chuyển động của hoạt họa"
+msgstr "Đường dẫn cho hoạt họa"
 
 #. :src: bpy.types.GPENCIL_OT_convert.type:'CURVE'
 #, fuzzy
@@ -90723,15 +90723,15 @@ msgstr "Liệu có kết nối các nét vẽ với các đoạn có bán kính 
 
 #. :src: bpy.types.GPENCIL_OT_convert.use_normalize_weights
 msgid "Normalize Weight"
-msgstr "Bình Thường Hóa Trọng Lượng"
+msgstr "Bình Thường Hóa Trọng Số"
 
 #. :src: bpy.types.GPENCIL_OT_convert.use_normalize_weights
 msgid "Normalize weight (set from stroke width)"
-msgstr "Bình thường hóa trọng lượng (lấy từ chiều rộng của nét)"
+msgstr "Bình thường hóa trọng số (lấy từ chiều rộng của nét)"
 
 #. :src: bpy.types.GPENCIL_OT_convert.use_realtime
 msgid "Whether the path control curve reproduces the drawing in realtime, starting from Start Frame"
-msgstr "Liệu đường cong điều khiển đường chuyển động có tái tạo lại bản vẽ trong thời gian thực, bắt đầu từ Khung Hình Đầu, hay không"
+msgstr "Liệu đường cong điều khiển đường dẫn có tái tạo lại bản vẽ trong thời gian thực, bắt đầu từ Khung Hình Đầu, hay không"
 
 #. :src: bpy.types.GPENCIL_OT_convert.use_timing_data
 msgid "Has Valid Timing"
@@ -90739,15 +90739,15 @@ msgstr "Có Thời Gian Bố Trí Hợp Lệ"
 
 #. :src: bpy.types.GPENCIL_OT_convert.use_timing_data
 msgid "Whether the converted Grease Pencil layer has valid timing data (internal use)"
-msgstr "Liệu tầng Bút Chì Dầu được chuyển đổi có dữ liệu bố trí thời gian hợp lệ hay không (sử dụng nội bộ)"
+msgstr "Liệu tầng lớp Bút Chì Dầu được chuyển đổi có dữ liệu bố trí thời gian hợp lệ hay không (sử dụng nội bộ)"
 
 #. :src: bpy.types.GPENCIL_OT_convert_old_files
 msgid "Convert 2.7x grease pencil files to 2.80"
-msgstr "Chuyển đổi Bút Chì Dầu của 2.7x sang 2.80"
+msgstr "Chuyển đổi các tập tin Bút Chì Dầu 2.7x sang 2.80"
 
 #. :src: bpy.types.GPENCIL_OT_convert_old_files.annotation
 msgid "Convert to Annotations"
-msgstr "Chuyển Đổi sang thành Chú Thích"
+msgstr "Chuyển Đổi thành Chú Thích"
 
 #. :src: bpy.types.GPENCIL_OT_copy
 #. :src: bpy.types.GREASE_PENCIL_OT_copy
@@ -90794,7 +90794,7 @@ msgstr "Xóa khung hình đang hoạt động"
 #: scripts/startup/bl_ui/space_view3d.py:8478
 msgctxt "Operator"
 msgid "Dissolve"
-msgstr "Tiêu Hủy"
+msgstr "Hòa Tan"
 
 #. :src: bpy.types.GPENCIL_OT_dissolve
 #. :src: bpy.types.GREASE_PENCIL_OT_dissolve
@@ -90857,15 +90857,15 @@ msgstr "Vẽ một nét mới trong Đối tượng Bút Chì Dầu đang hoạt
 
 #. :src: bpy.types.GPENCIL_OT_draw.disable_fill
 msgid "No Fill Areas"
-msgstr "Không Tô Kín Khu Vực"
+msgstr "Không Tô Phủ Kín các Vùng"
 
 #. :src: bpy.types.GPENCIL_OT_draw.disable_fill
 msgid "Disable fill to use stroke as fill boundary"
-msgstr "Tắt khả năng tô kín để sử dụng các nét vẽ như đường ranh giới tô kín"
+msgstr "Tắt tô phủ kín để sử dụng nét vẽ làm ranh giới tô phủ kín"
 
 #. :src: bpy.types.GPENCIL_OT_draw.disable_stabilizer
 msgid "No Stabilizer"
-msgstr "Không có Trình Ổn Định Hóa"
+msgstr "Không Dùng Bộ Ổn Định Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_draw.disable_straight
 msgid "No Straight lines"
@@ -90877,7 +90877,7 @@ msgstr "Tắt khóa hóa đối với các đường thẳng"
 
 #. :src: bpy.types.GPENCIL_OT_draw.guide_last_angle
 msgid "Speed guide angle"
-msgstr "Góc độ của hướng dẫn nhanh"
+msgstr "Góc của Đường Hướng Dẫn Vẽ Nhanh"
 
 #. :src: bpy.types.GPENCIL_OT_draw.mode:'ERASER'
 msgid "Erase Grease Pencil strokes"
