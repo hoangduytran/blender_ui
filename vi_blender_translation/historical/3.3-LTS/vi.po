@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-29 19:12+0000\n"
+"PO-Revision-Date: 2026-10-29 19:27+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -73446,7 +73446,7 @@ msgstr "Bật/Tắt Khóa vào Lựa Chọn"
 
 #. :src: bpy.types.CLIP_OT_lock_selection_toggle
 msgid "Toggle Lock Selection option of the current clip editor"
-msgstr "Bật/tắt tùy chọn Khóa Lựa Chọn (không cho phép lựa chọn) của trình biên soạn hiện tại"
+msgstr "Bật/tắt tùy chọn Khóa Lựa Chọn của trình biên soạn đoạn phim hiện tại"
 
 #. :src: bpy.types.CLIP_OT_lock_tracks
 #: scripts/startup/bl_ui/space_clip.py:1625
@@ -73478,7 +73478,7 @@ msgstr "Mở khóa cho các giám sát được chọn"
 
 #. :src: bpy.types.CLIP_OT_lock_tracks.action:'TOGGLE'
 msgid "Toggle locked flag for selected tracks"
-msgstr "Đảo lật cờ hiệu thông báo tình trạng khóa của giám sát được chọn"
+msgstr "Bật/tắt cờ hiệu thông báo tình trạng khóa của giám sát được chọn"
 
 #. :src: bpy.types.CLIP_OT_mode_set
 msgctxt "Operator"
@@ -73497,7 +73497,7 @@ msgstr "Hiển thị các công cụ giám sát và giải nghiệm"
 #. :src: bpy.types.CLIP_OT_mode_set.mode:'MASK'
 #. :src: bpy.types.SpaceClipEditor.mode:'MASK'
 msgid "Show mask editing tools"
-msgstr "Hiển thị các công cụ biên soạn chắn lọc"
+msgstr "Hiển thị các công cụ biên soạn màn chắn lọc"
 
 #. :src: bpy.types.CLIP_OT_new_image_from_plane_marker
 msgctxt "Operator"
@@ -73515,7 +73515,7 @@ msgstr "Mở Đoạn Phim"
 
 #. :src: bpy.types.CLIP_OT_open
 msgid "Load a sequence of frames or a movie file"
-msgstr "Đọc một trình tự khung hình hoặc một tập tin phim"
+msgstr "Nạp một trình tự khung hình hoặc một tập tin phim"
 
 #. :src: bpy.types.CLIP_OT_open.files
 #. :src: bpy.types.IMAGE_OT_open.files
@@ -73571,11 +73571,11 @@ msgstr "Nạp sẵn các khung hình từ đĩa để chơi/giám sát được 
 #. :src: bpy.types.SEQUENCER_OT_rebuild_proxy
 msgctxt "Operator"
 msgid "Rebuild Proxy and Timecode Indices"
-msgstr "Tái Dựng Chỉ Số của Đại Diện và Mã Thời Gian"
+msgstr "Tái Dựng Bản Đại Diện và Chỉ Số Mã Thời Gian"
 
 #. :src: bpy.types.CLIP_OT_rebuild_proxy
 msgid "Rebuild all selected proxies and timecode indices in the background"
-msgstr "Tái dựng toàn bộ các chỉ số của đại diện và mã thời gian được chọn ngầm ở sau nền"
+msgstr "Tái dựng toàn bộ các bản đại diện và chỉ số mã thời gian được chọn ở chế độ nền"
 
 #. :src: bpy.types.CLIP_OT_refine_markers
 msgctxt "Operator"
@@ -73584,7 +73584,7 @@ msgstr "Tinh Chỉnh Dấu Mốc"
 
 #. :src: bpy.types.CLIP_OT_refine_markers
 msgid "Refine selected markers positions by running the tracker from track's reference to current frame"
-msgstr "Tinh chỉnh các dấu mốc được chọn bằng cách vận hành giám sát từ điểm đối chiếu của giám sát đến khung hình hiện tại"
+msgstr "Tinh chỉnh vị trí của các dấu mốc được chọn bằng cách vận hành giám sát từ điểm đối chiếu của giám sát đến khung hình hiện tại"
 
 #. :src: bpy.types.CLIP_OT_refine_markers.backwards
 #. :src: bpy.types.CLIP_OT_track_markers.backwards
@@ -73667,7 +73667,7 @@ msgstr "Những Giám Sát đã Truy Lùng"
 
 #. :src: bpy.types.CLIP_OT_select_grouped.group:'TRACKED'
 msgid "Select all tracked tracks"
-msgstr "Chọn toàn bộ các giám sát đã truy lùng"
+msgstr "Chọn toàn bộ các giám sát đã được theo dõi"
 
 #. :src: bpy.types.CLIP_OT_select_grouped.group:'LOCKED'
 msgid "Locked Tracks"
@@ -73717,7 +73717,7 @@ msgstr "Đặt Trục"
 
 #. :src: bpy.types.CLIP_OT_set_axis
 msgid "Set direction of scene axis rotating camera (or its parent if present) and assume selected track lies on real axis, joining it with the origin"
-msgstr "Đặt hướng cho máy quay phim xoay chiều trên trục của cảnh (hay phụ huynh của nó, nếu có) và giả định rằng giám sát được chọn nằm trên trục thực, hội nhập nó với tọa độ gốc"
+msgstr "Đặt hướng của trục cảnh bằng cách xoay máy quay phim (hoặc Phụ Huynh của nó nếu có), giả định rằng dấu giám sát được chọn nằm trên một trục thực nối nó với gốc tọa độ"
 
 #. :src: bpy.types.CLIP_OT_set_axis.axis
 msgid "Axis to use to align bundle along"
