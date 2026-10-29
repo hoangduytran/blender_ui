@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-10-29 20:31+0000\n"
+"PO-Revision-Date: 2026-10-29 20:36+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -96670,7 +96670,7 @@ msgstr "Áp Dụng Biến Đổi Tỷ Lệ"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.apply_scale_options
 msgid "How to apply custom and units scalings in generated FBX file (Blender uses FBX scale to detect units on import, but many other applications do not handle the same way)"
-msgstr "Phương pháp áp dụng tỷ lệ tùy biến và thang đo trong các tập tin FBX được sinh tạo (Blender sử dụng thang đo của FBX để phát hiện đơn vị đo lường trong khi nhập liệu, song nhiều trình ứng dụng khác không xử lý theo cùng một cách)"
+msgstr "Phương pháp áp dụng tỷ lệ tùy chỉnh và thang đo trong các tập tin FBX sinh tạo (Blender sử dụng thang đo của FBX để phát hiện đơn vị đo lường khi nhập khẩu, song nhiều trình ứng dụng khác không xử lý theo cùng một cách)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.apply_scale_options:'FBX_SCALE_NONE'
 msgid "All Local"
@@ -96686,7 +96686,7 @@ msgstr "Thang Đo của FBX"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.apply_scale_options:'FBX_SCALE_UNITS'
 msgid "Apply custom scaling to each object transformation, and units scaling to FBX scale"
-msgstr "Áp dụng tỷ lệ tùy chỉnh vào mỗi biến hóa của đối tượng, và dùng thang đo của FBX"
+msgstr "Áp dụng tỷ lệ tùy chỉnh vào mỗi biến hóa của đối tượng, và áp dụng thang đo vào tỷ lệ của FBX"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.apply_scale_options:'FBX_SCALE_CUSTOM'
 msgid "FBX Custom Scale"
@@ -96714,7 +96714,7 @@ msgstr "Lưu tâm đến các sắp đặt về đơn vị của Blender hiện 
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.armature_nodetype
 msgid "Armature FBXNode Type"
-msgstr "Thể loại nút FBXNode cho Khung Rối"
+msgstr "Thể Loại Nút FBXNode cho Khung Rối"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.armature_nodetype
 msgid "FBX type of node (object) used to represent Blender's armatures (use the Null type unless you experience issues with the other app, as other choices may not import back perfectly into Blender...)"
@@ -96836,7 +96836,7 @@ msgstr "Lượng đơn giản hóa các giá trị nướng (0.0 nghĩa là tắ
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_anim_step
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_frame_step
 msgid "Sampling Rate"
-msgstr "Tần Số Lấy Mẫu Vật"
+msgstr "Tần Suất Lấy Mẫu"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_anim_step
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_frame_step
@@ -96849,7 +96849,7 @@ msgstr "Toàn Bộ các Hành Động"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_anim_use_all_actions
 msgid "Export each action as a separated FBX's AnimStack, instead of global scene animation (note that animated objects will get all actions compatible with them, others will get no animation at all)"
-msgstr "Xuất Khẩu mỗi hành động thành một AnimStack của FBX (Ngăn Xếp Hoạt Họa của FBX) riêng biệt, thay vì hoạt họa cảnh toàn cầu (LƯU Ý: các đối tượng đã hoạt họa sẽ tiếp nhận toàn bộ các hành động tương thích với chúng, những cái khác sẽ không được tiếp nhận bất cứ một hoạt họa nào cả)"
+msgstr "Xuất khẩu mỗi hành động thành một AnimStack của FBX (Ngăn Xếp Hoạt Họa của FBX) riêng biệt, thay vì hoạt họa cảnh toàn cầu (LƯU Ý: các đối tượng đã hoạt họa sẽ tiếp nhận toàn bộ các hành động tương thích với chúng, những cái khác sẽ không được tiếp nhận bất cứ một hoạt họa nào cả)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_anim_use_all_bones
 msgid "Key All Bones"
@@ -96857,11 +96857,11 @@ msgstr "Khóa Hóa Toàn Bộ các Xương"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_anim_use_all_bones
 msgid "Force exporting at least one key of animation for all bones (needed with some target applications, like UE4)"
-msgstr "Bắt phải xuất khẩu ít nhất một tư thế khóa của hoạt họa cho toàn bộ các xương (cần thiết đối với một số trình ứng dụng đích, như UE4)"
+msgstr "Bắt phải xuất khẩu ít nhất một khung khóa của hoạt họa cho toàn bộ các xương (cần thiết đối với một số trình ứng dụng đích, như UE4)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_anim_use_nla_strips
 msgid "Export each non-muted NLA strip as a separated FBX's AnimStack, if any, instead of global scene animation"
-msgstr "Xuất Khẩu mỗi dải NLA hoạt động thành một AnimStack của FBX (Ngăn Xếp Hoạt Họa của FBX) riêng biệt, nếu có, thay vì hoạt họa cảnh toàn cầu"
+msgstr "Xuất khẩu mỗi dải NLA không bị tắt thành một AnimStack FBX riêng biệt, nếu có, thay vì là hoạt họa chung của cảnh"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_space_transform
 #. :src: bpy.types.IMPORT_SCENE_OT_fbx.bake_space_transform
@@ -98244,7 +98244,7 @@ msgstr "Chỉ Xuất Khẩu các đối tượng có thể kết xuất được
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.use_selection
 msgid "Export selected objects only"
-msgstr "Chỉ Xuất Khẩu các đối tượng đã chọn mà thôi"
+msgstr "Chỉ xuất khẩu các đối tượng đã chọn mà thôi"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.will_save_settings
 msgid "Remember Export Settings"
@@ -130433,7 +130433,7 @@ msgstr "Xuất từng đối tượng sang một tập tin riêng biệt"
 
 #. :src: bpy.types.WM_OT_stl_export.use_scene_unit
 msgid "Apply current scene's unit (as defined by unit scale) to exported data"
-msgstr "Áp dụng đơn vị của cảnh hiện tại (như được xác định trong thang đo đơn vị) vào dữ liệu xuất khẩu"
+msgstr "Áp dụng đơn vị của cảnh hiện tại (như được xác định trong tỷ lệ đơn vị) vào dữ liệu xuất khẩu"
 
 #. :src: bpy.types.WM_OT_stl_import
 msgctxt "Operator"
