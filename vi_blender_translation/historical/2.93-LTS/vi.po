@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-29 21:33+0000\n"
+"PO-Revision-Date: 2026-10-29 21:38+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -71252,11 +71252,11 @@ msgstr "Khoảng thời gian tính toán đường cong điều khiển đườn
 
 #. :src: bpy.types.GPENCIL_OT_convert.gap_duration
 msgid "Gap Duration"
-msgstr "Độ Dài của Phân Khoảng"
+msgstr "Thời Lượng Khoảng Ngắt Quãng"
 
 #. :src: bpy.types.GPENCIL_OT_convert.gap_duration
 msgid "Custom Gap mode: (Average) length of gaps, in frames (Note: Realtime value, will be scaled if Realtime is not set)"
-msgstr "Chế độ Phân Khoảng Tùy Chọn: (Trung Bình) chiều dài của phân khoảng, trong số khung hình (Lưu ý: giá trị thời gian thực, sẽ bị đổi tỷ lệ nếu Thời Gian Thực không được bật)"
+msgstr "Chế độ Các Khoảng Ngắt Quãng Tùy Chỉnh: Thời lượng trung bình của các khoảng ngắt quãng, tính bằng khung hình (Lưu ý: Đây là giá trị theo thời gian thực và sẽ được điều chỉnh theo tỷ lệ nếu không bật Thời Gian Thực)"
 
 #. :src: bpy.types.GPENCIL_OT_convert.gap_randomness
 msgid "Gap Randomness"
@@ -71264,7 +71264,7 @@ msgstr "Phân Khoảng Ngẫu Nhiên"
 
 #. :src: bpy.types.GPENCIL_OT_convert.gap_randomness
 msgid "Custom Gap mode: Number of frames that gap lengths can vary"
-msgstr "Chế độ Phân Khoảng Tùy Chọn: Số khung hình mà các phân khoảng có thể dùng để đổi chiều dài của chúng"
+msgstr "Chế độ Các Khoảng Ngắt Quãng Tùy Chỉnh: Số khung hình mà thời lượng các khoảng ngắt quãng có thể biến thiên"
 
 #. :src: bpy.types.GPENCIL_OT_convert.radius_multiplier
 msgid "Radius Factor"
@@ -71276,7 +71276,7 @@ msgstr "Số nhân dành cho bán kính của các điểm (lấy từ chiều r
 
 #. :src: bpy.types.GPENCIL_OT_convert.seed
 msgid "Custom Gap mode: Random generator seed"
-msgstr "Chế độ Phân Khoảng Tùy Chọn: mầm của máy phát sinh số ngẫu nhiên"
+msgstr "Chế độ Các Khoảng Ngắt Quãng Tùy Chỉnh: Giá trị khởi tạo bộ sinh số ngẫu nhiên"
 
 #. :src: bpy.types.GPENCIL_OT_convert.start_frame
 msgid "The start frame of the path control curve"
@@ -71308,7 +71308,7 @@ msgstr "Dùng sự bố trí thời gian gốc, kể cả các phân khoảng"
 
 #. :src: bpy.types.GPENCIL_OT_convert.timing_mode:'CUSTOMGAP'
 msgid "Custom Gaps"
-msgstr "Phân Khoảng Tùy Chọn"
+msgstr "Các Khoảng Ngắt Quãng Tùy Chỉnh"
 
 #. :src: bpy.types.GPENCIL_OT_convert.timing_mode:'CUSTOMGAP'
 msgid "Use the original timing, but with custom gap lengths (in frames)"
