@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-10-29 19:12+0000\n"
+"PO-Revision-Date: 2026-10-29 19:27+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -92321,7 +92321,7 @@ msgstr "Bật/Tắt Khóa vào Lựa Chọn"
 
 #. :src: bpy.types.CLIP_OT_lock_selection_toggle
 msgid "Toggle Lock Selection option of the current clip editor"
-msgstr "Bật/tắt tùy chọn Khóa Lựa Chọn (không cho phép lựa chọn) của trình biên soạn hiện tại"
+msgstr "Bật/tắt tùy chọn Khóa Lựa Chọn của trình biên soạn đoạn phim hiện tại"
 
 #. :src: bpy.types.CLIP_OT_lock_tracks
 #: scripts/startup/bl_ui/space_clip.py:1668
@@ -92353,7 +92353,7 @@ msgstr "Mở khóa cho các giám sát được chọn"
 
 #. :src: bpy.types.CLIP_OT_lock_tracks.action:'TOGGLE'
 msgid "Toggle locked flag for selected tracks"
-msgstr "Đảo lật cờ hiệu thông báo tình trạng khóa của giám sát được chọn"
+msgstr "Bật/tắt cờ hiệu thông báo tình trạng khóa của giám sát được chọn"
 
 #. :src: bpy.types.CLIP_OT_mode_set
 msgctxt "Operator"
@@ -92384,7 +92384,7 @@ msgstr "Chắn Lọc"
 #. :src: bpy.types.CLIP_OT_mode_set.mode:'MASK'
 #. :src: bpy.types.SpaceClipEditor.mode:'MASK'
 msgid "Show mask editing tools"
-msgstr "Hiển thị các công cụ biên soạn chắn lọc"
+msgstr "Hiển thị các công cụ biên soạn màn chắn lọc"
 
 #. :src: bpy.types.CLIP_OT_new_image_from_plane_marker
 msgctxt "Operator"
@@ -92402,7 +92402,7 @@ msgstr "Mở Đoạn Phim"
 
 #. :src: bpy.types.CLIP_OT_open
 msgid "Load a sequence of frames or a movie file"
-msgstr "Đọc một trình tự khung hình hoặc một tập tin phim"
+msgstr "Nạp một trình tự khung hình hoặc một tập tin phim"
 
 #. :src: bpy.types.CLIP_OT_open.sort_method:'DEFAULT'
 #. :src: bpy.types.NODE_OT_add_image.sort_method:'DEFAULT'
@@ -92451,7 +92451,7 @@ msgstr "Tinh Chỉnh Dấu Mốc"
 
 #. :src: bpy.types.CLIP_OT_refine_markers
 msgid "Refine selected markers positions by running the tracker from track's reference to current frame"
-msgstr "Tinh chỉnh các dấu mốc được chọn bằng cách vận hành giám sát từ điểm đối chiếu của giám sát đến khung hình hiện tại"
+msgstr "Tinh chỉnh vị trí của các dấu mốc được chọn bằng cách vận hành giám sát từ điểm đối chiếu của giám sát đến khung hình hiện tại"
 
 #. :src: bpy.types.CLIP_OT_refine_markers.backwards
 #. :src: bpy.types.CLIP_OT_track_markers.backwards
@@ -92541,7 +92541,7 @@ msgstr "Những Giám Sát đã Truy Lùng"
 
 #. :src: bpy.types.CLIP_OT_select_grouped.group:'TRACKED'
 msgid "Select all tracked tracks"
-msgstr "Chọn toàn bộ các giám sát đã truy lùng"
+msgstr "Chọn toàn bộ các giám sát đã được theo dõi"
 
 #. :src: bpy.types.CLIP_OT_select_grouped.group:'LOCKED'
 msgid "Locked Tracks"
