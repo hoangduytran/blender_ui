@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-29 20:02+0000\n"
+"PO-Revision-Date: 2026-10-29 20:31+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -76478,7 +76478,7 @@ msgstr "Xuất Khẩu Máy Quay Phim & các Dấu Mốc"
 
 #. :src: bpy.types.EXPORT_ANIMATION_OT_cameras
 msgid "Save a python script which re-creates cameras and markers elsewhere"
-msgstr "Lưu tập lệnh Python, tức cái dùng để tái tạo các máy quay phim và các dấu mốc ở một môi trường khác"
+msgstr "Lưu một tập lệnh Python để tái tạo các máy quay phim và dấu mốc trên dòng thời gian trong một môi trường khác"
 
 #. :src: bpy.types.EXPORT_ANIMATION_OT_cameras.filepath
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.filepath
@@ -76494,11 +76494,11 @@ msgstr "Đường dẫn tập tin sử dụng để xuất khẩu tập tin"
 
 #. :src: bpy.types.EXPORT_ANIMATION_OT_cameras.frame_end
 msgid "End frame for export"
-msgstr "Khung hình cuối cùng để xuất"
+msgstr "Khung hình cuối cùng để xuất khẩu"
 
 #. :src: bpy.types.EXPORT_ANIMATION_OT_cameras.frame_start
 msgid "Start frame for export"
-msgstr "Khung hình khởi đầu để xuất"
+msgstr "Khung hình khởi đầu để xuất khẩu"
 
 #. :src: bpy.types.EXPORT_ANIMATION_OT_cameras.only_selected
 #. :src: bpy.types.GPENCIL_OT_extract_palette_vertex.selected
@@ -76545,7 +76545,7 @@ msgstr "Chỉ ghi lại các kênh dịch chuyển cho xương gốc mà thôi"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode
 msgid "Rotation conversion"
-msgstr "Chuyển đổi sự xoay chiều"
+msgstr "Chuyển đổi xoay chiều"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'NATIVE'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'NATIVE'
@@ -76565,7 +76565,7 @@ msgstr "Euler (XYZ)"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'XYZ'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'XYZ'
 msgid "Convert rotations to euler XYZ"
-msgstr "Chuyển đổi mọi sự xoay chiều thành Euler XYZ"
+msgstr "Chuyển đổi mọi xoay chiều thành Euler XYZ"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'XZY'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'XZY'
@@ -76575,7 +76575,7 @@ msgstr "Euler (XZY)"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'XZY'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'XZY'
 msgid "Convert rotations to euler XZY"
-msgstr "Chuyển đổi mọi sự xoay chiều thành Euler XZY"
+msgstr "Chuyển đổi mọi xoay chiều thành Euler XZY"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'YXZ'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'YXZ'
@@ -76585,7 +76585,7 @@ msgstr "Euler (YXZ)"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'YXZ'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'YXZ'
 msgid "Convert rotations to euler YXZ"
-msgstr "Chuyển đổi mọi sự xoay chiều thành Euler YXZ"
+msgstr "Chuyển đổi mọi xoay chiều thành Euler YXZ"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'YZX'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'YZX'
@@ -76595,7 +76595,7 @@ msgstr "Euler (YZX)"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'YZX'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'YZX'
 msgid "Convert rotations to euler YZX"
-msgstr "Chuyển đổi mọi sự xoay chiều thành Euler YZX"
+msgstr "Chuyển đổi mọi xoay chiều thành Euler YZX"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'ZXY'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'ZXY'
@@ -76605,7 +76605,7 @@ msgstr "Euler (ZXY)"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'ZXY'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'ZXY'
 msgid "Convert rotations to euler ZXY"
-msgstr "Chuyển đổi mọi sự xoay chiều thành Euler ZXY"
+msgstr "Chuyển đổi mọi xoay chiều thành Euler ZXY"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'ZYX'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'ZYX'
@@ -76615,7 +76615,7 @@ msgstr "Euler (ZYX)"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'ZYX'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'ZYX'
 msgid "Convert rotations to euler ZYX"
-msgstr "Chuyển đổi mọi sự xoay chiều thành Euler ZYX"
+msgstr "Chuyển đổi mọi xoay chiều thành Euler ZYX"
 
 #. :src: bpy.types.EXPORT_MESH_OT_ply
 msgctxt "Operator"
@@ -76624,7 +76624,7 @@ msgstr "Xuất Khẩu PLY"
 
 #. :src: bpy.types.EXPORT_MESH_OT_ply
 msgid "Export as a Stanford PLY with normals, vertex colors and texture coordinates"
-msgstr "Xuất một đối tượng trong tệp PLY Stanford, có màu, và tọa độ họa tiết"
+msgstr "Xuất khẩu thành tập tin PLY Stanford có pháp tuyến, màu điểm đỉnh và tọa độ chất liệu"
 
 #. :src: bpy.types.EXPORT_MESH_OT_ply.axis_forward:'X'
 #. :src: bpy.types.EXPORT_MESH_OT_stl.axis_forward:'X'
@@ -76792,7 +76792,7 @@ msgstr "Xuất dùng định dạng ASCII, nếu không dùng nhị phận"
 
 #. :src: bpy.types.EXPORT_MESH_OT_ply.use_colors
 msgid "Export the active vertex color layer"
-msgstr "Xuất tầng lớp màu điểm đỉnh đang hoạt động"
+msgstr "Xuất khẩu tầng lớp màu điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.EXPORT_MESH_OT_ply.use_mesh_modifiers
 #. :src: bpy.types.EXPORT_MESH_OT_stl.use_mesh_modifiers
@@ -76809,7 +76809,7 @@ msgstr "Áp Dụng Bộ Điều Chỉnh"
 
 #. :src: bpy.types.EXPORT_MESH_OT_ply.use_mesh_modifiers
 msgid "Apply Modifiers to the exported mesh"
-msgstr "Áp dụng các Bộ Điều Chỉnh vào khung lưới được xuất"
+msgstr "Áp dụng các Bộ Điều Chỉnh vào khung lưới xuất khẩu"
 
 #. :src: bpy.types.EXPORT_MESH_OT_ply.use_normals
 msgid "Export vertex normals"
