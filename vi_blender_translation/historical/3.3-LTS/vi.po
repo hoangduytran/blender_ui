@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-29 21:27+0000\n"
+"PO-Revision-Date: 2026-10-29 21:33+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -79081,11 +79081,11 @@ msgstr "Xóa khung hình đang hoạt động của tầng lớp Bút Chì Dầu
 #. :src: bpy.types.GPENCIL_OT_active_frames_delete_all
 msgctxt "Operator"
 msgid "Delete All Active Frames"
-msgstr "Xóa Toàn Bộ các Khung Hình Đang Hoạt Động"
+msgstr "Xóa Toàn Bộ các Khung Hình đang Hoạt Động"
 
 #. :src: bpy.types.GPENCIL_OT_active_frames_delete_all
 msgid "Delete the active frame(s) of all editable Grease Pencil layers"
-msgstr "Xóa (các) khung hình đang hoạt động của toàn bộ tầng Bút Chì Dầu có thể biên soạn"
+msgstr "Xóa (các) khung hình đang hoạt động của toàn bộ tầng lớp Bút Chì Dầu có thể biên soạn"
 
 #. :src: bpy.types.GPENCIL_OT_annotate
 msgctxt "Operator"
@@ -79182,7 +79182,7 @@ msgstr "Vẽ các phân đoạn đường thẳng"
 
 #. :src: bpy.types.GPENCIL_OT_annotate.mode:'DRAW_POLY'
 msgid "Draw Poly Line"
-msgstr "Vẽ Đường Đa Giác"
+msgstr "Vẽ Đa Tuyến"
 
 #. :src: bpy.types.GPENCIL_OT_annotate.mode:'DRAW_POLY'
 msgid "Click to place endpoints of straight line segments (connected)"
@@ -79203,7 +79203,7 @@ msgstr "Hệ Số Ổn Định Hóa Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_annotate.stabilizer_factor
 msgid "Higher values gives a smoother stroke"
-msgstr "Giá trị càng cao nét càng mịm hơn"
+msgstr "Giá trị càng cao thì nét vẽ càng mịn"
 
 #. :src: bpy.types.GPENCIL_OT_annotate.stabilizer_radius
 msgid "Stabilizer Stroke Radius"
@@ -79229,7 +79229,7 @@ msgstr "Chờ cái bấm chuột đầu tiên, thay vì sơn ngay lập tức"
 
 #. :src: bpy.types.GPENCIL_OT_annotation_active_frame_delete
 msgid "Delete the active frame for the active Annotation Layer"
-msgstr "Xóa khung hình đang hoạt động cho tầng Chú Thích đang hoạt động"
+msgstr "Xóa khung hình đang hoạt động cho Tầng Lớp Chú Thích đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_annotation_add
 msgctxt "Operator"
@@ -79294,7 +79294,7 @@ msgstr "Không Tái Phóng Chiếu"
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation.project_type:'FRONT'
 #. :src: bpy.types.GPENCIL_OT_reproject.type:'FRONT'
 msgid "Reproject the strokes using the X-Z plane"
-msgstr "Tái phóng chiếu các nét vẽ sử dụng bề diện X-Z"
+msgstr "Tái phóng chiếu các nét vẽ sử dụng bình diện X-Z"
 
 #. :src: bpy.types.GPENCIL_OT_bake_grease_pencil_animation.project_type:'SIDE'
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation.project_type:'SIDE'
@@ -79316,13 +79316,13 @@ msgstr "Bên"
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation.project_type:'SIDE'
 #. :src: bpy.types.GPENCIL_OT_reproject.type:'SIDE'
 msgid "Reproject the strokes using the Y-Z plane"
-msgstr "Tái phóng chiếu các nét vẽ sử dụng bề diện Y-Z"
+msgstr "Tái phóng chiếu các nét vẽ sử dụng bình diện Y-Z"
 
 #. :src: bpy.types.GPENCIL_OT_bake_grease_pencil_animation.project_type:'TOP'
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation.project_type:'TOP'
 #. :src: bpy.types.GPENCIL_OT_reproject.type:'TOP'
 msgid "Reproject the strokes using the X-Y plane"
-msgstr "Tái phóng chiếu các nét vẽ sử dụng bề diện X-Y"
+msgstr "Tái phóng chiếu các nét vẽ sử dụng bình diện X-Y"
 
 #. :src: bpy.types.GPENCIL_OT_bake_grease_pencil_animation.project_type:'VIEW'
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation.project_type:'VIEW'
@@ -79344,11 +79344,11 @@ msgstr "Bước cách giữa các khung hình sinh tạo"
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation
 msgctxt "Operator"
 msgid "Bake Mesh Animation to Grease Pencil"
-msgstr "Nướng Hoạt hình Mạng Lưới thành Bút Sáp"
+msgstr "Nướng Hoạt Họa Khung Lưới thành Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation
 msgid "Bake mesh animation to grease pencil strokes"
-msgstr "Nướng hoạt hình mạng lưới thành nét bút sáp"
+msgstr "Nướng hoạt họa khung lưới thành nét bút chì dầu"
 
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation.angle
 #. :src: bpy.types.OBJECT_OT_convert.angle
@@ -79384,7 +79384,7 @@ msgstr "Dịch chuyển nét vẽ khỏi vùng tô kín"
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation.seams
 #. :src: bpy.types.OBJECT_OT_convert.seams
 msgid "Only Seam Edges"
-msgstr "Chỉ Cạnh Vết Sẹo"
+msgstr "Duy Các Cạnh Đường Khâu"
 
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation.seams
 #. :src: bpy.types.OBJECT_OT_convert.seams
@@ -79417,7 +79417,7 @@ msgstr "Chèn thêm một khung hình trống vào khung hình hiện tại (to�
 
 #. :src: bpy.types.GPENCIL_OT_blank_frame_add.all_layers
 msgid "Create blank frame in all layers, not only active"
-msgstr "Tạo khung hình trống trong toàn bộ tầng lớp, không chỉ tầng đang hoạt động mà thôi"
+msgstr "Kiến tạo khung hình trống trong toàn bộ các tầng lớp, không chỉ tại tầng lớp đang hoạt động mà thôi"
 
 #. :src: bpy.types.GPENCIL_OT_brush_reset
 msgid "Reset brush to default parameters"
@@ -79426,11 +79426,11 @@ msgstr "Đặt lại bút đến tham số mặc định"
 #. :src: bpy.types.GPENCIL_OT_brush_reset_all
 msgctxt "Operator"
 msgid "Reset All Brushes"
-msgstr "Đặt Lại Hết Bút"
+msgstr "Hoàn Lại Toàn Bộ các Đầu Bút"
 
 #. :src: bpy.types.GPENCIL_OT_brush_reset_all
 msgid "Delete all mode brushes and recreate a default set"
-msgstr "Xóa hết bút chế độ và tạo ra một bộ mới"
+msgstr "Xóa toàn bộ các đầu bút của chế độ và tái tạo một bộ mặc định"
 
 #. :src: bpy.types.GPENCIL_OT_convert
 #. :src: bpy.types.GPENCIL_OT_convert_old_files
@@ -79440,7 +79440,7 @@ msgstr "Chuyển Đổi Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_convert
 msgid "Convert the active Grease Pencil layer to a new Curve Object"
-msgstr "Chuyển đổi tầng Bút Chì Dầu đang hoạt động thành một Đối Tượng Đường Cong mới"
+msgstr "Chuyển đổi tầng lớp Bút Chì Dầu đang hoạt động thành một Đối Tượng Đường Cong mới"
 
 #. :src: bpy.types.GPENCIL_OT_convert.bevel_resolution
 msgid "Bevel resolution when depth is non-zero"
@@ -79452,11 +79452,11 @@ msgstr "Khung hình cuối của đường cong điều khiển đường dẫn 
 
 #. :src: bpy.types.GPENCIL_OT_convert.frame_range
 msgid "The duration of evaluation of the path control curve"
-msgstr "Chiều dài để tính toán đường cong điều khiển đường dẫn"
+msgstr "Khoảng thời gian tính toán đường cong điều khiển đường dẫn"
 
 #. :src: bpy.types.GPENCIL_OT_convert.gap_duration
 msgid "Gap Duration"
-msgstr "Độ Dài của Khoảng Trống"
+msgstr "Độ Dài của Phân Khoảng"
 
 #. :src: bpy.types.GPENCIL_OT_convert.gap_duration
 msgid "Custom Gap mode: (Average) length of gaps, in frames (Note: Realtime value, will be scaled if Realtime is not set)"
