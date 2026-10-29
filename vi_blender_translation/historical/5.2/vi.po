@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-10-29 19:27+0000\n"
+"PO-Revision-Date: 2026-10-29 19:37+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -83033,7 +83033,7 @@ msgstr "Sao Chép Sắp Đặt về Giám Sát"
 
 #. :src: bpy.types.CLIP_OT_track_to_empty
 msgid "Create an Empty object which will be copying movement of active track"
-msgstr "Kiến Tạo đối tượng Rỗng, tức cái sẽ sao chép chuyển động của dấu giám sát đang hoạt động"
+msgstr "Kiến tạo đối tượng Rỗng, tức cái sẽ sao chép chuyển động của dấu giám sát đang hoạt động"
 
 #. :src: bpy.types.CLIP_OT_track_to_empty
 msgctxt "Operator"
@@ -92615,7 +92615,7 @@ msgstr "Đặt dấu mốc đang hoạt động làm tọa độ gốc bằng c�
 
 #. :src: bpy.types.CLIP_OT_set_origin.use_median
 msgid "Use Median"
-msgstr "Dùng Trung Điểm"
+msgstr "Sử Dụng Trung Vị"
 
 #. :src: bpy.types.CLIP_OT_set_origin.use_median
 msgid "Set origin to median point of selected bundles"
@@ -92710,7 +92710,7 @@ msgstr "Trượt Đẩy Dấu Mốc Bình Diện"
 
 #. :src: bpy.types.CLIP_OT_slide_plane_marker
 msgid "Slide plane marker areas"
-msgstr "Trượt đẩy khu vực dấu mốc bình diện"
+msgstr "Trượt đẩy các vùng của dấu mốc giám sát theo bình diện"
 
 #. :src: bpy.types.CLIP_OT_solve_camera
 #: scripts/startup/bl_ui/space_clip.py:1847
@@ -92725,7 +92725,7 @@ msgstr "Giải nghiệm chuyển động của máy quay phim từ các dấu gi
 #. :src: bpy.types.CLIP_OT_stabilize_2d_add
 msgctxt "Operator"
 msgid "Add Stabilization Tracks"
-msgstr "Thêm các Dấu Mốc Giám Sát Ổn Định"
+msgstr "Thêm các Giám Sát Ổn Định Hóa"
 
 #. :src: bpy.types.CLIP_OT_stabilize_2d_add
 msgid "Add selected tracks to 2D translation stabilization"
@@ -92734,7 +92734,7 @@ msgstr "Thêm các dấu giám sát được chọn vào quá trình ổn địn
 #. :src: bpy.types.CLIP_OT_stabilize_2d_remove
 msgctxt "Operator"
 msgid "Remove Stabilization Track"
-msgstr "Xóa Giám Sát Ổn Định Hóa"
+msgstr "Xóa Dấu Mốc Giám Sát Ổn Định Hóa"
 
 #. :src: bpy.types.CLIP_OT_stabilize_2d_remove
 msgid "Remove selected track from translation stabilization"
@@ -92743,34 +92743,34 @@ msgstr "Xóa các dấu giám sát được chọn khỏi quá trình ổn đị
 #. :src: bpy.types.CLIP_OT_stabilize_2d_rotation_add
 msgctxt "Operator"
 msgid "Add Stabilization Rotation Tracks"
-msgstr "Thêm các Giám Sát Ổn Định Hóa sự Xoay Chiều"
+msgstr "Thêm các Dấu Giám Sát Ổn Định Hóa Xoay Chiều"
 
 #. :src: bpy.types.CLIP_OT_stabilize_2d_rotation_add
 msgid "Add selected tracks to 2D rotation stabilization"
-msgstr "Thêm các dấu giám sát được chọn vào quá trình ổn định hóa sự xoay chiều 2D"
+msgstr "Thêm các dấu giám sát được chọn vào quá trình ổn định hóa xoay chiều 2D"
 
 #. :src: bpy.types.CLIP_OT_stabilize_2d_rotation_remove
 msgctxt "Operator"
 msgid "Remove Stabilization Rotation Track"
-msgstr "Xóa các Giám Sát Ổn Định Hóa sự Xoay Chiều"
+msgstr "Xóa các Giám Sát Ổn Định Hóa Xoay Chiều"
 
 #. :src: bpy.types.CLIP_OT_stabilize_2d_rotation_remove
 msgid "Remove selected track from rotation stabilization"
-msgstr "Xóa các dấu giám sát được chọn khỏi quá trình ổn định hóa sự xoay chiều"
+msgstr "Xóa các dấu giám sát được chọn khỏi quá trình ổn định hóa xoay chiều"
 
 #. :src: bpy.types.CLIP_OT_stabilize_2d_rotation_select
 msgctxt "Operator"
 msgid "Select Stabilization Rotation Tracks"
-msgstr "Chọn các Dấu Giám Sát Ổn Định Xoay Chiều"
+msgstr "Chọn các Giám Sát Ổn Định Hóa Xoay Chiều"
 
 #. :src: bpy.types.CLIP_OT_stabilize_2d_rotation_select
 msgid "Select tracks which are used for rotation stabilization"
-msgstr "Chọn các dấu giám sát, tức những cái sử dụng trong quá trình ổn định hóa sự xoay chiều"
+msgstr "Chọn các dấu giám sát, tức những cái sử dụng trong quá trình ổn định hóa xoay chiều"
 
 #. :src: bpy.types.CLIP_OT_stabilize_2d_select
 msgctxt "Operator"
 msgid "Select Stabilization Tracks"
-msgstr "Chọn các Dấu Mốc Giám Sát Ổn Định"
+msgstr "Chọn các Giám Sát Ổn Định Hóa"
 
 #. :src: bpy.types.CLIP_OT_stabilize_2d_select
 msgid "Select tracks which are used for translation stabilization"
@@ -92815,7 +92815,7 @@ msgstr "Thêm đối tượng mới cho quá trình giám sát"
 #. :src: bpy.types.CLIP_OT_tracking_object_remove
 msgctxt "Operator"
 msgid "Remove Tracking Object"
-msgstr "Loại Bỏ Đối Tượng Giám Sát"
+msgstr "Xóa Đối Tượng Giám Sát"
 
 #. :src: bpy.types.CLIP_OT_tracking_object_remove
 msgid "Remove object for tracking"
@@ -92900,7 +92900,7 @@ msgstr "Thu-Phóng Góc Nhìn"
 #. :src: bpy.types.CLIP_OT_view_zoom
 #. :src: bpy.types.VIEW2D_OT_zoom
 msgid "Zoom in/out the view"
-msgstr "Thu-Phóng vào/ra góc nhìn"
+msgstr "Thu-phóng vào/ra góc nhìn"
 
 #. :src: bpy.types.CLIP_OT_view_zoom.factor
 #. :src: bpy.types.IMAGE_OT_view_zoom.factor
