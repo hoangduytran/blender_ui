@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-10-29 11:18+0000\n"
+"PO-Revision-Date: 2026-10-29 11:28+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -41329,7 +41329,7 @@ msgstr "Đơn mặt của bản đồ lập phương đẳng giác"
 #. :src: bpy.types.Camera.panorama_type:'MIRRORBALL'
 #. :src: bpy.types.ShaderNodeTexEnvironment.projection:'MIRROR_BALL'
 msgid "Mirror Ball"
-msgstr "Địa Cầu Gương"
+msgstr "Quả Cầu Gương"
 
 #. :src: bpy.types.Camera.panorama_type:'MIRRORBALL'
 msgid "Mirror ball mapping for environment maps"
@@ -76480,7 +76480,7 @@ msgstr "Không nội suy (lấy mẫu vật điểm ảnh chất liệu gần nh
 #. :src: bpy.types.IMAGE_OT_convert_to_mesh_plane.interpolation:'Cubic'
 #. :src: bpy.types.IMAGE_OT_import_as_mesh_planes.interpolation:'Cubic'
 msgid "Cubic interpolation"
-msgstr "Nội Suy Lập Phương"
+msgstr "Nội suy lập phương"
 
 #. :src: bpy.types.GeometryNodeImportCSV
 msgid "Import CSV"
@@ -79997,7 +79997,7 @@ msgstr "Sử dụng các bộ tô bóng cho máy kết xuất Cycles"
 
 #. :src: bpy.types.ShaderNodeOutputLineStyle
 msgid "Line Style Output"
-msgstr "Đầu Ra Phong Cách Nét"
+msgstr "Đầu Ra Phong Cách Đường Nét"
 
 #. :src: bpy.types.ShaderNodeOutputLineStyle
 msgid "Control the mixing of texture information into the base color of line styles"
@@ -80081,11 +80081,11 @@ msgstr "Biên dịch mã byte cho nút tập lệnh tô bóng"
 
 #. :src: bpy.types.ShaderNodeScript.bytecode_hash
 msgid "Bytecode Hash"
-msgstr "Giá Trị Băm Bytecode"
+msgstr "Giá Trị Băm Mã Byte"
 
 #. :src: bpy.types.ShaderNodeScript.bytecode_hash
 msgid "Hash of compile bytecode, for quick equality checking"
-msgstr "Giá trị băm của bytecode biên dịch, để kiểm tra tính tương đồng nhanh chóng"
+msgstr "Giá trị băm của mã byte biên dịch, để kiểm tra nhanh xem có giống hệt nhau không"
 
 #. :src: bpy.types.ShaderNodeScript.filepath
 msgid "Shader script path"
@@ -80117,7 +80117,7 @@ msgstr "Tách phân một màu thành các thành phần cá nhân của nó dù
 
 #. :src: bpy.types.ShaderNodeSeparateXYZ
 msgid "Separate XYZ"
-msgstr "Tách Phân XYZ"
+msgstr "Tách Riêng XYZ"
 
 #. :src: bpy.types.ShaderNodeSeparateXYZ
 msgid "Split a vector into its X, Y, and Z components"
@@ -80844,7 +80844,7 @@ msgstr "Hình Tam Giác"
 
 #. :src: bpy.types.ShaderNodeTexWave.wave_profile:'TRI'
 msgid "Use a triangle profile"
-msgstr "Sử dụng mô hình mặt cắt hình tam giác"
+msgstr "Sử dụng mặt cắt hình tam giác"
 
 #. :src: bpy.types.ShaderNodeTexWave.wave_type
 msgid "Wave Type"
@@ -80886,7 +80886,7 @@ msgstr "Tọa độ UV dùng để ánh xạ chất liệu dọc theo chiều d�
 
 #. :src: bpy.types.ShaderNodeUVAlongStroke.use_tips
 msgid "Use Tips"
-msgstr "Dùng Đỉnh"
+msgstr "Sử Dụng Đầu Mút"
 
 #. :src: bpy.types.ShaderNodeUVAlongStroke.use_tips
 msgid "Lower half of the texture is for tips of the stroke"
@@ -81765,7 +81765,7 @@ msgstr "Bật ổ cắm"
 
 #. :src: bpy.types.NodeSocket.hide
 msgid "Hide the socket"
-msgstr "Ẩn Giấu ổ cắm"
+msgstr "Ẩn giấu ổ cắm"
 
 #. :src: bpy.types.NodeSocket.hide_value
 #. :src: bpy.types.NodeTreeInterfaceSocket.hide_value
@@ -81869,7 +81869,7 @@ msgstr "Đúng nếu ổ cắm được chọn"
 
 #. :src: bpy.types.NodeSocket.show_expanded
 msgid "Socket links are expanded in the user interface"
-msgstr "Đường kết nối của ổ cắm được hiển thị trong giao diện"
+msgstr "Đường kết nối của ổ cắm được mở rộng trong giao diện người dùng"
 
 #. :src: bpy.types.NodeSocket.type
 msgid "Data type"
@@ -81877,7 +81877,7 @@ msgstr "Kiểu dữ liệu"
 
 #. :src: bpy.types.NodeSocketBool
 msgid "Boolean Node Socket"
-msgstr "Ổ Cắm Nút bool"
+msgstr "Ổ Cắm Nút Bool"
 
 #. :src: bpy.types.NodeSocketBool
 #. :src: bpy.types.NodeTreeInterfaceSocketBool
@@ -81934,7 +81934,7 @@ msgstr "Ổ cắm màu RGBA (Đỏ, Lục, Lam, Alpha) của nút"
 #. :src: bpy.types.NodeSocketFloatUnsigned
 #. :src: bpy.types.NodeSocketFloatWavelength
 msgid "Float Node Socket"
-msgstr "Ổ Cắm cho Nút Float"
+msgstr "Ổ Cắm Float của Nút"
 
 #. :src: bpy.types.NodeSocketFloat
 #. :src: bpy.types.NodeSocketFloatAngle
@@ -82114,7 +82114,7 @@ msgstr "Ổ cắm cảnh của một nút"
 
 #. :src: bpy.types.NodeSocketShader
 msgid "Shader Node Socket"
-msgstr "Ổ Cắm Nút Shader"
+msgstr "Ổ Cắm Tô Bóng của Nút"
 
 #. :src: bpy.types.NodeSocketShader
 #. :src: bpy.types.NodeTreeInterfaceSocketShader
@@ -82670,7 +82670,7 @@ msgstr "Giao Diện Ổ Cắm Màu Sắc của Nút"
 #. :src: bpy.types.NodeTreeInterfaceSocketFloatUnsigned
 #. :src: bpy.types.NodeTreeInterfaceSocketFloatWavelength
 msgid "Float Node Socket Interface"
-msgstr "Giao Diện Ổ Cắm của Nút Float"
+msgstr "Giao Diện Ổ Cắm Float của Nút"
 
 #. :src: bpy.types.NodeTreeInterfaceSocketFloat.max_value
 #. :src: bpy.types.NodeTreeInterfaceSocketFloatAngle.max_value
@@ -83005,7 +83005,7 @@ msgstr "Giao Diện Ổ Cắm của Nút Hình Ảnh"
 #. :src: bpy.types.NodeTreeInterfaceSocketIntPixel
 #. :src: bpy.types.NodeTreeInterfaceSocketIntUnsigned
 msgid "Integer Node Socket Interface"
-msgstr "Giao Diện Ổ Cắm của Nút Integer"
+msgstr "Giao Diện Ổ Cắm Integer của Nút"
 
 #. :src: bpy.types.NodeTreeInterfaceSocketIntVector2D
 #. :src: bpy.types.NodeTreeInterfaceSocketIntVector3D
@@ -83063,7 +83063,7 @@ msgstr "Giao Diện Ổ Cắm Cảnh của Nút"
 
 #. :src: bpy.types.NodeTreeInterfaceSocketShader
 msgid "Shader Node Socket Interface"
-msgstr "Giao Diện Ổ Cắm của Nút Tô Bóng"
+msgstr "Giao Diện Ổ Cắm Tô Bóng của Nút"
 
 #. :src: bpy.types.NodeTreeInterfaceSocketSound
 msgid "Sound Node Socket Interface"
@@ -83072,7 +83072,7 @@ msgstr "Giao Diện Ổ Cắm Âm Thanh của Nút"
 #. :src: bpy.types.NodeTreeInterfaceSocketString
 #. :src: bpy.types.NodeTreeInterfaceSocketStringFilePath
 msgid "String Node Socket Interface"
-msgstr "Giao Diện Ổ Cắm của Nút String"
+msgstr "Giao Diện Ổ Cắm Chuỗi Ký Tự của Nút"
 
 #. :src: bpy.types.NodeTreeInterfaceSocketText
 msgid "Text Node Socket Interface"
@@ -83113,7 +83113,7 @@ msgstr "Giao Diện Ổ Cắm của Nút Chất Liệu"
 #. :src: bpy.types.NodeTreeInterfaceSocketVectorXYZ2D
 #. :src: bpy.types.NodeTreeInterfaceSocketVectorXYZ4D
 msgid "Vector Node Socket Interface"
-msgstr "Giao Diện Ổ Cắm của Nút Vector"
+msgstr "Giao Diện Ổ Cắm Véctơ của Nút"
 
 #. :src: bpy.types.NodeTreePath
 #. :src: bpy.types.SpaceNodeEditor.path
@@ -83304,7 +83304,7 @@ msgstr "Ràng Buộc đang Hoạt Động"
 
 #. :src: bpy.types.ObjectConstraints.active
 msgid "Active Object constraint"
-msgstr "Ràng buộc của Đối Tượng đang hoạt động"
+msgstr "Ràng buộc đang hoạt động của đối tượng"
 
 #. :src: bpy.types.ObjectDisplay.show_shadows
 #. :src: bpy.types.OBJECT_OT_bake.type:'SHADOW'
@@ -86578,7 +86578,7 @@ msgstr "Giá trị 'Đúng' (True) khi được khởi động (ngay cả khi ch
 
 #. :src: bpy.types.OperatorOptions.is_repeat
 msgid "True when run from the 'Adjust Last Operation' panel"
-msgstr "Đúng khi chạy từ bảng 'Điều Chỉnh Thao Tác Trước Đây'"
+msgstr "Giá trị 'Đúng' khi chạy từ bảng 'Điều Chỉnh Thao Tác Trước Đây'"
 
 #. :src: bpy.types.OperatorOptions.is_repeat_last
 msgid "Repeat Call"
@@ -86586,7 +86586,7 @@ msgstr "Nhắc Lại"
 
 #. :src: bpy.types.OperatorOptions.is_repeat_last
 msgid "True when run from the operator 'Repeat Last'"
-msgstr "Đúng khi chạy từ Thao Tác 'Nhắc Lại bước Sau Cùng'"
+msgstr "Giá trị 'Đúng' khi chạy từ Thao Tác 'Nhắc Lại bước Sau Cùng'"
 
 #. :src: bpy.types.OperatorOptions.use_cursor_region
 msgid "Focus Region"
@@ -86594,7 +86594,7 @@ msgstr "Vùng Tiêu Điểm"
 
 #. :src: bpy.types.OperatorOptions.use_cursor_region
 msgid "Enable to use the region under the cursor for modal execution"
-msgstr "Cho phép sử dụng vùng nằm dưới con trỏ trong việc thi hành mô thái"
+msgstr "Cho phép sử dụng vùng dưới con trỏ cho việc thực thi mô thái"
 
 #. :src: bpy.types.ACTION_OT_bake_keys
 #. :src: bpy.types.GRAPH_OT_bake_keys
@@ -86627,7 +86627,7 @@ msgstr "Lựa Chọn Khung Khóa"
 #. :src: bpy.types.ACTION_OT_clickselect
 #. :src: bpy.types.GRAPH_OT_clickselect
 msgid "Select keyframes by clicking on them"
-msgstr "Lựa chọn các khung khóa bằng cách bấm trên nó"
+msgstr "Lựa chọn các khung khóa bằng cách bấm vào chúng"
 
 #. :src: bpy.types.ACTION_OT_clickselect.channel
 msgid "Only Channel"
@@ -86833,7 +86833,7 @@ msgstr "Xóa toàn bộ các khung khóa được chọn"
 #: source/blender/editors/uvedit/uvedit_smart_stitch.cc:302
 #: source/blender/windowmanager/intern/wm_operators.cc:3243
 msgid "Confirm"
-msgstr "Chấp Thuận"
+msgstr "Chấp Nhận"
 
 #. :src: bpy.types.ACTION_OT_delete.confirm
 #. :src: bpy.types.ANIM_OT_keyframe_clear_v3d.confirm
@@ -86921,12 +86921,12 @@ msgstr "Biến hóa các phần tử được chọn tùy theo thể loại ch�
 #. :src: bpy.types.GRAPH_OT_easing_type
 msgctxt "Operator"
 msgid "Set Keyframe Easing Type"
-msgstr "Đặt Kiểu Chậm Rãi Khung Khóa"
+msgstr "Đặt Kiểu Chuyển Tiếp Khung Khóa"
 
 #. :src: bpy.types.ACTION_OT_easing_type
 #. :src: bpy.types.GRAPH_OT_easing_type
 msgid "Set easing type for the F-Curve segments starting from the selected keyframes"
-msgstr "Đặt kiểu chậm rãi cho các phân đoạn của Đường Cong-F, bắt đầu từ các khung khóa đã chọn"
+msgstr "Đặt kiểu chuyển tiếp cho các phân đoạn của Đường Cong-F, bắt đầu từ các khung khóa đã chọn"
 
 #. :src: bpy.types.ACTION_OT_extrapolation_type
 #. :src: bpy.types.GRAPH_OT_extrapolation_type
@@ -87129,7 +87129,7 @@ msgstr "Theo Giá Trị Qua Mốc Số 0"
 #. :src: bpy.types.ACTION_OT_mirror.type:'XAXIS'
 #. :src: bpy.types.GRAPH_OT_mirror.type:'XAXIS'
 msgid "Flip values of selected keyframes (i.e. negative values become positive, and vice versa)"
-msgstr "Lật đảo các giá trị của khung khóa được chọn (ví dụ: các giá trị âm thành dương, và ngược lại)"
+msgstr "Lật đảo các giá trị của các khung khóa được chọn (tức là các giá trị âm thành dương, và ngược lại)"
 
 #. :src: bpy.types.ACTION_OT_new
 msgctxt "Operator"
