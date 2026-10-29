@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-29 19:47+0000\n"
+"PO-Revision-Date: 2026-10-29 19:52+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -68189,7 +68189,7 @@ msgstr "Làm Mịn Trọng Số Đường Cong"
 
 #. :src: bpy.types.CURVE_OT_smooth_weight
 msgid "Interpolate weight of selected points"
-msgstr " trọng số Nội suycủa các điểm lựa chọn"
+msgstr "Nội suy trọng số các điểm lựa chọn"
 
 #. :src: bpy.types.CURVE_OT_spin
 #. :src: bpy.types.MESH_OT_spin
@@ -68221,7 +68221,7 @@ msgstr "Đặt Thể Loại Chốt Trục"
 
 #. :src: bpy.types.CURVE_OT_spline_type_set
 msgid "Set type of active spline"
-msgstr "Đặt thể loại của chốt trục"
+msgstr "Đặt thể loại chốt trục đang hoạt động"
 
 #. :src: bpy.types.CURVE_OT_spline_type_set.use_handles
 #: scripts/startup/bl_ui/space_view3d.py:6473
@@ -68236,11 +68236,11 @@ msgstr "Sử dụng các tay cầm trong khi chuyển đổi các đường cong
 #. :src: bpy.types.CURVE_OT_spline_weight_set
 msgctxt "Operator"
 msgid "Set Goal Weight"
-msgstr "Đặt Trọng Lượng Mục Tiêu"
+msgstr "Đặt Trọng Số Mục Tiêu"
 
 #. :src: bpy.types.CURVE_OT_spline_weight_set
 msgid "Set softbody goal weight for selected points"
-msgstr "Đặt trọng lượng mục tiêu của thân mềm cho các điểm được chọn"
+msgstr "Đặt trọng số mục tiêu của thân mềm cho các điểm được chọn"
 
 #. :src: bpy.types.CURVE_OT_split
 msgid "Split off selected points from connected unselected points"
@@ -68285,7 +68285,7 @@ msgstr "Khử Nhiễu Hoạt Họa"
 
 #. :src: bpy.types.CYCLES_OT_denoise_animation
 msgid "Denoise rendered animation sequence using current scene and view layer settings. Requires denoising data passes and output to OpenEXR multilayer files"
-msgstr "Khử nhiễu chuỗi hoạt họa được kết xuất bằng cách sử dụng cảnh hiện tại và các sắp đặt của Tầng Góc Nhìn. Yêu cầu phải có các lượt về khử nhiễu dữ liệu và xuất ra các tập tin đa tầng lớp OpenEXR"
+msgstr "Khử nhiễu chuỗi hoạt họa kết xuất bằng cách sử dụng cảnh hiện tại và các sắp đặt của Tầng Góc Nhìn. Yêu cầu phải có các lượt dữ liệu khử nhiễu và xuất ra các tập tin đa tầng lớp OpenEXR"
 
 #. :src: bpy.types.CYCLES_OT_denoise_animation.input_filepath
 #. :src: bpy.types.CYCLES_OT_merge_images.input_filepath1
@@ -68313,7 +68313,7 @@ msgstr "Hợp Nhất các Hình Ảnh"
 
 #. :src: bpy.types.CYCLES_OT_merge_images
 msgid "Combine OpenEXR multilayer images rendered with different sample ranges into one image with reduced noise"
-msgstr "Gồm các ảnh OpenEXR đa lớp được kết xuất có phạm vi mẫu vật khác nhau thành một ảnh khử nhiễu"
+msgstr "Kết hợp các hình ảnh OpenEXR đa tầng lớp được kết xuất với các khoảng mẫu khác nhau thành một hình ảnh bớt nhiễu"
 
 #. :src: bpy.types.CYCLES_OT_merge_images.input_filepath1
 #. :src: bpy.types.CYCLES_OT_merge_images.input_filepath2
@@ -68331,7 +68331,7 @@ msgstr "Sử Dụng Nút"
 
 #. :src: bpy.types.CYCLES_OT_use_shading_nodes
 msgid "Enable nodes on a material, world or light"
-msgstr "Bật giao điểm cho một vật liệu, thế giới, hay đèn"
+msgstr "Bật các nút cho một nguyên vật liệu, thế giới, hay đèn"
 
 #. :src: bpy.types.DPAINT_OT_bake
 msgctxt "Operator"
