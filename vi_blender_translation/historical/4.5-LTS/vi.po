@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-10-29 19:37+0000\n"
+"PO-Revision-Date: 2026-10-29 19:42+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -79679,12 +79679,12 @@ msgstr "Tắt nhưng Duy Trì Biến Hóa"
 
 #. :src: bpy.types.CONSTRAINT_OT_normalize_target_weights
 msgid "Normalize weights of all target bones"
-msgstr "Bình thường hóa trọng lượng của toàn bộ các xương mục tiêu"
+msgstr "Bình thường hóa trọng số của toàn bộ các xương mục tiêu"
 
 #. :src: bpy.types.CONSTRAINT_OT_normalize_target_weights
 msgctxt "Operator"
 msgid "Normalize Weights"
-msgstr "Bình Thường Hóa Trọng Lượng"
+msgstr "Bình Thường Hóa Trọng Số"
 
 #. :src: bpy.types.CONSTRAINT_OT_remove_target
 msgid "Remove the target from the constraint"
@@ -89578,11 +89578,11 @@ msgstr "Chỉ số của con trỏ"
 
 #. :src: bpy.types.CONSOLE_OT_history_append.remove_duplicates
 msgid "Remove Duplicates"
-msgstr "Xóa Mục Nhắc Lại"
+msgstr "Xóa Mục Trùng Lặp"
 
 #. :src: bpy.types.CONSOLE_OT_history_append.remove_duplicates
 msgid "Remove duplicate items in the history"
-msgstr "Xóa các mục nhắc lại trong lịch sử"
+msgstr "Xóa các mục trùng lặp trong lịch sử"
 
 #. :src: bpy.types.CONSOLE_OT_history_append.text
 #. :src: bpy.types.CONSOLE_OT_insert.text
@@ -89624,7 +89624,7 @@ msgstr "Thụt Dòng hoặc Tự Động Hoàn Chỉnh"
 #. :src: bpy.types.CONSOLE_OT_indent_or_autocomplete
 #. :src: bpy.types.TEXT_OT_indent_or_autocomplete
 msgid "Indent selected text or autocomplete"
-msgstr "Thụt dòng văn bản đã chọn hoặc tự động hoàn chỉnh câu cú"
+msgstr "Thụt dòng văn bản đã chọn hoặc tự động hoàn chỉnh"
 
 #. :src: bpy.types.CONSOLE_OT_insert
 #. :src: bpy.types.TEXT_OT_insert
@@ -89712,7 +89712,7 @@ msgstr "Bổ Sung Dòng Cuộn Lại"
 
 #. :src: bpy.types.CONSOLE_OT_scrollback_append
 msgid "Append scrollback text by type"
-msgstr "Bổ Sung dòng chữ để cuộn trở lại theo thể loại"
+msgstr "Bổ sung dòng chữ để cuộn trở lại theo thể loại"
 
 #. :src: bpy.types.CONSOLE_OT_scrollback_append.type
 msgid "Console output type"
@@ -89862,7 +89862,7 @@ msgstr "Biên soạn một ràng buộc trên xương đang hoạt động"
 #. :src: bpy.types.OBJECT_OT_shaderfx_remove.report
 #: source/blender/editors/interface/regions/interface_region_menu_popup.cc:570
 msgid "Report"
-msgstr "Thông/Thông Báo"
+msgstr "Thông Báo"
 
 #. :src: bpy.types.CONSTRAINT_OT_apply.report
 #. :src: bpy.types.CONSTRAINT_OT_copy.report
@@ -89878,7 +89878,7 @@ msgstr "Kiến Tạo một thông báo sau khi thao tác đã hoàn thành"
 #. :src: bpy.types.CONSTRAINT_OT_objectsolver_clear_inverse
 msgctxt "Operator"
 msgid "Clear Inverse"
-msgstr "Xóa Đảo Ngược"
+msgstr "Xóa Nghịch Đảo"
 
 #. :src: bpy.types.CONSTRAINT_OT_childof_clear_inverse
 msgid "Clear inverse correction for Child Of constraint"
@@ -89888,7 +89888,7 @@ msgstr "Xóa chỉnh sửa đảo ngược cho ràng buộc Làm Con Cái"
 #. :src: bpy.types.CONSTRAINT_OT_objectsolver_set_inverse
 msgctxt "Operator"
 msgid "Set Inverse"
-msgstr "Đảo Ngược"
+msgstr "Đặt Nghịch Đảo"
 
 #. :src: bpy.types.CONSTRAINT_OT_childof_set_inverse
 msgid "Set inverse correction for Child Of constraint"
@@ -89928,7 +89928,7 @@ msgstr "Tự Động Hoạt Họa Đường Dẫn"
 
 #. :src: bpy.types.CONSTRAINT_OT_followpath_path_animate
 msgid "Add default animation for path used by constraint if it isn't animated already"
-msgstr "Thêm hoạt họa mặc định cho đường chuyển động mà ràng buộc sử dụng, nếu nó chưa được hoạt họa"
+msgstr "Thêm hoạt họa mặc định cho đường dẫn mà ràng buộc sử dụng, nếu nó chưa được hoạt họa"
 
 #. :src: bpy.types.CONSTRAINT_OT_followpath_path_animate.frame_start
 msgid "First frame of path animation"
@@ -90619,7 +90619,7 @@ msgstr "Chọn toàn bộ các điểm trong đường cong nằm dưới con tr
 #. :src: bpy.types.CURVES_OT_select_linked_pick.deselect
 #. :src: bpy.types.CURVE_OT_select_linked_pick.deselect
 msgid "Deselect linked control points rather than selecting them"
-msgstr "Hủy chọn các điểm điều khiển, thay vì lựa chọn chúng"
+msgstr "Hủy chọn các điểm điều khiển kết nối, thay vì lựa chọn chúng"
 
 #. :src: bpy.types.CURVES_OT_select_more
 #. :src: bpy.types.GREASE_PENCIL_OT_select_more
@@ -90680,7 +90680,7 @@ msgstr "Nguồn của sự ngẫu nhiên"
 #: source/blender/editors/space_node/node_group.cc:679
 msgctxt "Operator"
 msgid "Separate"
-msgstr "Tách Phân"
+msgstr "Tách Riêng"
 
 #. :src: bpy.types.CURVES_OT_separate
 msgid "Separate selected geometry into a new object"
@@ -90754,7 +90754,7 @@ msgstr "Xóa sự xoay nghiêng của các điểm điều khiển lựa chọn"
 
 #. :src: bpy.types.CURVE_OT_cyclic_toggle
 msgid "Make active spline closed/opened loop"
-msgstr "Làm cho đường cong spline đang hoạt động trở thành vòng kín/mở"
+msgstr "Chuyển đường spline đang hoạt động thành vòng khép kín/mở"
 
 #. :src: bpy.types.CURVE_OT_cyclic_toggle.direction
 msgid "Direction to make surface cyclic in"
@@ -90799,7 +90799,7 @@ msgstr "Đơn giản hóa các đường cong đã chọn"
 
 #. :src: bpy.types.CURVE_OT_delete
 msgid "Delete selected control points or segments"
-msgstr "Xóa các điểm điều khiển hay các phân đoạn"
+msgstr "Xóa các điểm điều khiển hay các phân đoạn được chọn"
 
 #. :src: bpy.types.CURVE_OT_delete.type
 msgid "Which elements to delete"
@@ -90813,7 +90813,7 @@ msgstr "Hòa Tan Điểm Đỉnh"
 
 #. :src: bpy.types.CURVE_OT_dissolve_verts
 msgid "Delete selected control points, correcting surrounding handles"
-msgstr "Xóa các điểm điều khiển, chỉnh sửa các tay cầm chung quanh"
+msgstr "Xóa các điểm điều khiển được chọn, chỉnh sửa các tay cầm chung quanh"
 
 #. :src: bpy.types.CURVE_OT_draw
 #. :src: bpy.types.PAINTCURVE_OT_draw
@@ -91030,7 +91030,7 @@ msgstr "Thể loại chốt trục"
 
 #. :src: bpy.types.CURVE_OT_handle_type_set.type:'TOGGLE_FREE_ALIGN'
 msgid "Toggle Free/Align"
-msgstr "Bật/Tắt Tự Do/Căn Chỉnh"
+msgstr "Bật/Tắt Tự Do/Thẳng Hàng"
 
 #. :src: bpy.types.CURVE_OT_hide
 msgid "Hide (un)selected control points"
@@ -91043,7 +91043,7 @@ msgstr "Tạo Phân Đoạn"
 
 #. :src: bpy.types.CURVE_OT_make_segment
 msgid "Join two curves by their selected ends"
-msgstr "Chắp nối hai đường cong với nhau bằng đầu kết của chúng"
+msgstr "Chắp nối hai đường cong với nhau bằng các đầu kết đã chọn của chúng"
 
 #. :src: bpy.types.CURVE_OT_match_texture_space
 msgctxt "Operator"
@@ -91275,7 +91275,7 @@ msgstr "Thêm Đường Dẫn"
 
 #. :src: bpy.types.CURVE_OT_primitive_nurbs_path_add
 msgid "Construct a Path"
-msgstr "Kiến Tạo một Đường Dẫn"
+msgstr "Kiến tạo một Đường Dẫn"
 
 #. :src: bpy.types.CURVE_OT_radius_set
 msgctxt "Operator"
@@ -91323,7 +91323,7 @@ msgstr "Hủy Chọn So Le"
 
 #. :src: bpy.types.CURVE_OT_select_nth
 msgid "Deselect every Nth point starting from the active one"
-msgstr "Không chọn các điểm tại vị trí N (nhảy cách), khởi đầu từ cái đang hoạt động"
+msgstr "Hủy chọn mỗi điểm thứ N (nhảy cách), bắt đầu từ điểm đang hoạt động"
 
 #. :src: bpy.types.CURVE_OT_select_nth.nth
 #. :src: bpy.types.MESH_OT_select_nth.nth
@@ -91350,7 +91350,7 @@ msgstr "Dịch chuyển từ điểm khởi đầu"
 #. :src: bpy.types.UV_OT_shortest_path_pick.skip
 #. :src: bpy.types.UV_OT_shortest_path_select.skip
 msgid "Deselected"
-msgstr "Hủy Chọn"
+msgstr "Không Được Chọn"
 
 #. :src: bpy.types.CURVE_OT_select_nth.skip
 #. :src: bpy.types.MESH_OT_select_nth.skip
@@ -91417,7 +91417,7 @@ msgstr "Nhỏ Hơn"
 
 #. :src: bpy.types.CURVE_OT_separate
 msgid "Separate selected points from connected unselected points into a new object"
-msgstr "Tách rời các điểm được chọn ra khỏi các điểm chưa chọn thành một đối tượng mới"
+msgstr "Tách riêng các điểm được chọn ra khỏi các điểm kết nối chưa chọn thành một đối tượng mới"
 
 #. :src: bpy.types.CURVE_OT_shade_flat
 #. :src: bpy.types.MESH_OT_faces_shade_flat
@@ -91445,7 +91445,7 @@ msgstr "Đặt tô bóng mịn màng"
 #. :src: bpy.types.MESH_OT_shortest_path_pick
 #. :src: bpy.types.UV_OT_shortest_path_pick
 msgid "Select shortest path between two selections"
-msgstr "Chọn đường dẫn ngắn nhất giữa hai lựa chọn"
+msgstr "Chọn đường đi ngắn nhất giữa hai lựa chọn"
 
 #. :src: bpy.types.CURVE_OT_smooth
 msgid "Flatten angles of selected points"
