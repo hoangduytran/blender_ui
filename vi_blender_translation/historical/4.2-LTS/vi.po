@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-10-29 19:07+0000\n"
+"PO-Revision-Date: 2026-10-29 19:12+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -79834,7 +79834,7 @@ msgstr "Xoay Chiều Ngắn Nhất"
 
 #. :src: bpy.types.ARMATURE_OT_calculate_roll.axis_only
 msgid "Ignore the axis direction, use the shortest rotation to align"
-msgstr "Không quan tâm đến chiều hướng của trục, dùng sự xoay chiều ngắn nhất để căn chỉnh"
+msgstr "Không quan tâm đến chiều hướng của trục, sử dụng xoay chiều ngắn nhất để căn chỉnh"
 
 #. :src: bpy.types.ARMATURE_OT_calculate_roll.type:'POS_X'
 msgid "Local +X Tangent"
@@ -79890,7 +79890,7 @@ msgstr "Đẩy Trồi tới Con Trỏ"
 
 #. :src: bpy.types.ARMATURE_OT_click_extrude
 msgid "Create a new bone going from the last selected joint to the mouse position"
-msgstr "Kiến Tạo xương mới, kéo dài từ khớp nối chọn sau cùng đến vị trí của chuột"
+msgstr "Kiến tạo xương mới, kéo dài từ khớp nối lựa chọn sau cùng đến vị trí của chuột"
 
 #. :src: bpy.types.ARMATURE_OT_collection_add
 #: scripts/startup/bl_ui/properties_data_armature.py:161
@@ -80076,7 +80076,7 @@ msgstr "Hòa Tan các Xương được Chọn"
 
 #. :src: bpy.types.ARMATURE_OT_dissolve
 msgid "Dissolve selected bones from the armature"
-msgstr "Hòa Tan xương được chọn từ khung rối"
+msgstr "Hòa tan xương được chọn khỏi khung rối"
 
 #. :src: bpy.types.ARMATURE_OT_duplicate
 msgctxt "Operator"
@@ -80209,7 +80209,7 @@ msgstr "Đẩy Trồi"
 #. :src: bpy.types.ARMATURE_OT_extrude_forked.ARMATURE_OT_extrude
 #. :src: bpy.types.ARMATURE_OT_extrude_move.ARMATURE_OT_extrude
 msgid "Create new bones from the selected joints"
-msgstr "Kiến Tạo các xương mới từ những khớp nối được chọn"
+msgstr "Kiến tạo các xương mới từ những khớp nối được chọn"
 
 #. :src: bpy.types.ARMATURE_OT_extrude.forked
 msgid "Forked"
@@ -80223,7 +80223,7 @@ msgstr "Đẩy Trồi Phân Nhánh"
 #. :src: bpy.types.ARMATURE_OT_extrude_forked
 #. :src: bpy.types.ARMATURE_OT_extrude_move
 msgid "Create new bones from the selected joints and move them"
-msgstr "Kiến Tạo các xương mới từ những khớp nối được chọn và di chuyển chúng"
+msgstr "Kiến tạo các xương mới từ những khớp nối được chọn và di chuyển chúng"
 
 #. :src: bpy.types.ARMATURE_OT_fill
 msgctxt "Operator"
@@ -80393,7 +80393,7 @@ msgstr "Đặt xương đang hoạt động làm phụ huynh của xương đư�
 
 #. :src: bpy.types.ARMATURE_OT_parent_set.type
 msgid "Type of parenting"
-msgstr "Thể Loại phụ huynh"
+msgstr "Kiểu phụ huynh hóa"
 
 #. :src: bpy.types.ARMATURE_OT_parent_set.type:'OFFSET'
 #. :src: bpy.types.SEQUENCER_OT_paste.keep_offset
@@ -80630,7 +80630,7 @@ msgstr "Chọn/Hủy Chọn Toàn Bộ"
 #. :src: bpy.types.ARMATURE_OT_select_all
 #. :src: bpy.types.POSE_OT_select_all
 msgid "Toggle selection status of all bones"
-msgstr "Lật đảo trạng thái lựa chọn của toàn bộ các xương"
+msgstr "Bật/tắt trạng thái lựa chọn của toàn bộ các xương"
 
 #. :src: bpy.types.ARMATURE_OT_select_hierarchy
 #. :src: bpy.types.OBJECT_OT_select_hierarchy
@@ -80735,11 +80735,11 @@ msgstr "Duy cái đang Hoạt Động"
 #. :src: bpy.types.ARMATURE_OT_select_mirror.only_active
 #. :src: bpy.types.POSE_OT_select_mirror.only_active
 msgid "Only operate on the active bone"
-msgstr "Chỉ điều hành trên các xương đang hoạt động"
+msgstr "Chỉ điều hành trên xương đang hoạt động mà thôi"
 
 #. :src: bpy.types.ARMATURE_OT_select_more
 msgid "Select those bones connected to the initial selection"
-msgstr "Chọn những xương có kết nối với lựa chọn đầu tiên"
+msgstr "Chọn những xương có kết nối với lựa chọn ban đầu"
 
 #. :src: bpy.types.ARMATURE_OT_select_similar
 #. :src: bpy.types.CURVE_OT_select_similar
@@ -80784,7 +80784,7 @@ msgstr "Hậu Tố"
 #. :src: bpy.types.ARMATURE_OT_separate
 msgctxt "Operator"
 msgid "Separate Bones"
-msgstr "Phân Tách Xương"
+msgstr "Tách Riêng Xương"
 
 #. :src: bpy.types.ARMATURE_OT_separate
 msgid "Isolate selected bones into a separate armature"
@@ -80855,7 +80855,7 @@ msgstr "Chia xương được chọn thành các dây chuyền xương nhỏ hơ
 #. :src: bpy.types.MESH_OT_subdivide_edgering.number_cuts
 #: source/blender/editors/mesh/editmesh_loopcut.cc:475
 msgid "Number of Cuts"
-msgstr "Số Phân Đoạn"
+msgstr "Số Đường Cắt"
 
 #. :src: bpy.types.ARMATURE_OT_switch_direction
 #. :src: bpy.types.CURVES_OT_switch_direction
@@ -80878,7 +80878,7 @@ msgstr "Đổi chiều mà dây chuyền xương đang hướng vào (tráo đ�
 #. :src: bpy.types.SCULPT_OT_symmetrize
 msgctxt "Operator"
 msgid "Symmetrize"
-msgstr "Đối xứng"
+msgstr "Đối Xứng Hóa"
 
 #. :src: bpy.types.ARMATURE_OT_symmetrize
 msgid "Enforce symmetry, make copies of the selection or use existing"
@@ -82744,7 +82744,7 @@ msgstr "Thêm Đầu Bút Vẽ"
 
 #. :src: bpy.types.BRUSH_OT_add_gpencil
 msgid "Add brush for Grease Pencil"
-msgstr "Cộng thêm đầu bút cho Bút Chì Dầu"
+msgstr "Thêm đầu bút cho Bút Chì Dầu"
 
 #. :src: bpy.types.BRUSH_OT_curve_preset
 msgctxt "Operator"
@@ -82753,7 +82753,7 @@ msgstr "Sắp Đặt Sẵn"
 
 #. :src: bpy.types.BRUSH_OT_curve_preset
 msgid "Set brush shape"
-msgstr "Đặt hình dạng bút"
+msgstr "Đặt hình dạng đầu bút"
 
 #. :src: bpy.types.BRUSH_OT_curve_preset.shape
 #. :src: bpy.types.BRUSH_OT_sculpt_curves_falloff_preset.shape
@@ -82796,7 +82796,7 @@ msgstr "Hoàn đầu bút trở về các giá trị mặc định, tùy theo c�
 #. :src: bpy.types.BRUSH_OT_scale_size
 msgctxt "Operator"
 msgid "Scale Sculpt/Paint Brush Size"
-msgstr "Đổi Tỷ Lệ Kích Thước Bút Điêu Khắc/Bút Sơn"
+msgstr "Đổi Tỷ Lệ Kích Thước Đầu Bút Điêu Khắc/Đầu Bút Sơn"
 
 #. :src: bpy.types.BRUSH_OT_scale_size
 msgid "Change brush size by a scalar"
@@ -82822,11 +82822,11 @@ msgstr "Sắp Đặt Sẵn Suy Giảm Dần của Đường Cong"
 #. :src: bpy.types.BRUSH_OT_stencil_control
 msgctxt "Operator"
 msgid "Stencil Brush Control"
-msgstr "Điều Khiển Bút Chấm Khuôn In"
+msgstr "Điều Khiển Khuôn In của Đầu Bút"
 
 #. :src: bpy.types.BRUSH_OT_stencil_control
 msgid "Control the stencil brush"
-msgstr "Điều khiển bút chấm khuôn in"
+msgstr "Điều khiển khuôn in của đầu bút"
 
 #. :src: bpy.types.BRUSH_OT_stencil_control.mode:'TRANSLATION'
 #. :src: bpy.types.CURVE_OT_extrude.mode:'TRANSLATION'
@@ -82841,7 +82841,7 @@ msgstr "Điều khiển bút chấm khuôn in"
 #: source/blender/nodes/geometry/nodes/node_geo_transform_geometry.cc:22
 #: source/blender/nodes/geometry/nodes/node_geo_translate_instances.cc:18
 msgid "Translation"
-msgstr "Dịch Chuyển/Phiên Dịch"
+msgstr "Dịch Chuyển"
 
 #. :src: bpy.types.BRUSH_OT_stencil_control.texmode:'PRIMARY'
 msgid "Primary"
@@ -82864,12 +82864,12 @@ msgstr "Khi sử dụng một hình ảnh chất liệu, điều chỉnh kích t
 #. :src: bpy.types.BRUSH_OT_stencil_fit_image_aspect.mask
 #. :src: bpy.types.BRUSH_OT_stencil_reset_transform.mask
 msgid "Modify Mask Stencil"
-msgstr "Sửa Đổi Khuôn In Màn Chắn Lọc"
+msgstr "Sửa Đổi Khuôn In Chắn Lọc"
 
 #. :src: bpy.types.BRUSH_OT_stencil_fit_image_aspect.mask
 #. :src: bpy.types.BRUSH_OT_stencil_reset_transform.mask
 msgid "Modify either the primary or mask stencil"
-msgstr "Sửa đổi khuôn in chủ yếu hoặc khuôn in màn chắn lọc"
+msgstr "Sửa đổi khuôn in chính hoặc khuôn in chắn lọc"
 
 #. :src: bpy.types.BRUSH_OT_stencil_fit_image_aspect.use_repeat
 msgid "Use Repeat"
@@ -82991,7 +82991,7 @@ msgstr "Mở trình duyệt tập tin, giữ phím Shift xuống để mở tậ
 #. :src: bpy.types.OUTLINER_OT_start_filter
 msgctxt "Operator"
 msgid "Filter"
-msgstr "Lọc"
+msgstr "Thanh Lọc"
 
 #. :src: bpy.types.BUTTONS_OT_start_filter
 #. :src: bpy.types.FILE_OT_start_filter
@@ -83166,13 +83166,13 @@ msgstr "Áp Dụng Tỷ Lệ vào Giải Nghiệm"
 
 #. :src: bpy.types.CLIP_OT_apply_solution_scale
 msgid "Apply scale on solution itself to make distance between selected tracks equals to desired"
-msgstr "Áp dụng tỷ lệ vào bản thân giải nghiệm để làm khoảng cách giữa các giám sát được chọn bằng khoảng cách mong muốn"
+msgstr "Áp dụng tỷ lệ vào bản thân giải nghiệm để làm khoảng cách giữa các dấu giám sát được chọn bằng khoảng cách mong muốn"
 
 #. :src: bpy.types.CLIP_OT_apply_solution_scale.distance
 #. :src: bpy.types.CLIP_OT_set_scale.distance
 #. :src: bpy.types.CLIP_OT_set_solution_scale.distance
 msgid "Distance between selected tracks"
-msgstr "Khoảng cách giữa các giám sát đã chọn"
+msgstr "Khoảng cách giữa các dấu giám sát đã chọn"
 
 #. :src: bpy.types.CLIP_OT_average_tracks
 #: scripts/startup/bl_ui/space_clip.py:522
@@ -83201,7 +83201,7 @@ msgstr "Các Dấu Mốc 3D thành Khung Lưới"
 
 #. :src: bpy.types.CLIP_OT_bundles_to_mesh
 msgid "Create vertex cloud using coordinates of reconstructed tracks"
-msgstr "Sinh kiến tạo đám mây điểm đỉnh dùng tọa độ của các giám sát đã khôi phục"
+msgstr "Kiến tạo đám mây điểm đỉnh dùng tọa độ của các dấu giám sát đã khôi phục"
 
 #. :src: bpy.types.CLIP_OT_camera_preset_add
 msgid "Add or remove a Tracking Camera Intrinsics Preset"
@@ -83269,7 +83269,7 @@ msgstr "Xóa Toàn Bộ"
 
 #. :src: bpy.types.CLIP_OT_clear_track_path.action:'ALL'
 msgid "Clear the whole path"
-msgstr "Xóa toàn bộ các đường dẫn"
+msgstr "Xóa toàn bộ đường dẫn"
 
 #. :src: bpy.types.CLIP_OT_clear_track_path.clear_active
 msgid "Clear Active"
@@ -83304,7 +83304,7 @@ msgstr "Kiến Tạo Giám Sát Bình Diện"
 
 #. :src: bpy.types.CLIP_OT_create_plane_track
 msgid "Create new plane track out of selected point tracks"
-msgstr "Kiến Tạo giám sát bình diện mới từ những điểm giám sát đã chọn"
+msgstr "Kiến tạo giám sát bình diện mới từ những điểm giám sát đã chọn"
 
 #. :src: bpy.types.CLIP_OT_cursor_set
 #. :src: bpy.types.SEQUENCER_OT_cursor_set
@@ -83336,7 +83336,7 @@ msgstr "Xóa dấu mốc cho khung hình hiện tại khỏi các giám sát đ�
 #. :src: bpy.types.CLIP_OT_delete_proxy
 msgctxt "Operator"
 msgid "Delete Proxy"
-msgstr "Xóa Đại Diện"
+msgstr "Xóa Bản Đại Diện"
 
 #. :src: bpy.types.CLIP_OT_delete_proxy
 msgid "Delete movie clip proxy files from the hard drive"
@@ -83376,7 +83376,7 @@ msgstr "Định Vị"
 
 #. :src: bpy.types.CLIP_OT_detect_features.placement
 msgid "Placement for detected features"
-msgstr "Định vị cho các nét đặc trưng phát hiện thấy"
+msgstr "Định vị cho các điểm đặc trưng phát hiện thấy"
 
 #. :src: bpy.types.CLIP_OT_detect_features.placement:'FRAME'
 msgid "Whole Frame"
@@ -83384,7 +83384,7 @@ msgstr "Toàn Bộ Khung Hình"
 
 #. :src: bpy.types.CLIP_OT_detect_features.placement:'FRAME'
 msgid "Place markers across the whole frame"
-msgstr "Dải các dấu mốc trên toàn thể khung hình"
+msgstr "Rải các dấu mốc trên toàn thể khung hình"
 
 #. :src: bpy.types.CLIP_OT_detect_features.placement:'INSIDE_GPENCIL'
 msgid "Inside Annotated Area"
@@ -83433,7 +83433,7 @@ msgstr "Tắt các dấu mốc được chọn"
 #. :src: bpy.types.CLIP_OT_graph_disable_markers.action:'ENABLE'
 #. :src: bpy.types.MESH_OT_select_mode.action:'ENABLE'
 msgid "Enable selected markers"
-msgstr "Kích hoạt các dấu mốc được chọn"
+msgstr "Bật các dấu mốc được chọn"
 
 #. :src: bpy.types.CLIP_OT_disable_markers.action:'TOGGLE'
 #. :src: bpy.types.CLIP_OT_graph_disable_markers.action:'TOGGLE'
@@ -83448,7 +83448,7 @@ msgstr "Chọn Kênh"
 
 #. :src: bpy.types.CLIP_OT_dopesheet_select_channel
 msgid "Select movie tracking channel"
-msgstr "Chọn kênh đang giám sát của đoạn phim"
+msgstr "Chọn kênh giám sát của đoạn phim"
 
 #. :src: bpy.types.CLIP_OT_dopesheet_select_channel.extend
 #. :src: bpy.types.CLIP_OT_graph_select.extend
@@ -83521,7 +83521,7 @@ msgstr "Nhảy đến khung hình bị thất bại tiếp theo"
 #. :src: bpy.types.CLIP_OT_graph_center_current_frame
 msgctxt "Operator"
 msgid "Center Current Frame"
-msgstr "Đặt Khung Hình Hiện Tại ở Trung Tâm"
+msgstr "Trung Tâm Hóa Khung Hình Hiện Tại"
 
 #. :src: bpy.types.CLIP_OT_graph_center_current_frame
 msgid "Scroll view so current frame would be centered"
@@ -83539,7 +83539,7 @@ msgstr "Xóa giám sát tương ứng với đường cong được chọn"
 #. :src: bpy.types.CLIP_OT_graph_delete_knot
 msgctxt "Operator"
 msgid "Delete Knot"
-msgstr "Xóa Dấu Mốc"
+msgstr "Xóa Nút"
 
 #. :src: bpy.types.CLIP_OT_graph_delete_knot
 msgid "Delete curve knots"
@@ -83641,11 +83641,11 @@ msgstr "Chèn thêm một khung khóa cho các dấu giám sát được chọn 
 #. :src: bpy.types.CLIP_OT_lock_selection_toggle
 msgctxt "Operator"
 msgid "Toggle Lock Selection"
-msgstr "Bật/Tắt Khóa Lựa Chọn"
+msgstr "Bật/Tắt Khóa vào Lựa Chọn"
 
 #. :src: bpy.types.CLIP_OT_lock_selection_toggle
 msgid "Toggle Lock Selection option of the current clip editor"
-msgstr "Bật/Tắt tùy chọn Khóa Lựa Chọn (không cho phép lựa chọn) của trình biên soạn hiện tại"
+msgstr "Bật/tắt tùy chọn Khóa Lựa Chọn (không cho phép lựa chọn) của trình biên soạn hiện tại"
 
 #. :src: bpy.types.CLIP_OT_lock_tracks
 #: scripts/startup/bl_ui/space_clip.py:1666
