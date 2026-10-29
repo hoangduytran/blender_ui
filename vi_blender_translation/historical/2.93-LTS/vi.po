@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-29 21:43+0000\n"
+"PO-Revision-Date: 2026-10-29 21:48+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -71488,7 +71488,7 @@ msgstr "Nhân Đôi các Nét Vẽ"
 #. :src: bpy.types.GPENCIL_OT_duplicate
 #. :src: bpy.types.GPENCIL_OT_duplicate_move.GPENCIL_OT_duplicate
 msgid "Duplicate the selected Grease Pencil strokes"
-msgstr "Sao Chép nét Bút Chì Dầu đã chọn"
+msgstr "Nhân đôi các nét Bút Chì Dầu đã chọn"
 
 #. :src: bpy.types.GPENCIL_OT_duplicate_move
 msgid "Make copies of the selected Grease Pencil strokes and move them"
@@ -71496,7 +71496,7 @@ msgstr "Tạo bản sao của các nét Bút Chì Dầu đã chọn và di chuy�
 
 #. :src: bpy.types.GPENCIL_OT_duplicate_move.GPENCIL_OT_duplicate
 msgid "Duplicate Strokes"
-msgstr "Sao Chép các Nét Vẽ"
+msgstr "Nhân Đôi các Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_editmode_toggle
 msgctxt "Operator"
@@ -71527,35 +71527,35 @@ msgstr "Quay trở lại chế độ trước"
 #: scripts/startup/bl_ui/properties_material_gpencil.py:54
 msgctxt "Operator"
 msgid "Extract Palette from Vertex Color"
-msgstr "Rút Bảng Màu từ Màu Đỉnh"
+msgstr "Trích Xuất Bảng Pha Màu từ Màu Điểm Đỉnh"
 
 #. :src: bpy.types.GPENCIL_OT_extract_palette_vertex
 msgid "Extract all colors used in Grease Pencil Vertex and create a Palette"
-msgstr "Rút ra toàn bộ màu được dùng trong Đỉnh Bút Sáp và tạo một Bảng Màu"
+msgstr "Trích xuất toàn bộ các màu được dùng trong Điểm Đỉnh Bút Chì Dầu và kiến tạo một Bảng Pha Màu"
 
 #. :src: bpy.types.GPENCIL_OT_extract_palette_vertex.selected
 #. :src: bpy.types.GPENCIL_OT_material_to_vertex_color.selected
 msgid "Convert only selected strokes"
-msgstr "Biến đổi các nét cũ được chọn"
+msgstr "Duy chuyển đổi các nét vẽ được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_extrude
 #. :src: bpy.types.GPENCIL_OT_extrude_move
 msgctxt "Operator"
 msgid "Extrude Stroke Points"
-msgstr "Kéo/Đẩy Điểm của Nét Vẽ Ra"
+msgstr "Đẩy Trồi các Điểm của Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_extrude
 #. :src: bpy.types.GPENCIL_OT_extrude_move.GPENCIL_OT_extrude
 msgid "Extrude the selected Grease Pencil points"
-msgstr "Kéo ra các điểm Bút Sáp được chọn"
+msgstr "Đẩy trồi các điểm Bút Chì Dầu được chọn ra"
 
 #. :src: bpy.types.GPENCIL_OT_extrude_move
 msgid "Extrude selected points and move them"
-msgstr "Kéo/Đẩy các điểm được chọn và di chuyển chúng"
+msgstr "Đẩy trồi các điểm được chọn và di chuyển chúng"
 
 #. :src: bpy.types.GPENCIL_OT_extrude_move.GPENCIL_OT_extrude
 msgid "Extrude Stroke Points"
-msgstr "Kéo/Đẩy Điểm của Nét Vẽ Ra"
+msgstr "Đẩy Trồi các Điểm của Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_fill
 msgctxt "Operator"
@@ -71597,11 +71597,11 @@ msgstr "Bức Được Chọn"
 #. :src: bpy.types.GPENCIL_OT_frame_clean_fill
 msgctxt "Operator"
 msgid "Clean Fill Boundaries"
-msgstr "Làm Sạch Ranh Giới Tô Đầy"
+msgstr "Làm Sạch Ranh Giới Tô Phủ Kín"
 
 #. :src: bpy.types.GPENCIL_OT_frame_clean_fill
 msgid "Remove 'no fill' boundary strokes"
-msgstr "Xóa các nét ranh giới 'không tô đầy'"
+msgstr "Xóa các nét ranh giới phụ 'không tô màu' dùng để khép kín vùng tô"
 
 #. :src: bpy.types.GPENCIL_OT_frame_clean_fill.mode:'ACTIVE'
 msgid "Active Frame Only"
