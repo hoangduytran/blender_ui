@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-30 14:25+0000\n"
+"PO-Revision-Date: 2026-10-30 18:08+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -50097,7 +50097,7 @@ msgstr "Khoảng cách mà các đoạn ngắn hơn sẽ phải hợp nhất l�
 
 #. :src: bpy.types.LineStyleGeometryModifier_SinusDisplacement
 msgid "Add sinus displacement to stroke backbone geometry"
-msgstr "Thêm dịch chuyển hình sin vào hình học đuôi của nét vẽ"
+msgstr "Thêm dịch chuyển hình sin vào hình học nét cột trụ của nét vẽ"
 
 #. :src: bpy.types.LineStyleGeometryModifier_SinusDisplacement.amplitude
 msgid "Amplitude of the sinus displacement"
@@ -50119,7 +50119,7 @@ msgstr "Bước sóng của dịch chuyển hình sin"
 
 #. :src: bpy.types.LineStyleGeometryModifier_SpatialNoise
 msgid "Add spatial noise to stroke backbone geometry"
-msgstr "Thêm nhiễu không gian vào hình học đuôi của nét vẽ"
+msgstr "Thêm nhiễu không gian vào hình học nét cột trụ của nét vẽ"
 
 #. :src: bpy.types.LineStyleGeometryModifier_SpatialNoise.amplitude
 msgid "Amplitude of the spatial noise"
@@ -50147,7 +50147,7 @@ msgstr "Nếu 'đúng' thì không có sự mạch lạc nào biểu hiện tron
 
 #. :src: bpy.types.LineStyleGeometryModifier_TipRemover
 msgid "Remove a piece of stroke at the beginning and the end of stroke backbone"
-msgstr "Xóa một phần ở đầu và cuối của hình học đuôi của nét vẽ"
+msgstr "Xóa một phần nét vẽ ở đầu và cuối của nét cột trụ của nét vẽ"
 
 #. :src: bpy.types.LineStyleGeometryModifier_TipRemover.tip_length
 msgid "Tip Length"
@@ -50744,11 +50744,11 @@ msgstr "Tránh vấn đề mép nhòe tự giao cắt"
 
 #. :src: bpy.types.MaskSpline.weight_interpolation
 msgid "Weight Interpolation"
-msgstr "Nội Suy Trọng Lượng"
+msgstr "Nội Suy Trọng Số"
 
 #. :src: bpy.types.MaskSpline.weight_interpolation
 msgid "The type of weight interpolation for spline"
-msgstr "Kiểu nội suy trọng lượng cho chốt trục"
+msgstr "Kiểu nội suy trọng số cho chốt trục"
 
 #. :src: bpy.types.MaskSplinePoint
 msgid "Mask Spline Point"
@@ -50781,7 +50781,7 @@ msgstr "Đơn Cánh Thẳng Hàng"
 
 #. :src: bpy.types.MaskSplinePoint.weight
 msgid "Weight of the point"
-msgstr "Trọng lượng của điểm"
+msgstr "Trọng số của điểm"
 
 #. :src: bpy.types.MaskSplinePointUW
 msgid "Mask Spline UW Point"
@@ -50797,7 +50797,7 @@ msgstr "Tọa độ U của điểm dọc theo phân đoạn chốt trục"
 
 #. :src: bpy.types.MaskSplinePointUW.weight
 msgid "Weight of feather point"
-msgstr "Trọng lượng của điểm mép nhòe"
+msgstr "Trọng số của điểm mép nhòe"
 
 #. :src: bpy.types.MaskSplinePoints
 msgid "Mask Spline Points"
@@ -51317,7 +51317,7 @@ msgstr "Trình Đơn Ngữ Cảnh Tập Tin"
 
 #. :src: bpy.types.GPENCIL_MT_gpencil_vertex_group
 msgid "Grease Pencil Vertex Groups"
-msgstr "Nhóm Đỉnh Bút Sáp"
+msgstr "Nhóm Điểm Đỉnh Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_MT_layer_active
 msgid "Change Active Layer"
@@ -51330,7 +51330,7 @@ msgstr "Các Chức Năng Đặc Biệt về Tầng Lớp"
 
 #. :src: bpy.types.GPENCIL_MT_material_active
 msgid "Change Active Material"
-msgstr "Đổi Vật Liệu Hoạt Động"
+msgstr "Thay Đổi Nguyên Vật Liệu đang Hoạt Động"
 
 #. :src: bpy.types.GPENCIL_MT_material_context_menu
 #. :src: bpy.types.MATERIAL_MT_context_menu
@@ -51604,7 +51604,7 @@ msgstr "Đường Cong Cơ Bản"
 
 #. :src: bpy.types.NODE_MT_category_GEO_PRIMITIVES_MESH
 msgid "Mesh Primitives"
-msgstr "Mạng Lưới Cơ Bản"
+msgstr "Khung Lưới Cơ Bản"
 
 #. :src: bpy.types.NODE_MT_category_GEO_UTILITIES
 msgid "Utilities"
@@ -52175,7 +52175,7 @@ msgstr "Điểm Nhìn"
 
 #. :src: bpy.types.VIEW3D_MT_vr_landmark_menu
 msgid "Landmark Controls"
-msgstr "Các Điều Khiển cho Địa Danh"
+msgstr "Các Điều Khiển cho Điểm Mốc"
 
 #. :src: bpy.types.VIEWLAYER_MT_lightgroup_sync
 msgid "Lightgroup Sync"
@@ -52220,11 +52220,11 @@ msgstr "Cạnh trong khối dữ liệu của Khung Lưới"
 #. :src: bpy.types.OBJECT_OT_duplicate.mode:'BWEIGHT'
 #. :src: bpy.types.TRANSFORM_OT_transform.mode:'BWEIGHT'
 msgid "Bevel Weight"
-msgstr "Trọng Lượng Bo Tròn"
+msgstr "Trọng Số Bo Tròn"
 
 #. :src: bpy.types.MeshEdge.bevel_weight
 msgid "Weight used by the Bevel modifier"
-msgstr "Trọng lượng bộ điều chỉnh bo tròn sử dụng"
+msgstr "Trọng số bộ điều chỉnh bo tròn sử dụng"
 
 #. :src: bpy.types.MeshEdge.crease
 msgid "Weight used by the Subdivision Surface modifier for creasing"
@@ -52300,7 +52300,7 @@ msgstr "Chỉ số ánh xạ của từng mặt"
 
 #. :src: bpy.types.MeshFaceMapLayer.name
 msgid "Name of face map layer"
-msgstr "Tên của lớp bản đồ mặt"
+msgstr "Tên của tầng lớp ánh xạ mặt"
 
 #. :src: bpy.types.MeshFaceMapLayers
 msgid "Mesh Face Maps"
