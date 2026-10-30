@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.80 (sub 75) (b'8e1516b7bcca')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-07-29 00:00+0000\n"
-"PO-Revision-Date: 2026-10-30 00:44+0000\n"
+"PO-Revision-Date: 2026-10-30 11:12+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -27574,7 +27574,7 @@ msgstr "Đặt chiều dày nét trong không gian màn hình hay không gian th
 
 #. :src: bpy.types.GreasePencil.stroke_thickness_space:'WORLDSPACE'
 msgid "Set stroke thickness relative to the world space"
-msgstr "Đặt bề dày nét tương đối với không gian thế giới"
+msgstr "Đặt chiều dày nét tương đối với không gian thế giới"
 
 #. :src: bpy.types.GreasePencil.stroke_thickness_space:'SCREENSPACE'
 #: scripts/startup/bl_ui/space_view3d.py:5246
@@ -28749,14 +28749,14 @@ msgstr "Điểm xén ánh xạ bóng tối ở đằng sau. Ngoài điểm này 
 #. :src: bpy.types.SpotLight.shadow_buffer_clip_start
 #. :src: bpy.types.SunLight.shadow_buffer_clip_start
 msgid "Shadow Buffer Clip Start"
-msgstr "Điểm Xén Bộ Đệm Bóng Tối Đằng Trước"
+msgstr "Điểm Cắt Xén Bộ Đệm Bóng Tối Đằng Trước"
 
 #. :src: bpy.types.AreaLight.shadow_buffer_clip_start
 #. :src: bpy.types.PointLight.shadow_buffer_clip_start
 #. :src: bpy.types.SpotLight.shadow_buffer_clip_start
 #. :src: bpy.types.SunLight.shadow_buffer_clip_start
 msgid "Shadow map clip start, below which objects will not generate shadows"
-msgstr "Điểm xén ánh xạ bóng tối ở đằng trước. Trước điểm này, các đối tượng sẽ không có bóng tối"
+msgstr "Điểm cắt xén ánh xạ bóng tối ở đằng trước. Trước điểm này, các đối tượng sẽ không có bóng tối"
 
 #. :src: bpy.types.AreaLight.shadow_buffer_exp
 #. :src: bpy.types.PointLight.shadow_buffer_exp
@@ -92508,7 +92508,7 @@ msgstr "Độ chính xác của dò tia trong không gian màn hình"
 
 #. :src: bpy.types.SceneEEVEE.ssr_thickness
 msgid "Pixel thickness used to detect intersection"
-msgstr "Độ dày điểm ảnh được sử dụng để phát hiện giao cắt"
+msgstr "Chiều dày điểm ảnh được sử dụng cho phát hiện tia cắt"
 
 #. :src: bpy.types.SceneEEVEE.sss_jitter_threshold
 msgid "Jitter Threshold"
@@ -104432,7 +104432,7 @@ msgstr "Hiển Thị Trong Kết Xuất"
 
 #: scripts/startup/bl_ui/properties_data_gpencil.py:410
 msgid "Thickness Scale"
-msgstr "Tỷ Lệ Độ Dày"
+msgstr "Phóng To Chiều Dày"
 
 #: scripts/startup/bl_ui/properties_data_gpencil.py:413
 msgid "Adaptive UVs"
