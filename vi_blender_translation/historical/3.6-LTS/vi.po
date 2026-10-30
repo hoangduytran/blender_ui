@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-10-30 00:05+0000\n"
+"PO-Revision-Date: 2026-10-30 00:10+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -25121,7 +25121,7 @@ msgstr "Kết Thúc"
 
 #. :src: bpy.types.FluidDomainSettings.cache_frame_end
 msgid "Frame on which the simulation stops. This is the last frame that will be baked"
-msgstr "Bức ảnh cho nghỉ mô phỏng. Cái này là bức ảnh cuối được nướng"
+msgstr "Khung hình mà tại đó mô phỏng dừng lại. Đây là khung hình cuối cùng sẽ được nướng"
 
 #. :src: bpy.types.FluidDomainSettings.cache_frame_offset
 msgid "Frame offset that is used when loading the simulation from the cache. It is not considered when baking the simulation, only when loading it"
@@ -25161,7 +25161,7 @@ msgstr "Bắt Đầu"
 
 #. :src: bpy.types.FluidDomainSettings.cache_frame_start
 msgid "Frame on which the simulation starts. This is the first frame that will be baked"
-msgstr "Bức ảnh cho khởi động mô phỏng. Cái này là bức ảnh đầu được nướng"
+msgstr "Khung hình mà tại đó mô phỏng bắt đầu. Đây là khung hình đầu tiên sẽ được nướng"
 
 #. :src: bpy.types.FluidDomainSettings.cache_mesh_format
 msgid "Select the file format to be used for caching surface data"
@@ -27771,15 +27771,15 @@ msgstr "Chỉ Số của Điểm"
 
 #. :src: bpy.types.GPencilEditCurvePoint.point_index
 msgid "Index of the corresponding grease pencil stroke point"
-msgstr "Chỉ số của điểm nét bút sáp tương tự"
+msgstr "Chỉ số của điểm nét Bút Chì Dầu tương ứng"
 
 #. :src: bpy.types.GPencilEditCurvePoint.pressure
 msgid "Pressure of the grease pencil stroke point"
-msgstr "Áp suất của điểm nét bút sáp"
+msgstr "Áp lực của điểm nét Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilEditCurvePoint.strength
 msgid "Color intensity (alpha factor) of the grease pencil stroke point"
-msgstr "Cường độ màu sấc (hệ số độ đục) của điểm nét bút sáp"
+msgstr "Cường độ màu sắc (hệ số độ đục) của điểm nét Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilEditCurvePoint.uv_factor
 #. :src: bpy.types.GPencilStrokePoint.uv_factor
@@ -27807,7 +27807,7 @@ msgstr "Hệ số UV nội bộ cho chế độ chấm"
 
 #. :src: bpy.types.GPencilEditCurvePoint.vertex_color
 msgid "Vertex color of the grease pencil stroke point"
-msgstr "Màu đỉnh của điểm nét bút sáp"
+msgstr "Màu điểm đỉnh của điểm nét Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilFrame
 msgid "Grease Pencil Frame"
@@ -28213,7 +28213,7 @@ msgstr "Ma Trận Nghịch Đảo của Tầng Lớp"
 
 #. :src: bpy.types.GPencilLayer.matrix_inverse_layer
 msgid "Local Layer transformation inverse matrix"
-msgstr "Ma trận đảo nghịch biến Hóa Lớp Địa Phương "
+msgstr "Ma trận đảo nghịch biến hóa của Tầng Lớp Cục Bộ"
 
 #. :src: bpy.types.GPencilLayer.matrix_layer
 msgid "Matrix Layer"
@@ -28221,7 +28221,7 @@ msgstr "Ma Trận của Tầng Lớp"
 
 #. :src: bpy.types.GPencilLayer.matrix_layer
 msgid "Local Layer transformation matrix"
-msgstr "Ma trận biến hóa Lớp Địa Phương"
+msgstr "Ma trận biến hóa của Tầng Lớp Cục Bộ"
 
 #. :src: bpy.types.GPencilLayer.opacity
 msgid "Layer Opacity"
@@ -28305,7 +28305,7 @@ msgstr "Hiển Thị các Điểm"
 
 #. :src: bpy.types.GPencilLayer.show_points
 msgid "Show the points which make up the strokes (for debugging purposes)"
-msgstr "Hiện các điểm lắp ráp các nét (cho chỉnh sửa sai lầm)"
+msgstr "Hiển thị các điểm cấu thành nét vẽ (dành cho mục đích điều tra gỡ lỗi)"
 
 #. :src: bpy.types.GPencilLayer.thickness
 #. :src: bpy.types.ToolSettings.annotation_thickness
@@ -28736,11 +28736,11 @@ msgstr "Đường cong vẽ bằng tay tự do xác định bộ phận của m�
 
 #. :src: bpy.types.GPencilStroke.bound_box_max
 msgid "Boundbox Max"
-msgstr "Khung Hộp Viền Cực Đại Khi"
+msgstr "Giới Hạn Tối Đa của Khung Hộp Viền"
 
 #. :src: bpy.types.GPencilStroke.bound_box_min
 msgid "Boundbox Min"
-msgstr "Khung Hộp Viền Cực Tiểu"
+msgstr "Giới Hạn Tối Thiểu của Khung Hộp Viền"
 
 #. :src: bpy.types.GPencilStroke.display_mode
 msgid "Coordinate space that stroke is in"
@@ -28802,7 +28802,7 @@ msgstr "Có Dữ Liệu Đường Cong"
 
 #. :src: bpy.types.GPencilStroke.has_edit_curve
 msgid "Stroke has Curve data to edit shape"
-msgstr "Nét có dữ liệu Dường cong để biên tập"
+msgstr "Nét có dữ liệu Đường Cong để biên tập hình dạng"
 
 #. :src: bpy.types.GPencilStroke.is_nofill_stroke
 msgid "No Fill"
@@ -28838,7 +28838,7 @@ msgstr "Chọn Chỉ Số"
 
 #. :src: bpy.types.GPencilStroke.select_index
 msgid "Index of selection used for interpolation"
-msgstr "Chỉ số của sự lựa chọn được dùng cho suy nội"
+msgstr "Chỉ số của sự lựa chọn được dùng cho nội suy"
 
 #. :src: bpy.types.GPencilStroke.start_cap_mode
 #. :src: bpy.types.ArrayModifier.start_cap
@@ -29218,7 +29218,7 @@ msgstr "Khởi Tạo Công Cụ"
 
 #. :src: bpy.types.GizmoGroup.bl_options:'TOOL_INIT'
 msgid "Postpone running until tool operator run (when used with a tool)"
-msgstr "Đình chỉ thi hành cho đến khi thao tác công cụ chạy (khi được sử dụng với một công cụ)"
+msgstr "Hoãn thi hành cho đến khi thao tác công cụ chạy (khi được sử dụng với một công cụ)"
 
 #. :src: bpy.types.GizmoGroup.bl_options:'TOOL_FALLBACK_KEYMAP'
 msgid "Use fallback tools keymap"
