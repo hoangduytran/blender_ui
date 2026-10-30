@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-10-30 11:08+0000\n"
+"PO-Revision-Date: 2026-10-30 11:12+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -38590,7 +38590,7 @@ msgstr "Đặt chiều dày nét trong không gian màn hình hay không gian th
 
 #. :src: bpy.types.GreasePencil.stroke_thickness_space:'WORLDSPACE'
 msgid "Set stroke thickness relative to the world space"
-msgstr "Đặt bề dày nét tương đối với không gian thế giới"
+msgstr "Đặt chiều dày nét tương đối với không gian thế giới"
 
 #. :src: bpy.types.GreasePencil.stroke_thickness_space:'SCREENSPACE'
 #: scripts/startup/bl_ui/space_view3d.py:6213
@@ -39744,7 +39744,7 @@ msgstr "Năng Lượng"
 #. :src: bpy.types.AreaLight.energy
 #. :src: bpy.types.PointLight.energy
 msgid "Light energy emitted over the entire area of the light in all directions"
-msgstr "Năng lượng ánh sáng được trên toàn diện tích của đèn cho mỗi hướng"
+msgstr "Năng lượng ánh sáng phát ra trên toàn bộ diện tích của đèn theo mọi hướng"
 
 #. :src: bpy.types.AreaLight.falloff_curve
 #. :src: bpy.types.PointLight.falloff_curve
@@ -39857,14 +39857,14 @@ msgstr "Mức bù trừ để giảm hiện tượng tự ngả bóng"
 #. :src: bpy.types.SpotLight.shadow_buffer_clip_start
 #. :src: bpy.types.SunLight.shadow_buffer_clip_start
 msgid "Shadow Buffer Clip Start"
-msgstr "Điểm Xén Bộ Đệm Bóng Tối Đằng Trước"
+msgstr "Điểm Cắt Xén Bộ Đệm Bóng Tối Đằng Trước"
 
 #. :src: bpy.types.AreaLight.shadow_buffer_clip_start
 #. :src: bpy.types.PointLight.shadow_buffer_clip_start
 #. :src: bpy.types.SpotLight.shadow_buffer_clip_start
 #. :src: bpy.types.SunLight.shadow_buffer_clip_start
 msgid "Shadow map clip start, below which objects will not generate shadows"
-msgstr "Điểm xén ánh xạ bóng tối ở đằng trước. Trước điểm này, các đối tượng sẽ không có bóng tối"
+msgstr "Điểm cắt xén ánh xạ bóng tối ở đằng trước. Trước điểm này, các đối tượng sẽ không có bóng tối"
 
 #. :src: bpy.types.AreaLight.shadow_buffer_samples
 #. :src: bpy.types.PointLight.shadow_buffer_samples
@@ -40440,7 +40440,7 @@ msgstr "Cài Đặt về Line Art"
 
 #. :src: bpy.types.Material.lineart
 msgid "Line art settings for material"
-msgstr "Cài đạt nghệ thuật đường nét cho vật liệu"
+msgstr "Cài đặt về mỹ thuật đường nét cho nguyên vật liệu"
 
 #. :src: bpy.types.Material.metallic
 #. :src: bpy.types.PAINT_OT_add_texture_paint_slot.type:'METALLIC'
@@ -40912,7 +40912,7 @@ msgstr "Kích cỡ của thể tích tử trong không gian đối tượng đư
 
 #. :src: bpy.types.Mesh.sculpt_vertex_colors
 msgid "Sculpt Vertex Colors"
-msgstr "Màu Đỉnh Khắc"
+msgstr "Màu Điểm Đỉnh Điêu Khắc"
 
 #. :src: bpy.types.Mesh.sculpt_vertex_colors
 msgid "Sculpt vertex color layers. Deprecated, use color attributes instead"
@@ -90380,7 +90380,7 @@ msgstr "Kiểm tra xem hình học có phải là khối đặc hay không (có 
 #. :src: bpy.types.MESH_OT_print3d_check_thick
 msgctxt "Operator"
 msgid "3D-Print Check Thickness"
-msgstr "In 3D - Kiểm Tra Bề Dày"
+msgstr "In 3D - Kiểm Tra Chiều Dày"
 
 #. :src: bpy.types.MESH_OT_print3d_check_thick
 msgid "Check geometry is above the minimum thickness preference (relies on correct normals)"
@@ -109410,7 +109410,7 @@ msgstr "Xuất khẩu các nét vẽ với tính năng tô phủ kín được b
 #. :src: bpy.types.WM_OT_gpencil_export_pdf.use_normalized_thickness
 #. :src: bpy.types.WM_OT_gpencil_export_svg.use_normalized_thickness
 msgid "Export strokes with constant thickness"
-msgstr "Xuất các nét có độ dày hằng số"
+msgstr "Xuất các nét có chiều dày đẳng"
 
 #. :src: bpy.types.WM_OT_gpencil_export_svg
 msgctxt "Operator"
@@ -123329,7 +123329,7 @@ msgstr "Độ chính xác dò tia không gian màn hình"
 
 #. :src: bpy.types.SceneEEVEE.ssr_thickness
 msgid "Pixel thickness used to detect intersection"
-msgstr "Chiều dày điểm ảnh được sử dụng cho phát hiện vùng giao cắt"
+msgstr "Chiều dày điểm ảnh được sử dụng cho phát hiện tia cắt"
 
 #. :src: bpy.types.SceneEEVEE.sss_jitter_threshold
 msgid "Jitter Threshold"
@@ -136928,7 +136928,7 @@ msgstr "Khắc Nét Bút Sáp (Mịn)"
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Sculpt (Thickness)"
-msgstr "Khắc Nét Bút Sáp (Bề Dày)"
+msgstr "Khắc Nét Bút Sáp (Chiều Dày)"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
@@ -140116,7 +140116,7 @@ msgstr "Hiển thị trong Kết Xuất"
 
 #: scripts/startup/bl_ui/properties_data_gpencil.py:369
 msgid "Thickness Scale"
-msgstr "Phóng To Bề Dày"
+msgstr "Phóng To Chiều Dày"
 
 #: scripts/startup/bl_ui/properties_data_gpencil.py:79
 msgctxt "Operator"
@@ -144196,7 +144196,7 @@ msgstr ""
 "• Kéo khúc cây thước để đo một góc.\n"
 "• %s để xóa cây thước hoạt động.\n"
 "• Ctrl khi kéo để hút dính.\n"
-"• Shift khi kéo để đo bề dày bề mặt\""
+"• Shift khi kéo để đo chiều dày bề mặt\""
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:172
 msgid "Annotation:"
