@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-10-29 22:51+0000\n"
+"PO-Revision-Date: 2026-10-30 00:05+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -3295,7 +3295,7 @@ msgstr "Đích của Ràng Buộc Biến Dạng Khung Rối"
 
 #. :src: bpy.types.ArmatureConstraintTargets
 msgid "Collection of target bones and weights"
-msgstr "Bộ sưu tập các xương và trọng lượng đích"
+msgstr "Bộ sưu tập các xương và trọng số đích"
 
 #. :src: bpy.types.ArmatureEditBones
 msgid "Armature EditBones"
@@ -7231,7 +7231,7 @@ msgstr "Trọng Số"
 #. :src: bpy.types.LatticePoint.weight_softbody
 #. :src: bpy.types.SplinePoint.weight_softbody
 msgid "Softbody goal weight"
-msgstr "Trọng lượng mục tiêu của thân mềm"
+msgstr "Trọng số mục tiêu của thân mềm"
 
 #. :src: bpy.types.BlendData
 msgid "Blend-File Data"
@@ -9000,7 +9000,7 @@ msgstr "Xương ở trong khối dữ liệu Khung Rối"
 #. :src: bpy.types.EditBone.bbone_curveinx
 #. :src: bpy.types.PoseBone.bbone_curveinx
 msgid "In X"
-msgstr "X Vào"
+msgstr "X ở Đầu"
 
 #. :src: bpy.types.Bone.bbone_curveinx
 #. :src: bpy.types.EditBone.bbone_curveinx
@@ -9654,7 +9654,7 @@ msgstr "Hiển Thị Mạch Lưới"
 #. :src: bpy.types.Bone.show_wire
 #. :src: bpy.types.EditBone.show_wire
 msgid "Bone is always displayed in wireframe regardless of viewport shading mode (useful for non-obstructive custom bone shapes)"
-msgstr "Luôn luôn hiển thị xương dưới dạng mạch lưới, bất kể chế độ chuyển sắc của cổng nhìn là gì (lợi ích những hình dạng xương tùy chỉnh không gây cản trở)"
+msgstr "Luôn luôn hiển thị xương dưới dạng mạch lưới, bất kể chế độ tô bóng của cổng nhìn là gì (có lợi cho những hình dạng xương tùy chỉnh không gây cản trở)"
 
 #. :src: bpy.types.Bone.tail
 #. :src: bpy.types.EditBone.tail
@@ -13477,7 +13477,7 @@ msgstr "Đoạn Phim của Máy Quay Phim"
 
 #. :src: bpy.types.CameraBackgroundImage.use_camera_clip
 msgid "Use movie clip from active scene camera"
-msgstr "Sử dụng đoạn phim về cảnh đang hoạt động từ máy quay phim"
+msgstr "Sử dụng đoạn phim từ máy quay phim của cảnh đang hoạt động"
 
 #. :src: bpy.types.CameraBackgroundImage.use_flip_x
 msgid "Flip Horizontally"
@@ -14332,7 +14332,7 @@ msgstr "Áp Suất/Áp Lực"
 
 #. :src: bpy.types.ClothSettings.uniform_pressure_force
 msgid "The uniform pressure that is constantly applied to the mesh, in units of Pressure Scale. Can be negative"
-msgstr "Áp lực đồng đều được áp dụng liên tục vào khung lưới, trong đơn vị Thang Đo của Áp Lực. Giá trị có thể là âm"
+msgstr "Áp lực đồng đều được áp dụng liên tục vào khung lưới, tính theo đơn vị Tỷ Lệ Áp Suất. Có thể là âm"
 
 #. :src: bpy.types.ClothSettings.use_dynamic_mesh
 msgid "Dynamic Base Mesh"
@@ -15333,7 +15333,7 @@ msgstr "Dáng Vẻ/Phong Cách/Cảm Quan"
 
 #. :src: bpy.types.ColorManagedViewSettings.look
 msgid "Additional transform applied before view transform for artistic needs"
-msgstr "Biến hóa bổ sung được áp dụng trước khi biểu hiện biến hóa theo nhu cầu mỹ thuật"
+msgstr "Biến hóa bổ sung được áp dụng trước Biến Hóa Góc Nhìn theo nhu cầu mỹ thuật"
 
 #. :src: bpy.types.ColorManagedViewSettings.look:'NONE'
 msgid "Do not modify image in an artistic manner"
@@ -16793,7 +16793,7 @@ msgstr "Khung Rối"
 #. :src: bpy.types.POSE_OT_constraint_add.type:'ARMATURE'
 #. :src: bpy.types.POSE_OT_constraint_add_with_targets.type:'ARMATURE'
 msgid "Apply weight-blended transformation from multiple bones like the Armature modifier"
-msgstr "Áp dụng sự biến hóa pha trộn bằng trọng lượng từ nhiều xương như bộ điều chỉnh Khung Rối"
+msgstr "Áp dụng sự biến hóa pha trộn bằng trọng số từ nhiều xương như bộ điều chỉnh Khung Rối"
 
 #. :src: bpy.types.Constraint.type:'CHILD_OF'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'CHILD_OF'
@@ -23970,7 +23970,7 @@ msgstr "Trọng số của bộ tác động lực"
 
 #. :src: bpy.types.EffectorWeights.gravity
 msgid "Global gravity weight"
-msgstr "Trọng lượng của trọng lực toàn cầu"
+msgstr "Trọng số của trọng lực toàn cầu"
 
 #. :src: bpy.types.EffectorWeights.harmonic
 #. :src: bpy.types.FieldSettings.type:'HARMONIC'
@@ -25189,7 +25189,7 @@ msgstr "sin(x) / x"
 
 #. :src: bpy.types.FModifierFunctionGenerator.phase_multiplier
 msgid "Phase Multiple"
-msgstr "Số Lần Khuếch Đại Pha"
+msgstr "Hệ Số Nhân Pha"
 
 #. :src: bpy.types.FModifierFunctionGenerator.phase_multiplier
 msgid "Scale factor determining the 'speed' of the function"
