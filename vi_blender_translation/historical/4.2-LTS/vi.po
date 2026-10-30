@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-10-30 00:05+0000\n"
+"PO-Revision-Date: 2026-10-30 00:10+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -27609,7 +27609,7 @@ msgstr "Kết Thúc"
 
 #. :src: bpy.types.FluidDomainSettings.cache_frame_end
 msgid "Frame on which the simulation stops. This is the last frame that will be baked"
-msgstr "Khung hình nơi mô phỏng kết thúc. Đây là khung hình cuối cùng sẽ được nướng"
+msgstr "Khung hình mà tại đó mô phỏng dừng lại. Đây là khung hình cuối cùng sẽ được nướng"
 
 #. :src: bpy.types.FluidDomainSettings.cache_frame_offset
 msgid "Frame offset that is used when loading the simulation from the cache. It is not considered when baking the simulation, only when loading it"
@@ -27659,7 +27659,7 @@ msgstr "Bắt Đầu"
 
 #. :src: bpy.types.FluidDomainSettings.cache_frame_start
 msgid "Frame on which the simulation starts. This is the first frame that will be baked"
-msgstr "Khung hình nơi mô phỏng bắt đầu. Đây là khung đầu tiên sẽ được nướng"
+msgstr "Khung hình mà tại đó mô phỏng bắt đầu. Đây là khung hình đầu tiên sẽ được nướng"
 
 #. :src: bpy.types.FluidDomainSettings.cache_mesh_format
 msgid "Select the file format to be used for caching surface data"
@@ -30258,15 +30258,15 @@ msgstr "Chỉ Số của Điểm"
 
 #. :src: bpy.types.GPencilEditCurvePoint.point_index
 msgid "Index of the corresponding grease pencil stroke point"
-msgstr "Chỉ số của điểm nét bút chì dầu tương ứng"
+msgstr "Chỉ số của điểm nét Bút Chì Dầu tương ứng"
 
 #. :src: bpy.types.GPencilEditCurvePoint.pressure
 msgid "Pressure of the grease pencil stroke point"
-msgstr "Áp Lực của điểm nét bút chì dầu"
+msgstr "Áp lực của điểm nét Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilEditCurvePoint.strength
 msgid "Color intensity (alpha factor) of the grease pencil stroke point"
-msgstr "Cường độ màu (hệ số alpha/độ trong) của điểm nét bút chì dầu"
+msgstr "Cường độ màu sắc (hệ số độ đục) của điểm nét Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilEditCurvePoint.uv_factor
 #. :src: bpy.types.GPencilStrokePoint.uv_factor
@@ -30295,7 +30295,7 @@ msgstr "Hệ số UV nội bộ dành cho chế độ điểm (dot mode)"
 
 #. :src: bpy.types.GPencilEditCurvePoint.vertex_color
 msgid "Vertex color of the grease pencil stroke point"
-msgstr "Màu điểm đỉnh điểm của nét bút chì dầu"
+msgstr "Màu điểm đỉnh của điểm nét Bút Chì Dầu"
 
 #. :src: bpy.types.GPencilFrame
 msgid "Grease Pencil Frame"
@@ -30847,7 +30847,7 @@ msgstr "Hiển Thị các Điểm"
 
 #. :src: bpy.types.GPencilLayer.show_points
 msgid "Show the points which make up the strokes (for debugging purposes)"
-msgstr "Hiển thị các điểm tạo nên các nét vẽ (dành cho mục đích điều tra và gỡ lỗi)"
+msgstr "Hiển thị các điểm cấu thành nét vẽ (dành cho mục đích điều tra gỡ lỗi)"
 
 #. :src: bpy.types.GPencilLayer.thickness
 #. :src: bpy.types.ToolSettings.annotation_thickness
@@ -31242,11 +31242,11 @@ msgstr "Đường cong vẽ bằng tay tự do xác định bộ phận của m�
 
 #. :src: bpy.types.GPencilStroke.bound_box_max
 msgid "Boundbox Max"
-msgstr "Khung Hộp Viền Cực Đại Khi"
+msgstr "Giới Hạn Tối Đa của Khung Hộp Viền"
 
 #. :src: bpy.types.GPencilStroke.bound_box_min
 msgid "Boundbox Min"
-msgstr "Khung Hộp Viền Cực Tiểu"
+msgstr "Giới Hạn Tối Thiểu của Khung Hộp Viền"
 
 #. :src: bpy.types.GPencilStroke.display_mode
 msgid "Coordinate space that stroke is in"
@@ -31309,7 +31309,7 @@ msgstr "Có Dữ Liệu Đường Cong"
 
 #. :src: bpy.types.GPencilStroke.has_edit_curve
 msgid "Stroke has Curve data to edit shape"
-msgstr "Nét vẽ có dữ liệu Đường Cong để biên soạn hình dạng"
+msgstr "Nét có dữ liệu Đường Cong để biên tập hình dạng"
 
 #. :src: bpy.types.GPencilStroke.is_nofill_stroke
 msgid "No Fill"
@@ -31345,7 +31345,7 @@ msgstr "Chỉ Số của Lựa Chọn"
 
 #. :src: bpy.types.GPencilStroke.select_index
 msgid "Index of selection used for interpolation"
-msgstr "Chỉ số của lựa chọn sử dụng cho quá trình nội suy"
+msgstr "Chỉ số của sự lựa chọn được dùng cho nội suy"
 
 #. :src: bpy.types.GPencilStroke.start_cap_mode
 msgctxt "GPencil"
@@ -31689,7 +31689,7 @@ msgstr "Khởi Tạo Công Cụ"
 
 #. :src: bpy.types.GizmoGroup.bl_options:'TOOL_INIT'
 msgid "Postpone running until tool operator run (when used with a tool)"
-msgstr "Đình chỉ thi hành cho đến khi thao tác công cụ chạy (khi được sử dụng với một công cụ)"
+msgstr "Hoãn thi hành cho đến khi thao tác công cụ chạy (khi được sử dụng với một công cụ)"
 
 #. :src: bpy.types.GizmoGroup.bl_options:'TOOL_FALLBACK_KEYMAP'
 msgid "Use fallback tools keymap"
