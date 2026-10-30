@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-30 00:39+0000\n"
+"PO-Revision-Date: 2026-10-30 00:43+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -32512,7 +32512,7 @@ msgstr "Vị Trí của Trục"
 
 #. :src: bpy.types.Armature.axes_position
 msgid "The position for the axes on the bone. Increasing the value moves it closer to the tip; decreasing moves it closer to the root"
-msgstr "Vị trí cho chiếu trục trên xương. Giá trị càng cao càng gần đến đỉnh; càng nhó càng gần rễ"
+msgstr "Vị trí của các trục trên xương. Giá trị càng cao càng gần đến đỉnh; càng nhỏ càng gần gốc"
 
 #. :src: bpy.types.Armature.bones
 #. :src: bpy.types.WM_OT_batch_rename.data_type:'BONE'
@@ -33642,11 +33642,11 @@ msgstr "Đảo ngược sự điều chế về áp lực cho dòng lưu"
 
 #. :src: bpy.types.Brush.invert_hardness_pressure
 msgid "Invert Pressure for Hardness"
-msgstr "Đảo Ngược Áp Lực cho Độ Đậm"
+msgstr "Đảo Ngược Áp Lực cho Độ Cứng"
 
 #. :src: bpy.types.Brush.invert_hardness_pressure
 msgid "Invert the modulation of pressure in hardness"
-msgstr "Đảo ngược sự điều chế áp lực về độ đậm"
+msgstr "Đảo ngược sự điều chế áp lực về độ cứng"
 
 #. :src: bpy.types.Brush.invert_to_scrape_fill
 msgid "Invert to Scrape or Fill"
@@ -33849,7 +33849,7 @@ msgstr "FK Tập Hợp Mặt"
 
 #. :src: bpy.types.Brush.pose_origin_type:'FACE_SETS_FK'
 msgid "Simulates an FK deformation using the Face Set under the cursor as control"
-msgstr "Mô phỏng cho méo hóa FK dùng Tập Mặt ở dưới con trỏ cho làm điều khiển"
+msgstr "Mô phỏng biến dạng FK, dùng Tập Hợp Mặt nằm dưới con trỏ làm điều khiển"
 
 #. :src: bpy.types.Brush.pose_smooth_iterations
 #. :src: bpy.types.MESH_OT_face_set_extract.smooth_iterations
@@ -34047,7 +34047,7 @@ msgstr "Công Cụ Xóa Dời Hình Đa Phân Giải"
 #. :src: bpy.types.Brush.sculpt_tool:'DISPLACEMENT_SMEAR'
 #. :src: bpy.types.PAINT_OT_brush_select.sculpt_tool:'DISPLACEMENT_SMEAR'
 msgid "Multires Displacement Smear"
-msgstr "Công Cụ Bôi Nhọ Dời Hình Đa Phân Giải"
+msgstr "Công Cụ Bôi Nhòe Dời Hình Đa Phân Giải"
 
 #. :src: bpy.types.Brush.secondary_color
 #. :src: bpy.types.ThemeUserInterface.transparent_checker_secondary
@@ -34242,7 +34242,7 @@ msgstr "Cường Độ Xoay Nghiêng"
 
 #. :src: bpy.types.Brush.tilt_strength_factor
 msgid "How much the tilt of the pen will affect the brush"
-msgstr "Mức nghiêng của bút được ảnh hưởng nét của bút"
+msgstr "Mức độ ảnh hưởng của độ nghiêng bút đến đầu bút"
 
 #. :src: bpy.types.Brush.tip_roundness
 msgid "Tip Roundness"
@@ -34325,7 +34325,7 @@ msgstr "Không tác động đến các điểm đỉnh thuộc về ranh giới
 #. :src: bpy.types.Brush.use_automasking_face_sets
 #. :src: bpy.types.Sculpt.use_automasking_face_sets
 msgid "Face Sets Auto-Masking"
-msgstr "Tự Động Đặt Mặt Nạ Cho Tập Hợp Mặt"
+msgstr "Tự Động Chắn Lọc Tập Hợp Mặt"
 
 #. :src: bpy.types.Brush.use_automasking_face_sets
 #. :src: bpy.types.Sculpt.use_automasking_face_sets
@@ -34335,7 +34335,7 @@ msgstr "Duy tác động đến các điểm đỉnh có chung Tập Hợp Mặt
 #. :src: bpy.types.Brush.use_automasking_topology
 #. :src: bpy.types.Sculpt.use_automasking_topology
 msgid "Topology Auto-Masking"
-msgstr "Tự Động Đặt Mặt Nạ Cho Hình Dạng Học"
+msgstr "Tự Động Chắn Lọc Cấu Trúc Liên Kết"
 
 #. :src: bpy.types.Brush.use_automasking_topology
 #. :src: bpy.types.Sculpt.use_automasking_topology
@@ -34454,7 +34454,7 @@ msgstr "Túm nắm lấy và cố gắng tự động chắn lọc đường vi�
 
 #. :src: bpy.types.Brush.use_hardness_pressure
 msgid "Use Pressure for Hardness"
-msgstr "Sử Dụng Áp Lực cho Độ Đậm Nét"
+msgstr "Sử Dụng Áp Lực cho Độ Cứng"
 
 #. :src: bpy.types.Brush.use_hardness_pressure
 msgid "Use pressure to modulate hardness"
