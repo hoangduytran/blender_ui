@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-10-31 18:43+0000\n"
+"PO-Revision-Date: 2026-10-31 18:45+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -107351,7 +107351,7 @@ msgstr "Số lần vòng cạnh được nới lỏng"
 
 #. :src: bpy.types.MESH_OT_remove_doubles
 msgid "Merge vertices based on their proximity"
-msgstr "Hội nhập các điểm đỉnh dựa trên mức cận độ của chúng"
+msgstr "Hợp nhất các điểm đỉnh dựa trên mức cận độ của chúng"
 
 #. :src: bpy.types.MESH_OT_remove_doubles.use_centroid
 msgid "Centroid Merge"
@@ -107373,7 +107373,7 @@ msgstr "Tính toán cạnh sắc dùng dữ liệu pháp tuyến tùy chỉnh (k
 #. :src: bpy.types.MESH_OT_remove_doubles.use_unselected
 #. :src: bpy.types.UV_OT_remove_doubles.use_unselected
 msgid "Merge selected to other unselected vertices"
-msgstr "Hội nhập các điểm đỉnh được chọn với những điểm đỉnh chưa chọn khác"
+msgstr "Hợp nhất các điểm đỉnh được chọn với những điểm đỉnh chưa chọn khác"
 
 #. :src: bpy.types.MESH_OT_reorder_vertices_spatial
 msgctxt "Operator"
@@ -107451,7 +107451,7 @@ msgstr "Đinh Vít"
 
 #. :src: bpy.types.MESH_OT_screw
 msgid "Extrude selected vertices in screw-shaped rotation around the cursor in indicated viewport"
-msgstr "Đẩy trồi các điểm đỉnh đã chọn theo sự xoay chiều hình đinh vít quanh con trỏ trong cổng nhìn chỉ định"
+msgstr "Đẩy trồi các điểm đỉnh đã chọn theo xoay chiều hình đinh vít quanh con trỏ trong cổng nhìn chỉ định"
 
 #. :src: bpy.types.MESH_OT_screw.turns
 #: source/blender/blenkernel/intern/unit.cc:1224
@@ -107491,7 +107491,7 @@ msgstr "Định hướng của trục"
 #. :src: bpy.types.TRANSFORM_OT_translate.orient_type:'GLOBAL'
 #. :src: bpy.types.TransformOrientationSlot.type:'GLOBAL'
 msgid "Align the transformation axes to world space"
-msgstr "Sắp xếp các trục biến hóa theo không gian thế giới"
+msgstr "Căn chỉnh các trục biến hóa theo không gian thế giới"
 
 #. :src: bpy.types.MESH_OT_select_axis.orientation:'LOCAL'
 #. :src: bpy.types.TRANSFORM_OT_transform.orient_matrix_type:'LOCAL'
@@ -107500,7 +107500,7 @@ msgstr "Sắp xếp các trục biến hóa theo không gian thế giới"
 #. :src: bpy.types.TRANSFORM_OT_translate.orient_type:'LOCAL'
 #. :src: bpy.types.TransformOrientationSlot.type:'LOCAL'
 msgid "Align the transformation axes to the selected objects' local space"
-msgstr "Sắp xếp các trục biến hóa theo không gian địa phương của đối tượng được chọn"
+msgstr "Căn chỉnh các trục biến hóa theo không gian cục bộ của đối tượng được chọn"
 
 #. :src: bpy.types.MESH_OT_select_axis.orientation:'NORMAL'
 #. :src: bpy.types.TRANSFORM_OT_transform.orient_matrix_type:'NORMAL'
@@ -107509,7 +107509,7 @@ msgstr "Sắp xếp các trục biến hóa theo không gian địa phương c�
 #. :src: bpy.types.TRANSFORM_OT_translate.orient_type:'NORMAL'
 #. :src: bpy.types.TransformOrientationSlot.type:'NORMAL'
 msgid "Align the transformation axes to average normal of selected elements (bone Y axis for pose mode)"
-msgstr "Sắp xếp các trục biến hóa theo pháp tuyến trung bình của các yếu tố được chọn (trục Y của xương cho chế độ tư thế)"
+msgstr "Căn chỉnh các trục biến hóa theo pháp tuyến trung bình của các yếu tố được chọn (trục Y của xương cho chế độ tư thế)"
 
 #. :src: bpy.types.MESH_OT_select_axis.orientation:'GIMBAL'
 #. :src: bpy.types.TRANSFORM_OT_transform.orient_matrix_type:'GIMBAL'
@@ -107527,7 +107527,7 @@ msgstr "Trục Vạn Năng"
 #. :src: bpy.types.TRANSFORM_OT_translate.orient_type:'GIMBAL'
 #. :src: bpy.types.TransformOrientationSlot.type:'GIMBAL'
 msgid "Align each axis to the Euler rotation axis as used for input"
-msgstr "Sắp xếp mỗi trục theo trục xoay chiều Euler, như dùng làm đầu vào"
+msgstr "Căn chỉnh mỗi trục theo trục xoay chiều Euler, như dùng làm đầu vào"
 
 #. :src: bpy.types.MESH_OT_select_axis.orientation:'VIEW'
 #. :src: bpy.types.TRANSFORM_OT_transform.orient_matrix_type:'VIEW'
@@ -107669,7 +107669,7 @@ msgstr "Chọn các Mặt Bên Trong"
 
 #. :src: bpy.types.MESH_OT_select_interior_faces
 msgid "Select faces where all edges have more than 2 face users"
-msgstr "Chọn các mặt nơi toàn bộ các cạnh có hơn 2 người dùng mặt"
+msgstr "Chọn các mặt mà mọi cạnh đều kề với hơn 2 mặt"
 
 #. :src: bpy.types.MESH_OT_select_less
 msgid "Deselect vertices, edges or faces at the boundary of each selection region"
@@ -107756,7 +107756,7 @@ msgstr "Chế độ lựa chọn cạnh"
 #. :src: bpy.types.UV_OT_select_mode.type:'FACE'
 #. :src: bpy.types.ToolSettings.uv_select_mode:'FACE'
 msgid "Face selection mode"
-msgstr "Chế độ lựa chọn Mặt"
+msgstr "Chế độ lựa chọn mặt"
 
 #. :src: bpy.types.MESH_OT_select_mode.use_expand
 #. :src: bpy.types.SequencerToolSettings.overlap_mode:'EXPAND'
@@ -107783,7 +107783,7 @@ msgstr "Cạnh ranh giới"
 
 #. :src: bpy.types.MESH_OT_select_non_manifold.use_multi_face
 msgid "Multiple Faces"
-msgstr "Đa Các Mặt"
+msgstr "Nhiều Mặt"
 
 #. :src: bpy.types.MESH_OT_select_non_manifold.use_multi_face
 msgid "Edges shared by more than two faces"
@@ -107952,7 +107952,7 @@ msgstr "Đặt Pháp Tuyến từ các Mặt"
 
 #. :src: bpy.types.MESH_OT_set_normals_from_faces
 msgid "Set the custom normals from the selected faces ones"
-msgstr "Đặt pháp tuyến tùy thích theo các mặt đã chọn"
+msgstr "Đặt các pháp tuyến tùy chỉnh theo pháp tuyến của các mặt đã chọn"
 
 #. :src: bpy.types.MESH_OT_set_normals_from_faces.keep_sharp
 #. :src: bpy.types.OBJECT_OT_shade_flat.keep_sharp_edges
@@ -108034,7 +108034,7 @@ msgstr "Bước theo Mặt"
 #. :src: bpy.types.UV_OT_shortest_path_pick.use_face_step
 #. :src: bpy.types.UV_OT_shortest_path_select.use_face_step
 msgid "Traverse connected faces (includes diagonals and edge-rings)"
-msgstr "Thông duyệt các mặt kết nối (bao gồm các đường chéo và các vòng-đai cạnh)"
+msgstr "Thông duyệt các mặt kết nối (bao gồm các đường chéo và các vành cạnh)"
 
 #. :src: bpy.types.MESH_OT_shortest_path_pick.use_fill
 #. :src: bpy.types.MESH_OT_shortest_path_select.use_fill
@@ -108086,7 +108086,7 @@ msgstr "Làm mịn các pháp tuyến tùy chỉnh dựa vào các pháp tuyến
 
 #. :src: bpy.types.MESH_OT_smooth_normals.factor
 msgid "Specifies weight of smooth vs original normal"
-msgstr "Chỉ định trọng lượng làm mịn so sánh với pháp tuyến gốc"
+msgstr "Chỉ định trọng số làm mịn so sánh với pháp tuyến gốc"
 
 #. :src: bpy.types.MESH_OT_solidify
 msgctxt "Operator"
@@ -108095,7 +108095,7 @@ msgstr "Đắp Dày"
 
 #. :src: bpy.types.MESH_OT_solidify
 msgid "Create a solid skin by extruding, compensating for sharp angles"
-msgstr "Kiến Tạo một lớp da dày bằng cách đẩy trồi ra, bù trừ các góc sắc nhọn"
+msgstr "Kiến tạo một lớp da dày bằng cách đẩy trồi ra, bù trừ các góc sắc nhọn"
 
 #. :src: bpy.types.MESH_OT_sort_elements
 msgctxt "Operator"
@@ -108203,7 +108203,7 @@ msgstr "Tự Động Hợp Nhất"
 
 #. :src: bpy.types.MESH_OT_spin.use_auto_merge
 msgid "Merge first/last when the angle is a full revolution"
-msgstr "Hội nhập cái đầu tiên/cuối cùng khi góc độ là một vòng xoay hoàn chỉnh (360 độ)"
+msgstr "Hợp nhất cái đầu tiên/cuối cùng khi góc độ là một vòng xoay hoàn chỉnh (360 độ)"
 
 #. :src: bpy.types.MESH_OT_split
 msgid "Split off selected geometry from connected unselected geometry"
