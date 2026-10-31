@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-10-31 23:25+0000\n"
+"PO-Revision-Date: 2026-10-31 23:27+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -113651,7 +113651,7 @@ msgstr "Toàn Bộ các Nhóm"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_mirror.all_groups
 msgid "Mirror all vertex groups weights"
-msgstr "Phản chiếu đối xứng toàn bộ các trọng lượng nhóm điểm đỉnh"
+msgstr "Phản chiếu đối xứng toàn bộ các trọng số của nhóm điểm đỉnh"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_mirror.flip_group_names
 msgid "Flip Group Names"
@@ -113663,11 +113663,11 @@ msgstr "Đảo bên các tên của nhóm điểm đỉnh"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_mirror.mirror_weights
 msgid "Mirror Weights"
-msgstr "Phản Chiếu Đối Xứng Trọng Lượng"
+msgstr "Phản Chiếu Đối Xứng Trọng Số"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_mirror.mirror_weights
 msgid "Mirror weights"
-msgstr "Phản chiếu đối xứng trọng lượng"
+msgstr "Phản chiếu đối xứng trọng số"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_move
 msgctxt "Operator"
@@ -113676,7 +113676,7 @@ msgstr "Di Chuyển Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_move
 msgid "Move the active vertex group up/down in the list"
-msgstr "Di chuyển nhóm điểm đỉnh lên/xuống trong danh sách"
+msgstr "Di chuyển nhóm điểm đỉnh đang hoạt động lên/xuống trong danh sách"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_move.direction
 msgid "Direction to move the active vertex group towards"
@@ -113684,7 +113684,7 @@ msgstr "Phương hướng để di chuyển cho nhóm điểm đỉnh đang ho�
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_normalize
 msgid "Normalize weights of the active vertex group, so that the highest ones are now 1.0"
-msgstr "Bình thường hóa trọng lượng của nhóm điểm đỉnh đang hoạt động, hầu cho các giá trị lớn nhất hiện tại là 1.0"
+msgstr "Bình thường hóa trọng số của nhóm điểm đỉnh đang hoạt động, hầu cho các giá trị lớn nhất hiện tại là 1.0"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_normalize_all
 msgid "Normalize all weights of all vertex groups, so that for each vertex, the sum of all weights is 1.0"
@@ -113693,11 +113693,11 @@ msgstr "Bình thường hóa tất cả trọng số của toàn bộ các nhóm
 #. :src: bpy.types.OBJECT_OT_vertex_group_quantize
 msgctxt "Operator"
 msgid "Quantize Vertex Weights"
-msgstr "Lượng Tử Hóa Trọng Lượng Điểm Đỉnh"
+msgstr "Lượng Tử Hóa Trọng Số Điểm Đỉnh"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_quantize
 msgid "Set weights to a fixed number of steps"
-msgstr "Đặt trọng lượng vào một số bước cố định"
+msgstr "Đặt các trọng số theo một số bước cố định"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_quantize.steps
 msgid "Number of steps between 0 and 1"
