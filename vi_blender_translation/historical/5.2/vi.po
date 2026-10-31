@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-10-31 13:16+0000\n"
+"PO-Revision-Date: 2026-10-31 13:18+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -103461,7 +103461,7 @@ msgstr "Trượt Đẩy Điểm"
 #. :src: bpy.types.MASK_OT_add_vertex_slide.MASK_OT_slide_point
 #. :src: bpy.types.MASK_OT_slide_point
 msgid "Slide control points"
-msgstr "Trượt Đẩy các Điểm Điều Khiển"
+msgstr "Trượt đẩy các điểm điều khiển"
 
 #. :src: bpy.types.MASK_OT_add_vertex
 msgctxt "Operator"
@@ -103524,11 +103524,11 @@ msgstr "Nhân Đôi Màn Chắn Lọc"
 #. :src: bpy.types.MASK_OT_feather_weight_clear
 msgctxt "Operator"
 msgid "Clear Feather Weight"
-msgstr "Xóa Trọng Lượng Mép Nhòe"
+msgstr "Xóa Trọng Số Mép Nhòe"
 
 #. :src: bpy.types.MASK_OT_feather_weight_clear
 msgid "Reset the feather weight to zero"
-msgstr "Hoàn lại trọng lượng mép nhòe về 0"
+msgstr "Hoàn lại trọng số mép nhòe về 0"
 
 #. :src: bpy.types.MASK_OT_hide_view_clear
 msgctxt "Operator"
@@ -103593,7 +103593,7 @@ msgstr "Màn Chắn Lọc Mới"
 
 #. :src: bpy.types.MASK_OT_new
 msgid "Create new mask"
-msgstr "Kiến Tạo màn chắn lọc mới"
+msgstr "Kiến tạo màn chắn lọc mới"
 
 #. :src: bpy.types.MASK_OT_new.name
 msgid "Name of new mask"
@@ -103657,7 +103657,7 @@ msgstr "Chọn các điểm của đường cong dùng dây thòng lọng"
 
 #. :src: bpy.types.MASK_OT_select_less
 msgid "Deselect spline points at the boundary of each selection region"
-msgstr "Hủy chọn các điểm của đường cong chốt trục tại ranh giới của mỗi vùng được chọn"
+msgstr "Hủy chọn các điểm của chốt trục tại ranh giới của mỗi vùng được chọn"
 
 #. :src: bpy.types.MASK_OT_select_linked
 msgid "Select all curve points linked to already selected ones"
@@ -103687,7 +103687,7 @@ msgstr "Hoàn Lại Mép Nhòe của Hoạt Họa"
 
 #. :src: bpy.types.MASK_OT_shape_key_feather_reset
 msgid "Reset feather weights on all selected points animation values"
-msgstr "Hoàn lại trọng lượng mép nhòe trong các giá trị hoạt họa của toàn bộ các điểm được chọn"
+msgstr "Hoàn lại trọng số mép nhòe trong các giá trị hoạt họa của toàn bộ các điểm được chọn"
 
 #. :src: bpy.types.MASK_OT_shape_key_insert
 msgctxt "Operator"
@@ -103841,7 +103841,7 @@ msgstr "Đặt toàn bộ các pháp tuyến điểm đỉnh theo góc độ c�
 
 #. :src: bpy.types.MESH_OT_average_normals.weight
 msgid "Weight applied per face"
-msgstr "Trọng lượng áp dụng mỗi mặt"
+msgstr "Trọng số áp dụng mỗi mặt"
 
 #. :src: bpy.types.MESH_OT_beautify_fill
 msgctxt "Operator"
@@ -103874,7 +103874,7 @@ msgstr "Không cho phép các cạnh/điểm đỉnh bo tròn đè gối lên nh
 
 #. :src: bpy.types.MESH_OT_bevel.face_strength_mode
 msgid "Face Strength Mode"
-msgstr "Chế độ Cường Độ Mặt"
+msgstr "Chế Độ Cường Độ Mặt"
 
 #. :src: bpy.types.MESH_OT_bevel.face_strength_mode
 msgid "Whether to set face strength, and which faces to set face strength on"
@@ -103886,7 +103886,7 @@ msgstr "Duy đặt cường độ mặt cho những mặt mới hoặc những m
 
 #. :src: bpy.types.MESH_OT_bevel.loop_slide
 msgid "Prefer sliding along edges to even widths"
-msgstr "Ưa thích trượt dọc theo các cạnh để tạo chiều rộng đồng đều hơn"
+msgstr "Ưu tiên trượt đẩy dọc theo các cạnh hơn là giữ chiều rộng đều nhau"
 
 #. :src: bpy.types.MESH_OT_bevel.mark_seam
 msgid "Preserve seams along beveled edges"
@@ -103947,7 +103947,7 @@ msgstr "Số phân đoạn của cạnh cong"
 
 #. :src: bpy.types.MESH_OT_bevel.spread
 msgid "Amount to spread arcs for arc inner miters"
-msgstr "Mức ảnh hưởng của các vòng cung trong đường cắt góc bên trong"
+msgstr "Mức lan tỏa các vòng cung cho góc cắt bên trong kiểu Đường Cung"
 
 #. :src: bpy.types.MESH_OT_bevel.vmesh_method
 msgid "The method to use to create meshes at intersections"
@@ -104014,7 +104014,7 @@ msgstr "Pha Trộn từ Hình Mẫu"
 
 #. :src: bpy.types.MESH_OT_blend_from_shape
 msgid "Blend in shape from a shape key"
-msgstr "Hòa trộn hình dạng từ một hình mẫu"
+msgstr "Pha trộn hình dạng từ một hình mẫu"
 
 #. :src: bpy.types.MESH_OT_blend_from_shape.add
 msgid "Add rather than blend between shapes"
@@ -104035,7 +104035,7 @@ msgstr "Cầu Nối các Vòng Cạnh"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops
 msgid "Create a bridge of faces between two or more selected edge loops"
-msgstr "Kiến tạo một cầu nối các mặt giữa hai vòng cạnh hoặc nhiều hơn"
+msgstr "Kiến tạo một cầu nối các mặt giữa hai hoặc nhiều vòng cạnh được chọn"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.interpolation
 #. :src: bpy.types.MESH_OT_subdivide_edgering.interpolation
@@ -104094,31 +104094,31 @@ msgstr "Hệ số làm mịn"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.twist_offset
 msgid "Twist offset for closed loops"
-msgstr "Dịch chuyển xoắn vặn cho vòng mạch kín"
+msgstr "Dịch chuyển xoắn vặn cho vòng cạnh kín"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.type
 msgid "Connect Loops"
-msgstr "Chắp Nối Vòng Mạch"
+msgstr "Chắp Nối Vòng Cạnh"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.type
 msgid "Method of bridging multiple loops"
-msgstr "Phương pháp cầu nối nhiều vòng mạch lại với nhau"
+msgstr "Phương pháp cầu nối nhiều vòng cạnh lại với nhau"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.type:'SINGLE'
 msgid "Open Loop"
-msgstr "Vòng Mạch Mở"
+msgstr "Vòng Cạnh Mở"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.type:'CLOSED'
 msgid "Closed Loop"
-msgstr "Vòng Mạch Kín"
+msgstr "Vòng Cạnh Kín"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.type:'PAIRS'
 msgid "Loop Pairs"
-msgstr "Cặp Vòng Mạch"
+msgstr "Cặp Vòng Cạnh"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.use_merge
 msgid "Merge rather than creating faces"
-msgstr "Hội nhập, thay vì kiến tạo, các mặt mới"
+msgstr "Hợp nhất thay vì tạo các mặt mới"
 
 #. :src: bpy.types.MESH_OT_circularize
 #: scripts/startup/bl_ui/space_view3d.py:1287
@@ -104256,7 +104256,7 @@ msgstr "Hội Nhập các Tam Giác"
 
 #. :src: bpy.types.MESH_OT_convex_hull.join_triangles
 msgid "Merge adjacent triangles into quads"
-msgstr "Hội nhập các tam giác kề cạnh thành tứ giác"
+msgstr "Hợp nhất các tam giác kề cạnh thành tứ giác"
 
 #. :src: bpy.types.MESH_OT_convex_hull.make_holes
 msgid "Make Holes"
