@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 10:46+0000\n"
+"PO-Revision-Date: 2026-10-31 10:48+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -72727,7 +72727,7 @@ msgstr "Thêm vào bản vẽ trước"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge.back
 msgid "Draw new stroke below all previous strokes"
-msgstr "Vẽ nét mới phía dưới toàn bộ nét trước"
+msgstr "Vẽ nét mới phía dưới toàn bộ các nét vẽ trước đó"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge.clear_point
 msgid "Dissolve Points"
@@ -72739,15 +72739,15 @@ msgstr "Hòa tan các điểm cũ được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge.clear_stroke
 msgid "Delete Strokes"
-msgstr "Xóa Nét"
+msgstr "Xóa các Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge.clear_stroke
 msgid "Delete old selected strokes"
-msgstr "Xóa các nét cũ được chọn"
+msgstr "Xóa các nét vẽ cũ được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge.cyclic
 msgid "Close new stroke"
-msgstr "Đóng nét mới"
+msgstr "Đóng kín nét vẽ mới"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge_by_distance
 #. :src: bpy.types.MESH_OT_remove_doubles
@@ -72758,7 +72758,7 @@ msgstr "Hợp Nhất theo Khoảng Cách"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge_by_distance
 msgid "Merge points by distance"
-msgstr "Hội nhập các điểm theo khoảng cách"
+msgstr "Hợp nhất các điểm theo khoảng cách"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge_by_distance.use_unselected
 msgid "Use whole stroke, not only selected points"
@@ -72767,15 +72767,15 @@ msgstr "Sử dụng toàn bộ nét vẽ chứ không chỉ các điểm đã ch
 #. :src: bpy.types.GPENCIL_OT_stroke_merge_material
 msgctxt "Operator"
 msgid "Merge Grease Pencil Materials"
-msgstr "Gồm Vật Liệu Bút Sáp"
+msgstr "Hợp Nhất Nguyên Vật Liệu Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge_material
 msgid "Replace materials in strokes merging similar"
-msgstr "Thay thế vật liệu trong nét đang gồm giống nhau"
+msgstr "Thay thế nguyên vật liệu trong các nét vẽ, hợp nhất các nguyên vật liệu tương tự nhau"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge_material.hue_threshold
 msgid "Hue Threshold"
-msgstr "Ngưỡng Màu Sắc"
+msgstr "Ngưỡng Sắc Thái"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge_material.sat_threshold
 msgid "Saturation Threshold"
