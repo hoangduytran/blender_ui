@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-10-31 18:47+0000\n"
+"PO-Revision-Date: 2026-10-31 18:49+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -103305,7 +103305,7 @@ msgstr "Nhân đôi các dải NLA đã chọn, cho thêm các dải mới vào 
 
 #. :src: bpy.types.NLA_OT_duplicate.linked
 msgid "When duplicating strips, assign new copies of the actions they use"
-msgstr "Khi sao chép các dải thì ấn định các bản sao mới của những hành động mà chúng sử dụng"
+msgstr "Khi nhân đôi các dải, tạo bản sao mới của các hành động mà chúng sử dụng rồi ấn định cho các dải mới"
 
 #. :src: bpy.types.NLA_OT_duplicate_linked_move
 #. :src: bpy.types.NODE_OT_duplicate_move_linked
@@ -103370,20 +103370,20 @@ msgstr "Biến hành động kết nối thành cục bộ cho từng dải mộ
 #. :src: bpy.types.NLA_OT_meta_add
 msgctxt "Operator"
 msgid "Add Meta-Strips"
-msgstr "Thêm các Dải Siêu"
+msgstr "Thêm các Siêu Dải"
 
 #. :src: bpy.types.NLA_OT_meta_add
 msgid "Add new meta-strips incorporating the selected strips"
-msgstr "Thêm dải siêu mới, kết hợp các dải được chọn vào đó"
+msgstr "Thêm siêu dải mới, kết hợp các dải được chọn vào đó"
 
 #. :src: bpy.types.NLA_OT_meta_remove
 msgctxt "Operator"
 msgid "Remove Meta-Strips"
-msgstr "Xóa các Dải Siêu"
+msgstr "Xóa các Siêu Dải"
 
 #. :src: bpy.types.NLA_OT_meta_remove
 msgid "Separate out the strips held by the selected meta-strips"
-msgstr "Tách các dải đang được giữ trong dải siêu được chọn ra"
+msgstr "Tách các dải đang được giữ trong siêu dải được chọn ra"
 
 #. :src: bpy.types.NLA_OT_move_down
 msgctxt "Operator"
