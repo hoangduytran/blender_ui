@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-10-31 12:49+0000\n"
+"PO-Revision-Date: 2026-10-31 13:00+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -86735,7 +86735,7 @@ msgstr "Buộc Nạp Lại"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.force_reload
 msgid "Force reloading of the image if already opened elsewhere in Blender"
-msgstr "Bắt nhập lại hình ảnh nếu hình ảnh được mở rồi chỗ nào khác trong Blender"
+msgstr "Buộc nạp lại hình ảnh nếu nó đã được mở ở nơi khác trong Blender"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.height
 msgid "Height of the created plane"
@@ -86743,7 +86743,7 @@ msgstr "Chiều cao của mặt phẳng được tạo ra"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.image_sequence
 msgid "Animate Image Sequences"
-msgstr "Trình Tự Hình Ảnh Hoạt Hình"
+msgstr "Trình Tự Hình Ảnh Hoạt Họa"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.image_sequence
 msgid "Import sequentially numbered images as an animated image sequence instead of separate planes"
@@ -86795,7 +86795,7 @@ msgstr "Viết Đè Nguyên Vật Liệu"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.overwrite_material
 msgid "Overwrite existing Material (based on material name)"
-msgstr "Vượt quyền cho Vật Liệu đang tồn tại (tùy tên vật liệu)"
+msgstr "Viết đè lên Nguyên Vật Liệu hiện có (dựa theo tên nguyên vật liệu)"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.relative
 #. :src: bpy.types.WM_OT_usd_export.relative_paths
@@ -86817,7 +86817,7 @@ msgstr "Nguyên Tắc"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.shader:'PRINCIPLED'
 msgid "Principled Shader"
-msgstr "Bộ Tô Sắc Tổng Quát"
+msgstr "Bộ Tô Bóng Nguyên Tắc"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.shader:'SHADELESS'
 msgid "Shadeless"
@@ -86825,11 +86825,11 @@ msgstr "Phi Chuyển Sắc"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.shader:'SHADELESS'
 msgid "Only visible to camera and reflections"
-msgstr "Chỉ có thể hữu hình đối với máy quay phim và các phản quang"
+msgstr "Duy hữu hình đối với máy quay phim và các phản quang"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.shader:'EMISSION'
 msgid "Emission Shader"
-msgstr "Bộ Tô Sắc Phát Xạ"
+msgstr "Bộ Tô Bóng Phát Xạ"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.size_mode
 msgid "Size Mode"
@@ -86837,7 +86837,7 @@ msgstr "Chế Độ Kích Thước"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.size_mode
 msgid "How the size of the plane is computed"
-msgstr "Làm sao tính kích cở của mặt phẳng"
+msgstr "Cách tính kích cỡ của mặt phẳng"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.size_mode:'ABSOLUTE'
 msgid "Use absolute size"
@@ -86849,15 +86849,15 @@ msgstr "Tương Đối Máy Quay Phim"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.size_mode:'CAMERA'
 msgid "Scale to the camera frame"
-msgstr "Phóng to đầy màn máy quay phim"
+msgstr "Đổi tỷ lệ theo khung hình máy quay phim"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.size_mode:'DPI'
 msgid "Dpi"
-msgstr "Dộ Phân Giải"
+msgstr "Số Điểm trên Một Insơ"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.size_mode:'DPI'
 msgid "Use definition of the image as dots per inch"
-msgstr "Độ phân giải của hình ảnh (đơn vị điểm/inch)"
+msgstr "Sử dụng độ phân giải của hình ảnh dưới dạng số điểm trên mỗi insơ"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.size_mode:'DPBU'
 msgid "Dots/BU"
