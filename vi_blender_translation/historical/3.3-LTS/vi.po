@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 13:35+0000\n"
+"PO-Revision-Date: 2026-10-31 14:17+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -85237,11 +85237,11 @@ msgstr "Cắt"
 
 #. :src: bpy.types.MESH_OT_intersect.separate_mode:'CUT'
 msgid "Cut into geometry keeping each side separate (Selected/Unselected only)"
-msgstr "Cắt vào hình học, giữ mỗi bên biệt lập (Duy chế độ được Chọn/Chưa Chọn mà thôi)"
+msgstr "Cắt vào hình học, giữ mỗi bên biệt lập (chỉ dùng cho chế độ Được Chọn/Không Được Chọn)"
 
 #. :src: bpy.types.MESH_OT_intersect.separate_mode:'NONE'
 msgid "Merge all geometry from the intersection"
-msgstr "Hòa nhập toàn bộ các hình học ở vùng giao cắt"
+msgstr "Hợp nhất toàn bộ các hình học ở vùng giao cắt"
 
 #. :src: bpy.types.MESH_OT_intersect.solver
 msgid "Which Intersect solver to use"
@@ -85402,26 +85402,26 @@ msgstr "Chọn một vòng cạnh của các cạnh kết nối với nhau theo 
 
 #. :src: bpy.types.MESH_OT_loop_multi_select.ring
 msgid "Ring"
-msgstr "Vành Đai"
+msgstr "Vành Cạnh"
 
 #. :src: bpy.types.MESH_OT_loop_select
 #. :src: bpy.types.UV_OT_select_loop
 msgctxt "Operator"
 msgid "Loop Select"
-msgstr "Chọn Vòng Mạch"
+msgstr "Chọn Vòng Cạnh"
 
 #. :src: bpy.types.MESH_OT_loop_select
 msgid "Select a loop of connected edges"
-msgstr "Chọn một vòng mạch của các cạnh kết nối với nhau"
+msgstr "Chọn một vòng cạnh của các cạnh kết nối với nhau"
 
 #. :src: bpy.types.MESH_OT_loop_to_region
 msgctxt "Operator"
 msgid "Select Loop Inner-Region"
-msgstr "Chọn Vùng Bên Trong Vòng Mạch"
+msgstr "Chọn Vùng Bên Trong Vòng Cạnh"
 
 #. :src: bpy.types.MESH_OT_loop_to_region
 msgid "Select region of faces inside of a selected loop of edges"
-msgstr "Chọn vùng các mặt nằm nội trong một vòng mạch của các cạnh được chọn"
+msgstr "Chọn vùng các mặt nằm nội trong một vòng cạnh của các cạnh được chọn"
 
 #. :src: bpy.types.MESH_OT_loop_to_region.select_bigger
 msgid "Select Bigger"
@@ -85435,12 +85435,12 @@ msgstr "Chọn các vùng lớn hơn, thay vì những cái nhỏ hơn"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_MESH', 'builtin.loop_cut'
 msgctxt "Operator"
 msgid "Loop Cut"
-msgstr "Vòng Mạch Phân Chia"
+msgstr "Cắt Vòng Cạnh"
 
 #. :src: bpy.types.MESH_OT_loopcut
 #. :src: bpy.types.MESH_OT_loopcut_slide.MESH_OT_loopcut
 msgid "Add a new loop between existing loops"
-msgstr "Thêm một vòng mạch giữa các vòng mạch hiện có"
+msgstr "Thêm một vòng cạnh giữa các vòng cạnh hiện có"
 
 #. :src: bpy.types.MESH_OT_loopcut.edge_index
 msgid "Edge Index"
@@ -85456,15 +85456,15 @@ msgstr "Chỉ Số Đối Tượng"
 #. :src: bpy.types.MESH_OT_loopcut_slide
 msgctxt "Operator"
 msgid "Loop Cut and Slide"
-msgstr "Vòng Mạch Cắt và Trượt Đẩy"
+msgstr "Cắt Vòng Cạnh và Trượt Đẩy"
 
 #. :src: bpy.types.MESH_OT_loopcut_slide
 msgid "Cut mesh loop and slide it"
-msgstr "Cắt vòng mạch trên khung lưới và trượt đẩy nó"
+msgstr "Cắt vòng cạnh trên khung lưới và trượt đẩy nó"
 
 #. :src: bpy.types.MESH_OT_loopcut_slide.MESH_OT_loopcut
 msgid "Loop Cut"
-msgstr "Vòng Mạch Cắt"
+msgstr "Cắt Vòng Cạnh"
 
 #. :src: bpy.types.MESH_OT_loopcut_slide.TRANSFORM_OT_edge_slide
 #. :src: bpy.types.MESH_OT_offset_edge_loops_slide.TRANSFORM_OT_edge_slide
@@ -85524,7 +85524,7 @@ msgstr "Hợp Nhất"
 
 #. :src: bpy.types.MESH_OT_merge
 msgid "Merge selected vertices"
-msgstr "Hội nhập các điểm đỉnh được chọn"
+msgstr "Hợp nhất các điểm đỉnh được chọn"
 
 #. :src: bpy.types.MESH_OT_merge.type
 msgid "Merge method to use"
@@ -85557,7 +85557,7 @@ msgstr "Hợp Nhất Pháp Tuyến"
 
 #. :src: bpy.types.MESH_OT_merge_normals
 msgid "Merge custom normals of selected vertices"
-msgstr "Hội nhập các pháp tuyến tùy chỉnh của những điểm đỉnh đã chọn"
+msgstr "Hợp nhất các pháp tuyến tùy chỉnh của những điểm đỉnh đã chọn"
 
 #. :src: bpy.types.MESH_OT_mod_weighted_strength
 msgctxt "Operator"
