@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 10:42+0000\n"
+"PO-Revision-Date: 2026-10-31 10:43+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -80443,11 +80443,11 @@ msgstr "Kiến tạo một bảng pha màu mới với các màu"
 
 #. :src: bpy.types.GPENCIL_OT_material_to_vertex_color.remove
 msgid "Remove Unused Materials"
-msgstr "Xóa Các Vật Liệu Không Dùng"
+msgstr "Xóa các Nguyên Vật Liệu Không Sử Dụng"
 
 #. :src: bpy.types.GPENCIL_OT_material_to_vertex_color.remove
 msgid "Remove any unused material after the conversion"
-msgstr "Xóa bất cứ vật liệu không dùng sau biến đổi"
+msgstr "Xóa bất cứ nguyên vật liệu không sử dụng nào sau khi chuyển đổi"
 
 #. :src: bpy.types.GPENCIL_OT_material_unlock_all
 msgctxt "Operator"
@@ -80500,7 +80500,7 @@ msgstr "Dán Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_paste
 msgid "Paste previously copied strokes to active layer or to original layer"
-msgstr "Dán nét được chép lại vào lớp hoạt động hay lớp ban đầu"
+msgstr "Dán các nét vẽ đã sao chép trước đó vào tầng lớp đang hoạt động hoặc vào tầng lớp ban đầu"
 
 #. :src: bpy.types.GPENCIL_OT_paste.paste_back
 msgid "Paste on Back"
@@ -80512,7 +80512,7 @@ msgstr "Bố trí các nét vẽ được dán vào để chúng nằm đằng s
 
 #. :src: bpy.types.GPENCIL_OT_paste.type:'ACTIVE'
 msgid "Paste to Active"
-msgstr "Dán vào cái Đang Hoạt động"
+msgstr "Dán vào cái đang Hoạt Động"
 
 #. :src: bpy.types.GPENCIL_OT_paste.type:'LAYER'
 msgid "Paste by Layer"
@@ -80525,7 +80525,7 @@ msgstr "Bút Chì Dầu Hình Hộp"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_box
 msgid "Create predefined grease pencil stroke box shapes"
-msgstr "Chế tạo hình dạng hộp nét bút sáp đã đặt sẵn"
+msgstr "Tạo các hình hộp định sẵn bằng nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_box.edges
 #. :src: bpy.types.GPENCIL_OT_primitive_circle.edges
@@ -80533,7 +80533,7 @@ msgstr "Chế tạo hình dạng hộp nét bút sáp đã đặt sẵn"
 #. :src: bpy.types.GPENCIL_OT_primitive_line.edges
 #. :src: bpy.types.GPENCIL_OT_primitive_polyline.edges
 msgid "Number of points by edge"
-msgstr "Số lượng điềm bởi cạnh"
+msgstr "Số lượng điểm trên mỗi cạnh"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_box.subdivision
 #. :src: bpy.types.GPENCIL_OT_primitive_circle.subdivision
@@ -80564,7 +80564,7 @@ msgstr "Số lượng phân hóa bởi cạnh"
 #. :src: bpy.types.GPENCIL_OT_primitive_line.type
 #. :src: bpy.types.GPENCIL_OT_primitive_polyline.type
 msgid "Type of shape"
-msgstr "Thể Loại Hình"
+msgstr "Thể loại hình"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_box.type:'POLYLINE'
 #. :src: bpy.types.GPENCIL_OT_primitive_circle.type:'POLYLINE'
@@ -80572,7 +80572,7 @@ msgstr "Thể Loại Hình"
 #. :src: bpy.types.GPENCIL_OT_primitive_line.type:'POLYLINE'
 #. :src: bpy.types.GPENCIL_OT_primitive_polyline.type:'POLYLINE'
 msgid "Polyline"
-msgstr "Đường Đa Giác"
+msgstr "Đa Tuyến"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_circle
 msgctxt "Operator"
@@ -80581,7 +80581,7 @@ msgstr "Bút Chì Dầu Hình Dạng Tròn"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_circle
 msgid "Create predefined grease pencil stroke circle shapes"
-msgstr "Chế tạo hình dạng vòng tròn nét bút sáp đã đặt sẵn"
+msgstr "Tạo các hình tròn định sẵn bằng nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_curve
 msgctxt "Operator"
@@ -80590,7 +80590,7 @@ msgstr "Bút Chì Dầu Hình Dạng Cong"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_curve
 msgid "Create predefined grease pencil stroke curve shapes"
-msgstr "Chế tạo hình dạng đường cong nét bút sáp đã đặt sẵn"
+msgstr "Tạo các hình đường cong định sẵn bằng nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_line
 msgctxt "Operator"
@@ -80599,7 +80599,7 @@ msgstr "Bút Chì Dầu Hình Dạng Đường Thẳng"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_line
 msgid "Create predefined grease pencil stroke lines"
-msgstr "Chế tạo hình dạng đường thẳng nét bút sáp đã đặt sẵn"
+msgstr "Tạo các đường thẳng định sẵn bằng nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_polyline
 msgctxt "Operator"
@@ -80608,16 +80608,16 @@ msgstr "Bút Chì Dầu Hình Dạng Đa Giác với Cạnh Thẳng"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_polyline
 msgid "Create predefined grease pencil stroke polylines"
-msgstr "Chế tạo hình dạng đường đa điểm nét bút sáp đã đặt sẵn"
+msgstr "Tạo các đa tuyến định sẵn bằng nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_recalc_geometry
 msgctxt "Operator"
 msgid "Recalculate internal geometry"
-msgstr "Tính lại hình dạng nội bộ"
+msgstr "Tính lại hình học nội bộ"
 
 #. :src: bpy.types.GPENCIL_OT_recalc_geometry
 msgid "Update all internal geometry data"
-msgstr "Nâng cấp toàn bộ dữ liệu hình dạng nội bộ"
+msgstr "Cập nhật toàn bộ dữ liệu hình học nội bộ"
 
 #. :src: bpy.types.GPENCIL_OT_reproject
 msgctxt "Operator"
@@ -80630,7 +80630,7 @@ msgstr "Tái phóng chiếu các nét được chọn từ điểm nhìn hiện 
 
 #. :src: bpy.types.GPENCIL_OT_reproject.keep_original
 msgid "Keep original strokes and create a copy before reprojecting instead of reproject them"
-msgstr "Giữ các nét ban đầu và chế tạo một bản sao trước chiếu lại thay thế chỉ chiếi lại nó"
+msgstr "Giữ nguyên các nét vẽ gốc và tạo một bản sao trước khi tái phóng chiếu, thay vì tái phóng chiếu chính chúng"
 
 #. :src: bpy.types.GPENCIL_OT_reproject.type:'SURFACE'
 msgid "Reproject the strokes on to the scene geometry, as if drawn using 'Surface' placement"
