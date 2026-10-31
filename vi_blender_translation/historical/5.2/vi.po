@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-10-31 23:41+0000\n"
+"PO-Revision-Date: 2026-10-31 23:43+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -113907,7 +113907,7 @@ msgstr "Nhập Khẩu Thể Tích OpenVDB"
 
 #. :src: bpy.types.OBJECT_OT_volume_import
 msgid "Import OpenVDB volume file"
-msgstr "Nhập Khẩu tập tin thể tích OpenVDB"
+msgstr "Nhập khẩu tập tin thể tích OpenVDB"
 
 #. :src: bpy.types.OBJECT_OT_volume_import.use_sequence_detection
 msgid "Automatically detect animated sequences in selected volume files (based on file names)"
@@ -114037,7 +114037,7 @@ msgstr "Bật hiển thị cổng nhìn trong các tầng góc nhìn"
 #. :src: bpy.types.OUTLINER_OT_collection_enable_render
 msgctxt "Operator"
 msgid "Enable Collection in Render"
-msgstr "Cho Phép Kết Xuất Bộ Sưu Tập"
+msgstr "Bật Bộ Sưu Tập trong Kết Xuất"
 
 #. :src: bpy.types.OUTLINER_OT_collection_enable_render
 msgid "Render the collection"
@@ -114093,7 +114093,7 @@ msgstr "Xóa các thứ bậc của bộ sưu tập được chọn"
 #. :src: bpy.types.OUTLINER_OT_collection_holdout_clear
 msgctxt "Operator"
 msgid "Clear Holdout"
-msgstr "Không Giữ Chỗ"
+msgstr "Hủy Giữ Chỗ"
 
 #. :src: bpy.types.OUTLINER_OT_collection_holdout_clear
 msgid "Clear masking of collection in the active view layer"
@@ -114115,7 +114115,7 @@ msgstr "Tắt Duy Gián Tiếp"
 
 #. :src: bpy.types.OUTLINER_OT_collection_indirect_only_clear
 msgid "Clear collection contributing only indirectly in the view layer"
-msgstr "Tắt tính năng chỉ đóng góp gián tiếp trong Tầng Góc Nhìn của bộ sưu tập"
+msgstr "Tắt tính năng chỉ đóng góp gián tiếp của bộ sưu tập trong tầng góc nhìn"
 
 #. :src: bpy.types.OUTLINER_OT_collection_indirect_only_set
 msgctxt "Operator"
@@ -114124,7 +114124,7 @@ msgstr "Đặt Duy Gián Tiếp"
 
 #. :src: bpy.types.OUTLINER_OT_collection_indirect_only_set
 msgid "Set collection to only contribute indirectly (through shadows and reflections) in the view layer"
-msgstr "Đặt tính năng chỉ đóng góp gián tiếp (vào bóng tối và ánh phản quang) trong Tầng Góc Nhìn của bộ sưu tập"
+msgstr "Đặt cho bộ sưu tập chỉ đóng góp gián tiếp (thông qua bóng tối và phản xạ) trong tầng góc nhìn"
 
 #. :src: bpy.types.OUTLINER_OT_collection_instance
 msgctxt "Operator"
@@ -114133,7 +114133,7 @@ msgstr "Tạo Thực Thể Bộ Sưu Tập"
 
 #. :src: bpy.types.OUTLINER_OT_collection_instance
 msgid "Instance selected collections to active scene"
-msgstr "Thực thể hóa (biến thành thật/tạo bản sao) những bộ sưu tập được chọn vào cảnh đang hoạt động"
+msgstr "Thực thể hóa những bộ sưu tập được chọn vào cảnh đang hoạt động"
 
 #. :src: bpy.types.OUTLINER_OT_collection_isolate
 msgctxt "Operator"
@@ -114186,7 +114186,7 @@ msgstr "Hủy Chọn các Đối Tượng"
 
 #. :src: bpy.types.OUTLINER_OT_collection_objects_deselect
 msgid "Deselect objects in collection"
-msgstr "Bỏ chọn các đối tượng trong bộ sưu tập"
+msgstr "Hủy chọn các đối tượng trong bộ sưu tập"
 
 #. :src: bpy.types.OUTLINER_OT_collection_objects_select
 #: scripts/startup/bl_ui/space_outliner.py:276
@@ -114272,7 +114272,7 @@ msgstr "Xóa Điều Vận cho cái được Chọn"
 
 #. :src: bpy.types.OUTLINER_OT_drivers_delete_selected
 msgid "Delete drivers assigned to selected items"
-msgstr "Xóa các điều vận đã chỉ định cho những phần tử được chọn"
+msgstr "Xóa các điều vận được ấn định cho những phần tử được chọn"
 
 #. :src: bpy.types.OUTLINER_OT_expanded_toggle
 msgctxt "Operator"
@@ -114305,7 +114305,7 @@ msgstr "Cập nhật phần tử nêu bật dựa vào vị trí hiện tại c�
 #. :src: bpy.types.OUTLINER_OT_id_copy
 msgctxt "Operator"
 msgid "Outliner ID Data Copy"
-msgstr "Mục lục - Sao Chép Dữ Liệu ID"
+msgstr "Mục Lục - Sao Chép Dữ Liệu ID"
 
 #. :src: bpy.types.OUTLINER_OT_id_copy
 msgid "Copy the selected data-blocks to the internal clipboard"
@@ -114359,7 +114359,7 @@ msgstr "Kết Nối Lại Người Dùng"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'REMAP'
 msgid "Make all users of selected data-blocks to use instead current (clicked) one"
-msgstr "Làm cho toàn bộ những người dùng của các khối dữ liệu được chọn chuyển sang sử dụng cái hiện tại (được nhấp chuột) mà thôi"
+msgstr "Làm cho toàn bộ những người dùng của các khối dữ liệu lựa chọn chuyển sang sử dụng cái hiện tại (nhấp chuột vào)"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'PASTE'
 #: source/blender/editors/interface/interface_handlers.cc:3792
