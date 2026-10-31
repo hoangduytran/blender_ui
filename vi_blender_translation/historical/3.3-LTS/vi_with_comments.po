@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-30 21:17+0000\n"
+"PO-Revision-Date: 2026-10-31 12:37+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -2376,7 +2376,7 @@ msgstr "Vận động đối tượng trong một môi trường 3D"
 #. :src: bpy.types.Theme.theme_area:'IMAGE_EDITOR'
 #. :src: bpy.types.WorkSpaceTool.space_type:'IMAGE_EDITOR'
 msgid "UV/Image Editor"
-msgstr "Trình Biên Soạn UV/Ảnh"
+msgstr "Trình Biên Soạn UV/Hình Ảnh"
 
 #. :src: bpy.types.Area.type:'IMAGE_EDITOR'
 #. :src: bpy.types.GizmoGroup.bl_space_type:'IMAGE_EDITOR'
@@ -4040,7 +4040,7 @@ msgstr "Đường Đẫn Tập Tin"
 #. :src: bpy.types.BakeSettings.filepath
 #. :src: bpy.types.OBJECT_OT_bake.filepath
 msgid "Image filepath to use when saving externally"
-msgstr "Đường dẫn tập tin ảnh để dùng khi lưu ở ngoài"
+msgstr "Đường dẫn tập tin hình ảnh để dùng khi lưu ở ngoài"
 
 #. :src: bpy.types.BakeSettings.height
 msgid "Vertical dimension of the baking map"
@@ -4050,7 +4050,7 @@ msgstr "Cơ thước chiều dọc của bản đồ nướng"
 #. :src: bpy.types.ImageFormatSettings
 #. :src: bpy.types.RenderSettings.image_settings
 msgid "Image Format"
-msgstr "Định Dạng Ảnh"
+msgstr "Định Dạng Hình Ảnh"
 
 #. :src: bpy.types.BakeSettings.margin
 #. :src: bpy.types.FluidDomainSettings.adapt_margin
@@ -4766,7 +4766,7 @@ msgstr "Chế Độ Lưu"
 #. :src: bpy.types.BakeSettings.save_mode
 #. :src: bpy.types.OBJECT_OT_bake.save_mode
 msgid "Where to save baked image textures"
-msgstr "Chỗ để lưu ảnh chất liệu được nướng "
+msgstr "Chỗ để lưu hình ảnh chất liệu được nướng "
 
 #. :src: bpy.types.BakeSettings.save_mode:'INTERNAL'
 #. :src: bpy.types.ShaderNodeScript.mode:'INTERNAL'
@@ -4779,7 +4779,7 @@ msgstr "Nội Bộ"
 #. :src: bpy.types.BakeSettings.save_mode:'INTERNAL'
 #. :src: bpy.types.OBJECT_OT_bake.save_mode:'INTERNAL'
 msgid "Save the baking map in an internal image data-block"
-msgstr "Lưu bản đồ nướng ở trong một cục dữ liệu ảnh nội bộ"
+msgstr "Lưu bản đồ nướng ở trong một cục dữ liệu hình ảnh nội bộ"
 
 #. :src: bpy.types.BakeSettings.save_mode:'EXTERNAL'
 #. :src: bpy.types.MultiresModifier.is_external
@@ -4858,12 +4858,12 @@ msgstr "Chỗ để xuất bản đồ được nướng"
 #. :src: bpy.types.BakeSettings.target:'IMAGE_TEXTURES'
 #. :src: bpy.types.OBJECT_OT_bake.target:'IMAGE_TEXTURES'
 msgid "Image Textures"
-msgstr "Chất Liệu Ảnh"
+msgstr "Chất Liệu Hình Ảnh"
 
 #. :src: bpy.types.BakeSettings.target:'IMAGE_TEXTURES'
 #. :src: bpy.types.OBJECT_OT_bake.target:'IMAGE_TEXTURES'
 msgid "Bake to image data-blocks associated with active image texture nodes in materials"
-msgstr "Nướng vào cục dữ liệu ảnh liên quan với giao điểm chất liệu ảnh đang hoạt động trong vật liệu"
+msgstr "Nướng vào cục dữ liệu hình ảnh liên quan với giao điểm chất liệu hình ảnh đang hoạt động trong vật liệu"
 
 #. :src: bpy.types.BakeSettings.target:'VERTEX_COLORS'
 #. :src: bpy.types.OBJECT_OT_bake.target:'VERTEX_COLORS'
@@ -5482,7 +5482,7 @@ msgstr "Ảnh"
 
 #. :src: bpy.types.BlendData.images
 msgid "Image data-blocks"
-msgstr "Các cục dữ liệu ảnh"
+msgstr "Các cục dữ liệu hình ảnh"
 
 #. :src: bpy.types.BlendData.is_dirty
 msgid "File Has Unsaved Changes"
@@ -7835,7 +7835,7 @@ msgstr "Có Cách Trống"
 #. :src: bpy.types.BrushCapabilitiesImagePaint
 #. :src: bpy.types.Brush.image_paint_capabilities
 msgid "Image Paint Capabilities"
-msgstr "Khả Năng Sơn Ảnh"
+msgstr "Khả Năng Sơn Hình Ảnh"
 
 #. :src: bpy.types.BrushCapabilitiesImagePaint.has_accumulate
 #. :src: bpy.types.BrushCapabilitiesSculpt.has_accumulate
@@ -10022,11 +10022,11 @@ msgstr "Sưu tập đường dẫn đối tượng"
 
 #. :src: bpy.types.CameraBackgroundImage
 msgid "Background Image"
-msgstr "Ảnh Nền"
+msgstr "Hình Ảnh Nền"
 
 #. :src: bpy.types.CameraBackgroundImage
 msgid "Image and settings for display in the 3D View background"
-msgstr "Ảnh và cài đặt cho chiếu ảnh trong nền của Màn 3D"
+msgstr "Hình Ảnh và cài đặt cho chiếu hình ảnh trong nền của Màn 3D"
 
 #. :src: bpy.types.CameraBackgroundImage.alpha
 #. :src: bpy.types.DashGpencilModifierSegment.opacity
@@ -10063,7 +10063,7 @@ msgstr "Độ Đục"
 
 #. :src: bpy.types.CameraBackgroundImage.alpha
 msgid "Image opacity to blend the image against the background color"
-msgstr "Độ đục của ảnh để pha trộn với màu nền"
+msgstr "Độ đục của hình ảnh để pha trộn với màu nền"
 
 #. :src: bpy.types.CameraBackgroundImage.clip
 msgid "MovieClip"
@@ -10148,7 +10148,7 @@ msgstr "Phương Pháp Khung"
 #. :src: bpy.types.CameraBackgroundImage.frame_method
 #. :src: bpy.types.CompositorNodeScale.frame_method
 msgid "How the image fits in the camera frame"
-msgstr "Phương pháp vừa ảnh vào khung máy quay phim"
+msgstr "Phương pháp vừa hình ảnh vào khung máy quay phim"
 
 #. :src: bpy.types.CameraBackgroundImage.frame_method:'STRETCH'
 #. :src: bpy.types.FollowTrackConstraint.frame_method:'STRETCH'
@@ -10357,12 +10357,12 @@ msgstr "Cắt"
 #: source/blender/nodes/shader/nodes/node_shader_sepcomb_rgb.cc:95
 #: source/blender/nodes/texture/nodes/node_texture_image.c:11
 msgid "Image"
-msgstr "Ảnh"
+msgstr "Hình Ảnh"
 
 #. :src: bpy.types.CameraBackgroundImage.image
 #. :src: bpy.types.SpaceImageEditor.image
 msgid "Image displayed and edited in this space"
-msgstr "Ảnh được hiển thị và biên tập trong không gian này"
+msgstr "Hình ảnh được hiển thị và biên tập trong không gian này"
 
 #. :src: bpy.types.CameraBackgroundImage.image_user
 #. :src: bpy.types.Object.image_user
@@ -10373,7 +10373,7 @@ msgstr "Ảnh được hiển thị và biên tập trong không gian này"
 #. :src: bpy.types.TextureNodeImage.image_user
 #. :src: bpy.types.SpaceImageEditor.image_user
 msgid "Image User"
-msgstr "Đồ Dùng Ảnh"
+msgstr "Đồ Dùng Hình Ảnh"
 
 #. :src: bpy.types.CameraBackgroundImage.image_user
 #. :src: bpy.types.Object.image_user
@@ -10386,11 +10386,11 @@ msgstr "Tham số cho xác định lớp, vòng, và số bức ảnh nào đư�
 
 #. :src: bpy.types.CameraBackgroundImage.is_override_data
 msgid "Override Background Image"
-msgstr "Ảnh Nền Vượt Quyền"
+msgstr "Hình Ảnh Nền Vượt Quyền"
 
 #. :src: bpy.types.CameraBackgroundImage.is_override_data
 msgid "In a local override camera, whether this background image comes from the linked reference camera, or is local to the override"
-msgstr "Trong một dữ liệu địa phương được vượt quyền, rãnh ảnh nền này là từ máy quay phim tham chiếu được liên kết, hoặc là địa phương cho đồ vượt quyền"
+msgstr "Trong một dữ liệu địa phương được vượt quyền, rãnh hình ảnh nền này là từ máy quay phim tham chiếu được liên kết, hoặc là địa phương cho đồ vượt quyền"
 
 #. :src: bpy.types.CameraBackgroundImage.offset
 #. :src: bpy.types.CopyLocationConstraint.use_offset
@@ -10639,7 +10639,7 @@ msgstr "Xoay"
 
 #. :src: bpy.types.CameraBackgroundImage.rotation
 msgid "Rotation for the background image (ortho view only)"
-msgstr "Xoay cho ảnh nền (chỉ cho màn trực giao)"
+msgstr "Xoay cho hình ảnh nền (chỉ cho màn trực giao)"
 
 #. :src: bpy.types.CameraBackgroundImage.scale
 #. :src: bpy.types.TransformConstraint.map_from:'SCALE'
@@ -10808,15 +10808,15 @@ msgstr "Phóng To"
 
 #. :src: bpy.types.CameraBackgroundImage.scale
 msgid "Scale the background image"
-msgstr "Phóng to ảnh nền"
+msgstr "Phóng to hình ảnh nền"
 
 #. :src: bpy.types.CameraBackgroundImage.show_background_image
 msgid "Show Background Image"
-msgstr "Hiện Ảnh Nền"
+msgstr "Hiện Hình Ảnh Nền"
 
 #. :src: bpy.types.CameraBackgroundImage.show_background_image
 msgid "Show this image as background"
-msgstr "Hiện ảnh này làm nền"
+msgstr "Hiện hình ảnh này làm nền"
 
 #. :src: bpy.types.CameraBackgroundImage.show_expanded
 #. :src: bpy.types.SpreadsheetRowFilter.show_expanded
@@ -10833,7 +10833,7 @@ msgstr "Hiện Trên Ảnh Cảnh Trươc"
 
 #. :src: bpy.types.CameraBackgroundImage.show_on_foreground
 msgid "Show this image in front of objects in viewport"
-msgstr "Hiện ảnh này phía trước đối tượng trong màn chiếu"
+msgstr "Hiện hình ảnh này phía trước đối tượng trong màn chiếu"
 
 #. :src: bpy.types.CameraBackgroundImage.source
 msgid "Background Source"
@@ -10874,7 +10874,7 @@ msgstr "Lật Ngang"
 
 #. :src: bpy.types.CameraBackgroundImage.use_flip_x
 msgid "Flip the background image horizontally"
-msgstr "Lật ảnh nền ngang"
+msgstr "Lật hình ảnh nền ngang"
 
 #. :src: bpy.types.CameraBackgroundImage.use_flip_y
 msgid "Flip Vertically"
@@ -10882,7 +10882,7 @@ msgstr "Lật Dọc"
 
 #. :src: bpy.types.CameraBackgroundImage.use_flip_y
 msgid "Flip the background image vertically"
-msgstr "Lật ảnh nền dọc"
+msgstr "Lật hình ảnh nền dọc"
 
 #. :src: bpy.types.CameraBackgroundImages
 #. :src: bpy.types.Camera.background_images
@@ -10922,7 +10922,7 @@ msgstr "Bước-F"
 
 #. :src: bpy.types.CameraDOFSettings.aperture_fstop
 msgid "F-Stop ratio (lower numbers give more defocus, higher numbers give a sharper image)"
-msgstr "Tỉ số bước-F (số càng nhỏ ảnh càng mờ, số càng lớn ảnh càng rõ)"
+msgstr "Tỉ số bước-F (số càng nhỏ hình ảnh càng mờ, số càng lớn hình ảnh càng rõ)"
 
 #. :src: bpy.types.CameraDOFSettings.aperture_ratio
 #. :src: bpy.types.DecimateModifier.ratio
@@ -12166,7 +12166,7 @@ msgstr "Là Dữ Liệu"
 
 #. :src: bpy.types.ColorManagedInputColorspaceSettings.is_data
 msgid "Treat image as non-color data without color management, like normal or displacement maps"
-msgstr "Dùng dữ liệu ảnh như dữ liệu không màu và không quản lỳ màu, ví dụ bản đồ pháp tuyến hay dịch bề mặt"
+msgstr "Dùng dữ liệu hình ảnh như dữ liệu không màu và không quản lỳ màu, ví dụ bản đồ pháp tuyến hay dịch bề mặt"
 
 #. :src: bpy.types.ColorManagedInputColorspaceSettings.name
 msgid "Input Color Space"
@@ -12174,7 +12174,7 @@ msgstr "Không Gian Màu Ngõ Vào"
 
 #. :src: bpy.types.ColorManagedInputColorspaceSettings.name
 msgid "Color space in the image file, to convert to and from when saving and loading the image"
-msgstr "Không gian màu trong tập tin ảnh, để biến đổi đến và từ khi lưu và nhập ảnh"
+msgstr "Không gian màu trong tập tin hình ảnh, để biến đổi đến và từ khi lưu và nhập hình ảnh"
 
 #. :src: bpy.types.ColorManagedInputColorspaceSettings.name:'Filmic Log'
 #. :src: bpy.types.ColorManagedSequencerColorspaceSettings.name:'Filmic Log'
@@ -12462,7 +12462,7 @@ msgstr "Biến hóa thêm được áp dụng trước biến hóa màn chiếu 
 
 #. :src: bpy.types.ColorManagedViewSettings.look:'NONE'
 msgid "Do not modify image in an artistic manner"
-msgstr "Không đổi ảnh một kiểu nghệ thuật"
+msgstr "Không đổi hình ảnh một kiểu nghệ thuật"
 
 #. :src: bpy.types.ColorManagedViewSettings.use_curve_mapping
 #. :src: bpy.types.RENDER_PT_color_management_curves
@@ -12479,7 +12479,7 @@ msgstr "Biến Hóa Màn"
 
 #. :src: bpy.types.ColorManagedViewSettings.view_transform
 msgid "View used when converting image to a display space"
-msgstr "Màn được dùng khi biến đổi ảnh đến một không gian thiết bị hiển thị"
+msgstr "Màn được dùng khi biến đổi hình ảnh đến một không gian thiết bị hiển thị"
 
 #. :src: bpy.types.ColorManagedViewSettings.view_transform:'NONE'
 msgid "Do not perform any color transform on display, use old non-color managed technique for display"
@@ -19433,7 +19433,7 @@ msgstr "Bút Sáp"
 #. :src: bpy.types.SpaceOutliner.filter_id_type:'IMAGE'
 msgctxt "ID"
 msgid "Image"
-msgstr "Ảnh"
+msgstr "Hình Ảnh"
 
 #. :src: bpy.types.DriverTarget.id_type:'KEY'
 #. :src: bpy.types.Action.id_root:'KEY'
@@ -20427,7 +20427,7 @@ msgstr "Độ Phân Giải"
 
 #. :src: bpy.types.DynamicPaintSurface.image_resolution
 msgid "Output image resolution"
-msgstr "Độ Phân giải ảnh xuất"
+msgstr "Độ Phân giải hình ảnh xuất"
 
 #. :src: bpy.types.DynamicPaintSurface.init_color
 msgid "Initial color of the surface"
@@ -20612,7 +20612,7 @@ msgstr "Đỉnh"
 #. :src: bpy.types.ImageSequence
 #: scripts/startup/bl_ui/properties_output.py:273
 msgid "Image Sequence"
-msgstr "Trình Tự Ảnh"
+msgstr "Trình Tự Hình Ảnh"
 
 #. :src: bpy.types.DynamicPaintSurface.surface_type
 msgid "Surface Type"
@@ -23263,7 +23263,7 @@ msgstr "Hiện các cục dữ liệu Bút Sáp"
 #. :src: bpy.types.FileAssetSelectIDFilter.experimental_filter_image
 #. :src: bpy.types.FileSelectIDFilter.filter_image
 msgid "Show Image data-blocks"
-msgstr "Hiện các cục dữ liệu Ảnh"
+msgstr "Hiện các cục dữ liệu Hình Ảnh"
 
 #. :src: bpy.types.FileAssetSelectIDFilter.experimental_filter_lattice
 #. :src: bpy.types.FileSelectIDFilter.filter_lattice
@@ -24502,7 +24502,7 @@ msgstr "Lọc Ảnh"
 
 #. :src: bpy.types.FileSelectParams.use_filter_image
 msgid "Show image files"
-msgstr "Hiện tập tin ảnh"
+msgstr "Hiện tập tin hình ảnh"
 
 #. :src: bpy.types.FileSelectParams.use_filter_movie
 msgid "Filter Movies"
@@ -27025,11 +27025,11 @@ msgstr "Chọn cạnh đặc trưng tùy ký hiệu mặt"
 
 #. :src: bpy.types.FreestyleLineSet.select_by_image_border
 msgid "Selection by Image Border"
-msgstr "Chọn Tùy Ranh Giới Ảnh"
+msgstr "Chọn Tùy Ranh Giới Hình Ảnh"
 
 #. :src: bpy.types.FreestyleLineSet.select_by_image_border
 msgid "Select feature edges by image border (less memory consumption)"
-msgstr "Chọn cạnh đặc trưng tùy ranh giới ảnh (dùng ít bộ nhớ)"
+msgstr "Chọn cạnh đặc trưng tùy ranh giới hình ảnh (dùng ít bộ nhớ)"
 
 #. :src: bpy.types.FreestyleLineSet.select_by_visibility
 msgid "Selection by Visibility"
@@ -28310,11 +28310,11 @@ msgstr "Vẽ nét trong không gian 2D"
 
 #. :src: bpy.types.GPencilStroke.display_mode:'2DIMAGE'
 msgid "2D Image"
-msgstr "Ảnh 2D"
+msgstr "Hình Ảnh 2D"
 
 #. :src: bpy.types.GPencilStroke.display_mode:'2DIMAGE'
 msgid "Stroke is in 2D-space (but with special 'image' scaling)"
-msgstr "Vẽ nét trong không gian 2D (nhưng dùng phóng to 'ảnh' đặc biệt)"
+msgstr "Vẽ nét trong không gian 2D (nhưng dùng phóng to 'hình ảnh' đặc biệt)"
 
 #. :src: bpy.types.GPencilStroke.edit_curve
 msgid "Temporary data for Edit Curve"
@@ -30639,11 +30639,11 @@ msgstr "Bộ Điều Chỉnh Nghệ Thuật Đường Nét"
 
 #. :src: bpy.types.LineartGpencilModifier.chaining_image_threshold
 msgid "Image Threshold"
-msgstr "Ngưỡng Ảnh"
+msgstr "Ngưỡng Hình Ảnh"
 
 #. :src: bpy.types.LineartGpencilModifier.chaining_image_threshold
 msgid "Segments with an image distance smaller than this will be chained together"
-msgstr "Các khúc có khoảng cách ảnh nhỏ hơn giá trị này sẽ được làm đoạn chuỗi với nhau"
+msgstr "Các khúc có khoảng cách hình ảnh nhỏ hơn giá trị này sẽ được làm đoạn chuỗi với nhau"
 
 #. :src: bpy.types.LineartGpencilModifier.crease_threshold
 msgid "Crease Threshold"
@@ -30705,7 +30705,7 @@ msgstr "Quét Ra Ngoài"
 
 #. :src: bpy.types.LineartGpencilModifier.overscan
 msgid "A margin to prevent strokes from ending abruptly at the edge of the image"
-msgstr "Một lề cho tránh nét kết thúc ngay lập tức tại cạnh của ảnh"
+msgstr "Một lề cho tránh nét kết thúc ngay lập tức tại cạnh của hình ảnh"
 
 #. :src: bpy.types.LineartGpencilModifier.shadow_camera_far
 msgid "Shadow Camera Far"
@@ -31004,15 +31004,15 @@ msgstr "Dùng Không gian Hình Dạng"
 
 #. :src: bpy.types.LineartGpencilModifier.use_geometry_space_chain
 msgid "Use geometry distance for chaining instead of image space"
-msgstr "Dùng khoảng cách hình dạng cho kết chuỗi thay thế không gian ảnh"
+msgstr "Dùng khoảng cách hình dạng cho kết chuỗi thay thế không gian hình ảnh"
 
 #. :src: bpy.types.LineartGpencilModifier.use_image_boundary_trimming
 msgid "Image Boundary Trimming"
-msgstr "Cắt Bớt Ranh Giới Ảnh"
+msgstr "Cắt Bớt Ranh Giới Hình Ảnh"
 
 #. :src: bpy.types.LineartGpencilModifier.use_image_boundary_trimming
 msgid "Trim all edges right at the boundary of image(including overscan region)"
-msgstr "Cắt bớt cạng ngay tại ranh giới của ảnh (gồm vùng quét ngọai)"
+msgstr "Cắt bớt cạng ngay tại ranh giới của hình ảnh (gồm vùng quét ngọai)"
 
 #. :src: bpy.types.LineartGpencilModifier.use_intersection
 msgid "Use Intersection"
@@ -32119,7 +32119,7 @@ msgstr "Đầu trình biên soạn chứa phần tử Giao Diện"
 
 #. :src: bpy.types.Histogram
 msgid "Statistical view of the levels of color in an image"
-msgstr "Sự hiển thị thống kê của mức độ màu trong một ảnh"
+msgstr "Sự hiển thị thống kê của mức độ màu trong một hình ảnh"
 
 #. :src: bpy.types.Histogram.mode
 msgid "Channels to display in the histogram"
@@ -32351,7 +32351,7 @@ msgstr "Dứ liệu vượt quyền thư viện"
 
 #. :src: bpy.types.ID.preview
 msgid "Preview image and icon of this data-block (always None if not supported for this type of data)"
-msgstr "Ảnh dự khán và biểu tượng của cục dữ liệu này (lần nào Không nếu không hỗ trợ cho kiểu dữ liệu này)"
+msgstr "Hình Ảnh dự khán và biểu tượng của cục dữ liệu này (lần nào Không nếu không hỗ trợ cho kiểu dữ liệu này)"
 
 #. :src: bpy.types.ID.tag
 msgid "Tag"
@@ -33014,16 +33014,16 @@ msgstr "Bản Sao Độ Đục"
 
 #. :src: bpy.types.Brush.clone_alpha
 msgid "Opacity of clone image display"
-msgstr "Độ đục khi chiển thị bản sao ảnh"
+msgstr "Độ đục khi chiển thị bản sao hình ảnh"
 
 #. :src: bpy.types.Brush.clone_image
 #. :src: bpy.types.ImagePaint.clone_image
 msgid "Clone Image"
-msgstr "Bản Sao Ảnh"
+msgstr "Bản Sao Hình Ảnh"
 
 #. :src: bpy.types.Brush.clone_image
 msgid "Image for clone tool"
-msgstr "Ảnh cho dụng cụ bản sao"
+msgstr "Hình ảnh cho dụng cụ bản sao"
 
 #. :src: bpy.types.Brush.clone_offset
 msgid "Clone Offset"
@@ -33616,7 +33616,7 @@ msgstr "Đường dẫn tập tin đến biểu tượng bút"
 
 #. :src: bpy.types.Brush.image_tool
 msgid "Image Paint Tool"
-msgstr "Dụng Cụ Sơn Ảnh"
+msgstr "Dụng Cụ Sơn Hình Ảnh"
 
 #. :src: bpy.types.Brush.image_tool:'SOFTEN'
 #. :src: bpy.types.CompositorNodeFilter.filter_type:'SOFTEN'
@@ -34394,7 +34394,7 @@ msgstr "Biểu Tượng Tùy Chọn"
 
 #. :src: bpy.types.Brush.use_custom_icon
 msgid "Set the brush icon from an image file"
-msgstr "Đặt biểu tượng bút bằng từ một tập tin ảnh"
+msgstr "Đặt biểu tượng bút bằng từ một tập tin hình ảnh"
 
 #. :src: bpy.types.Brush.use_density_pressure
 msgid "Use Pressure for Density"
@@ -35073,11 +35073,11 @@ msgstr "Vừa Cảm Biến"
 
 #. :src: bpy.types.Camera.sensor_fit
 msgid "Method to fit image and field of view angle inside the sensor"
-msgstr "Phương pháp làm vừa ảnh vào góc trường hiển thị trong cảm biến"
+msgstr "Phương pháp làm vừa hình ảnh vào góc trường hiển thị trong cảm biến"
 
 #. :src: bpy.types.Camera.sensor_fit:'AUTO'
 msgid "Fit to the sensor width or height depending on image resolution"
-msgstr "Làm vừa bề rộng hay bề cao cảm biến tùy độ phân giải ảnh"
+msgstr "Làm vừa bề rộng hay bề cao cảm biến tùy độ phân giải hình ảnh"
 
 #. :src: bpy.types.Camera.sensor_fit:'HORIZONTAL'
 msgid "Fit to the sensor width"
@@ -35106,7 +35106,7 @@ msgstr "Bề Cao Cảm Biến"
 
 #. :src: bpy.types.Camera.sensor_height
 msgid "Vertical size of the image sensor area in millimeters"
-msgstr "Kích cỡ dọc của diện tích cảm biến ảnh (mili mét)"
+msgstr "Kích cỡ dọc của diện tích cảm biến hình ảnh (mili mét)"
 
 #. :src: bpy.types.Camera.sensor_width
 #: scripts/startup/bl_ui/space_clip.py:873
@@ -35115,7 +35115,7 @@ msgstr "Bề Rộng Cảm Biến"
 
 #. :src: bpy.types.Camera.sensor_width
 msgid "Horizontal size of the image sensor area in millimeters"
-msgstr "Kích cỡ ngang của diện tích cảm biến ảnh (mili mét)"
+msgstr "Kích cỡ ngang của diện tích cảm biến hình ảnh (mili mét)"
 
 #. :src: bpy.types.Camera.shift_x
 #: scripts/startup/bl_ui/properties_data_camera.py:114
@@ -35233,7 +35233,7 @@ msgstr "Hiện Lớp Che Tối"
 
 #. :src: bpy.types.Camera.show_passepartout
 msgid "Show a darkened overlay outside the image area in Camera view"
-msgstr "Hiện một lớp che tối chỗ ở ngoài khu vực ảnh trong màn Máy Quay Phim"
+msgstr "Hiện một lớp che tối chỗ ở ngoài khu vực hình ảnh trong màn Máy Quay Phim"
 
 #. :src: bpy.types.Camera.show_safe_areas
 msgid "Show Safe Areas"
@@ -36743,7 +36743,7 @@ msgstr "Chiếu Đồ X"
 
 #. :src: bpy.types.FreestyleLineStyle.sort_key:'PROJECTED_X'
 msgid "Sort by the projected X value in the image coordinate system"
-msgstr "Sắp xếp bằng thứ tự của giá trị X được chiếu trong hệ tọa độ ảnh"
+msgstr "Sắp xếp bằng thứ tự của giá trị X được chiếu trong hệ tọa độ hình ảnh"
 
 #. :src: bpy.types.FreestyleLineStyle.sort_key:'PROJECTED_Y'
 msgid "Projected Y"
@@ -36751,7 +36751,7 @@ msgstr "Chiếu Đồ Y"
 
 #. :src: bpy.types.FreestyleLineStyle.sort_key:'PROJECTED_Y'
 msgid "Sort by the projected Y value in the image coordinate system"
-msgstr "Sắp xếp bằng thứ tự của giá trị Y được chiếu trong hệ tọa độ ảnh"
+msgstr "Sắp xếp bằng thứ tự của giá trị Y được chiếu trong hệ tọa độ hình ảnh"
 
 #. :src: bpy.types.FreestyleLineStyle.sort_order
 #: scripts/startup/bl_ui/properties_freestyle.py:653
@@ -37347,7 +37347,7 @@ msgstr "Mức dịch khi vẽ trong chế độ bề mặt"
 
 #. :src: bpy.types.Image
 msgid "Image data-block referencing an external or packed image"
-msgstr "Cục dữ liệu ảnh đang tham chiếu một ảnh ngoài hay ảnh được gói lại"
+msgstr "Cục dữ liệu hình ảnh đang tham chiếu một hình ảnh ngoài hay hình ảnh được gói lại"
 
 #. :src: bpy.types.Image.alpha_mode
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.alpha_mode
@@ -37364,7 +37364,7 @@ msgstr "Chế Độ Độ Đục"
 #. :src: bpy.types.Image.alpha_mode
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.alpha_mode
 msgid "Representation of alpha in the image file, to convert to and from when saving and loading the image"
-msgstr "Đại diện của độ đục trong ảnh, để biến đổi từ và đến khi lưu và nhập ảnh"
+msgstr "Đại diện của độ đục trong hình ảnh, để biến đổi từ và đến khi lưu và nhập hình ảnh"
 
 #. :src: bpy.types.Image.alpha_mode:'STRAIGHT'
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.alpha_mode:'STRAIGHT'
@@ -37381,7 +37381,7 @@ msgstr "Thẳng"
 #. :src: bpy.types.Image.alpha_mode:'STRAIGHT'
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.alpha_mode:'STRAIGHT'
 msgid "Store RGB and alpha channels separately with alpha acting as a mask, also known as unassociated alpha. Commonly used by image editing applications and file formats like PNG"
-msgstr "Chứa các kênh RGB và độ đục riêng nhau và dùng kênh độ đục làm mặt nạ, cũng được kêu là độ đục không liên quan. Thường thường được dùng bằng các ứng dụng biên tập ảnh và định dạng ảnh như PNG."
+msgstr "Chứa các kênh RGB và độ đục riêng nhau và dùng kênh độ đục làm mặt nạ, cũng được kêu là độ đục không liên quan. Thường thường được dùng bằng các ứng dụng biên tập hình ảnh và định dạng hình ảnh như PNG."
 
 #. :src: bpy.types.Image.alpha_mode:'PREMUL'
 #. :src: bpy.types.CompositorNodeAlphaOver.premul
@@ -37414,7 +37414,7 @@ msgstr "Những ảnh được gói lại với nhau trong các kênh RGB và đ
 #. :src: bpy.types.Image.alpha_mode:'NONE'
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.alpha_mode:'NONE'
 msgid "Ignore alpha channel from the file and make image fully opaque"
-msgstr "Không quan tâm kênh độ đục từ tập tin và làm ảnh đục toàn bộ"
+msgstr "Không quan tâm kênh độ đục từ tập tin và làm hình ảnh đục toàn bộ"
 
 #. :src: bpy.types.Image.bindcode
 msgid "Bindcode"
@@ -37438,7 +37438,7 @@ msgstr "Cài Đặt Không Gian Màu"
 
 #. :src: bpy.types.Image.depth
 msgid "Image bit depth"
-msgstr "Độ sâu bit cua ảnh"
+msgstr "Độ sâu bit cua hình ảnh"
 
 #. :src: bpy.types.Image.display_aspect
 #. :src: bpy.types.MovieClip.display_aspect
@@ -37447,7 +37447,7 @@ msgstr "Hiển Thị Tỉ Số Bề Rộng/Bề Cao"
 
 #. :src: bpy.types.Image.display_aspect
 msgid "Display Aspect for this image, does not affect rendering"
-msgstr "Hiển thị tỉ số Bề Rộng/Bề Cao của ảnh này, không ảnh hưởng kết xuất"
+msgstr "Hiển thị tỉ số Bề Rộng/Bề Cao của hình ảnh này, không ảnh hưởng kết xuất"
 
 #. :src: bpy.types.Image.file_format
 msgid "Format used for re-saving this file"
@@ -37461,7 +37461,7 @@ msgstr "BMP"
 #. :src: bpy.types.Image.file_format:'BMP'
 #. :src: bpy.types.ImageFormatSettings.file_format:'BMP'
 msgid "Output image in bitmap format"
-msgstr "Tên ảnh xuất bằng định dạng mảng ảnh"
+msgstr "Tên hình ảnh xuất bằng định dạng mảng hình ảnh"
 
 #. :src: bpy.types.Image.file_format:'IRIS'
 #. :src: bpy.types.ImageFormatSettings.file_format:'IRIS'
@@ -37471,12 +37471,12 @@ msgstr "IRIS"
 #. :src: bpy.types.Image.file_format:'IRIS'
 #. :src: bpy.types.ImageFormatSettings.file_format:'IRIS'
 msgid "Output image in SGI IRIS format"
-msgstr "Xuất ảnh bằng định dạng SGI IRIS"
+msgstr "Xuất hình ảnh bằng định dạng SGI IRIS"
 
 #. :src: bpy.types.Image.file_format:'PNG'
 #. :src: bpy.types.ImageFormatSettings.file_format:'PNG'
 msgid "Output image in PNG format"
-msgstr "Xuất ảnh bằng định dạng PNG"
+msgstr "Xuất hình ảnh bằng định dạng PNG"
 
 #. :src: bpy.types.Image.file_format:'JPEG'
 #. :src: bpy.types.ImageFormatSettings.file_format:'JPEG'
@@ -37486,7 +37486,7 @@ msgstr "JPEG"
 #. :src: bpy.types.Image.file_format:'JPEG'
 #. :src: bpy.types.ImageFormatSettings.file_format:'JPEG'
 msgid "Output image in JPEG format"
-msgstr "Xuất ảnh định dạng JPEG"
+msgstr "Xuất hình ảnh định dạng JPEG"
 
 #. :src: bpy.types.Image.file_format:'JPEG2000'
 #. :src: bpy.types.ImageFormatSettings.file_format:'JPEG2000'
@@ -37496,7 +37496,7 @@ msgstr "JPEG 2000"
 #. :src: bpy.types.Image.file_format:'JPEG2000'
 #. :src: bpy.types.ImageFormatSettings.file_format:'JPEG2000'
 msgid "Output image in JPEG 2000 format"
-msgstr "Xuất ảnh sử dụng định dạng JPEG"
+msgstr "Xuất hình ảnh sử dụng định dạng JPEG"
 
 #. :src: bpy.types.Image.file_format:'TARGA'
 #. :src: bpy.types.ImageFormatSettings.file_format:'TARGA'
@@ -37506,7 +37506,7 @@ msgstr "Targa"
 #. :src: bpy.types.Image.file_format:'TARGA'
 #. :src: bpy.types.ImageFormatSettings.file_format:'TARGA'
 msgid "Output image in Targa format"
-msgstr "Xuất ảnh định dạng Targa"
+msgstr "Xuất hình ảnh định dạng Targa"
 
 #. :src: bpy.types.Image.file_format:'TARGA_RAW'
 #. :src: bpy.types.ImageFormatSettings.file_format:'TARGA_RAW'
@@ -37516,7 +37516,7 @@ msgstr "Targa Không Nén"
 #. :src: bpy.types.Image.file_format:'TARGA_RAW'
 #. :src: bpy.types.ImageFormatSettings.file_format:'TARGA_RAW'
 msgid "Output image in uncompressed Targa format"
-msgstr "Xuất ảnh định dạng Targa không nén"
+msgstr "Xuất hình ảnh định dạng Targa không nén"
 
 #. :src: bpy.types.Image.file_format:'CINEON'
 #. :src: bpy.types.ImageFormatSettings.file_format:'CINEON'
@@ -37526,7 +37526,7 @@ msgstr "Cineon"
 #. :src: bpy.types.Image.file_format:'CINEON'
 #. :src: bpy.types.ImageFormatSettings.file_format:'CINEON'
 msgid "Output image in Cineon format"
-msgstr "Xuất ảnh định dạng Cineon"
+msgstr "Xuất hình ảnh định dạng Cineon"
 
 #. :src: bpy.types.Image.file_format:'DPX'
 #. :src: bpy.types.ImageFormatSettings.file_format:'DPX'
@@ -37536,7 +37536,7 @@ msgstr "DPX"
 #. :src: bpy.types.Image.file_format:'DPX'
 #. :src: bpy.types.ImageFormatSettings.file_format:'DPX'
 msgid "Output image in DPX format"
-msgstr "Xuất ảnh định dạng DPX"
+msgstr "Xuất hình ảnh định dạng DPX"
 
 #. :src: bpy.types.Image.file_format:'OPEN_EXR_MULTILAYER'
 #. :src: bpy.types.ImageFormatSettings.file_format:'OPEN_EXR_MULTILAYER'
@@ -37546,12 +37546,12 @@ msgstr "OpenEXR Đa Lớp"
 #. :src: bpy.types.Image.file_format:'OPEN_EXR_MULTILAYER'
 #. :src: bpy.types.ImageFormatSettings.file_format:'OPEN_EXR_MULTILAYER'
 msgid "Output image in multilayer OpenEXR format"
-msgstr "Xuất ảnh định dạng OpenEXR đa lớp"
+msgstr "Xuất hình ảnh định dạng OpenEXR đa lớp"
 
 #. :src: bpy.types.Image.file_format:'OPEN_EXR'
 #. :src: bpy.types.ImageFormatSettings.file_format:'OPEN_EXR'
 msgid "Output image in OpenEXR format"
-msgstr "Xuất ảnh định dạng OpenEXR"
+msgstr "Xuất hình ảnh định dạng OpenEXR"
 
 #. :src: bpy.types.Image.file_format:'HDR'
 #. :src: bpy.types.ImageFormatSettings.file_format:'HDR'
@@ -37561,7 +37561,7 @@ msgstr "HDR Bức Xạ"
 #. :src: bpy.types.Image.file_format:'HDR'
 #. :src: bpy.types.ImageFormatSettings.file_format:'HDR'
 msgid "Output image in Radiance HDR format"
-msgstr "Xuất ảnh định dạng HDR Bức Xạ"
+msgstr "Xuất hình ảnh định dạng HDR Bức Xạ"
 
 #. :src: bpy.types.Image.file_format:'TIFF'
 #. :src: bpy.types.ImageFormatSettings.file_format:'TIFF'
@@ -37571,7 +37571,7 @@ msgstr "TIFF"
 #. :src: bpy.types.Image.file_format:'TIFF'
 #. :src: bpy.types.ImageFormatSettings.file_format:'TIFF'
 msgid "Output image in TIFF format"
-msgstr "Xuất ảnh định dạng TIFF"
+msgstr "Xuất hình ảnh định dạng TIFF"
 
 #. :src: bpy.types.Image.file_format:'WEBP'
 #. :src: bpy.types.ImageFormatSettings.file_format:'WEBP'
@@ -37581,7 +37581,7 @@ msgstr "WebP"
 #. :src: bpy.types.Image.file_format:'WEBP'
 #. :src: bpy.types.ImageFormatSettings.file_format:'WEBP'
 msgid "Output image in WebP format"
-msgstr "Xuất ảnh định dạng WebP"
+msgstr "Xuất hình ảnh định dạng WebP"
 
 #. :src: bpy.types.Image.file_format:'AVI_JPEG'
 #. :src: bpy.types.ImageFormatSettings.file_format:'AVI_JPEG'
@@ -37615,11 +37615,11 @@ msgstr "Cách lợi ích nhất để xuất tập tin video"
 
 #. :src: bpy.types.Image.filepath
 msgid "Image/Movie file name"
-msgstr "Tên tập tin Ảnh/Phim"
+msgstr "Tên tập tin Hình Ảnh/Phim"
 
 #. :src: bpy.types.Image.filepath_raw
 msgid "Image/Movie file name (without data refreshing)"
-msgstr "Tên tập tin Ảnh/Phim (không nhập lại dữ liệu)"
+msgstr "Tên tập tin Hình Ảnh/Phim (không nhập lại dữ liệu)"
 
 #. :src: bpy.types.Image.frame_duration
 #. :src: bpy.types.MovieClip.frame_duration
@@ -37632,11 +37632,11 @@ msgstr "Đoạn Thời Gian"
 
 #. :src: bpy.types.Image.frame_duration
 msgid "Duration (in frames) of the image (1 when not a video/sequence)"
-msgstr "Đoạn thời gian (số lượng bức ảnh) của ảnh (= 1 khi không phải là video/dãy ảnh)"
+msgstr "Đoạn thời gian (số lượng bức ảnh) của hình ảnh (= 1 khi không phải là video/dãy hình ảnh)"
 
 #. :src: bpy.types.Image.generated_color
 msgid "Fill color for the generated image"
-msgstr "Màu tô đầy cho ảnh được chế tạo"
+msgstr "Màu tô đầy cho hình ảnh được chế tạo"
 
 #. :src: bpy.types.Image.generated_height
 msgid "Generated Height"
@@ -37644,7 +37644,7 @@ msgstr "Bề Cao Ảnh Chế Tạo"
 
 #. :src: bpy.types.Image.generated_height
 msgid "Generated image height"
-msgstr "Bề cao ảnh được chế tạo"
+msgstr "Bề cao hình ảnh được chế tạo"
 
 #. :src: bpy.types.Image.generated_type
 #. :src: bpy.types.IMAGE_OT_new.generated_type
@@ -37656,7 +37656,7 @@ msgstr "Loại Được Chế Tạo"
 
 #. :src: bpy.types.Image.generated_type
 msgid "Generated image type"
-msgstr "Loại ảnh được chế tạo"
+msgstr "Loại hình ảnh được chế tạo"
 
 #. :src: bpy.types.Image.generated_type:'BLANK'
 #. :src: bpy.types.IMAGE_OT_new.generated_type:'BLANK'
@@ -37674,7 +37674,7 @@ msgstr "Trống"
 #. :src: bpy.types.IMAGE_OT_tile_fill.generated_type:'BLANK'
 #. :src: bpy.types.PAINT_OT_add_texture_paint_slot.generated_type:'BLANK'
 msgid "Generate a blank image"
-msgstr "Chế tạo một ảnh trống"
+msgstr "Chế tạo một hình ảnh trống"
 
 #. :src: bpy.types.Image.generated_type:'UV_GRID'
 #. :src: bpy.types.IMAGE_OT_new.generated_type:'UV_GRID'
@@ -37706,7 +37706,7 @@ msgstr "Bề Rộng Ảnh Chế Tạo"
 
 #. :src: bpy.types.Image.generated_width
 msgid "Generated image width"
-msgstr "Bề rộng ảnh được chế tạo"
+msgstr "Bề rộng hình ảnh được chế tạo"
 
 #. :src: bpy.types.Image.has_data
 msgid "Has Data"
@@ -37714,7 +37714,7 @@ msgstr "Có Dữ Liệu"
 
 #. :src: bpy.types.Image.has_data
 msgid "True if the image data is loaded into memory"
-msgstr "Đúng nếu ảnh được nhập vào bộ nhớ"
+msgstr "Đúng nếu hình ảnh được nhập vào bộ nhớ"
 
 #. :src: bpy.types.Image.is_dirty
 #. :src: bpy.types.Text.is_dirty
@@ -37724,7 +37724,7 @@ msgstr "Dư"
 
 #. :src: bpy.types.Image.is_dirty
 msgid "Image has changed and is not saved"
-msgstr "Ảnh được đổi và chưa được lưu"
+msgstr "Hình ảnh được đổi và chưa được lưu"
 
 #. :src: bpy.types.Image.is_float
 msgid "Is Float"
@@ -37732,7 +37732,7 @@ msgstr "Là Số Thật"
 
 #. :src: bpy.types.Image.is_float
 msgid "True if this image is stored in floating-point buffer"
-msgstr "Đúng nếu ảnh này được chứa trong đệm số thật dấu phẩy động"
+msgstr "Đúng nếu hình ảnh này được chứa trong đệm số thật dấu phẩy động"
 
 #. :src: bpy.types.Image.is_multiview
 #. :src: bpy.types.RenderSettings.use_multiview
@@ -37741,7 +37741,7 @@ msgstr "Đa Màn Chiếu"
 
 #. :src: bpy.types.Image.is_multiview
 msgid "Image has more than one view"
-msgstr "Ảnh có hơn một màn chếu"
+msgstr "Hình ảnh có hơn một màn chếu"
 
 #. :src: bpy.types.Image.is_stereo_3d
 #. :src: bpy.types.Image.views_format:'STEREO_3D'
@@ -37755,7 +37755,7 @@ msgstr "Nhị Kênh 3D"
 
 #. :src: bpy.types.Image.is_stereo_3d
 msgid "Image has left and right views"
-msgstr "Ảnh có màn chiếu trái và phải"
+msgstr "Hình ảnh có màn chiếu trái và phải"
 
 #. :src: bpy.types.Image.packed_file
 #. :src: bpy.types.Library.packed_file
@@ -37769,7 +37769,7 @@ msgstr "Tập Tin Bị Gói"
 
 #. :src: bpy.types.Image.packed_file
 msgid "First packed file of the image"
-msgstr "Tập tin đầu gói lại của ảnh"
+msgstr "Tập tin đầu gói lại của hình ảnh"
 
 #. :src: bpy.types.Image.packed_files
 msgid "Packed Files"
@@ -37788,7 +37788,7 @@ msgstr "Điểm Ảnh"
 
 #. :src: bpy.types.Image.pixels
 msgid "Image buffer pixels in floating-point values"
-msgstr "Điểm ảnh trong đệm ảnh bằng giá trị số thật dấu phẩy động"
+msgstr "Điểm ảnh trong đệm hình ảnh bằng giá trị số thật dấu phẩy động"
 
 #. :src: bpy.types.Image.render_slots
 #. :src: bpy.types.IMAGE_PT_render_slots
@@ -37797,33 +37797,33 @@ msgstr "Khe Kết Xuất"
 
 #. :src: bpy.types.Image.render_slots
 msgid "Render slots of the image"
-msgstr "Các khe kết xuất của ảnh"
+msgstr "Các khe kết xuất của hình ảnh"
 
 #. :src: bpy.types.Image.resolution
 msgid "X/Y pixels per meter, for the image buffer"
-msgstr "X/Y điểm ảnh từng mét, cho đệm ảnh"
+msgstr "X/Y điểm ảnh từng mét, cho đệm hình ảnh"
 
 #. :src: bpy.types.Image.size
 msgid "Width and height of the image buffer in pixels, zero when image data can't be loaded"
-msgstr "Chiều rộng và cao của đếm ảnh (đơn vị điểm ảnh), = 0 khi không thể nhập dữ liệu ảnh"
+msgstr "Chiều rộng và cao của đếm hình ảnh (đơn vị điểm ảnh), = 0 khi không thể nhập dữ liệu hình ảnh"
 
 #. :src: bpy.types.Image.source
 msgid "Where the image comes from"
-msgstr "Nguồn của ảnh"
+msgstr "Nguồn của hình ảnh"
 
 #. :src: bpy.types.Image.source:'FILE'
 #. :src: bpy.types.ImagePaint.mode:'IMAGE'
 msgid "Single Image"
-msgstr "Ảnh Đơn"
+msgstr "Hình Ảnh Đơn"
 
 #. :src: bpy.types.Image.source:'FILE'
 msgid "Single image file"
-msgstr "Một tập tin ảnh"
+msgstr "Một tập tin hình ảnh"
 
 #. :src: bpy.types.Image.source:'SEQUENCE'
 #. :src: bpy.types.MovieClip.source:'SEQUENCE'
 msgid "Multiple image files, as a sequence"
-msgstr "Nhiều tập tin ảnh, như một trình tự ảnh"
+msgstr "Nhiều tập tin hình ảnh, như một trình tự hình ảnh"
 
 #. :src: bpy.types.Image.source:'MOVIE'
 #: source/blender/makesrna/intern/rna_scene.c:374
@@ -37837,7 +37837,7 @@ msgstr "Tập tin phim"
 
 #. :src: bpy.types.Image.source:'GENERATED'
 msgid "Generated image"
-msgstr "Ảnh được chế tạo"
+msgstr "Hình ảnh được chế tạo"
 
 #. :src: bpy.types.Image.source:'VIEWER'
 #. :src: bpy.types.CompositorNodeViewer
@@ -37858,7 +37858,7 @@ msgstr "Ô UDIM"
 
 #. :src: bpy.types.Image.source:'TILED'
 msgid "Tiled UDIM image texture"
-msgstr "Chất Liệu ảnh ô UDIM"
+msgstr "Chất Liệu hình ảnh ô UDIM"
 
 #. :src: bpy.types.Image.stereo_3d_format
 #. :src: bpy.types.ImageFormatSettings.stereo_3d_format
@@ -37873,15 +37873,15 @@ msgstr "Cài đặt cho nhị kênh 3D"
 
 #. :src: bpy.types.Image.tiles
 msgid "Image Tiles"
-msgstr "Ô Ảnh"
+msgstr "Ô Hình Ảnh"
 
 #. :src: bpy.types.Image.tiles
 msgid "Tiles of the image"
-msgstr "Các ô của ảnh"
+msgstr "Các ô của hình ảnh"
 
 #. :src: bpy.types.Image.type
 msgid "How to generate the image"
-msgstr "Làm sao chế tạo ảnh"
+msgstr "Làm sao chế tạo hình ảnh"
 
 #. :src: bpy.types.Image.type:'MULTILAYER'
 msgid "Multilayer"
@@ -37969,7 +37969,7 @@ msgstr "Hiện như Kết Xuất"
 
 #. :src: bpy.types.Image.use_view_as_render
 msgid "Apply render part of display transformation when displaying this image on the screen"
-msgstr "Áp dụng biến hóa kết xuát khi hiển thị ảnh trên màn"
+msgstr "Áp dụng biến hóa kết xuát khi hiển thị hình ảnh trên màn"
 
 #. :src: bpy.types.Image.views_format
 #. :src: bpy.types.ImageFormatSettings.views_format
@@ -39759,7 +39759,7 @@ msgstr "Dữ liệu bút sáp cho đoạn phim này"
 
 #. :src: bpy.types.MovieClip.size
 msgid "Width and height in pixels, zero when image data can't be loaded"
-msgstr "Chiều rộng và cao (điểm ảnh), nó bằng không khi không thể nhập dữ liệu ảnh"
+msgstr "Chiều rộng và cao (điểm ảnh), nó bằng không khi không thể nhập dữ liệu hình ảnh"
 
 #. :src: bpy.types.MovieClip.source
 msgid "Where the clip comes from"
@@ -40068,7 +40068,7 @@ msgstr "Toàn Khung"
 
 #. :src: bpy.types.CompositorNodeTree.execution_mode:'FULL_FRAME'
 msgid "Composites full image result as fast as possible"
-msgstr "Ghép kết qủa toàn ảnh nhanh nhất có thể"
+msgstr "Ghép kết qủa toàn hình ảnh nhanh nhất có thể"
 
 #. :src: bpy.types.CompositorNodeTree.render_quality
 msgid "Render Quality"
@@ -40451,11 +40451,11 @@ msgstr "Vòng Tròn"
 
 #. :src: bpy.types.Object.empty_image_depth
 msgid "Empty Image Depth"
-msgstr "Độ Sâu Ảnh Rỗng"
+msgstr "Độ Sâu Hình Ảnh Rỗng"
 
 #. :src: bpy.types.Object.empty_image_depth
 msgid "Determine which other objects will occlude the image"
-msgstr "Xác định đối tượng nào khác sẽ che khuất ảnh"
+msgstr "Xác định đối tượng nào khác sẽ che khuất hình ảnh"
 
 #. :src: bpy.types.Object.empty_image_offset
 msgid "Origin Offset"
@@ -40467,7 +40467,7 @@ msgstr "Khoảng cách dịch gốc tọa độ"
 
 #. :src: bpy.types.Object.empty_image_side
 msgid "Empty Image Side"
-msgstr "Bên Ảnh Trống"
+msgstr "Bên Hình Ảnh Trống"
 
 #. :src: bpy.types.Object.empty_image_side
 msgid "Show front/back side"
@@ -40584,7 +40584,7 @@ msgstr "Giữ Lại"
 
 #. :src: bpy.types.Object.is_holdout
 msgid "Render objects as a holdout or matte, creating a hole in the image with zero alpha, to fill out in compositing with real footage or another render"
-msgstr "Kết xuất đối tượng để làm lớp che lấn, tạo một lỗ trong ảnh có độ đục bằng không, cho chèn đoạn phim quay đồ thật hay đoạn phim kết xuất khác"
+msgstr "Kết xuất đối tượng để làm lớp che lấn, tạo một lỗ trong hình ảnh có độ đục bằng không, cho chèn đoạn phim quay đồ thật hay đoạn phim kết xuất khác"
 
 #. :src: bpy.types.Object.is_shadow_catcher
 #. :src: bpy.types.CyclesRenderLayerSettings.use_pass_shadow_catcher
@@ -41064,7 +41064,7 @@ msgstr "Chỉ Hiển Thị Sắp Xếp Với Trục"
 
 #. :src: bpy.types.Object.show_empty_image_only_axis_aligned
 msgid "Only display the image when it is aligned with the view axis"
-msgstr "Chỉ hiển thị ảnh khi nó được sắp xếp với trục màn"
+msgstr "Chỉ hiển thị hình ảnh khi nó được sắp xếp với trục màn"
 
 #. :src: bpy.types.Object.show_empty_image_orthographic
 msgid "Display in Orthographic Mode"
@@ -41072,7 +41072,7 @@ msgstr "Hiển thị bằng Chế Độ Chiếu Trực Giao "
 
 #. :src: bpy.types.Object.show_empty_image_orthographic
 msgid "Display image in orthographic mode"
-msgstr "Hiển thị ảnh trong chế độ chiếu trực giao"
+msgstr "Hiển thị hình ảnh trong chế độ chiếu trực giao"
 
 #. :src: bpy.types.Object.show_empty_image_perspective
 msgid "Display in Perspective Mode"
@@ -41080,7 +41080,7 @@ msgstr "Hiển thị bằng Chế Độ Chiếu Phối Cảnh"
 
 #. :src: bpy.types.Object.show_empty_image_perspective
 msgid "Display image in perspective mode"
-msgstr "Hiển thị ảnh bằng chế độ chiếu phối cảnh"
+msgstr "Hiển thị hình ảnh bằng chế độ chiếu phối cảnh"
 
 #. :src: bpy.types.Object.show_in_front
 msgid "Make the object display in front of others"
@@ -42570,7 +42570,7 @@ msgstr "Đoạn Phim Hoạt Động"
 
 #. :src: bpy.types.Scene.active_clip
 msgid "Active Movie Clip that can be used by motion tracking constraints or as a camera's background image"
-msgstr "Đoạn Phim Hoạt Động cho các ràng buộc theo dõi chuyển động hay là một ảnh cảnh sau của máy quay phim được sử dụng"
+msgstr "Đoạn Phim Hoạt Động cho các ràng buộc theo dõi chuyển động hay là một hình ảnh cảnh sau của máy quay phim được sử dụng"
 
 #. :src: bpy.types.Scene.audio_distance_model
 msgid "Distance Model"
@@ -42759,7 +42759,7 @@ msgstr "Cài Đặt Hiển Th"
 #. :src: bpy.types.Scene.display_settings
 #. :src: bpy.types.ImageFormatSettings.display_settings
 msgid "Settings of device saved image would be displayed on"
-msgstr "Cài đặt của thiết bị được hiển thị ảnh"
+msgstr "Cài đặt của thiết bị được hiển thị hình ảnh"
 
 #. :src: bpy.types.Scene.eevee
 #. :src: bpy.types.ShaderNodeOutputLight.target:'EEVEE'
@@ -43066,7 +43066,7 @@ msgstr "Cài Đặt Màn Chiếu"
 #. :src: bpy.types.Scene.view_settings
 #. :src: bpy.types.ImageFormatSettings.view_settings
 msgid "Color management settings applied on image before saving"
-msgstr "Cài đặt quản lý màu thì áp dụng trước lưu ảnh"
+msgstr "Cài đặt quản lý màu thì áp dụng trước lưu hình ảnh"
 
 #. :src: bpy.types.Scene.vr_actions_enable
 msgid "Use Controller Actions"
@@ -43167,7 +43167,7 @@ msgstr "Trình Biên Soạn Đoạn Phim"
 
 #. :src: bpy.types.Screen.use_play_image_editors
 msgid "Image Editors"
-msgstr "Trình Biên Soạn Ảnh"
+msgstr "Trình Biên Soạn Hình Ảnh"
 
 #. :src: bpy.types.Screen.use_play_node_editors
 #: scripts/startup/bl_ui/space_time.py:253
@@ -43543,7 +43543,7 @@ msgstr "Kiểu Thủc Tục - chất liệu nhiễu được méo hóa bằng ha
 
 #. :src: bpy.types.Texture.type:'IMAGE'
 msgid "Image or Movie"
-msgstr "Ảnh Hay Phim"
+msgstr "Hình Ảnh Hay Phim"
 
 #. :src: bpy.types.Texture.type:'IMAGE'
 msgid "Allow for images or movies to be used as textures"
@@ -43621,7 +43621,7 @@ msgstr "Đặt giá rị RGB và cường độ âm bằng 0, cho vài sử dụ
 
 #. :src: bpy.types.Texture.use_color_ramp
 msgid "Map the texture intensity to the color ramp. Note that the alpha value is used for image textures, enable \"Calculate Alpha\" for images without an alpha channel"
-msgstr "Ánh xạ cường độ chất liệu đến dốc màu sắc. Chu ý giá trị độ đục được sử dụng cho chất liệu ảnh, bật  \"Tính Độ Đục\" cho ảnh không có kênh độ đục"
+msgstr "Ánh xạ cường độ chất liệu đến dốc màu sắc. Chu ý giá trị độ đục được sử dụng cho chất liệu hình ảnh, bật  \"Tính Độ Đục\" cho hình ảnh không có kênh độ đục"
 
 #. :src: bpy.types.Texture.use_nodes
 msgid "Make this a node-based texture"
@@ -44088,7 +44088,7 @@ msgstr "Cơ sở cho méo hóa nhiễu"
 #. :src: bpy.types.GeometryNodeImageTexture
 #. :src: bpy.types.ShaderNodeTexImage
 msgid "Image Texture"
-msgstr "Chất Liệu Ảnh"
+msgstr "Chất Liệu Hình Ảnh"
 
 #. :src: bpy.types.ImageTexture.checker_distance
 msgid "Checker Distance"
@@ -44104,7 +44104,7 @@ msgstr "Cắt X Cực Đại"
 
 #. :src: bpy.types.ImageTexture.crop_max_x
 msgid "Maximum X value to crop the image"
-msgstr "Giá trị cực đại X cho cắt ảnh"
+msgstr "Giá trị cực đại X cho cắt hình ảnh"
 
 #. :src: bpy.types.ImageTexture.crop_max_y
 msgid "Crop Maximum Y"
@@ -44112,7 +44112,7 @@ msgstr "Cắt Y Cực Đại"
 
 #. :src: bpy.types.ImageTexture.crop_max_y
 msgid "Maximum Y value to crop the image"
-msgstr "Giá trị cực đại Y cho cắt ảnh"
+msgstr "Giá trị cực đại Y cho cắt hình ảnh"
 
 #. :src: bpy.types.ImageTexture.crop_min_x
 msgid "Crop Minimum X"
@@ -44120,7 +44120,7 @@ msgstr "Cắt X Cực tiểu"
 
 #. :src: bpy.types.ImageTexture.crop_min_x
 msgid "Minimum X value to crop the image"
-msgstr "Giá trị cực tiểu X cho cắt ảnh"
+msgstr "Giá trị cực tiểu X cho cắt hình ảnh"
 
 #. :src: bpy.types.ImageTexture.crop_min_y
 msgid "Crop Minimum Y"
@@ -44128,13 +44128,13 @@ msgstr "Cắt Y Cực tiểu"
 
 #. :src: bpy.types.ImageTexture.crop_min_y
 msgid "Minimum Y value to crop the image"
-msgstr "Giá trị cực tiểu Y cho cắt ảnh"
+msgstr "Giá trị cực tiểu Y cho cắt hình ảnh"
 
 #. :src: bpy.types.ImageTexture.extension
 #. :src: bpy.types.GeometryNodeImageTexture.extension
 #. :src: bpy.types.ShaderNodeTexImage.extension
 msgid "How the image is extrapolated past its original bounds"
-msgstr "Phương pháp ngoại suy ngoài ranh giới ảnh"
+msgstr "Phương pháp ngoại suy ngoài ranh giới hình ảnh"
 
 #. :src: bpy.types.ImageTexture.extension:'EXTEND'
 #. :src: bpy.types.GeometryNodeImageTexture.extension:'EXTEND'
@@ -44154,13 +44154,13 @@ msgstr "Cắt Lập Phương"
 
 #. :src: bpy.types.ImageTexture.extension:'CLIP_CUBE'
 msgid "Clip to cubic-shaped area around the image and set exterior pixels as transparent"
-msgstr "Cắt đến khu vực lập phương bao quanh ảnh và đặt các điểm ảnh nằm ở ngoài trong suốt"
+msgstr "Cắt đến khu vực lập phương bao quanh hình ảnh và đặt các điểm ảnh nằm ở ngoài trong suốt"
 
 #. :src: bpy.types.ImageTexture.extension:'REPEAT'
 #. :src: bpy.types.GeometryNodeImageTexture.extension:'REPEAT'
 #. :src: bpy.types.ShaderNodeTexImage.extension:'REPEAT'
 msgid "Cause the image to repeat horizontally and vertically"
-msgstr "Lặp vòng ảnh ở ngoài hướng ngang và dọc"
+msgstr "Lặp vòng hình ảnh ở ngoài hướng ngang và dọc"
 
 #. :src: bpy.types.ImageTexture.extension:'CHECKER'
 #. :src: bpy.types.TextureNodeChecker
@@ -44169,7 +44169,7 @@ msgstr "Ca Rô"
 
 #. :src: bpy.types.ImageTexture.extension:'CHECKER'
 msgid "Cause the image to repeat in checker board pattern"
-msgstr "Làm ảnh lặp vòng kiểu ca rô"
+msgstr "Làm hình ảnh lặp vòng kiểu ca rô"
 
 #. :src: bpy.types.ImageTexture.filter_eccentricity
 msgid "Filter Eccentricity"
@@ -44218,7 +44218,7 @@ msgstr "Bộ Lọc"
 
 #. :src: bpy.types.ImageTexture.filter_type
 msgid "Texture filter to use for sampling image"
-msgstr "Bộ lọc chất liệu để dùng làm ảnh mẫu vật"
+msgstr "Bộ lọc chất liệu để dùng làm hình ảnh mẫu vật"
 
 #. :src: bpy.types.ImageTexture.filter_type:'EWA'
 msgid "EWA"
@@ -44243,7 +44243,7 @@ msgstr "Đảo Ngịch Độ Đục"
 
 #. :src: bpy.types.ImageTexture.invert_alpha
 msgid "Invert all the alpha values in the image"
-msgstr "Đảo nghịch giá trị độ đục trong ảnh"
+msgstr "Đảo nghịch giá trị độ đục trong hình ảnh"
 
 #. :src: bpy.types.ImageTexture.repeat_x
 #. :src: bpy.types.OceanModifier.repeat_x
@@ -44267,7 +44267,7 @@ msgstr "Hệ số lặp vòng cho hướng X"
 
 #. :src: bpy.types.ImageTexture.use_alpha
 msgid "Use the alpha channel information in the image"
-msgstr "Dùng dữ liệu độ đục trong ảnh"
+msgstr "Dùng dữ liệu độ đục trong hình ảnh"
 
 #. :src: bpy.types.ImageTexture.use_calculate_alpha
 msgid "Calculate Alpha"
@@ -44275,7 +44275,7 @@ msgstr "Tính Độ Đục"
 
 #. :src: bpy.types.ImageTexture.use_calculate_alpha
 msgid "Calculate an alpha channel based on RGB values in the image"
-msgstr "Tính một kênh độ đục cơ sở giá trị RGB trong ảnh"
+msgstr "Tính một kênh độ đục cơ sở giá trị RGB trong hình ảnh"
 
 #. :src: bpy.types.ImageTexture.use_checker_even
 msgid "Checker Even"
@@ -44311,7 +44311,7 @@ msgstr "Bản Đồ Đa Bậc Tầng"
 
 #. :src: bpy.types.ImageTexture.use_mipmap
 msgid "Use auto-generated MIP maps for the image"
-msgstr "Dùng bản đồ đa bận tầng được tự động chế tạo cho ảnh"
+msgstr "Dùng bản đồ đa bận tầng được tự động chế tạo cho hình ảnh"
 
 #. :src: bpy.types.ImageTexture.use_mipmap_gauss
 msgid "MIP Map Gaussian filter"
@@ -44328,7 +44328,7 @@ msgstr "Gương X"
 
 #. :src: bpy.types.ImageTexture.use_mirror_x
 msgid "Mirror the image repetition on the X direction"
-msgstr "Gương (lật) ảnh khi lặp vòng cho hướng X"
+msgstr "Gương (lật) hình ảnh khi lặp vòng cho hướng X"
 
 #. :src: bpy.types.ImageTexture.use_mirror_y
 msgid "Mirror Y"
@@ -44336,7 +44336,7 @@ msgstr "Gương Y"
 
 #. :src: bpy.types.ImageTexture.use_mirror_y
 msgid "Mirror the image repetition on the Y direction"
-msgstr "Gương (lật) ảnh khi lặp vòng cho hướng Y"
+msgstr "Gương (lật) hình ảnh khi lặp vòng cho hướng Y"
 
 #. :src: bpy.types.ImageTexture.use_normal_map
 #. :src: bpy.types.ShaderNodeNormalMap
@@ -45497,7 +45497,7 @@ msgstr "Vận tốc khớp cực đại đơn vị rad/giây"
 
 #. :src: bpy.types.ImageFormatSettings
 msgid "Settings for image formats"
-msgstr "Cài đặt cho định dạng ảnh"
+msgstr "Cài đặt cho định dạng hình ảnh"
 
 #. :src: bpy.types.ImageFormatSettings.cineon_black
 msgid "Log conversion reference blackpoint"
@@ -45661,7 +45661,7 @@ msgstr "Cài đặt không gian màu sắc ngõ ra"
 
 #. :src: bpy.types.ImageFormatSettings.quality
 msgid "Quality for image formats that support lossy compression"
-msgstr "Chất lượng cho định dạng ảnh thì hỗ trợ nén không giữ dữ liệu gốc"
+msgstr "Chất lượng cho định dạng hình ảnh thì hỗ trợ nén không giữ dữ liệu gốc"
 
 #. :src: bpy.types.ImageFormatSettings.stereo_3d_format
 #. :src: bpy.types.ImageSequence.stereo_3d_format
@@ -45745,11 +45745,11 @@ msgstr "Chỉ Số Màn"
 #. :src: bpy.types.ImagePreview
 #. :src: bpy.types.SpaceSequenceEditor.display_mode:'IMAGE'
 msgid "Image Preview"
-msgstr "Dự Khán Ảnh"
+msgstr "Dự Khán Hình Ảnh"
 
 #. :src: bpy.types.ImagePreview
 msgid "Preview image and icon"
-msgstr "Ảnh và biểu tượng dự khán"
+msgstr "Hình ảnh và biểu tượng dự khán"
 
 #. :src: bpy.types.ImagePreview.icon_id
 msgid "Unique integer identifying this preview as an icon (zero means invalid)"
@@ -45782,19 +45782,19 @@ msgstr "Bề rộng và bề cao (điểm ảnh)"
 
 #. :src: bpy.types.ImagePreview.image_pixels
 msgid "Image Pixels"
-msgstr "Điểm Ảnh Ảnh"
+msgstr "Điểm Ảnh Hình Ảnh"
 
 #. :src: bpy.types.ImagePreview.image_pixels
 msgid "Image pixels, as bytes (always 32-bit RGBA)"
-msgstr "Điểm ảnh của ảnh, dạng byte (lần nào là RGBA 32 bit)"
+msgstr "Điểm ảnh của hình ảnh, dạng byte (lần nào là RGBA 32 bit)"
 
 #. :src: bpy.types.ImagePreview.image_pixels_float
 msgid "Float Image Pixels"
-msgstr "Điểm Ảnh Ảnh Số Thật"
+msgstr "Điểm Ảnh Hình Ảnh Số Thật"
 
 #. :src: bpy.types.ImagePreview.image_pixels_float
 msgid "Image pixels components, as floats (RGBA concatenated values)"
-msgstr "Thành phần điểm ảnh của ảnh, số thật (giá trị RGBA kèm nhau)"
+msgstr "Thành phần điểm ảnh của hình ảnh, số thật (giá trị RGBA kèm nhau)"
 
 #. :src: bpy.types.ImagePreview.image_size
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_IMG_PX_SIZE
@@ -45807,15 +45807,15 @@ msgstr "Đúng nếu biểu tượng dự khán này được sửa đổi bởi
 
 #. :src: bpy.types.ImagePreview.is_image_custom
 msgid "Custom Image"
-msgstr "Ảnh Tùy Chọn"
+msgstr "Hình Ảnh Tùy Chọn"
 
 #. :src: bpy.types.ImagePreview.is_image_custom
 msgid "True if this preview image has been modified by py script,and is no more auto-generated by Blender"
-msgstr "Đúng nếu ảnh dự khán này được sửa đổi bởi văn bản Python, và không còn được tự động chế tạo bằng Blender"
+msgstr "Đúng nếu hình ảnh dự khán này được sửa đổi bởi văn bản Python, và không còn được tự động chế tạo bằng Blender"
 
 #. :src: bpy.types.ImageUser
 msgid "Parameters defining how an Image data-block is used by another data-block"
-msgstr "Các tham số chỉ dịnh làm sao một cục dữ ảnh được một cục dữ liệu khác được sử dụng"
+msgstr "Các tham số chỉ dịnh làm sao một cục dữ hình ảnh được một cục dữ liệu khác được sử dụng"
 
 #. :src: bpy.types.ImageUser.frame_current
 msgid "Current frame number in image sequence or movie"
@@ -45835,15 +45835,15 @@ msgstr "Bức ảnh bắt đầu toàn cầu của phim/trình tự, giả sự 
 
 #. :src: bpy.types.ImageUser.multilayer_layer
 msgid "Layer in multilayer image"
-msgstr "Lớp trong ảnh có đa lớp"
+msgstr "Lớp trong hình ảnh có đa lớp"
 
 #. :src: bpy.types.ImageUser.multilayer_pass
 msgid "Pass in multilayer image"
-msgstr "Vòng trong ảnh đa lớp"
+msgstr "Vòng trong hình ảnh đa lớp"
 
 #. :src: bpy.types.ImageUser.multilayer_view
 msgid "View in multilayer image"
-msgstr "Chiếu trong ảnh đa lớp"
+msgstr "Chiếu trong hình ảnh đa lớp"
 
 #. :src: bpy.types.ImageUser.tile
 msgid "Tile"
@@ -45851,7 +45851,7 @@ msgstr "Ô"
 
 #. :src: bpy.types.ImageUser.tile
 msgid "Tile in tiled image"
-msgstr "Ô trong ảnh ô"
+msgstr "Ô trong hình ảnh ô"
 
 #. :src: bpy.types.ImageUser.use_auto_refresh
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.use_auto_refresh
@@ -45863,7 +45863,7 @@ msgstr "Tự Động Vẽ Lại"
 #. :src: bpy.types.CompositorNodeImage.use_auto_refresh
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.use_auto_refresh
 msgid "Always refresh image on frame changes"
-msgstr "Lần nào vẽ lại ảnh khi bức ảnh được đổi"
+msgstr "Lần nào vẽ lại hình ảnh khi bức ảnh được đổi"
 
 #. :src: bpy.types.ImageUser.use_cyclic
 #. :src: bpy.types.CompositorNodeCryptomatteV2.use_cyclic
@@ -50879,7 +50879,7 @@ msgstr "Tô đầy khu vực bằng màu chuyển sắc"
 
 #. :src: bpy.types.MaterialGPencilStyle.fill_style:'TEXTURE'
 msgid "Fill area with image texture"
-msgstr "Tô đầy bằng chất liệu ảnh"
+msgstr "Tô đầy bằng chất liệu hình ảnh"
 
 #. :src: bpy.types.MaterialGPencilStyle.flip
 #. :src: bpy.types.IMAGE_MT_image_flip
@@ -51138,7 +51138,7 @@ msgstr "Điểm Tựa"
 
 #. :src: bpy.types.CLIP_MT_plane_track_image_context_menu
 msgid "Plane Track Image Specials"
-msgstr "Đồ Đặc Biệt Cho Theo Dõi Mặt Phẳng Ảnh"
+msgstr "Đồ Đặc Biệt Cho Theo Dõi Mặt Phẳng Hình Ảnh"
 
 #. :src: bpy.types.CLIP_MT_proxy
 #. :src: bpy.types.SEQUENCER_MT_proxy
@@ -52039,7 +52039,7 @@ msgstr "Móc"
 
 #. :src: bpy.types.VIEW3D_MT_image_add
 msgid "Add Image"
-msgstr "Thêm Ảnh"
+msgstr "Thêm Hình Ảnh"
 
 #. :src: bpy.types.VIEW3D_MT_make_links
 msgid "Link/Transfer Data"
@@ -58467,7 +58467,7 @@ msgstr "Tham số chỉ định làm sao một ĐoạnPhon được một cục 
 
 #. :src: bpy.types.MovieClipUser.frame_current
 msgid "Current frame number in movie or image sequence"
-msgstr "Số bức ảnh hiện tại trong phim hay trình tự ảnh"
+msgstr "Số bức ảnh hiện tại trong phim hay trình tự hình ảnh"
 
 #. :src: bpy.types.MovieClipUser.proxy_render_size
 #. :src: bpy.types.SpaceSequenceEditor.proxy_render_size
@@ -58993,15 +58993,15 @@ msgstr "Dữ liệu đường vết mặt phẳng chuyển động giống để
 
 #. :src: bpy.types.MovieTrackingPlaneTrack.image
 msgid "Image displayed in the track during editing in clip editor"
-msgstr "Ảnh được hiển trong trong đường vết khi biên tập trong trình biên soạn đoạn phim"
+msgstr "Hình ảnh được hiển trong trong đường vết khi biên tập trong trình biên soạn đoạn phim"
 
 #. :src: bpy.types.MovieTrackingPlaneTrack.image_opacity
 msgid "Image Opacity"
-msgstr "Độ Đục Ảnh"
+msgstr "Độ Đục Hình Ảnh"
 
 #. :src: bpy.types.MovieTrackingPlaneTrack.image_opacity
 msgid "Opacity of the image"
-msgstr "Độ đục của ảnh"
+msgstr "Độ đục của hình ảnh"
 
 #. :src: bpy.types.MovieTrackingPlaneTrack.markers
 #. :src: bpy.types.MovieTrackingTrack.markers
@@ -59148,7 +59148,7 @@ msgstr "Trong mỗi chu trình theo dõi, số lượng bức ảnh này đượ
 
 #. :src: bpy.types.MovieTrackingSettings.default_margin
 msgid "Default distance from image boundary at which marker stops tracking"
-msgstr "Khoảng cách mặc định từ ranh giới ảnh thì ký hiệu sẽ dừng theo dõi"
+msgstr "Khoảng cách mặc định từ ranh giới hình ảnh thì ký hiệu sẽ dừng theo dõi"
 
 #. :src: bpy.types.MovieTrackingSettings.default_motion_model
 #. :src: bpy.types.MovieTrackingTrack.motion_model
@@ -59625,7 +59625,7 @@ msgstr "Đường vết bị khóa và hết sự thay đổi được bị tắ
 
 #. :src: bpy.types.MovieTrackingTrack.margin
 msgid "Distance from image boundary at which marker stops tracking"
-msgstr "Khoảng cách từ ranh giới ảnh thì ký hiểu sẽ dừng theo dõi"
+msgstr "Khoảng cách từ ranh giới hình ảnh thì ký hiểu sẽ dừng theo dõi"
 
 #. :src: bpy.types.MovieTrackingTrack.offset
 msgid "Offset of track from the parenting point"
@@ -60204,7 +60204,7 @@ msgstr "Mở Rộng Cạnh"
 #. :src: bpy.types.CompositorNodeBlur.use_extended_bounds
 #. :src: bpy.types.CompositorNodeBokehBlur.use_extended_bounds
 msgid "Extend bounds of the input image to fully fit blurred image"
-msgstr "Mở rộng cạnh của ảnh ngõ vào cho nó đầy ảnh được mờ hóa"
+msgstr "Mở rộng cạnh của hình ảnh ngõ vào cho nó đầy hình ảnh được mờ hóa"
 
 #. :src: bpy.types.CompositorNodeBlur.use_gamma_correction
 msgid "Apply filter on gamma corrected values"
@@ -60222,7 +60222,7 @@ msgstr "Kích Cỡ Biến"
 #. :src: bpy.types.CompositorNodeBlur.use_variable_size
 #. :src: bpy.types.CompositorNodeBokehBlur.use_variable_size
 msgid "Support variable blur per pixel when using an image for size input"
-msgstr "Hỗ trợ mờ hóa không đều từng điểm ảnh khi dùng một ảnh cho ngõ vào kích cỡ"
+msgstr "Hỗ trợ mờ hóa không đều từng điểm ảnh khi dùng một hình ảnh cho ngõ vào kích cỡ"
 
 #. :src: bpy.types.CompositorNodeBokehBlur
 msgid "Bokeh Blur"
@@ -60241,7 +60241,7 @@ msgstr "Giới hạn mờ, bán kính Mờ cực đại"
 
 #. :src: bpy.types.CompositorNodeBokehImage
 msgid "Bokeh Image"
-msgstr "Ảnh Tản Cảnh"
+msgstr "Hình Ảnh Tản Cảnh"
 
 #. :src: bpy.types.CompositorNodeBokehImage.angle
 msgid "Angle of the bokeh"
@@ -60323,7 +60323,7 @@ msgstr "Sáng/Chênh Lệch"
 
 #. :src: bpy.types.CompositorNodeBrightContrast.use_premultiply
 msgid "Keep output image premultiplied alpha"
-msgstr "Giữ độ đục nhân trước của ảnh ngõ ra"
+msgstr "Giữ độ đục nhân trước của hình ảnh ngõ ra"
 
 #. :src: bpy.types.CompositorNodeChannelMatte
 msgid "Channel Key"
@@ -60910,7 +60910,7 @@ msgstr "Từ"
 
 #. :src: bpy.types.CompositorNodeConvertColorSpace.from_color_space
 msgid "Color space of the input image"
-msgstr "Không màu của ảnh ngõ vào"
+msgstr "Không màu của hình ảnh ngõ vào"
 
 #. :src: bpy.types.CompositorNodeConvertColorSpace.to_color_space
 #: source/blender/modifiers/intern/MOD_uvwarp.c:277
@@ -60919,7 +60919,7 @@ msgstr "Đến"
 
 #. :src: bpy.types.CompositorNodeConvertColorSpace.to_color_space
 msgid "Color space of the output image"
-msgstr "Không màu của ảnh ngõ ra"
+msgstr "Không màu của hình ảnh ngõ ra"
 
 #. :src: bpy.types.CompositorNodeCornerPin
 msgid "Corner Pin"
@@ -60947,15 +60947,15 @@ msgstr "Y1"
 
 #. :src: bpy.types.CompositorNodeCrop.relative
 msgid "Use relative values to crop image"
-msgstr "Dùng giá trị tương đối cho cắt ảnh"
+msgstr "Dùng giá trị tương đối cho cắt hình ảnh"
 
 #. :src: bpy.types.CompositorNodeCrop.use_crop_size
 msgid "Crop Image Size"
-msgstr "Khổ Cắt Ảnh"
+msgstr "Khổ Cắt Hình Ảnh"
 
 #. :src: bpy.types.CompositorNodeCrop.use_crop_size
 msgid "Whether to crop the size of the input image"
-msgstr "Nên cắt kích cỡ của ảnh ngõ vào hay không"
+msgstr "Nên cắt kích cỡ của hình ảnh ngõ vào hay không"
 
 #. :src: bpy.types.CompositorNodeCryptomatte
 msgid "Cryptomatte (Legacy)"
@@ -60999,7 +60999,7 @@ msgstr "Có Lớp"
 #. :src: bpy.types.CompositorNodeCryptomatteV2.has_layers
 #. :src: bpy.types.CompositorNodeImage.has_layers
 msgid "True if this image has any named layer"
-msgstr "Đúng nếu ảnh này có lớp nào được đặt tên"
+msgstr "Đúng nếu hình ảnh này có lớp nào được đặt tên"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.has_views
 #. :src: bpy.types.CompositorNodeImage.has_views
@@ -61009,7 +61009,7 @@ msgstr "Có Màn"
 #. :src: bpy.types.CompositorNodeCryptomatteV2.has_views
 #. :src: bpy.types.CompositorNodeImage.has_views
 msgid "True if this image has multiple views"
-msgstr "Đúng nếu ảnh này có đa màn"
+msgstr "Đúng nếu hình ảnh này có đa màn"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.layer:'PLACEHOLDER'
 #. :src: bpy.types.CompositorNodeImage.layer:'PLACEHOLDER'
@@ -61048,7 +61048,7 @@ msgstr "Dùng các vòng mặt nạ mã từ một kết xuất"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.source:'IMAGE'
 msgid "Use Cryptomatte passes from an image"
-msgstr "Dùng các vòng mặt nạ mã từ một ảnh"
+msgstr "Dùng các vòng mặt nạ mã từ một hình ảnh"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.use_auto_refresh
 #. :src: bpy.types.CompositorNodeImage.use_auto_refresh
@@ -61190,7 +61190,7 @@ msgstr "Dùng Đệm Z"
 
 #. :src: bpy.types.CompositorNodeDefocus.use_zbuffer
 msgid "Disable when using an image as input instead of actual z-buffer (auto enabled if node not image based, eg. time node)"
-msgstr "Tắt khi dùng ảnh làm ngõ vào thay thế dùng đệm Z thật (bật tự động nếu không có cơ sở ảnh, ví dụ giao điểm thời gian)"
+msgstr "Tắt khi dùng hình ảnh làm ngõ vào thay thế dùng đệm Z thật (bật tự động nếu không có cơ sở hình ảnh, ví dụ giao điểm thời gian)"
 
 #. :src: bpy.types.CompositorNodeDefocus.z_scale
 msgid "Z-Scale"
@@ -61218,7 +61218,7 @@ msgstr "Không lọc trước, dùng khi vòng dẫn không có nhiễu"
 
 #. :src: bpy.types.CompositorNodeDenoise.prefilter:'FAST'
 msgid "Denoise image and guiding passes together. Improves quality when guiding passes are noisy using least amount of extra processing time"
-msgstr "Bớt nhiễu ảnh và vòng dẫn chung. Nó tăng chất lượng khi vòng dẫn có nhiễu mà giảm thời gian xử lý"
+msgstr "Bớt nhiễu hình ảnh và vòng dẫn chung. Nó tăng chất lượng khi vòng dẫn có nhiễu mà giảm thời gian xử lý"
 
 #. :src: bpy.types.CompositorNodeDenoise.prefilter:'ACCURATE'
 #. :src: bpy.types.MESH_OT_polybuild_delete_at_cursor.use_accurate
@@ -61256,7 +61256,7 @@ msgstr "Chính Xác"
 
 #. :src: bpy.types.CompositorNodeDenoise.prefilter:'ACCURATE'
 msgid "Prefilter noisy guiding passes before denoising image. Improves quality when guiding passes are noisy using extra processing time"
-msgstr "Bớt nhiễu vòng dẫn trước bớt nhiễu ảnh. Nó tăng chất lượng khi vòng dẫn có nhiễu mà cần dùng thêm thời gian cho xử lý"
+msgstr "Bớt nhiễu vòng dẫn trước bớt nhiễu hình ảnh. Nó tăng chất lượng khi vòng dẫn có nhiễu mà cần dùng thêm thời gian cho xử lý"
 
 #. :src: bpy.types.CompositorNodeDenoise.use_hdr
 msgid "HDR"
@@ -61517,11 +61517,11 @@ msgstr "Ngôi Sao Đơn Giản"
 
 #. :src: bpy.types.CompositorNodeGlare.mix
 msgid "-1 is original image only, 0 is exact 50/50 mix, 1 is processed image only"
-msgstr "-1 là ảnh nguồn gốc, 0 là pha trộn 50/50, 1 là chỉ ảnh quá trình"
+msgstr "-1 là hình ảnh nguồn gốc, 0 là pha trộn 50/50, 1 là chỉ hình ảnh quá trình"
 
 #. :src: bpy.types.CompositorNodeGlare.quality
 msgid "If not set to high quality, the effect will be applied to a low-res copy of the source image"
-msgstr "Nếu không đặt chất lượng cao, sẽ áp dụng với bản sao chất lượng thấp của ảnh nguồn gốc"
+msgstr "Nếu không đặt chất lượng cao, sẽ áp dụng với bản sao chất lượng thấp của hình ảnh nguồn gốc"
 
 #. :src: bpy.types.CompositorNodeGlare.size
 msgid "Glow/glare size (not actual size; relative to initial size of bright area of pixels)"
@@ -61633,7 +61633,7 @@ msgstr "Hệ Số Bất Tràn"
 
 #. :src: bpy.types.CompositorNodeKeying.despill_factor
 msgid "Factor of despilling screen color from image"
-msgstr "Hế số cho bất tràn màu màn ra ảnh"
+msgstr "Hế số cho bất tràn màu màn ra hình ảnh"
 
 #. :src: bpy.types.CompositorNodeKeying.dilate_distance
 msgid "Matte dilate/erode side"
@@ -61693,7 +61693,7 @@ msgstr "Sự Méo Héo Thấu Kính"
 
 #. :src: bpy.types.CompositorNodeLensdist.use_fit
 msgid "For positive distortion factor only: scale image such that black areas are not visible"
-msgstr "Chỉ cho trị số méo dương: phóng to ảnh cho ẩn chỗ màu đen"
+msgstr "Chỉ cho trị số méo dương: phóng to hình ảnh cho ẩn chỗ màu đen"
 
 #. :src: bpy.types.CompositorNodeLensdist.use_jitter
 msgid "Enable/disable jittering (faster, but also noisier)"
@@ -62397,7 +62397,7 @@ msgstr "Sự Méo Hóa Phim"
 
 #. :src: bpy.types.CompositorNodeMovieDistortion.distortion_type
 msgid "Distortion to use to filter image"
-msgstr "Dùng sự méo hóa nào cho lọc ảnh"
+msgstr "Dùng sự méo hóa nào cho lọc hình ảnh"
 
 #. :src: bpy.types.CompositorNodeOutputFile
 msgid "File Output"
@@ -62417,7 +62417,7 @@ msgstr "Đường Dẫn Cơ Sở"
 
 #. :src: bpy.types.CompositorNodeOutputFile.base_path
 msgid "Base output path for the image"
-msgstr "Đường dẫn cơ sở cho ảnh"
+msgstr "Đường dẫn cơ sở cho hình ảnh"
 
 #. :src: bpy.types.CompositorNodeOutputFile.file_slots
 msgid "File Slots"
@@ -62482,11 +62482,11 @@ msgstr "Phương pháp cho dùng xoay bộ lọc"
 
 #. :src: bpy.types.CompositorNodeScale.offset_x
 msgid "Offset image horizontally (factor of image size)"
-msgstr "Dịch ảnh ngang (phân số của khổ ảnh)"
+msgstr "Dịch hình ảnh ngang (phân số của khổ ảnh)"
 
 #. :src: bpy.types.CompositorNodeScale.offset_y
 msgid "Offset image vertically (factor of image size)"
-msgstr "Dịch ảnh dọc (phân số của khổ ảnh)"
+msgstr "Dịch hình ảnh dọc (phân số của khổ ảnh)"
 
 #. :src: bpy.types.CompositorNodeScale.space
 msgid "Coordinate space to scale relative to"
@@ -62536,7 +62536,7 @@ msgstr "Áp Dụng Mặt Nạ"
 
 #. :src: bpy.types.CompositorNodeSetAlpha.mode:'APPLY'
 msgid "Multiply the input image's RGBA channels by the alpha input value"
-msgstr "Nhân các kênh của ảnh RGBA ngõ vào với giá trị ngõ vào độ đục"
+msgstr "Nhân các kênh của hình ảnh RGBA ngõ vào với giá trị ngõ vào độ đục"
 
 #. :src: bpy.types.CompositorNodeSetAlpha.mode:'REPLACE_ALPHA'
 msgid "Replace Alpha"
@@ -62544,7 +62544,7 @@ msgstr "Thay Thế Độ Đục"
 
 #. :src: bpy.types.CompositorNodeSetAlpha.mode:'REPLACE_ALPHA'
 msgid "Replace the input image's alpha channel by the alpha input value"
-msgstr "Thay thế cho kênh độ đục ngõ vào của ảnh RGBA bằng giá trị ngõ vào độ đục"
+msgstr "Thay thế cho kênh độ đục ngõ vào của hình ảnh RGBA bằng giá trị ngõ vào độ đục"
 
 #. :src: bpy.types.CompositorNodeSplitViewer
 msgid "Split Viewer"
@@ -62578,7 +62578,7 @@ msgstr "Độ dài của tia (phần số của khổ ảnh)"
 
 #. :src: bpy.types.CompositorNodeSunBeams.source
 msgid "Source point of rays as a factor of the image width and height"
-msgstr "Điểm nguồn của tia là phân số của bề rộng và bề cao ảnh"
+msgstr "Điểm nguồn của tia là phân số của bề rộng và bề cao hình ảnh"
 
 #. :src: bpy.types.CompositorNodeSwitch
 #. :src: bpy.types.CompositorNodeSwitch.check
@@ -62628,7 +62628,7 @@ msgstr "Nếu 0, toàn cầu; nếu 1, tùy cường độ điểm ảnh"
 #. :src: bpy.types.CompositorNodeTonemap.contrast
 #. :src: bpy.types.SequencerTonemapModifierData.contrast
 msgid "Set to 0 to use estimate from input image"
-msgstr "Đặt = 0 cho dùng dự đoán từ ảnh ngõ vào"
+msgstr "Đặt = 0 cho dùng dự đoán từ hình ảnh ngõ vào"
 
 #. :src: bpy.types.CompositorNodeTonemap.correction
 #. :src: bpy.types.SequencerTonemapModifierData.correction
@@ -62643,7 +62643,7 @@ msgstr "Nếu không dùng, đặt = 1"
 #. :src: bpy.types.CompositorNodeTonemap.intensity
 #. :src: bpy.types.SequencerTonemapModifierData.intensity
 msgid "If less than zero, darkens image; otherwise, makes it brighter"
-msgstr "Nếu ít hơn 0, làm ảnh tối hơn; hơn 0 làm ảnh sáng hơn"
+msgstr "Nếu ít hơn 0, làm hình ảnh tối hơn; hơn 0 làm hình ảnh sáng hơn"
 
 #. :src: bpy.types.CompositorNodeTonemap.key
 #. :src: bpy.types.SequencerTonemapModifierData.key
@@ -62723,7 +62723,7 @@ msgstr "Dịch"
 
 #. :src: bpy.types.CompositorNodeTranslate.use_relative
 msgid "Use relative (fraction of input image size) values to define translation"
-msgstr "Giá trị tương đối (phân số của ảnh ngõ vào) để đặt dịch"
+msgstr "Giá trị tương đối (phân số của hình ảnh ngõ vào) để đặt dịch"
 
 #. :src: bpy.types.CompositorNodeTranslate.wrap_axis
 msgid "Wrapping"
@@ -62731,7 +62731,7 @@ msgstr "Gói Lại"
 
 #. :src: bpy.types.CompositorNodeTranslate.wrap_axis
 msgid "Wrap image on a specific axis"
-msgstr "Gói lại ảnh trên một trục xác định"
+msgstr "Gói lại hình ảnh trên một trục xác định"
 
 #. :src: bpy.types.CompositorNodeTranslate.wrap_axis:'NONE'
 msgid "No wrapping on X and Y"
@@ -63820,7 +63820,7 @@ msgstr "Biến đổi mỗi hình dạng ngõ vào thành một thực thể, c�
 
 #. :src: bpy.types.GeometryNodeImageTexture
 msgid "Sample values from an image texture"
-msgstr "Lấy mẫu giá trị từ một chất liệu ảnh"
+msgstr "Lấy mẫu giá trị từ một chất liệu hình ảnh"
 
 #. :src: bpy.types.GeometryNodeImageTexture.interpolation
 msgid "Method for smoothing values between pixels"
@@ -65411,7 +65411,7 @@ msgid ""
 "Create a \"hole\" in the image with zero alpha transparency, which is useful for compositing.\n"
 "Note: the holdout shader can only create alpha when transparency is enabled in the film settings"
 msgstr ""
-"Chế tạo một \"lỗ\" trong ảnh có độ đục bằng số không, thì có lời thế cho gjép ảnh.\n"
+"Chế tạo một \"lỗ\" trong hình ảnh có độ đục bằng số không, thì có lời thế cho gjép hình ảnh.\n"
 "Lưu ý: bộ tô sắc giữ gìn chỉ được chế tạo độ đục khi được bật trong suốt trong những cài đặt phim"
 
 #. :src: bpy.types.ShaderNodeHueSaturation
@@ -65554,7 +65554,7 @@ msgstr "Chế tạo một pháp tuyến và tích vô hướng"
 
 #. :src: bpy.types.ShaderNodeNormalMap
 msgid "Generate a perturbed normal from an RGB normal map image. Typically used for faking highly detailed surfaces"
-msgstr "Chế tạo một pháp tuyến đảo lộn từ một ảnh bản đồ pháp tuyến RGB. Thương dùng cho giả bộ bề mặt chó chi tiết nhiều"
+msgstr "Chế tạo một pháp tuyến đảo lộn từ một hình ảnh bản đồ pháp tuyến RGB. Thương dùng cho giả bộ bề mặt chó chi tiết nhiều"
 
 #. :src: bpy.types.ShaderNodeNormalMap.space
 msgid "Space of the input normal"
@@ -65943,7 +65943,7 @@ msgstr "Chất Liệu Môi Trường"
 
 #. :src: bpy.types.ShaderNodeTexEnvironment
 msgid "Sample an image file as an environment texture. Typically used to light the scene with the background node"
-msgstr "Lấy mẫu một ảnh tệp làm một chất liệu môi trường. Thường dùng cho tỏa sáng cảnh bằng dùng giao điểm nền"
+msgstr "Lấy mẫu một hình ảnh tệp làm một chất liệu môi trường. Thường dùng cho tỏa sáng cảnh bằng dùng giao điểm nền"
 
 #. :src: bpy.types.ShaderNodeTexEnvironment.interpolation
 #. :src: bpy.types.ShaderNodeTexImage.interpolation
@@ -65970,7 +65970,7 @@ msgstr "Phép Chiếu"
 
 #. :src: bpy.types.ShaderNodeTexEnvironment.projection
 msgid "Projection of the input image"
-msgstr "Phép chiếu của ảnh ngõ vào"
+msgstr "Phép chiếu của hình ảnh ngõ vào"
 
 #. :src: bpy.types.ShaderNodeTexEnvironment.projection:'EQUIRECTANGULAR'
 #. :src: bpy.types.CyclesCameraSettings.panorama_type:'EQUIRECTANGULAR'
@@ -66028,27 +66028,27 @@ msgstr "Dùng tập tin .ies ngoài"
 
 #. :src: bpy.types.ShaderNodeTexImage
 msgid "Sample an image file as a texture"
-msgstr "Lấy mẫu một ảnh cho làm một chất liệu"
+msgstr "Lấy mẫu một hình ảnh cho làm một chất liệu"
 
 #. :src: bpy.types.ShaderNodeTexImage.projection
 msgid "Method to project 2D image on object with a 3D texture vector"
-msgstr "Phương pháp cho chiếu ảnh 2D trên đối tượng có vectơ chất liệu 3D"
+msgstr "Phương pháp cho chiếu hình ảnh 2D trên đối tượng có vectơ chất liệu 3D"
 
 #. :src: bpy.types.ShaderNodeTexImage.projection:'FLAT'
 msgid "Image is projected flat using the X and Y coordinates of the texture vector"
-msgstr "Chiếu ảnh bằng phẳng bằng tọa độ X và Y của vectơ chất liệu"
+msgstr "Chiếu hình ảnh bằng phẳng bằng tọa độ X và Y của vectơ chất liệu"
 
 #. :src: bpy.types.ShaderNodeTexImage.projection:'BOX'
 msgid "Image is projected using different components for each side of the object space bounding box"
-msgstr "Chiếu ảnh dùng thành phần khác nhau cho mỗi bề mặt của hộp bao quanh không gian đối tượng"
+msgstr "Chiếu hình ảnh dùng thành phần khác nhau cho mỗi bề mặt của hộp bao quanh không gian đối tượng"
 
 #. :src: bpy.types.ShaderNodeTexImage.projection:'SPHERE'
 msgid "Image is projected spherically using the Z axis as central"
-msgstr "Chiếu ảnh kiểu hình cầu dùng trục Z làm trung tâm"
+msgstr "Chiếu hình ảnh kiểu hình cầu dùng trục Z làm trung tâm"
 
 #. :src: bpy.types.ShaderNodeTexImage.projection:'TUBE'
 msgid "Image is projected from the tube using the Z axis as central"
-msgstr "Chiếu ảnh từ ống dùng tọa độ Z làm trung tâm"
+msgstr "Chiếu hình ảnh từ ống dùng tọa độ Z làm trung tâm"
 
 #. :src: bpy.types.ShaderNodeTexImage.projection_blend
 msgid "Projection Blend"
@@ -66899,7 +66899,7 @@ msgstr "Thời Gian Đường Cong"
 
 #. :src: bpy.types.TextureNodeImage.image_user
 msgid "Parameters defining the image duration, offset and related settings"
-msgstr "Tham số đang chỉ định thời chiếu ảnh, dịch và cài đặt liên quan"
+msgstr "Tham số đang chỉ định thời chiếu hình ảnh, dịch và cài đặt liên quan"
 
 #. :src: bpy.types.TextureNodeMixRGB
 msgid "Mix RGB"
@@ -67009,7 +67009,7 @@ msgstr "Lưu bằng Kết Xuất"
 #. :src: bpy.types.NodeOutputFileSlotFile.save_as_render
 #. :src: bpy.types.IMAGE_OT_save_as.save_as_render
 msgid "Apply render part of display transform when saving byte image"
-msgstr "Áp dụng biến hóa hiển thị của phần kết xuất khi lưu ảnh byte"
+msgstr "Áp dụng biến hóa hiển thị của phần kết xuất khi lưu hình ảnh byte"
 
 #. :src: bpy.types.NodeOutputFileSlotFile.use_node_format
 msgid "Use Node Format"
@@ -67296,7 +67296,7 @@ msgstr "Ổ Cắm Giao Điểm Ảnh"
 #. :src: bpy.types.NodeSocketImage
 #. :src: bpy.types.NodeSocketInterfaceImage
 msgid "Image socket of a node"
-msgstr "Ổ cắm ảnh của một giao điểm"
+msgstr "Ổ cắm hình ảnh của một giao điểm"
 
 #. :src: bpy.types.NodeSocketInt
 #. :src: bpy.types.NodeSocketIntFactor
@@ -71680,7 +71680,7 @@ msgstr "Lọc tập tin phông"
 #. :src: bpy.types.WM_OT_usd_export.filter_image
 #. :src: bpy.types.WM_OT_usd_import.filter_image
 msgid "Filter image files"
-msgstr "Lọc tập tin ảnh"
+msgstr "Lọc tập tin hình ảnh"
 
 #. :src: bpy.types.ASSET_OT_bundle_install.filter_movie
 #. :src: bpy.types.BUTTONS_OT_directory_browse.filter_movie
@@ -72681,11 +72681,11 @@ msgstr "Phụ"
 #. :src: bpy.types.BRUSH_OT_stencil_fit_image_aspect
 msgctxt "Operator"
 msgid "Image Aspect"
-msgstr "Ti Lệ Ảnh"
+msgstr "Ti Lệ Hình Ảnh"
 
 #. :src: bpy.types.BRUSH_OT_stencil_fit_image_aspect
 msgid "When using an image texture, adjust the stencil size to fit the image aspect ratio"
-msgstr "Khi dùng một chất liệu ảnh, chỉnh kích cỡ khuôn tô cho vừa tỉ số cạnh của ảnh"
+msgstr "Khi dùng một chất liệu hình ảnh, chỉnh kích cỡ khuôn tô cho vừa tỉ số cạnh của hình ảnh"
 
 #. :src: bpy.types.BRUSH_OT_stencil_fit_image_aspect.mask
 #. :src: bpy.types.BRUSH_OT_stencil_reset_transform.mask
@@ -73165,7 +73165,7 @@ msgstr "Tự động phát hiện đặc trưng và dán ký hiệu trong đư�
 
 #. :src: bpy.types.CLIP_OT_detect_features.margin
 msgid "Only features further than margin pixels from the image edges are considered"
-msgstr "Chỉ kiểm tra đặc trưng xa hơn điểm ảnh lề từ cạnh ảnh"
+msgstr "Chỉ kiểm tra đặc trưng xa hơn điểm ảnh lề từ cạnh hình ảnh"
 
 #. :src: bpy.types.CLIP_OT_detect_features.min_distance
 msgid "Minimal distance accepted between two features"
@@ -73503,11 +73503,11 @@ msgstr "Hiện dụng cụ biên tập mặt nạ"
 #. :src: bpy.types.CLIP_OT_new_image_from_plane_marker
 msgctxt "Operator"
 msgid "New Image from Plane Marker"
-msgstr "Ảnh mới từ Ký Hiệu Mặt Phẳng"
+msgstr "Hình Ảnh mới từ Ký Hiệu Mặt Phẳng"
 
 #. :src: bpy.types.CLIP_OT_new_image_from_plane_marker
 msgid "Create new image from the content of the plane marker"
-msgstr "Chế tạo một ảnh mới từ nội dung của kỳ hiệu mặt phẳng"
+msgstr "Chế tạo một hình ảnh mới từ nội dung của kỳ hiệu mặt phẳng"
 
 #. :src: bpy.types.CLIP_OT_open
 msgctxt "Operator"
@@ -73617,7 +73617,7 @@ msgstr "Chọn ký hiệu theo dõi"
 #. :src: bpy.types.UV_OT_select_linked_pick.location
 #. :src: bpy.types.UV_OT_select_loop.location
 msgid "Mouse location in normalized coordinates, 0.0 to 1.0 is within the image bounds"
-msgstr "Vị trị chuột bằng tọa độ đơn vị hóa, 0.0 đến 1.0 ở trong ranh giới ảnh"
+msgstr "Vị trị chuột bằng tọa độ đơn vị hóa, 0.0 đến 1.0 ở trong ranh giới hình ảnh"
 
 #. :src: bpy.types.CLIP_OT_select_all
 msgid "Change selection of all tracking markers"
@@ -73861,7 +73861,7 @@ msgstr "Khu vực trượt ký hiệu"
 #. :src: bpy.types.CLIP_OT_view_pan.offset
 #. :src: bpy.types.IMAGE_OT_view_pan.offset
 msgid "Offset in floating-point units, 1.0 is the width and height of the image"
-msgstr "Dịch bằng đơn vịsố thật dấu phẩy động, 1.0 là bề rộng và bề cao của ảnh"
+msgstr "Dịch bằng đơn vịsố thật dấu phẩy động, 1.0 là bề rộng và bề cao của hình ảnh"
 
 #. :src: bpy.types.CLIP_OT_slide_plane_marker
 msgctxt "Operator"
@@ -73970,7 +73970,7 @@ msgstr "Trình Tự Dường Vết"
 
 #. :src: bpy.types.CLIP_OT_track_markers.sequence
 msgid "Track marker during image sequence rather than single image"
-msgstr "Ký hiệu đường vết trong trình tự ảnh thay thế chỉ một ảnh"
+msgstr "Ký hiệu đường vết trong trình tự hình ảnh thay thế chỉ một hình ảnh"
 
 #. :src: bpy.types.CLIP_OT_track_settings_as_default
 msgctxt "Operator"
@@ -74029,15 +74029,15 @@ msgstr "Thêm hay xóa một cài đặt theo dõi chuyển động đặt sẵn
 #. :src: bpy.types.CLIP_OT_update_image_from_plane_marker
 msgctxt "Operator"
 msgid "Update Image from Plane Marker"
-msgstr "Nâng cấp Ảnh từ Ký Hiệu Mặt Phẳng"
+msgstr "Nâng cấp Hình Ảnh từ Ký Hiệu Mặt Phẳng"
 
 #. :src: bpy.types.CLIP_OT_update_image_from_plane_marker
 msgid "Update current image used by plane marker from the content of the plane marker"
-msgstr "Nâng cấp ảnh hiện tại được ký hiệu mặt phẳng sử dụng từ nội dung của ký hiệu mặt phẳng"
+msgstr "Nâng cấp hình ảnh hiện tại được ký hiệu mặt phẳng sử dụng từ nội dung của ký hiệu mặt phẳng"
 
 #. :src: bpy.types.CLIP_OT_view_all
 msgid "View whole image with markers"
-msgstr "Hiển thị toàn ảnh với ký hiệu"
+msgstr "Hiển thị toàn hình ảnh với ký hiệu"
 
 #. :src: bpy.types.CLIP_OT_view_all.fit_view
 #. :src: bpy.types.IMAGE_OT_view_all.fit_view
@@ -76261,7 +76261,7 @@ msgstr "Đường Dẫn Ngõ Vào"
 
 #. :src: bpy.types.CYCLES_OT_denoise_animation.input_filepath
 msgid "File path for image to denoise. If not specified, uses the render file path and frame range from the scene"
-msgstr "Đường dẫn của tập tin ảnh để giảm nhiễu. Nếu chưa được chỉ định, dùng đường dẫn kết xuất và phạm vi bức ảnh từ cảnh"
+msgstr "Đường dẫn của tập tin hình ảnh để giảm nhiễu. Nếu chưa được chỉ định, dùng đường dẫn kết xuất và phạm vi bức ảnh từ cảnh"
 
 #. :src: bpy.types.CYCLES_OT_denoise_animation.output_filepath
 #. :src: bpy.types.CYCLES_OT_merge_images.output_filepath
@@ -76279,16 +76279,16 @@ msgstr "Gồm Ảnh"
 
 #. :src: bpy.types.CYCLES_OT_merge_images
 msgid "Combine OpenEXR multilayer images rendered with different sample ranges into one image with reduced noise"
-msgstr "Gồm các ảnh OpenEXR đa lớp được kết xuất có phạm vi mẫu vật khác nhau thành một ảnh khử nhiễu"
+msgstr "Gồm các hình ảnh OpenEXR đa lớp được kết xuất có phạm vi mẫu vật khác nhau thành một hình ảnh khử nhiễu"
 
 #. :src: bpy.types.CYCLES_OT_merge_images.input_filepath1
 #. :src: bpy.types.CYCLES_OT_merge_images.input_filepath2
 msgid "File path for image to merge"
-msgstr "Đường dẫn tập tin của ảnh để gồm"
+msgstr "Đường dẫn tập tin của hình ảnh để gồm"
 
 #. :src: bpy.types.CYCLES_OT_merge_images.output_filepath
 msgid "File path for merged image"
-msgstr "Đường dẫn tập tin của ảnh được gồm"
+msgstr "Đường dẫn tập tin của hình ảnh được gồm"
 
 #. :src: bpy.types.CYCLES_OT_use_shading_nodes
 msgctxt "Operator"
@@ -76306,7 +76306,7 @@ msgstr "Nướng Sơn Động Lý"
 
 #. :src: bpy.types.DPAINT_OT_bake
 msgid "Bake dynamic paint image sequence surface"
-msgstr "Mặt nướng bề mặt của trình tự ảnh sơn động lý"
+msgstr "Mặt nướng bề mặt của trình tự hình ảnh sơn động lý"
 
 #. :src: bpy.types.DPAINT_OT_output_toggle
 msgctxt "Operator"
@@ -76395,7 +76395,7 @@ msgstr "Nhập Dự Khán Tùy Chọn"
 
 #. :src: bpy.types.ED_OT_lib_id_load_custom_preview
 msgid "Choose an image to help identify the data-block visually"
-msgstr "Chọn một ảnh để giúp phát hiện cục dữ liệu kiểu thị giác"
+msgstr "Chọn một hình ảnh để giúp phát hiện cục dữ liệu kiểu thị giác"
 
 #. :src: bpy.types.ED_OT_lib_id_override_editable_toggle
 msgctxt "Operator"
@@ -79925,11 +79925,11 @@ msgstr "Ẩn các lớp chưa chọn thay thế các lớp được chọn"
 #. :src: bpy.types.GPENCIL_OT_image_to_grease_pencil
 msgctxt "Operator"
 msgid "Generate Grease Pencil Object using image as source"
-msgstr "Chế tạo Đối Tượng Bút Sáp bằng dùng ảnh làm nguồn"
+msgstr "Chế tạo Đối Tượng Bút Sáp bằng dùng hình ảnh làm nguồn"
 
 #. :src: bpy.types.GPENCIL_OT_image_to_grease_pencil
 msgid "Generate a Grease Pencil Object using Image as source"
-msgstr "Chế tạo một Đối Tượng Bút Sáp bằng dùng Ảnh làm nguồn"
+msgstr "Chế tạo một Đối Tượng Bút Sáp bằng dùng Hình Ảnh làm nguồn"
 
 #. :src: bpy.types.GPENCIL_OT_image_to_grease_pencil.mask
 msgid "Generate Mask"
@@ -79937,7 +79937,7 @@ msgstr "Chế Tạo Mặt Nạ"
 
 #. :src: bpy.types.GPENCIL_OT_image_to_grease_pencil.mask
 msgid "Create an inverted image for masking using alpha channel"
-msgstr "Chế tạo một ảnh đảo nghịch cho làm mặt nạ bằng kenh độ đục"
+msgstr "Chế tạo một hình ảnh đảo nghịch cho làm mặt nạ bằng kenh độ đục"
 
 #. :src: bpy.types.GPENCIL_OT_image_to_grease_pencil.size
 msgid "Point Size"
@@ -81412,19 +81412,19 @@ msgstr "Trao đổi màu nhiễm"
 #. :src: bpy.types.GPENCIL_OT_trace_image
 msgctxt "Operator"
 msgid "Trace Image to Grease Pencil"
-msgstr "Vẽ Lại Ảnh sang Bút Sáp"
+msgstr "Vẽ Lại Hình Ảnh sang Bút Sáp"
 
 #. :src: bpy.types.GPENCIL_OT_trace_image
 msgid "Extract Grease Pencil strokes from image"
-msgstr "Rút nét Bút Sáp từ ảnh"
+msgstr "Rút nét Bút Sáp từ hình ảnh"
 
 #. :src: bpy.types.GPENCIL_OT_trace_image.mode
 msgid "Determines if trace simple image or full sequence"
-msgstr "Chọn vẽ lại vẽ lại một ảnh hay toàn bộ trình tự"
+msgstr "Chọn vẽ lại vẽ lại một hình ảnh hay toàn bộ trình tự"
 
 #. :src: bpy.types.GPENCIL_OT_trace_image.mode:'SINGLE'
 msgid "Trace the current frame of the image"
-msgstr "Vẽ lại bức ảnh hiện tại của ảnh"
+msgstr "Vẽ lại bức ảnh hiện tại của hình ảnh"
 
 #. :src: bpy.types.GPENCIL_OT_trace_image.mode:'SEQUENCE'
 msgid "Trace full sequence"
@@ -81519,7 +81519,7 @@ msgstr "Bắt Đầu Tại Bức Ảnh Hiện Tại"
 
 #. :src: bpy.types.GPENCIL_OT_trace_image.use_current_frame
 msgid "Trace Image starting in current image frame"
-msgstr "Vẽ lại Ảnh bắt đầu tại bức ảnh hiện tại"
+msgstr "Vẽ lại Hình Ảnh bắt đầu tại bức ảnh hiện tại"
 
 #. :src: bpy.types.GPENCIL_OT_transform_fill
 msgctxt "Operator"
@@ -82284,37 +82284,37 @@ msgstr "Chuyển Vòng Ngược"
 #. :src: bpy.types.IMAGE_OT_external_edit
 msgctxt "Operator"
 msgid "Image Edit Externally"
-msgstr "Biên Tập Ảnh Ở Ngoài"
+msgstr "Biên Tập Hình Ảnh Ở Ngoài"
 
 #. :src: bpy.types.IMAGE_OT_external_edit
 msgid "Edit image in an external application"
-msgstr "Biên tập ảnh bằng một ứng dụng ở ngoài"
+msgstr "Biên tập hình ảnh bằng một ứng dụng ở ngoài"
 
 #. :src: bpy.types.IMAGE_OT_file_browse
 msgctxt "Operator"
 msgid "Browse Image"
-msgstr "Trình Duyệt Ảnh"
+msgstr "Trình Duyệt Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_file_browse
 msgid "Open an image file browser, hold Shift to open the file, Alt to browse containing directory"
-msgstr "Mở một trình duyệt tập tin ảnh, Bấm giữ Shift để mở tập tin, Alt để trình duyệt mục lục"
+msgstr "Mở một trình duyệt tập tin hình ảnh, Bấm giữ Shift để mở tập tin, Alt để trình duyệt mục lục"
 
 #. :src: bpy.types.IMAGE_OT_flip
 msgctxt "Operator"
 msgid "Flip Image"
-msgstr "Lật Ảnh"
+msgstr "Lật Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_flip
 msgid "Flip the image"
-msgstr "Lật ảnh"
+msgstr "Lật hình ảnh"
 
 #. :src: bpy.types.IMAGE_OT_flip.use_flip_x
 msgid "Flip the image horizontally"
-msgstr "Lật ảnh ngang"
+msgstr "Lật hình ảnh ngang"
 
 #. :src: bpy.types.IMAGE_OT_flip.use_flip_y
 msgid "Flip the image vertically"
-msgstr "Lật ảnh dọc"
+msgstr "Lật hình ảnh dọc"
 
 #. :src: bpy.types.IMAGE_OT_invert
 msgctxt "Operator"
@@ -82323,7 +82323,7 @@ msgstr "Đảo Nghịch Các Kênh"
 
 #. :src: bpy.types.IMAGE_OT_invert
 msgid "Invert image's channels"
-msgstr "Đảo nghịch các kênh của ảnh"
+msgstr "Đảo nghịch các kênh của hình ảnh"
 
 #. :src: bpy.types.IMAGE_OT_invert.invert_a
 msgid "Invert alpha channel"
@@ -82348,23 +82348,23 @@ msgstr "Làm Dài Bằng Phim"
 
 #. :src: bpy.types.IMAGE_OT_match_movie_length
 msgid "Set image's user's length to the one of this video"
-msgstr "Đặt độ dài của ảnh người dùng bằng đồ dài của video này"
+msgstr "Đặt độ dài của hình ảnh người dùng bằng đồ dài của video này"
 
 #. :src: bpy.types.IMAGE_OT_new
 msgctxt "Operator"
 msgid "New Image"
-msgstr "Ảnh Mới"
+msgstr "Hình Ảnh Mới"
 
 #. :src: bpy.types.IMAGE_OT_new
 msgid "Create a new image"
-msgstr "Chế tạo ảnh mới"
+msgstr "Chế tạo hình ảnh mới"
 
 #. :src: bpy.types.IMAGE_OT_new.alpha
 #. :src: bpy.types.IMAGE_OT_tile_add.alpha
 #. :src: bpy.types.IMAGE_OT_tile_fill.alpha
 #. :src: bpy.types.PAINT_OT_add_texture_paint_slot.alpha
 msgid "Create an image with an alpha channel"
-msgstr "Chế tạo ảnh có kênh độ đục"
+msgstr "Chế tạo hình ảnh có kênh độ đục"
 
 #. :src: bpy.types.IMAGE_OT_new.float
 #. :src: bpy.types.IMAGE_OT_tile_add.float
@@ -82379,49 +82379,49 @@ msgstr "32-Bit Số Thật"
 #. :src: bpy.types.IMAGE_OT_tile_fill.float
 #. :src: bpy.types.PAINT_OT_add_texture_paint_slot.float
 msgid "Create image with 32-bit floating-point bit depth"
-msgstr "Chế tạo ảnh độ sâu 32 bit số thật dấu phẩy động"
+msgstr "Chế tạo hình ảnh độ sâu 32 bit số thật dấu phẩy động"
 
 #. :src: bpy.types.IMAGE_OT_new.generated_type
 #. :src: bpy.types.IMAGE_OT_tile_add.generated_type
 #. :src: bpy.types.IMAGE_OT_tile_fill.generated_type
 #. :src: bpy.types.PAINT_OT_add_texture_paint_slot.generated_type
 msgid "Fill the image with a grid for UV map testing"
-msgstr "Vẽ một đồ thị trong ảnh cho thử xem bản đồ UV"
+msgstr "Vẽ một đồ thị trong hình ảnh cho thử xem bản đồ UV"
 
 #. :src: bpy.types.IMAGE_OT_new.height
 #. :src: bpy.types.IMAGE_OT_tile_add.height
 #. :src: bpy.types.IMAGE_OT_tile_fill.height
 #. :src: bpy.types.PAINT_OT_add_texture_paint_slot.height
 msgid "Image height"
-msgstr "Bề cao ảnh"
+msgstr "Bề cao hình ảnh"
 
 #. :src: bpy.types.IMAGE_OT_new.name
 msgid "Image data-block name"
-msgstr "Tên cục dữ liệu ảnh"
+msgstr "Tên cục dữ liệu hình ảnh"
 
 #. :src: bpy.types.IMAGE_OT_new.tiled
 msgid "Create a tiled image"
-msgstr "Chế tạo một ảnh ô"
+msgstr "Chế tạo một hình ảnh ô"
 
 #. :src: bpy.types.IMAGE_OT_new.use_stereo_3d
 msgid "Create an image with left and right views"
-msgstr "Chế tạo một ảnh có màn nhìn trái và phải"
+msgstr "Chế tạo một hình ảnh có màn nhìn trái và phải"
 
 #. :src: bpy.types.IMAGE_OT_new.width
 #. :src: bpy.types.IMAGE_OT_tile_add.width
 #. :src: bpy.types.IMAGE_OT_tile_fill.width
 #. :src: bpy.types.PAINT_OT_add_texture_paint_slot.width
 msgid "Image width"
-msgstr "Bề rộng ảnh"
+msgstr "Bề rộng hình ảnh"
 
 #. :src: bpy.types.IMAGE_OT_open
 msgctxt "Operator"
 msgid "Open Image"
-msgstr "Mở Ảnh"
+msgstr "Mở Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_open
 msgid "Open image"
-msgstr "Mở Ảnh"
+msgstr "Mở Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_open.allow_path_tokens
 #. :src: bpy.types.IMAGE_OT_save_as.allow_path_tokens
@@ -82448,11 +82448,11 @@ msgstr "Phát hiện các tập tin UDIM và nhập toàn bộ tập tin giống
 #. :src: bpy.types.IMAGE_OT_pack
 msgctxt "Operator"
 msgid "Pack Image"
-msgstr "Gói Ảnh"
+msgstr "Gói Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_pack
 msgid "Pack an image as embedded data into the .blend file"
-msgstr "Gói một ảnh làm dữ liệu nhét vào tập tin .blend"
+msgstr "Gói một hình ảnh làm dữ liệu nhét vào tập tin .blend"
 
 #. :src: bpy.types.IMAGE_OT_project_apply
 msgctxt "Operator"
@@ -82461,7 +82461,7 @@ msgstr "Áp Dụng Phép Chiếu"
 
 #. :src: bpy.types.IMAGE_OT_project_apply
 msgid "Project edited image back onto the object"
-msgstr "Chiếu lại ảnh được chỉnh sửa trên đối tượng"
+msgstr "Chiếu lại hình ảnh được chỉnh sửa trên đối tượng"
 
 #. :src: bpy.types.IMAGE_OT_project_edit
 msgctxt "Operator"
@@ -82470,7 +82470,7 @@ msgstr "Biên Tập Phép Chiếu"
 
 #. :src: bpy.types.IMAGE_OT_project_edit
 msgid "Edit a snapshot of the 3D Viewport in an external image editor"
-msgstr "Biên tập một ảnh chụp của màn chiếu trong một phần mềm biên tập ảnh phía ngoài"
+msgstr "Biên tập một hình ảnh chụp của màn chiếu trong một phần mềm biên tập hình ảnh phía ngoài"
 
 #. :src: bpy.types.IMAGE_OT_read_viewlayers
 msgctxt "Operator"
@@ -82484,11 +82484,11 @@ msgstr "Nhập lại từ đệm chứa hết lớp màn chiếu của cảnh hi
 #. :src: bpy.types.IMAGE_OT_reload
 msgctxt "Operator"
 msgid "Reload Image"
-msgstr "Nhập Lại Ảnh"
+msgstr "Nhập Lại Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_reload
 msgid "Reload current image from disk"
-msgstr "Nhập lại ảnh hiện tại từ dĩa"
+msgstr "Nhập lại hình ảnh hiện tại từ dĩa"
 
 #. :src: bpy.types.IMAGE_OT_remove_render_slot
 msgctxt "Operator"
@@ -82511,11 +82511,11 @@ msgstr "Đặt ranh giới của vùng kết xuất và bật vùng kết xuất
 #. :src: bpy.types.IMAGE_OT_replace
 msgctxt "Operator"
 msgid "Replace Image"
-msgstr "Thay Ảnh"
+msgstr "Thay Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_replace
 msgid "Replace current image by another one from disk"
-msgstr "Thay ảnh hiện tại bằng ảnh khác từ đĩa"
+msgstr "Thay hình ảnh hiện tại bằng hình ảnh khác từ đĩa"
 
 #. :src: bpy.types.IMAGE_OT_resize
 msgctxt "Operator"
@@ -82536,7 +82536,7 @@ msgstr "Lấy Mẫu Vật Màu"
 
 #. :src: bpy.types.IMAGE_OT_sample
 msgid "Use mouse to sample a color in current image"
-msgstr "Dùng con trỏ để lấy mẫu vật màu từ ảnh hiện tại"
+msgstr "Dùng con trỏ để lấy mẫu vật màu từ hình ảnh hiện tại"
 
 #. :src: bpy.types.IMAGE_OT_sample_line
 msgctxt "Operator"
@@ -82590,11 +82590,11 @@ msgstr "Đầu Y"
 #. :src: bpy.types.IMAGE_OT_save
 msgctxt "Operator"
 msgid "Save Image"
-msgstr "Lưu Ảnh"
+msgstr "Lưu Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_save
 msgid "Save the image with current name and settings"
-msgstr "Lưu ảnh với tên và cài đặt hiện tại"
+msgstr "Lưu hình ảnh với tên và cài đặt hiện tại"
 
 #. :src: bpy.types.IMAGE_OT_save_all_modified
 msgctxt "Operator"
@@ -82608,15 +82608,15 @@ msgstr "Lưu hết ảnh được sửa đổi"
 #. :src: bpy.types.IMAGE_OT_save_as
 msgctxt "Operator"
 msgid "Save As Image"
-msgstr "Lưu Dạng Ảnh"
+msgstr "Lưu Dạng Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_save_as
 msgid "Save the image with another name and/or settings"
-msgstr "Lưu ảnh dùng tên va/hay cài đặt khác"
+msgstr "Lưu hình ảnh dùng tên va/hay cài đặt khác"
 
 #. :src: bpy.types.IMAGE_OT_save_as.copy
 msgid "Create a new image file without modifying the current image in blender"
-msgstr "Chế tạo một tập tin ảnh mới mà không sửa đổi ảnh hiện tại trong Blender"
+msgstr "Chế tạo một tập tin hình ảnh mới mà không sửa đổi hình ảnh hiện tại trong Blender"
 
 #. :src: bpy.types.IMAGE_OT_save_as.save_as_render
 msgid "Save As Render"
@@ -82638,7 +82638,7 @@ msgstr "Thêm Ô"
 
 #. :src: bpy.types.IMAGE_OT_tile_add
 msgid "Adds a tile to the image"
-msgstr "Thêm một ô cho ảnh"
+msgstr "Thêm một ô cho hình ảnh"
 
 #. :src: bpy.types.IMAGE_OT_tile_add.count
 msgid "How many tiles to add"
@@ -82646,7 +82646,7 @@ msgstr "Thêm bao nhiêu ô"
 
 #. :src: bpy.types.IMAGE_OT_tile_add.fill
 msgid "Fill new tile with a generated image"
-msgstr "Tô đầy ô mới với một ảnh được chế tạo"
+msgstr "Tô đầy ô mới với một hình ảnh được chế tạo"
 
 #. :src: bpy.types.IMAGE_OT_tile_add.label
 msgid "Optional tile label"
@@ -82663,7 +82663,7 @@ msgstr "Tô Đầy Ô"
 
 #. :src: bpy.types.IMAGE_OT_tile_fill
 msgid "Fill the current tile with a generated image"
-msgstr "Tô đầy ô hiện tái với một ảnh được chế tạo"
+msgstr "Tô đầy ô hiện tái với một hình ảnh được chế tạo"
 
 #. :src: bpy.types.IMAGE_OT_tile_remove
 msgctxt "Operator"
@@ -82672,24 +82672,24 @@ msgstr "Xoá Ô"
 
 #. :src: bpy.types.IMAGE_OT_tile_remove
 msgid "Removes a tile from the image"
-msgstr "Xóa một ô từ ảnh"
+msgstr "Xóa một ô từ hình ảnh"
 
 #. :src: bpy.types.IMAGE_OT_unpack
 msgctxt "Operator"
 msgid "Unpack Image"
-msgstr "Gỡ Gói Ảnh"
+msgstr "Gỡ Gói Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_unpack
 msgid "Save an image packed in the .blend file to disk"
-msgstr "Lưu một ảnh được gói lại trong tập tin .blend và lưư trong đĩa"
+msgstr "Lưu một hình ảnh được gói lại trong tập tin .blend và lưư trong đĩa"
 
 #. :src: bpy.types.IMAGE_OT_unpack.id
 msgid "Image Name"
-msgstr "Tên Ảnh"
+msgstr "Tên Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_unpack.id
 msgid "Image data-block name to unpack"
-msgstr "Tên của cục dữ liệu ảnh để gỡ gói"
+msgstr "Tên của cục dữ liệu hình ảnh để gỡ gói"
 
 #. :src: bpy.types.IMAGE_OT_unpack.method:'USE_LOCAL'
 #. :src: bpy.types.SOUND_OT_unpack.method:'USE_LOCAL'
@@ -82713,7 +82713,7 @@ msgstr "Lưư Tập Tin Ban Đầu (luư trên tập tin tồn tại)"
 
 #. :src: bpy.types.IMAGE_OT_view_all
 msgid "View the entire image"
-msgstr "Hiển thị toàn ảnh"
+msgstr "Hiển thị toàn hình ảnh"
 
 #. :src: bpy.types.IMAGE_OT_view_cursor_center
 msgctxt "Operator"
@@ -82741,7 +82741,7 @@ msgstr "Phóng Màn"
 
 #. :src: bpy.types.IMAGE_OT_view_zoom
 msgid "Zoom in/out the image"
-msgstr "Phóng to/rút nhỏ ảnh"
+msgstr "Phóng to/rút nhỏ hình ảnh"
 
 #. :src: bpy.types.IMAGE_OT_view_zoom_border
 #. :src: bpy.types.VIEW2D_OT_zoom_border
@@ -82763,11 +82763,11 @@ msgstr "Rút Nhỏ"
 
 #. :src: bpy.types.IMAGE_OT_view_zoom_in
 msgid "Zoom in the image (centered around 2D cursor)"
-msgstr "Xem ảnh phóng to (trung tâm quanh con trỏ 2D)"
+msgstr "Xem hình ảnh phóng to (trung tâm quanh con trỏ 2D)"
 
 #. :src: bpy.types.IMAGE_OT_view_zoom_out
 msgid "Zoom out the image (centered around 2D cursor)"
-msgstr "Xem ảnh rút nhỏ (trung tâm quanh con trỏ 2D)"
+msgstr "Xem hình ảnh rút nhỏ (trung tâm quanh con trỏ 2D)"
 
 #. :src: bpy.types.IMAGE_OT_view_zoom_ratio
 msgid "Set zoom ratio of the view"
@@ -82851,7 +82851,7 @@ msgstr "Nhập Ảnh Kiểu Mặt Phẳng"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane
 msgid "Create mesh plane(s) from image files with the appropriate aspect ratio"
-msgstr "Chế tạo (các) mặt phẳng từ tập tin ảnh với tỉ số cạnh đúng"
+msgstr "Chế tạo (các) mặt phẳng từ tập tin hình ảnh với tỉ số cạnh đúng"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.align_axis
 msgid "How to align the planes"
@@ -82926,7 +82926,7 @@ msgstr "Đặt Đinh Góc"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.compositing_nodes
 msgid "Build Compositor Nodes to reference this image without re-rendering"
-msgstr "Xây dựng Giao Điểm Ghép Ảnh cho tham chiếu đến ảnh này mà không kết xuất lại"
+msgstr "Xây dựng Giao Điểm Ghép Hình Ảnh cho tham chiếu đến hình ảnh này mà không kết xuất lại"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.emit_strength
 msgid "Brightness of Emission Texture"
@@ -82950,7 +82950,7 @@ msgstr "Làm đầy màn của máy quay phim, tràn ra ngoài màn"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.fill_mode:'FIT'
 msgid "Fit entire image within the camera frame"
-msgstr "Toàn bộ ảnh vừa màn của máy quay phim"
+msgstr "Toàn bộ hình ảnh vừa màn của máy quay phim"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.force_reload
 msgid "Force Reload"
@@ -82958,7 +82958,7 @@ msgstr "Bắt Nhập Lại"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.force_reload
 msgid "Force reloading of the image if already opened elsewhere in Blender"
-msgstr "Bắt nhập lại ảnh nếu ảnh được mở rồi chỗ nào khác trong Blender"
+msgstr "Bắt nhập lại hình ảnh nếu hình ảnh được mở rồi chỗ nào khác trong Blender"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.height
 msgid "Height of the created plane"
@@ -82966,11 +82966,11 @@ msgstr "Bề cao của mặt phẳng được chế tạo"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.image_sequence
 msgid "Animate Image Sequences"
-msgstr "Trình Tự Ảnh Hoạt Hình"
+msgstr "Trình Tự Hình Ảnh Hoạt Hình"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.image_sequence
 msgid "Import sequentially numbered images as an animated image sequence instead of separate planes"
-msgstr "Nhập ảnh có số thứ tự thành một trình tự ảnh hoạt hình thay thế nhiều mặt phẳng riêng"
+msgstr "Nhập hình ảnh có số thứ tự thành một trình tự hình ảnh hoạt hình thay thế nhiều mặt phẳng riêng"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.offset
 msgid "Offset Planes"
@@ -83080,7 +83080,7 @@ msgstr "Dộ Phân Giải"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.size_mode:'DPI'
 msgid "Use definition of the image as dots per inch"
-msgstr "Độ phân giải của ảnh (đơn vị điểm/inch)"
+msgstr "Độ phân giải của hình ảnh (đơn vị điểm/inch)"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.size_mode:'DPBU'
 msgid "Dots/BU"
@@ -83088,7 +83088,7 @@ msgstr "Điểm/Đơn Vị Blender "
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.size_mode:'DPBU'
 msgid "Use definition of the image as dots per Blender Unit"
-msgstr "Sử dụng độ phân giải của ảnh là diểm/Đơn Vị Blender"
+msgstr "Sử dụng độ phân giải của hình ảnh là diểm/Đơn Vị Blender"
 
 #. :src: bpy.types.IMPORT_IMAGE_OT_to_plane.use_transparency
 msgid "Use alpha channel for transparency"
@@ -83233,7 +83233,7 @@ msgstr "Chứa giá trị liệt kê trong xâu"
 #. :src: bpy.types.IMPORT_SCENE_OT_fbx.use_image_search
 #. :src: bpy.types.IMPORT_SCENE_OT_obj.use_image_search
 msgid "Image Search"
-msgstr "Tìm Kiếm Ảnh"
+msgstr "Tìm Kiếm Hình Ảnh"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_fbx.use_image_search
 msgid "Search subdirs for any associated images (WARNING: may be slow)"
@@ -88137,7 +88137,7 @@ msgstr "Gắn giao điểm hoạt động với một bức ảnh"
 #. :src: bpy.types.NODE_OT_backimage_fit
 msgctxt "Operator"
 msgid "Background Image Fit"
-msgstr "Vừa Ảnh Nền"
+msgstr "Vừa Hình Ảnh Nền"
 
 #. :src: bpy.types.NODE_OT_backimage_fit
 msgid "Fit the background image to the view"
@@ -88146,7 +88146,7 @@ msgstr "Chỉnh khổ ảnh nền cho vừa màn"
 #. :src: bpy.types.NODE_OT_backimage_move
 msgctxt "Operator"
 msgid "Background Image Move"
-msgstr "Di Chuyển Ảnh Nền"
+msgstr "Di Chuyển Hình Ảnh Nền"
 
 #. :src: bpy.types.NODE_OT_backimage_move
 msgid "Move node backdrop"
@@ -88164,11 +88164,11 @@ msgstr "Dùng chuột để lấy mẫu điểm ảnh nền"
 #. :src: bpy.types.NODE_OT_backimage_zoom
 msgctxt "Operator"
 msgid "Background Image Zoom"
-msgstr "Phóng To Ảnh Nền"
+msgstr "Phóng To Hình Ảnh Nền"
 
 #. :src: bpy.types.NODE_OT_backimage_zoom
 msgid "Zoom in/out the background image"
-msgstr "Phỏng vào/ra ảnh nền"
+msgstr "Phỏng vào/ra hình ảnh nền"
 
 #. :src: bpy.types.NODE_OT_clear_viewer_border
 msgctxt "Operator"
@@ -89043,7 +89043,7 @@ msgstr "Nướng"
 #. :src: bpy.types.OBJECT_OT_bake
 #. :src: bpy.types.OBJECT_OT_bake_image
 msgid "Bake image textures of selected objects"
-msgstr "Nướng ảnh chất liệu của các đối tượng được chọn"
+msgstr "Nướng hình ảnh chất liệu của các đối tượng được chọn"
 
 #. :src: bpy.types.OBJECT_OT_bake.cage_object
 msgid "Object to use as cage, instead of calculating the cage from the active object with cage extrusion"
@@ -89413,11 +89413,11 @@ msgstr "Rút đối tượng từ toàn bộ cảnh"
 #. :src: bpy.types.OBJECT_OT_drop_named_image
 msgctxt "Operator"
 msgid "Add Empty Image/Drop Image to Empty"
-msgstr "Kèm Ảnh Rỗng/Ảnh Nền cho Vật Thể Rỗng"
+msgstr "Kèm Hình Ảnh Rỗng/Hình Ảnh Nền cho Vật Thể Rỗng"
 
 #. :src: bpy.types.OBJECT_OT_drop_named_image
 msgid "Add an empty image type to scene with data"
-msgstr "Thêm một đối tượng rỗng có ảnh và dữ liệu trong cảnh"
+msgstr "Thêm một đối tượng rỗng có hình ảnh và dữ liệu trong cảnh"
 
 #. :src: bpy.types.OBJECT_OT_drop_named_image.filepath
 #. :src: bpy.types.WORKSPACE_OT_append_activate.filepath
@@ -90105,11 +90105,11 @@ msgstr "Tên của sưu tập mới"
 #. :src: bpy.types.OBJECT_OT_load_background_image
 msgctxt "Operator"
 msgid "Load Background Image"
-msgstr "Nhập Ảnh Nền"
+msgstr "Nhập Hình Ảnh Nền"
 
 #. :src: bpy.types.OBJECT_OT_load_background_image
 msgid "Add a reference image into the background behind objects"
-msgstr "Thêm một ảnh tham chiếu vào nền phía sau đối tượng"
+msgstr "Thêm một hình ảnh tham chiếu vào nền phía sau đối tượng"
 
 #. :src: bpy.types.OBJECT_OT_load_background_image.view_align
 #. :src: bpy.types.OBJECT_OT_load_reference_image.view_align
@@ -90119,11 +90119,11 @@ msgstr "Sắp Xếp với Màn"
 #. :src: bpy.types.OBJECT_OT_load_reference_image
 msgctxt "Operator"
 msgid "Load Reference Image"
-msgstr "Nhập Ảnh Tham Chiếu"
+msgstr "Nhập Hình Ảnh Tham Chiếu"
 
 #. :src: bpy.types.OBJECT_OT_load_reference_image
 msgid "Add a reference image into the scene between objects"
-msgstr "Thêm một ảnh tham chiếu vào cảnh giữa đối tượng"
+msgstr "Thêm một hình ảnh tham chiếu vào cảnh giữa đối tượng"
 
 #. :src: bpy.types.OBJECT_OT_location_clear
 msgctxt "Operator"
@@ -90596,7 +90596,7 @@ msgstr "Nướng Đại Dương"
 
 #. :src: bpy.types.OBJECT_OT_ocean_bake
 msgid "Bake an image sequence of ocean data"
-msgstr "Nướng trình tự ảnh của dữ liệu đại dương"
+msgstr "Nướng trình tự hình ảnh của dữ liệu đại dương"
 
 #. :src: bpy.types.OBJECT_OT_ocean_bake.free
 msgid "Free the bake, rather than generating it"
@@ -91374,7 +91374,7 @@ msgstr "Lật"
 #. :src: bpy.types.OBJECT_OT_shaderfx_add.type:'FX_FLIP'
 #. :src: bpy.types.ShaderFx.type:'FX_FLIP'
 msgid "Flip image"
-msgstr "Lật ảnh"
+msgstr "Lật hình ảnh"
 
 #. :src: bpy.types.OBJECT_OT_shaderfx_add.type:'FX_GLOW'
 #. :src: bpy.types.ShaderFx.type:'FX_GLOW'
@@ -91396,7 +91396,7 @@ msgstr "Điểm Ảnh Hóa"
 #. :src: bpy.types.OBJECT_OT_shaderfx_add.type:'FX_PIXEL'
 #. :src: bpy.types.ShaderFx.type:'FX_PIXEL'
 msgid "Pixelate image"
-msgstr "Điểm ảnh hóa ảnh"
+msgstr "Điểm ảnh hóa hình ảnh"
 
 #. :src: bpy.types.OBJECT_OT_shaderfx_add.type:'FX_RIM'
 #. :src: bpy.types.ShaderFx.type:'FX_RIM'
@@ -91407,7 +91407,7 @@ msgstr "Vành"
 #. :src: bpy.types.OBJECT_OT_shaderfx_add.type:'FX_RIM'
 #. :src: bpy.types.ShaderFx.type:'FX_RIM'
 msgid "Add a rim to the image"
-msgstr "Thêm một vành cho ảnh"
+msgstr "Thêm một vành cho hình ảnh"
 
 #. :src: bpy.types.OBJECT_OT_shaderfx_add.type:'FX_SHADOW'
 #. :src: bpy.types.ShaderFx.type:'FX_SHADOW'
@@ -93424,11 +93424,11 @@ msgstr "Bắt Bản Sao"
 
 #. :src: bpy.types.PAINT_OT_grab_clone
 msgid "Move the clone source image"
-msgstr "Di chuyển ảnh nguồn bản sau"
+msgstr "Di chuyển hình ảnh nguồn bản sau"
 
 #. :src: bpy.types.PAINT_OT_grab_clone.delta
 msgid "Delta offset of clone image in 0.0 to 1.0 coordinates"
-msgstr "Lệch lạc dịch của ảnh bản sao trong tọa độ 0.0 đến 1.0"
+msgstr "Lệch lạc dịch của hình ảnh bản sao trong tọa độ 0.0 đến 1.0"
 
 #. :src: bpy.types.PAINT_OT_hide_show
 msgctxt "Operator"
@@ -93491,11 +93491,11 @@ msgstr "Ẩn hay hiện đỉnh được mặt nạ che (giá trị mặt nạ t
 #. :src: bpy.types.PAINT_OT_image_from_view
 msgctxt "Operator"
 msgid "Image from View"
-msgstr "Ảnh Từ Màn"
+msgstr "Hình Ảnh Từ Màn"
 
 #. :src: bpy.types.PAINT_OT_image_from_view
 msgid "Make an image from biggest 3D view for reprojection"
-msgstr "Chế tạo một ảnh từ màn hìn 3D lớn nhất để chiếu lại"
+msgstr "Chế tạo một hình ảnh từ màn hìn 3D lớn nhất để chiếu lại"
 
 #. :src: bpy.types.PAINT_OT_image_from_view.filepath
 #. :src: bpy.types.WM_OT_append.filename
@@ -93508,11 +93508,11 @@ msgstr "Tên của tập tin"
 #. :src: bpy.types.PAINT_OT_image_paint
 msgctxt "Operator"
 msgid "Image Paint"
-msgstr "Sơn Ảnh"
+msgstr "Sơn Hình Ảnh"
 
 #. :src: bpy.types.PAINT_OT_image_paint
 msgid "Paint a stroke into the image"
-msgstr "Sơn một nét trên ảnh"
+msgstr "Sơn một nét trên hình ảnh"
 
 #. :src: bpy.types.PAINT_OT_image_paint.mode
 #. :src: bpy.types.PAINT_OT_vertex_paint.mode
@@ -93677,7 +93677,7 @@ msgstr "Thêm mặt nạ bên phải của một đường khi di chuyển bút"
 #. :src: bpy.types.PAINT_OT_project_image
 msgctxt "Operator"
 msgid "Project Image"
-msgstr "Phép Chiếu Ảnh"
+msgstr "Phép Chiếu Hình Ảnh"
 
 #. :src: bpy.types.PAINT_OT_project_image
 msgid "Project an edited render from the active camera back onto the object"
@@ -93685,7 +93685,7 @@ msgstr "Chiếu lại một ảnh kết xuất được biên tập từ máy qu
 
 #. :src: bpy.types.PAINT_OT_sample_color
 msgid "Use the mouse to sample a color in the image"
-msgstr "Dùng chuột để lấy mẫu vật màu trong ảnh"
+msgstr "Dùng chuột để lấy mẫu vật màu trong hình ảnh"
 
 #. :src: bpy.types.PAINT_OT_sample_color.merged
 msgid "Sample Merged"
@@ -93930,11 +93930,11 @@ msgstr "Di chuyển màu hoạt động lên/xuống trong danh sách"
 #. :src: bpy.types.PALETTE_OT_extract_from_image
 msgctxt "Operator"
 msgid "Extract Palette from Image"
-msgstr "Rút Bảng Màu Từ Ảnh"
+msgstr "Rút Bảng Màu Từ Hình Ảnh"
 
 #. :src: bpy.types.PALETTE_OT_extract_from_image
 msgid "Extract all colors used in Image and create a Palette"
-msgstr "Rút hết màu được dùng trong Ảnh và chế tạo một bảnh màu"
+msgstr "Rút hết màu được dùng trong Hình Ảnh và chế tạo một bảnh màu"
 
 #. :src: bpy.types.PALETTE_OT_join
 msgctxt "Operator"
@@ -95713,12 +95713,12 @@ msgstr "Dùng bối cảnh màn 3D cho kết xuất, hay dùng cài đặt cản
 #. :src: bpy.types.RENDER_OT_opengl.write_still
 #. :src: bpy.types.RENDER_OT_render.write_still
 msgid "Write Image"
-msgstr "Lưu Ảnh"
+msgstr "Lưu Hình Ảnh"
 
 #. :src: bpy.types.RENDER_OT_opengl.write_still
 #. :src: bpy.types.RENDER_OT_render.write_still
 msgid "Save rendered the image to the output path (used only when animation is disabled)"
-msgstr "Lưu ảnh kết xuất đến đường dẵn xuất (chỉ dùng khi hoạt hình được tắt)"
+msgstr "Lưu hình ảnh kết xuất đến đường dẵn xuất (chỉ dùng khi hoạt hình được tắt)"
 
 #. :src: bpy.types.RENDER_OT_play_rendered_anim
 msgctxt "Operator"
@@ -98591,7 +98591,7 @@ msgstr "Đặt Đại Lỵ Đoạn Phim Được Chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_enable_proxies
 msgid "Enable selected proxies on all selected Movie and Image strips"
-msgstr "Bật các đại lý được chọn cho hết đoạn Phim và Ảnh"
+msgstr "Bật các đại lý được chọn cho hết đoạn Phim và Hình Ảnh"
 
 #. :src: bpy.types.SEQUENCER_OT_export_subtitles
 #: scripts/startup/bl_ui/space_sequencer.py:495
@@ -98710,11 +98710,11 @@ msgstr "Làm hết cách rỗng bên phải của bức ảnh hiện tại"
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add
 msgctxt "Operator"
 msgid "Add Image Strip"
-msgstr "Thêm Đoạn Ảnh"
+msgstr "Thêm Đoạn Hình Ảnh"
 
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add
 msgid "Add an image or image sequence to the sequencer"
-msgstr "Thêm một ảnh hay đoạn ảnh trong bộ trình tự"
+msgstr "Thêm một hình ảnh hay đoạn hình ảnh trong bộ trình tự"
 
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add.fit_method
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.fit_method
@@ -98739,7 +98739,7 @@ msgstr "Phóng To cho Đầy"
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.fit_method:'FILL'
 #. :src: bpy.types.SequencerToolSettings.fit_method:'FILL'
 msgid "Scale image to completely fill the canvas"
-msgstr "Phóng to ảnh cho đầy toàn bộ mặt sơn"
+msgstr "Phóng to hình ảnh cho đầy toàn bộ mặt sơn"
 
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add.fit_method:'STRETCH'
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.fit_method:'STRETCH'
@@ -98752,7 +98752,7 @@ msgstr "Kéo cho Đầy"
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.fit_method:'STRETCH'
 #. :src: bpy.types.SequencerToolSettings.fit_method:'STRETCH'
 msgid "Stretch image to fill the canvas"
-msgstr "Kéo ảnh cho đầy mặt sơn"
+msgstr "Kéo hình ảnh cho đầy mặt sơn"
 
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add.fit_method:'ORIGINAL'
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.fit_method:'ORIGINAL'
@@ -98783,7 +98783,7 @@ msgstr "Chẻ Ảnh"
 
 #. :src: bpy.types.SEQUENCER_OT_images_separate
 msgid "On image sequence strips, it returns a strip for each image"
-msgstr "Cho đoạn trình tự ảnh, nó chế tạo một đoạn cho mỗi ảnh"
+msgstr "Cho đoạn trình tự hình ảnh, nó chế tạo một đoạn cho mỗi hình ảnh"
 
 #. :src: bpy.types.SEQUENCER_OT_images_separate.length
 msgid "Length of each frame"
@@ -99087,7 +99087,7 @@ msgstr "Loại đoạn hiệu ứng được chi sẻ (nếu đoạn hoạt đ�
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.type:'DATA'
 msgid "Shared data (scene, image, sound, etc.)"
-msgstr "Dữ liệu được chia sẻ (cảnh, ảnh, âm thanh, v.v.)"
+msgstr "Dữ liệu được chia sẻ (cảnh, hình ảnh, âm thanh, v.v.)"
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.type:'EFFECT'
 msgid "Effect"
@@ -99405,7 +99405,7 @@ msgstr "Xóa Biến Hóa Đoạn"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_transform_clear
 msgid "Reset image transformation to default value"
-msgstr "Đặt lại biến hóa ảnh trở lại đến giá trị mặc định"
+msgstr "Đặt lại biến hóa hình ảnh trở lại đến giá trị mặc định"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_transform_clear.property
 #. :src: bpy.types.WM_OT_operator_pie_enum.prop_string
@@ -99444,15 +99444,15 @@ msgstr "Phương pháp vừa hóa"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_transform_fit.fit_method:'FIT'
 msgid "Scale image so fits in preview"
-msgstr "Phóng to ảnh cho vừa trong dự khán"
+msgstr "Phóng to hình ảnh cho vừa trong dự khán"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_transform_fit.fit_method:'FILL'
 msgid "Scale image so it fills preview completely"
-msgstr "Phóng to ảnh cho vừa đầy toàn bộ dự khán"
+msgstr "Phóng to hình ảnh cho vừa đầy toàn bộ dự khán"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_transform_fit.fit_method:'STRETCH'
 msgid "Stretch image so it fills preview"
-msgstr "Kéo ảnh cho vừa dự khán"
+msgstr "Kéo hình ảnh cho vừa dự khán"
 
 #. :src: bpy.types.SEQUENCER_OT_swap
 msgctxt "Operator"
@@ -102150,7 +102150,7 @@ msgstr "Sửa Tỉ Lệ Cạnh Ảnh"
 #. :src: bpy.types.UV_OT_sphere_project.correct_aspect
 #. :src: bpy.types.UV_OT_unwrap.correct_aspect
 msgid "Map UVs taking image aspect ratio into account"
-msgstr "Chiếu UV tùy tỉ lệ cạnh ảnh"
+msgstr "Chiếu UV tùy tỉ lệ cạnh hình ảnh"
 
 #. :src: bpy.types.UV_OT_cube_project.cube_size
 #: scripts/startup/bl_ui/properties_render.py:362
@@ -102289,11 +102289,11 @@ msgstr "Xuất cài đặt UV vào một tập tin EPS vectơ"
 
 #. :src: bpy.types.UV_OT_export_layout.mode:'PNG'
 msgid "PNG Image (.png)"
-msgstr "Ảnh PNG (.png)"
+msgstr "Hình Ảnh PNG (.png)"
 
 #. :src: bpy.types.UV_OT_export_layout.mode:'PNG'
 msgid "Export the UV layout to a bitmap image"
-msgstr "Xuất cài đặt UV vào một mảng ảnh"
+msgstr "Xuất cài đặt UV vào một mảng hình ảnh"
 
 #. :src: bpy.types.UV_OT_export_layout.modified
 msgid "Exports UVs from the modified mesh"
@@ -102358,7 +102358,7 @@ msgstr "Gói UV của mỗi mặt vào ranh giới UV"
 
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_APPLY_IMAGE
 msgid "New Image"
-msgstr "Ảnh Mới"
+msgstr "Hình Ảnh Mới"
 
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_APPLY_IMAGE
 msgid "Assign new images for every mesh (only one if Share Texture Space is enabled)"
@@ -102382,7 +102382,7 @@ msgstr "Hết Mặt"
 
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_IMG_PX_SIZE
 msgid "Width and height for the new image"
-msgstr "Bề Rộng và bề cao cho ảnh mới"
+msgstr "Bề Rộng và bề cao cho hình ảnh mới"
 
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_MARGIN_DIV
 msgid "Size of the margin as a division of the UV"
@@ -102478,7 +102478,7 @@ msgstr "UDIM Hoạt Động"
 
 #. :src: bpy.types.UV_OT_pack_islands.udim_source:'ACTIVE_UDIM'
 msgid "Pack islands to active UDIM image tile or UDIM grid tile where 2D cursor is located"
-msgstr "Ém hòn đảo đến ô của ảnh UDIM hoạt động hay ô của đồ thị UDIM tại vị trí của con trỏ 2D"
+msgstr "Ém hòn đảo đến ô của hình ảnh UDIM hoạt động hay ô của đồ thị UDIM tại vị trí của con trỏ 2D"
 
 #. :src: bpy.types.UV_OT_pin
 msgctxt "Operator"
@@ -102987,24 +102987,24 @@ msgstr "Tạo một Máy Quay Phim mới từ Mốc Bờ sự thật ảo"
 #. :src: bpy.types.VIEW3D_OT_background_image_add
 msgctxt "Operator"
 msgid "Add Background Image"
-msgstr "Thêm Ảnh Nền"
+msgstr "Thêm Hình Ảnh Nền"
 
 #. :src: bpy.types.VIEW3D_OT_background_image_add
 msgid "Add a new background image"
-msgstr "Thêm một ảnh nền mới"
+msgstr "Thêm một hình ảnh nền mới"
 
 #. :src: bpy.types.VIEW3D_OT_background_image_remove
 msgctxt "Operator"
 msgid "Remove Background Image"
-msgstr "Xóa Ảnh Nền"
+msgstr "Xóa Hình Ảnh Nền"
 
 #. :src: bpy.types.VIEW3D_OT_background_image_remove
 msgid "Remove a background image from the 3D view"
-msgstr "Xoá ảnh nền từ màn 3D"
+msgstr "Xoá hình ảnh nền từ màn 3D"
 
 #. :src: bpy.types.VIEW3D_OT_background_image_remove.index
 msgid "Background image index to remove"
-msgstr "Chỉ số của ảnh nền để xóa"
+msgstr "Chỉ số của hình ảnh nền để xóa"
 
 #. :src: bpy.types.VIEW3D_OT_bone_select_menu
 #. :src: bpy.types.VIEW3D_OT_select_menu
@@ -105104,7 +105104,7 @@ msgstr "Trì Hoãn Kết Xuất"
 
 #. :src: bpy.types.WM_OT_demo_mode_setup.display_render
 msgid "Time to display the rendered image before moving on (in seconds)"
-msgstr "Thời gian để hiển thị ảnh kết xuất trước làm tiếp (đơn vị giây)"
+msgstr "Thời gian để hiển thị hình ảnh kết xuất trước làm tiếp (đơn vị giây)"
 
 #. :src: bpy.types.WM_OT_demo_mode_setup.exit
 msgid "Run once and exit"
@@ -105384,7 +105384,7 @@ msgstr "Xuất vật liệu"
 
 #. :src: bpy.types.WM_OT_obj_export.export_materials
 msgid "Export MTL library. There must be a Principled-BSDF node for image textures to be exported to the MTL file"
-msgstr "Xuất thư Viện MTL. Yêu cầu có một giao điểm BSDF tổng quát để xuất ảnh chất liệu vào tập tin MTL"
+msgstr "Xuất thư Viện MTL. Yêu cầu có một giao điểm BSDF tổng quát để xuất hình ảnh chất liệu vào tập tin MTL"
 
 #. :src: bpy.types.WM_OT_obj_export.export_normals
 msgid "Export Normals"
@@ -106025,11 +106025,11 @@ msgstr "Đường dẫn của đặc tính để đặt màu tô của đồ đi
 
 #. :src: bpy.types.WM_OT_radial_control.image_id
 msgid "Image ID"
-msgstr "ID Ảnh"
+msgstr "ID Hình Ảnh"
 
 #. :src: bpy.types.WM_OT_radial_control.image_id
 msgid "Path of ID that is used to generate an image for the control"
-msgstr "Đường dẫn của ID được dùng để chế tạo một ảnh cho đồ điều khiển"
+msgstr "Đường dẫn của ID được dùng để chế tạo một hình ảnh cho đồ điều khiển"
 
 #. :src: bpy.types.WM_OT_radial_control.release_confirm
 msgid "Confirm On Release"
@@ -106355,7 +106355,7 @@ msgstr "Nhị Kênh"
 #. :src: bpy.types.Stereo3dDisplay.display_mode:'ANAGLYPH'
 #. :src: bpy.types.Stereo3dFormat.display_mode:'ANAGLYPH'
 msgid "Render views for left and right eyes as two differently filtered colors in a single image (anaglyph glasses are required)"
-msgstr "Kết xuất màn cho con mắt trái và phải có màu lọc khác nhau trong cùng một ảnh (yêu cầu có soi xanh/đỏ)"
+msgstr "Kết xuất màn cho con mắt trái và phải có màu lọc khác nhau trong cùng một hình ảnh (yêu cầu có soi xanh/đỏ)"
 
 #. :src: bpy.types.WM_OT_set_stereo_3d.display_mode:'INTERLACE'
 #. :src: bpy.types.Stereo3dDisplay.display_mode:'INTERLACE'
@@ -106367,7 +106367,7 @@ msgstr "Xen Kẽ"
 #. :src: bpy.types.Stereo3dDisplay.display_mode:'INTERLACE'
 #. :src: bpy.types.Stereo3dFormat.display_mode:'INTERLACE'
 msgid "Render views for left and right eyes interlaced in a single image (3D-ready monitor is required)"
-msgstr "Kết xuất màn cho con mắt trái và phải xen kẽ trong cùng một ảnh (yêu cầu màn hình hỗ trợ 3D)"
+msgstr "Kết xuất màn cho con mắt trái và phải xen kẽ trong cùng một hình ảnh (yêu cầu màn hình hỗ trợ 3D)"
 
 #. :src: bpy.types.WM_OT_set_stereo_3d.display_mode:'TIMESEQUENTIAL'
 #. :src: bpy.types.Stereo3dDisplay.display_mode:'TIMESEQUENTIAL'
@@ -106450,7 +106450,7 @@ msgstr "Mắt Lé Vào"
 #. :src: bpy.types.Stereo3dDisplay.use_sidebyside_crosseyed
 #. :src: bpy.types.Stereo3dFormat.use_sidebyside_crosseyed
 msgid "Right eye should see left image and vice versa"
-msgstr "Con mắt phải nên thấy ảnh trái và ngược lại"
+msgstr "Con mắt phải nên thấy hình ảnh trái và ngược lại"
 
 #. :src: bpy.types.WM_OT_splash
 msgctxt "Operator"
@@ -107339,19 +107339,19 @@ msgstr "Sơn Khắc Bút Sáp"
 #. :src: bpy.types.ImagePaint
 #. :src: bpy.types.ToolSettings.image_paint
 msgid "Image Paint"
-msgstr "Nước Sơn Ảnh"
+msgstr "Nước Sơn Hình Ảnh"
 
 #. :src: bpy.types.ImagePaint
 msgid "Properties of image and texture painting mode"
-msgstr "Đặc tính của chế độ sơn ảnh và chất liệu"
+msgstr "Đặc tính của chế độ sơn hình ảnh và chất liệu"
 
 #. :src: bpy.types.ImagePaint.canvas
 msgid "Image used as canvas"
-msgstr "Ảnh được làm mặt sơn"
+msgstr "Hình ảnh được làm mặt sơn"
 
 #. :src: bpy.types.ImagePaint.clone_image
 msgid "Image used as clone source"
-msgstr "Ảnh được làm nguồn sao chép"
+msgstr "Hình ảnh được làm nguồn sao chép"
 
 #. :src: bpy.types.ImagePaint.dither
 #: scripts/addons/cycles/ui.py:927
@@ -107385,7 +107385,7 @@ msgstr "Thiếu Khuôn Tô"
 
 #. :src: bpy.types.ImagePaint.missing_stencil
 msgid "Image Painting does not have a stencil"
-msgstr "Ảnh Sơn không có một khuôn tô"
+msgstr "Hình Ảnh Sơn không có một khuôn tô"
 
 #. :src: bpy.types.ImagePaint.missing_texture
 msgid "Missing Texture"
@@ -107393,7 +107393,7 @@ msgstr "Thiếu Chất Liệu"
 
 #. :src: bpy.types.ImagePaint.missing_texture
 msgid "Image Painting does not have a texture to paint on"
-msgstr "Ảnh Sơn chưa có một chất liệu để sơn lên trên"
+msgstr "Hình Ảnh Sơn chưa có một chất liệu để sơn lên trên"
 
 #. :src: bpy.types.ImagePaint.missing_uvs
 msgid "Missing UVs"
@@ -107409,11 +107409,11 @@ msgstr "Chế độ thao tác cho sơn kiểu chiều đồ"
 
 #. :src: bpy.types.ImagePaint.mode:'MATERIAL'
 msgid "Detect image slots from the material"
-msgstr "Phát hiện khe ảnh từ vật liệu"
+msgstr "Phát hiện khe hình ảnh từ vật liệu"
 
 #. :src: bpy.types.ImagePaint.mode:'IMAGE'
 msgid "Set image for texture painting directly"
-msgstr "Đặt ảnh cho được sơn chất liệu trực tiếp"
+msgstr "Đặt hình ảnh cho được sơn chất liệu trực tiếp"
 
 #. :src: bpy.types.ImagePaint.screen_grab_size
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1217
@@ -107443,11 +107443,11 @@ msgstr "Màu khuôn tô trong màn chiếu"
 #. :src: bpy.types.ImagePaint.stencil_image
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:644
 msgid "Stencil Image"
-msgstr "Ảnh Khuôn Tô"
+msgstr "Hình Ảnh Khuôn Tô"
 
 #. :src: bpy.types.ImagePaint.stencil_image
 msgid "Image used as stencil"
-msgstr "Ảnh được làm khuôn tô"
+msgstr "Hình ảnh được làm khuôn tô"
 
 #. :src: bpy.types.ImagePaint.use_backface_culling
 msgid "Cull"
@@ -107693,7 +107693,7 @@ msgstr "Đặc tính của chế độ sơn"
 
 #. :src: bpy.types.PaintModeSettings.canvas_image
 msgid "Image used as as painting target"
-msgstr "Ảnh làm mục tiêu sơn"
+msgstr "Hình ảnh làm mục tiêu sơn"
 
 #. :src: bpy.types.PaintModeSettings.canvas_source
 msgid "Source to select canvas from"
@@ -108256,7 +108256,7 @@ msgstr "Biên Tập UV"
 
 #. :src: bpy.types.IMAGE_PT_paint_clone
 msgid "Clone from Image/UV Map"
-msgstr "Bản sao từ Ảnh/Bản Đồ UV"
+msgstr "Bản sao từ Hình Ảnh/Bản Đồ UV"
 
 #. :src: bpy.types.IMAGE_PT_paint_color
 #. :src: bpy.types.VIEW3D_PT_tools_brush_color
@@ -109038,7 +109038,7 @@ msgstr "Siêu Dữ Liệu"
 
 #. :src: bpy.types.RENDER_PT_stamp_burn
 msgid "Burn Into Image"
-msgstr "Cháy Vào Ảnh"
+msgstr "Cháy Vào Hình Ảnh"
 
 #. :src: bpy.types.RENDER_PT_stamp_note
 #: source/blender/blenkernel/intern/gpencil.c:680
@@ -112066,7 +112066,7 @@ msgstr "MPlayer"
 
 #. :src: bpy.types.PreferencesFilePaths.animation_player_preset:'MPLAYER'
 msgid "Media player for video and PNG/JPEG/SGI image sequences"
-msgstr "Bộ hát phim cho video và trình tử ảnh PNG/JPEG/SGI"
+msgstr "Bộ hát phim cho video và trình tử hình ảnh PNG/JPEG/SGI"
 
 #. :src: bpy.types.PreferencesFilePaths.animation_player_preset:'CUSTOM'
 msgid "Custom animation player executable path"
@@ -112134,11 +112134,11 @@ msgstr "Đường dẫn đến thư mục '/branches' (các nhánh) của svn-tr
 #: scripts/startup/bl_ui/space_time.py:250
 #: scripts/startup/bl_ui/space_userpref.py:1331
 msgid "Image Editor"
-msgstr "Trình Biên Soạn Ảnh"
+msgstr "Trình Biên Soạn Hình Ảnh"
 
 #. :src: bpy.types.PreferencesFilePaths.image_editor
 msgid "Path to an image editor"
-msgstr "Đường dẫn đến một ứng dụng trình biên soạn ảnh"
+msgstr "Đường dẫn đến một ứng dụng trình biên soạn hình ảnh"
 
 #. :src: bpy.types.PreferencesFilePaths.recent_files
 #: scripts/startup/bl_operators/wm.py:3089
@@ -112920,7 +112920,7 @@ msgstr "Hạn chế kích cỡ chất liệu cho tiết kiệm bộ nhớ"
 #. :src: bpy.types.PreferencesSystem.image_draw_method
 #: scripts/startup/bl_ui/space_userpref.py:732
 msgid "Image Display Method"
-msgstr "Phương Pháp Hiển Thị Ảnh"
+msgstr "Phương Pháp Hiển Thị Hình Ảnh"
 
 #. :src: bpy.types.PreferencesSystem.image_draw_method
 msgid "Method used for displaying images on the screen"
@@ -112928,7 +112928,7 @@ msgstr "Phương pháp cho chiếu ảnh trên màn"
 
 #. :src: bpy.types.PreferencesSystem.image_draw_method:'AUTO'
 msgid "Automatically choose method based on GPU and image"
-msgstr "Tự động chọn phương pháp cơ sở GPU và ảnh"
+msgstr "Tự động chọn phương pháp cơ sở GPU và hình ảnh"
 
 #. :src: bpy.types.PreferencesSystem.image_draw_method:'2DTEXTURE'
 msgid "2D Texture"
@@ -112936,7 +112936,7 @@ msgstr "Chất Liệu 2D"
 
 #. :src: bpy.types.PreferencesSystem.image_draw_method:'2DTEXTURE'
 msgid "Use CPU for display transform and display image with 2D texture"
-msgstr "Dùng CPU cho biến hóa hiển thị và ảnh hiển thị có chất liệu 2D"
+msgstr "Dùng CPU cho biến hóa hiển thị và hình ảnh hiển thị có chất liệu 2D"
 
 #. :src: bpy.types.PreferencesSystem.image_draw_method:'GLSL'
 msgid "GLSL"
@@ -112944,7 +112944,7 @@ msgstr "GLSL"
 
 #. :src: bpy.types.PreferencesSystem.image_draw_method:'GLSL'
 msgid "Use GLSL shaders for display transform and display image with 2D texture"
-msgstr "Dùng bộ tô sắc GLSL cho biến hóa hiển thị và ảnh hiển thị có chất liệu 2D"
+msgstr "Dùng bộ tô sắc GLSL cho biến hóa hiển thị và hình ảnh hiển thị có chất liệu 2D"
 
 #. :src: bpy.types.PreferencesSystem.legacy_compute_device_type
 msgid "Legacy Compute Device Type"
@@ -113032,7 +113032,7 @@ msgstr "Đặt đại lý bằng tay"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_proxy_setup:'AUTOMATIC'
 msgid "Build proxies for added movie and image strips in each preview size"
-msgstr "Xây đại lý cho phim và dãy ảnh được thêm vào từng khổ dự khán"
+msgstr "Xây đại lý cho phim và dãy hình ảnh được thêm vào từng khổ dự khán"
 
 #. :src: bpy.types.PreferencesSystem.solid_lights
 #. :src: bpy.types.StudioLight.solid_lights
@@ -113520,11 +113520,11 @@ msgstr "Ảnh được kết xuất nhưng không thay đổi giao diện ngư�
 
 #. :src: bpy.types.PreferencesView.render_display_type:'SCREEN'
 msgid "Images are rendered in a maximized Image Editor"
-msgstr "Ảnh được kết xuất trong Trình Biên Soạn Ảnh toàn màn"
+msgstr "Hình Ảnh được kết xuất trong Trình Biên Soạn Hình Ảnh toàn màn"
 
 #. :src: bpy.types.PreferencesView.render_display_type:'AREA'
 msgid "Images are rendered in an Image Editor"
-msgstr "Ảnh được kết xuất trong một ứng dụng Biên Tập Ảnh"
+msgstr "Hình Ảnh được kết xuất trong một ứng dụng Biên Tập Hình Ảnh"
 
 #. :src: bpy.types.PreferencesView.render_display_type:'WINDOW'
 msgid "Images are rendered in a new window"
@@ -114399,7 +114399,7 @@ msgstr "Chứa Lại Vòng Bớt Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_store_passes
 msgid "Store the denoising feature passes and the noisy image. The passes adapt to the denoiser selected for rendering"
-msgstr "Chứa các vòng bớt nhiễu đặc trưng và ảnh có nhiễu. Các vòng ứnh phố với bộ bớt nhiễu được chọn cho kết xuất"
+msgstr "Chứa các vòng bớt nhiễu đặc trưng và hình ảnh có nhiễu. Các vòng ứnh phố với bộ bớt nhiễu được chọn cho kết xuất"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.pass_debug_sample_count
 msgid "Debug Sample Count"
@@ -114417,7 +114417,7 @@ msgstr "Dùng Khử Nhiễu"
 #. :src: bpy.types.CyclesRenderLayerSettings.use_denoising
 #. :src: bpy.types.CyclesRenderSettings.use_denoising
 msgid "Denoise the rendered image"
-msgstr "Khử nhiễu trong ảnh kết xuất"
+msgstr "Khử nhiễu trong hình ảnh kết xuất"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.use_pass_shadow_catcher
 msgid "Pass containing shadows and light which is to be multiplied into backdrop"
@@ -114511,7 +114511,7 @@ msgstr "Tụ Quang Phản Xạ"
 
 #. :src: bpy.types.CyclesRenderSettings.caustics_reflective
 msgid "Use reflective caustics, resulting in a brighter image (more noise but added realism)"
-msgstr "Dùng tụ quang phản xạ, kết qủa là một ảnh sáng hơn (nhiễu hơn xem thực tế hơn) "
+msgstr "Dùng tụ quang phản xạ, kết qủa là một hình ảnh sáng hơn (nhiễu hơn xem thực tế hơn) "
 
 #. :src: bpy.types.CyclesRenderSettings.caustics_refractive
 msgid "Refractive Caustics"
@@ -114519,7 +114519,7 @@ msgstr "Tụ Quang Khúc Xạ"
 
 #. :src: bpy.types.CyclesRenderSettings.caustics_refractive
 msgid "Use refractive caustics, resulting in a brighter image (more noise but added realism)"
-msgstr "Dùng tụ quang khúc xạ, kết qủa là một ảnh sáng hơn (nhiễu hơn xem thực tế hơn)"
+msgstr "Dùng tụ quang khúc xạ, kết qủa là một hình ảnh sáng hơn (nhiễu hơn xem thực tế hơn)"
 
 #. :src: bpy.types.CyclesRenderSettings.debug_bvh_layout
 msgid "BVH Layout"
@@ -114629,7 +114629,7 @@ msgstr "Bộ Bớt Nhiễu"
 
 #. :src: bpy.types.CyclesRenderSettings.denoiser
 msgid "Denoise the image with the selected denoiser. For denoising the image after rendering"
-msgstr "Bớt nhiễu ảnh bằng bộ bớt nhiễu được chọn. Cho bớt nhiễu sau kết xuất"
+msgstr "Bớt nhiễu hình ảnh bằng bộ bớt nhiễu được chọn. Cho bớt nhiễu sau kết xuất"
 
 #. :src: bpy.types.CyclesRenderSettings.denoising_input_passes
 msgid "Denoising Input Passes"
@@ -114808,7 +114808,7 @@ msgstr "Dùng tính năng thí nghiệm và chưa hoàn thành mà có lẽ bị
 
 #. :src: bpy.types.CyclesRenderSettings.film_exposure
 msgid "Image brightness scale"
-msgstr "Giai điệu độ sáng ảnh"
+msgstr "Giai điệu độ sáng hình ảnh"
 
 #. :src: bpy.types.CyclesRenderSettings.film_transparent_glass
 #: scripts/addons/cycles/ui.py:605
@@ -114961,7 +114961,7 @@ msgstr "Bộ Bớt Nhiễu Màn Chiếu"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_denoiser
 msgid "Denoise the image after each preview update with the selected denoiser"
-msgstr "Bớt nhiễu ảnh sau mỗi khi nâng cấp dự khán bằng bộ bớt nhiễu được chọn"
+msgstr "Bớt nhiễu hình ảnh sau mỗi khi nâng cấp dự khán bằng bộ bớt nhiễu được chọn"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_denoising_input_passes
 msgid "Viewport Denoising Input Passes"
@@ -115262,7 +115262,7 @@ msgstr "Dùng Khử Nhiễu Của Màn Chiếu"
 
 #. :src: bpy.types.CyclesRenderSettings.use_preview_denoising
 msgid "Denoise the image in the 3D viewport"
-msgstr "Bớt nhiễu của ảnh trong màn chiếu 3D"
+msgstr "Bớt nhiễu của hình ảnh trong màn chiếu 3D"
 
 #. :src: bpy.types.CyclesRenderSettings.volume_bounces
 msgid "Volume Bounces"
@@ -116343,7 +116343,7 @@ msgstr "Số lượng mẫu vật cho che khuất bao quanh khi nướng từ đ
 
 #. :src: bpy.types.RenderSettings.bake_type
 msgid "Choose shading information to bake into the image"
-msgstr "Chọn thông tin tô sắc cho nướng vào ảnh"
+msgstr "Chọn thông tin tô sắc cho nướng vào hình ảnh"
 
 #. :src: bpy.types.RenderSettings.bake_type:'NORMALS'
 msgid "Bake normals"
@@ -116403,7 +116403,7 @@ msgstr "Cường Độ Đẩu Động"
 
 #. :src: bpy.types.RenderSettings.dither_intensity
 msgid "Amount of dithering noise added to the rendered image to break up banding"
-msgstr "Mức nhiễu đẩu động thêm vào ảnh kết xuất cho phá vành"
+msgstr "Mức nhiễu đẩu động thêm vào hình ảnh kết xuất cho phá vành"
 
 #. :src: bpy.types.RenderSettings.engine
 msgid "Engine"
@@ -116601,11 +116601,11 @@ msgstr "Phần trăm của độ phân giải kết xuất"
 
 #. :src: bpy.types.RenderSettings.resolution_x
 msgid "Number of horizontal pixels in the rendered image"
-msgstr "Số lượng điểm ảnh ngan (rộng) của ảnh kết xuất"
+msgstr "Số lượng điểm ảnh ngan (rộng) của hình ảnh kết xuất"
 
 #. :src: bpy.types.RenderSettings.resolution_y
 msgid "Number of vertical pixels in the rendered image"
-msgstr "Số lượng điểm ảnh dọc (cao) của ảnh kết xuất"
+msgstr "Số lượng điểm ảnh dọc (cao) của hình ảnh kết xuất"
 
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview
 msgid "Sequencer Preview Shading"
@@ -116918,7 +116918,7 @@ msgstr "Đóng Dấu"
 
 #. :src: bpy.types.RenderSettings.use_stamp
 msgid "Render the stamp info text in the rendered image"
-msgstr "Kết xuất thông tin văn bản đóng dấu trong ảnh kết xuất"
+msgstr "Kết xuất thông tin văn bản đóng dấu trong hình ảnh kết xuất"
 
 #. :src: bpy.types.RenderSettings.use_stamp_camera
 msgid "Stamp Camera"
@@ -116926,7 +116926,7 @@ msgstr "Đóng Dấu Máy Quay Phim"
 
 #. :src: bpy.types.RenderSettings.use_stamp_camera
 msgid "Include the name of the active camera in image metadata"
-msgstr "Lưu tên của máy quay phim hoạt động trong trong siêu dữ liệu của ảnh"
+msgstr "Lưu tên của máy quay phim hoạt động trong trong siêu dữ liệu của hình ảnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_date
 msgid "Stamp Date"
@@ -116934,7 +116934,7 @@ msgstr "Đóng Dấu Ngày Tháng"
 
 #. :src: bpy.types.RenderSettings.use_stamp_date
 msgid "Include the current date in image/video metadata"
-msgstr "Gồm ngày tháng năm hiện tại trong siêu dữ liệu của ảnh/video"
+msgstr "Gồm ngày tháng năm hiện tại trong siêu dữ liệu của hình ảnh/video"
 
 #. :src: bpy.types.RenderSettings.use_stamp_filename
 msgid "Stamp Filename"
@@ -116942,7 +116942,7 @@ msgstr "Đóng Dấu Tên Tập Tin"
 
 #. :src: bpy.types.RenderSettings.use_stamp_filename
 msgid "Include the .blend filename in image/video metadata"
-msgstr "Gồm tên tập tin .blend trong siêu dữ liệu của ảnh/video"
+msgstr "Gồm tên tập tin .blend trong siêu dữ liệu của hình ảnh/video"
 
 #. :src: bpy.types.RenderSettings.use_stamp_frame
 #. :src: bpy.types.RenderSettings.use_stamp_frame_range
@@ -116951,11 +116951,11 @@ msgstr "Đóng Dấu Bức Ảnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_frame
 msgid "Include the frame number in image metadata"
-msgstr "Lưu số bức ảnh trong siêu dữ liệu của ảnh"
+msgstr "Lưu số bức ảnh trong siêu dữ liệu của hình ảnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_frame_range
 msgid "Include the rendered frame range in image/video metadata"
-msgstr "Gồm phạm vi bức ảnh được kết xuất trong siêu dữ liệu của ảnh/video"
+msgstr "Gồm phạm vi bức ảnh được kết xuất trong siêu dữ liệu của hình ảnh/video"
 
 #. :src: bpy.types.RenderSettings.use_stamp_hostname
 msgid "Stamp Hostname"
@@ -116979,7 +116979,7 @@ msgstr "Đóng Dấu Thấu Kính"
 
 #. :src: bpy.types.RenderSettings.use_stamp_lens
 msgid "Include the active camera's lens in image metadata"
-msgstr "Lưu thấu kính của máy quay phim hoạt động trong siêu dữ liệu của ảnh"
+msgstr "Lưu thấu kính của máy quay phim hoạt động trong siêu dữ liệu của hình ảnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_marker
 msgid "Stamp Marker"
@@ -116987,7 +116987,7 @@ msgstr "Đóng Dấu Ký Hiệu"
 
 #. :src: bpy.types.RenderSettings.use_stamp_marker
 msgid "Include the name of the last marker in image metadata"
-msgstr "Lưu tên của ký hiệu cuối cùng trong siêu dữ liệu của ảnh"
+msgstr "Lưu tên của ký hiệu cuối cùng trong siêu dữ liệu của hình ảnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_memory
 msgid "Stamp Peak Memory"
@@ -116995,11 +116995,11 @@ msgstr "Đóng Dấu Bộ Nhớ Tốc Đỉnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_memory
 msgid "Include the peak memory usage in image metadata"
-msgstr "Lưu số lượng bộ nhớ tốc đỉnh được sử dụng trong siêu dữ liệu ảnh"
+msgstr "Lưu số lượng bộ nhớ tốc đỉnh được sử dụng trong siêu dữ liệu hình ảnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_note
 msgid "Include a custom note in image/video metadata"
-msgstr "Gồm một ghi chú tùy chọn trong siêu dữ liệu của ảnh/video"
+msgstr "Gồm một ghi chú tùy chọn trong siêu dữ liệu của hình ảnh/video"
 
 #. :src: bpy.types.RenderSettings.use_stamp_render_time
 msgid "Stamp Render Time"
@@ -117007,7 +117007,7 @@ msgstr "Đóng Dấu Thời Gian Kết Xuất"
 
 #. :src: bpy.types.RenderSettings.use_stamp_render_time
 msgid "Include the render time in image metadata"
-msgstr "Gồm thời gian kết xuất trong siêu dữ liệu của ảnh"
+msgstr "Gồm thời gian kết xuất trong siêu dữ liệu của hình ảnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_scene
 msgid "Stamp Scene"
@@ -117015,7 +117015,7 @@ msgstr "Đóng Dấu Cảnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_scene
 msgid "Include the name of the active scene in image/video metadata"
-msgstr "Gồm tên của cảnh hoạt động trong siêu dữ liệu của ảnh/video"
+msgstr "Gồm tên của cảnh hoạt động trong siêu dữ liệu của hình ảnh/video"
 
 #. :src: bpy.types.RenderSettings.use_stamp_sequencer_strip
 msgid "Stamp Sequence Strip"
@@ -117023,7 +117023,7 @@ msgstr "Đóng Dấu Đoạn Trình Tự"
 
 #. :src: bpy.types.RenderSettings.use_stamp_sequencer_strip
 msgid "Include the name of the foreground sequence strip in image metadata"
-msgstr "Gồm tên của đoạn trình tự cảnh trước trong siêu dữ liệu của ảnh"
+msgstr "Gồm tên của đoạn trình tự cảnh trước trong siêu dữ liệu của hình ảnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_time
 msgid "Stamp Time"
@@ -117031,7 +117031,7 @@ msgstr "Đóng Dấu Thời Gian"
 
 #. :src: bpy.types.RenderSettings.use_stamp_time
 msgid "Include the rendered frame timecode as HH:MM:SS.FF in image metadata"
-msgstr "Gồm mã thời gian bức ảnh kết xuất kiểu HH:MM:SS.FF (giờ:phút:giây.số bức ảnh) trong siêu dữ liệu của ảnh"
+msgstr "Gồm mã thời gian bức ảnh kết xuất kiểu HH:MM:SS.FF (giờ:phút:giây.số bức ảnh) trong siêu dữ liệu của hình ảnh"
 
 #. :src: bpy.types.RenderSettings.views_format
 msgid "Setup Stereo Mode"
@@ -117069,7 +117069,7 @@ msgstr "Sưu tập lớp kết xuất"
 #. :src: bpy.types.RenderSlots.active
 #. :src: bpy.types.RenderSlots.active_index
 msgid "Active render slot of the image"
-msgstr "Khe kết xuất hoạt động của ảnh"
+msgstr "Khe kết xuất hoạt động của hình ảnh"
 
 #. :src: bpy.types.RenderView
 msgid "Render View"
@@ -117891,7 +117891,7 @@ msgstr "Phương Pháp Khử Răng Cưa"
 
 #. :src: bpy.types.SceneDisplay.render_aa
 msgid "Method of anti-aliasing when rendering final image"
-msgstr "Phương pháp khử răng cưa khi kết xuất ảnh cuối"
+msgstr "Phương pháp khử răng cưa khi kết xuất hình ảnh cuối"
 
 #. :src: bpy.types.SceneDisplay.shading
 #. :src: bpy.types.SpaceView3D.shading
@@ -118306,7 +118306,7 @@ msgstr "Bật hiệu ứng mờ hóa (chỉ cho màn máy quay phim)"
 
 #. :src: bpy.types.SceneEEVEE.use_overscan
 msgid "Internally render past the image border to avoid screen-space effects disappearing"
-msgstr "Nội bộ kết xuất ở ra ngoài ranh giới ảnh để tránh hiệu ứng trong không gian màn biến mất"
+msgstr "Nội bộ kết xuất ở ra ngoài ranh giới hình ảnh để tránh hiệu ứng trong không gian màn biến mất"
 
 #. :src: bpy.types.SceneEEVEE.use_shadow_high_bitdepth
 msgid "High Bit Depth"
@@ -118418,7 +118418,7 @@ msgstr "Ngưỡng Chống Răng Cưa"
 
 #. :src: bpy.types.SceneGpencil.antialias_threshold
 msgid "Threshold for edge detection algorithm (higher values might over-blur some part of the image)"
-msgstr "Ngưỡng cho giải thuật phát hiện cạnh (giá trị cao hơn có lẽ mờ hóa vài phần của ảnh) "
+msgstr "Ngưỡng cho giải thuật phát hiện cạnh (giá trị cao hơn có lẽ mờ hóa vài phần của hình ảnh) "
 
 #. :src: bpy.types.SceneObjects
 msgid "Scene Objects"
@@ -118462,19 +118462,19 @@ msgstr "Tắt hay bật màn kết xuất"
 
 #. :src: bpy.types.Scopes
 msgid "Scopes for statistical view of an image"
-msgstr "Kế hiển thị thống kê của ảnh"
+msgstr "Kế hiển thị thống kê của hình ảnh"
 
 #. :src: bpy.types.Scopes.accuracy
 msgid "Proportion of original image source pixel lines to sample"
-msgstr "Tỉ số của số hàng ảnh nguồn ban đầu để lấy mẫu vật"
+msgstr "Tỉ số của số hàng hình ảnh nguồn ban đầu để lấy mẫu vật"
 
 #. :src: bpy.types.Scopes.histogram
 msgid "Histogram for viewing image statistics"
-msgstr "Biểu đồ cho hiển thị thống kê ảnh"
+msgstr "Biểu đồ cho hiển thị thống kê hình ảnh"
 
 #. :src: bpy.types.Scopes.use_full_resolution
 msgid "Sample every pixel of the image"
-msgstr "Lấy mẫu vật tại mỗi điểm ảnh của ảnh"
+msgstr "Lấy mẫu vật tại mỗi điểm ảnh của hình ảnh"
 
 #. :src: bpy.types.Scopes.vectorscope_alpha
 msgid "Vectorscope Opacity"
@@ -118617,7 +118617,7 @@ msgstr "Loại"
 #. :src: bpy.types.Sequence.type:'IMAGE'
 msgctxt "Sequence"
 msgid "Image"
-msgstr "Ảnh"
+msgstr "Hình Ảnh"
 
 #. :src: bpy.types.Sequence.type:'META'
 msgctxt "Sequence"
@@ -119079,7 +119079,7 @@ msgstr "Trình Tự Màu"
 
 #. :src: bpy.types.ColorSequence
 msgid "Sequence strip creating an image filled with a single color"
-msgstr "Đoạn trình tự đang chế tạo một ảnh chỉ có một màu toàn ảnh"
+msgstr "Đoạn trình tự đang chế tạo một hình ảnh chỉ có một màu toàn hình ảnh"
 
 #. :src: bpy.types.ColorSequence.color
 msgid "Effect Strip color"
@@ -119261,7 +119261,7 @@ msgstr "Lề Hộp"
 
 #. :src: bpy.types.TextSequence.box_margin
 msgid "Box margin as factor of image width"
-msgstr "Lề hệp là tỉ số của bề rộng ảnh"
+msgstr "Lề hệp là tỉ số của bề rộng hình ảnh"
 
 #. :src: bpy.types.TextSequence.color
 msgid "Text color"
@@ -119540,7 +119540,7 @@ msgstr "Trình Tự Cảnh"
 
 #. :src: bpy.types.SceneSequence
 msgid "Sequence strip to used the rendered image of a scene"
-msgstr "Đoán trình tự cảnh dùng cho kết xuất ảnh của một cảnh"
+msgstr "Đoán trình tự cảnh dùng cho kết xuất hình ảnh của một cảnh"
 
 #. :src: bpy.types.SceneSequence.scene
 msgid "Scene that this sequence uses"
@@ -119829,7 +119829,7 @@ msgstr "Chứa Cuối Cùng"
 
 #. :src: bpy.types.SequenceEditor.use_cache_final
 msgid "Cache final image for each frame"
-msgstr "Chứa ảnh cuối cùng cho mỗi bức ảnh"
+msgstr "Chứa hình ảnh cuối cùng cho mỗi bức ảnh"
 
 #. :src: bpy.types.SequenceEditor.use_cache_preprocessed
 msgid "Cache Pre-processed"
@@ -119877,7 +119877,7 @@ msgstr "Bề Cao Ban Đầu"
 
 #. :src: bpy.types.SequenceElement.orig_height
 msgid "Original image height"
-msgstr "Bề cao ban đầu của ảnh"
+msgstr "Bề cao ban đầu của hình ảnh"
 
 #. :src: bpy.types.SequenceElement.orig_width
 msgid "Orig Width"
@@ -119885,7 +119885,7 @@ msgstr "Bề Rộng Ban Đầu"
 
 #. :src: bpy.types.SequenceElement.orig_width
 msgid "Original image width"
-msgstr "Bề rộng ban đầu của ảnh"
+msgstr "Bề rộng ban đầu của hình ảnh"
 
 #. :src: bpy.types.SequenceElements
 msgid "Collection of SequenceElement"
@@ -120097,7 +120097,7 @@ msgstr "Tham số biến hóa cho một đoạn trình tự"
 
 #. :src: bpy.types.SequenceTransform.filter
 msgid "Type of filter to use for image transformation"
-msgstr "Loại bộ lọc dùng cho biến hóa ảnh"
+msgstr "Loại bộ lọc dùng cho biến hóa hình ảnh"
 
 #. :src: bpy.types.SequenceTransform.offset_x
 msgid "Move along X axis"
@@ -120109,11 +120109,11 @@ msgstr "Di chuyển hướng trục Y"
 
 #. :src: bpy.types.SequenceTransform.origin
 msgid "Origin of image for transformation"
-msgstr "Gốc tọa độ cho biến hóa ảnh"
+msgstr "Gốc tọa độ cho biến hóa hình ảnh"
 
 #. :src: bpy.types.SequenceTransform.rotation
 msgid "Rotate around image center"
-msgstr "Xoay quanh trung tâm ảnh"
+msgstr "Xoay quanh trung tâm hình ảnh"
 
 #. :src: bpy.types.SequenceTransform.scale_x
 msgid "Scale along X axis"
@@ -120148,7 +120148,7 @@ msgstr "Hiện lời ghi chú cho màn này"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_image_outline
 msgid "Image Outline"
-msgstr "Nét Ngoài Ảnh"
+msgstr "Nét Ngoài Hình Ảnh"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_metadata
 #. :src: bpy.types.SpaceClipEditor.show_metadata
@@ -120477,11 +120477,11 @@ msgstr "Lật hiệu ứng"
 
 #. :src: bpy.types.ShaderFxFlip.use_flip_x
 msgid "Flip image horizontally"
-msgstr "Lật ảnh ngang"
+msgstr "Lật hình ảnh ngang"
 
 #. :src: bpy.types.ShaderFxFlip.use_flip_y
 msgid "Flip image vertically"
-msgstr "Lật ảnh dọc"
+msgstr "Lật hình ảnh dọc"
 
 #. :src: bpy.types.ShaderFxGlow
 msgid "Glow Effect"
@@ -120662,7 +120662,7 @@ msgstr "Đối tượng để xác định trung tâm vị trí"
 
 #. :src: bpy.types.ShaderFxSwirl.use_transparent
 msgid "Make image transparent outside of radius"
-msgstr "Làm ảnh trong suốt ở ngoài bán kính"
+msgstr "Làm hình ảnh trong suốt ở ngoài bán kính"
 
 #. :src: bpy.types.ShaderFxWave
 msgid "Wave Deformation Effect"
@@ -121207,7 +121207,7 @@ msgstr "Hiện kênh độ đục của mặt nạ"
 #. :src: bpy.types.SpaceClipEditor.mask_overlay_mode:'COMBINED'
 #. :src: bpy.types.SpaceImageEditor.mask_overlay_mode:'COMBINED'
 msgid "Combine space background image with the mask"
-msgstr "Gồm ảnh nền không gian với mặt nạ"
+msgstr "Gồm hình ảnh nền không gian với mặt nạ"
 
 #. :src: bpy.types.SpaceClipEditor.mode
 #. :src: bpy.types.SpaceDopeSheetEditor.mode
@@ -121966,11 +121966,11 @@ msgstr "Chỉ hiện và biên tập tay cầm của bức ảnh mẫu được 
 
 #. :src: bpy.types.SpaceImageEditor
 msgid "Space Image Editor"
-msgstr "Trình Biên Soạn Ảnh Không Gian"
+msgstr "Trình Biên Soạn Hình Ảnh Không Gian"
 
 #. :src: bpy.types.SpaceImageEditor
 msgid "Image and UV editor space data"
-msgstr "Dữ liệu của trình biên soạn không gian và ảnh UV"
+msgstr "Dữ liệu của trình biên soạn không gian và hình ảnh UV"
 
 #. :src: bpy.types.SpaceImageEditor.display_channels
 #. :src: bpy.types.SpaceNodeEditor.backdrop_channels
@@ -121980,7 +121980,7 @@ msgstr "Hiển Thị Kênh"
 
 #. :src: bpy.types.SpaceImageEditor.display_channels
 msgid "Channels of the image to display"
-msgstr "Các kênh của ảnh để hiển thị"
+msgstr "Các kênh của hình ảnh để hiển thị"
 
 #. :src: bpy.types.SpaceImageEditor.display_channels:'COLOR_ALPHA'
 #. :src: bpy.types.SpaceNodeEditor.backdrop_channels:'COLOR_ALPHA'
@@ -121992,13 +121992,13 @@ msgstr "Màu Và Độ Đục"
 #. :src: bpy.types.SpaceNodeEditor.backdrop_channels:'COLOR_ALPHA'
 #. :src: bpy.types.SpaceSequenceEditor.preview_channels:'COLOR_ALPHA'
 msgid "Display image with RGB colors and alpha transparency"
-msgstr "Hiển thị ảnh bằng màu RGB và độ đục"
+msgstr "Hiển thị hình ảnh bằng màu RGB và độ đục"
 
 #. :src: bpy.types.SpaceImageEditor.display_channels:'COLOR'
 #. :src: bpy.types.SpaceNodeEditor.backdrop_channels:'COLOR'
 #. :src: bpy.types.SpaceSequenceEditor.preview_channels:'COLOR'
 msgid "Display image with RGB colors"
-msgstr "Hiển thị ảnh bằng màu RGB"
+msgstr "Hiển thị hình ảnh bằng màu RGB"
 
 #. :src: bpy.types.SpaceImageEditor.display_channels:'ALPHA'
 #. :src: bpy.types.SpaceNodeEditor.backdrop_channels:'ALPHA'
@@ -122011,7 +122011,7 @@ msgstr "Đệm Z"
 
 #. :src: bpy.types.SpaceImageEditor.display_channels:'Z_BUFFER'
 msgid "Display Z-buffer associated with image (mapped from camera clip start to end)"
-msgstr "Hiển Thị đệm Z của ảnh (ánh xạ từ độ sâu bắt đầu cắt đến kết thúc của máy quay phim)"
+msgstr "Hiển Thị đệm Z của hình ảnh (ánh xạ từ độ sâu bắt đầu cắt đến kết thúc của máy quay phim)"
 
 #. :src: bpy.types.SpaceImageEditor.grease_pencil
 msgid "Grease pencil data for this space"
@@ -122020,7 +122020,7 @@ msgstr "Dữ liệu bút sáp cho không gian này"
 #. :src: bpy.types.SpaceImageEditor.mode:'VIEW'
 #. :src: bpy.types.SpaceImageEditor.ui_mode:'VIEW'
 msgid "View the image"
-msgstr "Hiển thị ảnh"
+msgstr "Hiển thị hình ảnh"
 
 #. :src: bpy.types.SpaceImageEditor.mode:'UV'
 #. :src: bpy.types.SpaceImageEditor.uv_editor
@@ -122034,7 +122034,7 @@ msgstr "Biên tập UV trong chế độ biên tập mạng lưới"
 #. :src: bpy.types.SpaceImageEditor.mode:'PAINT'
 #. :src: bpy.types.SpaceImageEditor.ui_mode:'PAINT'
 msgid "2D image painting mode"
-msgstr "Chế độ sơn ảnh 2D"
+msgstr "Chế độ sơn hình ảnh 2D"
 
 #. :src: bpy.types.SpaceImageEditor.mode:'MASK'
 #. :src: bpy.types.SpaceImageEditor.ui_mode:'MASK'
@@ -122052,7 +122052,7 @@ msgstr "Cài Đặt Lớp Che"
 #. :src: bpy.types.SpaceImageEditor.overlay
 #. :src: bpy.types.SpaceImageOverlay
 msgid "Settings for display of overlays in the UV/Image editor"
-msgstr "Cài đặt cho hiển thị các lớp che trong trình biên soạn UV/Ảnh"
+msgstr "Cài đặt cho hiển thị các lớp che trong trình biên soạn UV/Hình Ảnh"
 
 #. :src: bpy.types.SpaceImageEditor.pivot_point
 msgid "Rotation/Scaling Pivot"
@@ -122078,7 +122078,7 @@ msgstr "Màu mẫu được lấy từ một đường"
 
 #. :src: bpy.types.SpaceImageEditor.scopes
 msgid "Scopes to visualize image statistics"
-msgstr "Các kế cho hiển thị thông kế ảnh"
+msgstr "Các kế cho hiển thị thông kế hình ảnh"
 
 #. :src: bpy.types.SpaceImageEditor.show_gizmo
 #. :src: bpy.types.SpaceSequenceEditor.show_gizmo
@@ -122134,7 +122134,7 @@ msgstr "Hiển Thị Lặp Lại"
 
 #. :src: bpy.types.SpaceImageEditor.show_repeat
 msgid "Display the image repeated outside of the main view"
-msgstr "Hiển thị ảnh lặp lại ra ngoài màn chiếu chánh"
+msgstr "Hiển thị hình ảnh lặp lại ra ngoài màn chiếu chánh"
 
 #. :src: bpy.types.SpaceImageEditor.show_stereo_3d
 msgid "Show Stereo"
@@ -122142,7 +122142,7 @@ msgstr "Hiện Nhị Kênh"
 
 #. :src: bpy.types.SpaceImageEditor.show_stereo_3d
 msgid "Display the image in Stereo 3D"
-msgstr "Hiển thị ảnh kiểu Nhị Kênh 3D"
+msgstr "Hiển thị hình ảnh kiểu Nhị Kênh 3D"
 
 #. :src: bpy.types.SpaceImageEditor.show_uvedit
 msgid "Show UV Editor"
@@ -122154,11 +122154,11 @@ msgstr "Hiện đặc tính về biên tập UV"
 
 #. :src: bpy.types.SpaceImageEditor.use_image_pin
 msgid "Image Pin"
-msgstr "Đinh Ảnh"
+msgstr "Đinh Hình Ảnh"
 
 #. :src: bpy.types.SpaceImageEditor.use_image_pin
 msgid "Display current image regardless of object selection"
-msgstr "Hiển thị ảnh hiện tại không kể có đối tượng nào được chọn"
+msgstr "Hiển thị hình ảnh hiện tại không kể có đối tượng nào được chọn"
 
 #. :src: bpy.types.SpaceImageEditor.use_realtime_update
 msgid "Update Automatically"
@@ -122262,7 +122262,7 @@ msgstr "Dữ liệu không gian của trình biên soạn giao điểm"
 
 #. :src: bpy.types.SpaceNodeEditor.backdrop_channels
 msgid "Channels of the image to draw"
-msgstr "Các kênh của ảnh để vẽ"
+msgstr "Các kênh của hình ảnh để vẽ"
 
 #. :src: bpy.types.SpaceNodeEditor.backdrop_offset
 msgid "Backdrop Offset"
@@ -122812,7 +122812,7 @@ msgstr "Hiển Thị Kênh"
 
 #. :src: bpy.types.SpaceSequenceEditor.display_channel
 msgid "The channel number shown in the image preview. 0 is the result of all strips combined"
-msgstr "Số kênh đang hiển thị trong dự khán ảnh. 0 là hết đoạn ảnh ghép lại"
+msgstr "Số kênh đang hiển thị trong dự khán hình ảnh. 0 là hết đoạn hình ảnh ghép lại"
 
 #. :src: bpy.types.SpaceSequenceEditor.display_mode
 msgid "View mode to use for displaying sequencer output"
@@ -122962,7 +122962,7 @@ msgstr "Phóng To Cho Vừa"
 
 #. :src: bpy.types.SpaceSequenceEditor.use_zoom_to_fit
 msgid "Automatically zoom preview image to make it fully fit the region"
-msgstr "Tự động phóng to ảnh dự khán cho ché vừa đầy vùng"
+msgstr "Tự động phóng to hình ảnh dự khán cho ché vừa đầy vùng"
 
 #. :src: bpy.types.SpaceSequenceEditor.view_type
 msgid "View Type"
@@ -123341,11 +123341,11 @@ msgstr "Đồ đạc để chỉnh lực trường"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_empty_image
 msgid "Show Empty Image"
-msgstr "Hiện Ảnh Rỗng"
+msgstr "Hiện Hình Ảnh Rỗng"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_empty_image
 msgid "Gizmo to adjust image size and position"
-msgstr "Đồ đạc để chỉnh khổ và vị trí ảnh"
+msgstr "Đồ đạc để chỉnh khổ và vị trí hình ảnh"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_light_look_at
 msgid "Show Light Look-At"
@@ -123543,7 +123543,7 @@ msgstr "Trình Biên Soạn UV Không Gian"
 
 #. :src: bpy.types.SpaceUVEditor
 msgid "UV editor data for the image editor space"
-msgstr "Dữ liệu biên soạn UV của không gian trình biên soạn ảnh"
+msgstr "Dữ liệu biên soạn UV của không gian trình biên soạn hình ảnh"
 
 #. :src: bpy.types.SpaceUVEditor.custom_grid_subdivisions
 msgid "Dynamic Grid Size"
@@ -123575,11 +123575,11 @@ msgstr "Hiển thị phong cách cho cạnh UV"
 
 #. :src: bpy.types.SpaceUVEditor.lock_bounds
 msgid "Constrain to Image Bounds"
-msgstr "Hạn Chế đến Trong Ranh Giới Ảnh"
+msgstr "Hạn Chế đến Trong Ranh Giới Hình Ảnh"
 
 #. :src: bpy.types.SpaceUVEditor.lock_bounds
 msgid "Constraint to stay within the image bounds while editing"
-msgstr "Hạn chế ở trong ranh giới ảnh khi đang biên tập"
+msgstr "Hạn chế ở trong ranh giới hình ảnh khi đang biên tập"
 
 #. :src: bpy.types.SpaceUVEditor.pixel_snap_mode
 msgid "Snap to Pixels"
@@ -123612,11 +123612,11 @@ msgstr "Hiển Thị Mặt"
 
 #. :src: bpy.types.SpaceUVEditor.show_faces
 msgid "Display faces over the image"
-msgstr "Hiển thị các mặt trên ảnh"
+msgstr "Hiển thị các mặt trên hình ảnh"
 
 #. :src: bpy.types.SpaceUVEditor.show_metadata
 msgid "Display metadata properties of the image"
-msgstr "Hiển thị đặc tính siêu dữ liệu của ảnh"
+msgstr "Hiển thị đặc tính siêu dữ liệu của hình ảnh"
 
 #. :src: bpy.types.SpaceUVEditor.show_modified_edges
 msgid "Display Modified Edges"
@@ -123954,7 +123954,7 @@ msgstr "Bức Ảnh Ép"
 
 #. :src: bpy.types.Stereo3dFormat.use_squeezed_frame
 msgid "Combine both views in a squeezed image"
-msgstr "Gồm cả hai màn trong một ảnh ép"
+msgstr "Gồm cả hai màn trong một hình ảnh ép"
 
 #. :src: bpy.types.StringAttributeValue
 msgid "String Attribute Value"
@@ -123979,7 +123979,7 @@ msgstr "Có Cao Quang Bóng Loáng"
 
 #. :src: bpy.types.StudioLight.has_specular_highlight_pass
 msgid "Studio light image file has separate \"diffuse\" and \"specular\" passes"
-msgstr "Ảnh ánh sáng xưởng có vòng \"tán xạ\" và \"cao quang\" riêng nhau"
+msgstr "Hình ảnh ánh sáng xưởng có vòng \"tán xạ\" và \"cao quang\" riêng nhau"
 
 #. :src: bpy.types.StudioLight.path_irr_cache
 msgid "Irradiance Cache Path"
@@ -124086,7 +124086,7 @@ msgstr "Biểu tượng khe sơn"
 
 #. :src: bpy.types.TexPaintSlot.is_valid
 msgid "Slot has a valid image and UV map"
-msgstr "Khe có một ảnh và bản đồ UV hợp lệ"
+msgstr "Khe có một hình ảnh và bản đồ UV hợp lệ"
 
 #. :src: bpy.types.TexPaintSlot.name
 msgid "Name of the slot"
@@ -125141,11 +125141,11 @@ msgstr "Trơn Trượt Cửa Sổ"
 
 #. :src: bpy.types.ThemeImageEditor
 msgid "Theme Image Editor"
-msgstr "Phong Cách Trình Biên Soạn Ảnh"
+msgstr "Phong Cách Trình Biên Soạn Hình Ảnh"
 
 #. :src: bpy.types.ThemeImageEditor
 msgid "Theme settings for the Image Editor"
-msgstr "Cài đặt phong cách cho Trình Biên Soạn Ảnh"
+msgstr "Cài đặt phong cách cho Trình Biên Soạn Hình Ảnh"
 
 #. :src: bpy.types.ThemeImageEditor.edge_select
 #. :src: bpy.types.ThemeView3D.edge_select
@@ -125645,7 +125645,7 @@ msgstr "Vẽ Hành Động"
 
 #. :src: bpy.types.ThemeSequenceEditor.image_strip
 msgid "Image Strip"
-msgstr "Đoạn Ảnh"
+msgstr "Đoạn Hình Ảnh"
 
 #. :src: bpy.types.ThemeSequenceEditor.meta_strip
 msgid "Meta Strip"
@@ -126352,7 +126352,7 @@ msgstr "Nơi Vẽ Nét (Màn 2D)"
 
 #. :src: bpy.types.ToolSettings.annotation_stroke_placement_view2d:'IMAGE'
 msgid "Stick stroke to the image"
-msgstr "Giáng nét trên ảnh"
+msgstr "Giáng nét trên hình ảnh"
 
 #. :src: bpy.types.ToolSettings.annotation_stroke_placement_view2d:'VIEW'
 #. :src: bpy.types.ToolSettings.annotation_stroke_placement_view3d:'VIEW'
@@ -126529,7 +126529,7 @@ msgstr "Màn UV Địa Phương"
 
 #. :src: bpy.types.ToolSettings.show_uv_local_view
 msgid "Display only faces with the currently displayed image assigned"
-msgstr "Chỉ hiển thị các mặt có ảnh đang hiển thị được chỉ định"
+msgstr "Chỉ hiển thị các mặt có hình ảnh đang hiển thị được chỉ định"
 
 #. :src: bpy.types.ToolSettings.snap_elements
 msgid "Snap Element"
@@ -127138,7 +127138,7 @@ msgstr "Số lượng vị trí ô này đang che"
 
 #. :src: bpy.types.UDIMTile.size
 msgid "Width and height of the tile buffer in pixels, zero when image data can't be loaded"
-msgstr "Chiều rộng và cao của đếm ô (đơn vị điểm ảnh), = 0 khi không thể nhập dữ liệu ảnh"
+msgstr "Chiều rộng và cao của đếm ô (đơn vị điểm ảnh), = 0 khi không thể nhập dữ liệu hình ảnh"
 
 #. :src: bpy.types.UDIMTiles
 msgid "Collection of UDIM tiles"
@@ -127146,7 +127146,7 @@ msgstr "Sưu tập ô UDIM"
 
 #. :src: bpy.types.UDIMTiles.active
 msgid "Active Image Tile"
-msgstr "Ô Ảnh Hoạt Động"
+msgstr "Ô Hình Ảnh Hoạt Động"
 
 #. :src: bpy.types.UDIMTiles.active_index
 msgid "Active Tile Index"
@@ -129749,7 +129749,7 @@ msgstr "Biểu_đồ:"
 #. :src: Generated operator category
 msgctxt "Operator"
 msgid "Image:"
-msgstr "Ảnh:"
+msgstr "Hình Ảnh:"
 
 #. :src: Generated operator category
 msgctxt "Operator"
@@ -130279,7 +130279,7 @@ msgstr "Sơm Mặt Nạ Mặt (Quyền Lượng, Đỉnh, Chất Liệu)"
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.EMPTY
 msgctxt "WindowManager"
 msgid "Image Paint"
-msgstr "Sơn Ảnh"
+msgstr "Sơn Hình Ảnh"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY
 msgctxt "WindowManager"
@@ -131114,7 +131114,7 @@ msgstr "Thời Biểu"
 #. :src: KM_HIERARCHY.IMAGE_EDITOR
 msgctxt "WindowManager"
 msgid "Image"
-msgstr "Ảnh"
+msgstr "Hình Ảnh"
 
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.EMPTY
 msgctxt "WindowManager"
@@ -131124,32 +131124,32 @@ msgstr "Trình Biên Soạn UV"
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.EMPTY.IMAGE_EDITOR
 msgctxt "WindowManager"
 msgid "Image Editor Tool: Uv, Move"
-msgstr "Dụng Cụ Biên Tập Ảnh: UV, Di Chuyển"
+msgstr "Dụng Cụ Biên Tập Hình Ảnh: UV, Di Chuyển"
 
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.EMPTY.IMAGE_EDITOR
 msgctxt "WindowManager"
 msgid "Image Editor Tool: Uv, Move (fallback)"
-msgstr "Dụng Cụ Biên Tập Ảnh: UV, Di Chuyển (dự trữ)"
+msgstr "Dụng Cụ Biên Tập Hình Ảnh: UV, Di Chuyển (dự trữ)"
 
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.EMPTY.IMAGE_EDITOR
 msgctxt "WindowManager"
 msgid "Image Editor Tool: Uv, Rotate"
-msgstr "Dụng Cụ Biên Tập Ảnh: UV, Xoay"
+msgstr "Dụng Cụ Biên Tập Hình Ảnh: UV, Xoay"
 
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.EMPTY.IMAGE_EDITOR
 msgctxt "WindowManager"
 msgid "Image Editor Tool: Uv, Rotate (fallback)"
-msgstr "Dụng Cụ Biên Tập Ảnh: UV, Xoay (dự trữ)"
+msgstr "Dụng Cụ Biên Tập Hình Ảnh: UV, Xoay (dự trữ)"
 
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.EMPTY.IMAGE_EDITOR
 msgctxt "WindowManager"
 msgid "Image Editor Tool: Uv, Scale"
-msgstr "Dụng Cụ Biên Tập Ảnh: UV, Phóng To"
+msgstr "Dụng Cụ Biên Tập Hình Ảnh: UV, Phóng To"
 
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.EMPTY.IMAGE_EDITOR
 msgctxt "WindowManager"
 msgid "Image Editor Tool: Uv, Scale (fallback)"
-msgstr "Dụng Cụ Biên Tập Ảnh: UV, Phóng To (dự trữ)"
+msgstr "Dụng Cụ Biên Tập Hình Ảnh: UV, Phóng To (dự trữ)"
 
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.EMPTY
 msgctxt "WindowManager"
@@ -131164,17 +131164,17 @@ msgstr "Màn Ảnh"
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.IMAGE_EDITOR.IMAGE_EDITOR
 msgctxt "WindowManager"
 msgid "Image Editor Tool: Sample"
-msgstr "Dụng Cụ Biên Tập Ảnh: Mẫu Vật"
+msgstr "Dụng Cụ Biên Tập Hình Ảnh: Mẫu Vật"
 
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.IMAGE_EDITOR.IMAGE_EDITOR
 msgctxt "WindowManager"
 msgid "Image Editor Tool: Sample (fallback)"
-msgstr "Dụng Cụ Biên Tập Ảnh: Mẫu Vật (dự trữ)"
+msgstr "Dụng Cụ Biên Tập Hình Ảnh: Mẫu Vật (dự trữ)"
 
 #. :src: KM_HIERARCHY.IMAGE_EDITOR.IMAGE_EDITOR
 msgctxt "WindowManager"
 msgid "Image Generic"
-msgstr "Ảnh Tổng Quát"
+msgstr "Hình Ảnh Tổng Quát"
 
 #. :src: KM_HIERARCHY.OUTLINER
 msgctxt "WindowManager"
@@ -132085,7 +132085,7 @@ msgstr "Kéo Ra"
 #: scripts/addons/cycles/ui.py:1943
 #: scripts/addons/cycles/ui.py:1949
 msgid "Clear Image"
-msgstr "Xóa Ảnh"
+msgstr "Xóa Hình Ảnh"
 
 #: scripts/addons/cycles/ui.py:713
 msgid "Cycles built without Embree support"
@@ -132191,7 +132191,7 @@ msgstr "Định Hướng:"
 #: scripts/addons/io_import_images_as_planes.py:896
 #, python-brace-format
 msgid "Added {} Image Plane(s)"
-msgstr "Được thêm {} Mặt Phẳng Ảnh"
+msgstr "Được thêm {} Mặt Phẳng Hình Ảnh"
 
 #: scripts/addons/io_import_images_as_planes.py:779
 #, python-format
@@ -132865,33 +132865,33 @@ msgstr "GiaoĐiểmHìnhDạng"
 
 #: scripts/startup/bl_operators/image.py:50
 msgid "Image path not set"
-msgstr "Đường dẩn ảnh chưa được cài đặt"
+msgstr "Đường dẩn hình ảnh chưa được cài đặt"
 
 #: scripts/startup/bl_operators/image.py:55
 #, python-format
 msgid "Image path %r not found, image may be packed or unsaved"
-msgstr "Không tìm được đường dẫn ảnh '%r', có lẽ ảnh đã bị gói lại hay chưa được lưu"
+msgstr "Không tìm được đường dẫn hình ảnh '%r', có lẽ hình ảnh đã bị gói lại hay chưa được lưu"
 
 #: scripts/startup/bl_operators/image.py:84
 msgid "Image is packed, unpack before editing"
-msgstr "Ảnh đã bị gói lại, gỡ gói trước biên tập"
+msgstr "Hình ảnh đã bị gói lại, gỡ gói trước biên tập"
 
 #: scripts/startup/bl_operators/image.py:130
 msgid "Could not make new image"
-msgstr "Không thể tạo ảnh mới"
+msgstr "Không thể tạo hình ảnh mới"
 
 #: scripts/startup/bl_operators/image.py:67
 msgid "Image editor could not be launched, ensure that the path in User Preferences > File is valid, and Blender has rights to launch it"
-msgstr "Không được khởi động trình biên soạn ảnh, làm chắc đường dẫn trong Tùy Chọn Người Dùng > Tập tin hợp lệ, và Blender có quyển để khởi động nó"
+msgstr "Không được khởi động trình biên soạn hình ảnh, làm chắc đường dẫn trong Tùy Chọn Người Dùng > Tập tin hợp lệ, và Blender có quyển để khởi động nó"
 
 #: scripts/startup/bl_operators/image.py:80
 msgid "Context incorrect, image not found"
-msgstr "Bối cảnh không đúng, không tìm được ảnh"
+msgstr "Bối cảnh không đúng, không tìm được hình ảnh"
 
 #: scripts/startup/bl_operators/image.py:186
 #, python-format
 msgid "Could not find image '%s'"
-msgstr "Không tìm được ảnh '%s'"
+msgstr "Không tìm được hình ảnh '%s'"
 
 #: scripts/startup/bl_operators/mesh.py:167
 #, python-format
@@ -133837,7 +133837,7 @@ msgstr "Tập Trung Đến Đối Tượng"
 #: scripts/startup/bl_ui/properties_data_camera.py:271
 msgctxt "Operator"
 msgid "Add Image"
-msgstr "Thêm Ảnh"
+msgstr "Thêm Hình Ảnh"
 
 #: scripts/startup/bl_ui/properties_data_camera.py:380
 msgid "Passepartout"
@@ -134276,7 +134276,7 @@ msgstr "Chọn bằng"
 
 #: scripts/startup/bl_ui/properties_freestyle.py:278
 msgid "Image Border"
-msgstr "Ranh Giới Ảnh"
+msgstr "Ranh Giới Hình Ảnh"
 
 #: scripts/startup/bl_ui/properties_freestyle.py:779
 #: scripts/startup/bl_ui/properties_freestyle.py:871
@@ -134677,7 +134677,7 @@ msgstr "Lật Màu"
 
 #: scripts/startup/bl_ui/properties_material_gpencil.py:216
 msgid "Clip Image"
-msgstr "Cắt Ảnh"
+msgstr "Cắt Hình Ảnh"
 
 #: scripts/startup/bl_ui/properties_object.py:132
 msgid "Tracking Axis"
@@ -134813,7 +134813,7 @@ msgstr "Khe Bản Sao Nguồn"
 
 #: scripts/startup/bl_ui/properties_paint_common.py:248
 msgid "Source Clone Image"
-msgstr "Ảnh Bản Sao Nguồn"
+msgstr "Hình Ảnh Bản Sao Nguồn"
 
 #: scripts/startup/bl_ui/properties_paint_common.py:250
 msgid "Source Clone UV Map"
@@ -135212,7 +135212,7 @@ msgstr "Xóa Nướng"
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:373
 msgctxt "Operator"
 msgid "Bake Image Sequence"
-msgstr "Trình Tự Ảnh Nướng"
+msgstr "Trình Tự Hình Ảnh Nướng"
 
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:128
 msgctxt "Operator"
@@ -136435,7 +136435,7 @@ msgstr "Dự Phòng Tập Tin .blend"
 
 #: scripts/startup/bl_ui/space_filebrowser.py:149
 msgid "Image Files"
-msgstr "Tập Tin Ảnh"
+msgstr "Tập Tin Hình Ảnh"
 
 #: scripts/startup/bl_ui/space_filebrowser.py:152
 msgid "Movie Files"
@@ -136614,7 +136614,7 @@ msgstr "Lưu Hết Ảnh"
 #: scripts/startup/bl_ui/space_image.py:257
 msgctxt "Operator"
 msgid "Invert Image Colors"
-msgstr "Đảo Nghịch Màu Ảnh"
+msgstr "Đảo Nghịch Màu Hình Ảnh"
 
 #: scripts/startup/bl_ui/space_image.py:347
 msgctxt "Operator"
@@ -136805,7 +136805,7 @@ msgstr "Phóng To 1:1"
 
 #: scripts/startup/bl_ui/space_image.py:872
 msgid "Image*"
-msgstr "Ảnh*"
+msgstr "Hình Ảnh*"
 
 #: scripts/startup/bl_ui/space_image.py:1031
 msgid "Aspect Ratio"
@@ -136813,7 +136813,7 @@ msgstr "Tỉ Số Cạnh"
 
 #: scripts/startup/bl_ui/space_image.py:1034
 msgid "Repeat Image"
-msgstr "Lặp Lại Ảnh"
+msgstr "Lặp Lại Hình Ảnh"
 
 #: scripts/startup/bl_ui/space_image.py:1529
 msgid "Fixed Subdivisions"
@@ -137270,7 +137270,7 @@ msgstr "Âm Thanh"
 #: scripts/startup/bl_ui/space_sequencer.py:703
 msgctxt "Operator"
 msgid "Image/Sequence"
-msgstr "Ảnh/Trình Tự"
+msgstr "Hình Ảnh/Trình Tự"
 
 #: scripts/startup/bl_ui/space_sequencer.py:723
 #: scripts/startup/bl_ui/space_sequencer.py:1110
@@ -137385,7 +137385,7 @@ msgstr "Làm Dự Khán vừa Cửa Sổ"
 #: scripts/startup/bl_ui/space_sequencer.py:489
 msgctxt "Operator"
 msgid "Sequence Render Image"
-msgstr "Ảnh Kết Xuất Trình Tự"
+msgstr "Hình Ảnh Kết Xuất Trình Tự"
 
 #: scripts/startup/bl_ui/space_sequencer.py:522
 msgctxt "Operator"
@@ -138205,7 +138205,7 @@ msgstr "STL (.stl) (đồ thí nghiệm)"
 #: scripts/startup/bl_ui/space_topbar.py:549
 msgctxt "Operator"
 msgid "Render Image"
-msgstr "Kết Xuất Ảnh"
+msgstr "Kết Xuất Hình Ảnh"
 
 #: scripts/startup/bl_ui/space_topbar.py:598
 msgctxt "Operator"
@@ -138706,7 +138706,7 @@ msgstr "Chiếu Phối Cảnh/Trực Giao Cảnh"
 #: scripts/startup/bl_ui/space_view3d.py:1240
 msgctxt "Operator"
 msgid "Viewport Render Image"
-msgstr "Màn Chiếu - Kết Xuất Ảnh"
+msgstr "Màn Chiếu - Kết Xuất Hình Ảnh"
 
 #: scripts/startup/bl_ui/space_view3d.py:1243
 msgctxt "Operator"
@@ -140755,7 +140755,7 @@ msgstr "Biên Tập Lẹ"
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1227
 msgctxt "Operator"
 msgid "Apply Camera Image"
-msgstr "Áp Dụng Ảnh Máy Quay Phim"
+msgstr "Áp Dụng Hình Ảnh Máy Quay Phim"
 
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:1355
 msgid "Editing Type"
@@ -141185,7 +141185,7 @@ msgstr "Không được nâng cấp mặt sơn"
 
 #: source/blender/blenkernel/intern/dynamicpaint.c:2822
 msgid "Cannot bake non-'image sequence' formats"
-msgstr "Không thể nướng hình dạng tập tin không phải là 'trình tự ảnh'"
+msgstr "Không thể nướng hình dạng tập tin không phải là 'trình tự hình ảnh'"
 
 #: source/blender/blenkernel/intern/dynamicpaint.c:2837
 msgid "No UV data on canvas"
@@ -141197,11 +141197,11 @@ msgstr "Độ phân giải không hợp lệ"
 
 #: source/blender/blenkernel/intern/dynamicpaint.c:3281
 msgid "Image save failed: invalid surface"
-msgstr "Lưu ảnh bị thất bại: bề mặt không hợp lệ"
+msgstr "Lưu hình ảnh bị thất bại: bề mặt không hợp lệ"
 
 #: source/blender/blenkernel/intern/dynamicpaint.c:3300
 msgid "Image save failed: not enough free memory"
-msgstr "Lưu ảnh bị thất bại: không đủ bộ nhớ trống"
+msgstr "Lưu hình ảnh bị thất bại: không đủ bộ nhớ trống"
 
 #: source/blender/blenkernel/intern/dynamicpaint.c:1074
 msgctxt "Brush"
@@ -141250,23 +141250,23 @@ msgstr "Hiện tại không thể gói lại ảnh ô đa màn từ dữ liệu 
 
 #: source/blender/blenkernel/intern/image_save.cc:406
 msgid "Did not write, no Multilayer Image"
-msgstr "Chưa lưu, không có Ảnh Đa Lớp"
+msgstr "Chưa lưu, không có Hình Ảnh Đa Lớp"
 
 #: source/blender/blenkernel/intern/image_save.cc:573
 msgid "Did not write, unexpected error when saving stereo image"
-msgstr "Chưa được lưu, có sai lầm bất nhờ khi lưu ảnh nhị kênh"
+msgstr "Chưa được lưu, có sai lầm bất nhờ khi lưu hình ảnh nhị kênh"
 
 #: source/blender/blenkernel/intern/image_save.cc:276
 #: source/blender/editors/screen/screendump.c:135
 #: source/blender/editors/space_image/image_ops.c:2251
 #, python-format
 msgid "Could not write image: %s"
-msgstr "Không lưu được ảnh: %s"
+msgstr "Không lưu được hình ảnh: %s"
 
 #: source/blender/blenkernel/intern/image_save.cc:637
 #, python-format
 msgid "When saving a tiled image, the path '%s' must contain a valid UDIM marker"
-msgstr "Khi lưu một ảnh láp ô, đường dẫn '%s' phải có một ký dấu UDIM hợp lệ"
+msgstr "Khi lưu một hình ảnh láp ô, đường dẫn '%s' phải có một ký dấu UDIM hợp lệ"
 
 #: source/blender/blenkernel/intern/image_save.cc:864
 #, python-format
@@ -141410,7 +141410,7 @@ msgstr "Không được gói lại tập tin, không kiếm được đường d
 #: source/blender/blenkernel/intern/packedFile.c:244
 #, python-format
 msgid "Image '%s' skipped, packing movies or image sequences not supported"
-msgstr "Đã bỏ qua ảnh '%s', vì không hỗ trợ gói phim, trình tự ảnh và ảnh"
+msgstr "Đã bỏ qua hình ảnh '%s', vì không hỗ trợ gói phim, trình tự hình ảnh và hình ảnh"
 
 #: source/blender/blenkernel/intern/packedFile.c:278
 #, python-format
@@ -142231,7 +142231,7 @@ msgstr "ChếĐộBútSắp"
 
 #: source/blender/draw/engines/image/image_engine.cc:189
 msgid "UV/Image"
-msgstr "UV/Ảnh"
+msgstr "UV/Hình Ảnh"
 
 #: source/blender/draw/engines/select/select_debug_engine.c:103
 msgid "Select ID Debug"
@@ -143676,7 +143676,7 @@ msgstr "Chưa được chọn hình ảnh"
 
 #: source/blender/editors/gpencil/gpencil_trace_ops.c:162
 msgid "No valid image format selected"
-msgstr "Chưa được chọn định dạng ảnh hợp lệ"
+msgstr "Chưa được chọn định dạng hình ảnh hợp lệ"
 
 #: source/blender/editors/gpencil/gpencil_uv.c:77
 #, python-format
@@ -144367,7 +144367,7 @@ msgstr "Trình duyệt Chất Liệu cho liên kết"
 
 #: source/blender/editors/interface/interface_templates.c:1036
 msgid "Browse Image to be linked"
-msgstr "Trình duyệt Ảnh cho liên kết"
+msgstr "Trình duyệt Hình Ảnh cho liên kết"
 
 #: source/blender/editors/interface/interface_templates.c:1038
 msgid "Browse Line Style Data to be linked"
@@ -145418,11 +145418,11 @@ msgstr "Bạn nên có chất liệu hoạt động để dùng bộ nướng đ
 
 #: source/blender/editors/object/object_bake.c:182
 msgid "Baking should happen to image with image buffer"
-msgstr "Nướng nên xảy ra với ảnh trong đệm ảnh"
+msgstr "Nướng nên xảy ra với hình ảnh trong đệm hình ảnh"
 
 #: source/blender/editors/object/object_bake.c:197
 msgid "Baking to unsupported image type"
-msgstr "Nướng đến loại ảnh không được hỗ trợ"
+msgstr "Nướng đến loại hình ảnh không được hỗ trợ"
 
 #: source/blender/editors/object/object_bake.c:409
 #: source/blender/editors/object/object_bake.c:568
@@ -145445,15 +145445,15 @@ msgstr "Không được chọn đối tượng hợp lệ"
 
 #: source/blender/editors/object/object_bake_api.c:686
 msgid "No active image found, add a material or bake to an external file"
-msgstr "Không tìm được ảnh hoạt động, chế tạo thêm vật liệu hay nướng vào tập tin ngoài"
+msgstr "Không tìm được hình ảnh hoạt động, chế tạo thêm vật liệu hay nướng vào tập tin ngoài"
 
 #: source/blender/editors/object/object_bake_api.c:691
 msgid "No active image found, add a material or bake without the Split Materials option"
-msgstr "Không tìm được ảnh hoạt động, chế tạo thêm một vật liệu hay nướng không dùng tùy chọn Chẻ Vật Liệu"
+msgstr "Không tìm được hình ảnh hoạt động, chế tạo thêm một vật liệu hay nướng không dùng tùy chọn Chẻ Vật Liệu"
 
 #: source/blender/editors/object/object_bake_api.c:810
 msgid "Baking map saved to internal image, save it externally or pack it"
-msgstr "Bản đồ nướng được lưu vào ảnh nội bộ, lưu nó ra ngoài hay gói lại nó"
+msgstr "Bản đồ nướng được lưu vào hình ảnh nội bộ, lưu nó ra ngoài hay gói lại nó"
 
 #: source/blender/editors/object/object_bake_api.c:942
 msgid "Color attribute baking is only supported for mesh objects"
@@ -145513,22 +145513,22 @@ msgstr "Không tìm được lớp UV hoạt động nào trong đối tượng 
 #: source/blender/editors/object/object_bake_api.c:480
 #, python-format
 msgid "Circular dependency for image \"%s\" from object \"%s\""
-msgstr "Sự nhờ vòng tròn cho ảnh \"%s\" từ đối tượng \"%s\""
+msgstr "Sự nhờ vòng tròn cho hình ảnh \"%s\" từ đối tượng \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:500
 #, python-format
 msgid "Uninitialized image \"%s\" from object \"%s\""
-msgstr "Ảnh \"%s\" chưa khời động từ đối tượng \"%s\""
+msgstr "Hình ảnh \"%s\" chưa khời động từ đối tượng \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:514
 #, python-format
 msgid "No active image found in material \"%s\" (%d) for object \"%s\""
-msgstr "Không tìm được ảnh hoạt động nào trong vật liệu \"%s\" (%d) cho đối tượng \"%s\""
+msgstr "Không tìm được hình ảnh hoạt động nào trong vật liệu \"%s\" (%d) cho đối tượng \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:522
 #, python-format
 msgid "No active image found in material slot (%d) for object \"%s\""
-msgstr "Không tìm được ảnh hoạt động nào trong khe vật liệu (%d) cho đối tượng \"%s\""
+msgstr "Không tìm được hình ảnh hoạt động nào trong khe vật liệu (%d) cho đối tượng \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:620
 #, python-format
@@ -145538,7 +145538,7 @@ msgstr "Đối tượng \"%s\" không phải lả mạng lưới hay không th�
 #: source/blender/editors/object/object_bake_api.c:764
 #, python-format
 msgid "Uninitialized image %s"
-msgstr "Ảnh %s chưa khởi động"
+msgstr "Hình ảnh %s chưa khởi động"
 
 #: source/blender/editors/object/object_bake_api.c:803
 #, python-format
@@ -147005,12 +147005,12 @@ msgstr "Không thể sơn tập tin Đa Lớp Gói Lại"
 
 #: source/blender/editors/sculpt_paint/paint_image_2d.c:1588
 msgid "Image requires 4 color channels to paint"
-msgstr "Ảnh cần có 4 kênh màu để sơn"
+msgstr "Hình ảnh cần có 4 kênh màu để sơn"
 
 #: source/blender/editors/sculpt_paint/paint_image_ops_paint.cc:416
 #, python-format
 msgid "Image requires 4 color channels to paint: %s"
-msgstr "Ảnh cần có 4 kênh màu để sơn: %s"
+msgstr "Hình ảnh cần có 4 kênh màu để sơn: %s"
 
 #: source/blender/editors/sculpt_paint/paint_image_ops_paint.cc:422
 #, python-format
@@ -147024,15 +147024,15 @@ msgstr "Vô Tựa"
 
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6057
 msgid "Image could not be found"
-msgstr "Không tìm được ảnh"
+msgstr "Không tìm được hình ảnh"
 
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6066
 msgid "Image data could not be found"
-msgstr "Không tìm được dữ liệu ảnh"
+msgstr "Không tìm được dữ liệu hình ảnh"
 
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6078
 msgid "Image project data invalid"
-msgstr "Dữ liệu phhép chiếu ảnh không hợp lệ"
+msgstr "Dữ liệu phhép chiếu hình ảnh không hợp lệ"
 
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6091
 msgid "No active camera set"
@@ -147046,7 +147046,7 @@ msgstr "Không thế lấy được mạng lưới được tính toán hợp l�
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6195
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6201
 msgid "No 3D viewport found to create image from"
-msgstr "Không tìm được màn chiếu để chế tạo ảnh"
+msgstr "Không tìm được màn chiếu để chế tạo hình ảnh"
 
 #: source/blender/editors/sculpt_paint/paint_image_proj.c:6249
 #, python-format
@@ -147178,7 +147178,7 @@ msgstr "Được biên dịch thiếu hỗ trợ âm thanh"
 #: source/blender/editors/space_image/image_ops.c:3116
 #: source/blender/editors/space_image/image_ops.c:3149
 msgid "AutoPack is enabled, so image will be packed again on file save"
-msgstr "Đã bật Tự Động Gói Lại, cho nên ảnh sẽ được gói lại trong tập tin nữa"
+msgstr "Đã bật Tự Động Gói Lại, cho nên hình ảnh sẽ được gói lại trong tập tin nữa"
 
 #: source/blender/editors/space_action/action_buttons.c:32
 #: source/blender/editors/space_graph/graph_buttons.c:1403
@@ -147966,7 +147966,7 @@ msgstr "Trong mã nguồn Không Bậc Một, Gama:1.7"
 
 #: source/blender/editors/space_image/image_buttons.c:1180
 msgid "Can't Load Image"
-msgstr "Không Thể Nhập Ảnh"
+msgstr "Không Thể Nhập Hình Ảnh"
 
 #: source/blender/editors/space_image/image_buttons.c:1187
 #, python-format
@@ -148016,11 +148016,11 @@ msgstr "Bức Ảnh %d"
 #: source/blender/editors/space_image/image_ops.c:1275
 #: source/blender/makesrna/intern/rna_main_api.c:409
 msgid "unsupported image format"
-msgstr "định dạng ảnh không được hỗ trợ"
+msgstr "định dạng hình ảnh không được hỗ trợ"
 
 #: source/blender/editors/space_image/image_ops.c:2205
 msgid "Can only save sequence on image sequences"
-msgstr "Chỉ có thể lưu trình tự trong trình tự ảnh"
+msgstr "Chỉ có thể lưu trình tự trong trình tự hình ảnh"
 
 #: source/blender/editors/space_image/image_ops.c:2210
 msgid "Cannot save multilayer sequences"
@@ -148032,13 +148032,13 @@ msgstr "Chưa đổi ảnh nào"
 
 #: source/blender/editors/space_image/image_ops.c:3042
 msgid "Packing movies or image sequences not supported"
-msgstr "Không hỗ trợ gói lại phim, trình tự ảnh"
+msgstr "Không hỗ trợ gói lại phim, trình tự hình ảnh"
 
 #: source/blender/editors/space_image/image_ops.c:3111
 #: source/blender/editors/space_image/image_ops.c:3144
 #: source/blender/makesrna/intern/rna_image_api.c:128
 msgid "Unpacking movies or image sequences not supported"
-msgstr "Không hỗ trợ gỡ gói phim, hoặc trình tự ảnh"
+msgstr "Không hỗ trợ gỡ gói phim, hoặc trình tự hình ảnh"
 
 #: source/blender/editors/space_image/image_ops.c:3941
 msgid "Invalid UDIM index range was specified"
@@ -148051,17 +148051,17 @@ msgstr "Không có chế tạo tựa UDIM nào"
 #: source/blender/editors/space_image/image_ops.c:2125
 #, python-format
 msgid "Packed to memory image \"%s\""
-msgstr "Đã gói vào ảnh bộ nhớ \"%s\""
+msgstr "Đã gói vào hình ảnh bộ nhớ \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2137
 #, python-format
 msgid "Cannot save image, path \"%s\" is not writable"
-msgstr "Không thể lưu được ảnh, không thể ghi đường dẫn \"%s\""
+msgstr "Không thể lưu được hình ảnh, không thể ghi đường dẫn \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2142
 #, python-format
 msgid "Saved image \"%s\""
-msgstr "Đã Lưu Ảnh \"%s\""
+msgstr "Đã Lưu Hình Ảnh \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2238
 #, python-format
@@ -148076,12 +148076,12 @@ msgstr "Đã Lưu %s"
 #: source/blender/editors/space_image/image_ops.c:2342
 #, python-format
 msgid "Packed library image can't be saved: \"%s\" from \"%s\""
-msgstr "Không thể lưu ảnh gói lại trong thư viện: \"%s\" từ \"%s\""
+msgstr "Không thể lưu hình ảnh gói lại trong thư viện: \"%s\" từ \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2350
 #, python-format
 msgid "Image can't be saved, use a different file format: \"%s\""
-msgstr "Không thể lưu ảnh, dùng một định dạng tập tin khác: \"%s\""
+msgstr "Không thể lưu hình ảnh, dùng một định dạng tập tin khác: \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2359
 #, python-format
@@ -148091,11 +148091,11 @@ msgstr "Nhiều ảnh không thể lưu vào một đường dẫn giống nhau:
 #: source/blender/editors/space_image/image_ops.c:2369
 #, python-format
 msgid "Image can't be saved, no valid file path: \"%s\""
-msgstr "Không thể lưu ảnh, không có đường dẫn tập tin hợp lệ: \"%s\""
+msgstr "Không thể lưu hình ảnh, không có đường dẫn tập tin hợp lệ: \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2023
 msgid "can't save image while rendering"
-msgstr "Không thể lưu ảnh khi đang kết xuất"
+msgstr "Không thể lưu hình ảnh khi đang kết xuất"
 
 #: source/blender/editors/space_info/info_ops.c:251
 msgid "Unpack 1 File"
@@ -149277,7 +149277,7 @@ msgstr "Chưa bậc ghi lại lên trên cho %s, đang bỏ qua"
 
 #: source/blender/editors/space_sequencer/sequencer_proxy.c:81
 msgid "Select movie or image strips"
-msgstr "Chọn phim hay đoạn dãy ảnh"
+msgstr "Chọn phim hay đoạn dãy hình ảnh"
 
 #: source/blender/editors/space_sequencer/sequencer_select.c:2056
 msgid "No active sequence!"
@@ -149709,7 +149709,7 @@ msgstr "Không được dùng X-Quang trong chế độ hiện tại"
 #: source/blender/editors/space_view3d/view3d_edit.c:637
 #, python-format
 msgid "Cannot remove background image %d from camera '%s', as it is from the linked reference data"
-msgstr "Không thể xóa ảnh nền %d từ máy quay phim '%s', gì nó từ dữ liệu tham chiếu được liên kết"
+msgstr "Không thể xóa hình ảnh nền %d từ máy quay phim '%s', gì nó từ dữ liệu tham chiếu được liên kết"
 
 #: source/blender/editors/space_view3d/view3d_gizmo_ruler.c:1295
 #: source/blender/editors/space_view3d/view3d_gizmo_ruler.c:1379
@@ -150906,7 +150906,7 @@ msgstr "Không thể thêm một lớp vào TậpTinĐệmChứa '%s'"
 
 #: source/blender/makesrna/intern/rna_camera.c:97
 msgid "Background image cannot be removed"
-msgstr "Không thể xóa ảnh nền"
+msgstr "Không thể xóa hình ảnh nền"
 
 #: source/blender/makesrna/intern/rna_collection.c:87
 #: source/blender/makesrna/intern/rna_collection.c:92
@@ -151110,7 +151110,7 @@ msgstr "Không thể chỉ định vật liệu '%s', nó cần bút sáp đư�
 
 #: source/blender/makesrna/intern/rna_image_api.c:125
 msgid "Image not packed"
-msgstr "Ảnh chưa gói lái"
+msgstr "Hình ảnh chưa gói lái"
 
 #: source/blender/makesrna/intern/rna_image_api.c:46
 #, python-format
@@ -151121,7 +151121,7 @@ msgstr "Không được lưu tập tin gói lại vào ổ cứng dùng tên '%s
 #: source/blender/makesrna/intern/rna_image_api.c:86
 #, python-format
 msgid "Image '%s' could not be saved to '%s'"
-msgstr "Không thể lưu ảnh '%s' vào '%s'"
+msgstr "Không thể lưu hình ảnh '%s' vào '%s'"
 
 #: source/blender/makesrna/intern/rna_image_api.c:71
 #: source/blender/makesrna/intern/rna_image_api.c:94
@@ -151129,12 +151129,12 @@ msgstr "Không thể lưu ảnh '%s' vào '%s'"
 #: source/blender/makesrna/intern/rna_image_api.c:165
 #, python-format
 msgid "Image '%s' does not have any image data"
-msgstr "Ảnh '%s' không có dữ liệu ảnh"
+msgstr "Hình ảnh '%s' không có dữ liệu hình ảnh"
 
 #: source/blender/makesrna/intern/rna_image_api.c:187
 #, python-format
 msgid "Failed to load image texture '%s'"
-msgstr "Nhập chất liệu ảnh '%s' bị thất bại"
+msgstr "Nhập chất liệu hình ảnh '%s' bị thất bại"
 
 #: source/blender/makesrna/intern/rna_key.c:88
 msgctxt "Key"
@@ -152722,11 +152722,11 @@ msgstr "Bộ Lọc Trước:"
 
 #: source/blender/nodes/composite/nodes/node_composite_diff_matte.cc:18
 msgid "Image 1"
-msgstr "Ảnh 1"
+msgstr "Hình Ảnh 1"
 
 #: source/blender/nodes/composite/nodes/node_composite_diff_matte.cc:19
 msgid "Image 2"
-msgstr "Ảnh 2"
+msgstr "Hình Ảnh 2"
 
 #: source/blender/nodes/composite/nodes/node_composite_directionalblur.cc:37
 msgid "Center:"
@@ -154397,7 +154397,7 @@ msgstr "| ThờiGian:%s | "
 
 #: source/blender/render/intern/pipeline.c:769
 msgid "Image too small"
-msgstr "Ảnh qúa nhỏ"
+msgstr "Hình ảnh qúa nhỏ"
 
 #: source/blender/render/intern/pipeline.c:1018
 msgid "Cannot render, no camera"
