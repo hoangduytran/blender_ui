@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-10-31 10:42+0000\n"
+"PO-Revision-Date: 2026-10-31 10:43+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -91706,11 +91706,11 @@ msgstr "Kiến tạo một bảng pha màu mới với các màu"
 
 #. :src: bpy.types.GPENCIL_OT_material_to_vertex_color.remove
 msgid "Remove Unused Materials"
-msgstr "Xóa các Nguyên Vật Liệu Không Sử Dụng Đến"
+msgstr "Xóa các Nguyên Vật Liệu Không Sử Dụng"
 
 #. :src: bpy.types.GPENCIL_OT_material_to_vertex_color.remove
 msgid "Remove any unused material after the conversion"
-msgstr "Xóa bất cứ nguyên vật liệu nào không sử dụng đến sau khi chuyển đổi"
+msgstr "Xóa bất cứ nguyên vật liệu không sử dụng nào sau khi chuyển đổi"
 
 #. :src: bpy.types.GPENCIL_OT_material_unlock_all
 #. :src: bpy.types.GREASE_PENCIL_OT_material_unlock_all
@@ -91766,7 +91766,7 @@ msgstr "Dán Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_paste
 msgid "Paste previously copied strokes to active layer or to original layer"
-msgstr "Dán những nét vẽ đã sao chép trước đây sang tầng đang hoạt động hoặc sang tầng Gốc/Nguyên Bản/gốc cũ"
+msgstr "Dán các nét vẽ đã sao chép trước đó vào tầng lớp đang hoạt động hoặc vào tầng lớp ban đầu"
 
 #. :src: bpy.types.GPENCIL_OT_paste.paste_back
 #. :src: bpy.types.GREASE_PENCIL_OT_paste.paste_back
@@ -91780,7 +91780,7 @@ msgstr "Bố trí các nét vẽ được dán vào để chúng nằm đằng s
 
 #. :src: bpy.types.GPENCIL_OT_paste.type:'ACTIVE'
 msgid "Paste to Active"
-msgstr "Dán vào cái Đang Hoạt động"
+msgstr "Dán vào cái đang Hoạt Động"
 
 #. :src: bpy.types.GPENCIL_OT_paste.type:'LAYER'
 msgid "Paste by Layer"
@@ -91794,7 +91794,7 @@ msgstr "Bút Chì Dầu Hình Hộp"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_box
 msgid "Create predefined grease pencil stroke box shapes"
-msgstr "Kiến Tạo một nét vẽ Bút Chì Dầu hình hộp đã sắp đặt trước rồi"
+msgstr "Tạo các hình hộp định sẵn bằng nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_box.edges
 #. :src: bpy.types.GPENCIL_OT_primitive_circle.edges
@@ -91830,7 +91830,7 @@ msgstr "Lượng phân hóa trên mỗi phân đoạn"
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_line.type
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_polyline.type
 msgid "Type of shape"
-msgstr "Thể Loại Hình"
+msgstr "Thể loại hình"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_box.type:'POLYLINE'
 #. :src: bpy.types.GPENCIL_OT_primitive_circle.type:'POLYLINE'
@@ -91844,7 +91844,7 @@ msgstr "Thể Loại Hình"
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_line.type:'POLYLINE'
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_polyline.type:'POLYLINE'
 msgid "Polyline"
-msgstr "Đường Đa Giác"
+msgstr "Đa Tuyến"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_circle
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_circle
@@ -91854,7 +91854,7 @@ msgstr "Bút Chì Dầu Hình Dạng Tròn"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_circle
 msgid "Create predefined grease pencil stroke circle shapes"
-msgstr "Kiến Tạo nét vẽ bút chì dầu hình dạng tròn, dùng công thức định trước"
+msgstr "Tạo các hình tròn định sẵn bằng nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_curve
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_curve
@@ -91865,7 +91865,7 @@ msgstr "Bút Chì Dầu Hình Dạng Cong"
 #. :src: bpy.types.GPENCIL_OT_primitive_curve
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_curve
 msgid "Create predefined grease pencil stroke curve shapes"
-msgstr "Kiến Tạo một nét vẽ Bút Chì Dầu hình dạng cong, dùng công thức định trước"
+msgstr "Tạo các hình đường cong định sẵn bằng nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_line
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_line
@@ -91876,7 +91876,7 @@ msgstr "Bút Chì Dầu Hình Dạng Đường Thẳng"
 #. :src: bpy.types.GPENCIL_OT_primitive_line
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_line
 msgid "Create predefined grease pencil stroke lines"
-msgstr "Kiến Tạo một nét vẽ Bút Chì Dầu hình dạng đường thẳng, dùng công thức định trước"
+msgstr "Tạo các đường thẳng định sẵn bằng nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_primitive_polyline
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_polyline
@@ -91887,12 +91887,12 @@ msgstr "Bút Chì Dầu Hình Dạng Đa Giác với Cạnh Thẳng"
 #. :src: bpy.types.GPENCIL_OT_primitive_polyline
 #. :src: bpy.types.GREASE_PENCIL_OT_primitive_polyline
 msgid "Create predefined grease pencil stroke polylines"
-msgstr "Kiến Tạo một nét vẽ Bút Chì Dầu hình dạng đa giác với cạnh thẳng, dùng công thức định trước"
+msgstr "Tạo các đa tuyến định sẵn bằng nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_recalc_geometry
 msgctxt "Operator"
 msgid "Recalculate internal geometry"
-msgstr "Tính Toán lại Hình Học Nội Bộ"
+msgstr "Tính lại hình học nội bộ"
 
 #. :src: bpy.types.GPENCIL_OT_recalc_geometry
 msgid "Update all internal geometry data"
