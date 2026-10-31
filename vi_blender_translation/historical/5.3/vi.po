@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-10-31 13:22+0000\n"
+"PO-Revision-Date: 2026-10-31 13:23+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -105597,11 +105597,11 @@ msgstr "Tách phân các mặt và các cạnh kết nối với những điểm
 #. :src: bpy.types.UV_OT_select_edge_ring
 msgctxt "Operator"
 msgid "Edge Ring Select"
-msgstr "Chọn Vành Đai Cạnh"
+msgstr "Chọn Vành Cạnh"
 
 #. :src: bpy.types.MESH_OT_edgering_select
 msgid "Select an edge ring"
-msgstr "Chọn một vành đai cạnh"
+msgstr "Chọn một vành cạnh"
 
 #. :src: bpy.types.MESH_OT_edgering_select.delimit_edge_ring
 #. :src: bpy.types.MESH_OT_select_edge_ring_multi.delimit_edge_ring
@@ -105772,7 +105772,7 @@ msgstr "Duy Đẩy Trồi các Cạnh"
 #: scripts/startup/bl_ui/space_view3d.py:5043
 msgctxt "Operator"
 msgid "Extrude Individual Faces"
-msgstr "Đẩy Trồi Từng Cá Nhân Các Mặt"
+msgstr "Đẩy Trồi Từng Cá Nhân các Mặt"
 
 #. :src: bpy.types.MESH_OT_extrude_faces_indiv
 #. :src: bpy.types.MESH_OT_extrude_faces_move.MESH_OT_extrude_faces_indiv
@@ -105782,11 +105782,11 @@ msgstr "Duy đẩy trồi từng cá nhân các mặt mà thôi"
 #. :src: bpy.types.MESH_OT_extrude_faces_move
 msgctxt "Operator"
 msgid "Extrude Individual Faces and Move"
-msgstr "Đẩy Trồi Từng Cá Nhân Các Mặt và Di Chuyển"
+msgstr "Đẩy Trồi Từng Cá Nhân các Mặt và Di Chuyển"
 
 #. :src: bpy.types.MESH_OT_extrude_faces_move.MESH_OT_extrude_faces_indiv
 msgid "Extrude Individual Faces"
-msgstr "Đẩy Trồi Từng Cá Nhân Các Mặt"
+msgstr "Đẩy Trồi Từng Cá Nhân các Mặt"
 
 #. :src: bpy.types.MESH_OT_extrude_faces_move.TRANSFORM_OT_shrink_fatten
 #. :src: bpy.types.MESH_OT_extrude_region_shrink_fatten.TRANSFORM_OT_shrink_fatten
@@ -105845,7 +105845,7 @@ msgstr "Nhắc đi nhắc lại quá trình đẩy trồi các điểm đỉnh, 
 
 #. :src: bpy.types.MESH_OT_extrude_repeat.offset
 msgid "Offset vector"
-msgstr "Khoảng cách dịch chuyển"
+msgstr "Véctơ dịch chuyển"
 
 #. :src: bpy.types.MESH_OT_extrude_vertices_move
 msgctxt "Operator"
@@ -105928,7 +105928,7 @@ msgstr "Lấp Kín Khung Lưới Đồ Thị"
 
 #. :src: bpy.types.MESH_OT_fill_grid
 msgid "Fill grid from two loops"
-msgstr "Lấp kín khung lưới đồ thị từ hai mạch lưới"
+msgstr "Lấp kín khung lưới đồ thị từ hai vòng cạnh"
 
 #. :src: bpy.types.MESH_OT_fill_grid.offset
 msgid "Vertex that is the corner of the grid"
@@ -106057,7 +106057,7 @@ msgstr "Cắt nội riêng từng mặt một"
 
 #. :src: bpy.types.MESH_OT_inset.use_interpolate
 msgid "Blend face data across the inset"
-msgstr "Hòa trộn dữ liệu mặt cho cả vùng cắt nội"
+msgstr "Pha trộn dữ liệu mặt cho cả vùng cắt nội"
 
 #. :src: bpy.types.MESH_OT_inset.use_outset
 #: source/blender/editors/mesh/editmesh_inset.cc:116
@@ -106095,7 +106095,7 @@ msgstr "Tự giao cắt các mặt được chọn"
 
 #. :src: bpy.types.MESH_OT_intersect.mode:'SELECT_UNSELECT'
 msgid "Selected/Unselected"
-msgstr "Chọn/Chưa Chọn"
+msgstr "Được Chọn/Chưa Chọn"
 
 #. :src: bpy.types.MESH_OT_intersect.mode:'SELECT_UNSELECT'
 msgid "Intersect selected with unselected faces"
@@ -106103,11 +106103,11 @@ msgstr "Giao cắt các mặt được chọn với những cái chưa được 
 
 #. :src: bpy.types.MESH_OT_intersect.separate_mode
 msgid "Separate Mode"
-msgstr "Chế Độ Tách Phân"
+msgstr "Chế Độ Tách Riêng"
 
 #. :src: bpy.types.MESH_OT_intersect.separate_mode:'ALL'
 msgid "Separate all geometry from intersections"
-msgstr "Tách phân toàn bộ các hình học khỏi vùng giao cắt"
+msgstr "Tách riêng toàn bộ các hình học khỏi vùng giao cắt"
 
 #. :src: bpy.types.MESH_OT_intersect.separate_mode:'CUT'
 #: source/blender/editors/mesh/editmesh_knife.cc:1068
@@ -120589,7 +120589,7 @@ msgstr "Kiến tạo một đối tượng khung lưới mới từ tập hợp 
 #. :src: bpy.types.SCULPT_OT_face_set_extract.add_boundary_loop
 #. :src: bpy.types.SCULPT_OT_paint_mask_extract.add_boundary_loop
 msgid "Add Boundary Loop"
-msgstr "Thêm Vòng Mạch Ranh Giới"
+msgstr "Thêm Vòng Cạnh Ranh Giới"
 
 #. :src: bpy.types.SCULPT_OT_face_set_extract.add_boundary_loop
 #. :src: bpy.types.SCULPT_OT_paint_mask_extract.add_boundary_loop
@@ -182752,7 +182752,7 @@ msgstr "Lượng Cắt: %s, Độ Mịn: %s"
 
 #: source/blender/editors/mesh/editmesh_loopcut.cc:483
 msgid "Select Ring"
-msgstr "Chọn Vành Đai"
+msgstr "Chọn Vành Cạnh"
 
 #: source/blender/editors/mesh/editmesh_loopcut.cc:397
 msgid "Loop cut does not work well on deformed edit mesh display"
