@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 11:27+0000\n"
+"PO-Revision-Date: 2026-10-31 11:59+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -73028,11 +73028,11 @@ msgstr "Can Hình Ảnh bắt đầu ở khung hình hiện tại"
 #. :src: bpy.types.GPENCIL_OT_transform_fill
 msgctxt "Operator"
 msgid "Transform Stroke Fill"
-msgstr "Biến Hóa Tô Đầy Nét"
+msgstr "Biến Hóa Tô Phủ Kín của Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_transform_fill
 msgid "Transform grease pencil stroke fill"
-msgstr "Biến hóa nét tô đầy của bút sáp"
+msgstr "Biến hóa phần tô phủ kín của nét vẽ Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_unlock_all
 msgctxt "Operator"
@@ -73041,7 +73041,7 @@ msgstr "Mở Khóa Toàn Bộ các Tầng Lớp"
 
 #. :src: bpy.types.GPENCIL_OT_unlock_all
 msgid "Unlock all Grease Pencil layers so that they can be edited"
-msgstr "Mở khóa toàn bộ tầng Bút Chì Dầu, hầu cho chúng có thể biên soạn được"
+msgstr "Mở khóa toàn bộ tầng lớp Bút Chì Dầu, để có thể biên soạn chúng"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_color_brightness_contrast
 #. :src: bpy.types.PAINT_OT_vertex_color_brightness_contrast
@@ -73058,7 +73058,7 @@ msgstr "Điều chỉnh độ sáng/độ tương phản của màu điểm đ�
 #. :src: bpy.types.PAINT_OT_vertex_color_hsv
 msgctxt "Operator"
 msgid "Vertex Paint Hue Saturation Value"
-msgstr "Sơn Điểm Đỉnh Sắc Thể, Độ Bão Hòa Màu, Giá Trị"
+msgstr "Sơn Điểm Đỉnh Sắc Thái, Độ Bão Hòa, Giá Trị"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_color_hsv
 #. :src: bpy.types.PAINT_OT_vertex_color_hsv
@@ -73104,7 +73104,7 @@ msgstr "Đặt Màu cho Sơn Điểm Đỉnh"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_color_set
 msgid "Set active color to all selected vertex"
-msgstr "Đặt màu hoạt động đến hết đỉnh được chọn"
+msgstr "Đặt màu đang hoạt động cho toàn bộ các điểm đỉnh được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_group_assign
 #. :src: bpy.types.OBJECT_OT_vertex_group_assign
@@ -73136,7 +73136,7 @@ msgstr "Đảo Nghịch Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_group_invert
 msgid "Invert weights to the active vertex group"
-msgstr "Đảo nghịch quyền lượng đến nhóm đỉnh hoạt động"
+msgstr "Đảo nghịch trọng số của nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_group_normalize
 #. :src: bpy.types.OBJECT_OT_vertex_group_normalize
@@ -73146,17 +73146,17 @@ msgstr "Bình Thường Hóa Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_group_normalize
 msgid "Normalize weights to the active vertex group"
-msgstr "Đơn vị hóa quyền lượng đến nhóm đỉnh hoạt động"
+msgstr "Bình thường hóa trọng số của nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_group_normalize_all
 msgctxt "Operator"
 msgid "Normalize All Vertex Group"
-msgstr "Đơn Vị Hóa Hết Nhóm Đỉnh"
+msgstr "Bình Thường Hóa Toàn Bộ các Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_group_normalize_all
 #. :src: bpy.types.OBJECT_OT_vertex_group_normalize_all
 msgid "Normalize all weights of all vertex groups, so that for each vertex, the sum of all weights is 1.0"
-msgstr "Bình thường hóa tất cả trọng lượng của toàn bộ các nhóm điểm đỉnh, hầu cho với mỗi điểm đỉnh, tổng trọng lượng là 1.0"
+msgstr "Bình thường hóa tất cả trọng số của toàn bộ các nhóm điểm đỉnh, hầu cho với mỗi điểm đỉnh, tổng trọng số là 1.0"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_group_normalize_all.lock_active
 #. :src: bpy.types.OBJECT_OT_vertex_group_normalize_all.lock_active
@@ -73197,17 +73197,17 @@ msgstr "Làm Mịn Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_group_smooth
 msgid "Smooth weights to the active vertex group"
-msgstr "Mịn hóa quyền lượng đến nhóm đỉnh hoạt động"
+msgstr "Làm mịn trọng số của nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_paint
 msgctxt "Operator"
 msgid "Stroke Vertex Paint"
-msgstr "Sơn Đỉnh Nét"
+msgstr "Sơn Điểm Đỉnh Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_vertex_paint
 #. :src: bpy.types.GPENCIL_OT_weight_paint
 msgid "Paint stroke points with a color"
-msgstr "Sơn nét điểm bằng một màu"
+msgstr "Sơn các điểm của nét vẽ bằng một màu"
 
 #. :src: bpy.types.GPENCIL_OT_vertexmode_toggle
 msgctxt "Operator"
@@ -73221,16 +73221,16 @@ msgstr "Bước Vào/Thoát Khỏi chế độ sơn điểm đỉnh đối với
 #. :src: bpy.types.GPENCIL_OT_weight_paint
 msgctxt "Operator"
 msgid "Stroke Weight Paint"
-msgstr "Sơn Quyền Lượng Nét"
+msgstr "Sơn Trọng Số Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_weightmode_toggle
 msgctxt "Operator"
 msgid "Strokes Weight Mode Toggle"
-msgstr "Bật/Tắt Chế Độ Trọng Lượng Nét Vẽ"
+msgstr "Bật/Tắt Chế Độ Trọng Số Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_weightmode_toggle
 msgid "Enter/Exit weight paint mode for Grease Pencil strokes"
-msgstr "Bước Vào/Thoát Khỏi chế độ sơn trọng lượng cho các nét vẽ của Bút Chì Dầu"
+msgstr "Bước Vào/Thoát Khỏi chế độ sơn trọng số cho các nét vẽ của Bút Chì Dầu"
 
 #. :src: bpy.types.GRAPH_OT_bake
 msgctxt "Operator"
@@ -73295,7 +73295,7 @@ msgstr "Dùng phần trăm để xác định số khung khóa bạn cần loạ
 
 #. :src: bpy.types.GRAPH_OT_decimate.mode:'ERROR'
 msgid "Error Margin"
-msgstr "Mức Dung sai"
+msgstr "Mức Sai Số"
 
 #. :src: bpy.types.GRAPH_OT_decimate.mode:'ERROR'
 msgid "Use an error margin to specify how much the curve is allowed to deviate from the original path"
