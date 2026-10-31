@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 18:51+0000\n"
+"PO-Revision-Date: 2026-10-31 18:53+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -79119,7 +79119,7 @@ msgstr "Xóa các Siêu Dải"
 
 #. :src: bpy.types.NLA_OT_meta_remove
 msgid "Separate out the strips held by the selected meta-strips"
-msgstr "Tách các dải nằm trong những dải siê được chọn ra khỏi nhóm"
+msgstr "Tách các dải nằm trong những dải siêu được chọn ra khỏi nhóm"
 
 #. :src: bpy.types.NLA_OT_move_down
 msgctxt "Operator"
@@ -79128,7 +79128,7 @@ msgstr "Di Chuyển các Dải Xuống"
 
 #. :src: bpy.types.NLA_OT_move_down
 msgid "Move selected strips down a track if there's room"
-msgstr "Di chuyển các dải xuống một rãnh nếu có chỗ"
+msgstr "Di chuyển các dải được chọn xuống một rãnh nếu có chỗ"
 
 #. :src: bpy.types.NLA_OT_move_up
 msgctxt "Operator"
@@ -79257,7 +79257,7 @@ msgstr "Cô Lập Hành Động"
 
 #. :src: bpy.types.NLA_OT_tweakmode_enter.isolate_action
 msgid "Enable 'solo' on the NLA Track containing the active strip, to edit it without seeing the effects of the NLA stack"
-msgstr "Cho phép 'độc tấu' trên Rãnh NLA có chứa dải đang hoạt động, để biên soạn nó mà không nhìn thấy hiệu ứng của ngăn xếp NLA"
+msgstr "Cho phép 'đơn lập' trên Rãnh NLA có chứa dải đang hoạt động, để biên soạn nó mà không nhìn thấy hiệu ứng của ngăn xếp NLA"
 
 #. :src: bpy.types.NLA_OT_tweakmode_exit
 msgctxt "Operator"
@@ -79270,7 +79270,7 @@ msgstr "Đưa hành động, mà dải đang hoạt động tham chiếu, thoát
 
 #. :src: bpy.types.NLA_OT_tweakmode_exit.isolate_action
 msgid "Disable 'solo' on any of the NLA Tracks after exiting tweak mode to get things back to normal"
-msgstr "Tắt 'độc tấu' trên bất cứ Rãnh NLA nào sau khi thoát khỏi chế độ hiệu chỉnh để đưa mọi thứ trở lại bình thường"
+msgstr "Tắt 'đơn lập' trên bất cứ Rãnh NLA nào sau khi thoát khỏi chế độ hiệu chỉnh để đưa mọi thứ trở lại bình thường"
 
 #. :src: bpy.types.NLA_OT_view_all
 msgid "Reset viewable area to show full strips range"
@@ -79283,11 +79283,11 @@ msgstr "Hoàn lại khu vực nhìn thấy được để hiển thị phạm vi
 #. :src: bpy.types.NODE_OT_active_preview_toggle
 msgctxt "Operator"
 msgid "Toggle Active Preview"
-msgstr "Bật/Tặt Duyệt Trước Hoạt Động"
+msgstr "Bật/Tắt Duyệt Trước đang Hoạt Động"
 
 #. :src: bpy.types.NODE_OT_active_preview_toggle
 msgid "Toggle active preview state of node"
-msgstr "Bật/tắt trạng thái duyệt trước hoát động của giao điểm"
+msgstr "Bật/tắt trạng thái duyệt trước đang hoạt động của nút"
 
 #. :src: bpy.types.NODE_OT_add_and_link_node
 msgctxt "Operator"
@@ -79339,7 +79339,7 @@ msgstr "Thêm Bộ Sưu Tập Nút"
 
 #. :src: bpy.types.NODE_OT_add_collection
 msgid "Add an collection info node to the current node editor"
-msgstr "Thêm một giao điểm thông tin sưu tập trong bộ biên tập giao điểm hiện tại"
+msgstr "Thêm một nút Thông Tin Bộ Sưu Tập vào trình biên soạn nút hiện tại"
 
 #. :src: bpy.types.NODE_OT_add_collection.name
 #. :src: bpy.types.NODE_OT_add_file.name
@@ -79413,11 +79413,11 @@ msgstr "Tìm Kiếm và Cộng Thêm Nút"
 #. :src: bpy.types.NODE_OT_add_texture
 msgctxt "Operator"
 msgid "Add Node Texture"
-msgstr "Thêm Họa Tiết Giao Điểm"
+msgstr "Thêm Chất Liệu Nút"
 
 #. :src: bpy.types.NODE_OT_add_texture
 msgid "Add a texture to the current node editor"
-msgstr "Thêm một họa tiết trong bộ biên tập giao điểm hiện tại"
+msgstr "Thêm một chất liệu vào Trình Biên Soạn Nút hiện tại"
 
 #. :src: bpy.types.NODE_OT_attach
 msgctxt "Operator"
@@ -79496,16 +79496,16 @@ msgstr "Bật/Tắt trạng thái nút thu lại và ẩn giấu các ổ cắm 
 #. :src: bpy.types.NODE_OT_copy_geometry_node_group_assign
 msgctxt "Operator"
 msgid "Copy Geometry Node Group"
-msgstr "Chép Nhóm Giao Điểm Hình Dạng Học"
+msgstr "Sao Chép Nhóm Nút Hình Học"
 
 #. :src: bpy.types.NODE_OT_copy_geometry_node_group_assign
 msgid "Copy the active geometry node group and assign it to the active modifier"
-msgstr "Chép nhóm giao điểm hình dạng hoạt động và chỉ định nó cho cụ sửa đổi hoạt động"
+msgstr "Sao chép nhóm Nút Hình Học đang hoạt động và ấn định nó cho Bộ Điều Chỉnh đang hoạt động"
 
 #. :src: bpy.types.NODE_OT_cryptomatte_layer_add
 msgctxt "Operator"
 msgid "Add Cryptomatte Socket"
-msgstr "Thêm Ổ Cắm Lớp Vẽ Lồng Bí Mật"
+msgstr "Thêm Ổ Cắm Cryptomatte"
 
 #. :src: bpy.types.NODE_OT_cryptomatte_layer_add
 msgid "Add a new input layer to a Cryptomatte node"
