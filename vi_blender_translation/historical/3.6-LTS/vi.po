@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-10-31 23:12+0000\n"
+"PO-Revision-Date: 2026-10-31 23:13+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -96159,7 +96159,7 @@ msgstr "Dọn Dẹp Trọng Số của Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_clean
 msgid "Remove vertex group assignments which are not required"
-msgstr "Loại bỏ các ấn định nhóm điểm đỉnh, tức những cái không đòi hỏi"
+msgstr "Loại bỏ các ấn định nhóm điểm đỉnh không cần thiết"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_clean.group_select_mode
 #. :src: bpy.types.OBJECT_OT_vertex_group_invert.group_select_mode
@@ -96181,7 +96181,7 @@ msgstr "Lưu giữ các điểm đỉnh được ấn định vào ít nhất m�
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_clean.limit
 msgid "Remove vertices which weight is below or equal to this limit"
-msgstr "Xóa các điểm đỉnh có trọng lượng thấp hơn hoặc bằng giá trị giới hạn này"
+msgstr "Xóa các điểm đỉnh có trọng số thấp hơn hoặc bằng giá trị giới hạn này"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_copy
 msgctxt "Operator"
@@ -96203,23 +96203,23 @@ msgstr "Thay thế các nhóm điểm đỉnh của đối tượng được ch�
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_invert
 msgid "Invert active vertex group's weights"
-msgstr "Đảo nghịch trọng lượng của nhóm điểm đỉnh đang hoạt động"
+msgstr "Đảo nghịch trọng số của nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_invert.auto_assign
 msgid "Add Weights"
-msgstr "Thêm Trọng Lượng"
+msgstr "Thêm Trọng Số"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_invert.auto_assign
 msgid "Add vertices from groups that have zero weight before inverting"
-msgstr "Thêm các điểm đỉnh từ những nhóm có trọng lượng bằng không, trước khi đảo nghịch"
+msgstr "Thêm các điểm đỉnh từ những nhóm có trọng số bằng không, trước khi đảo nghịch"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_invert.auto_remove
 msgid "Remove Weights"
-msgstr "Xóa Trọng Lượng"
+msgstr "Xóa Trọng Số"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_invert.auto_remove
 msgid "Remove vertices from groups that have zero weight after inverting"
-msgstr "Xóa các điểm đỉnh khỏi các nhóm có trọng lượng bằng không sau khi đảo nghịch"
+msgstr "Xóa các điểm đỉnh khỏi các nhóm có trọng số bằng không sau khi đảo nghịch"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_levels
 msgctxt "Operator"
@@ -96228,7 +96228,7 @@ msgstr "Mức Độ của Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_levels
 msgid "Add some offset and multiply with some gain the weights of the active vertex group"
-msgstr "Cộng một chút dịch chuyển và nhân với một lượng khuếch đại vào các trọng lượng của nhóm điểm đỉnh đang hoạt động"
+msgstr "Cộng thêm một chút dịch chuyển và nhân lên với một lượng khuếch đại vào các trọng số của nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_levels.gain
 msgid "Value to multiply weights by"
