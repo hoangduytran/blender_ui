@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 18:41+0000\n"
+"PO-Revision-Date: 2026-10-31 18:43+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -86281,7 +86281,7 @@ msgstr "Thêm Bình Diện"
 
 #. :src: bpy.types.MESH_OT_primitive_plane_add
 msgid "Construct a filled planar mesh with 4 vertices"
-msgstr "Tạo một khung lưới mặt phẳng tô kín với 4 điểm đỉnh"
+msgstr "Tạo một khung lưới mặt phẳng lấp kín với 4 điểm đỉnh"
 
 #. :src: bpy.types.MESH_OT_primitive_torus_add
 msgctxt "Operator"
@@ -86314,7 +86314,7 @@ msgstr "Bán Kính Chính"
 
 #. :src: bpy.types.MESH_OT_primitive_torus_add.major_radius
 msgid "Radius from the origin to the center of the cross sections"
-msgstr "Bán kính từ trục gốc đến trung tâm của mặt cắt"
+msgstr "Bán kính từ tọa độ gốc đến trung tâm của mặt cắt"
 
 #. :src: bpy.types.MESH_OT_primitive_torus_add.major_segments
 msgid "Major Segments"
@@ -86350,7 +86350,7 @@ msgstr "Chính/Phụ"
 
 #. :src: bpy.types.MESH_OT_primitive_torus_add.mode:'MAJOR_MINOR'
 msgid "Use the major/minor radii for torus dimensions"
-msgstr "Dùng bán kính chủ yếu/thứ yếu cho các kích thước của hình xuyến"
+msgstr "Sử dụng bán kính chính/phụ cho các kích thước của hình xuyến"
 
 #. :src: bpy.types.MESH_OT_primitive_torus_add.mode:'EXT_INT'
 msgid "Exterior/Interior"
@@ -86358,7 +86358,7 @@ msgstr "Bên Ngoài/Bên Trong"
 
 #. :src: bpy.types.MESH_OT_primitive_torus_add.mode:'EXT_INT'
 msgid "Use the exterior/interior radii for torus dimensions"
-msgstr "Dùng bán kính nội/ngoại cho các kích thước của hình xuyến"
+msgstr "Sử dụng bán kính bên ngoài/bên trong cho các kích thước của hình xuyến"
 
 #. :src: bpy.types.MESH_OT_primitive_uv_sphere_add
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'OBJECT', 'builtin.primitive_uv_sphere_add'
@@ -86383,7 +86383,7 @@ msgstr "Xoay toàn bộ đối tượng (không phải mạng lưới) cho các 
 #. :src: bpy.types.MESH_OT_print3d_check_all
 msgctxt "Operator"
 msgid "3D-Print Check All"
-msgstr "In 3D - Kiểm Tra Hết"
+msgstr "In Ấn 3D - Kiểm Tra Toàn Bộ"
 
 #. :src: bpy.types.MESH_OT_print3d_check_all
 msgid "Run all checks"
@@ -86392,7 +86392,7 @@ msgstr "Thi hành toàn bộ các kiểm tra"
 #. :src: bpy.types.MESH_OT_print3d_check_degenerate
 msgctxt "Operator"
 msgid "3D-Print Check Degenerate"
-msgstr "In 3D - Kiểm Tra Thoái Hóa"
+msgstr "In Ấn 3D - Kiểm Tra Suy Biến"
 
 #. :src: bpy.types.MESH_OT_print3d_check_degenerate
 msgid "Check for degenerate geometry that may not print properly (zero area faces, zero length edges)"
@@ -86401,7 +86401,7 @@ msgstr "Kiểm tra hình học suy biến, tức những cái có thể không i
 #. :src: bpy.types.MESH_OT_print3d_check_distort
 msgctxt "Operator"
 msgid "3D-Print Check Distorted Faces"
-msgstr "In 3D - Kiểm Tra Mặt Bị Méo"
+msgstr "In Ấn 3D - Kiểm Tra Mặt Bị Biến Dạng"
 
 #. :src: bpy.types.MESH_OT_print3d_check_distort
 msgid "Check for non-flat faces"
@@ -86410,7 +86410,7 @@ msgstr "Kiểm tra có mặt không bằng phẳng"
 #. :src: bpy.types.MESH_OT_print3d_check_intersect
 msgctxt "Operator"
 msgid "3D-Print Check Intersections"
-msgstr "In 3D - Kiêm Tra Tự Giao Cắt"
+msgstr "In Ấn 3D - Kiểm Tra Tự Giao Cắt"
 
 #. :src: bpy.types.MESH_OT_print3d_check_intersect
 msgid "Check geometry for self intersections"
@@ -86419,7 +86419,7 @@ msgstr "Kiểm tra xem hình học có tự giao cắt nhau hay không"
 #. :src: bpy.types.MESH_OT_print3d_check_overhang
 msgctxt "Operator"
 msgid "3D-Print Check Overhang"
-msgstr "In 3D - Nhô Ra"
+msgstr "In Ấn 3D - Kiểm Tra Nhô Ra"
 
 #. :src: bpy.types.MESH_OT_print3d_check_overhang
 msgid "Check faces don't overhang past a certain angle"
@@ -86428,7 +86428,7 @@ msgstr "Kiểm tra các bề mặt không nhô ra/lơ lửng hơn một góc đ�
 #. :src: bpy.types.MESH_OT_print3d_check_sharp
 msgctxt "Operator"
 msgid "3D-Print Check Sharp"
-msgstr "In 3D - Kiểm Tra Bén"
+msgstr "In Ấn 3D - Kiểm Tra Độ Sắc/Nhọn"
 
 #. :src: bpy.types.MESH_OT_print3d_check_sharp
 msgid "Check edges are below the sharpness preference"
@@ -86437,7 +86437,7 @@ msgstr "Kiểm tra xem các cạnh có độ sắc/nhọn thấp hơn giá trị
 #. :src: bpy.types.MESH_OT_print3d_check_solid
 msgctxt "Operator"
 msgid "3D-Print Check Solid"
-msgstr "In 3D - Kiềm Tra Rắn "
+msgstr "In Ấn 3D - Kiểm Tra Khối Đặc"
 
 #. :src: bpy.types.MESH_OT_print3d_check_solid
 msgid "Check for geometry is solid (has valid inside/outside) and correct normals"
@@ -86446,7 +86446,7 @@ msgstr "Kiểm tra xem hình học có phải là khối đặc hay không (có 
 #. :src: bpy.types.MESH_OT_print3d_check_thick
 msgctxt "Operator"
 msgid "3D-Print Check Thickness"
-msgstr "In 3D - Kiểm Tra Chiều Dày"
+msgstr "In Ấn 3D - Kiểm Tra Độ Dày"
 
 #. :src: bpy.types.MESH_OT_print3d_check_thick
 msgid "Check geometry is above the minimum thickness preference (relies on correct normals)"
@@ -86455,7 +86455,7 @@ msgstr "Kiểm tra độ dày của hình học cao hơn độ dày tối thiể
 #. :src: bpy.types.MESH_OT_print3d_clean_distorted
 msgctxt "Operator"
 msgid "3D-Print Clean Distorted"
-msgstr "In 3D - Làm Sạch Bị Méo"
+msgstr "In Ấn 3D - Dọn Dẹp Mặt Bị Biến Dạng"
 
 #. :src: bpy.types.MESH_OT_print3d_clean_distorted
 msgid "Tessellate distorted faces"
@@ -86469,24 +86469,24 @@ msgstr "Giới hạn cho việc kiểm tra các bề mặt bị biến dạng"
 #. :src: bpy.types.MESH_OT_print3d_clean_non_manifold
 msgctxt "Operator"
 msgid "3D-Print Clean Non-Manifold"
-msgstr "In 3D - Làm Sạch Vô Đa Tập"
+msgstr "In Ấn 3D - Dọn Dẹp Phi Đa Tạp"
 
 #. :src: bpy.types.MESH_OT_print3d_clean_non_manifold
 msgid "Cleanup problems, like holes, non-manifold vertices and inverted normals"
-msgstr "Xóa các vấn đề, như lỗ, đỉnh vô đa tập, và pháp tuyến nghịch hướng"
+msgstr "Dọn dẹp các vấn đề, như lỗ hổng, các điểm đỉnh phi đa tạp và các pháp tuyến đảo nghịch"
 
 #. :src: bpy.types.MESH_OT_print3d_clean_non_manifold.threshold
 msgid "Minimum distance between elements to merge"
-msgstr "Khoảng cách tối thiểu giữa các phần tử để hội nhập"
+msgstr "Khoảng cách tối thiểu giữa các phần tử để hợp nhất"
 
 #. :src: bpy.types.MESH_OT_print3d_export
 msgctxt "Operator"
 msgid "3D-Print Export"
-msgstr "In 3D - Xuất"
+msgstr "In Ấn 3D - Xuất Khẩu"
 
 #. :src: bpy.types.MESH_OT_print3d_export
 msgid "Export selected objects using 3D-Print settings"
-msgstr "Xuất các đối tượng được chọn bằng cài đặt In 3D"
+msgstr "Xuất khẩu các đối tượng được chọn bằng các sắp đặt In Ấn 3D"
 
 #. :src: bpy.types.MESH_OT_print3d_info_area
 msgctxt "Operator"
