@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 23:03+0000\n"
+"PO-Revision-Date: 2026-10-31 23:04+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -81581,7 +81581,7 @@ msgstr "Xóa các Khe Không Sử Dụng Đến"
 
 #. :src: bpy.types.OBJECT_OT_material_slot_remove_unused
 msgid "Remove unused material slots"
-msgstr "Xóa các khe chất liệu không sử dụng đến"
+msgstr "Xóa các khe nguyên vật liệu không sử dụng đến"
 
 #. :src: bpy.types.OBJECT_OT_material_slot_select
 msgctxt "Operator"
@@ -81628,7 +81628,7 @@ msgstr "Đặt chế độ tương tác với đối tượng"
 #. :src: bpy.types.OBJECT_OT_mode_set_with_submode
 msgctxt "Operator"
 msgid "Set Object Mode with Submode"
-msgstr "Đặt Chế Độ Đối Tượng hay Hạ Chế Độ"
+msgstr "Đặt Chế Độ Đối Tượng cùng Chế Độ Thứ Cấp"
 
 #. :src: bpy.types.OBJECT_OT_mode_set_with_submode.mesh_select_mode
 msgid "Mesh Mode"
@@ -81704,7 +81704,7 @@ msgstr "Đa Phân Giải Áp Dụng Cơ Sở"
 
 #. :src: bpy.types.OBJECT_OT_multires_base_apply
 msgid "Modify the base mesh to conform to the displaced mesh"
-msgstr "Sửa đổi khung lưới cơ sở cho phù hợp với khung lưới biến dạng"
+msgstr "Sửa đổi khung lưới cơ sở cho phù hợp với khung lưới đã dời hình"
 
 #. :src: bpy.types.OBJECT_OT_multires_external_pack
 msgctxt "Operator"
@@ -81713,7 +81713,7 @@ msgstr "Đa Phân Giải Đóng Gói Từ Bên Ngoài"
 
 #. :src: bpy.types.OBJECT_OT_multires_external_pack
 msgid "Pack displacements from an external file"
-msgstr "Đóng gói những dịch chuyển từ một tập tin bên ngoài"
+msgstr "Đóng gói các dời hình từ một tập tin bên ngoài"
 
 #. :src: bpy.types.OBJECT_OT_multires_external_save
 msgctxt "Operator"
@@ -81722,7 +81722,7 @@ msgstr "Đa Phân Giải Lưu Ra Bên Ngoài"
 
 #. :src: bpy.types.OBJECT_OT_multires_external_save
 msgid "Save displacements to an external file"
-msgstr "Lưu các biến đổi về hình thể ra một tập tin bên ngoài"
+msgstr "Lưu các dời hình ra một tập tin bên ngoài"
 
 #. :src: bpy.types.OBJECT_OT_multires_higher_levels_delete
 msgctxt "Operator"
@@ -81837,7 +81837,7 @@ msgstr "Tọa Độ Gốc đến Hình Học"
 
 #. :src: bpy.types.OBJECT_OT_origin_set.type:'ORIGIN_GEOMETRY'
 msgid "Calculate the center of geometry based on the current pivot point (median, otherwise bounding box)"
-msgstr "Tính tâm hình học dựa vào điểm tựa hiện tại (trung bình hóa, nếu không thì dùng khung hộp viền)"
+msgstr "Tính tâm hình học dựa vào điểm tựa hiện tại (trung vị, nếu không thì dùng khung hộp viền)"
 
 #. :src: bpy.types.OBJECT_OT_origin_set.type:'ORIGIN_CURSOR'
 msgid "Origin to 3D Cursor"
@@ -81849,15 +81849,15 @@ msgstr "Di chuyển tọa độ gốc của đối tượng đến vị trí con
 
 #. :src: bpy.types.OBJECT_OT_origin_set.type:'ORIGIN_CENTER_OF_MASS'
 msgid "Origin to Center of Mass (Surface)"
-msgstr "Tọa Độ Gốc đến Tâm của Khối (Bề Mặt)"
+msgstr "Tọa Độ Gốc đến Tâm Khối Lượng (Bề Mặt)"
 
 #. :src: bpy.types.OBJECT_OT_origin_set.type:'ORIGIN_CENTER_OF_MASS'
 msgid "Calculate the center of mass from the surface area"
-msgstr "Tính tâm của khối từ diện tích bề mặt"
+msgstr "Tính tâm khối lượng từ diện tích bề mặt"
 
 #. :src: bpy.types.OBJECT_OT_origin_set.type:'ORIGIN_CENTER_OF_VOLUME'
 msgid "Origin to Center of Mass (Volume)"
-msgstr "Tọa Độ Gốc đến Tâm Khối (Thể Tích)"
+msgstr "Tọa Độ Gốc đến Tâm Khối Lượng (Thể Tích)"
 
 #. :src: bpy.types.OBJECT_OT_origin_set.type:'ORIGIN_CENTER_OF_VOLUME'
 msgid "Calculate the center of mass from the volume (must be manifold geometry with consistent normals)"
@@ -81885,7 +81885,7 @@ msgstr "Xóa Đảo Nghịch Phụ Huynh"
 
 #. :src: bpy.types.OBJECT_OT_parent_clear.type:'CLEAR_INVERSE'
 msgid "Reset the transform corrections applied to the parenting relationship, does not remove parenting itself"
-msgstr "Xóa những chỉnh sửa biến hóa được áp dụng vào mối quan hệ phụ huynh. Không xóa bản thân mối quan hệ phụ huynh"
+msgstr "Hoàn lại những chỉnh sửa biến hóa được áp dụng vào mối quan hệ phụ huynh. Không xóa bản thân mối quan hệ phụ huynh"
 
 #. :src: bpy.types.OBJECT_OT_parent_no_inverse_set
 msgctxt "Operator"
@@ -81918,11 +81918,11 @@ msgstr "   Với các Nhóm Trống"
 
 #. :src: bpy.types.OBJECT_OT_parent_set.type:'ARMATURE_AUTO'
 msgid "   With Automatic Weights"
-msgstr "   Với Cân Trọng Tự Động"
+msgstr "   Với Trọng Số Tự Động"
 
 #. :src: bpy.types.OBJECT_OT_parent_set.type:'ARMATURE_ENVELOPE'
 msgid "   With Envelope Weights"
-msgstr "   Với Trọng Lượng từ Phong Bao"
+msgstr "   Với Trọng Số từ Phong Bao"
 
 #. :src: bpy.types.OBJECT_OT_parent_set.type:'BONE_RELATIVE'
 msgid "Bone Relative"
@@ -81951,7 +81951,7 @@ msgstr "Phản Chiếu Đối Xứng X"
 
 #. :src: bpy.types.OBJECT_OT_parent_set.xmirror
 msgid "Apply weights symmetrically along X axis, for Envelope/Automatic vertex groups creation"
-msgstr "Áp dụng trọng lượng một cách đối xứng qua trục X. Dành cho việc kiến tạo các nhóm điểm đỉnh tự động, hoặc Phong Bao"
+msgstr "Áp dụng trọng số đối xứng qua trục X. Dành cho việc kiến tạo các nhóm điểm đỉnh Tự Động, hoặc Phong Bao"
 
 #. :src: bpy.types.OBJECT_OT_particle_system_add
 msgctxt "Operator"
@@ -82054,7 +82054,7 @@ msgstr "Đối Tượng để Đại Diện"
 
 #. :src: bpy.types.OBJECT_OT_proxy_make.object
 msgid "Name of library-linked/collection object to make a proxy for"
-msgstr "Tên của đối tượng được liên kết thư viện/sưu tập để làm một đại láy giùm"
+msgstr "Tên của đối tượng được liên kết từ thư viện hoặc thuộc Bộ Sưu Tập để tạo Bản Đại Diện cho nó"
 
 #. :src: bpy.types.OBJECT_OT_quadriflow_remesh
 #: scripts/startup/bl_ui/properties_data_mesh.py:531
