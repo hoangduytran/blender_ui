@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-10-31 11:59+0000\n"
+"PO-Revision-Date: 2026-10-31 12:01+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -95204,7 +95204,7 @@ msgstr "Mức Sai Số"
 
 #. :src: bpy.types.GRAPH_OT_decimate.mode:'ERROR'
 msgid "Use an error margin to specify how much the curve is allowed to deviate from the original path"
-msgstr "Sử dụng mức sai số để xác định lượng lệch lạc cho phép so với đường dẫn gốc của đường cong"
+msgstr "Sử dụng mức sai số để xác định lượng lệch lạc cho phép so với đường đi gốc của đường cong"
 
 #. :src: bpy.types.GRAPH_OT_decimate.remove_error_margin
 msgid "Max Error Margin"
@@ -95348,7 +95348,7 @@ msgstr "Thanh Lọc sự Gián Đoạn trong Euler"
 
 #. :src: bpy.types.GRAPH_OT_euler_filter
 msgid "Fix large jumps and flips in the selected Euler Rotation F-Curves arising from rotation values being clipped when baking physics"
-msgstr "Nhằm sửa những độ nhảy và sự đảo lật lớn trong các Đường Cong-F về Xoay Chiều kiểu Euler xảy ra do các giá trị xoay chiều bị cắt đi khi nướng các vật lý"
+msgstr "Nhằm sửa những độ nhảy và sự đảo lật lớn trong các Đường Cong-F về Xoay Chiều kiểu Euler được chọn, xảy ra do các giá trị xoay chiều bị cắt đi khi nướng các vật lý"
 
 #. :src: bpy.types.GRAPH_OT_fmodifier_add
 #: scripts/startup/bl_ui/space_dopesheet.py:847
@@ -95365,7 +95365,7 @@ msgstr "Thêm Bộ Điều Chỉnh-F cho các Đường Cong-F đang hoạt đ�
 #. :src: bpy.types.GREASE_PENCIL_OT_layer_duplicate_object.only_active
 #. :src: bpy.types.GREASE_PENCIL_OT_material_copy_to_object.only_active
 msgid "Only Active"
-msgstr "Duy cái đang Hoạt Động"
+msgstr "Duy Đang Hoạt Động"
 
 #. :src: bpy.types.GRAPH_OT_fmodifier_add.only_active
 msgid "Only add F-Modifier to active F-Curve"
@@ -95770,7 +95770,7 @@ msgstr "Làm Mịn Khóa"
 
 #. :src: bpy.types.GRAPH_OT_smooth
 msgid "Apply weighted moving means to make selected F-Curves less bumpy"
-msgstr "Áp dụng trung bình di động tỷ trọng tuyến tính để giảm độ gồ ghề của các Đường Cong-F được chọn"
+msgstr "Áp dụng trung bình trượt có trọng số để các Đường Cong-F được chọn bớt gồ ghề"
 
 #. :src: bpy.types.GRAPH_OT_snap
 msgid "Snap selected keyframes to the chosen times/values"
@@ -95786,11 +95786,11 @@ msgstr "Lấy các giá trị của con trỏ đặt cho giá trị của các k
 
 #. :src: bpy.types.GRAPH_OT_snap.type:'HORIZONTAL'
 msgid "Flatten Handles"
-msgstr "Tay Cầm Dát Phẳng"
+msgstr "Dát Phẳng Tay Cầm"
 
 #. :src: bpy.types.GRAPH_OT_snap.type:'HORIZONTAL'
 msgid "Flatten handles for a smoother transition"
-msgstr "Nắn thẳng tay cầm để tạo sự chuyển tiếp mịn màng hơn"
+msgstr "Dát phẳng tay cầm để tạo sự chuyển tiếp mịn màng hơn"
 
 #. :src: bpy.types.GRAPH_OT_snap_cursor_value
 msgctxt "Operator"
@@ -95844,7 +95844,7 @@ msgstr "Giá trị tính toán phong bao cho biết tốc độ phong bao có th
 
 #. :src: bpy.types.GRAPH_OT_sound_to_samples.sthreshold
 msgid "Square Threshold"
-msgstr "Giới Hạn Hình Vuông"
+msgstr "Ngưỡng Hình Vuông"
 
 #. :src: bpy.types.GRAPH_OT_sound_to_samples.sthreshold
 msgid "Square only: all values with an absolute amplitude lower than that result in 0"
@@ -98383,7 +98383,7 @@ msgstr "Hình Ảnh Mới"
 
 #. :src: bpy.types.IMAGE_OT_new
 msgid "Create a new image"
-msgstr "Kiến Tạo một hình ảnh mới"
+msgstr "Kiến tạo một hình ảnh mới"
 
 #. :src: bpy.types.IMAGE_OT_new.alpha
 #. :src: bpy.types.IMAGE_OT_tile_add.alpha
