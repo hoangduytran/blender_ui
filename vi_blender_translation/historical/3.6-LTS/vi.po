@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-10-31 10:43+0000\n"
+"PO-Revision-Date: 2026-10-31 10:47+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -84184,11 +84184,11 @@ msgstr "Tái phóng chiếu các nét vẽ lên hình học của cảnh, tựa 
 #. :src: bpy.types.GPENCIL_OT_reset_transform_fill
 msgctxt "Operator"
 msgid "Reset Fill Transformations"
-msgstr "Đặt Lại Biến Hóa Tô Đầy"
+msgstr "Hoàn Lại Biến Hóa Tô Phủ Kín"
 
 #. :src: bpy.types.GPENCIL_OT_reset_transform_fill
 msgid "Reset any UV transformation and back to default values"
-msgstr "Đặt lại hết biến hóa UV trở lại đến giá trị mặc định"
+msgstr "Hoàn lại mọi biến hóa UV về giá trị mặc định"
 
 #. :src: bpy.types.GPENCIL_OT_reveal
 msgid "Show all Grease Pencil layers"
@@ -84345,11 +84345,11 @@ msgstr "Chọn các nét và/hoặc các điểm của nét Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_select.entire_strokes
 msgid "Entire Strokes"
-msgstr "Toàn Bộ các Nét"
+msgstr "Toàn Bộ các Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_select.entire_strokes
 msgid "Select entire strokes instead of just the nearest stroke vertex"
-msgstr "Chọn toàn bộ các nét vẽ, thay vì chỉ chọn điểm đỉnh của nét gần nhất"
+msgstr "Chọn toàn bộ các nét vẽ, thay vì chỉ chọn điểm đỉnh gần nhất của nét vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_select.location
 #. :src: bpy.types.NODE_OT_select.location
@@ -84361,7 +84361,7 @@ msgstr "Vị trí chuột"
 #. :src: bpy.types.GPENCIL_OT_select_all
 msgctxt "Operator"
 msgid "(De)select All Strokes"
-msgstr "Chọn/Hủy Chọn Toàn Bộ các Nét"
+msgstr "Chọn/Hủy Chọn Toàn Bộ các Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_select_all
 msgid "Change selection of all Grease Pencil strokes currently visible"
@@ -84374,17 +84374,17 @@ msgstr "Xen Kẽ"
 
 #. :src: bpy.types.GPENCIL_OT_select_alternate
 msgid "Select alternative points in same strokes as already selected points"
-msgstr "Chọn điểm lẻ trong các nét có điểm được chọn rồi"
+msgstr "Chọn xen kẽ các điểm trong những nét đã có một số điểm được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_select_alternate.unselect_ends
 #. :src: bpy.types.GPENCIL_OT_select_random.unselect_ends
 msgid "Unselect Ends"
-msgstr "Thả Kết Thúc"
+msgstr "Bỏ Chọn các Đầu"
 
 #. :src: bpy.types.GPENCIL_OT_select_alternate.unselect_ends
 #. :src: bpy.types.GPENCIL_OT_select_random.unselect_ends
 msgid "Do not select the first and last point of the stroke"
-msgstr "Không chọn điểm đầu và cuối của nét"
+msgstr "Không chọn điểm đầu và cuối của nét vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_select_box
 msgid "Select Grease Pencil strokes within a rectangular region"
@@ -84425,11 +84425,11 @@ msgstr "Nới rộng lựa chọn, thay vì hủy chọn toàn bộ các điểm
 #. :src: bpy.types.GPENCIL_OT_select_first.only_selected_strokes
 #. :src: bpy.types.GPENCIL_OT_select_last.only_selected_strokes
 msgid "Selected Strokes Only"
-msgstr "Duy các Nét được Chọn"
+msgstr "Duy các Nét Vẽ được Chọn"
 
 #. :src: bpy.types.GPENCIL_OT_select_first.only_selected_strokes
 msgid "Only select the first point of strokes that already have points selected"
-msgstr "Chỉ chọn điểm đầu của các nét đã có điểm được chọn rồi"
+msgstr "Chỉ chọn điểm đầu của các nét vẽ đã có một số điểm được chọn rồi"
 
 #. :src: bpy.types.GPENCIL_OT_select_grouped
 msgid "Select all strokes with similar characteristics"
@@ -84442,7 +84442,7 @@ msgstr "Cùng Tầng Lớp"
 
 #. :src: bpy.types.GPENCIL_OT_select_grouped.type:'MATERIAL'
 msgid "Shared materials"
-msgstr "Vật liệu chia sẻ"
+msgstr "Cùng Nguyên Vật Liệu"
 
 #. :src: bpy.types.GPENCIL_OT_select_lasso
 msgctxt "Operator"
@@ -84468,7 +84468,7 @@ msgstr "Chỉ chọn điểm cuối của những nét vẽ nào đã có một 
 
 #. :src: bpy.types.GPENCIL_OT_select_less
 msgid "Shrink sets of selected Grease Pencil points"
-msgstr "Thu nhỏ tập hợp các điểm Bút Chì Dầu đã lựa chọn"
+msgstr "Thu hẹp tập hợp các điểm Bút Chì Dầu được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_select_linked
 msgid "Select all points in same strokes as already selected points"
@@ -84476,7 +84476,7 @@ msgstr "Chọn toàn bộ điểm trong cùng nét vẽ như các điểm đã �
 
 #. :src: bpy.types.GPENCIL_OT_select_more
 msgid "Grow sets of selected Grease Pencil points"
-msgstr "Tăng số các điểm Bút Chì Dầu được chọn"
+msgstr "Mở rộng tập hợp các điểm Bút Chì Dầu được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_select_random
 #: scripts/startup/bl_ui/space_view3d.py:2080
@@ -84493,15 +84493,15 @@ msgstr "Ngẫu nhiên chọn những điểm cho các nét chưa chọn"
 #. :src: bpy.types.GPENCIL_OT_select_vertex_color
 msgctxt "Operator"
 msgid "Select Vertex Color"
-msgstr "Chọn Màu Đỉnh"
+msgstr "Chọn Màu Điểm Đỉnh"
 
 #. :src: bpy.types.GPENCIL_OT_select_vertex_color
 msgid "Select all points with similar vertex color of current selected"
-msgstr "Chọn hết điểm có cùng màu đỉnh với được chọn hiện tại"
+msgstr "Chọn toàn bộ các điểm có màu điểm đỉnh tương tự với các điểm hiện đang được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_select_vertex_color.threshold
 msgid "Tolerance of the selection. Higher values select a wider range of similar colors"
-msgstr "Sự chênh lệch của sự lửa chọn. Giá trị càng cao được chọn phạm vi màu càng rộng"
+msgstr "Dung sai của sự lựa chọn. Giá trị càng cao sẽ chọn phạm vi màu tương tự càng rộng"
 
 #. :src: bpy.types.GPENCIL_OT_selection_opacity_toggle
 msgid "Hide/Unhide selected points for Grease Pencil strokes setting alpha factor"
@@ -84514,7 +84514,7 @@ msgstr "Bật/Tắt Chế Độ Chọn"
 
 #. :src: bpy.types.GPENCIL_OT_selectmode_toggle
 msgid "Set selection mode for Grease Pencil strokes"
-msgstr "Đặt chế độ sự lựa chọn cho nét Bút Sáp"
+msgstr "Đặt chế độ lựa chọn cho các nét Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_selectmode_toggle.mode
 #. :src: bpy.types.ToolSettings.gpencil_selectmode_edit
@@ -84528,7 +84528,7 @@ msgstr "Chế Độ Lựa Chọn"
 #. :src: bpy.types.GPENCIL_OT_set_active_material
 msgctxt "Operator"
 msgid "Set active material"
-msgstr "Đặt vật liệu hoạt động"
+msgstr "Đặt nguyên vật liệu đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_set_active_material
 msgid "Set the selected stroke material as the active material"
@@ -84625,7 +84625,7 @@ msgstr "Đổi Màu của Nét"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_change_color
 msgid "Move selected strokes to active material"
-msgstr "Di chuyển các nét được chọn đến vật lịệu hoạt động"
+msgstr "Di chuyển các nét vẽ được chọn sang nguyên vật liệu đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_change_color.material
 msgid "Name of the material"
@@ -84638,7 +84638,7 @@ msgstr "Cắt Nét"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_cutter
 msgid "Select section and cut"
-msgstr "Chón khúc và cắt"
+msgstr "Chọn phân đoạn và cắt"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_cutter.flat_caps
 msgid "Flat Caps"
@@ -84655,11 +84655,11 @@ msgstr "Đóng hoặc mở nét được chọn bằng cách cho thêm (hoặc b
 
 #. :src: bpy.types.GPENCIL_OT_stroke_cyclical_set.geometry
 msgid "Create Geometry"
-msgstr "Chế Tạo Hình Dạng"
+msgstr "Kiến Tạo Hình Học"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_cyclical_set.geometry
 msgid "Create new geometry for closing stroke"
-msgstr "Chế tạo hình dạng cho đóng nét"
+msgstr "Kiến tạo hình học mới để đóng kín nét vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_cyclical_set.type:'CLOSE'
 msgid "Close All"
@@ -84735,11 +84735,11 @@ msgstr "Chắp Nối và Sao Chép"
 #. :src: bpy.types.GPENCIL_OT_stroke_merge
 msgctxt "Operator"
 msgid "Merge Strokes"
-msgstr "Gồm Nét"
+msgstr "Hợp Nhất các Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge
 msgid "Create a new stroke with the selected stroke points"
-msgstr "Chế tạo một nét mới với các điểm nét được chọn"
+msgstr "Kiến tạo một nét vẽ mới với các điểm được chọn của nét vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_merge.additive
 msgid "Additive Drawing"
