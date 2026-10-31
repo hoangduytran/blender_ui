@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-10-31 10:39+0000\n"
+"PO-Revision-Date: 2026-10-31 10:40+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -83731,7 +83731,7 @@ msgstr "Thêm Tầng Lớp Mới"
 
 #. :src: bpy.types.GPENCIL_OT_layer_add
 msgid "Add new layer or note for the active data-block"
-msgstr "Thêm một lớp hay tin nhắn mới cho cục dữ liệu hoạt động"
+msgstr "Thêm tầng lớp mới hoặc ghi chú cho khối dữ liệu đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_layer_add.new_layer_name
 #. :src: bpy.types.GPENCIL_OT_move_to_layer.new_layer_name
@@ -83741,29 +83741,29 @@ msgstr "Tên của lớp mới thêm"
 #. :src: bpy.types.GPENCIL_OT_layer_annotation_add
 msgctxt "Operator"
 msgid "Add New Annotation Layer"
-msgstr "Thêm Tầng Chú Thích Mới"
+msgstr "Thêm Tầng Lớp Chú Thích Mới"
 
 #. :src: bpy.types.GPENCIL_OT_layer_annotation_add
 msgid "Add new Annotation layer or note for the active data-block"
-msgstr "Thêm tầng chú thích mới hoặc ghi chú cho khối dữ liệu đang hoạt động"
+msgstr "Thêm tầng lớp chú thích mới hoặc ghi chú cho khối dữ liệu đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_layer_annotation_move
 msgctxt "Operator"
 msgid "Move Annotation Layer"
-msgstr "Di Chuyển Tầng Chú Thích"
+msgstr "Di Chuyển Tầng Lớp Chú Thích"
 
 #. :src: bpy.types.GPENCIL_OT_layer_annotation_move
 msgid "Move the active Annotation layer up/down in the list"
-msgstr "Di chuyển tầng Chú Thích (Annotation) đang hoạt động lên/xuống trong danh sách"
+msgstr "Di chuyển tầng lớp Chú Thích đang hoạt động lên/xuống trong danh sách"
 
 #. :src: bpy.types.GPENCIL_OT_layer_annotation_remove
 msgctxt "Operator"
 msgid "Remove Annotation Layer"
-msgstr "Xóa Tầng Chú Thích"
+msgstr "Xóa Tầng Lớp Chú Thích"
 
 #. :src: bpy.types.GPENCIL_OT_layer_annotation_remove
 msgid "Remove active Annotation layer"
-msgstr "Xóa Tầng Chú Thích (Annotation) đang hoạt động"
+msgstr "Xóa Tầng Lớp Chú Thích đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_layer_change
 msgctxt "Operator"
@@ -83781,11 +83781,11 @@ msgstr "Nhân Đôi Tầng Lớp"
 
 #. :src: bpy.types.GPENCIL_OT_layer_duplicate
 msgid "Make a copy of the active Grease Pencil layer"
-msgstr "Tạo bản sao của tầng Bút Chì Dầu đang hoạt động"
+msgstr "Tạo một bản sao của tầng lớp Bút Chì Dầu đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_layer_duplicate.mode:'ALL'
 msgid "All Data"
-msgstr "Hết Dữ Liệu"
+msgstr "Toàn Bộ Dữ Liệu"
 
 #. :src: bpy.types.GPENCIL_OT_layer_duplicate.mode:'EMPTY'
 msgid "Empty Keyframes"
@@ -83794,7 +83794,7 @@ msgstr "Khung Khóa Trống"
 #. :src: bpy.types.GPENCIL_OT_layer_duplicate_object
 msgctxt "Operator"
 msgid "Duplicate Layer to New Object"
-msgstr "Nhân Đôi Tầng Lớp sang Đối Tượng mới"
+msgstr "Nhân Đôi Tầng Lớp sang Đối Tượng Mới"
 
 #. :src: bpy.types.GPENCIL_OT_layer_duplicate_object
 msgid "Make a copy of the active Grease Pencil layer to selected object"
@@ -83828,7 +83828,7 @@ msgstr "Tác Động Tầm Nhìn"
 #. :src: bpy.types.GPENCIL_OT_layer_isolate.affect_visibility
 #. :src: bpy.types.GPENCIL_OT_material_isolate.affect_visibility
 msgid "In addition to toggling the editability, also affect the visibility"
-msgstr "Vừa lật đảo khả năng biên soạn, vừa tác động đến tầm nhìn (ẩn/hiện) nữa"
+msgstr "Vừa bật/tắt khả năng biên soạn, vừa tác động đến tính hữu hình nữa"
 
 #. :src: bpy.types.GPENCIL_OT_layer_mask_add
 msgctxt "Operator"
@@ -83837,7 +83837,7 @@ msgstr "Thêm Tầng Lớp Màn Chắn Lọc Mới"
 
 #. :src: bpy.types.GPENCIL_OT_layer_mask_add
 msgid "Add new layer as masking"
-msgstr "Thêm tầng lớp mới làm màn chắn"
+msgstr "Thêm tầng lớp mới làm màn chắn lọc"
 
 #. :src: bpy.types.GPENCIL_OT_layer_mask_add.name
 msgid "Name of the layer"
@@ -83856,7 +83856,7 @@ msgstr "Di chuyển mặt nạ lớp Bút Sáp hoạt động lên/xuống trong
 #. :src: bpy.types.MASK_OT_layer_remove
 msgctxt "Operator"
 msgid "Remove Mask Layer"
-msgstr "Loại Bỏ Tầng Màn Chắn Lọc"
+msgstr "Xóa Tầng Màn Chắn Lọc"
 
 #. :src: bpy.types.GPENCIL_OT_layer_mask_remove
 msgid "Remove Layer Mask"
