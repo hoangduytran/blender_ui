@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 21:10+0000\n"
+"PO-Revision-Date: 2026-10-31 21:11+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -81267,7 +81267,7 @@ msgstr "Đầu dò ánh sáng phản chiếu bình diện"
 
 #. :src: bpy.types.OBJECT_OT_lightprobe_add.type:'GRID'
 msgid "Irradiance probe to capture diffuse indirect lighting"
-msgstr "Sự rọi kế để bắt ánh sáng tán xạ gián tiếp"
+msgstr "Đầu dò độ chiếu rọi để nắm bắt ánh sáng gián tiếp khuếch tán"
 
 #. :src: bpy.types.OBJECT_OT_lineart_bake_strokes
 msgctxt "Operator"
@@ -81276,7 +81276,7 @@ msgstr "Nướng Line Art"
 
 #. :src: bpy.types.OBJECT_OT_lineart_bake_strokes
 msgid "Bake Line Art for current GPencil object"
-msgstr "Nướng Nghệ Thuật Đường Nét của đối tượng Bút Sáp hiện tại"
+msgstr "Nướng Mỹ Thuật Đường Nét cho đối tượng Bút Chì Dầu hiện tại"
 
 #. :src: bpy.types.OBJECT_OT_lineart_bake_strokes_all
 msgctxt "Operator"
@@ -81285,7 +81285,7 @@ msgstr "Nướng Nghệ Thuật Đường Nét (Hết)"
 
 #. :src: bpy.types.OBJECT_OT_lineart_bake_strokes_all
 msgid "Bake all Grease Pencil objects that have a line art modifier"
-msgstr "Nướng hết đối tượng Bút Sáp có một cụ sửa đổi nghệ thuật đường nét"
+msgstr "Nướng toàn bộ các đối tượng Bút Chì Dầu có bộ điều chỉnh mỹ thuật đường nét"
 
 #. :src: bpy.types.OBJECT_OT_lineart_clear
 msgctxt "Operator"
@@ -81294,7 +81294,7 @@ msgstr "Xóa Line Art Đã Nướng"
 
 #. :src: bpy.types.OBJECT_OT_lineart_clear
 msgid "Clear all strokes in current GPencil object"
-msgstr "Xóa hết nét trong đối tượng Bút Sáp hiện tại"
+msgstr "Xóa toàn bộ các nét trong đối tượng Bút Chì Dầu hiện tại"
 
 #. :src: bpy.types.OBJECT_OT_lineart_clear_all
 msgctxt "Operator"
@@ -81303,7 +81303,7 @@ msgstr "Xóa Nghệ Thuật Đường Nét Đã Nướng (Hết)"
 
 #. :src: bpy.types.OBJECT_OT_lineart_clear_all
 msgid "Clear all strokes in all Grease Pencil objects that have a line art modifier"
-msgstr "Xóa hết nét trong hết đối tượng Bút Sáp có một cụ sửa đổi nghệ thuật đường nét"
+msgstr "Xóa toàn bộ các nét trong tất cả các đối tượng Bút Chì Dầu có bộ điều chỉnh mỹ thuật đường nét"
 
 #. :src: bpy.types.OBJECT_OT_link_to_collection
 msgid "Link objects to a collection"
@@ -81312,7 +81312,7 @@ msgstr "Kết nối các đối tượng vào một bộ sưu tập"
 #. :src: bpy.types.OBJECT_OT_link_to_collection.collection_index
 #. :src: bpy.types.OBJECT_OT_move_to_collection.collection_index
 msgid "Index of the collection to move to"
-msgstr "Truyền đến chỉ số sưu tập nào"
+msgstr "Chỉ số của bộ sưu tập cần chuyển vào"
 
 #. :src: bpy.types.OBJECT_OT_link_to_collection.is_new
 #. :src: bpy.types.OBJECT_OT_move_to_collection.is_new
@@ -81327,11 +81327,11 @@ msgstr "Tên của bộ sưu tập mới được thêm vào"
 #. :src: bpy.types.OBJECT_OT_load_background_image
 msgctxt "Operator"
 msgid "Load Background Image"
-msgstr "Nhập Hình Ảnh Nền"
+msgstr "Nạp Hình Ảnh Nền"
 
 #. :src: bpy.types.OBJECT_OT_load_background_image
 msgid "Add a reference image into the background behind objects"
-msgstr "Thêm một hình ảnh tham chiếu vào nền phía sau đối tượng"
+msgstr "Thêm một hình ảnh tham chiếu vào nền phía sau các đối tượng"
 
 #. :src: bpy.types.OBJECT_OT_load_background_image.view_align
 #. :src: bpy.types.OBJECT_OT_load_reference_image.view_align
@@ -81341,11 +81341,11 @@ msgstr "Canh hàng theo (đối mặt với) góc nhìn"
 #. :src: bpy.types.OBJECT_OT_load_reference_image
 msgctxt "Operator"
 msgid "Load Reference Image"
-msgstr "Nhập Hình Ảnh Tham Chiếu"
+msgstr "Nạp Hình Ảnh Tham Chiếu"
 
 #. :src: bpy.types.OBJECT_OT_load_reference_image
 msgid "Add a reference image into the scene between objects"
-msgstr "Thêm một hình ảnh tham chiếu vào cảnh giữa đối tượng"
+msgstr "Thêm một hình ảnh tham chiếu vào cảnh, ở giữa các đối tượng"
 
 #. :src: bpy.types.OBJECT_OT_location_clear
 msgctxt "Operator"
@@ -81373,7 +81373,7 @@ msgstr "Tạo Thực Thể theo Mặt"
 
 #. :src: bpy.types.OBJECT_OT_make_dupli_face
 msgid "Convert objects into instanced faces"
-msgstr "Chuyển đổi các đối tượng sang thành các bản sao theo các mặt"
+msgstr "Chuyển đổi các đối tượng thành các thực thể theo mặt"
 
 #. :src: bpy.types.OBJECT_OT_make_links_data
 msgctxt "Operator"
