@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-10-31 11:00+0000\n"
+"PO-Revision-Date: 2026-10-31 11:03+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -92770,20 +92770,20 @@ msgstr "Hoàn Lại Màu Điểm Đỉnh cho cả Nét Vẽ và Vùng Tô Phủ 
 #. :src: bpy.types.GPENCIL_OT_stroke_sample
 msgctxt "Operator"
 msgid "Sample Stroke"
-msgstr "Lấy Mẫu Vật Nét Vẽ"
+msgstr "Lấy Mẫu Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_sample
 msgid "Sample stroke points to predefined segment length"
-msgstr "Lấy mẫu vật các điểm của nét vẽ theo chiều dài phân đoạn đã định"
+msgstr "Lấy mẫu lại các điểm của nét vẽ theo chiều dài phân đoạn đã định trước"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_separate
 msgctxt "Operator"
 msgid "Separate Strokes"
-msgstr "Phân các Nét Vẽ"
+msgstr "Tách Riêng các Nét"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_separate
 msgid "Separate the selected strokes or layer in a new grease pencil object"
-msgstr "Chẻ nét được chọn hoặc lớp thành một đối tượng bút sáp mới"
+msgstr "Tách riêng các nét vẽ được chọn hoặc tầng lớp thành một đối tượng Bút Chì Dầu mới"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_separate.mode:'POINT'
 #. :src: bpy.types.GPENCIL_OT_stroke_smooth.only_selected
@@ -92794,19 +92794,19 @@ msgstr "Điểm được Chọn"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_separate.mode:'POINT'
 msgid "Separate the selected points"
-msgstr "Phân tách các điểm được chọn"
+msgstr "Tách riêng các điểm được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_separate.mode:'STROKE'
 msgid "Selected Strokes"
-msgstr "Nét Vẽ được Chọn"
+msgstr "Các Nét được Chọn"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_separate.mode:'STROKE'
 msgid "Separate the selected strokes"
-msgstr "Tách phân các nét vẽ được chọn"
+msgstr "Tách riêng các nét được chọn"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_separate.mode:'LAYER'
 msgid "Separate the strokes of the current layer"
-msgstr "Tách phân các nét vẽ của tầng lớp hiện tại"
+msgstr "Tách riêng các nét của tầng lớp hiện tại"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_simplify
 #. :src: bpy.types.GREASE_PENCIL_OT_stroke_simplify
@@ -92821,7 +92821,7 @@ msgstr "Đơn giản hóa các nét đã chọn, giảm số điểm"
 #. :src: bpy.types.GPENCIL_OT_stroke_simplify_fixed
 msgctxt "Operator"
 msgid "Simplify Fixed Stroke"
-msgstr "Đơn Giản Hóa Nét Vẽ bằng Cố Định"
+msgstr "Đơn Giản Hóa Nét Vẽ (Cố Định)"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_simplify_fixed
 msgid "Simplify selected strokes, reducing number of points using fixed algorithm"
