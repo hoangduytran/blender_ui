@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-10-31 12:01+0000\n"
+"PO-Revision-Date: 2026-10-31 12:05+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -102576,7 +102576,7 @@ msgstr "Vẽ một đường thẳng để đặt nguyên vật liệu tô phủ
 #. :src: bpy.types.SCULPT_OT_project_line_gesture.cursor
 #. :src: bpy.types.SCULPT_OT_trim_line_gesture.cursor
 msgid "Mouse cursor style to use during the modal operator"
-msgstr "Phong cách con trỏ chuột để sử dụng trong giai đoạn của thao tác mô thái"
+msgstr "Kiểu con trỏ chuột để sử dụng khi thao tác mô thái đang chạy"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_texture_gradient.xend
 #. :src: bpy.types.IMAGE_OT_sample_line.xend
@@ -103176,7 +103176,7 @@ msgstr "Đối diện với trục chính của máy quay phim"
 
 #. :src: bpy.types.IMAGE_OT_import_as_mesh_planes.align_track
 msgid "Track Camera"
-msgstr "Dõi Theo Máy Quay Phim"
+msgstr "Theo Dõi Máy Quay Phim"
 
 #. :src: bpy.types.IMAGE_OT_import_as_mesh_planes.align_track
 msgid "Add a constraint to make the planes track the camera"
@@ -103198,7 +103198,7 @@ msgstr "Số lượng điểm ảnh trên một inch hoặc một Đơn Vị Ble
 #. :src: bpy.types.NODE_OT_nw_add_sequence.filepath
 #. :src: bpy.types.NODE_OT_nw_add_textures_for_principled.filepath
 msgid "Filepath used for importing the file"
-msgstr "Đường dẫn tập tin sử dụng để nhập nội"
+msgstr "Đường dẫn tập tin sử dụng để nhập khẩu tập tin"
 
 #. :src: bpy.types.IMAGE_OT_import_as_mesh_planes.fill_mode
 msgid "Method to scale the plane with the camera frame"
@@ -103366,7 +103366,7 @@ msgstr "Kiến tạo một hình ảnh mới"
 #. :src: bpy.types.IMAGE_OT_tile_fill.alpha
 #. :src: bpy.types.PAINT_OT_add_texture_paint_slot.alpha
 msgid "Create an image with an alpha channel"
-msgstr "Kiến Tạo một hình ảnh có kênh alpha"
+msgstr "Kiến tạo một hình ảnh có kênh alpha"
 
 #. :src: bpy.types.IMAGE_OT_new.float
 #. :src: bpy.types.IMAGE_OT_tile_add.float
@@ -103406,16 +103406,16 @@ msgstr "Tên của khối dữ liệu hình ảnh"
 #. :src: bpy.types.BrushTextureSlot.map_mode:'TILED'
 #. :src: bpy.types.BrushTextureSlot.mask_map_mode:'TILED'
 msgid "Tiled"
-msgstr "Xếp Ô Cờ"
+msgstr "Xếp Ô"
 
 #. :src: bpy.types.IMAGE_OT_new.tiled
 #. :src: bpy.types.PAINT_OT_add_texture_paint_slot.tiled
 msgid "Create a tiled image"
-msgstr "Kiến tạo một hình ảnh phân ô cờ"
+msgstr "Kiến tạo một hình ảnh xếp ô"
 
 #. :src: bpy.types.IMAGE_OT_new.use_stereo_3d
 msgid "Create an image with left and right views"
-msgstr "Kiến Tạo một hình ảnh có các góc nhìn bên trái và phải"
+msgstr "Kiến tạo một hình ảnh có các góc nhìn bên trái và phải"
 
 #. :src: bpy.types.IMAGE_OT_new.width
 #. :src: bpy.types.IMAGE_OT_tile_add.width
@@ -103483,7 +103483,7 @@ msgstr "Mở Kết Xuất Lưu Trong Đệm"
 
 #. :src: bpy.types.IMAGE_OT_read_viewlayers
 msgid "Read all the current scene's view layers from cache, as needed"
-msgstr "Đọc toàn bộ các tầng góc nhìn của cảnh hiện tại từ bộ đệm nhớ, khi cần thiết"
+msgstr "Đọc toàn bộ các tầng góc nhìn của cảnh hiện tại từ bộ nhớ đệm, khi cần thiết"
 
 #. :src: bpy.types.IMAGE_OT_reload
 msgctxt "Operator"
@@ -103506,11 +103506,11 @@ msgstr "Xóa khe kết xuất hiện tại"
 #. :src: bpy.types.IMAGE_OT_render_border
 msgctxt "Operator"
 msgid "Render Region"
-msgstr "Kết Xuất Vùng"
+msgstr "Vùng Kết Xuất"
 
 #. :src: bpy.types.IMAGE_OT_render_border
 msgid "Set the boundaries of the render region and enable render region"
-msgstr "Đặt ranh giới của vùng kết xuất và kích hoạt (bật) vùng kết xuất"
+msgstr "Đặt ranh giới của vùng kết xuất và bật vùng kết xuất"
 
 #. :src: bpy.types.IMAGE_OT_replace
 msgctxt "Operator"
@@ -103679,7 +103679,7 @@ msgstr "Điền nhãn ô bổ sung nếu cần"
 
 #. :src: bpy.types.IMAGE_OT_tile_add.number
 msgid "UDIM number of the tile"
-msgstr "Số ô UDIM"
+msgstr "Số UDIM của ô"
 
 #. :src: bpy.types.IMAGE_OT_tile_fill
 msgctxt "Operator"
@@ -103697,7 +103697,7 @@ msgstr "Xóa Ô"
 
 #. :src: bpy.types.IMAGE_OT_tile_remove
 msgid "Removes a tile from the image"
-msgstr "Xóa một ô cờ khỏi hình ảnh"
+msgstr "Xóa một ô khỏi hình ảnh"
 
 #. :src: bpy.types.IMAGE_OT_unpack
 msgctxt "Operator"
@@ -103706,7 +103706,7 @@ msgstr "Mở Gói Hình Ảnh"
 
 #. :src: bpy.types.IMAGE_OT_unpack
 msgid "Save an image packed in the .blend file to disk"
-msgstr "Lưu hình ảnh được đóng gói trong tập tin .blend ra đĩa (tách ra đĩa)"
+msgstr "Lưu hình ảnh được đóng gói trong tập tin .blend ra đĩa"
 
 #. :src: bpy.types.IMAGE_OT_unpack.id
 msgid "Image Name"
@@ -103724,7 +103724,7 @@ msgstr "Sử Dụng Tập Tin Cục Bộ"
 #. :src: bpy.types.IMAGE_OT_unpack.method:'WRITE_LOCAL'
 #. :src: bpy.types.SOUND_OT_unpack.method:'WRITE_LOCAL'
 msgid "Write Local File (overwrite existing)"
-msgstr "Ghi tập tin địa phương (viết đè lên những tập tin tồn tại)"
+msgstr "Ghi Tập Tin Cục Bộ (viết đè lên những tập tin tồn tại)"
 
 #. :src: bpy.types.IMAGE_OT_unpack.method:'USE_ORIGINAL'
 #. :src: bpy.types.SOUND_OT_unpack.method:'USE_ORIGINAL'
@@ -103804,7 +103804,7 @@ msgstr "Khung hình khởi đầu của hoạt họa"
 
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'QUATERNION'
 msgid "Convert rotations to quaternions"
-msgstr "Chuyển đổi mọi sự xoay chiều sang hệ thống Quatenion"
+msgstr "Chuyển đổi mọi xoay chiều sang hệ thống Quaternion"
 
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.target
 msgid "Import target type"
