@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 23:43+0000\n"
+"PO-Revision-Date: 2026-10-31 23:45+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -83888,43 +83888,43 @@ msgstr "Chuyển đổi một đối tượng Bản Đại Diện thành vượt
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_RESET'
 msgid "Reset Library Override"
-msgstr "Đặt Lại Đồ Thay Thế Của Thư Viện"
+msgstr "Hoàn Lại Vượt Quyền Thư Viện"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_RESET'
 msgid "Reset this local override to its linked values"
-msgstr "Đặt lại đồ thay thế địa phương này trở lại giá trị được liên kết"
+msgstr "Hoàn lại vượt quyền cục bộ này về các giá trị được liên kết của nó"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_RESET_HIERARCHY'
 msgid "Reset Library Override Hierarchy"
-msgstr "Đặt Lại Tầng Bậc Đồ Thay Thế Của Thư Viện"
+msgstr "Hoàn Lại Thứ Bậc Vượt Quyền Thư Viện"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_RESET_HIERARCHY'
 msgid "Reset this local override to its linked values, as well as its hierarchy of dependencies"
-msgstr "Đặt lại đồ thay thế địa phương này trở lại giá trị được liên kết, và tầng bậc nhờ của nó"
+msgstr "Hoàn lại vượt quyền cục bộ này về các giá trị được liên kết của nó, cùng với thứ bậc các thành phần phụ thuộc"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_RESYNC_HIERARCHY'
 msgid "Resync Library Override Hierarchy"
-msgstr "Đồng Bộ Lại Tầng Bậc Đồ Thay Thế Của Thư Viện"
+msgstr "Tái Đồng Bộ Hóa Thứ Bậc Vượt Quyền Thư Viện"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_RESYNC_HIERARCHY'
 msgid "Rebuild this local override from its linked reference, as well as its hierarchy of dependencies"
-msgstr "Xây dựng lại đồ thay thế địa phương này trở lại tham chiếu được liên kết, và tầng bậc nhờ của nó"
+msgstr "Xây dựng lại vượt quyền cục bộ này từ tham chiếu được liên kết, cùng với thứ bậc các thành phần phụ thuộc"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_RESYNC_HIERARCHY_ENFORCE'
 msgid "Resync Library Override Hierarchy Enforce"
-msgstr "Buộc Đồng Bộ Lại Tầng Bậc Đồ Thay Thế Của Thư Viện"
+msgstr "Bắt Buộc Tái Đồng Bộ Hóa Thứ Bậc Vượt Quyền Thư Viện"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_RESYNC_HIERARCHY_ENFORCE'
 msgid "Rebuild this local override from its linked reference, as well as its hierarchy of dependencies, enforcing that hierarchy to match the linked data (i.e. ignoring exiting overrides on data-blocks pointer properties)"
-msgstr "Xây dựng lại đồ thay thế địa phương này từ tham chiếu được liên kết, và tầng bậc nhờ của nó, bắt buộc tầng bậc đó có dữ lệu giống dữ liệu được liên kết (ví dụ không quan tâm đồ thay thế hiện tại của đặc tính của con trỏ cục dữ liệu)"
+msgstr "Xây dựng lại vượt quyền cục bộ này từ tham chiếu được liên kết, cùng với thứ bậc các thành phần phụ thuộc, đồng thời buộc thứ bậc đó khớp với dữ liệu được liên kết (tức là bỏ qua các vượt quyền hiện có trên các tính chất con trỏ của khối dữ liệu)"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_DELETE_HIERARCHY'
 msgid "Delete Library Override Hierarchy"
-msgstr "Xóa Tầng Bậc Đồ Thay Thế Của Thư Viện"
+msgstr "Xóa Thứ Bậc Vượt Quyền Thư Viện"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'OVERRIDE_LIBRARY_DELETE_HIERARCHY'
 msgid "Delete this local override (including its hierarchy of override dependencies) and relink its usages to the linked data-blocks"
-msgstr "Xóa cái đồ thay thế địa phương này (gồm tầng bậc của đồ nhờ thay thế của nó) và kết nối lại sử dụng của nó đến các cục dữ liệu được kết nối"
+msgstr "Xóa vượt quyền cục bộ này (bao gồm thứ bậc các thành phần phụ thuộc vượt quyền) và liên kết lại các nơi sử dụng nó với các khối dữ liệu được liên kết"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'PASTE'
 msgid "Paste"
@@ -83951,7 +83951,7 @@ msgstr "Đổi Tên"
 #. :src: bpy.types.OUTLINER_OT_id_paste
 msgctxt "Operator"
 msgid "Outliner ID Data Paste"
-msgstr "Mục lục - Dán Dữ Liệu ID"
+msgstr "Mục Lục - Dán Dữ Liệu ID"
 
 #. :src: bpy.types.OUTLINER_OT_id_paste
 msgid "Data-blocks from the clipboard are pasted"
