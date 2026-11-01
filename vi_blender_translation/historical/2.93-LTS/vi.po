@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-01 00:31+0000\n"
+"PO-Revision-Date: 2026-11-01 00:33+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -85035,13 +85035,13 @@ msgstr "Độ Bão Hòa, Giá Trị, Sắc Thái"
 
 #. :src: bpy.types.PALETTE_OT_sort.type:'VHS'
 msgid "Value, Hue, Saturation"
-msgstr "Giá Trị, Sắc Màu, Độ Bão Hòa"
+msgstr "Giá Trị, Sắc Thái, Độ Bão Hòa"
 
 #. :src: bpy.types.PALETTE_OT_sort.type:'LUMINANCE'
 #. :src: bpy.types.ShaderFxGlow.mode:'LUMINANCE'
 #: source/blender/editors/interface/interface_templates.c:5397
 msgid "Luminance"
-msgstr "Hừng Sáng"
+msgstr "Độ Chói"
 
 #. :src: bpy.types.PARTICLE_OT_brush_edit
 msgctxt "Operator"
@@ -85050,7 +85050,7 @@ msgstr "Biên Soạn Đầu Bút"
 
 #. :src: bpy.types.PARTICLE_OT_brush_edit
 msgid "Apply a stroke of brush to the particles"
-msgstr "Áp dụng một nét vẽ của bút vào các hạt"
+msgstr "Áp dụng một nét vẽ của đầu bút vào các hạt"
 
 #. :src: bpy.types.PARTICLE_OT_connect_hair
 msgctxt "Operator"
@@ -85093,7 +85093,7 @@ msgstr "Biến hóa không gian cho quá trình sao chép từ một đối tư�
 
 #. :src: bpy.types.PARTICLE_OT_copy_particle_systems.space:'OBJECT'
 msgid "Copy inside each object's local space"
-msgstr "Sao chép nội trong không gian địa phương của mỗi đối tượng"
+msgstr "Sao chép trong không gian cục bộ của mỗi đối tượng"
 
 #. :src: bpy.types.PARTICLE_OT_copy_particle_systems.space:'WORLD'
 msgid "Copy in world space"
@@ -85175,7 +85175,7 @@ msgstr "Làm Tươi Lại Đối Tượng Thực Thể"
 
 #. :src: bpy.types.PARTICLE_OT_dupliob_refresh
 msgid "Refresh list of instance objects and their weights"
-msgstr "Cập nhật các thay đổi trong danh sách các đối tượng thực thể và trọng lượng của chúng"
+msgstr "Làm tươi lại danh sách các đối tượng thực thể và trọng số của chúng"
 
 #. :src: bpy.types.PARTICLE_OT_dupliob_remove
 msgctxt "Operator"
@@ -85222,7 +85222,7 @@ msgstr "Phản Chiếu Đối Xứng"
 
 #. :src: bpy.types.PARTICLE_OT_mirror
 msgid "Duplicate and mirror the selected particles along the local X axis"
-msgstr "Nhân đôi và phản chiếu đối xứng các hạt đã chọn dọc theo trục X địa phương"
+msgstr "Nhân đôi và phản chiếu đối xứng các hạt đã chọn dọc theo trục X cục bộ"
 
 #. :src: bpy.types.PARTICLE_OT_new
 msgctxt "Operator"
@@ -85296,7 +85296,7 @@ msgstr "Hủy chọn các điểm điều khiển ở ranh giới vùng được
 
 #. :src: bpy.types.PARTICLE_OT_select_linked
 msgid "Select all keys linked to already selected ones"
-msgstr "Lựa chọn toàn bộ các khóa (keys) kết nối với những cái đã được chọn"
+msgstr "Chọn toàn bộ các điểm điều khiển kết nối với những cái đã được chọn"
 
 #. :src: bpy.types.PARTICLE_OT_select_linked_pick
 msgid "Select nearest particle from mouse pointer"
@@ -85330,11 +85330,11 @@ msgstr "Chọn gốc của toàn bộ các hạt có thể nhìn thấy"
 #. :src: bpy.types.PARTICLE_OT_select_tips
 msgctxt "Operator"
 msgid "Select Tips"
-msgstr "Chọn Đỉnh"
+msgstr "Chọn Ngọn"
 
 #. :src: bpy.types.PARTICLE_OT_select_tips
 msgid "Select tips of all visible particles"
-msgstr "Chọn các đỉnh của toàn bộ các hạt có thể nhìn thấy"
+msgstr "Chọn ngọn của toàn bộ các hạt có thể nhìn thấy"
 
 #. :src: bpy.types.PARTICLE_OT_shape_cut
 msgctxt "Operator"
@@ -85343,11 +85343,11 @@ msgstr "Cắt Theo Hình Dạng"
 
 #. :src: bpy.types.PARTICLE_OT_shape_cut
 msgid "Cut hair to conform to the set shape object"
-msgstr "Cắt tóc cho phù hợp với đối tượng chỉnh hình đã đặt"
+msgstr "Cắt tóc cho phù hợp với đối tượng hình dạng đã đặt"
 
 #. :src: bpy.types.PARTICLE_OT_subdivide
 msgid "Subdivide selected particles segments (adds keys)"
-msgstr "Phân hóa các phân đoạn của những hạt được chọn (thêm điểm điều khiển)"
+msgstr "Phân chia các phân đoạn của những hạt được chọn (thêm điểm điều khiển)"
 
 #. :src: bpy.types.PARTICLE_OT_target_move_down
 msgctxt "Operator"
@@ -85388,15 +85388,15 @@ msgstr "Làm sợi tóc được chọn có cùng độ dài"
 #. :src: bpy.types.PARTICLE_OT_weight_set
 msgctxt "Operator"
 msgid "Weight Set"
-msgstr "Đặt Trọng Lượng"
+msgstr "Đặt Trọng Số"
 
 #. :src: bpy.types.PARTICLE_OT_weight_set
 msgid "Set the weight of selected keys"
-msgstr "Đặt trọng lượng cho điểm điều khiển đã chọn"
+msgstr "Đặt trọng số cho điểm điều khiển đã chọn"
 
 #. :src: bpy.types.PARTICLE_OT_weight_set.factor
 msgid "Interpolation factor between current brush weight, and keys' weights"
-msgstr "Hệ số nội suy giữa trọng lượng bút hiện tại, và trọng lượng của điểm điều khiển"
+msgstr "Hệ số nội suy giữa trọng số đầu bút hiện tại, và trọng số của điểm điều khiển"
 
 #. :src: bpy.types.POSELIB_OT_action_sanitize
 msgctxt "Operator"
@@ -85414,7 +85414,7 @@ msgstr "Áp Dụng Tư Thế của Thư Viện"
 
 #. :src: bpy.types.POSELIB_OT_apply_pose
 msgid "Apply specified Pose Library pose to the rig"
-msgstr "Áp dụng Tư Thế chỉ định trong Thư Viện vào dàn"
+msgstr "Áp dụng tư thế chỉ định trong Thư Viện Tư Thế vào giàn điều khiển"
 
 #. :src: bpy.types.POSELIB_OT_apply_pose.pose_index
 #. :src: bpy.types.POSELIB_OT_browse_interactive.pose_index
@@ -85428,7 +85428,7 @@ msgstr "Thư Viện Tư Thế: Duyệt các Tư Thế"
 
 #. :src: bpy.types.POSELIB_OT_browse_interactive
 msgid "Interactively browse poses in 3D-View"
-msgstr "Duyệt các tư thế một cách tương tác trong Khung Nhìn 3d"
+msgstr "Duyệt các tư thế một cách tương tác trong Khung Nhìn 3D"
 
 #. :src: bpy.types.POSELIB_OT_new
 msgctxt "Operator"
@@ -85442,7 +85442,7 @@ msgstr "Thêm Thư Viện Tư Thế Mới vào Đối Tượng đang hoạt đ�
 #. :src: bpy.types.POSELIB_OT_pose_add
 msgctxt "Operator"
 msgid "PoseLib Add Pose"
-msgstr "Thư Viện Tư Thế: cộng thêm Tư Thế"
+msgstr "Thư Viện Tư Thế: Cộng Thêm Tư Thế"
 
 #. :src: bpy.types.POSELIB_OT_pose_add
 msgid "Add the current Pose to the active Pose Library"
@@ -85569,7 +85569,7 @@ msgstr "Hạn chế tác động, chỉ cho phép biến hóa trên trục"
 #. :src: bpy.types.POSE_OT_relax.axis_lock:'FREE'
 #. :src: bpy.types.POSE_OT_relax_rest.axis_lock:'FREE'
 msgid "All axes are affected"
-msgstr "Toàn bộ các trục đều tác động"
+msgstr "Toàn bộ các trục đều chịu tác động"
 
 #. :src: bpy.types.POSE_OT_breakdown.axis_lock:'X'
 #. :src: bpy.types.POSE_OT_push.axis_lock:'X'
