@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 23:45+0000\n"
+"PO-Revision-Date: 2026-11-01 00:15+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -93046,7 +93046,7 @@ msgstr "Bắt toàn bộ những người dùng của các khối dữ liệu đ
 
 #. :src: bpy.types.OUTLINER_OT_operation
 msgid "Context menu for item operations"
-msgstr "Trình đơn ngữ cảnh cho thao tác phần tử"
+msgstr "Trình đơn ngữ cảnh cho các thao tác trên phần tử"
 
 #. :src: bpy.types.OUTLINER_OT_orphans_purge
 msgctxt "Operator"
@@ -93097,7 +93097,7 @@ msgstr "Thả để Đặt Phụ Huynh (bấm Alt cho giữ các biến hóa)"
 
 #. :src: bpy.types.OUTLINER_OT_parent_drop
 msgid "Drag to parent in Outliner"
-msgstr "Kéo vào phụ huynh trong Mục Lục"
+msgstr "Kéo rê để đặt phụ huynh trong Mục Lục"
 
 #. :src: bpy.types.OUTLINER_OT_scene_drop
 msgctxt "Operator"
@@ -93115,7 +93115,7 @@ msgstr "Mục Lục - Thao Tác Cảnh"
 
 #. :src: bpy.types.OUTLINER_OT_scene_operation
 msgid "Context menu for scene operations"
-msgstr "Trình đơn ngữ cảnh cho các thao tác cảnh"
+msgstr "Trình đơn ngữ cảnh cho các thao tác trên cảnh"
 
 #. :src: bpy.types.OUTLINER_OT_scene_operation.type
 msgid "Scene Operation"
@@ -93138,11 +93138,11 @@ msgstr "Cuộn lên một trang"
 #. :src: bpy.types.OUTLINER_OT_select_all
 msgctxt "Operator"
 msgid "Toggle Selected"
-msgstr "Đảo Lật Trạng Thái được Chọn"
+msgstr "Bật/Tắt Trạng Thái được Chọn"
 
 #. :src: bpy.types.OUTLINER_OT_select_all
 msgid "Toggle the Outliner selection of items"
-msgstr "Đảo lật lựa chọn các phần tử trong Bảng Mục Lục"
+msgstr "Bật/tắt lựa chọn các phần tử trong Bảng Mục Lục"
 
 #. :src: bpy.types.OUTLINER_OT_select_box
 msgid "Use box selection to select tree elements"
@@ -93150,7 +93150,7 @@ msgstr "Dùng lựa chọn hình hộp để chọn các phần tử của cây"
 
 #. :src: bpy.types.OUTLINER_OT_select_box.tweak
 msgid "Tweak gesture from empty space for box selection"
-msgstr "Tinh chỉnh cử chỉ từ không gian trống cho việc lựa chọn khoanh vùng hình hộp"
+msgstr "Cử chỉ hiệu chỉnh (kéo rê) từ không gian trống để lựa chọn khoanh vùng hình hộp"
 
 #. :src: bpy.types.OUTLINER_OT_select_walk
 msgctxt "Operator"
@@ -93353,7 +93353,7 @@ msgstr "Đảo Màu"
 
 #. :src: bpy.types.PAINT_OT_brush_colors_flip
 msgid "Swap primary and secondary brush colors"
-msgstr "Đổi màu chính và màu phụ của bút"
+msgstr "Hoán đổi màu chính và màu phụ của đầu bút"
 
 #. :src: bpy.types.PAINT_OT_brush_select
 msgctxt "Operator"
@@ -93366,15 +93366,15 @@ msgstr "Chọn đầu bút ở chế độ sơn bằng thể loại công cụ"
 
 #. :src: bpy.types.PAINT_OT_brush_select.create_missing
 msgid "Create Missing"
-msgstr "Tạo cái bị Thiếu"
+msgstr "Kiến Tạo cái bị Thiếu"
 
 #. :src: bpy.types.PAINT_OT_brush_select.create_missing
 msgid "If the requested brush type does not exist, create a new brush"
-msgstr "Nếu loại bút yêu cầu không tồn tại thì tạo một đầu bút mới"
+msgstr "Nếu loại đầu bút yêu cầu không tồn tại thì kiến tạo một đầu bút mới"
 
 #. :src: bpy.types.PAINT_OT_brush_select.toggle
 msgid "Toggle between two brushes rather than cycling"
-msgstr "Đảo lật giữa hai đầu bút, thay vì luân chuyển tuần hoàn"
+msgstr "Chuyển đổi giữa hai đầu bút, thay vì luân chuyển tuần hoàn"
 
 #. :src: bpy.types.PAINT_OT_face_select_all
 msgid "Change selection for all faces"
@@ -93457,7 +93457,7 @@ msgstr "Ẩn giấu các điểm đỉnh"
 #: source/blender/modifiers/intern/MOD_explode.c:1191
 #: source/blender/modifiers/intern/MOD_particleinstance.c:569
 msgid "Show"
-msgstr "Hiển thị"
+msgstr "Hiển Thị"
 
 #. :src: bpy.types.PAINT_OT_hide_show.action:'SHOW'
 msgid "Show vertices"
@@ -93481,16 +93481,16 @@ msgstr "Ẩn giấu hoặc hiển thị toàn bộ các điểm đỉnh"
 
 #. :src: bpy.types.PAINT_OT_hide_show.area:'MASKED'
 msgid "Masked"
-msgstr "Bị Che Chắn"
+msgstr "Bị Chắn Lọc"
 
 #. :src: bpy.types.PAINT_OT_hide_show.area:'MASKED'
 msgid "Hide or show vertices that are masked (minimum mask value of 0.5)"
-msgstr "Ẩn giấu hoặc hiển thị các điểm đỉnh bị che chắn (giá trị màn chắn tối thiểu 0.5)"
+msgstr "Ẩn giấu hoặc hiển thị các điểm đỉnh bị chắn lọc (giá trị màn chắn lọc tối thiểu 0.5)"
 
 #. :src: bpy.types.PAINT_OT_image_from_view
 msgctxt "Operator"
 msgid "Image from View"
-msgstr "Hình Ảnh từ Khung Nhìn"
+msgstr "Hình Ảnh từ Góc Nhìn"
 
 #. :src: bpy.types.PAINT_OT_image_from_view
 msgid "Make an image from biggest 3D view for reprojection"
@@ -93511,7 +93511,7 @@ msgstr "Sơn Hình Ảnh"
 
 #. :src: bpy.types.PAINT_OT_image_paint
 msgid "Paint a stroke into the image"
-msgstr "Sơn một nét vào hình ảnh"
+msgstr "Sơn một nét vẽ vào hình ảnh"
 
 #. :src: bpy.types.PAINT_OT_image_paint.mode
 #. :src: bpy.types.PAINT_OT_vertex_paint.mode
@@ -93528,7 +93528,7 @@ msgstr "Chế Độ Nét Vẽ"
 #. :src: bpy.types.SCULPT_CURVES_OT_brush_stroke.mode
 #. :src: bpy.types.SCULPT_OT_brush_stroke.mode
 msgid "Action taken when a paint stroke is made"
-msgstr "Hành động thi hành khi vẽ một nét sơn"
+msgstr "Hành động thi hành khi vẽ một nét vẽ"
 
 #. :src: bpy.types.PAINT_OT_image_paint.mode:'NORMAL'
 #. :src: bpy.types.PAINT_OT_vertex_paint.mode:'NORMAL'
