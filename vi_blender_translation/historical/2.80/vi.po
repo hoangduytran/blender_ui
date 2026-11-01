@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.80 (sub 75) (b'8e1516b7bcca')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-07-29 00:00+0000\n"
-"PO-Revision-Date: 2026-11-01 00:33+0000\n"
+"PO-Revision-Date: 2026-11-01 00:35+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -73634,7 +73634,7 @@ msgstr "Toàn bộ các trục đều chịu tác động"
 #. :src: bpy.types.POSE_OT_relax.axis_lock:'X'
 #. :src: bpy.types.POSE_OT_relax_rest.axis_lock:'X'
 msgid "Only X-axis transforms are affected"
-msgstr "Duy các biến hóa trên trục-X là chịu tác động mà thôi"
+msgstr "Duy các biến hóa trên trục-X chịu tác động"
 
 #. :src: bpy.types.POSE_OT_breakdown.axis_lock:'Y'
 #. :src: bpy.types.POSE_OT_push.axis_lock:'Y'
@@ -73642,7 +73642,7 @@ msgstr "Duy các biến hóa trên trục-X là chịu tác động mà thôi"
 #. :src: bpy.types.POSE_OT_relax.axis_lock:'Y'
 #. :src: bpy.types.POSE_OT_relax_rest.axis_lock:'Y'
 msgid "Only Y-axis transforms are affected"
-msgstr "Duy các biến hóa trên trục-Y là chịu tác động mà thôi"
+msgstr "Duy các biến hóa trên trục-Y chịu tác động"
 
 #. :src: bpy.types.POSE_OT_breakdown.axis_lock:'Z'
 #. :src: bpy.types.POSE_OT_push.axis_lock:'Z'
@@ -73650,7 +73650,7 @@ msgstr "Duy các biến hóa trên trục-Y là chịu tác động mà thôi"
 #. :src: bpy.types.POSE_OT_relax.axis_lock:'Z'
 #. :src: bpy.types.POSE_OT_relax_rest.axis_lock:'Z'
 msgid "Only Z-axis transforms are affected"
-msgstr "Duy các biến hóa trên trục-Z là chịu tác động mà thôi"
+msgstr "Duy các biến hóa trên trục-Z chịu tác động"
 
 #. :src: bpy.types.POSE_OT_breakdown.channels
 #. :src: bpy.types.POSE_OT_push.channels
@@ -73756,7 +73756,7 @@ msgstr "Phần Trăm"
 #. :src: bpy.types.POSE_OT_relax.percentage
 #. :src: bpy.types.POSE_OT_relax_rest.percentage
 msgid "Weighting factor for which keyframe is favored more"
-msgstr "Hệ số trọng lượng quyết định khung khóa nào được ưu tiên hơn"
+msgstr "Hệ số trọng số quyết định khung khóa nào được ưu tiên hơn"
 
 #. :src: bpy.types.POSE_OT_breakdown.prev_frame
 #. :src: bpy.types.POSE_OT_push.prev_frame
@@ -73986,7 +73986,7 @@ msgstr "Xóa bộ nhớ đệm về đường chuyển động cho toàn bộ c�
 
 #. :src: bpy.types.POSE_OT_paths_clear.only_selected
 msgid "Only clear paths from selected bones"
-msgstr "Chỉ xóa các đường chuyển động của những xương được chọn mà thôi"
+msgstr "Chỉ xóa các đường chuyển động của những xương được chọn"
 
 #. :src: bpy.types.POSE_OT_paths_update
 msgctxt "Operator"
@@ -73995,7 +73995,7 @@ msgstr "Cập Nhật Đường Chuyển Động của Xương"
 
 #. :src: bpy.types.POSE_OT_paths_update
 msgid "Recalculate paths for bones that already have them"
-msgstr "Tính lại các đường chuyển động cho những xương đã có chúng rồi"
+msgstr "Tính lại các đường chuyển động cho những xương đã có chúng"
 
 #. :src: bpy.types.POSE_OT_propagate
 msgctxt "Operator"
@@ -74069,7 +74069,7 @@ msgstr "Lan truyền tư thế đến toàn bộ các khung khóa nằm cùng tr
 #. :src: bpy.types.POSE_OT_push
 msgctxt "Operator"
 msgid "Push Pose from Breakdown"
-msgstr "Cường Điệu Tư Thế từ Tư Thế Phân Tích"
+msgstr "Đẩy Tư Thế khỏi Tư Thế Trung Gian"
 
 #. :src: bpy.types.POSE_OT_push
 msgid "Exaggerate the current pose in regards to the breakdown pose"
