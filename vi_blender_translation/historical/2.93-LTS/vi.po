@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-01 00:37+0000\n"
+"PO-Revision-Date: 2026-11-01 00:39+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -86312,11 +86312,11 @@ msgstr "Xuất khẩu cấu hình phím ra một tập lệnh Python"
 #. :src: bpy.types.PREFERENCES_OT_keyconfig_export.all
 #. :src: bpy.types.PREFERENCES_OT_keymap_restore.all
 msgid "All Keymaps"
-msgstr "Toàn Thể các Cấu Hình Phím"
+msgstr "Toàn Bộ các Ấn Định Phím"
 
 #. :src: bpy.types.PREFERENCES_OT_keyconfig_export.all
 msgid "Write all keymaps (not just user modified)"
-msgstr "Ghi toàn bộ các cấu hình phím (không chỉ cái mà người dùng đã thay đổi mà thôi)"
+msgstr "Ghi toàn bộ các ấn định phím (không chỉ cái mà người dùng đã thay đổi)"
 
 #. :src: bpy.types.PREFERENCES_OT_keyconfig_import
 msgctxt "Operator"
@@ -86325,7 +86325,7 @@ msgstr "Nhập Khẩu Cấu Hình Phím..."
 
 #. :src: bpy.types.PREFERENCES_OT_keyconfig_import
 msgid "Import key configuration from a python script"
-msgstr "Nhập cấu hình phím từ một tập lệnh Python"
+msgstr "Nhập khẩu cấu hình phím từ một tập lệnh Python"
 
 #. :src: bpy.types.PREFERENCES_OT_keyconfig_import.keep_original
 msgid "Keep original file after copying to configuration folder"
@@ -86343,7 +86343,7 @@ msgstr "Xóa cấu hình phím"
 #. :src: bpy.types.PREFERENCES_OT_keyconfig_test
 msgctxt "Operator"
 msgid "Test Key Configuration for Conflicts"
-msgstr "Kiểm Tra Cấu Hình Phím Mâu Thuẫn"
+msgstr "Kiểm Tra Mâu Thuẫn trong Cấu Hình Phím"
 
 #. :src: bpy.types.PREFERENCES_OT_keyconfig_test
 msgid "Test key configuration for conflicts"
@@ -86370,7 +86370,7 @@ msgstr "Xóa phần tử ấn định phím"
 #. :src: bpy.types.PREFERENCES_OT_keyitem_remove.item_id
 #. :src: bpy.types.PREFERENCES_OT_keyitem_restore.item_id
 msgid "Item Identifier"
-msgstr "Định danh của Phần Tử"
+msgstr "Định Danh của Phần Tử"
 
 #. :src: bpy.types.PREFERENCES_OT_keyitem_remove.item_id
 msgid "Identifier of the item to remove"
@@ -86392,15 +86392,15 @@ msgstr "Định danh của phần tử khôi phục lại"
 #. :src: bpy.types.PREFERENCES_OT_keymap_restore
 msgctxt "Operator"
 msgid "Restore Key Map(s)"
-msgstr "Khôi Phục (các) Bố Trí Bàn Phím"
+msgstr "Khôi Phục (các) Ấn Định Phím"
 
 #. :src: bpy.types.PREFERENCES_OT_keymap_restore
 msgid "Restore key map(s)"
-msgstr "Khôi phục (các) bố trí bàn phím"
+msgstr "Khôi phục (các) ấn định phím"
 
 #. :src: bpy.types.PREFERENCES_OT_keymap_restore.all
 msgid "Restore all keymaps to default"
-msgstr "Khôi phục các bố trí bàn phím mặc định"
+msgstr "Khôi phục toàn bộ các ấn định phím về mặc định"
 
 #. :src: bpy.types.PREFERENCES_OT_reset_default_theme
 msgctxt "Operator"
@@ -86437,7 +86437,7 @@ msgstr "Thanh Lọc Thư Mục"
 #. :src: bpy.types.StudioLight.type:'MATCAP'
 #. :src: bpy.types.View3DShading.light:'MATCAP'
 msgid "MatCap"
-msgstr "Vật Liệu Bắt"
+msgstr "MatCap"
 
 #. :src: bpy.types.PREFERENCES_OT_studiolight_install.type:'MATCAP'
 msgid "Install custom MatCaps"
@@ -86451,7 +86451,7 @@ msgstr "Lắp Đặt HDRI tùy chỉnh"
 #. :src: bpy.types.StudioLight.type:'STUDIO'
 #. :src: bpy.types.View3DShading.light:'STUDIO'
 msgid "Studio"
-msgstr "Xưởng"
+msgstr "Studio"
 
 #. :src: bpy.types.PREFERENCES_OT_studiolight_install.type:'STUDIO'
 msgid "Install custom Studio Lights"
@@ -86468,7 +86468,7 @@ msgstr "Lưu bố trí ánh sáng studio tùy chỉnh từ các sắp đặt c�
 
 #. :src: bpy.types.PREFERENCES_OT_studiolight_show
 msgid "Show light preferences"
-msgstr "Cho xem tùy chọn đèn"
+msgstr "Hiển thị cài đặt sở thích về ánh sáng"
 
 #. :src: bpy.types.PREFERENCES_OT_studiolight_uninstall
 msgctxt "Operator"
@@ -86495,11 +86495,11 @@ msgstr "Xóa tập tin kiểu mẫu hiện thời nếu có"
 #. :src: bpy.types.PTCACHE_OT_add
 msgctxt "Operator"
 msgid "Add New Cache"
-msgstr "Thêm Bộ Đệm Nhớ Mới"
+msgstr "Thêm Bộ Nhớ Đệm Mới"
 
 #. :src: bpy.types.PTCACHE_OT_add
 msgid "Add new cache"
-msgstr "Thêm bộ đệm nhớ mới"
+msgstr "Thêm bộ nhớ đệm mới"
 
 #. :src: bpy.types.PTCACHE_OT_bake
 msgctxt "Operator"
@@ -86532,7 +86532,7 @@ msgstr "Nướng từ Bộ Đệm Nhớ"
 
 #. :src: bpy.types.PTCACHE_OT_bake_from_cache
 msgid "Bake from cache"
-msgstr "Nướng từ Bộ Đệm Nhớ"
+msgstr "Nướng từ bộ nhớ đệm"
 
 #. :src: bpy.types.PTCACHE_OT_free_bake
 msgctxt "Operator"
@@ -86550,21 +86550,21 @@ msgstr "Xóa Toàn Bộ các Kết Quả Nướng Vật Lý"
 
 #. :src: bpy.types.PTCACHE_OT_free_bake_all
 msgid "Delete all baked caches of all objects in the current scene"
-msgstr "Xóa toàn bộ các kết quả nướng lưu trong bộ đệm nhớ của toàn bộ các đối tượng trong cảnh hiện tại"
+msgstr "Xóa toàn bộ các kết quả nướng lưu trong bộ nhớ đệm của toàn bộ các đối tượng trong cảnh hiện tại"
 
 #. :src: bpy.types.PTCACHE_OT_remove
 msgctxt "Operator"
 msgid "Delete Current Cache"
-msgstr "Xóa Bộ Đệm Nhớ Hiện Tại"
+msgstr "Xóa Bộ Nhớ Đệm Hiện Tại"
 
 #. :src: bpy.types.PTCACHE_OT_remove
 msgid "Delete current cache"
-msgstr "Xóa bộ đệm nhớ hiện tại"
+msgstr "Xóa bộ nhớ đệm hiện tại"
 
 #. :src: bpy.types.RENDER_OT_cycles_integrator_preset_add
 msgctxt "Operator"
 msgid "Add Integrator Preset"
-msgstr "Thêm Sắp Đặt Sẵn về Máy Tích Hợp"
+msgstr "Thêm Sắp Đặt Sẵn về Tích Phân"
 
 #. :src: bpy.types.RENDER_OT_cycles_integrator_preset_add
 msgid "Add an Integrator Preset"
