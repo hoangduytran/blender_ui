@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-01 00:15+0000\n"
+"PO-Revision-Date: 2026-11-01 00:17+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -84595,7 +84595,7 @@ msgstr "Chế Độ Nét Vẽ"
 #. :src: bpy.types.PAINT_OT_weight_paint.mode
 #. :src: bpy.types.SCULPT_OT_brush_stroke.mode
 msgid "Action taken when a paint stroke is made"
-msgstr "Hành động thi hành khi vẽ một nét vẽ"
+msgstr "Hành động thi hành khi một nét sơn được vẽ"
 
 #. :src: bpy.types.PAINT_OT_image_paint.mode:'NORMAL'
 #. :src: bpy.types.PAINT_OT_vertex_paint.mode:'NORMAL'
@@ -84611,14 +84611,14 @@ msgstr "Áp dụng đầu bút như bình thường"
 #. :src: bpy.types.SCULPT_OT_brush_stroke.mode:'INVERT'
 #. :src: bpy.types.SCULPT_OT_uv_sculpt_stroke.mode:'INVERT'
 msgid "Invert action of brush for duration of stroke"
-msgstr "Đảo nghịch hành động của bút cho khoảng thời lượng của nét vẽ"
+msgstr "Đảo nghịch hành động của đầu bút cho khoảng thời lượng của nét vẽ"
 
 #. :src: bpy.types.PAINT_OT_image_paint.mode:'SMOOTH'
 #. :src: bpy.types.PAINT_OT_vertex_paint.mode:'SMOOTH'
 #. :src: bpy.types.PAINT_OT_weight_paint.mode:'SMOOTH'
 #. :src: bpy.types.SCULPT_OT_brush_stroke.mode:'SMOOTH'
 msgid "Switch brush to smooth mode for duration of stroke"
-msgstr "Đổi bút sang chế độ mịn màng trong thời gian của nét vẽ"
+msgstr "Đổi đầu bút sang chế độ làm mịn trong thời gian của nét vẽ"
 
 #. :src: bpy.types.PAINT_OT_mask_box_gesture
 msgctxt "Operator"
@@ -84627,7 +84627,7 @@ msgstr "Tạo Màn Chắn Lọc dùng Cử Chỉ Hình Hộp"
 
 #. :src: bpy.types.PAINT_OT_mask_box_gesture
 msgid "Add mask within the box as you move the brush"
-msgstr "Thêm mặt nạ trong hộp khi di chuyển bút"
+msgstr "Thêm màn chắn lọc bên trong hình hộp khi bạn di chuyển đầu bút"
 
 #. :src: bpy.types.PAINT_OT_mask_box_gesture.mode:'VALUE'
 #. :src: bpy.types.PAINT_OT_mask_flood_fill.mode:'VALUE'
@@ -84725,7 +84725,7 @@ msgstr "Chắn Lọc dùng Cử Chỉ Dây Thòng Lọng"
 
 #. :src: bpy.types.PAINT_OT_mask_lasso_gesture
 msgid "Add mask within the lasso as you move the brush"
-msgstr "Thêm màn chắn nội trong vòng dây thòng lọng trong khi bạn di chuyển đầu bút"
+msgstr "Thêm màn chắn lọc nội trong vòng dây thòng lọng trong khi bạn di chuyển đầu bút"
 
 #. :src: bpy.types.PAINT_OT_mask_line_gesture
 msgctxt "Operator"
@@ -84734,7 +84734,7 @@ msgstr "Chắn Lọc dùng Cử Chỉ Đường Thẳng"
 
 #. :src: bpy.types.PAINT_OT_mask_line_gesture
 msgid "Add mask to the right of a line as you move the brush"
-msgstr "Thêm mặt nạ bên phải của một đường khi di chuyển bút"
+msgstr "Thêm màn chắn lọc vào bên phải của một đường khi bạn di chuyển đầu bút"
 
 #. :src: bpy.types.PAINT_OT_project_image
 msgctxt "Operator"
@@ -84828,7 +84828,7 @@ msgstr "Bình thường hóa các màu, gia tăng độ tương phản"
 #. :src: bpy.types.PAINT_OT_vertex_color_from_weight
 msgctxt "Operator"
 msgid "Vertex Color from Weight"
-msgstr "Màu Điểm Đỉnh từ Trọng Lượng"
+msgstr "Màu Điểm Đỉnh từ Trọng Số"
 
 #. :src: bpy.types.PAINT_OT_vertex_color_from_weight
 msgid "Convert active weight into gray scale vertex colors"
@@ -84860,7 +84860,7 @@ msgstr "Sơn Điểm Đỉnh"
 
 #. :src: bpy.types.PAINT_OT_vertex_paint
 msgid "Paint a stroke in the active vertex color layer"
-msgstr "Sơn một nét trong tầng màu điểm đỉnh đang hoạt động"
+msgstr "Sơn một nét vẽ trong tầng màu điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.PAINT_OT_vertex_paint_toggle
 msgctxt "Operator"
@@ -84874,7 +84874,7 @@ msgstr "Bật/Tắt chế độ sơn điểm đỉnh trong khung nhìn 3D"
 #. :src: bpy.types.PAINT_OT_weight_from_bones
 msgctxt "Operator"
 msgid "Weight from Bones"
-msgstr "Trọng Lượng từ các Xương"
+msgstr "Trọng Số từ các Xương"
 
 #. :src: bpy.types.PAINT_OT_weight_from_bones
 msgid "Set the weights of the groups matching the attached armature's selected bones, using the distance between the vertices and the bones"
