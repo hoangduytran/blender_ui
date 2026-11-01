@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-01 00:43+0000\n"
+"PO-Revision-Date: 2026-11-01 00:45+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -79494,7 +79494,7 @@ msgstr "Thêm hay xóa một Sắp Đặt Sẵn về Khu Vực An Toàn"
 #. :src: bpy.types.CAMERA_OT_safe_areas_preset_add
 msgctxt "Operator"
 msgid "Add Safe Area Preset"
-msgstr "Thêm Sắp Đặt Sẵn về Khu Vực An Toàn"
+msgstr "Thêm Sắp Đặt Sẵn về Vùng An Toàn"
 
 #. :src: bpy.types.CLIP_OT_bundles_to_mesh
 msgid "Create vertex cloud using coordinates of reconstructed tracks"
@@ -81326,21 +81326,21 @@ msgstr "Thuyên Chuyển Hoạt Họa IK sang FK"
 
 #. :src: bpy.types.SCENE_OT_freestyle_add_edge_marks_to_keying_set
 msgid "Add the data paths to the Freestyle Edge Mark property of selected edges to the active keying set"
-msgstr "Thêm các đường dẫn dữ liệu tới tính chất Dấu Cạnh Freestyle của các cạnh được chọn vào Bộ Khóa đang hoạt động"
+msgstr "Thêm các đường dẫn dữ liệu tới tính chất Dấu Chỉ Cạnh Freestyle của các cạnh được chọn vào Bộ Khóa đang hoạt động"
 
 #. :src: bpy.types.SCENE_OT_freestyle_add_edge_marks_to_keying_set
 msgctxt "Operator"
 msgid "Add Edge Marks to Keying Set"
-msgstr "Thêm Dấu Cạnh vào Bộ Khóa"
+msgstr "Thêm Dấu Chỉ Cạnh vào Bộ Khóa"
 
 #. :src: bpy.types.SCENE_OT_freestyle_add_face_marks_to_keying_set
 msgid "Add the data paths to the Freestyle Face Mark property of selected polygons to the active keying set"
-msgstr "Thêm các đường dẫn dữ liệu vào tính chất Dấu Chỉ Mặt Freestyle của những đa giác được chọn vào Bộ Khóa đang hoạt động"
+msgstr "Thêm các đường dẫn dữ liệu tới tính chất Dấu Chỉ Bề Mặt Freestyle của những đa giác được chọn vào bộ khóa đang hoạt động"
 
 #. :src: bpy.types.SCENE_OT_freestyle_add_face_marks_to_keying_set
 msgctxt "Operator"
 msgid "Add Face Marks to Keying Set"
-msgstr "Thêm Dấu Chỉ Mặt vào Bộ Khóa"
+msgstr "Thêm Dấu Chỉ Bề Mặt vào Bộ Khóa"
 
 #. :src: bpy.types.SCENE_OT_freestyle_fill_range_by_selection
 msgid "Fill the Range Min/Max entries by the min/max distance between selected mesh objects and the source object (either a user-specified object or the active camera)"
@@ -81349,7 +81349,7 @@ msgstr "Điền Phạm Vi Tối Thiểu/Tối Đa theo khoảng cách tối thi�
 #. :src: bpy.types.SCENE_OT_freestyle_fill_range_by_selection
 msgctxt "Operator"
 msgid "Fill Range by Selection"
-msgstr "Tính Toán Phạm Vi theo Lựa Chọn"
+msgstr "Điền Phạm Vi theo Lựa Chọn"
 
 #. :src: bpy.types.SCENE_OT_freestyle_module_open
 msgid "Open a style module file"
@@ -112551,11 +112551,11 @@ msgstr "Điều vận thân cứng quay quanh hoặc di chuyển dọc theo mộ
 
 #. :src: bpy.types.RIGIDBODY_OT_connect.connection_pattern
 msgid "Connection Pattern"
-msgstr "Mô Hình Kết Nối"
+msgstr "Kiểu Kết Nối"
 
 #. :src: bpy.types.RIGIDBODY_OT_connect.connection_pattern
 msgid "Pattern used to connect objects"
-msgstr "Mô hình dùng để kết nối các đối tượng"
+msgstr "Kiểu dùng để kết nối các đối tượng"
 
 #. :src: bpy.types.RIGIDBODY_OT_connect.connection_pattern:'SELECTED_TO_ACTIVE'
 msgid "Connect selected objects to the active object"
@@ -112709,12 +112709,12 @@ msgstr "Hình dạng tương tự như hình hộp (ví dụ: các hình lập p
 #. :src: bpy.types.RIGIDBODY_OT_shape_change.type:'CONVEX_HULL'
 #. :src: bpy.types.RigidBodyObject.collision_shape:'CONVEX_HULL'
 msgid "A mesh-like surface encompassing (i.e. shrinkwrap over) all vertices (best results with fewer vertices)"
-msgstr "Một bề mặt tương tự như khung lưới chứa đựng (ví dụ: co-bọc bao chùm lên) toàn bộ các điểm đỉnh (kết quả tốt nhất khi số điểm đỉnh ít đi)"
+msgstr "Một bề mặt giống khung lưới bao bọc toàn bộ các điểm đỉnh (tức co bọc quanh chúng; cho kết quả tốt nhất khi có ít điểm đỉnh hơn)"
 
 #. :src: bpy.types.RIGIDBODY_OT_shape_change.type:'MESH'
 #. :src: bpy.types.RigidBodyObject.collision_shape:'MESH'
 msgid "Mesh consisting of triangles only, allowing for more detailed interactions than convex hulls"
-msgstr "Thành phần của khung lưới chỉ bao gồm các tam giác mà thôi, cho phép những tương tác chi tiết hơn những bao lồi"
+msgstr "Khung lưới chỉ bao gồm các tam giác, cho phép tương tác chi tiết hơn so với các bao lồi"
 
 #. :src: bpy.types.RIGIDBODY_OT_shape_change.type:'COMPOUND'
 #. :src: bpy.types.RigidBodyObject.collision_shape:'COMPOUND'
@@ -112801,11 +112801,11 @@ msgstr "Thêm một bộ điều chỉnh màu đường nét vào phong cách c�
 
 #. :src: bpy.types.SCENE_OT_freestyle_fill_range_by_selection.name
 msgid "Name of the modifier to work on"
-msgstr "Tên của bộ điều chỉnh để tiến hành"
+msgstr "Tên của bộ điều chỉnh cần thao tác"
 
 #. :src: bpy.types.SCENE_OT_freestyle_fill_range_by_selection.type
 msgid "Type of the modifier to work on"
-msgstr "Thể loại bộ điều chỉnh để tiến hành"
+msgstr "Thể loại bộ điều chỉnh cần thao tác"
 
 #. :src: bpy.types.SCENE_OT_freestyle_fill_range_by_selection.type:'COLOR'
 msgid "Color modifier type"
@@ -112880,11 +112880,11 @@ msgstr "Xóa bộ đường nét đang hoạt động khỏi danh sách của c�
 #. :src: bpy.types.SCENE_OT_freestyle_linestyle_new
 msgctxt "Operator"
 msgid "New Line Style"
-msgstr "Phong Cách của Nét Mới"
+msgstr "Phong Cách Đường Nét Mới"
 
 #. :src: bpy.types.SCENE_OT_freestyle_linestyle_new
 msgid "Create a new line style, reusable by multiple line sets"
-msgstr "Kiến Tạo một phong cách nét mới, có thể được tái sử dụng bởi nhiều bộ đường nét khác"
+msgstr "Kiến tạo một phong cách đường nét mới, có thể được tái sử dụng bởi nhiều bộ đường nét khác"
 
 #. :src: bpy.types.SCENE_OT_freestyle_modifier_copy
 msgid "Duplicate the modifier within the list of modifiers"
@@ -112935,7 +112935,7 @@ msgstr "Biến thành nội bộ"
 
 #. :src: bpy.types.SCENE_OT_freestyle_module_open.make_internal
 msgid "Make module file internal after loading"
-msgstr "Biến tập tin mô-đun trở thành bộ phận nội bộ sau khi nạp song"
+msgstr "Biến tập tin mô-đun trở thành bộ phận nội bộ sau khi nạp xong"
 
 #. :src: bpy.types.SCENE_OT_freestyle_module_remove
 msgctxt "Operator"
@@ -112944,7 +112944,7 @@ msgstr "Xóa Mô-Đun Freestyle"
 
 #. :src: bpy.types.SCENE_OT_freestyle_module_remove
 msgid "Remove the style module from the stack"
-msgstr "Xóa mô-đun phong cách từ ngăn xếp"
+msgstr "Xóa mô-đun phong cách khỏi ngăn xếp"
 
 #. :src: bpy.types.SCENE_OT_freestyle_stroke_material_create
 msgctxt "Operator"
