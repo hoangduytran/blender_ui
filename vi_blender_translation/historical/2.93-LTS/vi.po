@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-01 00:45+0000\n"
+"PO-Revision-Date: 2026-11-01 00:47+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -87250,12 +87250,12 @@ msgstr "Kiến Tạo Nguyên Vật Liệu Nét Freestyle"
 
 #. :src: bpy.types.SCENE_OT_freestyle_stroke_material_create
 msgid "Create Freestyle stroke material for testing"
-msgstr "Kiến Tạo nguyên vật liệu nét Freestyle để thử nghiệm"
+msgstr "Kiến tạo nguyên vật liệu nét Freestyle để thử nghiệm"
 
 #. :src: bpy.types.SCENE_OT_freestyle_thickness_modifier_add
 msgctxt "Operator"
 msgid "Add Line Thickness Modifier"
-msgstr "Thêm Bộ Điều Chỉnh Độ Dày Nét"
+msgstr "Thêm Bộ Điều Chỉnh Độ Dày của Đường Nét"
 
 #. :src: bpy.types.SCENE_OT_freestyle_thickness_modifier_add
 msgid "Add a line thickness modifier to the line style associated with the active lineset"
@@ -87268,25 +87268,25 @@ msgstr "Thêm Sắp Đặt Sẵn về Đầu Bút Chì Dầu"
 
 #. :src: bpy.types.SCENE_OT_gpencil_brush_preset_add
 msgid "Add or remove grease pencil brush preset"
-msgstr "Thêm hay xóa một đặt sẵn bút lông bút sáp"
+msgstr "Thêm hay xóa một sắp đặt sẵn về đầu bút của Bút Chì Dầu"
 
 #. :src: bpy.types.SCENE_OT_gpencil_material_preset_add
 msgctxt "Operator"
 msgid "Add Grease Pencil Material Preset"
-msgstr "Thêm Sắp Đặt Trước về Nguyên Vật Liệu của Bút Chì Dầu"
+msgstr "Thêm Sắp Đặt Sẵn về Nguyên Vật Liệu của Bút Chì Dầu"
 
 #. :src: bpy.types.SCENE_OT_gpencil_material_preset_add
 msgid "Add or remove grease pencil material preset"
-msgstr "Thêm hay xóa đặt sẵn vật liệu bút sáp"
+msgstr "Thêm hay xóa một sắp đặt sẵn về nguyên vật liệu của Bút Chì Dầu"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake
 msgctxt "Operator"
 msgid "Bake Light Cache"
-msgstr "Nướng Bộ Đệm Nhớ Ánh Sáng"
+msgstr "Nướng Bộ Nhớ Đệm Ánh Sáng"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake
 msgid "Bake the active view layer lighting"
-msgstr "Nướng ánh sáng của lớp màn chiếu hoạt động"
+msgstr "Nướng ánh sáng của tầng góc nhìn đang hoạt động"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake.delay
 msgid "Delay"
@@ -87294,11 +87294,11 @@ msgstr "Trì Hoãn"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake.delay
 msgid "Delay in millisecond before baking starts"
-msgstr "Trì hoãn bằng 1/1000 giây"
+msgstr "Độ trì hoãn tính bằng 1/1000 giây trước khi bắt đầu nướng"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake.subset
 msgid "Subset of probes to update"
-msgstr "Tập hợp con của các bộ thăm dò ánh sáng để cập nhật"
+msgstr "Tập hợp con của các đầu dò ánh sáng để cập nhật"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake.subset:'ALL'
 msgid "All Light Probes"
@@ -87306,20 +87306,20 @@ msgstr "Toàn Thể các vật Thăm Dò Ánh Sáng"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake.subset:'ALL'
 msgid "Bake both irradiance grids and reflection cubemaps"
-msgstr "Nướng cả đồ thị sự rọi và bản đồ lập phương phản xạ"
+msgstr "Nướng cả khung lưới đồ thị bức xạ và bản đồ lập phương phản quang"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake.subset:'DIRTY'
 #. :src: bpy.types.SCULPT_OT_dirty_mask.dirty_only
 msgid "Dirty Only"
-msgstr "Chỉ Dơ"
+msgstr "Duy Phần Bẩn"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake.subset:'DIRTY'
 msgid "Only bake light probes that are marked as dirty"
-msgstr "Chỉ nướng ánh sáng kế được ký dấu là dơ"
+msgstr "Duy nướng các đầu dò ánh sáng được đánh dấu là bẩn"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake.subset:'CUBEMAPS'
 msgid "Cubemaps Only"
-msgstr "Chỉ Bản Đồ Lập Phương"
+msgstr "Duy Bản Đồ Lập Phương"
 
 #. :src: bpy.types.SCENE_OT_light_cache_bake.subset:'CUBEMAPS'
 msgid "Try to only bake reflection cubemaps if irradiance grids are up to date"
