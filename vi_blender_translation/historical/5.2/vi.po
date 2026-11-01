@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-10-31 23:45+0000\n"
+"PO-Revision-Date: 2026-11-01 00:15+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -97555,7 +97555,7 @@ msgstr "Tìm kiếm các tập tin thuộc loại này"
 #: source/blender/nodes/geometry/nodes/node_geo_warning.cc:28
 #: source/blender/nodes/geometry/nodes/node_geo_warning.cc:29
 msgid "Show"
-msgstr "Hiển thị"
+msgstr "Hiển Thị"
 
 #. :src: bpy.types.FILE_OT_external_operation.operation:'SHOW'
 msgid "Show this file"
@@ -99931,7 +99931,7 @@ msgstr "Chế Độ Nét Vẽ"
 #. :src: bpy.types.SCULPT_CURVES_OT_brush_stroke.mode
 #. :src: bpy.types.SCULPT_OT_brush_stroke.mode
 msgid "Action taken when a paint stroke is made"
-msgstr "Hành động thi hành khi vẽ một nét sơn"
+msgstr "Hành động thi hành khi vẽ một nét vẽ"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_brush_stroke.mode:'NORMAL'
 #. :src: bpy.types.GREASE_PENCIL_OT_sculpt_paint.mode:'NORMAL'
@@ -114687,7 +114687,7 @@ msgstr "Bắt toàn bộ những người dùng của các khối dữ liệu đ
 
 #. :src: bpy.types.OUTLINER_OT_operation
 msgid "Context menu for item operations"
-msgstr "Trình đơn ngữ cảnh cho thao tác phần tử"
+msgstr "Trình đơn ngữ cảnh cho các thao tác trên phần tử"
 
 #. :src: bpy.types.OUTLINER_OT_orphans_manage
 msgctxt "Operator"
@@ -114747,7 +114747,7 @@ msgstr "Thả để Đặt Phụ Huynh (ấn giữ Alt để không duy trì cá
 
 #. :src: bpy.types.OUTLINER_OT_parent_drop
 msgid "Drag to parent in Outliner"
-msgstr "Kéo vào phụ huynh trong Mục Lục"
+msgstr "Kéo rê để đặt phụ huynh trong Mục Lục"
 
 #. :src: bpy.types.OUTLINER_OT_scene_drop
 msgctxt "Operator"
@@ -114765,7 +114765,7 @@ msgstr "Mục Lục - Thao Tác Cảnh"
 
 #. :src: bpy.types.OUTLINER_OT_scene_operation
 msgid "Context menu for scene operations"
-msgstr "Trình đơn ngữ cảnh cho các thao tác cảnh"
+msgstr "Trình đơn ngữ cảnh cho các thao tác trên cảnh"
 
 #. :src: bpy.types.OUTLINER_OT_scene_operation.type
 msgid "Scene Operation"
@@ -114788,11 +114788,11 @@ msgstr "Cuộn lên một trang"
 #. :src: bpy.types.OUTLINER_OT_select_all
 msgctxt "Operator"
 msgid "Toggle Selected"
-msgstr "Đảo Lật Trạng Thái được Chọn"
+msgstr "Bật/Tắt Trạng Thái được Chọn"
 
 #. :src: bpy.types.OUTLINER_OT_select_all
 msgid "Toggle the Outliner selection of items"
-msgstr "Đảo lật lựa chọn các phần tử trong Bảng Mục Lục"
+msgstr "Bật/tắt lựa chọn các phần tử trong Bảng Mục Lục"
 
 #. :src: bpy.types.OUTLINER_OT_select_box
 msgid "Use box selection to select tree elements"
@@ -114800,7 +114800,7 @@ msgstr "Dùng lựa chọn hình hộp để chọn các phần tử của cây"
 
 #. :src: bpy.types.OUTLINER_OT_select_box.tweak
 msgid "Tweak gesture from empty space for box selection"
-msgstr "Tinh chỉnh cử chỉ từ không gian trống cho việc lựa chọn khoanh vùng hình hộp"
+msgstr "Cử chỉ hiệu chỉnh (kéo rê) từ không gian trống để lựa chọn khoanh vùng hình hộp"
 
 #. :src: bpy.types.OUTLINER_OT_select_walk
 msgctxt "Operator"
@@ -115021,7 +115021,7 @@ msgstr "Đảo Màu"
 
 #. :src: bpy.types.PAINT_OT_brush_colors_flip
 msgid "Swap primary and secondary brush colors"
-msgstr "Đổi màu chính và màu phụ của bút"
+msgstr "Hoán đổi màu chính và màu phụ của đầu bút"
 
 #. :src: bpy.types.PAINT_OT_face_select_all
 msgid "Change selection for all faces"
@@ -115280,7 +115280,7 @@ msgstr "Ẩn/Hiện Đường Đa Giác"
 #. :src: bpy.types.PAINT_OT_image_from_view
 msgctxt "Operator"
 msgid "Image from View"
-msgstr "Hình Ảnh từ Khung Nhìn"
+msgstr "Hình Ảnh từ Góc Nhìn"
 
 #. :src: bpy.types.PAINT_OT_image_from_view
 msgid "Make an image from biggest 3D view for reprojection"
@@ -115302,7 +115302,7 @@ msgstr "Sơn Hình Ảnh"
 
 #. :src: bpy.types.PAINT_OT_image_paint
 msgid "Paint a stroke into the image"
-msgstr "Sơn một nét vào hình ảnh"
+msgstr "Sơn một nét vẽ vào hình ảnh"
 
 #. :src: bpy.types.PAINT_OT_mask_box_gesture
 msgctxt "Operator"
