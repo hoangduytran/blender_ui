@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-01 00:33+0000\n"
+"PO-Revision-Date: 2026-11-01 00:35+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -85577,7 +85577,7 @@ msgstr "Toàn bộ các trục đều chịu tác động"
 #. :src: bpy.types.POSE_OT_relax.axis_lock:'X'
 #. :src: bpy.types.POSE_OT_relax_rest.axis_lock:'X'
 msgid "Only X-axis transforms are affected"
-msgstr "Duy các biến hóa trên trục-X là có tác động mà thôi"
+msgstr "Duy các biến hóa trên trục-X chịu tác động"
 
 #. :src: bpy.types.POSE_OT_breakdown.axis_lock:'Y'
 #. :src: bpy.types.POSE_OT_push.axis_lock:'Y'
@@ -85585,7 +85585,7 @@ msgstr "Duy các biến hóa trên trục-X là có tác động mà thôi"
 #. :src: bpy.types.POSE_OT_relax.axis_lock:'Y'
 #. :src: bpy.types.POSE_OT_relax_rest.axis_lock:'Y'
 msgid "Only Y-axis transforms are affected"
-msgstr "Duy các biến hóa trên trục-Y là có tác động mà thôi"
+msgstr "Duy các biến hóa trên trục-Y chịu tác động"
 
 #. :src: bpy.types.POSE_OT_breakdown.axis_lock:'Z'
 #. :src: bpy.types.POSE_OT_push.axis_lock:'Z'
@@ -85593,7 +85593,7 @@ msgstr "Duy các biến hóa trên trục-Y là có tác động mà thôi"
 #. :src: bpy.types.POSE_OT_relax.axis_lock:'Z'
 #. :src: bpy.types.POSE_OT_relax_rest.axis_lock:'Z'
 msgid "Only Z-axis transforms are affected"
-msgstr "Duy các biến hóa trên trục-Z là có tác động mà thôi"
+msgstr "Duy các biến hóa trên trục-Z chịu tác động"
 
 #. :src: bpy.types.POSE_OT_breakdown.channels
 #. :src: bpy.types.POSE_OT_push.channels
@@ -85673,7 +85673,7 @@ msgstr "Tính chất tùy chỉnh"
 #. :src: bpy.types.POSE_OT_relax.factor
 #. :src: bpy.types.POSE_OT_relax_rest.factor
 msgid "Weighting factor for which keyframe is favored more"
-msgstr "Hệ số trọng lượng quyết định khung khóa nào được ưu tiên hơn"
+msgstr "Hệ số trọng số quyết định khung khóa nào được ưu tiên hơn"
 
 #. :src: bpy.types.POSE_OT_breakdown.next_frame
 #. :src: bpy.types.POSE_OT_push.next_frame
@@ -85843,7 +85843,7 @@ msgstr "Với Mục Tiêu"
 
 #. :src: bpy.types.POSE_OT_ik_add.with_targets
 msgid "Assign IK Constraint with targets derived from the select bones/objects"
-msgstr "Chỉ định các mục tiêu được suy ra từ các xương/đối tượng được chọn cho Ràng Buộc IK"
+msgstr "Ấn định các mục tiêu được suy ra từ các xương/đối tượng được chọn cho Ràng Buộc IK"
 
 #. :src: bpy.types.POSE_OT_ik_clear
 msgctxt "Operator"
@@ -85891,45 +85891,45 @@ msgstr "Chỉ dán tư thế đã lưu giữ vào các xương được chọn t
 #. :src: bpy.types.POSE_OT_paths_calculate
 msgctxt "Operator"
 msgid "Calculate Bone Paths"
-msgstr "Tính Đường Di Chuyển của Xương"
+msgstr "Tính Đường Chuyển Động của Xương"
 
 #. :src: bpy.types.POSE_OT_paths_calculate
 msgid "Calculate paths for the selected bones"
-msgstr "Tính toán các đường di chuyển cho những xương được chọn"
+msgstr "Tính toán các đường chuyển động cho những xương được chọn"
 
 #. :src: bpy.types.POSE_OT_paths_calculate.bake_location
 msgid "Which point on the bones is used when calculating paths"
-msgstr "Dùng điểm nào trên xương khi tính toán các đường di chuyển"
+msgstr "Dùng điểm nào trên xương khi tính toán các đường chuyển động"
 
 #. :src: bpy.types.POSE_OT_paths_calculate.end_frame
 msgid "Last frame to calculate bone paths on"
-msgstr "Khung hình cuối để tính toán các đường di chuyển của xương"
+msgstr "Khung hình cuối để tính toán các đường chuyển động của xương"
 
 #. :src: bpy.types.POSE_OT_paths_calculate.start_frame
 msgid "First frame to calculate bone paths on"
-msgstr "Khung hình đầu để tính toán các đường di chuyển của xương"
+msgstr "Khung hình đầu để tính toán các đường chuyển động của xương"
 
 #. :src: bpy.types.POSE_OT_paths_clear
 msgctxt "Operator"
 msgid "Clear Bone Paths"
-msgstr "Xóa Đường Di Chuyển của Xương"
+msgstr "Xóa Đường Chuyển Động của Xương"
 
 #. :src: bpy.types.POSE_OT_paths_clear
 msgid "Clear path caches for all bones, hold Shift key for selected bones only"
-msgstr "Xóa bộ đệm nhớ về đường di chuyển cho toàn bộ các xương, giữ phím Shift xuống để chỉ làm cho các xương được chọn mà thôi"
+msgstr "Xóa bộ nhớ đệm về đường chuyển động cho toàn bộ các xương, giữ phím Shift xuống để chỉ làm cho các xương được chọn mà thôi"
 
 #. :src: bpy.types.POSE_OT_paths_clear.only_selected
 msgid "Only clear paths from selected bones"
-msgstr "Chỉ xóa các đường di chuyển của những xương được chọn mà thôi"
+msgstr "Chỉ xóa các đường chuyển động của những xương được chọn"
 
 #. :src: bpy.types.POSE_OT_paths_update
 msgctxt "Operator"
 msgid "Update Bone Paths"
-msgstr "Cập Nhật Đường Di Chuyển của Xương"
+msgstr "Cập Nhật Đường Chuyển Động của Xương"
 
 #. :src: bpy.types.POSE_OT_paths_update
 msgid "Recalculate paths for bones that already have them"
-msgstr "Tính lại các đường di chuyển cho những xương đã có chúng rồi"
+msgstr "Tính lại các đường chuyển động cho những xương đã có chúng"
 
 #. :src: bpy.types.POSE_OT_propagate
 msgctxt "Operator"
@@ -85938,7 +85938,7 @@ msgstr "Lan Truyền Tư Thế"
 
 #. :src: bpy.types.POSE_OT_propagate
 msgid "Copy selected aspects of the current pose to subsequent poses already keyframed"
-msgstr "Sao chép các phương diện của tư thế hiện tại sang các tư thế tiếp tới đã được khung khóa hóa"
+msgstr "Sao chép các phương diện được chọn của tư thế hiện tại sang các tư thế tiếp tới đã được khung khóa hóa"
 
 #. :src: bpy.types.POSE_OT_propagate.end_frame
 msgid "Frame to stop propagating frames to (for 'Before Frame' mode)"
@@ -85998,25 +85998,25 @@ msgstr "Lan truyền tư thế đến toàn bộ các khung khóa được chọ
 
 #. :src: bpy.types.POSE_OT_propagate.mode:'SELECTED_MARKERS'
 msgid "Propagate pose to all keyframes occurring on frames with Scene Markers after the current frame"
-msgstr "Lan truyền tư thế đến toàn bộ các khung khóa nằm cùng trên những khung hình có các Dấu Cảnh sau khung hình hiện tại"
+msgstr "Lan truyền tư thế đến toàn bộ các khung khóa nằm cùng trên những khung hình có các Dấu Mốc Cảnh sau khung hình hiện tại"
 
 #. :src: bpy.types.POSE_OT_push
 msgctxt "Operator"
 msgid "Push Pose from Breakdown"
-msgstr "Cường Điệu Tư Thế từ Dáng Phân Tích"
+msgstr "Đẩy Tư Thế khỏi Tư Thế Trung Gian"
 
 #. :src: bpy.types.POSE_OT_push
 msgid "Exaggerate the current pose in regards to the breakdown pose"
-msgstr "Cường điệu tư thế hiện tại, bắt nguồn từ tư thế phân tích"
+msgstr "Cường điệu hóa tư thế hiện tại trong tương quan với tư thế trung gian"
 
 #. :src: bpy.types.POSE_OT_push_rest
 msgctxt "Operator"
 msgid "Push Pose from Rest Pose"
-msgstr "Đẩy Dạng Đứng Từ Dạng Đứng Nghỉ Ngơi"
+msgstr "Cường Điệu Tư Thế từ Tư Thế Nghỉ"
 
 #. :src: bpy.types.POSE_OT_push_rest
 msgid "Push the current pose further away from the rest pose"
-msgstr "Đẩy dạng đứng hiện tại xa hơn từ dạng đứng nghỉ ngơi"
+msgstr "Đẩy tư thế hiện tại ra xa hơn khỏi tư thế nghỉ"
 
 #. :src: bpy.types.POSE_OT_quaternions_flip
 msgctxt "Operator"
@@ -86025,7 +86025,7 @@ msgstr "Đảo Lật Quaternion"
 
 #. :src: bpy.types.POSE_OT_quaternions_flip
 msgid "Flip quaternion values to achieve desired rotations, while maintaining the same orientations"
-msgstr "Đảo lật các giá trị Quatenion để đạt được sự xoay chiều mong muốn, trong khi vẫn duy trì cùng định hướng"
+msgstr "Đảo lật các giá trị Quaternion để đạt được xoay chiều mong muốn, trong khi vẫn duy trì cùng định hướng"
 
 #. :src: bpy.types.POSE_OT_relax
 msgctxt "Operator"
@@ -86034,16 +86034,16 @@ msgstr "Thả Lỏng về Tư Thế Phân Tích"
 
 #. :src: bpy.types.POSE_OT_relax
 msgid "Make the current pose more similar to its breakdown pose"
-msgstr "Làm cho tư thế hiện tại (quay trở về) tương đồng với tư thế phân tích của nó"
+msgstr "Làm cho tư thế hiện tại (quay trở về) tương đồng hơn với tư thế phân tích của nó"
 
 #. :src: bpy.types.POSE_OT_relax_rest
 msgctxt "Operator"
 msgid "Relax Pose to Rest Pose"
-msgstr "Giãn Dạng Đứng Đến Dạng Đứng Nghỉ Ngơi"
+msgstr "Thả Lỏng về Tư Thế Nghỉ"
 
 #. :src: bpy.types.POSE_OT_relax_rest
 msgid "Make the current pose more similar to the rest pose"
-msgstr "Làm dạng đứng hiện tại giống hơn với dạng đứng nghỉ ngơi"
+msgstr "Làm cho tư thế hiện tại tương đồng hơn với tư thế nghỉ"
 
 #. :src: bpy.types.POSE_OT_reveal
 msgctxt "Operator"
@@ -86061,7 +86061,7 @@ msgstr "Xóa Xoay Chiều Tư Thế"
 
 #. :src: bpy.types.POSE_OT_rot_clear
 msgid "Reset rotations of selected bones to their default values"
-msgstr "Hoàn lại sự xoay chiều của các xương được chọn về các giá trị mặc định"
+msgstr "Hoàn lại xoay chiều của các xương được chọn về các giá trị mặc định"
 
 #. :src: bpy.types.POSE_OT_rotation_mode_set
 msgctxt "Operator"
@@ -86070,7 +86070,7 @@ msgstr "Chọn Chế Độ Xoay Chiều"
 
 #. :src: bpy.types.POSE_OT_rotation_mode_set
 msgid "Set the rotation representation used by selected bones"
-msgstr "Đặt phương pháp thể hiện sự xoay chiều sử dụng bởi các xương được chọn"
+msgstr "Đặt phương pháp thể hiện xoay chiều sử dụng bởi các xương được chọn"
 
 #. :src: bpy.types.POSE_OT_scale_clear
 msgctxt "Operator"
@@ -86128,7 +86128,7 @@ msgstr "Xóa các Biến Hóa của Tư Thế"
 
 #. :src: bpy.types.POSE_OT_transforms_clear
 msgid "Reset location, rotation, and scaling of selected bones to their default values"
-msgstr "Hoàn lại vị trí, sự xoay chiều, và tỷ lệ của các xương được chọn về giá trị mặc định"
+msgstr "Hoàn lại vị trí, xoay chiều, và tỷ lệ của các xương được chọn về giá trị mặc định"
 
 #. :src: bpy.types.POSE_OT_user_transforms_clear
 msgctxt "Operator"
@@ -86186,7 +86186,7 @@ msgstr "Hiển thị thông tin và các cài đặt sở thích cho trình bổ
 #. :src: bpy.types.PREFERENCES_OT_addon_expand.module
 #. :src: bpy.types.PREFERENCES_OT_addon_show.module
 msgid "Module name of the add-on to expand"
-msgstr "Tên mô đun của trình bổ sung để mở rộng"
+msgstr "Tên mô-đun của trình bổ sung để mở rộng"
 
 #. :src: bpy.types.PREFERENCES_OT_addon_install
 msgctxt "Operator"
@@ -86207,7 +86207,7 @@ msgstr "Đường Dẫn Mục Tiêu"
 
 #. :src: bpy.types.PREFERENCES_OT_addon_install.target:'PREFS'
 msgid "User Prefs"
-msgstr "Tùy Chọn của Người Dùng"
+msgstr "Cài Đặt Sở Thích của Người Dùng"
 
 #. :src: bpy.types.PREFERENCES_OT_addon_refresh
 #: scripts/startup/bl_ui/space_filebrowser.py:535
