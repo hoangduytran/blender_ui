@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-01 00:47+0000\n"
+"PO-Revision-Date: 2026-11-01 00:53+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -106571,11 +106571,11 @@ msgstr "Duy nướng thể tích dò ánh sáng đang hoạt động mà thôi"
 #. :src: bpy.types.OBJECT_OT_lightprobe_cache_free
 msgctxt "Operator"
 msgid "Delete Light Cache"
-msgstr "Xóa Bộ Đệm Nhớ về Ánh Sáng"
+msgstr "Xóa Bộ Nhớ Đệm Ánh Sáng"
 
 #. :src: bpy.types.OBJECT_OT_lightprobe_cache_free
 msgid "Delete cached indirect lighting"
-msgstr "Xóa ánh sáng gián tiếp đã ghi trong bộ đệm nhớ"
+msgstr "Xóa ánh sáng gián tiếp đã ghi trong bộ nhớ đệm"
 
 #. :src: bpy.types.OBJECT_OT_lightprobe_cache_free.subset:'ALL'
 msgid "All Light Probes"
@@ -113039,7 +113039,7 @@ msgstr "Bản Sao Kết Nối"
 #. :src: bpy.types.SCENE_OT_new_sequencer.type:'FULL_COPY'
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add_new.type:'FULL_COPY'
 msgid "Full Copy"
-msgstr "Sao Chép Toàn Phần"
+msgstr "Bản Sao Toàn Phần"
 
 #. :src: bpy.types.SCENE_OT_render_view_add
 msgctxt "Operator"
@@ -113150,15 +113150,15 @@ msgstr "Xóa toàn bộ các Nhóm Ánh Sáng (đèn/nguồn sáng) không dùng
 #. :src: bpy.types.SCREEN_OT_actionzone
 msgctxt "Operator"
 msgid "Handle Area Action Zones"
-msgstr "Quản lý các Vùng của Khu Vực Hành Động"
+msgstr "Quản Lý các Vùng Hành Động của Khu Vực"
 
 #. :src: bpy.types.SCREEN_OT_actionzone
 msgid "Handle area action zones for mouse actions/gestures"
-msgstr "Quản lý các khu vực hành động dành cho các hành động của chuột hoặc các cử chỉ"
+msgstr "Quản lý các vùng hành động của khu vực dành cho các hành động của chuột hoặc các cử chỉ"
 
 #. :src: bpy.types.SCREEN_OT_actionzone.modifier
 msgid "Modifier state"
-msgstr "Trạng thái bộ điều chỉnh"
+msgstr "Trạng thái phím bổ trợ"
 
 #. :src: bpy.types.SCREEN_OT_animation_cancel
 msgctxt "Operator"
@@ -113269,7 +113269,7 @@ msgstr "Các thao tác để tách phân và hòa nhập"
 #. :src: bpy.types.SCREEN_OT_area_split
 msgctxt "Operator"
 msgid "Split Area"
-msgstr "Tách Phân Vùng"
+msgstr "Tách Phân Khu Vực"
 
 #. :src: bpy.types.SCREEN_OT_area_split
 msgid "Split selected area into new windows"
@@ -113318,7 +113318,7 @@ msgstr "Nhảy đến Điểm Kết"
 
 #. :src: bpy.types.SCREEN_OT_frame_jump
 msgid "Jump to first/last frame in frame range"
-msgstr "Nhảy đến khung ảnh đầu/cuối trong phạm vi khung hình"
+msgstr "Nhảy đến khung hình đầu/cuối trong phạm vi khung hình"
 
 #. :src: bpy.types.SCREEN_OT_frame_jump.end
 msgid "Last Frame"
@@ -113381,11 +113381,11 @@ msgstr "Thêm màn hình mới"
 #. :src: bpy.types.SCREEN_OT_redo_last
 msgctxt "Operator"
 msgid "Redo Last"
-msgstr "Làm Lại Hành Động Trước Đây"
+msgstr "Làm Lại Hành Động Sau Cùng"
 
 #. :src: bpy.types.SCREEN_OT_redo_last
 msgid "Display parameters for last action performed"
-msgstr "Hiển thị các tham số của thao tác thi hành sau cùng (trước đây)"
+msgstr "Hiển thị các tham số của thao tác thi hành sau cùng"
 
 #. :src: bpy.types.SCREEN_OT_region_blend
 msgctxt "Operator"
@@ -113394,7 +113394,7 @@ msgstr "Alpha của Vùng"
 
 #. :src: bpy.types.SCREEN_OT_region_blend
 msgid "Blend in and out overlapping region"
-msgstr "Hòa trộn đoạn tiến vào/bước ra của vùng đè gối lên nhau"
+msgstr "Pha trộn hiện dần và mờ dần vùng đè gối lên nhau"
 
 #. :src: bpy.types.SCREEN_OT_region_context_menu
 msgctxt "Operator"
@@ -113435,11 +113435,11 @@ msgstr "Đổi tỷ lệ khu vực được chọn"
 #. :src: bpy.types.SCREEN_OT_region_toggle
 msgctxt "Operator"
 msgid "Toggle Region"
-msgstr "Bật/Tắt Vùng/Khu Vực"
+msgstr "Bật/Tắt Vùng"
 
 #. :src: bpy.types.SCREEN_OT_region_toggle
 msgid "Hide or unhide the region"
-msgstr "Ẩn giấu hoặc hiển thị vùng/khu vực"
+msgstr "Ẩn giấu hoặc hiển thị vùng"
 
 #. :src: bpy.types.SCREEN_OT_region_toggle.region_type
 msgid "Type of the region to toggle"
@@ -113457,7 +113457,7 @@ msgstr "Hiển thị trình đơn cho các hành động đã thi hành trước
 #. :src: bpy.types.SCREEN_OT_repeat_last
 msgctxt "Operator"
 msgid "Repeat Last"
-msgstr "Nhắc Lại bước Sau Cùng"
+msgstr "Nhắc Lại Bước Sau Cùng"
 
 #. :src: bpy.types.SCREEN_OT_repeat_last
 msgid "Repeat last action"
@@ -113466,7 +113466,7 @@ msgstr "Nhắc lại hành động cuối cùng"
 #. :src: bpy.types.SCREEN_OT_screen_full_area
 msgctxt "Operator"
 msgid "Toggle Maximize Area"
-msgstr "Bật/Tắt Tối Đa Hóa Diện Tích"
+msgstr "Bật/Tắt Tối Đa Hóa Vùng"
 
 #. :src: bpy.types.SCREEN_OT_screen_full_area
 msgid "Toggle display selected area as fullscreen/maximized"
