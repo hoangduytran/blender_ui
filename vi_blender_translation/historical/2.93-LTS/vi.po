@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 21:34+0000\n"
+"PO-Revision-Date: 2026-11-02 21:36+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -104168,7 +104168,7 @@ msgstr "Đa Ngẫu Động Tiệm Tiến"
 
 #. :src: bpy.types.CyclesRenderSettings.sampling_pattern:'PROGRESSIVE_MUTI_JITTER'
 msgid "Use Progressive Multi-Jitter random sampling pattern"
-msgstr "Sử dụng kiểu phân bố mẫu vật ngẫu nhiên Đa Ngẫu Động Tiệm Tiến"
+msgstr "Sử dụng kiểu phân bố mẫu vật ngẫu nhiên Đa Ngẫu Động Tiệm Tiến [Progressive Multi-Jitter]"
 
 #. :src: bpy.types.CyclesRenderSettings.seed
 msgid "Seed value for integrator to get different noise patterns"
@@ -104197,7 +104197,7 @@ msgstr "Giới hạn kích thước chất liệu sử dụng trong quá trình 
 #. :src: bpy.types.CyclesRenderSettings.texture_limit:'OFF'
 #. :src: bpy.types.CyclesRenderSettings.texture_limit_render:'OFF'
 msgid "No Limit"
-msgstr "Không giới hạn"
+msgstr "Không Giới Hạn"
 
 #. :src: bpy.types.CyclesRenderSettings.texture_limit:'OFF'
 #. :src: bpy.types.CyclesRenderSettings.texture_limit_render:'OFF'
@@ -104329,15 +104329,15 @@ msgstr "Tự động giảm lượng mẫu vật mỗi điểm ảnh dựa trên
 
 #. :src: bpy.types.CyclesRenderSettings.use_animated_seed
 msgid "Use Animated Seed"
-msgstr "Dùng Giá Trị Hạt Biến Động"
+msgstr "Sử Dụng Giá Trị Mầm Biến Động"
 
 #. :src: bpy.types.CyclesRenderSettings.use_animated_seed
 msgid "Use different seed values (and hence noise patterns) at different frames"
-msgstr "Dùng các giá trị mầm khác nhau (và do đó đổi các mô hình nhiễu) cho các khung hình khác nhau"
+msgstr "Sử dụng các giá trị mầm khác nhau (và do đó các mẫu hình nhiễu khác nhau) cho các khung hình khác nhau"
 
 #. :src: bpy.types.CyclesRenderSettings.use_camera_cull
 msgid "Allow objects to be culled based on the camera frustum"
-msgstr "Cho phép các đối tượng được loại trừ ra khỏi dựa trên hình cụt phóng chiếu của máy quay phim"
+msgstr "Cho phép loại bỏ các đối tượng dựa trên hình cụt phóng chiếu của máy quay phim"
 
 #. :src: bpy.types.CyclesRenderSettings.use_distance_cull
 msgid "Allow objects to be culled based on the distance from camera"
@@ -104345,7 +104345,7 @@ msgstr "Cho phép các đối tượng bị loại trừ ra dựa trên khoảng
 
 #. :src: bpy.types.CyclesRenderSettings.use_fast_gi
 msgid "Approximate diffuse indirect light with background tinted ambient occlusion. This provides fast alternative to full global illumination, for interactive viewport rendering or final renders with reduced quality"
-msgstr "Ước tính ánh sáng gián tiếp khuếch tán với nền nhuốm độ che khuất ánh sáng môi trường. Phương pháp này cung cấp một phương cách thay thế nhanh chóng so với sự chiếu sáng toàn cầu đầy đủ, dành cho quá trình kết xuất cổng nhìn tương tác hoặc kết xuất cuối cùng với chất lượng thấp"
+msgstr "Ước tính ánh sáng gián tiếp khuếch tán bằng độ che khuất ánh sáng môi trường được nhuốm màu nền. Đây là giải pháp thay thế nhanh cho chiếu sáng toàn cầu đầy đủ, dùng khi kết xuất tương tác trong cổng nhìn hoặc khi chấp nhận chất lượng kết xuất cuối thấp hơn"
 
 #. :src: bpy.types.CyclesRenderSettings.use_layer_samples
 msgid "Layer Samples"
