@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-02 08:41+0000\n"
+"PO-Revision-Date: 2026-11-02 08:43+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -101458,7 +101458,7 @@ msgstr "Bật/Tắt Cấu Trúc Động"
 
 #. :src: bpy.types.SCULPT_OT_dynamic_topology_toggle
 msgid "Dynamic topology alters the mesh topology while sculpting"
-msgstr "Liên kết cấu trúc động biến đổi khung lưới trong khi điêu khắc"
+msgstr "Cấu trúc động biến đổi cấu trúc liên kết của khung lưới trong khi điêu khắc"
 
 #. :src: bpy.types.SCULPT_OT_dyntopo_detail_size_edit
 msgctxt "Operator"
@@ -101579,7 +101579,7 @@ msgstr "Tập Hợp Mặt dùng Cử Chỉ Hình Hộp"
 
 #. :src: bpy.types.SCULPT_OT_face_set_box_gesture
 msgid "Add face set within the box as you move the brush"
-msgstr "Thâm tập mặt trong hộp khi di chuyển bút"
+msgstr "Thêm tập hợp mặt bên trong hình hộp khi bạn di chuyển đầu bút"
 
 #. :src: bpy.types.SCULPT_OT_face_set_change_visibility
 msgctxt "Operator"
@@ -101588,7 +101588,7 @@ msgstr "Tầm Nhìn của các Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_set_change_visibility
 msgid "Change the visibility of the Face Sets of the sculpt"
-msgstr "Đổi sự hiển thị của các Tập Hợp Mặt của đồ Khắc"
+msgstr "Đổi tầm nhìn của các Tập Hợp Mặt trong điêu khắc"
 
 #. :src: bpy.types.SCULPT_OT_face_set_change_visibility.mode:'TOGGLE'
 msgid "Toggle Visibility"
@@ -101604,7 +101604,7 @@ msgstr "Hiển Thị Tập Hợp Mặt đang Hoạt Động"
 
 #. :src: bpy.types.SCULPT_OT_face_set_change_visibility.mode:'HIDE_ACTIVE'
 msgid "Hide Active Face Sets"
-msgstr "Ẩn Các Tập Hợp Mặt Hoạt Động"
+msgstr "Ẩn các Tập Hợp Mặt đang Hoạt Động"
 
 #. :src: bpy.types.SCULPT_OT_face_set_edit
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'SCULPT', 'builtin.face_set_edit'
@@ -101650,7 +101650,7 @@ msgstr "Làm Mịn Tiếp Tuyến"
 
 #. :src: bpy.types.SCULPT_OT_face_set_edit.mode:'FAIR_TANGENCY'
 msgid "Creates a smooth as possible geometry patch from the Face Set minimizing changes in vertex tangents"
-msgstr "Chế tạo một miếng vá mịn nhật có thể từ Tập Hợp Mặt mà hạn chế cực tiểu sự thay đổi tiếp tuyến của đỉnh"
+msgstr "Tạo một mảng hình học từ Tập Hợp Mặt, mịn nhất có thể, đồng thời giảm thiểu thay đổi tiếp tuyến của điểm đỉnh"
 
 #. :src: bpy.types.SCULPT_OT_face_set_edit.modify_hidden
 msgid "Modify Hidden"
@@ -101678,7 +101678,7 @@ msgstr "Tập Hợp Mặt dùng Cử Chỉ Dây Thòng Lọng"
 
 #. :src: bpy.types.SCULPT_OT_face_set_lasso_gesture
 msgid "Add face set within the lasso as you move the brush"
-msgstr "Thêm mặt trong dây trói khi di chuyển bút"
+msgstr "Thêm tập hợp mặt bên trong vòng dây thòng lọng khi bạn di chuyển đầu bút"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create
 msgctxt "Operator"
@@ -101687,7 +101687,7 @@ msgstr "Kiến Tạo Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create
 msgid "Create a new Face Set"
-msgstr "Chế tạo một Tập Hợp Mặt mới"
+msgstr "Kiến tạo một Tập Hợp Mặt mới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create.mode:'MASKED'
 msgid "Face Set from Masked"
@@ -101695,7 +101695,7 @@ msgstr "Tập Hợp Mặt từ Màn Chắn"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create.mode:'MASKED'
 msgid "Create a new Face Set from the masked faces"
-msgstr "Chế tạo một Tập Hợp Mặt từ các mặt được đeo mặt nạ"
+msgstr "Kiến tạo một Tập Hợp Mặt mới từ các mặt bị chắn lọc"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create.mode:'VISIBLE'
 msgid "Face Set from Visible"
@@ -101703,7 +101703,7 @@ msgstr "Tập Hợp Mặt từ cái Hữu Hình"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create.mode:'VISIBLE'
 msgid "Create a new Face Set from the visible vertices"
-msgstr "Chế tậo một Tập Hợp Mặt từ các đỉnh đang hiện"
+msgstr "Kiến tạo một Tập Hợp Mặt mới từ các điểm đỉnh đang hiển thị"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create.mode:'ALL'
 msgid "Face Set Full Mesh"
@@ -101711,7 +101711,7 @@ msgstr "Tập Hợp Mặt trên Toàn Bộ Khung Lưới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create.mode:'ALL'
 msgid "Create an unique Face Set with all faces in the sculpt"
-msgstr "Chế tạo một Tâp Hợp Mặt độc đáo có toàn bộ mặt trong đồ khắc"
+msgstr "Kiến tạo một Tập Hợp Mặt duy nhất gồm toàn bộ các mặt trong điêu khắc"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create.mode:'SELECTION'
 msgid "Face Set from Edit Mode Selection"
@@ -101719,7 +101719,7 @@ msgstr "Tập Hợp Mặt từ Lựa Chọn của Chế Độ Biên Soạn"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_create.mode:'SELECTION'
 msgid "Create an Face Set corresponding to the Edit Mode face selection"
-msgstr "Chế tạo môđt Tập Hợp Mặt tương tự sự lựa chọn của Chế Độ Biên Tập"
+msgstr "Kiến tạo một Tập Hợp Mặt tương ứng với lựa chọn mặt trong Chế Độ Biên Soạn"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init
 msgctxt "Operator"
@@ -101728,7 +101728,7 @@ msgstr "Khởi Thủy Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init
 msgid "Initializes all Face Sets in the mesh"
-msgstr "Khởi động hết Tập Hợp Mặt trong mạng lưới"
+msgstr "Khởi thủy toàn bộ các Tập Hợp Mặt trong khung lưới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'LOOSE_PARTS'
 msgid "Face Sets from Loose Parts"
@@ -101736,7 +101736,7 @@ msgstr "Tập Hợp Mặt từ các Phần Rời Rạc"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'LOOSE_PARTS'
 msgid "Create a Face Set per loose part in the mesh"
-msgstr "Chế tạo một Tập Hợp Mặt từng bộ phận rời ra trong mạng lưới"
+msgstr "Kiến tạo một Tập Hợp Mặt cho từng bộ phận rời rạc trong khung lưới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'MATERIALS'
 msgid "Face Sets from Material Slots"
@@ -101744,7 +101744,7 @@ msgstr "Tập Hợp Mặt từ các Khe Nguyên Vật Liệu"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'MATERIALS'
 msgid "Create a Face Set per Material Slot"
-msgstr "Chế tạo một Tập Hợp Mặt từng Khe Vật Liệu"
+msgstr "Kiến tạo một Tập Hợp Mặt cho từng Khe Nguyên Vật Liệu"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'NORMALS'
 msgid "Face Sets from Mesh Normals"
@@ -101752,7 +101752,7 @@ msgstr "Tập Hợp Mặt từ các Pháp Tuyến của Khung Lưới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'NORMALS'
 msgid "Create Face Sets for Faces that have similar normal"
-msgstr "Chế tạo Tập Hợp Mặt cho các Mặt có pháp tuyến giống"
+msgstr "Kiến tạo các Tập Hợp Mặt cho các mặt có pháp tuyến tương tự nhau"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'UV_SEAMS'
 msgid "Face Sets from UV Seams"
@@ -101760,7 +101760,7 @@ msgstr "Tập Hợp Mặt từ các Đường Khâu UV"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'UV_SEAMS'
 msgid "Create Face Sets using UV Seams as boundaries"
-msgstr "Chế tạo Tập Hợp Mặt dùng các Vết Sẹo UV để làm ranh giới"
+msgstr "Kiến tạo các Tập Hợp Mặt dùng các Đường Khâu UV làm ranh giới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'CREASES'
 msgid "Face Sets from Edge Creases"
