@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-02 09:05+0000\n"
+"PO-Revision-Date: 2026-11-02 09:07+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -103907,7 +103907,7 @@ msgstr "Mở Âm Thanh"
 
 #. :src: bpy.types.SOUND_OT_open
 msgid "Load a sound file"
-msgstr "Đọc một tập tin âm thanh"
+msgstr "Nạp một tập tin âm thanh"
 
 #. :src: bpy.types.SOUND_OT_open_mono
 msgctxt "Operator"
@@ -103920,7 +103920,7 @@ msgstr "Nạp một tập tin âm thanh và biến thành mono (đơn kênh)"
 
 #. :src: bpy.types.SOUND_OT_open_mono.mono
 msgid "Mixdown the sound to mono"
-msgstr "Kết hợp âm thanh lại thành mono (đơn kênh)"
+msgstr "Hòa trộn âm thanh thành mono (đơn kênh)"
 
 #. :src: bpy.types.SOUND_OT_pack
 msgctxt "Operator"
@@ -103938,7 +103938,7 @@ msgstr "Mở Gói Âm Thanh"
 
 #. :src: bpy.types.SOUND_OT_unpack
 msgid "Unpack the sound to the samples filename"
-msgstr "Mở Gói âm thanh ra tên tập tin các mẫu vật"
+msgstr "Mở gói âm thanh và lưu vào tập tin mẫu âm thanh đã định"
 
 #. :src: bpy.types.SOUND_OT_unpack.id
 msgid "Sound Name"
@@ -104044,7 +104044,7 @@ msgstr "Thêm Miếng Bề Mặt"
 
 #. :src: bpy.types.SURFACE_OT_primitive_nurbs_surface_surface_add
 msgid "Construct a Nurbs surface Patch"
-msgstr "Kiến tạo một miếng bề mặt Nurbs (Non-uniform rational basis spline)"
+msgstr "Kiến tạo một miếng bề mặt NURBS (Non-uniform rational basis spline)"
 
 #. :src: bpy.types.SURFACE_OT_primitive_nurbs_surface_torus_add
 msgctxt "Operator"
@@ -104243,7 +104243,7 @@ msgstr "Văn Bản Mới"
 
 #. :src: bpy.types.TEXT_OT_new
 msgid "Create a new text data-block"
-msgstr "Kiến Tạo một khối văn bản mới"
+msgstr "Kiến tạo một khối văn bản mới"
 
 #. :src: bpy.types.TEXT_OT_open
 msgctxt "Operator"
@@ -104407,7 +104407,7 @@ msgstr "Lùng Tìm"
 
 #. :src: bpy.types.TEXT_OT_start_find
 msgid "Start searching text"
-msgstr "Khởi lùng tìm văn bản"
+msgstr "Bắt đầu tìm kiếm văn bản"
 
 #. :src: bpy.types.TEXT_OT_to_3d_object
 msgctxt "Operator"
@@ -104416,7 +104416,7 @@ msgstr "Thành Đối Tượng 3D"
 
 #. :src: bpy.types.TEXT_OT_to_3d_object
 msgid "Create 3D text object from active text data-block"
-msgstr "Kiến Tạo đối tượng văn bản 3D từ khối dữ liệu văn bản đang hoạt động"
+msgstr "Kiến tạo đối tượng văn bản 3D từ khối dữ liệu văn bản đang hoạt động"
 
 #. :src: bpy.types.TEXT_OT_to_3d_object.split_lines
 msgid "Split Lines"
@@ -104424,7 +104424,7 @@ msgstr "Phân Tách Dòng"
 
 #. :src: bpy.types.TEXT_OT_to_3d_object.split_lines
 msgid "Create one object per line in the text"
-msgstr "Kiến Tạo mỗi dòng trong văn bản thành một đối tượng"
+msgstr "Tạo một đối tượng cho mỗi dòng trong văn bản"
 
 #. :src: bpy.types.TEXT_OT_unindent
 msgid "Unindent selected text"
@@ -104493,7 +104493,7 @@ msgstr "Uốn cong các phần tử được chọn giữa con trỏ 3D và chu�
 #. :src: bpy.types.TRANSFORM_OT_trackball.center_override
 #. :src: bpy.types.TRANSFORM_OT_transform.center_override
 msgid "Center Override"
-msgstr "Thay Thế Trọng Tâm"
+msgstr "Vượt Quyền Điểm Trung Tâm"
 
 #. :src: bpy.types.TRANSFORM_OT_bend.center_override
 #. :src: bpy.types.TRANSFORM_OT_mirror.center_override
@@ -104504,7 +104504,7 @@ msgstr "Thay Thế Trọng Tâm"
 #. :src: bpy.types.TRANSFORM_OT_trackball.center_override
 #. :src: bpy.types.TRANSFORM_OT_transform.center_override
 msgid "Force using this center value (when set)"
-msgstr "Bắt phải sử dụng giá trị trọng tâm này (khi đã đặt rồi)"
+msgstr "Bắt phải sử dụng giá trị điểm trung tâm này (khi đã đặt)"
 
 #. :src: bpy.types.TRANSFORM_OT_bend.gpencil_strokes
 #. :src: bpy.types.TRANSFORM_OT_mirror.gpencil_strokes
@@ -104550,7 +104550,7 @@ msgstr "Biên soạn nét Bút Chì Dầu được chọn"
 #. :src: bpy.types.TRANSFORM_OT_vert_crease.snap
 #. :src: bpy.types.TRANSFORM_OT_vert_slide.snap
 msgid "Use Snapping Options"
-msgstr "Dùng các Tùy Chọn về Bắt dính"
+msgstr "Sử Dụng các Tùy Chọn về Bắt Dính"
 
 #. :src: bpy.types.TRANSFORM_OT_create_orientation
 msgctxt "Operator"
@@ -104559,7 +104559,7 @@ msgstr "Kiến Tạo Định Hướng"
 
 #. :src: bpy.types.TRANSFORM_OT_create_orientation
 msgid "Create transformation orientation from selection"
-msgstr "Kiến Tạo định hướng biến hóa từ lựa chọn"
+msgstr "Kiến tạo định hướng biến hóa từ lựa chọn"
 
 #. :src: bpy.types.TRANSFORM_OT_create_orientation.name
 msgid "Name of the new custom orientation"
@@ -104575,7 +104575,7 @@ msgstr "Viết đè lên các định hướng đã kiến tạo trước đây 
 
 #. :src: bpy.types.TRANSFORM_OT_create_orientation.use
 msgid "Use After Creation"
-msgstr "Sử dụng sau khi kiến tạo"
+msgstr "Sử Dụng sau khi Kiến Tạo"
 
 #. :src: bpy.types.TRANSFORM_OT_create_orientation.use
 msgid "Select orientation after its creation"
@@ -104601,11 +104601,11 @@ msgstr "Xóa định hướng của biến hóa"
 #. :src: bpy.types.TRANSFORM_OT_edge_bevelweight
 msgctxt "Operator"
 msgid "Edge Bevel Weight"
-msgstr "Trọng Lượng Bo Tròn Cạnh"
+msgstr "Trọng Số Bo Tròn Cạnh"
 
 #. :src: bpy.types.TRANSFORM_OT_edge_bevelweight
 msgid "Change the bevel weight of edges"
-msgstr "Đổi trọng lượng bo tròn của các cạnh"
+msgstr "Đổi trọng số bo tròn của các cạnh"
 
 #. :src: bpy.types.TRANSFORM_OT_edge_crease
 msgctxt "Operator"
@@ -104614,7 +104614,7 @@ msgstr "Miết Nếp Gấp"
 
 #. :src: bpy.types.TRANSFORM_OT_edge_crease
 msgid "Change the crease of edges"
-msgstr "Đổi độ cứng/sắc nét của nếp gấp"
+msgstr "Đổi độ cứng/sắc nét của nếp gấp trên các cạnh"
 
 #. :src: bpy.types.TRANSFORM_OT_edge_slide
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_MESH', 'builtin.edge_slide'
