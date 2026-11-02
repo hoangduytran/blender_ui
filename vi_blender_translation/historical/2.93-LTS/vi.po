@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 20:08+0000\n"
+"PO-Revision-Date: 2026-11-02 20:10+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -103541,11 +103541,11 @@ msgstr "Ngưỡng Lấy Mẫu Vật Tùy Ứng"
 
 #. :src: bpy.types.CyclesRenderSettings.adaptive_threshold
 msgid "Noise level step to stop sampling at, lower values reduce noise the cost of render time. Zero for automatic setting based on number of AA samples"
-msgstr "Mức bước nhiễu để dừng lại lắy mẫu, giá trị thấp giảm nhiễu nhưng dùng thời gian kết xuất lâu hơn. Đặt = 0 cho cài đặt tự động cơ sở số lượng mẫu chống răng cưa"
+msgstr "Mức nhiễu tối đa để dừng quá trình lấy mẫu; giá trị càng thấp thì càng ít nhiễu nhưng kết xuất càng lâu. Đặt bằng 0 để tự động tính toán dựa trên số lượng mẫu khử răng cưa (AA)"
 
 #. :src: bpy.types.CyclesRenderSettings.ao_bounces
 msgid "AO Bounces"
-msgstr "Sự Bật Nẩy của THTMT"
+msgstr "Số Lần Bật Nẩy của Độ Che Khuất Môi Trường"
 
 #. :src: bpy.types.CyclesRenderSettings.ao_bounces
 #. :src: bpy.types.CyclesRenderSettings.ao_bounces_render
