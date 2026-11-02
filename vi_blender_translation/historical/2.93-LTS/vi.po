@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 19:16+0000\n"
+"PO-Revision-Date: 2026-11-02 19:18+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -96810,7 +96810,7 @@ msgstr "Điêu Khắc UV"
 
 #. :src: bpy.types.VertexPaint
 msgid "Properties of vertex and weight paint mode"
-msgstr "Tính chất của chế độ Sơn Điểm Đỉnh và Sơn Trọng Số"
+msgstr "Tính chất của chế độ sơn điểm đỉnh và sơn trọng số"
 
 #. :src: bpy.types.VertexPaint.use_group_restrict
 msgid "Restrict"
@@ -96822,7 +96822,7 @@ msgstr "Hạn chế sơn ở các điểm đỉnh nằm trong nhóm thôi"
 
 #. :src: bpy.types.PaintToolSlot
 msgid "Paint Tool Slot"
-msgstr "Khe Dụng Cụ Sơn"
+msgstr "Khe Công Cụ Sơn"
 
 #. :src: bpy.types.PaletteColor
 msgid "Palette Color"
@@ -96838,7 +96838,7 @@ msgstr "Bộ sưu tập các màu trong bảng"
 
 #. :src: bpy.types.PaletteColors.active
 msgid "Active Palette Color"
-msgstr "Màu trong Bảng đang Sử Dụng"
+msgstr "Màu trong Bảng đang Hoạt Động"
 
 #. :src: bpy.types.Panel
 msgid "Panel containing UI elements"
@@ -96846,15 +96846,15 @@ msgstr "Bảng có chứa các phần tử Giao Diện Người Dùng (UI)"
 
 #. :src: bpy.types.Panel.bl_context
 msgid "The context in which the panel belongs to. (TODO: explain the possible combinations bl_context/bl_region_type/bl_space_type)"
-msgstr "Bối cảnh được sở hữu bảng. (CẦN LÀM: giải thích có thể ghép bl_context/bl_region_type/bl_space_type)"
+msgstr "Ngữ cảnh mà bảng thuộc về. (CẦN LÀM: giải thích các tổ hợp có thể có của bl_context [ngữ cảnh]/bl_region_type [kiểu vùng]/bl_space_type [kiểu không gian])"
 
 #. :src: bpy.types.Panel.bl_idname
 msgid "If this is set, the panel gets a custom ID, otherwise it takes the name of the class used to define the panel. For example, if the class name is \"OBJECT_PT_hello\", and bl_idname is not set by the script, then bl_idname = \"OBJECT_PT_hello\""
-msgstr "Nếu cái này được đặt, bảng được một ID tùy chọn, nếu không bảng sẽ lấy tên của lớp được dùng để chỉ định nó. Ví dụ, nếu tên lớp là \"VẬT_THỂ_PT_xinChào\", và bl_idname chưa được văn thảo đặt, thì bl_idtên = \"VẬT_THỂ_PT_xinChào\")"
+msgstr "Nếu giá trị này được đặt thì bảng sẽ nhận một ID tùy chỉnh, nếu không nó sẽ lấy tên của lớp dùng để định nghĩa bảng. Ví dụ, nếu tên lớp là \"OBJECT_PT_hello\", và bl_idname không được tập lệnh đặt thì bl_idname = \"OBJECT_PT_hello\""
 
 #. :src: bpy.types.Panel.bl_label
 msgid "The panel label, shows up in the panel header at the right of the triangle used to collapse the panel"
-msgstr "Nhãn bảng, xuất hiện tại phần đầu bảng phía phải của tam giác sử dụng cho tóp lại bảng"
+msgstr "Nhãn của bảng, xuất hiện ở phần đầu bảng, bên phải của hình tam giác dùng để thu gọn bảng"
 
 #. :src: bpy.types.Panel.bl_options
 msgid "Options for this panel type"
@@ -96866,7 +96866,7 @@ msgstr "Mặc Định Đóng Lại"
 
 #. :src: bpy.types.Panel.bl_options:'DEFAULT_CLOSED'
 msgid "Defines if the panel has to be open or collapsed at the time of its creation"
-msgstr "Chỉ định nếu bảng cần mở rộng hay tóp lại khi nó được chế tạo"
+msgstr "Chỉ định bảng sẽ mở rộng hay thu gọn lại khi được tạo"
 
 #. :src: bpy.types.Panel.bl_options:'HIDE_HEADER'
 msgid "Hide Header"
@@ -96874,7 +96874,7 @@ msgstr "Ẩn Phần Đầu"
 
 #. :src: bpy.types.Panel.bl_options:'HIDE_HEADER'
 msgid "If set to False, the panel shows a header, which contains a clickable arrow to collapse the panel and the label (see bl_label)"
-msgstr "Nếu đặt = Sai, bảng sẽ có một phần đầu có một mũi tên để tóp lại bảng và nhãn (xem bl_label) "
+msgstr "Nếu đặt thành False (Sai) thì bảng sẽ hiển thị thanh tiêu đề, chứa một mũi tên có thể bấm để thu gọn bảng và nhãn của bảng (xem bl_label [nhãn của bảng])"
 
 #. :src: bpy.types.Panel.bl_options:'INSTANCED'
 msgid "Instanced Panel"
@@ -96882,7 +96882,7 @@ msgstr "Bảng Được Thực Thể"
 
 #. :src: bpy.types.Panel.bl_options:'INSTANCED'
 msgid "Multiple panels with this type can be used as part of a list depending on data external to the UI. Used to create panels for the modifiers and other stacks"
-msgstr "Nhiều bảng loại này được dùng làm một danh sách nhờ dữ liệu ngoài cho giao diện. Được dùng để chế tạo bảng cho cụ sửa đổi và xếp đống"
+msgstr "Nhiều bảng thuộc loại này có thể được dùng như một phần của danh sách tùy theo dữ liệu bên ngoài giao diện. Dùng để tạo các bảng cho bộ điều chỉnh và những ngăn xếp khác"
 
 #. :src: bpy.types.Panel.bl_options:'HEADER_LAYOUT_EXPAND'
 msgid "Expand Header Layout"
@@ -96898,7 +96898,7 @@ msgstr "Phong Cách Hộp"
 
 #. :src: bpy.types.Panel.bl_options:'DRAW_BOX'
 msgid "Display panel with the box widget theme"
-msgstr "Hiển thị bảng bằng phong cách khiển tố hộp"
+msgstr "Hiển thị bảng bằng chủ đề thành tố điều khiển dạng hộp"
 
 #. :src: bpy.types.Panel.bl_order
 #: scripts/addons/cycles/ui.py:725
@@ -96910,7 +96910,7 @@ msgstr "Theo Thứ Tự"
 
 #. :src: bpy.types.Panel.bl_order
 msgid "Panels with lower numbers are default ordered before panels with higher numbers"
-msgstr "Mặc định là bảng có số thấp hơn được lưu trước bảng có số cao hơn"
+msgstr "Mặc định là bảng có số thấp hơn được xếp trước bảng có số cao hơn"
 
 #. :src: bpy.types.Panel.bl_parent_id
 msgid "Parent ID Name"
@@ -96926,7 +96926,7 @@ msgstr "Đơn Vị X"
 
 #. :src: bpy.types.Panel.bl_ui_units_x
 msgid "When set, defines popup panel width"
-msgstr "Khi được đặt, nó chỉ định bề rộng bảng"
+msgstr "Khi được đặt, nó chỉ định bề rộng của bảng bật lên"
 
 #. :src: bpy.types.Panel.custom_data
 msgid "Custom Data"
@@ -96938,11 +96938,11 @@ msgstr "Dữ liệu bảng"
 
 #. :src: bpy.types.Panel.is_popover
 msgid "Popover"
-msgstr "Nhảy Lên"
+msgstr "Bật Đè Lên Trên"
 
 #. :src: bpy.types.Panel.layout
 msgid "Defines the structure of the panel in the UI"
-msgstr "Cho chỉ định cấu trúc của bảng trong Giao Diện"
+msgstr "Chỉ định cấu trúc của bảng trong giao diện"
 
 #. :src: bpy.types.Panel.text
 msgid "XXX todo"
@@ -96955,7 +96955,7 @@ msgstr "Đính Ghim"
 
 #. :src: bpy.types.Panel.use_pin
 msgid "Show the panel on all tabs"
-msgstr "Hiện bảng trên hết nhẵn"
+msgstr "Hiển thị bảng trên toàn bộ các thẻ"
 
 #. :src: bpy.types.ASSETBROWSER_PT_metadata
 msgid "Asset Metadata"
@@ -97051,7 +97051,7 @@ msgstr "Hiển Thị Màn Chắn Lọc"
 
 #. :src: bpy.types.CLIP_PT_proxy
 msgid "Proxy/Timecode"
-msgstr "Đại Diện/Mã Thời Gian"
+msgstr "Bản Đại Diện/Mã Thời Gian"
 
 #. :src: bpy.types.CLIP_PT_stabilization
 msgid "Stabilization"
@@ -97132,7 +97132,7 @@ msgstr "Cấu hình giám sát đặt trước"
 
 #. :src: bpy.types.CLIP_PT_tracking_settings_presets
 msgid "Tracking Presets"
-msgstr "Sắp Đặt Trước"
+msgstr "Sắp Đặt Sẵn về Giám Sát"
 
 #. :src: bpy.types.CLOTH_PT_presets
 msgid "Cloth Presets"
@@ -97255,11 +97255,11 @@ msgstr "Số Ô"
 
 #. :src: bpy.types.CYCLES_RENDER_PT_sampling_adaptive
 msgid "Adaptive Sampling"
-msgstr "Mẫu Ứng Phó"
+msgstr "Lấy Mẫu Vật Tùy Ứng"
 
 #. :src: bpy.types.CYCLES_RENDER_PT_sampling_sub_samples
 msgid "Sub Samples"
-msgstr "Hạ Mẫu Vật"
+msgstr "Mẫu Vật Phụ"
 
 #. :src: bpy.types.CYCLES_RENDER_PT_subdivision
 msgid "Subdivision"
@@ -97280,19 +97280,19 @@ msgstr "Lượt về Sương Mù"
 
 #. :src: bpy.types.DATA_PT_EEVEE_light_distance
 msgid "Custom Distance"
-msgstr "Khoảng Cách Tùy Chọn"
+msgstr "Khoảng Cách Tùy Chỉnh"
 
 #. :src: bpy.types.DATA_PT_EEVEE_shadow_cascaded_shadow_map
 msgid "Cascaded Shadow Map"
-msgstr "Bản Đồ Bóng Tối Tầng Bậc"
+msgstr "Ánh Xạ Bóng Ngả Phân Tầng Bậc"
 
 #. :src: bpy.types.DATA_PT_EEVEE_shadow_contact
 msgid "Contact Shadows"
-msgstr "Bóng Tối Đụng"
+msgstr "Bóng Ngả Tiếp Xúc"
 
 #. :src: bpy.types.DATA_PT_area
 msgid "Area Shape"
-msgstr "Hình Dạng của Diện Tích"
+msgstr "Hình Dạng Đèn Diện Tích"
 
 #. :src: bpy.types.DATA_PT_camera_display_composition_guides
 msgid "Composition Guides"
@@ -97333,7 +97333,7 @@ msgstr "Điều Chỉnh"
 
 #. :src: bpy.types.DATA_PT_lightprobe
 msgid "Probe"
-msgstr "Bộ Dò Ánh Sáng"
+msgstr "Đầu Dò Ánh Sáng"
 
 #. :src: bpy.types.DATA_PT_lightprobe_parallax
 msgid "Custom Parallax"
@@ -97379,11 +97379,11 @@ msgstr "Các Thao Tác Thanh Lọc"
 
 #. :src: bpy.types.FBX_PT_export_bake_animation
 msgid "Bake Animation"
-msgstr "Nướng Hoạt Hình"
+msgstr "Nướng Hoạt Họa"
 
 #. :src: bpy.types.FILEBROWSER_PT_advanced_filter
 msgid "Advanced Filter"
-msgstr "Thao Tác Thanh Lọc Cấp Tiến"
+msgstr "Thao Tác Thanh Lọc Cao Cấp"
 
 #. :src: bpy.types.FILEBROWSER_PT_bookmarks_favorites
 #. :src: bpy.types.FILEBROWSER_PT_bookmarks_recents
@@ -97395,7 +97395,7 @@ msgstr "Dấu Trang"
 
 #. :src: bpy.types.FILEBROWSER_PT_bookmarks_favorites
 msgid "Favorites"
-msgstr "Thú Vị"
+msgstr "Ưa Thích"
 
 #. :src: bpy.types.FILEBROWSER_PT_bookmarks_recents
 msgid "Recent"
@@ -97780,7 +97780,7 @@ msgstr "Vẽ"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'PAINT_TEXTURE', 'builtin_brush.Soften'
 msgctxt "Operator"
 msgid "Soften"
-msgstr "Mềm Hóa"
+msgstr "Làm Mềm Mại"
 
 #. :src: bpy.types.IMAGE_PT_tools_active Tools: 'PAINT', 'builtin_brush.Smear'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'PAINT_TEXTURE', 'builtin_brush.Smear'
@@ -97789,7 +97789,7 @@ msgstr "Mềm Hóa"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'VERTEX_GPENCIL', 'builtin_brush.Smear'
 msgctxt "Operator"
 msgid "Smear"
-msgstr "Bôi Nhọ"
+msgstr "Bôi Nhòe"
 
 #. :src: bpy.types.IMAGE_PT_tools_active Tools: 'PAINT', 'builtin_brush.Clone'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'PAINT_TEXTURE', 'builtin_brush.Clone'
@@ -97808,7 +97808,7 @@ msgstr "Màn Chắn Lọc"
 
 #. :src: bpy.types.IMAGE_PT_tools_brush_display
 msgid "Brush Tip"
-msgstr "Đỉnh Bút"
+msgstr "Mũi Đầu Bút"
 
 #. :src: bpy.types.IMAGE_PT_tools_imagepaint_symmetry
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:936
@@ -97822,7 +97822,7 @@ msgstr "Màn Chắn Lọc Chất Liệu"
 
 #. :src: bpy.types.IMAGE_PT_udim_grid
 msgid "UDIM Grid"
-msgstr "Đồ Thị UDIM"
+msgstr "Khung Lưới Đồ Thị UDIM"
 
 #. :src: bpy.types.IMAGE_PT_uv_cursor
 #. :src: bpy.types.SpaceClipEditor.pivot_point:'CURSOR'
@@ -97854,7 +97854,7 @@ msgstr "Sắp Đặt về Nguyên Vật Liệu"
 
 #. :src: bpy.types.MATERIAL_PT_gpencil_material_presets
 msgid "Material Presets"
-msgstr "Nguyên Vật Liệu Sắp Đặt Sẵn"
+msgstr "Sắp Đặt Sẵn về Nguyên Vật Liệu"
 
 #. :src: bpy.types.MATERIAL_PT_gpencil_slots
 msgid "Grease Pencil Material Slots"
@@ -97897,7 +97897,7 @@ msgstr "Tỷ Lệ Hóa theo Kích Thước Mặt"
 
 #. :src: bpy.types.OBJECT_PT_object_scatter
 msgid "Object Scatter"
-msgstr "Rải Ra Đối Tượng"
+msgstr "Rải Rác Đối Tượng"
 
 #. :src: bpy.types.PARTICLE_PT_boidbrain
 msgid "Boid Brain"
@@ -97906,7 +97906,7 @@ msgstr "Bộ Não của Quần Thể"
 #. :src: bpy.types.PARTICLE_PT_children
 msgctxt "ParticleSettings"
 msgid "PARTICLE_PT_children"
-msgstr "HẠT_PT_con_cái"
+msgstr "PARTICLE_PT_children"
 
 #. :src: bpy.types.PARTICLE_PT_children_clumping
 msgid "Clumping"
@@ -97927,7 +97927,7 @@ msgstr "Chia Ngôi"
 #. :src: bpy.types.PHYSICS_PT_softbody_field_weights
 #. :src: bpy.types.SCENE_PT_rigid_body_field_weights
 msgid "Field Weights"
-msgstr "Trọng Lượng Trường"
+msgstr "Trọng Số Trường"
 
 #. :src: bpy.types.PARTICLE_PT_force_fields
 msgid "Force Field Settings"
@@ -97956,7 +97956,7 @@ msgstr "Va Đập"
 
 #. :src: bpy.types.PARTICLE_PT_hair_dynamics_presets
 msgid "Hair Dynamics Presets"
-msgstr "Cấu Hình về Động Lực Học của Tóc"
+msgstr "Sắp Đặt Sẵn về Động Lực Học của Tóc"
 
 #. :src: bpy.types.PARTICLE_PT_hair_dynamics_structure
 msgid "Structure"
