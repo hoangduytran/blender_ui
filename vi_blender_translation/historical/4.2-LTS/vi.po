@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-02 19:26+0000\n"
+"PO-Revision-Date: 2026-11-02 19:28+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -128038,7 +128038,7 @@ msgstr "Bay Lượn"
 
 #. :src: bpy.types.PreferencesInput.navigation_mode:'FLY'
 msgid "Use fly dynamics to navigate the scene"
-msgstr "Dùng động năng bay lượn để điều hướng cảnh"
+msgstr "Sử dụng động lực học bay lượn để điều hướng cảnh"
 
 #. :src: bpy.types.PreferencesInput.ndof_deadzone
 msgid "Deadzone"
@@ -128128,7 +128128,7 @@ msgstr "Hiển thị tâm và trục trong khi xoay chiều"
 
 #. :src: bpy.types.PreferencesInput.ndof_view_navigate_method
 msgid "NDOF View Navigate"
-msgstr "Điều Hành Góc Nhìn trong NDOF"
+msgstr "Điều Hướng Góc Nhìn trong NDOF"
 
 #. :src: bpy.types.PreferencesInput.ndof_view_navigate_method
 msgid "Navigation style in the viewport"
@@ -128185,7 +128185,7 @@ msgstr "Ngưỡng Tối Đa"
 
 #. :src: bpy.types.PreferencesInput.pressure_threshold_max
 msgid "Raw input pressure value that is interpreted as 100% by Blender"
-msgstr "Giá trị áp lực thực cung cấp được Blender phiên dịch là 100%"
+msgstr "Giá trị áp lực gốc (nguyên bản) từ bút vẽ mà Blender coi là 100%"
 
 #. :src: bpy.types.PreferencesInput.tablet_api
 msgid "Tablet API"
@@ -128205,7 +128205,7 @@ msgstr "Windows Ink"
 
 #. :src: bpy.types.PreferencesInput.tablet_api:'WINDOWS_INK'
 msgid "Use native Windows Ink API, for modern tablet and pen devices. Requires Windows 8 or newer"
-msgstr "Sử dụng API (giao diện lập trình ứng dụng) Windows Ink, dành cho các bảng điện tân tiến có bút điện. Đòi hỏi Windows 8 hoặc mới hơn"
+msgstr "Sử dụng API (giao diện ứng dụng) Windows Ink nguyên bản, cho các bảng điện và thiết bị bút hiện đại. Đòi hỏi Windows 8 trở lên"
 
 #. :src: bpy.types.PreferencesInput.tablet_api:'WINTAB'
 msgid "Wintab"
@@ -128278,7 +128278,7 @@ msgstr "Độ Sâu Tự Động"
 
 #. :src: bpy.types.PreferencesInput.use_mouse_depth_navigate
 msgid "Use the depth under the mouse to improve view pan/rotate/zoom functionality"
-msgstr "Dùng độ sâu ở dưới chuột để gia tăng tầm nhìn đối với chức năng quét/xoay/thu-phóng"
+msgstr "Sử dụng độ sâu ở dưới chuột để cải thiện chức năng lia/xoay chiều/thu-phóng góc nhìn"
 
 #. :src: bpy.types.PreferencesInput.use_mouse_emulate_3_button
 #: scripts/startup/bl_ui/space_userpref.py:1864
@@ -128287,7 +128287,7 @@ msgstr "Mô Phỏng Chuột 3 Nút"
 
 #. :src: bpy.types.PreferencesInput.use_mouse_emulate_3_button
 msgid "Emulate Middle Mouse with Alt+Left Mouse"
-msgstr "Mô Phỏng Nút Chuột Giữa bằng tập hợp Alt+Nút Chuột Trái"
+msgstr "Mô phỏng nút chuột giữa bằng tổ hợp Alt+Nút Chuột Trái"
 
 #. :src: bpy.types.PreferencesInput.use_multitouch_gestures
 msgid "Multi-touch Gestures"
@@ -128299,11 +128299,11 @@ msgstr "Sử dụng cử chỉ đa chạm (multi-touch gestures) để điều h
 
 #. :src: bpy.types.PreferencesInput.use_numeric_input_advanced
 msgid "Default to Advanced Numeric Input"
-msgstr "Đặt Chế Độ Nhập Số Cấp Tiến là Mặc Định"
+msgstr "Đặt Chế Độ Nhập Số Cao Cấp là Mặc Định"
 
 #. :src: bpy.types.PreferencesInput.use_numeric_input_advanced
 msgid "When entering numbers while transforming, default to advanced mode for full math expression evaluation"
-msgstr "Khi nhập các con số trong khi biến hóa, đặt chế độ mặc định là chế độ cấp tiến để có thể tính toán các biểu thức toán học toàn phần"
+msgstr "Khi nhập các con số trong khi biến hóa, đặt chế độ mặc định là chế độ cao cấp để có thể tính toán các biểu thức toán học toàn phần"
 
 #. :src: bpy.types.PreferencesInput.use_rotate_around_active
 msgid "Orbit Around Selection"
@@ -128335,11 +128335,11 @@ msgstr "Bàn xoay giữ cho trục Z thẳng đứng trong khi đang quỹ đạ
 
 #. :src: bpy.types.PreferencesInput.view_rotate_method:'TRACKBALL'
 msgid "Trackball allows you to tumble your view at any angle"
-msgstr "Hình cầu điều khiển cho phép bạn đảo góc nhìn của mình ở bất cứ góc độ nào"
+msgstr "Chế độ Trackball (xoay kiểu bi lăn) cho phép bạn đảo góc nhìn của mình ở bất cứ góc độ nào"
 
 #. :src: bpy.types.PreferencesInput.view_rotate_sensitivity_trackball
 msgid "Scale trackball orbit sensitivity"
-msgstr "Tỷ lệ hóa độ nhạy trong khi quỹ đạo dùng hình cầu điều khiển"
+msgstr "Tỷ lệ hóa độ nhạy trong khi quỹ đạo dùng trackball (chuột bi lăn)"
 
 #. :src: bpy.types.PreferencesInput.view_rotate_sensitivity_turntable
 msgid "Rotation amount per pixel to control how fast the viewport orbits"
@@ -128375,7 +128375,7 @@ msgstr "Tiếp/Liên Tục"
 
 #. :src: bpy.types.PreferencesInput.view_zoom_method:'CONTINUE'
 msgid "Continuous zooming. The zoom direction and speed depends on how far along the set Zoom Axis the mouse has moved"
-msgstr "Thu-phóng liên tục. Chiều hướng và tốc độ còn tùy thuộc vào khoảng cách chuột di chuyển dọc theo Trục Thu-Phóng (Zoom Axis)"
+msgstr "Thu-phóng liên tục. Chiều hướng và tốc độ thu-phóng phụ thuộc vào quãng đường chuột đã di chuyển dọc theo Trục Thu-Phóng đã đặt"
 
 #. :src: bpy.types.PreferencesInput.view_zoom_method:'DOLLY'
 msgid "Dolly"
@@ -128439,7 +128439,7 @@ msgstr ""
 
 #. :src: bpy.types.PreferencesSystem.audio_device
 msgid "Audio Device"
-msgstr "Thiết bị Âm Thanh"
+msgstr "Thiết Bị Âm Thanh"
 
 #. :src: bpy.types.PreferencesSystem.audio_device
 msgid "Audio output device"
@@ -128455,7 +128455,7 @@ msgstr "Bộ Đệm Pha Trộn Âm Thanh"
 
 #. :src: bpy.types.PreferencesSystem.audio_mixing_buffer
 msgid "Number of samples used by the audio mixing buffer"
-msgstr "Dùng số lượng mẫu vật sử dụng bởi bộ đệm pha trộn âm thanh"
+msgstr "Số lượng mẫu vật được bộ đệm pha trộn âm thanh sử dụng"
 
 #. :src: bpy.types.PreferencesSystem.audio_mixing_buffer:'SAMPLES_256'
 msgid "256 Samples"
@@ -128555,7 +128555,7 @@ msgstr "Đặt định dạng mẫu vật âm thanh là số nguyên 24 bit có 
 
 #. :src: bpy.types.PreferencesSystem.audio_sample_format:'S32'
 msgid "32-bit Signed"
-msgstr "32 Bit Có Dấu"
+msgstr "32-Bit có Dấu"
 
 #. :src: bpy.types.PreferencesSystem.audio_sample_format:'S32'
 msgid "Set audio sample format to 32-bit signed integer"
@@ -128619,11 +128619,11 @@ msgstr "Cắt Xén Alpha"
 
 #. :src: bpy.types.PreferencesSystem.gl_clip_alpha
 msgid "Clip alpha below this threshold in the 3D textured view"
-msgstr "Cắt xén alpha dưới giới hạn này trong chế độ xem chất liệu 3D"
+msgstr "Cắt bỏ alpha dưới ngưỡng này trong góc nhìn 3D có chất liệu"
 
 #. :src: bpy.types.PreferencesSystem.gl_texture_limit
 msgid "GL Texture Limit"
-msgstr "Giới Hạn Chất Liệu Gl"
+msgstr "Giới Hạn Chất Liệu GL"
 
 #. :src: bpy.types.PreferencesSystem.gl_texture_limit
 msgid "Limit the texture size to save graphics memory"
@@ -128674,7 +128674,7 @@ msgstr "Phương pháp sử dụng để hiển thị các hình ảnh trên mà
 
 #. :src: bpy.types.PreferencesSystem.image_draw_method:'AUTO'
 msgid "Automatically choose method based on GPU and image"
-msgstr "Tự động chọn phương pháp dựa trên GPU và hình ảnh"
+msgstr "Tự động chọn phương pháp trên cơ sở GPU và hình ảnh"
 
 #. :src: bpy.types.PreferencesSystem.image_draw_method:'2DTEXTURE'
 msgid "2D Texture"
@@ -128706,7 +128706,7 @@ msgstr "Loại Thiết Bị Tính Toán Cũ"
 
 #. :src: bpy.types.PreferencesSystem.legacy_compute_device_type
 msgid "For backwards compatibility only"
-msgstr "Duy dành cho tương thích ngược"
+msgstr "Chỉ dành cho tương thích ngược"
 
 #. :src: bpy.types.PreferencesSystem.light_ambient
 #. :src: bpy.types.StudioLight.light_ambient
@@ -128764,39 +128764,39 @@ msgstr "Số dòng tối đa được lưu giữ trong bộ đệm của bàn gi
 
 #. :src: bpy.types.PreferencesSystem.sequencer_disk_cache_compression
 msgid "Disk Cache Compression Level"
-msgstr "Mức Nén Bộ Đệm Nhớ trên Đĩa"
+msgstr "Mức Nén Bộ Nhớ Đệm trên Đĩa"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_disk_cache_compression
 msgid "Smaller compression will result in larger files, but less decoding overhead"
-msgstr "Mức nén nhỏ sẽ làm cho các tập tin lớn hơn, song sẽ giảm thiểu tổng phí giải mã (decoding overhead)"
+msgstr "Mức nén càng nhỏ thì tập tin càng lớn, nhưng tốn ít chi phí giải mã hơn"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_disk_cache_compression:'NONE'
 msgid "Requires fast storage, but uses minimum CPU resources"
-msgstr "Đòi hỏi kho chứa (bộ nhớ, hoặc đĩa) có tốc độ cao, song sẽ sử dụng rất ít tài nguyên CPU"
+msgstr "Đòi hỏi thiết bị lưu trữ nhanh, nhưng sử dụng tài nguyên CPU tối thiểu"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_disk_cache_compression:'LOW'
 msgid "Doesn't require fast storage and uses less CPU resources"
-msgstr "Không đòi hỏi kho chứa (bộ nhớ, hoặc đĩa) có tốc độ cao và sử dụng ít tài nguyên CPU hơn"
+msgstr "Không đòi hỏi thiết bị lưu trữ nhanh và sử dụng ít tài nguyên CPU hơn"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_disk_cache_compression:'HIGH'
 msgid "Works on slower storage devices and uses most CPU resources"
-msgstr "Hoạt động được trên các thiết bị có kho chứa (bộ nhớ, hoặc đĩa) có tốc độ thấp, song sử dụng tài nguyên CPU nhiều nhất"
+msgstr "Hoạt động được trên các thiết bị lưu trữ chậm hơn và sử dụng nhiều tài nguyên CPU nhất"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_disk_cache_dir
 msgid "Disk Cache Directory"
-msgstr "Thư Mục cho Bộ Đệm Nhớ trên Đĩa"
+msgstr "Thư Mục Bộ Nhớ Đệm trên Đĩa"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_disk_cache_dir
 msgid "Override default directory"
-msgstr "Thay thế thư mục mặc định"
+msgstr "Vượt quyền thư mục mặc định"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_disk_cache_size_limit
 msgid "Disk Cache Limit"
-msgstr "Giới Hạn Bộ Đệm Nhớ trên Đĩa"
+msgstr "Giới Hạn Bộ Nhớ Đệm trên Đĩa"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_disk_cache_size_limit
 msgid "Disk cache limit (in gigabytes)"
-msgstr "Giới hạn của bộ đệm nhớ trên đĩa (trong đơn vị gigabytes)"
+msgstr "Giới hạn bộ nhớ đệm trên đĩa (tính bằng gigabyte)"
 
 #. :src: bpy.types.PreferencesSystem.sequencer_proxy_setup
 msgid "Proxy Setup"
@@ -128860,11 +128860,11 @@ msgstr "Độ dày đường nét và kích thước điểm được đề xu�
 #. :src: bpy.types.PreferencesSystem.ui_scale
 #. :src: bpy.types.PreferencesView.ui_scale
 msgid "UI Scale"
-msgstr "Đổi Tỷ Lệ Giao Diện Người Dùng"
+msgstr "Tỷ Lệ Giao Diện Người Dùng"
 
 #. :src: bpy.types.PreferencesSystem.ui_scale
 msgid "Size multiplier to use when displaying custom user interface elements, so that they are scaled correctly on screens with different DPI. This value is based on operating system DPI settings and Blender display scale"
-msgstr "Số nhân kích thước hòng để sử dụng khi vẽ các thành phần giao diện người dùng tùy chỉnh, hầu cho chúng được tỷ lệ hóa một cách đúng đắn trên màn hình với lượng DPI (Dots Per Inch: Số điểm ảnh trong một đơn vị in-xơ Anh) khác nhau. Giá trị này dựa trên cài đặt DPI của hệ điều hành và thang đo hiển thị của Blender"
+msgstr "Hệ số nhân dùng khi hiển thị các phần tử giao diện người dùng tùy chỉnh, để chúng được đổi tỷ lệ chính xác trên các màn hình có DPI khác nhau. Giá trị này dựa trên sắp đặt DPI của hệ điều hành và tỷ lệ hiển thị của Blender"
 
 #. :src: bpy.types.PreferencesSystem.use_edit_mode_smooth_wire
 msgid "Edit Mode Smooth Wires"
