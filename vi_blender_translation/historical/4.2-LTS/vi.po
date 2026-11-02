@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-02 20:24+0000\n"
+"PO-Revision-Date: 2026-11-02 20:42+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -131077,11 +131077,11 @@ msgstr "Số lần bật nẩy tối thiểu của tia trong suốt. Đặt giá
 
 #. :src: bpy.types.CyclesRenderSettings.offscreen_dicing_scale
 msgid "Offscreen Dicing Scale"
-msgstr "Tần Số Phân Hóa Ngoài Màn Hình"
+msgstr "Tỷ Lệ Phân Hóa Ngoài Màn Hình"
 
 #. :src: bpy.types.CyclesRenderSettings.offscreen_dicing_scale
 msgid "Multiplier for dicing rate of geometry outside of the camera view. The dicing rate of objects is gradually increased the further they are outside the camera view. Lower values provide higher quality reflections and shadows for off screen objects, while higher values use less memory"
-msgstr "Số nhân dùng làm tần số phân hóa hình học ngoại biên góc nhìn của máy quay phim. Tần Số Phân Hóa của các đối tượng được tăng dần lên khi chúng càng nằm xa ra ngoài góc nhìn của máy quay phim. Các giá trị thấp sẽ cho chất lượng phản quang và bóng tối của các đối tượng nằm ngoài màn hình cao hơn, song các giá trị cao hơn sử dụng ít bộ nhớ hơn"
+msgstr "Hệ số nhân cho tần số phân hóa hình học ngoại biên góc nhìn của máy quay phim. Tần số phân hóa của các đối tượng được tăng dần lên khi chúng càng nằm xa ra ngoài góc nhìn của máy quay phim. Các giá trị thấp sẽ cho chất lượng phản quang và bóng tối của các đối tượng nằm ngoài màn hình cao hơn, song các giá trị cao hơn sử dụng ít bộ nhớ hơn"
 
 #. :src: bpy.types.CyclesRenderSettings.pixel_filter_type
 msgid "Pixel filter type"
@@ -131203,11 +131203,11 @@ msgstr "Rà quét bộ cảm biến từ trên xuống dưới"
 
 #. :src: bpy.types.CyclesRenderSettings.sample_clamp_direct
 msgid "If non-zero, the maximum value for a direct sample, higher values will be scaled down to avoid too much noise and slow convergence at the cost of accuracy"
-msgstr "Nếu khác 0 thì là giá trị tối đa cho một mẫu vật trực tiếp, những giá trị cao hơn sẽ được thu nhỏ lại để tránh quá nhiều nhiễu và trì trệ quá trình đồng quy, mặc dù sẽ mất tính chính xác"
+msgstr "Nếu khác 0 thì đây là giá trị tối đa cho một mẫu vật trực tiếp; các giá trị cao hơn sẽ bị nén xuống để tránh nhiễu quá mức và tình trạng hội tụ chậm, song cũng sẽ làm giảm độ chính xác"
 
 #. :src: bpy.types.CyclesRenderSettings.sample_clamp_indirect
 msgid "If non-zero, the maximum value for an indirect sample, higher values will be scaled down to avoid too much noise and slow convergence at the cost of accuracy"
-msgstr "Nếu khác 0 thì là giá trị tối đa cho một mẫu vật gián tiếp, những giá trị cao hơn sẽ được thu nhỏ lại để tránh quá nhiều nhiễu và trì trệ quá trình đồng quy, mặc dù sẽ mất tính chính xác"
+msgstr "Nếu khác 0 thì đây là giá trị tối đa cho một mẫu gián tiếp; các giá trị cao hơn giá trị này sẽ bị nén xuống mức tối đa đó để tránh nhiễu quá mức và tình trạng hội tụ chậm, song cũng sẽ làm giảm độ chính xác đi"
 
 #. :src: bpy.types.CyclesRenderSettings.sample_offset
 msgid "Sample Offset"
