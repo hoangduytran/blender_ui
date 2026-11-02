@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-02 16:48+0000\n"
+"PO-Revision-Date: 2026-11-02 16:50+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -81768,7 +81768,7 @@ msgstr "Đặt giá trị bool cho một bộ sưu tập các phần tử"
 #. :src: bpy.types.WM_OT_context_collection_boolean_set
 msgctxt "Operator"
 msgid "Context Collection Boolean Set"
-msgstr "Ngữ Cảnh Đặt Giá Trị Bool cho Bộ Sưu Tập"
+msgstr "Ngữ Cảnh Đặt Boolean cho Bộ Sưu Tập"
 
 #. :src: bpy.types.WM_OT_context_cycle_array
 msgid "Set a context array value (useful for cycling the active mesh edit mode)"
@@ -81783,12 +81783,12 @@ msgstr "Ngữ Cảnh Luân Chuyển Mảng"
 #. :src: bpy.types.WM_OT_context_toggle
 #. :src: bpy.types.WM_OT_context_toggle_enum
 msgid "Toggle a context value"
-msgstr "Đổi một giá trị ngữ cảnh"
+msgstr "Bật/tắt một giá trị ngữ cảnh"
 
 #. :src: bpy.types.WM_OT_context_cycle_enum
 msgctxt "Operator"
 msgid "Context Enum Cycle"
-msgstr "Luân Chuyển Ngữ Cảnh Enum"
+msgstr "Ngữ Cảnh Luân Chuyển Liệt Kê (Enum)"
 
 #. :src: bpy.types.WM_OT_context_cycle_int
 msgid "Set a context value (useful for cycling active material, shape keys, groups, etc.)"
@@ -81797,30 +81797,30 @@ msgstr "Đặt giá trị ngữ cảnh (hữu ích để quay vòng nguyên vậ
 #. :src: bpy.types.WM_OT_context_cycle_int
 msgctxt "Operator"
 msgid "Context Int Cycle"
-msgstr "Luân Chuyển Số Nguyên (Int)"
+msgstr "Ngữ Cảnh Luân Chuyển Số Nguyên (Int)"
 
 #. :src: bpy.types.WM_OT_context_menu_enum
 msgctxt "Operator"
 msgid "Context Enum Menu"
-msgstr "Ngữ Cảnh Trình Đơn Enum"
+msgstr "Ngữ Cảnh Trình Đơn Liệt Kê (Enum)"
 
 #. :src: bpy.types.WM_OT_context_modal_mouse
 msgid "Adjust arbitrary values with mouse input"
-msgstr "Chỉnh các giá trị tùy chọn bằng đầu vào của chuột"
+msgstr "Điều chỉnh các giá trị tùy ý bằng thao tác chuột"
 
 #. :src: bpy.types.WM_OT_context_modal_mouse
 msgctxt "Operator"
 msgid "Context Modal Mouse"
-msgstr "Ngữ Cảnh Chuột Mô Thái"
+msgstr "Chuột Mô Thái Ngữ Cảnh"
 
 #. :src: bpy.types.WM_OT_context_pie_enum
 msgctxt "Operator"
 msgid "Context Enum Pie"
-msgstr "Ngữ Cảnh Enum Hình Rẻ Quạt"
+msgstr "Ngữ Cảnh Trình Đơn Rẻ Quạt Liệt Kê (Enum)"
 
 #. :src: bpy.types.WM_OT_context_scale_float
 msgid "Scale a float context value"
-msgstr "Đổi tỷ lệ giá trị của một số float (số thực)"
+msgstr "Đổi tỷ lệ giá trị của một số float (số thực) theo ngữ cảnh"
 
 #. :src: bpy.types.WM_OT_context_scale_float
 msgctxt "Operator"
@@ -121764,7 +121764,7 @@ msgstr "Dùng Hồ Sơ của Blender"
 
 #. :src: bpy.types.WM_OT_collada_export.use_blender_profile
 msgid "Export additional Blender specific information (for material, shaders, bones, etc.)"
-msgstr "Xuất các thông tin phụ, đặc trưng của Blender (dành cho nguyên vật liệu, bộ tô bóng, xương, v.v.)"
+msgstr "Xuất khẩu các thông tin phụ, đặc trưng của Blender (dành cho nguyên vật liệu, bộ tô bóng, xương, v.v.)"
 
 #. :src: bpy.types.WM_OT_collada_export.use_object_instantiation
 msgid "Use Object Instances"
@@ -121776,7 +121776,7 @@ msgstr "Thực thể hóa nhiều Đối Tượng từ cùng một Dữ Liệu"
 
 #. :src: bpy.types.WM_OT_collada_export.use_texture_copies
 msgid "Copy textures to same folder where the .dae file is exported"
-msgstr "Sao chép các chất liệu vào cùng một thư mục, nơi tập tin .dae được xuất ra"
+msgstr "Sao chép các chất liệu vào cùng một thư mục, nơi tập tin .dae được xuất khẩu"
 
 #. :src: bpy.types.WM_OT_collada_import
 msgctxt "Operator"
@@ -121818,11 +121818,11 @@ msgstr "Sửa Định Hướng của các Xương Ngọn (Collada chỉ hỗ tr�
 
 #. :src: bpy.types.WM_OT_collada_import.import_units
 msgid "Import Units"
-msgstr "Nhập Đơn Vị"
+msgstr "Nhập Khẩu Đơn Vị"
 
 #. :src: bpy.types.WM_OT_collada_import.import_units
 msgid "If disabled match import to Blender's current Unit settings, otherwise use the settings from the Imported scene"
-msgstr "Nếu tắt thì sử dụng các sắp đặt về Đơn Vị đo lường hiện tại của Blender, nếu không, dùng các sắp đặt từ cảnh được Nhập"
+msgstr "Nếu tắt thì sử dụng các sắp đặt về Đơn Vị đo lường hiện tại của Blender, nếu không, dùng các sắp đặt từ cảnh được nhập khẩu"
 
 #. :src: bpy.types.WM_OT_collada_import.min_chain_length
 msgid "Minimum Chain Length"
