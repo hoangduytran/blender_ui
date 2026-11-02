@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 09:07+0000\n"
+"PO-Revision-Date: 2026-11-02 09:09+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -91218,7 +91218,7 @@ msgstr "Xoay Chiều Pháp Tuyến"
 
 #. :src: bpy.types.TRANSFORM_OT_rotate_normal
 msgid "Rotate split normal of selected items"
-msgstr "Xoay pháp tuyến chẻ của các mặt hàng được chọn"
+msgstr "Xoay chiều pháp tuyến tách phân của các phần tử được chọn"
 
 #. :src: bpy.types.TRANSFORM_OT_select_orientation
 msgctxt "Operator"
@@ -91252,7 +91252,7 @@ msgstr "Xô Nghiêng"
 
 #. :src: bpy.types.TRANSFORM_OT_shear
 msgid "Shear selected items along the horizontal screen axis"
-msgstr "Xô lệch phần tử được chọn dọc theo trục ngang của màn hình"
+msgstr "Xô nghiêng các phần tử được chọn dọc theo trục ngang của màn hình"
 
 #. :src: bpy.types.TRANSFORM_OT_shear.orient_axis_ortho
 msgid "Axis Ortho"
@@ -91309,7 +91309,7 @@ msgstr "Trackball (Chuột Bi Lăn)"
 
 #. :src: bpy.types.TRANSFORM_OT_trackball
 msgid "Trackball style rotation of selected items"
-msgstr "Xoay chiều dùng phong cách điều khiển hình cầu trên vật được chọn"
+msgstr "Xoay chiều các phần tử được chọn theo phong cách Trackball (chuột bi lăn)"
 
 #. :src: bpy.types.TRANSFORM_OT_transform
 #. :src: bpy.types.IMAGE_PT_tools_active Tools: 'UV', 'builtin.transform'
@@ -91467,7 +91467,7 @@ msgstr "Sao Chép thành Điều Vận Mới"
 
 #. :src: bpy.types.UI_OT_copy_as_driver_button
 msgid "Create a new driver with this property as input, and copy it to the clipboard. Use Paste Driver to add it to the target property, or Paste Driver Variables to extend an existing driver"
-msgstr "Chế tạo một đồ dắt mới có đặc tính này làm ngõ vào, và chép nó vào bàn dán. Dùng Dán Đồ Dắ đề thêm nó vào đặc tính mục đích, hay dán Biến Số Độ Dắt để mở rộng một đồ dắt đang tồn tại"
+msgstr "Kiến tạo một điều vận mới với tính chất này làm đầu vào, và sao chép nó vào bảng nhớ tạm. Sử dụng Dán Điều Vận để thêm nó vào tính chất mục tiêu, hoặc Dán Biến Số Điều Vận để mở rộng một điều vận đang tồn tại"
 
 #. :src: bpy.types.UI_OT_copy_data_path_button
 #: source/blender/editors/interface/interface_context_menu.c:927
@@ -91506,7 +91506,7 @@ msgstr "Sao chép tính chất từ đối tượng này đến các đối tư�
 
 #. :src: bpy.types.UI_OT_copy_to_selected_button.all
 msgid "Copy to selected all elements of the array"
-msgstr "Sao chép sang toàn bộ các phần tử của mảng"
+msgstr "Sao chép toàn bộ các phần tử của mảng sang các cái được chọn"
 
 #. :src: bpy.types.UI_OT_drop_color
 msgctxt "Operator"
@@ -91546,7 +91546,7 @@ msgstr "Biên Soạn Bản Dịch"
 
 #. :src: bpy.types.UI_OT_edittranslation
 msgid "Translate the label and tooltip of the given property"
-msgstr "Phiên dịch nhãn và đề thị của đặc tính"
+msgstr "Phiên dịch nhãn và chú thích của tính chất đã cho"
 
 #. :src: bpy.types.UI_OT_edittranslation.but_label
 msgid "Label of the control"
@@ -91585,7 +91585,7 @@ msgstr "Các cờ hiệu về lời chú giải của nút bấm"
 #. :src: bpy.types.UI_OT_edittranslation.clean_mo
 #. :src: bpy.types.UI_OT_i18n_edittranslation_update_mo.clean_mo
 msgid "Remove all local translation files, to be able to use the system ones again"
-msgstr "Xóa hết tệp phiên dịch địa phương, để có thể sử dụng lại tệp của hệ thống"
+msgstr "Xóa hết các tập tin phiên dịch địa phương, để có thể sử dụng lại các tập tin của hệ thống"
 
 #. :src: bpy.types.UI_OT_edittranslation.enum_label
 msgid "Label of the enum item of the control, if any"
@@ -91675,11 +91675,11 @@ msgstr "Thống kê từ tập tin po đã mở"
 
 #. :src: bpy.types.UI_OT_edittranslation.update_mo
 msgid "Try to rebuild mo file, and refresh Blender's UI"
-msgstr "Thử xây dựng lại tệp .mo, và nâng cấp giao diện Blender"
+msgstr "Thử tái dựng tập tin .mo, và làm tươi lại giao diện của Blender"
 
 #. :src: bpy.types.UI_OT_edittranslation.update_po
 msgid "Update po file, try to rebuild mo file, and refresh Blender's UI"
-msgstr "Nâng cấp tệp .po, thử xây dựng lại tập .mo, và nâng cấp giao diện Blender"
+msgstr "Cập nhật tập tin .po, thử tái dựng tập tin .mo, và làm tươi lại giao diện của Blender"
 
 #. :src: bpy.types.UI_OT_edittranslation_init
 msgid "Edit i18n in current language for the active button"
@@ -91689,11 +91689,11 @@ msgstr "Biên soạn i18n trong ngôn ngữ hiện tại đối với nút đang
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'PAINT_GPENCIL', 'builtin.eyedropper'
 msgctxt "Operator"
 msgid "Eyedropper"
-msgstr "Ống Nhỏ Mắt"
+msgstr "Ống Nghiệm"
 
 #. :src: bpy.types.UI_OT_eyedropper_color
 msgid "Sample a color from the Blender window to store in a property"
-msgstr "Lấy mẫu vật màu sắc từ Cửa Sổ Blender để lưu vào một tính chất"
+msgstr "Lấy mẫu một màu sắc từ cửa sổ Blender để lưu vào một tính chất"
 
 #. :src: bpy.types.UI_OT_eyedropper_colorramp
 msgctxt "Operator"
@@ -91702,7 +91702,7 @@ msgstr "Ống Nhỏ Mắt trên Dải Màu"
 
 #. :src: bpy.types.UI_OT_eyedropper_colorramp
 msgid "Sample a color band"
-msgstr "Lấy mẫu vật một dải màu"
+msgstr "Lấy mẫu một dải màu"
 
 #. :src: bpy.types.UI_OT_eyedropper_colorramp_point
 msgctxt "Operator"
@@ -91711,21 +91711,21 @@ msgstr "Ống Nhỏ Mắt trên Dải Màu (Điểm)"
 
 #. :src: bpy.types.UI_OT_eyedropper_colorramp_point
 msgid "Point-sample a color band"
-msgstr "Lấy mẫu vật thử nghiệm trên một điểm (Point-sample) của dải màu (color band)"
+msgstr "Lấy mẫu tại một điểm trên dải màu"
 
 #. :src: bpy.types.UI_OT_eyedropper_depth
 msgctxt "Operator"
 msgid "Eyedropper Depth"
-msgstr "Độ Sâu của Ống Nhỏ Mắt"
+msgstr "Ống Nghiệm Độ Sâu"
 
 #. :src: bpy.types.UI_OT_eyedropper_depth
 msgid "Sample depth from the 3D view"
-msgstr "Lấy mẫu độ sâu từ khung nhìn 3D"
+msgstr "Lấy mẫu độ sâu từ Góc Nhìn 3D"
 
 #. :src: bpy.types.UI_OT_eyedropper_driver
 msgctxt "Operator"
 msgid "Eyedropper Driver"
-msgstr "Ống Nhỏ Mắt của Điều Vận"
+msgstr "Ống Nghiệm của Điều Vận"
 
 #. :src: bpy.types.UI_OT_eyedropper_driver
 msgid "Pick a property to use as a driver target"
@@ -91769,7 +91769,7 @@ msgstr "Tự Kiến Tạo Sau Này"
 
 #. :src: bpy.types.UI_OT_eyedropper_driver.mapping_type:'NONE_ALL'
 msgid "Create drivers for all properties without assigning any targets yet"
-msgstr "Kiến Tạo điều vận cho toàn bộ các tính chất, mà không chỉ định mục tiêu nào hết"
+msgstr "Kiến tạo điều vận cho toàn bộ các tính chất, mà không ấn định bất cứ mục tiêu nào hết"
 
 #. :src: bpy.types.UI_OT_eyedropper_driver.mapping_type:'NONE_SINGLE'
 msgid "Manually Create Later (Single)"
@@ -91777,7 +91777,7 @@ msgstr "Tự Kiến Tạo Sau Này (Đơn Thân)"
 
 #. :src: bpy.types.UI_OT_eyedropper_driver.mapping_type:'NONE_SINGLE'
 msgid "Create driver for this property only and without assigning any targets yet"
-msgstr "Kiến Tạo điều vận cho tính chất này thôi, và không chỉ định mục tiêu nào hết"
+msgstr "Kiến tạo điều vận cho tính chất này thôi, và không ấn định bất cứ mục tiêu nào hết"
 
 #. :src: bpy.types.UI_OT_eyedropper_gpencil_color
 msgctxt "Operator"
