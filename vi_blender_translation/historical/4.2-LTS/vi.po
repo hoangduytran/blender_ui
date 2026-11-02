@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-02 09:07+0000\n"
+"PO-Revision-Date: 2026-11-02 09:09+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -115671,7 +115671,7 @@ msgstr "Xoay Chiều Pháp Tuyến"
 
 #. :src: bpy.types.TRANSFORM_OT_rotate_normal
 msgid "Rotate split normal of selected items"
-msgstr "Xoay chiều pháp tuyến tách phân của những đối tượng được chọn"
+msgstr "Xoay chiều pháp tuyến tách phân của các phần tử được chọn"
 
 #. :src: bpy.types.TRANSFORM_OT_select_orientation
 msgctxt "Operator"
@@ -115787,7 +115787,7 @@ msgstr "Trackball (Chuột Bi Lăn)"
 
 #. :src: bpy.types.TRANSFORM_OT_trackball
 msgid "Trackball style rotation of selected items"
-msgstr "Xoay chiều dùng phong cách điều khiển hình cầu trên vật được chọn"
+msgstr "Xoay chiều các phần tử được chọn theo phong cách Trackball (chuột bi lăn)"
 
 #. :src: bpy.types.TRANSFORM_OT_transform
 #. :src: bpy.types.IMAGE_PT_tools_active Tools: 'UV', 'builtin.transform'
@@ -116076,7 +116076,7 @@ msgstr "Sao chép giá trị của tính chất từ mục đang hoạt động 
 
 #. :src: bpy.types.UI_OT_copy_to_selected_button.all
 msgid "Copy to selected all elements of the array"
-msgstr "Sao chép sang toàn bộ các phần tử của mảng"
+msgstr "Sao chép toàn bộ các phần tử của mảng sang các cái được chọn"
 
 #. :src: bpy.types.UI_OT_drop_color
 msgctxt "Operator"
@@ -116134,11 +116134,11 @@ msgstr "Biên soạn mã nguồn Giao Diện Người Dùng của nút bấm đa
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'PAINT_GPENCIL', 'builtin.eyedropper'
 msgctxt "Operator"
 msgid "Eyedropper"
-msgstr "Ống Nhỏ Mắt"
+msgstr "Ống Nghiệm"
 
 #. :src: bpy.types.UI_OT_eyedropper_color
 msgid "Sample a color from the Blender window to store in a property"
-msgstr "Lấy mẫu vật màu sắc từ Cửa Sổ Blender để lưu vào một tính chất"
+msgstr "Lấy mẫu một màu sắc từ cửa sổ Blender để lưu vào một tính chất"
 
 #. :src: bpy.types.UI_OT_eyedropper_colorramp
 msgctxt "Operator"
@@ -116147,7 +116147,7 @@ msgstr "Ống Nhỏ Mắt trên Dải Màu"
 
 #. :src: bpy.types.UI_OT_eyedropper_colorramp
 msgid "Sample a color band"
-msgstr "Lấy mẫu vật một dải màu"
+msgstr "Lấy mẫu một dải màu"
 
 #. :src: bpy.types.UI_OT_eyedropper_colorramp_point
 msgctxt "Operator"
@@ -116156,16 +116156,16 @@ msgstr "Ống Nhỏ Mắt trên Dải Màu (Điểm)"
 
 #. :src: bpy.types.UI_OT_eyedropper_colorramp_point
 msgid "Point-sample a color band"
-msgstr "Lấy mẫu vật thử nghiệm trên một điểm (Point-sample) của dải màu (color band)"
+msgstr "Lấy mẫu tại một điểm trên dải màu"
 
 #. :src: bpy.types.UI_OT_eyedropper_depth
 msgctxt "Operator"
 msgid "Eyedropper Depth"
-msgstr "Độ Sâu của Ống Nhỏ Mắt"
+msgstr "Ống Nghiệm Độ Sâu"
 
 #. :src: bpy.types.UI_OT_eyedropper_depth
 msgid "Sample depth from the 3D view"
-msgstr "Lấy mẫu độ sâu từ khung nhìn 3D"
+msgstr "Lấy mẫu độ sâu từ Góc Nhìn 3D"
 
 #. :src: bpy.types.UI_OT_eyedropper_depth.prop_data_path
 msgid "Path of property to be set with the depth"
@@ -116174,7 +116174,7 @@ msgstr ""
 #. :src: bpy.types.UI_OT_eyedropper_driver
 msgctxt "Operator"
 msgid "Eyedropper Driver"
-msgstr "Ống Nhỏ Mắt của Điều Vận"
+msgstr "Ống Nghiệm của Điều Vận"
 
 #. :src: bpy.types.UI_OT_eyedropper_driver
 msgid "Pick a property to use as a driver target"
@@ -116218,7 +116218,7 @@ msgstr "Tự Kiến Tạo Sau Này"
 
 #. :src: bpy.types.UI_OT_eyedropper_driver.mapping_type:'NONE_ALL'
 msgid "Create drivers for all properties without assigning any targets yet"
-msgstr "Kiến Tạo điều vận cho toàn bộ các tính chất, mà không chỉ định mục tiêu nào hết"
+msgstr "Kiến tạo điều vận cho toàn bộ các tính chất, mà không ấn định bất cứ mục tiêu nào hết"
 
 #. :src: bpy.types.UI_OT_eyedropper_driver.mapping_type:'NONE_SINGLE'
 msgid "Manually Create Later (Single)"
@@ -116226,7 +116226,7 @@ msgstr "Tự Kiến Tạo Sau Này (Đơn Thân)"
 
 #. :src: bpy.types.UI_OT_eyedropper_driver.mapping_type:'NONE_SINGLE'
 msgid "Create driver for this property only and without assigning any targets yet"
-msgstr "Kiến Tạo điều vận cho tính chất này thôi, và không chỉ định mục tiêu nào hết"
+msgstr "Kiến tạo điều vận cho tính chất này thôi, và không ấn định bất cứ mục tiêu nào hết"
 
 #. :src: bpy.types.UI_OT_eyedropper_gpencil_color
 msgctxt "Operator"
