@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 08:45+0000\n"
+"PO-Revision-Date: 2026-11-02 08:47+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -97733,27 +97733,27 @@ msgstr "Độ mẫn cảm khi mở rộng màn chắn lọc vượt qua các c�
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.invert
 msgid "Invert the new mask"
-msgstr "Đảo nghịch mặt nạ mới"
+msgstr "Đảo nghịch màn chắn lọc mới"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.keep_previous_mask
 msgid "Keep Previous Mask"
-msgstr "Giữ Mặt Nạ Cũ"
+msgstr "Giữ Màn Chắn Lọc Cũ"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.keep_previous_mask
 msgid "Generate the new mask on top of the current one"
-msgstr "Chế tạo mặt nạ mới ở trên mặt nạ hiện tại"
+msgstr "Tạo ra màn chắn lọc mới ở trên màn chắn lọc hiện tại"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.mask_speed
 msgid "Mask Speed"
-msgstr "Tốc độ Mặt Nạ"
+msgstr "Tốc Độ Màn Chắn Lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.update_pivot
 msgid "Update Pivot Position"
-msgstr "Nâng Cấp Vị Trí Điểm Tựa"
+msgstr "Cập Nhật Vị Trí Điểm Tựa"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.update_pivot
 msgid "Set the pivot position to the mask border after creating the mask"
-msgstr "Đặt vị trí điểm tựa đến ranh giới mặt nạ sau chế tạo mặt nạ"
+msgstr "Đặt vị trí điểm tựa vào ranh giới chắn lọc sau khi kiến tạo màn chắn lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.use_cursor
 msgid "Use Cursor"
@@ -97761,7 +97761,7 @@ msgstr "Dùng Con Trỏ"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.use_cursor
 msgid "Expand the mask to the cursor position"
-msgstr "Mở rộng mặt nạ đến vị trí con trỏ"
+msgstr "Mở rộng chắn lọc đến vị trí con trỏ"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.use_normals
 msgid "Use Normals"
@@ -97769,7 +97769,7 @@ msgstr "Dùng Pháp Tuyến"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.use_normals
 msgid "Generate the mask using the normals and curvature of the model"
-msgstr "Chế tạo mặt nạ bằng dùng pháp tuyến và độ cong của mô hình"
+msgstr "Tạo ra màn chắn lọc bằng cách dùng pháp tuyến và độ cong của mô hình"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter
 msgctxt "Operator"
@@ -97786,7 +97786,7 @@ msgstr "Số Lần Lặp Lại Tự Động"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.auto_iteration_count
 msgid "Use a automatic number of iterations based on the number of vertices of the sculpt"
-msgstr "Dùng một số tự động lặp lại tùy số lượng đỉnh khắc"
+msgstr "Sử dụng số lần lặp tự động dựa trên số điểm đỉnh của bản điêu khắc"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type
 msgid "Filter that is going to be applied to the mask"
@@ -97798,7 +97798,7 @@ msgstr "Làm Mịn Màn Chắn Lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'SMOOTH'
 msgid "Smooth mask"
-msgstr "Mịn hóa mặt nạ"
+msgstr "Làm mịn màn chắn lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'SHARPEN'
 msgid "Sharpen Mask"
@@ -97806,7 +97806,7 @@ msgstr "Sắc Cạnh Hóa Màn Chắn Lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'SHARPEN'
 msgid "Sharpen mask"
-msgstr "Bén hóa mặt nạ"
+msgstr "Sắc cạnh hóa màn chắn lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'GROW'
 msgid "Grow Mask"
@@ -97814,7 +97814,7 @@ msgstr "Tăng Diện Màn Chắn Lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'GROW'
 msgid "Grow mask"
-msgstr "Lớn lên mặt nạ"
+msgstr "Tăng diện màn chắn lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'SHRINK'
 msgid "Shrink Mask"
@@ -97822,7 +97822,7 @@ msgstr "Thu Diện Màn Chắn Lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'SHRINK'
 msgid "Shrink mask"
-msgstr "Rút nhỏ mặt nạ"
+msgstr "Thu diện màn chắn lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'CONTRAST_INCREASE'
 msgid "Increase Contrast"
@@ -97830,7 +97830,7 @@ msgstr "Tăng Mức Tương Phản"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'CONTRAST_INCREASE'
 msgid "Increase the contrast of the paint mask"
-msgstr "Tăng chênh lệch của mặt nạ sơn"
+msgstr "Tăng độ tương phản của màn chắn lọc sơn vẽ"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'CONTRAST_DECREASE'
 msgid "Decrease Contrast"
@@ -97838,7 +97838,7 @@ msgstr "Giảm Mức Tương Phản"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.filter_type:'CONTRAST_DECREASE'
 msgid "Decrease the contrast of the paint mask"
-msgstr "Giảm chênh lệch của mặt nạ sơn"
+msgstr "Giảm độ tương phản của màn chắn lọc sơn vẽ"
 
 #. :src: bpy.types.SCULPT_OT_mask_filter.iterations
 msgid "Number of times that the filter is going to be applied"
@@ -97960,11 +97960,11 @@ msgstr "Nới Lỏng các Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_mesh_filter.type:'RELAX_FACE_SETS'
 msgid "Smooth the edges of all the Face Sets"
-msgstr "Mịn hóa cạnh của hết Tập Hợp Mặt"
+msgstr "Làm mịn các cạnh của toàn bộ các Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_mesh_filter.type:'SURFACE_SMOOTH'
 msgid "Surface Smooth"
-msgstr "Bề Mặt Mịn Màng"
+msgstr "Làm Mịn Bề Mặt"
 
 #. :src: bpy.types.SCULPT_OT_mesh_filter.type:'SURFACE_SMOOTH'
 msgid "Smooth the surface of the mesh, preserving the volume"
@@ -97988,7 +97988,7 @@ msgstr "Làm nổi bật chi tiết có tần số cao trên bề mặt"
 
 #. :src: bpy.types.SCULPT_OT_mesh_filter.type:'ERASE_DISCPLACEMENT'
 msgid "Erase Displacement"
-msgstr "Xóa dịch"
+msgstr "Xóa Dời Hình"
 
 #. :src: bpy.types.SCULPT_OT_mesh_filter.type:'ERASE_DISCPLACEMENT'
 msgid "Deletes the displacement of the Multires Modifier"
@@ -98044,11 +98044,11 @@ msgstr "Cấu Trúc Động"
 
 #. :src: bpy.types.SCULPT_OT_sample_detail_size.mode:'DYNTOPO'
 msgid "Sample dyntopo detail"
-msgstr "Lấy mẫu chi tiết từ liên kết cấu trúc động"
+msgstr "Lấy mẫu chi tiết của cấu trúc động"
 
 #. :src: bpy.types.SCULPT_OT_sample_detail_size.mode:'VOXEL'
 msgid "Sample mesh voxel size"
-msgstr "Lấy mẫu từ kích thước của thể tích tử"
+msgstr "Lấy mẫu kích thước thể tích tử của khung lưới"
 
 #. :src: bpy.types.SCULPT_OT_sculptmode_toggle
 msgctxt "Operator"
@@ -98066,7 +98066,7 @@ msgstr "Đặt Cỡ Chi Tiết"
 
 #. :src: bpy.types.SCULPT_OT_set_detail_size
 msgid "Set the mesh detail (either relative or constant one, depending on current dyntopo mode)"
-msgstr "Đặt chi tiết của khung lưới (tương đối hoặc cố định, tùy vào chế độ liên kết cấu trúc động hiện tại)"
+msgstr "Đặt chi tiết của khung lưới (tương đối hoặc cố định, tùy vào chế độ cấu trúc động hiện tại)"
 
 #. :src: bpy.types.SCULPT_OT_set_persistent_base
 msgctxt "Operator"
@@ -98128,7 +98128,7 @@ msgstr "Vị Trí X của Chuột"
 #. :src: bpy.types.SCULPT_OT_set_pivot_position.mouse_x
 #. :src: bpy.types.SCULPT_OT_set_pivot_position.mouse_y
 msgid "Position of the mouse used for \"Surface\" mode"
-msgstr "Vi trí của chuột được dùng cho chế độ \"Bề Mặt\""
+msgstr "Vị trí của chuột dùng cho chế độ \"Bề Mặt\""
 
 #. :src: bpy.types.SCULPT_OT_set_pivot_position.mouse_y
 msgid "Mouse Position Y"
@@ -98149,7 +98149,7 @@ msgstr "Cử Chỉ Cắt Xén Hình Hộp"
 
 #. :src: bpy.types.SCULPT_OT_trim_box_gesture
 msgid "Trims the mesh within the box as you move the brush"
-msgstr "Cất mạng lưới ở trong hộp khi di chuyển bút"
+msgstr "Cắt xén khung lưới bên trong hình hộp khi bạn di chuyển đầu bút"
 
 #. :src: bpy.types.SCULPT_OT_trim_box_gesture.trim_mode
 #. :src: bpy.types.SCULPT_OT_trim_lasso_gesture.trim_mode
@@ -98203,7 +98203,7 @@ msgstr "Cắt Xén dùng Cử Chỉ Dây Thòng Lọng"
 
 #. :src: bpy.types.SCULPT_OT_trim_lasso_gesture
 msgid "Trims the mesh within the lasso as you move the brush"
-msgstr "Cắt mạng lưới ở trong dây trói khi di chuyển bút"
+msgstr "Cắt xén khung lưới bên trong vòng dây thòng lọng khi bạn di chuyển đầu bút"
 
 #. :src: bpy.types.SCULPT_OT_uv_sculpt_stroke
 msgctxt "Operator"
@@ -98221,7 +98221,7 @@ msgstr "Đổi chế độ đầu bút sang chế độ thả lỏng trong kho�
 #. :src: bpy.types.SCULPT_OT_vertex_to_loop_colors
 msgctxt "Operator"
 msgid "Sculpt Vertex Color to Vertex Color"
-msgstr "Khắc Màu Đỉnh đến Màu Đỉnh"
+msgstr "Màu Điểm Đỉnh Điêu Khắc thành Màu Điểm Đỉnh"
 
 #. :src: bpy.types.SCULPT_OT_vertex_to_loop_colors
 msgid "Copy the Sculpt Vertex Color to a regular color layer"
