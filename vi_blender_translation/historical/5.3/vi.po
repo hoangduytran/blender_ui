@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-11-02 20:02+0000\n"
+"PO-Revision-Date: 2026-11-02 20:08+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -47624,7 +47624,7 @@ msgstr "Giữ Chỗ"
 
 #. :src: bpy.types.Object.is_holdout
 msgid "Render objects as a holdout or matte, creating a hole in the image with zero alpha, to fill out in compositing with real footage or another render"
-msgstr "Kết xuất các đối tượng dưới dạng vùng giữ chỗ hoặc matte, tạo một lỗ có alpha bằng 0 trong hình ảnh để ghép bằng cảnh quay thật hoặc một bản kết xuất khác"
+msgstr "Kết xuất các vật thể dưới dạng giữ chỗ [holdout] hoặc lớp lồng [matte], tạo ra một vùng trống có giá trị alpha bằng 0 trên hình ảnh để lấp đầy bằng cảnh quay thực hoặc một hình ảnh kết xuất khác trong quá trình tổng hợp hình ảnh"
 
 #. :src: bpy.types.Object.is_shadow_catcher
 #. :src: bpy.types.CyclesRenderLayerSettings.use_pass_shadow_catcher
@@ -140697,11 +140697,11 @@ msgstr "Khống chế độ chính xác của sự nhòe mờ trong chuyển đ�
 #. :src: bpy.types.CyclesObjectSettings.use_camera_cull
 #. :src: bpy.types.CyclesRenderSettings.use_camera_cull
 msgid "Use Camera Cull"
-msgstr "Loại Bỏ trong Máy Quay Phim"
+msgstr "Loại Bỏ theo Máy Quay Phim"
 
 #. :src: bpy.types.CyclesObjectSettings.use_camera_cull
 msgid "Allow this object and its duplicators to be culled by camera space culling"
-msgstr "Cho phép đối tượng này và các bộ sao chép của nó bị loại trừ bởi quá trình lọc bỏ trong không gian máy quay phim"
+msgstr "Cho phép đối tượng này và các bộ sao chép của nó bị loại bỏ theo không gian máy quay phim"
 
 #. :src: bpy.types.CyclesObjectSettings.use_deform_motion
 msgid "Use Deformation Motion"
@@ -140718,7 +140718,7 @@ msgstr "Loại Bỏ theo Khoảng Cách"
 
 #. :src: bpy.types.CyclesObjectSettings.use_distance_cull
 msgid "Allow this object and its duplicators to be culled by distance from camera"
-msgstr "Cho phép đối tượng này và các máy sao chép của nó bị loại bỏ bởi khoảng cách từ máy quay phim"
+msgstr "Cho phép đối tượng này và các bộ sao chép của nó bị loại bỏ bởi khoảng cách từ máy quay phim"
 
 #. :src: bpy.types.CyclesObjectSettings.use_motion_blur
 msgid "Use Motion Blur"
@@ -140748,7 +140748,7 @@ msgstr "Sử dụng phương pháp đánh trọng số cho suất phản chiếu
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_store_passes
 msgid "Store Denoising Passes"
-msgstr "Lưu các lượt lọc nhiễu"
+msgstr "Lưu các Lượt Lọc Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_store_passes
 msgid "Store the denoising feature passes and the noisy image. The passes adapt to the denoiser selected for rendering"
