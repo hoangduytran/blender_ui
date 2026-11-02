@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 12:00+0000\n"
+"PO-Revision-Date: 2026-11-02 12:02+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -103935,20 +103935,20 @@ msgstr "Kiến Tạo một Máy Quay Phim và Địa Danh VR mới từ tư th�
 #. :src: bpy.types.VIEW3D_OT_vr_landmark_activate
 msgctxt "Operator"
 msgid "Activate VR Landmark"
-msgstr "Kích Hoạt Địa Ranh VR"
+msgstr "Kích Hoạt Điểm Mốc VR"
 
 #. :src: bpy.types.VIEW3D_OT_vr_landmark_activate
 msgid "Change to the selected VR landmark from the list"
-msgstr "Đổi sang địa ranh VR đã chọn trong danh sách"
+msgstr "Đổi sang Điểm Mốc VR đã chọn trong danh sách"
 
 #. :src: bpy.types.VIEW3D_OT_vr_landmark_add
 msgctxt "Operator"
 msgid "Add VR Landmark"
-msgstr "Cho Thêm Địa Ranh VR"
+msgstr "Thêm Điểm Mốc VR"
 
 #. :src: bpy.types.VIEW3D_OT_vr_landmark_add
 msgid "Add a new VR landmark to the list and select it"
-msgstr "Thêm địa ranh VR mới vào trong danh sách và lựa chọn nó"
+msgstr "Thêm Điểm Mốc VR mới vào danh sách và lựa chọn nó"
 
 #. :src: bpy.types.VIEW3D_OT_vr_landmark_from_camera
 msgctxt "Operator"
@@ -103957,7 +103957,7 @@ msgstr "Thêm Địa Ranh VR từ Máy Quay Phim"
 
 #. :src: bpy.types.VIEW3D_OT_vr_landmark_from_camera
 msgid "Add a new VR landmark from the active camera object to the list and select it"
-msgstr "Cho thêm địa ranh VR mới từ đối tượng máy quay phim đang hoạt động vào danh sách và lựa chọn nó"
+msgstr "Thêm Điểm Mốc VR mới từ đối tượng máy quay phim đang hoạt động vào danh sách và lựa chọn nó"
 
 #. :src: bpy.types.VIEW3D_OT_vr_landmark_from_session
 msgctxt "Operator"
@@ -103966,16 +103966,16 @@ msgstr "Thêm Địa Ranh VR từ Phiên Sử Dụng"
 
 #. :src: bpy.types.VIEW3D_OT_vr_landmark_from_session
 msgid "Add VR landmark from the viewer pose of the running VR session to the list and select it"
-msgstr "Thêm địa ranh VR mới từ tư thế quan sát trong phiên VR đang hoạt động vào danh sách và lựa chọn nó"
+msgstr "Thêm Điểm Mốc VR mới từ tư thế quan sát trong phiên VR đang hoạt động vào danh sách và lựa chọn nó"
 
 #. :src: bpy.types.VIEW3D_OT_vr_landmark_remove
 msgctxt "Operator"
 msgid "Remove VR Landmark"
-msgstr "Xóa Địa Ranh VR"
+msgstr "Xóa Điểm Mốc VR"
 
 #. :src: bpy.types.VIEW3D_OT_vr_landmark_remove
 msgid "Delete the selected VR landmark from the list"
-msgstr "Xóa địa ranh VR đã chọn khỏi danh sách"
+msgstr "Xóa Điểm Mốc VR đã chọn khỏi danh sách"
 
 #. :src: bpy.types.VIEW3D_OT_walk
 msgctxt "Operator"
@@ -103998,7 +103998,7 @@ msgstr "Thu-phóng trong khung nhìn vào đối tượng gần nhất nằm n�
 #: scripts/startup/bl_ui/space_view3d.py:1326
 msgctxt "Operator"
 msgid "Zoom Camera 1:1"
-msgstr "Thu-Phóng Máy Quay 1:1"
+msgstr "Thu-Phóng Máy Quay Phim 1:1"
 
 #. :src: bpy.types.VIEW3D_OT_zoom_camera_1_to_1
 msgid "Match the camera to 1:1 to the render output"
@@ -104011,7 +104011,7 @@ msgstr "Xuất Khẩu Alembic"
 
 #. :src: bpy.types.WM_OT_alembic_export
 msgid "Export current scene in an Alembic archive"
-msgstr "Xuất Khẩu cảnh hiện tại trong một kho Alembic"
+msgstr "Xuất khẩu cảnh hiện tại vào một kho Alembic"
 
 #. :src: bpy.types.WM_OT_alembic_export.apply_subdiv
 msgid "Apply Subdivision Surface"
@@ -104036,7 +104036,7 @@ msgstr "Đường Cong thành Khung Lưới"
 
 #. :src: bpy.types.WM_OT_alembic_export.curves_as_mesh
 msgid "Export curves and NURBS surfaces as meshes"
-msgstr "Xuất Khẩu các đường cong và các Bề Mặt Nurbs thành các khung lưới"
+msgstr "Xuất khẩu các đường cong và các bề mặt NURBS thành các khung lưới"
 
 #. :src: bpy.types.WM_OT_alembic_export.end
 msgid "End frame of the export, use the default value to take the end frame of the current scene"
@@ -104076,7 +104076,7 @@ msgstr "Xuất Khẩu Tóc"
 
 #. :src: bpy.types.WM_OT_alembic_export.export_hair
 msgid "Exports hair particle systems as animated curves"
-msgstr "Xuất Khẩu các hệ thống hạt về tóc thành các đường cong hoạt họa"
+msgstr "Xuất khẩu các hệ thống hạt về tóc thành các đường cong hoạt họa"
 
 #. :src: bpy.types.WM_OT_alembic_export.export_particles
 msgid "Export Particles"
@@ -104084,11 +104084,11 @@ msgstr "Xuất Khẩu Hạt"
 
 #. :src: bpy.types.WM_OT_alembic_export.export_particles
 msgid "Exports non-hair particle systems"
-msgstr "Xuất Khẩu các hệ thống hạt không phải là tóc"
+msgstr "Xuất khẩu các hệ thống hạt không phải là tóc"
 
 #. :src: bpy.types.WM_OT_alembic_export.face_sets
 msgid "Export per face shading group assignments"
-msgstr "Xuất Khẩu các chỉ định nhóm tô bóng của mỗi mặt"
+msgstr "Xuất khẩu các ấn định nhóm tô bóng của mỗi mặt"
 
 #. :src: bpy.types.WM_OT_alembic_export.flatten
 msgid "Flatten Hierarchy"
@@ -104102,7 +104102,7 @@ msgstr "Không bảo tồn quan hệ phụ huynh/con cái của các đối tư�
 #. :src: bpy.types.WM_OT_alembic_import.scale
 #. :src: bpy.types.WM_OT_usd_import.scale
 msgid "Value by which to enlarge or shrink the objects with respect to the world's origin"
-msgstr "Giá trị để phóng to hoặc thu nhỏ đối tượng, phỏng theo tọa độ gốc thế giới"
+msgstr "Giá trị để phóng to hoặc thu nhỏ các đối tượng so với tọa độ gốc thế giới"
 
 #. :src: bpy.types.WM_OT_alembic_export.gsamples
 msgid "Geometry Samples"
@@ -104114,7 +104114,7 @@ msgstr "Số lần lấy mẫu dữ liệu đối tượng của mỗi khung hì
 
 #. :src: bpy.types.WM_OT_alembic_export.normals
 msgid "Export normals"
-msgstr "Xuất Khẩu các pháp tuyến"
+msgstr "Xuất khẩu các pháp tuyến"
 
 #. :src: bpy.types.WM_OT_alembic_export.orcos
 msgid "Export undeformed mesh vertex coordinates"
@@ -104122,7 +104122,7 @@ msgstr "Xuất Khẩu tọa độ điểm đỉnh của khung lưới chưa bi�
 
 #. :src: bpy.types.WM_OT_alembic_export.packuv
 msgid "Export UVs with packed island"
-msgstr "Xuất các UV với hải đảo được tập hợp lại"
+msgstr "Xuất khẩu các UV với các hải đảo được đóng gói"
 
 #. :src: bpy.types.WM_OT_alembic_export.selected
 msgid "Selected Objects Only"
@@ -104130,7 +104130,7 @@ msgstr "Duy Đối Tượng được Chọn"
 
 #. :src: bpy.types.WM_OT_alembic_export.selected
 msgid "Export only selected objects"
-msgstr "Duy Xuất Khẩu các đối tượng được chọn"
+msgstr "Duy xuất khẩu các đối tượng được chọn"
 
 #. :src: bpy.types.WM_OT_alembic_export.sh_close
 msgid "Shutter Close"
@@ -104154,7 +104154,7 @@ msgstr "Khung hình đầu tiên để xuất khẩu, dùng giá trị mặc đ�
 
 #. :src: bpy.types.WM_OT_alembic_export.subdiv_schema
 msgid "Use Subdivision Schema"
-msgstr "Sử Dụng Lược Đồ Phân Chia Bề Mặt"
+msgstr "Sử Dụng Lược Đồ Phân Hóa"
 
 #. :src: bpy.types.WM_OT_alembic_export.subdiv_schema
 msgid "Export meshes using Alembic's subdivision schema"
@@ -104185,11 +104185,11 @@ msgstr "Xuất khẩu thuộc tính màu"
 
 #. :src: bpy.types.WM_OT_alembic_export.visible_objects_only
 msgid "Visible Objects Only"
-msgstr "Chỉ Các Đối Tượng Hiển Thị"
+msgstr "Duy các Đối Tượng Hữu Hình"
 
 #. :src: bpy.types.WM_OT_alembic_export.visible_objects_only
 msgid "Export only objects that are visible"
-msgstr "Chỉ xuất các đối tượng hiển thị"
+msgstr "Duy xuất khẩu các đối tượng hữu hình"
 
 #. :src: bpy.types.WM_OT_alembic_export.xsamples
 msgid "Transform Samples"
@@ -104245,7 +104245,7 @@ msgstr "Kiểm Nhận các Khung Lưới"
 #. :src: bpy.types.WM_OT_alembic_import.validate_meshes
 #. :src: bpy.types.WM_OT_obj_import.validate_meshes
 msgid "Check imported mesh objects for invalid data (slow)"
-msgstr "Kiểm tra dữ liệu không hợp lệ trong các khung lưới đối tượng được nhập (chậm)"
+msgstr "Kiểm tra dữ liệu không hợp lệ trong các đối tượng khung lưới được nhập khẩu (chậm)"
 
 #. :src: bpy.types.WM_OT_append
 msgctxt "Operator"
@@ -104328,11 +104328,11 @@ msgstr "Kiểu dữ liệu để đổi tên"
 
 #. :src: bpy.types.WM_OT_batch_rename.data_type:'GPENCIL'
 msgid "Grease Pencils"
-msgstr "Các Bút Sáp"
+msgstr "Các Bút Chì Dầu"
 
 #. :src: bpy.types.WM_OT_batch_rename.data_type:'SEQUENCE_STRIP'
 msgid "Sequence Strips"
-msgstr "Các Đoạn Trình Tự"
+msgstr "Các Dải Trình Tự"
 
 #. :src: bpy.types.WM_OT_blend_strings_utf8_validate
 msgctxt "Operator"
@@ -104341,7 +104341,7 @@ msgstr "Kiểm chứng các chuỗi ký tự trong bản .blend"
 
 #. :src: bpy.types.WM_OT_blend_strings_utf8_validate
 msgid "Check and fix all strings in current .blend file to be valid UTF-8 Unicode (needed for some old, 2.4x area files)"
-msgstr "Kiểm tra và sửa toàn bộ các chuỗi ký tự trong tập tin .blend hiện tại xem chúng có hợp lệ với mã Unicode UTF-8 hay không (cần thiết đối với một số các tập tin cũ trong địa phận của 2.4x)"
+msgstr "Kiểm tra và sửa toàn bộ các chuỗi ký tự trong tập tin .blend hiện tại xem chúng có hợp lệ với mã Unicode UTF-8 hay không (cần thiết đối với một số các tập tin cũ thuộc thời kỳ 2.4x)"
 
 #. :src: bpy.types.WM_OT_call_menu
 msgctxt "Operator"
