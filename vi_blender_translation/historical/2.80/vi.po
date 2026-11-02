@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.80 (sub 75) (b'8e1516b7bcca')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-07-29 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 20:02+0000\n"
+"PO-Revision-Date: 2026-11-02 20:08+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -88707,7 +88707,7 @@ msgstr "Hệ số nhân cho tần số phân hóa của cảnh (nằm trong bả
 
 #. :src: bpy.types.CyclesObjectSettings.is_holdout
 msgid "Render objects as a holdout or matte, creating a hole in the image with zero alpha, to fill out in compositing with real footage or another render"
-msgstr "Kết xuất các đối tượng dưới dạng vùng giữ chỗ hoặc matte, tạo một lỗ có alpha bằng 0 trong hình ảnh để ghép bằng cảnh quay thật hoặc một bản kết xuất khác"
+msgstr "Kết xuất các vật thể dưới dạng giữ chỗ [holdout] hoặc lớp lồng [matte], tạo ra một vùng trống có giá trị alpha bằng 0 trên hình ảnh để lấp đầy bằng cảnh quay thực hoặc một hình ảnh kết xuất khác trong quá trình tổng hợp hình ảnh"
 
 #. :src: bpy.types.CyclesObjectSettings.is_shadow_catcher
 msgid "Shadow Catcher"
@@ -88715,7 +88715,7 @@ msgstr "Vật Bắt Bóng Tối"
 
 #. :src: bpy.types.CyclesObjectSettings.is_shadow_catcher
 msgid "Only render shadows on this object, for compositing renders into real footage"
-msgstr "Chỉ kết xuất bóng tối cho đối tượng này, để tổng hợp các bản kết xuất vào đoạn phim thật"
+msgstr "Duy kết xuất bóng tối cho đối tượng này, để tổng hợp các bản kết xuất vào đoạn phim thật"
 
 #. :src: bpy.types.CyclesObjectSettings.motion_steps
 msgid "Motion Steps"
@@ -88821,7 +88821,7 @@ msgstr "Khung Hình Liền Kề"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_neighbor_frames
 msgid "Number of neighboring frames to use for denoising animations (more frames produce smoother results at the cost of performance)"
-msgstr "Số khung hình liền kề sử dụng để khử nhiễu hoạt họa (nhiều khung hình hơn cho kết quả mịn hơn nhưng làm giảm hiệu suất)"
+msgstr "Số khung hình liền kề sử dụng để khử nhiễu hoạt họa (nhiều khung hình hơn cho kết quả mịn hơn nhưng sẽ làm giảm hiệu suất hoạt động)"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_radius
 msgid "Denoising Radius"
@@ -88853,7 +88853,7 @@ msgstr "Cường Độ Lọc Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_strength
 msgid "Controls neighbor pixel weighting for the denoising filter (lower values preserve more detail, but aren't as smooth)"
-msgstr "Khống chế trọng lượng của các điểm ảnh kề cạnh cho bộ lọc nhiễu (giá trị thấp hơn sẽ duy trì được nhiều chi tiết hơn, song không được mịn màng)"
+msgstr "Khống chế trọng số của các điểm ảnh kề cạnh cho bộ lọc nhiễu (giá trị thấp hơn sẽ duy trì được nhiều chi tiết hơn, song không được mịn màng)"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_subsurface_direct
 #. :src: bpy.types.RenderLayer.use_pass_subsurface_direct
