@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-11-02 21:36+0000\n"
+"PO-Revision-Date: 2026-11-02 21:38+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -141750,7 +141750,7 @@ msgstr "Cho phép các đối tượng bị loại trừ ra dựa trên khoảng
 
 #. :src: bpy.types.CyclesRenderSettings.use_fast_gi
 msgid "Approximate diffuse indirect light with background tinted ambient occlusion. This provides fast alternative to full global illumination, for interactive viewport rendering or final renders with reduced quality"
-msgstr "Ước tính ánh sáng gián tiếp khuếch tán với nền nhuốm độ che khuất ánh sáng môi trường. Phương pháp này cung cấp một phương cách thay thế nhanh chóng so với sự chiếu sáng toàn cầu đầy đủ, dành cho quá trình kết xuất cổng nhìn tương tác hoặc kết xuất cuối cùng với chất lượng thấp"
+msgstr "Ước tính ánh sáng gián tiếp khuếch tán bằng độ che khuất ánh sáng môi trường được nhuốm màu nền. Đây là giải pháp thay thế nhanh cho chiếu sáng toàn cầu đầy đủ, dùng khi kết xuất tương tác trong cổng nhìn hoặc khi chấp nhận chất lượng kết xuất cuối cùng thấp hơn"
 
 #. :src: bpy.types.CyclesRenderSettings.use_guiding
 msgid "Guiding"
@@ -141889,7 +141889,7 @@ msgstr "Điều chỉnh chi tiết toàn cục cho kết xuất thể tích, c�
 
 #. :src: bpy.types.CyclesView3DShadingSettings.render_pass
 msgid "Render pass to show in the 3D Viewport"
-msgstr "Lượt kết xuất để hiển thị trong Cổng Nhìn 3d"
+msgstr "Lượt kết xuất để hiển thị trong Cổng Nhìn 3D"
 
 #. :src: bpy.types.CyclesView3DShadingSettings.render_pass:'COMBINED'
 msgid "Show the Combined Render pass"
@@ -141905,7 +141905,7 @@ msgstr "Hiển thị lượt kết xuất Ảnh Nền"
 
 #. :src: bpy.types.CyclesView3DShadingSettings.render_pass:'AO'
 msgid "Show the Ambient Occlusion render pass"
-msgstr "Hiển thị lượt kết xuất về THTQXMT (AO)"
+msgstr "Hiển thị lượt kết xuất Độ Che Khuất Ánh Sáng Môi Trường (AO)"
 
 #. :src: bpy.types.CyclesView3DShadingSettings.render_pass:'SHADOW_CATCHER'
 msgid "Show the Shadow Catcher render pass"
@@ -142139,11 +142139,11 @@ msgstr "Lượng bật nẩy tối đa của ánh sáng nền đóng góp vào b
 
 #. :src: bpy.types.CyclesWorldSettings.sample_map_resolution
 msgid "Map Resolution"
-msgstr "Độ Phân Giải của Bản Đồ"
+msgstr "Độ Phân Giải của Ánh Xạ"
 
 #. :src: bpy.types.CyclesWorldSettings.sample_map_resolution
 msgid "Importance map size is resolution x resolution/2; higher values potentially produce less noise, at the cost of memory and speed"
-msgstr "Kích thước bản đồ về mức quan trọng = độ phân giải x độ phân giải/2; Những giá trị cao hơn sẽ tạo nhiễu ít hơn, song sẽ sử dụng nhiều bộ nhớ hơn và tốc độ thi hành sẽ bị ảnh hưởng"
+msgstr "Kích thước ánh xạ mức quan trọng = độ phân giải x độ phân giải/2; những giá trị cao hơn có khả năng tạo nhiễu ít hơn, song sẽ sử dụng nhiều bộ nhớ hơn và tốc độ thi hành sẽ bị ảnh hưởng"
 
 #. :src: bpy.types.CyclesWorldSettings.sampling_method
 msgid "Sampling Method"
@@ -142308,7 +142308,7 @@ msgstr "Đặt tên các thành phần cho bản đồ truyền sáng (transmiss
 
 #. :src: bpy.types.NodeSetting.value
 msgid "Python expression to be evaluated as the initial node setting"
-msgstr "Biểu thức Python để tính toán tựa như sắp đặt khởi đầu của nút"
+msgstr "Biểu thức Python sẽ được tính toán để làm sắp đặt khởi đầu của nút"
 
 #. :src: bpy.types.OperatorFileListElement
 msgid "Operator File List Element"
@@ -142332,11 +142332,11 @@ msgstr "Thời gian của vị trí chuột"
 
 #. :src: bpy.types.OperatorStrokeElement
 msgid "Operator Stroke Element"
-msgstr "Thao Tác: Thành Phần của Đường Nét"
+msgstr "Thao Tác: Thành Phần của Nét Vẽ"
 
 #. :src: bpy.types.OperatorStrokeElement.is_start
 msgid "Is Stroke Start"
-msgstr "Là Điểm Đầu của Nét"
+msgstr "Là Điểm Đầu của Nét Vẽ"
 
 #. :src: bpy.types.OperatorStrokeElement.mouse_event
 msgid "Mouse Event"
