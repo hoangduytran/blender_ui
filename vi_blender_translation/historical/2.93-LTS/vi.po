@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 09:19+0000\n"
+"PO-Revision-Date: 2026-11-02 09:33+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -92332,7 +92332,7 @@ msgstr "Xuất khẩu các UV từ khung lưới đã thay đổi"
 
 #. :src: bpy.types.UV_OT_export_layout.opacity
 msgid "Fill Opacity"
-msgstr "Độ Đục của Màu Phủ"
+msgstr "Độ Đục của Màu Tô"
 
 #. :src: bpy.types.UV_OT_export_layout.opacity
 msgid "Set amount of opacity for exported UV layout"
@@ -92362,13 +92362,13 @@ msgstr "Phương pháp phân khoảng các vòng cạnh UV"
 #. :src: bpy.types.UV_OT_follow_active_quads.mode:'EVEN'
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_CONTEXT:'SEL_FACES'
 msgid "Space all UVs evenly"
-msgstr "Phân Khoảng Toàn bộ các UV Đều Đặn"
+msgstr "Phân khoảng toàn bộ các UV đều đặn"
 
 #. :src: bpy.types.UV_OT_follow_active_quads.mode:'LENGTH'
 #. :src: bpy.types.UV_OT_follow_active_quads.mode:'LENGTH_AVERAGE'
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_CONTEXT:'ALL_FACES'
 msgid "Average space UVs edge length of each loop"
-msgstr "Phân khoảng trung bình trên chiều dài cạnh UV của mỗi vòng mạch"
+msgstr "Phân khoảng trung bình trên chiều dài cạnh UV của mỗi vòng cạnh"
 
 #. :src: bpy.types.UV_OT_follow_active_quads.mode:'LENGTH_AVERAGE'
 msgid "Length Average"
@@ -92393,7 +92393,7 @@ msgstr "Hình Ảnh Mới"
 
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_APPLY_IMAGE
 msgid "Assign new images for every mesh (only one if shared tex space enabled)"
-msgstr "Chỉ định các hình ảnh mới cho mỗi khung lưới (chỉ một nếu sử dụng chia sẻ cùng một không gian chất liệu)"
+msgstr "Ấn định hình ảnh mới cho mỗi khung lưới (chỉ một hình ảnh nếu tính năng dùng chung không gian chất liệu được bật lên)"
 
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_BOX_DIV
 msgid "Pack Quality"
@@ -92417,7 +92417,7 @@ msgstr "Bề Rộng và bề cao cho hình ảnh mới"
 
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_MARGIN_DIV
 msgid "Size of the margin as a division of the UV"
-msgstr "Kích thước lề mép như một phân vùng của ánh xạ UV"
+msgstr "Kích thước lề tính theo tỷ lệ của không gian UV"
 
 #. :src: bpy.types.UV_OT_lightmap_pack.PREF_NEW_UVLAYER
 msgid "New UV Map"
@@ -92451,7 +92451,7 @@ msgstr "Xóa thay vì đánh dấu đường khâu"
 #. :src: bpy.types.UV_OT_minimize_stretch
 msgctxt "Operator"
 msgid "Minimize Stretch"
-msgstr "Tối Giản sự Kéo Giãn"
+msgstr "Giảm Thiểu Kéo Giãn"
 
 #. :src: bpy.types.UV_OT_minimize_stretch
 msgid "Reduce UV stretching by relaxing angles"
@@ -92587,7 +92587,7 @@ msgstr "Đánh dấu các cạnh ranh giới là đường khâu"
 
 #. :src: bpy.types.UV_OT_seams_from_islands.mark_sharp
 msgid "Mark boundary edges as sharp"
-msgstr "Đánh dấu các cạnh viền là sắc nhọn"
+msgstr "Đánh dấu các cạnh ranh giới là sắc nhọn"
 
 #. :src: bpy.types.UV_OT_select
 msgid "Select UV vertices"
@@ -92608,7 +92608,7 @@ msgstr "Ghim Xuống"
 
 #. :src: bpy.types.UV_OT_select_box.pinned
 msgid "Border select pinned UVs only"
-msgstr "Chỉ chọn các UV đã được ghim xuống dùng lựa chọn ranh giới"
+msgstr "Chỉ chọn các UV đã được ghim xuống, dùng lựa chọn khoanh vùng hình hộp"
 
 #. :src: bpy.types.UV_OT_select_circle
 msgid "Select UV vertices using circle selection"
@@ -92645,7 +92645,7 @@ msgstr "Hủy/Bỏ chọn các điểm đỉnh UV kết nối, thay vì lựa ch
 
 #. :src: bpy.types.UV_OT_select_loop
 msgid "Select a loop of connected UV vertices"
-msgstr "Chọn một mạch lưới của các điểm đỉnh UV kết nối"
+msgstr "Chọn một vòng cạnh của các điểm đỉnh UV kết nối"
 
 #. :src: bpy.types.UV_OT_select_more
 msgid "Select more UV vertices connected to initial selection"
@@ -92693,11 +92693,11 @@ msgstr "Thấp hơn để có số nhóm phóng chiếu nhiều hơn, cao hơn �
 
 #. :src: bpy.types.UV_OT_smart_project.area_weight
 msgid "Area Weight"
-msgstr "Trọng Lượng Diện Tích"
+msgstr "Trọng Số Diện Tích"
 
 #. :src: bpy.types.UV_OT_smart_project.area_weight
 msgid "Weight projection's vector by faces with larger areas"
-msgstr "Đặt trọng lượng cho véctơ phóng chiếu theo các mặt có diện tích lớn hơn"
+msgstr "Đặt trọng số cho véctơ phóng chiếu theo các mặt có diện tích lớn hơn"
 
 #. :src: bpy.types.UV_OT_smart_project.island_margin
 msgid "Island Margin"
@@ -92803,7 +92803,7 @@ msgstr "Hải Đảo Tĩnh"
 
 #. :src: bpy.types.UV_OT_stitch.static_island
 msgid "Island that stays in place when stitching islands"
-msgstr "Hải đảo sẽ nằm nguyên tại vị trí khi chắp vá các hải đảo"
+msgstr "Hải đảo sẽ nằm nguyên tại vị trí khi đính vá các hải đảo"
 
 #. :src: bpy.types.UV_OT_stitch.stored_mode
 msgid "Stored Operation Mode"
