@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 20:06+0000\n"
+"PO-Revision-Date: 2026-11-02 20:08+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -103218,7 +103218,7 @@ msgstr "Hệ số nhân cho tần số phân hóa của cảnh (nằm trong bả
 
 #. :src: bpy.types.CyclesObjectSettings.is_holdout
 msgid "Render objects as a holdout or matte, creating a hole in the image with zero alpha, to fill out in compositing with real footage or another render"
-msgstr "Kết xuất các vật thể dưới dạng Giữ Chỗ [holdout] hoặc lớp lồng, tạo ra một vùng trống có giá trị alpha bằng 0 trên hình ảnh để lấp đầy bằng cảnh quay thực hoặc một hình ảnh kết xuất khác trong quá trình tổng hợp hình ảnh"
+msgstr "Kết xuất các vật thể dưới dạng giữ chỗ [holdout] hoặc lớp lồng [matte], tạo ra một vùng trống có giá trị alpha bằng 0 trên hình ảnh để lấp đầy bằng cảnh quay thực hoặc một hình ảnh kết xuất khác trong quá trình tổng hợp hình ảnh"
 
 #. :src: bpy.types.CyclesObjectSettings.is_shadow_catcher
 msgid "Shadow Catcher"
@@ -103226,7 +103226,7 @@ msgstr "Vật Bắt Bóng Tối"
 
 #. :src: bpy.types.CyclesObjectSettings.is_shadow_catcher
 msgid "Only render shadows on this object, for compositing renders into real footage"
-msgstr "Chỉ kết xuất bóng tối cho đối tượng này, để tổng hợp các bản kết xuất vào đoạn phim thật"
+msgstr "Duy kết xuất bóng tối cho đối tượng này, để tổng hợp các bản kết xuất vào đoạn phim thật"
 
 #. :src: bpy.types.CyclesObjectSettings.motion_steps
 msgid "Motion Steps"
@@ -103255,11 +103255,11 @@ msgstr "Dùng sự phân hóa tùy ứng trong thời gian kết xuất"
 #. :src: bpy.types.CyclesObjectSettings.use_camera_cull
 #. :src: bpy.types.CyclesRenderSettings.use_camera_cull
 msgid "Use Camera Cull"
-msgstr "Loại Bỏ trong Máy Quay Phim"
+msgstr "Loại Bỏ theo Máy Quay Phim"
 
 #. :src: bpy.types.CyclesObjectSettings.use_camera_cull
 msgid "Allow this object and its duplicators to be culled by camera space culling"
-msgstr "Cho phép đối tượng này và các bộ sao chép của nó bị loại trừ bởi quá trình lọc bỏ trong không gian máy quay phim"
+msgstr "Cho phép đối tượng này và các bộ sao chép của nó bị loại bỏ theo không gian máy quay phim"
 
 #. :src: bpy.types.CyclesObjectSettings.use_deform_motion
 msgid "Use Deformation Motion"
@@ -103276,7 +103276,7 @@ msgstr "Loại Bỏ theo Khoảng Cách"
 
 #. :src: bpy.types.CyclesObjectSettings.use_distance_cull
 msgid "Allow this object and its duplicators to be culled by distance from camera"
-msgstr "Cho phép đối tượng này và các máy sao chép của nó bị loại bỏ bởi khoảng cách từ máy quay phim"
+msgstr "Cho phép đối tượng này và các bộ sao chép của nó bị loại bỏ bởi khoảng cách từ máy quay phim"
 
 #. :src: bpy.types.CyclesObjectSettings.use_motion_blur
 msgid "Use Motion Blur"
@@ -103340,17 +103340,17 @@ msgstr "Lọc nhiễu ánh bóng bẩy gián tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_neighbor_frames
 msgid "Neighbor Frames"
-msgstr "Bức Kề"
+msgstr "Khung Hình Liền Kề"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_neighbor_frames
 msgid "Number of neighboring frames to use for denoising animations (more frames produce smoother results at the cost of performance)"
-msgstr "Số lượng bức kề để dùng cho giảm nhiễu hoạt hình (bức càng nhiều kết qủa càng mịn nhưng giảm hiệu suất)"
+msgstr "Số khung hình liền kề sử dụng để khử nhiễu hoạt họa (nhiều khung hình hơn cho kết quả mịn hơn nhưng sẽ làm giảm hiệu suất hoạt động)"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_openimagedenoise_input_passes
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_optix_input_passes
 #: scripts/addons/cycles/ui.py:292
 msgid "Input Passes"
-msgstr "Vòng Ngõ Vào"
+msgstr "Các Lượt Đầu Vào"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_openimagedenoise_input_passes
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_optix_input_passes
@@ -103362,7 +103362,7 @@ msgstr "Các lượt sử dụng bởi trình khử nhiễu để phân định 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_optix_input_passes:'RGB'
 #. :src: bpy.types.CyclesRenderSettings.preview_denoising_input_passes:'RGB'
 msgid "Use only color as input"
-msgstr "Chỉ dùng màu làm ngõ vào"
+msgstr "Chỉ sử dụng màu làm đầu vào"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_openimagedenoise_input_passes:'RGB_ALBEDO'
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_optix_input_passes:'RGB_ALBEDO'
@@ -103374,7 +103374,7 @@ msgstr "Màu + Suất Phản Chiếu"
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_optix_input_passes:'RGB_ALBEDO'
 #. :src: bpy.types.CyclesRenderSettings.preview_denoising_input_passes:'RGB_ALBEDO'
 msgid "Use color and albedo data as input"
-msgstr "Dùng màu và suất phản chiếu cho ngõ vào"
+msgstr "Sử dụng dữ liệu màu và suất phản chiếu làm đầu vào"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_openimagedenoise_input_passes:'RGB_ALBEDO_NORMAL'
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_optix_input_passes:'RGB_ALBEDO_NORMAL'
@@ -103386,7 +103386,7 @@ msgstr "Màu + Suất Phản Chiếu + Pháp Tuyến"
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_optix_input_passes:'RGB_ALBEDO_NORMAL'
 #. :src: bpy.types.CyclesRenderSettings.preview_denoising_input_passes:'RGB_ALBEDO_NORMAL'
 msgid "Use color, albedo and normal data as input"
-msgstr "Dùng màu, suất phản chiếu và pháp tuyến cho ngõ vào"
+msgstr "Sử dụng dữ liệu màu, suất phản chiếu và pháp tuyến làm đầu vào"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_radius
 msgid "Denoising Radius"
@@ -103394,7 +103394,7 @@ msgstr "Bán Kính Lọc Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_radius
 msgid "Size of the image area that's used to denoise a pixel (higher values are smoother, but might lose detail and are slower)"
-msgstr "Cỡ diện tích hình ảnh dùng để lọc nhiễu một điểm ảnh (giá trị cao hơn thì mềm mại hơn, song có thể gây mất chi tiết và chậm hơn)"
+msgstr "Kích thước của vùng hình ảnh dùng để lọc nhiễu một điểm ảnh (giá trị cao hơn thì mềm mại hơn, song có thể gây mất chi tiết và chậm hơn)"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_relative_pca
 msgid "Relative Filter"
@@ -103406,7 +103406,7 @@ msgstr "Khi xóa các điểm ảnh không chứa thông tin, dùng giới hạn
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_store_passes
 msgid "Store Denoising Passes"
-msgstr "Lưu các lượt lọc nhiễu"
+msgstr "Lưu các Lượt Lọc Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_store_passes
 msgid "Store the denoising feature passes and the noisy image. The passes adapt to the denoiser selected for rendering"
@@ -103418,7 +103418,7 @@ msgstr "Cường Độ Lọc Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_strength
 msgid "Controls neighbor pixel weighting for the denoising filter (lower values preserve more detail, but aren't as smooth)"
-msgstr "Khống chế trọng lượng của các điểm ảnh kề cạnh cho bộ lọc nhiễu (giá trị thấp hơn sẽ duy trì được nhiều chi tiết hơn, song không được mịn màng)"
+msgstr "Khống chế trọng số của các điểm ảnh kề cạnh cho bộ lọc nhiễu (giá trị thấp hơn sẽ duy trì được nhiều chi tiết hơn, song không được mịn màng)"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_transmission_direct
 #. :src: bpy.types.CyclesView3DShadingSettings.render_pass:'TRANSMISSION_DIRECT'
@@ -103429,7 +103429,7 @@ msgstr "Truyền Xạ Trực Tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_transmission_direct
 msgid "Denoise the direct transmission lighting"
-msgstr "Lọc nhiễu ánh sáng truyền trực tiếp"
+msgstr "Lọc nhiễu ánh sáng truyền xạ trực tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_transmission_indirect
 #. :src: bpy.types.CyclesView3DShadingSettings.render_pass:'TRANSMISSION_INDIRECT'
@@ -103476,11 +103476,11 @@ msgstr "Lưu lượt Thông Tin Điều Tra về các Bật Nẩy của Tia Xạ
 
 #. :src: bpy.types.CyclesRenderLayerSettings.pass_debug_render_time
 msgid "Debug Render Time"
-msgstr "Sửa Sai Lầm Thời Gian Kết Xuất"
+msgstr "Điều Tra Thời Gian Kết Xuất"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.pass_debug_render_time
 msgid "Render time in milliseconds per sample and pixel"
-msgstr "Thời gain kết xuất (mili giây) cho mỗi mẫu vật và điểm ảnh"
+msgstr "Thời gian kết xuất (mili giây) cho mỗi mẫu vật và điểm ảnh"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.pass_debug_sample_count
 msgid "Debug Sample Count"
@@ -103488,7 +103488,7 @@ msgstr "Điều Tra về Lượng Mẫu Vật"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.pass_debug_sample_count
 msgid "Number of samples/camera rays per pixel"
-msgstr "Số lượng mẫu/tia máy quay phim cho mỗi điểm ảnh"
+msgstr "Số lượng mẫu vật/tia máy quay phim cho mỗi điểm ảnh"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.use_denoising
 #. :src: bpy.types.CyclesRenderSettings.use_denoising
@@ -103533,7 +103533,7 @@ msgstr "Lượng Mẫu Vật Tùy Ứng Tối Thiểu"
 
 #. :src: bpy.types.CyclesRenderSettings.adaptive_min_samples
 msgid "Minimum AA samples for adaptive sampling, to discover noisy features before stopping sampling. Zero for automatic setting based on number of AA samples"
-msgstr "Số lượng mẫu tối thiểu cho kiểu mẫu ứng phó, cho phát hiện đặc trưng nhiễu trước nghỉ lấy mẫu. Đặt = 0 cho cài đặt tự động cơ sở số lượng mẫu chống răng cưa"
+msgstr "Lượng mẫu vật khử răng cưa tối thiểu cho quá trình lấy mẫu vật tùy ứng, nhằm phát hiện những nét đặc trưng bị nhiễu trước khi ngừng lấy mẫu vật. Đặt bằng 0 để tự động sắp đặt dựa trên số lượng mẫu vật khử răng cưa"
 
 #. :src: bpy.types.CyclesRenderSettings.adaptive_threshold
 msgid "Adaptive Sampling Threshold"
