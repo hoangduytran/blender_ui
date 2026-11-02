@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-02 21:48+0000\n"
+"PO-Revision-Date: 2026-11-02 21:55+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -7101,14 +7101,14 @@ msgstr "Trạng thái của tầm nhìn"
 #. :src: bpy.types.BezierSplinePoint.radius
 #. :src: bpy.types.SplinePoint.radius
 msgid "Bevel Radius"
-msgstr "Bán Kính Bo Tròn"
+msgstr "Bán Kính Bo Vát"
 
 #. :src: bpy.types.BezierSplinePoint.radius
 #. :src: bpy.types.ShapeKeyBezierPoint.radius
 #. :src: bpy.types.ShapeKeyCurvePoint.radius
 #. :src: bpy.types.SplinePoint.radius
 msgid "Radius for beveling"
-msgstr "Bán kính để bo tròn"
+msgstr "Bán kính để bo vát"
 
 #. :src: bpy.types.BezierSplinePoint.select_control_point
 #. :src: bpy.types.GPencilEditCurvePoint.select_control_point
@@ -40675,11 +40675,11 @@ msgstr "Khối dữ liệu lưu trữ các đường cong, chốt trục, và NU
 #. :src: bpy.types.Curve.bevel_depth
 #. :src: bpy.types.GPENCIL_OT_convert.bevel_depth
 msgid "Bevel Depth"
-msgstr "Độ Sâu Bo Tròn"
+msgstr "Độ Sâu Bo Vát"
 
 #. :src: bpy.types.Curve.bevel_depth
 msgid "Radius of the bevel geometry, not including extrusion"
-msgstr "Bán kính hình học bo tròn, không bao gồm đẩy trồi"
+msgstr "Bán kính hình học bo vát, không bao gồm đẩy trồi"
 
 #. :src: bpy.types.Curve.bevel_factor_end
 msgid "Geometry End Factor"
@@ -40730,11 +40730,11 @@ msgstr "Xác định điểm hình học đường cong bắt đầu từ đâu 
 
 #. :src: bpy.types.Curve.bevel_mode
 msgid "Bevel Mode"
-msgstr "Chế Độ Bo Tròn"
+msgstr "Chế Độ Bo Vát"
 
 #. :src: bpy.types.Curve.bevel_mode
 msgid "Determine how to build the curve's bevel geometry"
-msgstr "Xác định phương pháp tạo dựng hình học bo tròn của đường cong"
+msgstr "Xác định phương pháp tạo dựng hình học bo vát của đường cong"
 
 #. :src: bpy.types.Curve.bevel_mode:'ROUND'
 #. :src: bpy.types.FreestyleLineStyle.caps:'ROUND'
@@ -40745,11 +40745,11 @@ msgstr "Tròn"
 
 #. :src: bpy.types.Curve.bevel_mode:'ROUND'
 msgid "Use circle for the section of the curve's bevel geometry"
-msgstr "Sử dụng hình tròn làm mặt cắt cho hình học bo tròn của đường cong"
+msgstr "Sử dụng hình tròn làm mặt cắt cho hình học bo vát của đường cong"
 
 #. :src: bpy.types.Curve.bevel_mode:'OBJECT'
 msgid "Use an object for the section of the curve's bevel geometry segment"
-msgstr "Sử dụng một đối tượng làm mặt cắt cho phân đoạn hình học bo tròn của đường cong"
+msgstr "Sử dụng một đối tượng làm mặt cắt cho phân đoạn hình học bo vát của đường cong"
 
 #. :src: bpy.types.Curve.bevel_mode:'PROFILE'
 #. :src: bpy.types.BevelModifier.profile
@@ -40763,15 +40763,15 @@ msgstr "Tiết Diện"
 
 #. :src: bpy.types.Curve.bevel_mode:'PROFILE'
 msgid "Use a custom profile for each quarter of curve's bevel geometry"
-msgstr "Sử dụng một mặt cắt cho mỗi phần tư hình học bo tròn của đường cong"
+msgstr "Sử dụng một mặt cắt cho mỗi phần tư hình học bo vát của đường cong"
 
 #. :src: bpy.types.Curve.bevel_object
 msgid "Bevel Object"
-msgstr "Đối Tượng Bo Tròn"
+msgstr "Đối Tượng Bo Vát"
 
 #. :src: bpy.types.Curve.bevel_object
 msgid "The name of the Curve object that defines the bevel shape"
-msgstr "Tên đối tượng Đường Cong xác định hình dạng bo tròn"
+msgstr "Tên đối tượng Đường Cong xác định hình dạng bo vát"
 
 #. :src: bpy.types.Curve.bevel_profile
 #. :src: bpy.types.BevelModifier.custom_profile
@@ -40785,11 +40785,11 @@ msgstr "Đường dẫn cho mặt cắt tùy chọn"
 #. :src: bpy.types.Curve.bevel_resolution
 #. :src: bpy.types.GPENCIL_OT_convert.bevel_resolution
 msgid "Bevel Resolution"
-msgstr "Độ Phân Giải Bo Tròn"
+msgstr "Độ Phân Giải Bo Vát"
 
 #. :src: bpy.types.Curve.bevel_resolution
 msgid "The number of segments in each quarter-circle of the bevel"
-msgstr "Số phân đoạn trong mỗi phần tư hình tròn của hình bo tròn"
+msgstr "Số phân đoạn trong mỗi phần tư hình tròn của hình bo vát"
 
 #. :src: bpy.types.Curve.cycles
 #. :src: bpy.types.Mesh.cycles
@@ -40938,7 +40938,7 @@ msgstr "Nhân bán kính của điểm chốt trục với bán kính vuốt tho
 
 #. :src: bpy.types.Curve.taper_radius_mode:'ADD'
 msgid "Add the radius of the bevel point to the taper radius"
-msgstr "Thêm bán kính của điểm bo tròn vào bán kính vuốt thon"
+msgstr "Thêm bán kính của điểm bo vát vào bán kính vuốt thon"
 
 #. :src: bpy.types.Curve.texspace_location
 #. :src: bpy.types.Mesh.texspace_location
@@ -41013,7 +41013,7 @@ msgstr "Bịt Kín Đầu"
 
 #. :src: bpy.types.Curve.use_fill_caps
 msgid "Fill caps for beveled curves"
-msgstr "Bịt kín đầu các đường cong bo tròn"
+msgstr "Bịt kín đầu các đường cong bo vát"
 
 #. :src: bpy.types.Curve.use_map_taper
 msgid "Map Taper"
@@ -41021,7 +41021,7 @@ msgstr "Ánh Xạ Vuốt Thon"
 
 #. :src: bpy.types.Curve.use_map_taper
 msgid "Map effect of the taper object to the beveled part of the curve"
-msgstr "Ánh xạ ảnh hưởng của đối tượng vuốt thon vào phần bo tròn của đường cong"
+msgstr "Ánh xạ ảnh hưởng của đối tượng vuốt thon vào phần bo vát của đường cong"
 
 #. :src: bpy.types.Curve.use_path
 #. :src: bpy.types.ParticleSettings.render_type:'PATH'
@@ -59688,7 +59688,7 @@ msgstr "Kiến tạo các bản sao của hình dạng đồng dịch chuyển"
 #: scripts/startup/bl_ui/space_view3d.py:7474
 #: source/blender/modifiers/intern/MOD_bevel.cc:408
 msgid "Bevel"
-msgstr "Bo Tròn"
+msgstr "Bo Vát"
 
 #. :src: bpy.types.Modifier.type:'BEVEL'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'BEVEL'
@@ -60341,11 +60341,11 @@ msgstr "Hợp nhất các điểm đỉnh trong bản sao đầu tiên và bản
 
 #. :src: bpy.types.BevelModifier
 msgid "Bevel Modifier"
-msgstr "Bộ Điều Chỉnh Bo Tròn"
+msgstr "Bộ Điều Chỉnh Bo Vát"
 
 #. :src: bpy.types.BevelModifier
 msgid "Bevel modifier to make edges and vertices more rounded"
-msgstr "Bộ điều chỉnh bo tròn để làm cho các cạnh và các điểm đỉnh được tròn hơn"
+msgstr "Bộ điều chỉnh bo vát để làm cho các cạnh và các điểm đỉnh được tròn hơn"
 
 #. :src: bpy.types.BevelModifier.affect
 #. :src: bpy.types.MESH_OT_bevel.affect
@@ -60377,7 +60377,7 @@ msgstr "Duy tác động các cạnh mà thôi"
 
 #. :src: bpy.types.BevelModifier.angle_limit
 msgid "Angle above which to bevel edges"
-msgstr "Bo tròn các cạnh có góc độ cao hơn giá trị góc độ này"
+msgstr "Bo vát các cạnh có góc độ cao hơn giá trị góc độ này"
 
 #. :src: bpy.types.BevelModifier.custom_profile
 msgid "The path for the custom profile"
@@ -60447,19 +60447,19 @@ msgstr "Phương Pháp Hạn Chế"
 
 #. :src: bpy.types.BevelModifier.limit_method:'NONE'
 msgid "Bevel the entire mesh by a constant amount"
-msgstr "Bo tròn toàn bộ khung lưới với một lượng bất biến"
+msgstr "Bo vát toàn bộ khung lưới với một lượng bất biến"
 
 #. :src: bpy.types.BevelModifier.limit_method:'ANGLE'
 msgid "Only bevel edges with sharp enough angles between faces"
-msgstr "Chỉ bo tròn các cạnh với góc gập giữa các mặt đủ nhọn mà thôi"
+msgstr "Chỉ bo vát các cạnh với góc gập giữa các mặt đủ nhọn mà thôi"
 
 #. :src: bpy.types.BevelModifier.limit_method:'WEIGHT'
 msgid "Use bevel weights to determine how much bevel is applied in edge mode"
-msgstr "Sử dụng trọng số bo tròn để xác định lượng bo tròn được áp dụng trong chế độ cạnh là bao nhiêu"
+msgstr "Sử dụng trọng số bo vát để xác định lượng bo vát được áp dụng trong chế độ cạnh là bao nhiêu"
 
 #. :src: bpy.types.BevelModifier.limit_method:'VGROUP'
 msgid "Use vertex group weights to select whether vertex or edge is beveled"
-msgstr "Sử dụng trọng số nhóm điểm đỉnh để quyết định bo tròn điểm đỉnh hay cạnh"
+msgstr "Sử dụng trọng số nhóm điểm đỉnh để quyết định bo vát điểm đỉnh hay cạnh"
 
 #. :src: bpy.types.BevelModifier.loop_slide
 #. :src: bpy.types.MESH_OT_bevel.loop_slide
@@ -60479,7 +60479,7 @@ msgstr "Đánh Dấu Đường Khâu"
 #. :src: bpy.types.BevelModifier.mark_seam
 #. :src: bpy.types.MESH_OT_bevel.mark_seam
 msgid "Mark Seams along beveled edges"
-msgstr "Đánh dấu các Đường Khâu dọc theo các cạnh bo tròn"
+msgstr "Đánh dấu các Đường Khâu dọc theo các cạnh bo vát"
 
 #. :src: bpy.types.BevelModifier.mark_sharp
 #. :src: bpy.types.MESH_OT_bevel.mark_sharp
@@ -60490,7 +60490,7 @@ msgstr "Đánh Dấu là Sắc Nhọn"
 #. :src: bpy.types.BevelModifier.mark_sharp
 #. :src: bpy.types.MESH_OT_bevel.mark_sharp
 msgid "Mark beveled edges as sharp"
-msgstr "Đánh dấu các cạnh bo tròn là sắc nhọn"
+msgstr "Đánh dấu các cạnh bo vát là sắc nhọn"
 
 #. :src: bpy.types.BevelModifier.material
 msgid "Material index of generated faces, -1 for automatic"
@@ -60588,7 +60588,7 @@ msgstr "Lượng cung cấp là chiều rộng của mặt mới"
 #. :src: bpy.types.BevelModifier.offset_type:'DEPTH'
 #. :src: bpy.types.MESH_OT_bevel.offset_type:'DEPTH'
 msgid "Amount is perpendicular distance from original edge to bevel face"
-msgstr "Lượng cung cấp là khoảng cách vuông góc từ cạnh gốc đến mặt bo tròn"
+msgstr "Lượng cung cấp là khoảng cách vuông góc từ cạnh gốc đến mặt bo vát"
 
 #. :src: bpy.types.BevelModifier.offset_type:'PERCENT'
 #. :src: bpy.types.MESH_OT_bevel.offset_type:'PERCENT'
@@ -60619,7 +60619,7 @@ msgstr "Thể Loại Mặt Cắt"
 #. :src: bpy.types.BevelModifier.profile_type
 #. :src: bpy.types.MESH_OT_bevel.profile_type
 msgid "The type of shape used to rebuild a beveled section"
-msgstr "Thể loại hình dạng sử dụng để tái dựng một bộ phận đã được bo tròn"
+msgstr "Thể loại hình dạng sử dụng để tái dựng một bộ phận đã được bo vát"
 
 #. :src: bpy.types.BevelModifier.profile_type:'SUPERELLIPSE'
 #. :src: bpy.types.MESH_OT_bevel.profile_type:'SUPERELLIPSE'
@@ -60693,7 +60693,7 @@ msgstr "Cắt bỏ tại đầu cuối của mỗi mặt cắt trước điểm 
 #. :src: bpy.types.BevelModifier.width
 #. :src: bpy.types.MESH_OT_bevel.offset
 msgid "Bevel amount"
-msgstr "Lượng bo tròn"
+msgstr "Lượng bo vát"
 
 #. :src: bpy.types.BevelModifier.width_pct
 #. :src: bpy.types.MESH_OT_bevel.offset_pct
@@ -60703,7 +60703,7 @@ msgstr "Phần Trăm của Chiều Rộng"
 #. :src: bpy.types.BevelModifier.width_pct
 #. :src: bpy.types.MESH_OT_bevel.offset_pct
 msgid "Bevel amount for percentage method"
-msgstr "Lượng bo tròn dành cho phương pháp phần trăm"
+msgstr "Lượng bo vát dành cho phương pháp phần trăm"
 
 #. :src: bpy.types.BooleanModifier
 msgid "Boolean Modifier"
@@ -61167,7 +61167,7 @@ msgstr "Thuyên chuyển các giá trị của nếp gấp phân hóa"
 #. :src: bpy.types.TRANSFORM_OT_transform.mode:'BWEIGHT'
 #: source/blender/editors/transform/transform_mode_customdata.cc:144
 msgid "Bevel Weight"
-msgstr "Trọng Số Bo Tròn"
+msgstr "Trọng Số Bo Vát"
 
 #. :src: bpy.types.DataTransferModifier.data_types_edges:'BEVEL_WEIGHT_EDGE'
 #. :src: bpy.types.DataTransferModifier.data_types_verts:'BEVEL_WEIGHT_VERT'
@@ -61176,7 +61176,7 @@ msgstr "Trọng Số Bo Tròn"
 #. :src: bpy.types.OBJECT_OT_datalayout_transfer.data_type:'BEVEL_WEIGHT_VERT'
 #. :src: bpy.types.OBJECT_OT_datalayout_transfer.data_type:'BEVEL_WEIGHT_EDGE'
 msgid "Transfer bevel weights"
-msgstr "Thuyên chuyển trọng số bo tròn"
+msgstr "Thuyên chuyển trọng số bo vát"
 
 #. :src: bpy.types.DataTransferModifier.data_types_edges:'FREESTYLE_EDGE'
 #. :src: bpy.types.RENDER_PT_freestyle
@@ -64398,11 +64398,11 @@ msgstr "Kiến tạo nên một lớp da bọc đặc kín, bù trừ cho các g
 
 #. :src: bpy.types.SolidifyModifier.bevel_convex
 msgid "Bevel Convex"
-msgstr "Bo Tròn Lồi"
+msgstr "Bo Vát Lồi"
 
 #. :src: bpy.types.SolidifyModifier.bevel_convex
 msgid "Edge bevel weight to be added to outside edges"
-msgstr "Trọng số bo tròn cạnh sẽ được thêm vào các cạnh ở bên ngoài"
+msgstr "Trọng số bo vát cạnh sẽ được thêm vào các cạnh ở bên ngoài"
 
 #. :src: bpy.types.SolidifyModifier.edge_crease_inner
 msgid "Inner Crease"
@@ -86444,7 +86444,7 @@ msgstr "Đặt Bán Kính Đường Cong"
 
 #. :src: bpy.types.CURVE_OT_radius_set
 msgid "Set per-point radius which is used for bevel tapering"
-msgstr "Đặt bán kính cho mỗi điểm để sử dụng cho quá trình vuốt thon bo tròn"
+msgstr "Đặt bán kính cho mỗi điểm để sử dụng cho quá trình vuốt thon bo vát"
 
 #. :src: bpy.types.CURVE_OT_reveal
 msgid "Reveal hidden control points"
@@ -96620,15 +96620,15 @@ msgstr "Giới hạn góc"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_MESH', 'builtin.bevel'
 msgctxt "Operator"
 msgid "Bevel"
-msgstr "Bo Tròn"
+msgstr "Bo Vát"
 
 #. :src: bpy.types.MESH_OT_bevel
 msgid "Cut into selected items at an angle to create bevel or chamfer"
-msgstr "Cắt vào các phần tử đã chọn theo một góc độ để kiến tạo hình bo tròn hoặc hình vê bo cạnh"
+msgstr "Cắt vào các phần tử đã chọn theo một góc độ để kiến tạo hình bo vát hoặc hình vê bo cạnh"
 
 #. :src: bpy.types.MESH_OT_bevel.clamp_overlap
 msgid "Do not allow beveled edges/vertices to overlap each other"
-msgstr "Không cho phép các cạnh/điểm đỉnh bo tròn đè gối lên nhau"
+msgstr "Không cho phép các cạnh/điểm đỉnh bo vát đè gối lên nhau"
 
 #. :src: bpy.types.MESH_OT_bevel.face_strength_mode
 msgid "Face Strength Mode"
@@ -96648,11 +96648,11 @@ msgstr "Ưu tiên trượt đẩy dọc theo các cạnh hơn là giữ chiều 
 
 #. :src: bpy.types.MESH_OT_bevel.material
 msgid "Material for bevel faces (-1 means use adjacent faces)"
-msgstr "Nguyên vật liệu dành cho các mặt bo tròn (-1 nghĩa là dùng các mặt tiếp giáp)"
+msgstr "Nguyên vật liệu dành cho các mặt bo vát (-1 nghĩa là dùng các mặt tiếp giáp)"
 
 #. :src: bpy.types.MESH_OT_bevel.offset_type
 msgid "The method for determining the size of the bevel"
-msgstr "Phương pháp để xác định kích thước của cạnh vát/bo tròn"
+msgstr "Phương pháp để xác định kích thước của cạnh vát/bo vát"
 
 #. :src: bpy.types.MESH_OT_bevel.profile
 msgid "Controls profile shape (0.5 = round)"
@@ -99358,7 +99358,7 @@ msgstr "Nếp Gấp"
 #. :src: bpy.types.MESH_OT_select_similar.type:'EDGE_BEVEL'
 msgctxt "Mesh"
 msgid "Bevel"
-msgstr "Bo Tròn"
+msgstr "Bo Vát"
 
 #. :src: bpy.types.MESH_OT_select_similar.type:'EDGE_SEAM'
 msgctxt "Mesh"
@@ -99502,7 +99502,7 @@ msgstr "Nhãn Nếp Gấp"
 #. :src: bpy.types.MESH_OT_shortest_path_pick.edge_mode:'BEVEL'
 #. :src: bpy.types.MESH_OT_shortest_path_select.edge_mode:'BEVEL'
 msgid "Tag Bevel"
-msgstr "Nhãn Bo Tròn"
+msgstr "Nhãn Bo Vát"
 
 #. :src: bpy.types.MESH_OT_shortest_path_pick.edge_mode:'FREESTYLE'
 #. :src: bpy.types.MESH_OT_shortest_path_select.edge_mode:'FREESTYLE'
@@ -112141,11 +112141,11 @@ msgstr "Kiến tạo các Tập Hợp Mặt dùng các Nếp Gấp Cạnh làm r
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'BEVEL_WEIGHT'
 msgid "Face Sets from Bevel Weight"
-msgstr "Tập Hợp Mặt từ Trọng Số Bo Tròn"
+msgstr "Tập Hợp Mặt từ Trọng Số Bo Vát"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'BEVEL_WEIGHT'
 msgid "Create Face Sets using Bevel Weights as boundaries"
-msgstr "Kiến tạo các Tập Hợp Mặt dùng các Trọng Số Bo Tròn làm ranh giới"
+msgstr "Kiến tạo các Tập Hợp Mặt dùng các Trọng Số Bo Vát làm ranh giới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'SHARP_EDGES'
 msgid "Face Sets from Sharp Edges"
@@ -115243,11 +115243,11 @@ msgstr "Xóa định hướng của biến hóa"
 #. :src: bpy.types.TRANSFORM_OT_edge_bevelweight
 msgctxt "Operator"
 msgid "Edge Bevel Weight"
-msgstr "Trọng Số Bo Tròn Cạnh"
+msgstr "Trọng Số Bo Vát Cạnh"
 
 #. :src: bpy.types.TRANSFORM_OT_edge_bevelweight
 msgid "Change the bevel weight of edges"
-msgstr "Đổi trọng số bo tròn của các cạnh"
+msgstr "Đổi trọng số bo vát của các cạnh"
 
 #. :src: bpy.types.TRANSFORM_OT_edge_crease
 msgctxt "Operator"
@@ -141628,7 +141628,7 @@ msgstr "Bắt các bề mặt nurb này khớp với các điểm kết trong h�
 
 #. :src: bpy.types.Spline.use_smooth
 msgid "Smooth the normals of the surface or beveled curve"
-msgstr "Làm mịn pháp tuyến của bề mặt hoặc đường cong được bo tròn"
+msgstr "Làm mịn pháp tuyến của bề mặt hoặc đường cong được bo vát"
 
 #. :src: bpy.types.SplineBezierPoints
 #, fuzzy
@@ -143018,7 +143018,7 @@ msgstr "Điểm Chọn Cuối Cùng"
 #. :src: bpy.types.ThemeImageEditor.vertex_bevel
 #. :src: bpy.types.ThemeView3D.vertex_bevel
 msgid "Vertex Bevel"
-msgstr "Bo Tròn Điểm Đỉnh"
+msgstr "Bo Vát Điểm Đỉnh"
 
 #. :src: bpy.types.ThemeGraphEditor.vertex_select
 #. :src: bpy.types.ThemeImageEditor.vertex_select
@@ -144068,7 +144068,7 @@ msgstr "Ranh Giới Cắt Xén"
 
 #. :src: bpy.types.ThemeView3D.edge_bevel
 msgid "Edge Bevel"
-msgstr "Bo Tròn Cạnh"
+msgstr "Bo Vát Cạnh"
 
 #. :src: bpy.types.ThemeView3D.edge_crease
 msgctxt "WindowManager"
@@ -145833,11 +145833,11 @@ msgstr "Hiển thị pháp tuyến của đường cong 3D trong Chế Độ Bi�
 
 #. :src: bpy.types.View3DOverlay.show_edge_bevel_weight
 msgid "Display Bevel Weights"
-msgstr "Hiển Thị Trọng Lượng Bo Tròn/Vát"
+msgstr "Hiển Thị Trọng Lượng Bo Vát/Vát"
 
 #. :src: bpy.types.View3DOverlay.show_edge_bevel_weight
 msgid "Display weights created for the Bevel modifier"
-msgstr "Hiển thị trọng lượng đã kiến tạo cho bộ điều chỉnh Bo Tròn/Vát"
+msgstr "Hiển thị trọng lượng đã kiến tạo cho bộ điều chỉnh Bo Vát/Vát"
 
 #. :src: bpy.types.View3DOverlay.show_edge_crease
 msgid "Display Creases"
@@ -148535,12 +148535,12 @@ msgstr "Công Cụ Góc Nhìn 3D: Biên Soạn Khung Lưới, Cắt Nội Các M
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Edit Mesh, Bevel"
-msgstr "Công Cụ Góc Nhìn 3D: Biên Soạn Khung Lưới, Bo Tròn"
+msgstr "Công Cụ Góc Nhìn 3D: Biên Soạn Khung Lưới, Bo Vát"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Edit Mesh, Bevel (fallback)"
-msgstr "Công Cụ Góc Nhìn 3D: Biên Soạn Khung Lưới, Bo Tròn (dự bị)"
+msgstr "Công Cụ Góc Nhìn 3D: Biên Soạn Khung Lưới, Bo Vát (dự bị)"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
 msgctxt "WindowManager"
@@ -149437,15 +149437,15 @@ msgstr "Lựa chọn phần tử khung lưới đang hoạt động và sử d�
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY
 msgctxt "WindowManager"
 msgid "Bevel Modal Map"
-msgstr "Ánh Xạ Mô Thái Bo Tròn"
+msgstr "Ánh Xạ Mô Thái Bo Vát"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'CANCEL'
 msgid "Cancel bevel"
-msgstr "Hủy bo tròn"
+msgstr "Hủy bo vát"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'CONFIRM'
 msgid "Confirm bevel"
-msgstr "Chấp thuận bo tròn"
+msgstr "Chấp thuận bo vát"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'VALUE_OFFSET'
 msgctxt "WindowManager"
@@ -161214,7 +161214,7 @@ msgstr "Theo các Nếp Gấp"
 #: scripts/startup/bl_ui/space_view3d.py:4147
 msgctxt "Operator"
 msgid "By Edge Bevel Weight"
-msgstr "Theo Trọng Lượng Bo Tròn Cạnh"
+msgstr "Theo Trọng Lượng Bo Vát Cạnh"
 
 #: scripts/startup/bl_ui/space_view3d.py:4150
 msgctxt "Operator"
@@ -161967,13 +161967,13 @@ msgstr "Mở Gói UV cho Các Mặt"
 #: scripts/startup/bl_ui/space_view3d.py:4863
 msgctxt "Operator"
 msgid "Bevel Vertices"
-msgstr "Bo Tròn Điểm Đỉnh"
+msgstr "Bo Vát Điểm Đỉnh"
 
 #: scripts/startup/bl_ui/space_view3d.py:4704
 #: scripts/startup/bl_ui/space_view3d.py:4919
 msgctxt "Operator"
 msgid "Bevel Edges"
-msgstr "Bo Tròn Cạnh"
+msgstr "Bo Vát Cạnh"
 
 #: scripts/startup/bl_ui/space_view3d.py:4726
 #: scripts/startup/bl_ui/space_view3d.py:4931
@@ -169385,7 +169385,7 @@ msgstr "Không thể áp dụng bộ điều chỉnh mang tính xây dựng trê
 
 #: source/blender/editors/object/object_modifier.cc:1064
 msgid "Applied modifier only changed CV points, not tessellated/bevel vertices"
-msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các Điểm Đỉnh của Đường Cong mà thôi, không tác động đến các điểm đỉnh phân lưới tổ ong/bo tròn"
+msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các Điểm Đỉnh của Đường Cong mà thôi, không tác động đến các điểm đỉnh phân lưới tổ ong/bo vát"
 
 #: source/blender/editors/object/object_modifier.cc:1084
 msgid "Constructive modifiers cannot be applied"

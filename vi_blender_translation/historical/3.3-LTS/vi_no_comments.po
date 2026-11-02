@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-31 12:37+0000\n"
+"PO-Revision-Date: 2026-11-02 21:55+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -1299,10 +1299,10 @@ msgid "Visibility status"
 msgstr "Trạng thái của tầm nhìn"
 
 msgid "Bevel Radius"
-msgstr "Bán Kính Bo Tròn"
+msgstr "Bán Kính Bo Vát"
 
 msgid "Radius for beveling"
-msgstr "Bán kính để bo tròn"
+msgstr "Bán kính để bo vát"
 
 msgid "Control Point selected"
 msgstr "Điểm Điều Khiển đã được chọn"
@@ -15907,10 +15907,10 @@ msgid "Curve data-block storing curves, splines and NURBS"
 msgstr "Khối dữ liệu lưu trữ các đường cong, chốt trục, và NURBS (Non-uniform rational basis spline)"
 
 msgid "Bevel Depth"
-msgstr "Độ Sâu Bo Tròn"
+msgstr "Độ Sâu Bo Vát"
 
 msgid "Radius of the bevel geometry, not including extrusion"
-msgstr "Bán kính hình học bo tròn, không bao gồm đẩy trồi"
+msgstr "Bán kính hình học bo vát, không bao gồm đẩy trồi"
 
 msgid "Geometry End Factor"
 msgstr "Hệ Số Kết Thúc Hình Học"
@@ -15946,28 +15946,28 @@ msgid "Define where along the spline the curve geometry starts (0 for the beginn
 msgstr "Xác định điểm hình học đường cong bắt đầu từ đâu (0 = ở đầu, 1 = ở cuối)"
 
 msgid "Bevel Mode"
-msgstr "Chế Độ Bo Tròn"
+msgstr "Chế Độ Bo Vát"
 
 msgid "Determine how to build the curve's bevel geometry"
-msgstr "Xác định phương pháp tạo dựng hình học bo tròn của đường cong"
+msgstr "Xác định phương pháp tạo dựng hình học bo vát của đường cong"
 
 msgid "Use circle for the section of the curve's bevel geometry"
-msgstr "Sử dụng hình tròn làm mặt cắt cho hình học bo tròn của đường cong"
+msgstr "Sử dụng hình tròn làm mặt cắt cho hình học bo vát của đường cong"
 
 msgid "Use an object for the section of the curve's bevel geometry segment"
-msgstr "Sử dụng một đối tượng làm mặt cắt cho phân đoạn hình học bo tròn của đường cong"
+msgstr "Sử dụng một đối tượng làm mặt cắt cho phân đoạn hình học bo vát của đường cong"
 
 msgid "Profile"
 msgstr "Tiết Diện"
 
 msgid "Use a custom profile for each quarter of curve's bevel geometry"
-msgstr "Sử dụng một mặt cắt cho mỗi phần tư hình học bo tròn của đường cong"
+msgstr "Sử dụng một mặt cắt cho mỗi phần tư hình học bo vát của đường cong"
 
 msgid "Bevel Object"
-msgstr "Đối Tượng Bo Tròn"
+msgstr "Đối Tượng Bo Vát"
 
 msgid "The name of the Curve object that defines the bevel shape"
-msgstr "Tên đối tượng Đường Cong xác định hình dạng bo tròn"
+msgstr "Tên đối tượng Đường Cong xác định hình dạng bo vát"
 
 msgid "Custom Profile Path"
 msgstr "Đường Dẫn Mặt Cắt Tùy Chọn"
@@ -15976,10 +15976,10 @@ msgid "The path for the curve's custom profile"
 msgstr "Đường dẫn cho mặt cắt tùy chọn"
 
 msgid "Bevel Resolution"
-msgstr "Độ Phân Giải Bo Tròn"
+msgstr "Độ Phân Giải Bo Vát"
 
 msgid "The number of segments in each quarter-circle of the bevel"
-msgstr "Số phân đoạn trong mỗi phần tư hình tròn của hình bo tròn"
+msgstr "Số phân đoạn trong mỗi phần tư hình tròn của hình bo vát"
 
 msgid "Cycles Mesh Settings"
 msgstr "Sắp Đặt của Khung Lưới trong Cycles"
@@ -16075,7 +16075,7 @@ msgid "Multiply the radius of the spline point by the taper radius"
 msgstr "Nhân bán kính của điểm chốt trục với bán kính vuốt thon"
 
 msgid "Add the radius of the bevel point to the taper radius"
-msgstr "Thêm bán kính của điểm bo tròn vào bán kính vuốt thon"
+msgstr "Thêm bán kính của điểm bo vát vào bán kính vuốt thon"
 
 msgid "Texture Space Location"
 msgstr "Vị Trí Không Gian Chất Liệu"
@@ -16123,13 +16123,13 @@ msgid "Fill Caps"
 msgstr "Bịt Kín Đầu"
 
 msgid "Fill caps for beveled curves"
-msgstr "Bịt kín đầu các đường cong bo tròn"
+msgstr "Bịt kín đầu các đường cong bo vát"
 
 msgid "Map Taper"
 msgstr "Ánh Xạ Vuốt Thon"
 
 msgid "Map effect of the taper object to the beveled part of the curve"
-msgstr "Ánh xạ ảnh hưởng của đối tượng vuốt thon vào phần bo tròn của đường cong"
+msgstr "Ánh xạ ảnh hưởng của đối tượng vuốt thon vào phần bo vát của đường cong"
 
 msgid "Enable the curve to become a translation path"
 msgstr "Cho phép đường cong trở thành đường dẫn của dịch chuyển tịnh tiến"
@@ -18260,13 +18260,13 @@ msgid "Auto smooth (based on smooth/sharp faces/edges and angle between faces), 
 msgstr "Tự động làm mịn (dựa trên cơ sở các mặt/cạnh mịn/sắc nhọn và góc độ giữa các bề mặt), hoặc dùng dữ liệu pháp tuyến phân tách tùy chỉnh nếu có"
 
 msgid "Store Edge Bevel Weight"
-msgstr "Lưu Trọng Lượng Bo Tròn của Cạnh"
+msgstr "Lưu Trọng Lượng Bo Vát của Cạnh"
 
 msgid "Store Edge Crease"
 msgstr "Lưu Nếp Gấp của Cạnh"
 
 msgid "Store Vertex Bevel Weight"
-msgstr "Lưu Trọng Lượng Bo Tròn Điểm Đỉnh"
+msgstr "Lưu Trọng Lượng Bo Vát Điểm Đỉnh"
 
 msgid "Store Vertex Crease"
 msgstr "Chứa Nhăn Đỉnh"
@@ -25614,10 +25614,10 @@ msgid "Edge in a Mesh data-block"
 msgstr "Cạnh trong khối dữ liệu của Khung Lưới"
 
 msgid "Bevel Weight"
-msgstr "Trọng Lượng Bo Tròn"
+msgstr "Trọng Lượng Bo Vát"
 
 msgid "Weight used by the Bevel modifier"
-msgstr "Trọng lượng bộ điều chỉnh bo tròn sử dụng"
+msgstr "Trọng lượng bộ điều chỉnh bo vát sử dụng"
 
 msgid "Weight used by the Subdivision Surface modifier for creasing"
 msgstr "Trọng lượng mà bộ điều chỉnh Phân Hóa Mặt sẽ sử dụng để tạo nếp gấp"
@@ -26022,7 +26022,7 @@ msgid "Vertex in a Mesh data-block"
 msgstr "Điểm đỉnh trong khối dữ liệu của Khung Lưới"
 
 msgid "Weight used by the Bevel modifier 'Only Vertices' option"
-msgstr "Trọng lượng sử dụng bởi bộ điều chỉnh Bo Tròn/Vát, tùy chọn 'Duy Điểm Đỉnh'"
+msgstr "Trọng lượng sử dụng bởi bộ điều chỉnh Bo Vát/Vát, tùy chọn 'Duy Điểm Đỉnh'"
 
 msgid "Weights for the vertex groups this vertex is member of"
 msgstr "Trọng lượng dành cho các nhóm điểm đỉnh mà điểm đỉnh này là một thành viên của nó"
@@ -26202,7 +26202,7 @@ msgid "Create copies of the shape with offsets"
 msgstr "Kiến Tạo các bản sao của hình dạng với dịch chuyển"
 
 msgid "Bevel"
-msgstr "Bo Tròn"
+msgstr "Bo Vát"
 
 msgid "Generate sloped corners by adding geometry to the mesh's edges or vertices"
 msgstr "Sinh tạo góc vát (dốc nghiêng) bằng cách cho thêm hình học vào các cạnh hoặc điểm đỉnh của khung lưới"
@@ -26502,10 +26502,10 @@ msgid "Add an offset relative to the object's bounding box"
 msgstr "Thêm một dịch chuyển tương đối với khung hộp viền của đối tượng"
 
 msgid "Bevel Modifier"
-msgstr "Bộ Điều Chỉnh Bo Tròn"
+msgstr "Bộ Điều Chỉnh Bo Vát"
 
 msgid "Bevel modifier to make edges and vertices more rounded"
-msgstr "Bộ điều chỉnh bo tròn để làm cho các cạnh và các điểm đỉnh được tròn hơn"
+msgstr "Bộ điều chỉnh bo vát để làm cho các cạnh và các điểm đỉnh được tròn hơn"
 
 msgid "Affect"
 msgstr "Tác Động"
@@ -26520,7 +26520,7 @@ msgid "Affect only edges"
 msgstr "Duy tác động các cạnh mà thôi"
 
 msgid "Angle above which to bevel edges"
-msgstr "Bo tròn các cạnh có góc độ cao hơn giá trị góc độ này"
+msgstr "Bo vát các cạnh có góc độ cao hơn giá trị góc độ này"
 
 msgid "The path for the custom profile"
 msgstr "Đường dẫn cho mặt cắt tùy chọn"
@@ -26559,16 +26559,16 @@ msgid "Limit Method"
 msgstr "Phương Pháp Hạn Chế"
 
 msgid "Bevel the entire mesh by a constant amount"
-msgstr "Bo tròn toàn bộ khung lưới với một lượng bất biến"
+msgstr "Bo vát toàn bộ khung lưới với một lượng bất biến"
 
 msgid "Only bevel edges with sharp enough angles between faces"
-msgstr "Chỉ bo tròn các cạnh với góc gập giữa các mặt đủ nhọn mà thôi"
+msgstr "Chỉ bo vát các cạnh với góc gập giữa các mặt đủ nhọn mà thôi"
 
 msgid "Use bevel weights to determine how much bevel is applied in edge mode"
-msgstr "Dùng trọng lượng bo tròn để xác định lượng bo tròn được áp dụng trong chế độ cạnh là bao nhiêu"
+msgstr "Dùng trọng lượng bo vát để xác định lượng bo vát được áp dụng trong chế độ cạnh là bao nhiêu"
 
 msgid "Use vertex group weights to select whether vertex or edge is beveled"
-msgstr "Dùng trọng lượng nhóm điểm đỉnh để quyết định bo tròn điểm đỉnh hay cạnh"
+msgstr "Dùng trọng lượng nhóm điểm đỉnh để quyết định bo vát điểm đỉnh hay cạnh"
 
 msgid "Loop Slide"
 msgstr "Trượt Đẩy theo Mạch Lưới"
@@ -26580,13 +26580,13 @@ msgid "Mark Seams"
 msgstr "Đánh Dấu Đường Khâu"
 
 msgid "Mark Seams along beveled edges"
-msgstr "Đánh dấu các Đường Khâu dọc theo các cạnh bo tròn"
+msgstr "Đánh dấu các Đường Khâu dọc theo các cạnh bo vát"
 
 msgid "Mark Sharp"
 msgstr "Đánh Dấu là Sắc Nhọn"
 
 msgid "Mark beveled edges as sharp"
-msgstr "Đánh dấu các cạnh bo tròn là sắc nhọn"
+msgstr "Đánh dấu các cạnh bo vát là sắc nhọn"
 
 msgid "Material index of generated faces, -1 for automatic"
 msgstr "Chỉ số nguyên vật liệu của các mặt được sinh tạo, -1 để tự động làm"
@@ -26637,7 +26637,7 @@ msgid "Amount is width of new face"
 msgstr "Lượng cung cấp là chiều rộng của mặt mới"
 
 msgid "Amount is perpendicular distance from original edge to bevel face"
-msgstr "Lượng cung cấp là khoảng cách vuông góc từ cạnh gốc đến mặt bo tròn"
+msgstr "Lượng cung cấp là khoảng cách vuông góc từ cạnh gốc đến mặt bo vát"
 
 msgid "Percent"
 msgstr "Phần Trăm"
@@ -26655,7 +26655,7 @@ msgid "Profile Type"
 msgstr "Thể Loại Mặt Cắt"
 
 msgid "The type of shape used to rebuild a beveled section"
-msgstr "Thể loại hình dạng sử dụng để tái dựng một bộ phận đã được bo tròn"
+msgstr "Thể loại hình dạng sử dụng để tái dựng một bộ phận đã được bo vát"
 
 msgid "Superellipse"
 msgstr "Siêu Êlíp"
@@ -26697,13 +26697,13 @@ msgid "A cut-off at the end of each profile before the intersection"
 msgstr "Điểm ngắt tại đầu cuối của mỗi mặt cắt trước điểm giao nhau"
 
 msgid "Bevel amount"
-msgstr "Lượng bo tròn"
+msgstr "Lượng bo vát"
 
 msgid "Width Percent"
 msgstr "Phần Trăm của Chiều Rộng"
 
 msgid "Bevel amount for percentage method"
-msgstr "Lượng bo tròn dành cho phương pháp phần trăm"
+msgstr "Lượng bo vát dành cho phương pháp phần trăm"
 
 msgid "Boolean Modifier"
 msgstr "Bộ Điều Chỉnh Bool"
@@ -26961,7 +26961,7 @@ msgid "Transfer subdivision crease values"
 msgstr "Thuyên chuyển các giá trị của nếp gấp phân hóa"
 
 msgid "Transfer bevel weights"
-msgstr "Thuyên chuyển trọng lượng bo tròn sang"
+msgstr "Thuyên chuyển trọng lượng bo vát sang"
 
 msgid "Freestyle"
 msgstr "Phong Cách Tự Do"
@@ -28525,10 +28525,10 @@ msgid "Create a solid skin, compensating for sharp angles"
 msgstr "Kiến Tạo nên một lớp da bọc đặc kín, bù trừ cho các góc sắc nhọn"
 
 msgid "Bevel Convex"
-msgstr "Bo Tròn Lồi"
+msgstr "Bo Vát Lồi"
 
 msgid "Edge bevel weight to be added to outside edges"
-msgstr "Trọng lượng bo tròn cạnh sẽ được thêm vào các cạnh ở bên ngoài"
+msgstr "Trọng lượng bo vát cạnh sẽ được thêm vào các cạnh ở bên ngoài"
 
 msgid "Inner Crease"
 msgstr "Nếp Gấp Bên Trong"
@@ -39156,7 +39156,7 @@ msgid "Set Curve Radius"
 msgstr "Đặt Bán Kính Đường Cong"
 
 msgid "Set per-point radius which is used for bevel tapering"
-msgstr "Đặt bán kính cho mỗi điểm để sử dụng cho quá trình vuốt thon bo tròn"
+msgstr "Đặt bán kính cho mỗi điểm để sử dụng cho quá trình vuốt thon bo vát"
 
 msgid "Reveal hidden control points"
 msgstr "Hiển thị những điểm điều khiển ẩn giấu"
@@ -41386,7 +41386,7 @@ msgid "Convert the active Grease Pencil layer to a new Curve Object"
 msgstr "Chuyển đổi tầng Bút Chì Dầu đang hoạt động thành một Đối Tượng Đường Cong mới"
 
 msgid "Bevel resolution when depth is non-zero"
-msgstr "Độ phân giải cạnh tròn khi độ sâu khác không"
+msgstr "Độ phân giải bo vát khi độ sâu khác không"
 
 msgid "The end frame of the path control curve (if Realtime is not set)"
 msgstr "Khung hình cuối của đường cong điều khiển đường dẫn (nếu Thời Gian Thực không được bật)"
@@ -44694,13 +44694,13 @@ msgstr "Giới hạn góc"
 
 msgctxt "Operator"
 msgid "Bevel"
-msgstr "Bo Tròn"
+msgstr "Bo Vát"
 
 msgid "Cut into selected items at an angle to create bevel or chamfer"
-msgstr "Cắt vào các phần tử đã chọn theo một góc độ để kiến tạo hình bo tròn hoặc hình vê bo cạnh"
+msgstr "Cắt vào các phần tử đã chọn theo một góc độ để kiến tạo hình bo vát hoặc hình vê bo cạnh"
 
 msgid "Do not allow beveled edges/vertices to overlap each other"
-msgstr "Không cho phép các cạnh/điểm đỉnh bo tròn đè gối lên nhau"
+msgstr "Không cho phép các cạnh/điểm đỉnh bo vát đè gối lên nhau"
 
 msgid "Face Strength Mode"
 msgstr "Chế độ Cường Độ Mặt"
@@ -44715,10 +44715,10 @@ msgid "Prefer sliding along edges to even widths"
 msgstr "Ưa thích trượt dọc theo các cạnh để tạo chiều rộng đồng đều hơn"
 
 msgid "Material for bevel faces (-1 means use adjacent faces)"
-msgstr "Nguyên vật liệu dành cho các mặt bo tròn (-1 nghĩa là dùng các mặt tiếp giáp)"
+msgstr "Nguyên vật liệu dành cho các mặt bo vát (-1 nghĩa là dùng các mặt tiếp giáp)"
 
 msgid "The method for determining the size of the bevel"
-msgstr "Phương pháp để xác định kích thước của cạnh vát/bo tròn"
+msgstr "Phương pháp để xác định kích thước của cạnh vát/bo vát"
 
 msgid "Controls profile shape (0.5 = round)"
 msgstr "Điều khiển hình dạng mặt cắt (0.5 = tròn)"
@@ -46587,7 +46587,7 @@ msgid "Tag Crease"
 msgstr "Nhãn Nếp Gấp"
 
 msgid "Tag Bevel"
-msgstr "Nhãn Bo Tròn"
+msgstr "Nhãn Bo Vát"
 
 msgid "Tag Freestyle Edge Mark"
 msgstr "Nhãn Dấu Cạnh Freestyle"
@@ -54183,10 +54183,10 @@ msgid "Create Face Sets using Edge Creases as boundaries"
 msgstr "Chế tạo Tập Hợp Mặt dùng các các Nhăn Cạnh làm ranh giới"
 
 msgid "Face Sets from Bevel Weight"
-msgstr "Tập Hợp Mặt từ Trọng Lượng Bo Tròn"
+msgstr "Tập Hợp Mặt từ Trọng Lượng Bo Vát"
 
 msgid "Create Face Sets using Bevel Weights as boundaries"
-msgstr "Tập Hợp Mặt dùng các Quyền Lượng Cạnh Tròn làm ranh giới"
+msgstr "Tập Hợp Mặt dùng các Quyền Lượng Bo Vát làm ranh giới"
 
 msgid "Face Sets from Sharp Edges"
 msgstr "Tập Hợp Mặt từ các Cạnh Sắc Nhọn"
@@ -56159,10 +56159,10 @@ msgstr "Xóa định hướng của biến hóa"
 
 msgctxt "Operator"
 msgid "Edge Bevel Weight"
-msgstr "Trọng Lượng Bo Tròn Cạnh"
+msgstr "Trọng Lượng Bo Vát Cạnh"
 
 msgid "Change the bevel weight of edges"
-msgstr "Đổi trọng lượng bo tròn của các cạnh"
+msgstr "Đổi trọng lượng bo vát của các cạnh"
 
 msgctxt "Operator"
 msgid "Edge Crease"
@@ -66419,7 +66419,7 @@ msgid "Corners are smoothed"
 msgstr "Góc giác mịn"
 
 msgid "Corners are beveled"
-msgstr "Góc giác được cạnh tròn"
+msgstr "Góc giác được bo vát"
 
 msgid "Export a single frame"
 msgstr "Xuất một bức ảnh"
@@ -72045,7 +72045,7 @@ msgid "Make this nurbs surface meet the endpoints in the V direction "
 msgstr "Nối các điểm kết thúc của đường cong hay bề mặt NURBS cho hướng V (phải tắt Chu Trình V)"
 
 msgid "Smooth the normals of the surface or beveled curve"
-msgstr "Làm mịn pháp tuyến của bề mặt hoặc đường cong được bo tròn"
+msgstr "Làm mịn pháp tuyến của bề mặt hoặc đường cong được bo vát"
 
 msgid "Spline Bezier Points"
 msgstr "Điểm của Đường Cong Bézier"
@@ -72921,7 +72921,7 @@ msgid "Last Selected Point"
 msgstr "Điểm Cuối Đã Chọn"
 
 msgid "Vertex Bevel"
-msgstr "Bo Tròn Điểm Đỉnh"
+msgstr "Bo Vát Điểm Đỉnh"
 
 msgid "Vertex Select"
 msgstr "Điểm Đỉnh được Chọn"
@@ -73647,7 +73647,7 @@ msgid "Clipping Border"
 msgstr "Ranh Giới Cắt Xén"
 
 msgid "Edge Bevel"
-msgstr "Bo Tròn Cạnh"
+msgstr "Bo Vát Cạnh"
 
 msgid "Edge Crease"
 msgstr "Miết Nếp Gấp"
@@ -74782,10 +74782,10 @@ msgid "Display 3D curve normals in editmode"
 msgstr "Hiển thị pháp tuyến của đường cong 3D trong Chế Độ Biên Soạn"
 
 msgid "Display Bevel Weights"
-msgstr "Hiển Thị Trọng Lượng Bo Tròn/Vát"
+msgstr "Hiển Thị Trọng Lượng Bo Vát/Vát"
 
 msgid "Display weights created for the Bevel modifier"
-msgstr "Hiển thị trọng lượng đã kiến tạo cho bộ điều chỉnh Bo Tròn/Vát"
+msgstr "Hiển thị trọng lượng đã kiến tạo cho bộ điều chỉnh Bo Vát/Vát"
 
 msgid "Display Creases"
 msgstr "Hiển Thị Nếp Gấp/Nhăn"
@@ -76893,13 +76893,13 @@ msgstr "Lựa chọn phần tử khung lưới đang hoạt động và sử d�
 
 msgctxt "WindowManager"
 msgid "Bevel Modal Map"
-msgstr "Ánh Xạ Mô Thái Bo Tròn"
+msgstr "Ánh Xạ Mô Thái Bo Vát"
 
 msgid "Cancel bevel"
-msgstr "Hủy bo tròn"
+msgstr "Hủy bo vát"
 
 msgid "Confirm bevel"
-msgstr "Chấp thuận bo tròn"
+msgstr "Chấp thuận bo vát"
 
 msgctxt "WindowManager"
 msgid "Change Offset"
@@ -79595,7 +79595,7 @@ msgid "Store"
 msgstr "Kho Chứa"
 
 msgid "Vertex Bevel Weight"
-msgstr "Quyền Lượng Đỉnh Cạnh Tròn"
+msgstr "Quyền Lượng Đỉnh Bo Vát"
 
 msgid "Edge Bevel Weight"
 msgstr "Quyền Lượng Tròn Hóa Cạnh"
@@ -83405,7 +83405,7 @@ msgstr "Theo các Nếp Gấp"
 
 msgctxt "Operator"
 msgid "By Edge Bevel Weight"
-msgstr "Theo Trọng Lượng Bo Tròn Cạnh"
+msgstr "Theo Trọng Lượng Bo Vát Cạnh"
 
 msgctxt "Operator"
 msgid "By Sharp Edges"
@@ -83910,11 +83910,11 @@ msgstr "Mở Gói UV cho Các Mặt"
 
 msgctxt "Operator"
 msgid "Bevel Vertices"
-msgstr "Bo Tròn Điểm Đỉnh"
+msgstr "Bo Vát Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Bevel Edges"
-msgstr "Bo Tròn Cạnh"
+msgstr "Bo Vát Cạnh"
 
 msgctxt "Operator"
 msgid "Rotate Edge CW"
@@ -84639,7 +84639,7 @@ msgid "ShapeKey"
 msgstr "HìnhMẫu"
 
 msgid "BevelWeight"
-msgstr "Trọng Lượng Bo Tròn"
+msgstr "Trọng Lượng Bo Vát"
 
 msgid "SubSurfCrease"
 msgstr "Nếp Gấp Bề Mặt Phân Hóa"
@@ -88153,7 +88153,7 @@ msgid "Transform curve to mesh in order to apply constructive modifiers"
 msgstr "Biến hóa đường cong sang mạng lưới để có thể áp dụng cự sửa đổi xây dựng"
 
 msgid "Applied modifier only changed CV points, not tessellated/bevel vertices"
-msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các Điểm Đỉnh của Đường Cong mà thôi, không tác động đến các điểm đỉnh phân lưới tổ ong/bo tròn"
+msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các Điểm Đỉnh của Đường Cong mà thôi, không tác động đến các điểm đỉnh phân lưới tổ ong/bo vát"
 
 msgid "Constructive modifiers cannot be applied"
 msgstr "Bộ điều chỉnh có tính xây dựng không thể áp dụng được"
@@ -91195,19 +91195,19 @@ msgstr "Thu Nhỏ/Phình To: %3f"
 
 #, python-format
 msgid "Bevel Weight: +%s %s"
-msgstr "Trọng Lượng Bo Tròn: +%s %s"
+msgstr "Trọng Lượng Bo Vát: +%s %s"
 
 #, python-format
 msgid "Bevel Weight: %s %s"
-msgstr "Trọng Lượng Bo Tròn: %s %s"
+msgstr "Trọng Lượng Bo Vát: %s %s"
 
 #, python-format
 msgid "Bevel Weight: +%.3f %s"
-msgstr "Trọng Lượng Bo Tròn: +%.3f %s"
+msgstr "Trọng Lượng Bo Vát: +%.3f %s"
 
 #, python-format
 msgid "Bevel Weight: %.3f %s"
-msgstr "Trọng Lượng Bo Tròn: %.3f %s"
+msgstr "Trọng Lượng Bo Vát: %.3f %s"
 
 #, python-format
 msgid "Crease: +%s %s"
