@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.80 (sub 75) (b'8e1516b7bcca')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-07-29 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 21:55+0000\n"
+"PO-Revision-Date: 2026-11-02 22:48+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -25909,7 +25909,7 @@ msgstr "Độ Sâu Bo Vát"
 
 #. :src: bpy.types.Curve.bevel_depth
 msgid "Bevel depth when not using a bevel object"
-msgstr "Độ bo vát khi không dùng đối tượng bo vát"
+msgstr "Độ sâu bo vát khi không dùng đối tượng bo vát"
 
 #. :src: bpy.types.Curve.bevel_factor_end
 msgid "End Bevel Factor"
@@ -42450,7 +42450,7 @@ msgstr "Sử dụng trọng số bo vát để xác định lượng bo vát đ�
 
 #. :src: bpy.types.BevelModifier.limit_method:'VGROUP'
 msgid "Use vertex group weights to select whether vertex or edge is beveled"
-msgstr "Sử dụng trọng số nhóm điểm đỉnh để quyết định bo vát điểm đỉnh hay cạnh"
+msgstr "Sử dụng trọng số nhóm điểm đỉnh để xác định điểm đỉnh hoặc cạnh có được bo vát hay không"
 
 #. :src: bpy.types.BevelModifier.loop_slide
 #. :src: bpy.types.MESH_OT_bevel.loop_slide
@@ -64620,7 +64620,7 @@ msgstr "Bo Vát"
 
 #. :src: bpy.types.MESH_OT_bevel
 msgid "Cut into selected items at an angle to create flat or rounded bevel or chamfer"
-msgstr "Cắt các mặt hàng được chọn tại một góc để tạo bo vát bằng phẳng hay tròn hay mặt vạt cạnh"
+msgstr "Cắt vào các phần tử đã chọn theo một góc để tạo phần bo vát phẳng hoặc tròn, hay phần vát cạnh"
 
 #. :src: bpy.types.MESH_OT_bevel.clamp_overlap
 msgid "Do not allow beveled edges/vertices to overlap each other"
@@ -90099,7 +90099,7 @@ msgstr "Các góc được làm tròn"
 
 #. :src: bpy.types.SVGExport.line_join_type:'BEVEL'
 msgid "Corners are bevelled"
-msgstr "Góc giác bo vát"
+msgstr "Các góc được bo vát"
 
 #. :src: bpy.types.SVGExport.mode:'FRAME'
 msgid "Export a single frame"

@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.80 (sub 75) (b'8e1516b7bcca')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-07-29 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 21:55+0000\n"
+"PO-Revision-Date: 2026-11-02 22:48+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -11888,13 +11888,13 @@ msgid "Bevel Depth"
 msgstr "Độ Sâu Bo Vát"
 
 msgid "Bevel depth when not using a bevel object"
-msgstr "Độ bo vát khi không dùng đối tượng bo vát"
+msgstr "Độ sâu bo vát khi không dùng đối tượng bo vát"
 
 msgid "End Bevel Factor"
 msgstr "Hệ Số Bo Vát Kết Thúc"
 
 msgid "Factor that defines to where beveling of spline happens (0=to the very beginning, 1=to the very end)"
-msgstr "Hệ số xác định địa điểm bo vát đường cong sẽ xảy ra (0 = từ đầu cùng, 1 = tới cuối cùng)"
+msgstr "Hệ số xác định vị trí kết thúc bo vát trên đường cong spline (0 = đầu đường cong, 1 = cuối đường cong)"
 
 msgid "End Mapping Type"
 msgstr "Kiểu Ánh Xạ Kết Thúc"
@@ -21145,7 +21145,7 @@ msgid "Vertex in a Mesh data-block"
 msgstr "Điểm đỉnh trong khối dữ liệu của Khung Lưới"
 
 msgid "Weight used by the Bevel modifier 'Only Vertices' option"
-msgstr "Trọng lượng sử dụng bởi bộ điều chỉnh Bo Vát/Vát, tùy chọn 'Duy Điểm Đỉnh'"
+msgstr "Trọng số được tùy chọn Duy Điểm Đỉnh của bộ điều chỉnh Bo Vát sử dụng"
 
 msgid "Index of this vertex"
 msgstr "Chỉ số của điểm đỉnh này"
@@ -21523,7 +21523,7 @@ msgid "Use bevel weights to determine how much bevel is applied in edge mode"
 msgstr "Dùng trọng lượng bo vát để xác định lượng bo vát được áp dụng trong chế độ cạnh là bao nhiêu"
 
 msgid "Use vertex group weights to select whether vertex or edge is beveled"
-msgstr "Dùng trọng lượng nhóm điểm đỉnh để quyết định bo vát điểm đỉnh hay cạnh"
+msgstr "Sử dụng trọng số nhóm điểm đỉnh để xác định điểm đỉnh hoặc cạnh có được bo vát hay không"
 
 msgid "Loop Slide"
 msgstr "Trượt Đẩy theo Mạch Lưới"
@@ -21853,7 +21853,7 @@ msgid "Transfer crease values"
 msgstr "Thuyên chuyển các giá trị của nếp gấp"
 
 msgid "Transfer bevel weights"
-msgstr "Thuyên chuyển trọng lượng bo vát sang"
+msgstr "Thuyên chuyển trọng số bo vát"
 
 msgid "Freestyle Mark"
 msgstr "Dấu Chỉ Freestyle"
@@ -34961,7 +34961,7 @@ msgid "Bevel"
 msgstr "Bo Vát"
 
 msgid "Cut into selected items at an angle to create flat or rounded bevel or chamfer"
-msgstr "Cắt các mặt hàng được chọn tại một góc để tạo bo vát bằng phẳng hay tròn hay mặt vạt cạnh"
+msgstr "Cắt vào các phần tử đã chọn theo một góc để tạo phần bo vát phẳng hoặc tròn, hay phần vát cạnh"
 
 msgid "Do not allow beveled edges/vertices to overlap each other"
 msgstr "Không cho phép các cạnh/điểm đỉnh bo vát đè gối lên nhau"
@@ -52694,7 +52694,7 @@ msgid "Corners are smoothed"
 msgstr "Góc giác mịn"
 
 msgid "Corners are bevelled"
-msgstr "Góc giác bo vát"
+msgstr "Các góc được bo vát"
 
 msgid "Export a single frame"
 msgstr "Xuất một bức ảnh"
@@ -60682,10 +60682,10 @@ msgid "Display 3D curve normals in editmode"
 msgstr "Hiển thị pháp tuyến của đường cong 3D trong Chế Độ Biên Soạn"
 
 msgid "Draw Bevel Weights"
-msgstr "Vẽ Trọng Lượng Bo Vát/Vát"
+msgstr "Vẽ Trọng Số Bo Vát"
 
 msgid "Display weights created for the Bevel modifier"
-msgstr "Hiển thị trọng lượng đã kiến tạo cho bộ điều chỉnh Bo Vát/Vát"
+msgstr "Hiển thị trọng số được tạo cho bộ điều chỉnh Bo Vát"
 
 msgid "Draw Creases"
 msgstr "Vẽ các Nếp Gấp"
@@ -70305,7 +70305,7 @@ msgid "Transform curve to mesh in order to apply constructive modifiers"
 msgstr "Biến đổi đường cong sang mạng lưới để có thể áp dụng cự sửa đổi xây dựng"
 
 msgid "Applied modifier only changed CV points, not tessellated/bevel vertices"
-msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các Điểm Đỉnh của Đường Cong mà thôi, không tác động đến các điểm đỉnh phân lưới tổ ong/bo vát"
+msgstr "Bộ điều chỉnh được áp dụng chỉ thay đổi các điểm điều khiển của đường cong, không thay đổi các điểm đỉnh được tạo ra khi chia lưới hoặc bo vát"
 
 msgid "Modifiers cannot be applied in edit mode"
 msgstr "Không thể áp dụng bộ điều chỉnh trong Chế Độ Biên Soạn được"

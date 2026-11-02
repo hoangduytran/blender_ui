@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 21:55+0000\n"
+"PO-Revision-Date: 2026-11-02 22:48+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -35610,7 +35610,7 @@ msgstr "Tiết Diện"
 
 #. :src: bpy.types.Curve.bevel_mode:'PROFILE'
 msgid "Use a custom profile for each quarter of curve's bevel geometry"
-msgstr "Sử dụng một mặt cắt cho mỗi phần tư hình học bo vát của đường cong"
+msgstr "Sử dụng tiết diện tùy chỉnh cho mỗi phần tư hình học bo vát của đường cong"
 
 #. :src: bpy.types.Curve.bevel_object
 msgid "Bevel Object"
@@ -53753,7 +53753,7 @@ msgstr "Sử dụng trọng số bo vát để xác định lượng bo vát đ�
 
 #. :src: bpy.types.BevelModifier.limit_method:'VGROUP'
 msgid "Use vertex group weights to select whether vertex or edge is beveled"
-msgstr "Sử dụng trọng số nhóm điểm đỉnh để quyết định bo vát điểm đỉnh hay cạnh"
+msgstr "Sử dụng trọng số nhóm điểm đỉnh để xác định điểm đỉnh hoặc cạnh có được bo vát hay không"
 
 #. :src: bpy.types.BevelModifier.loop_slide
 #. :src: bpy.types.MESH_OT_bevel.loop_slide
@@ -84134,7 +84134,7 @@ msgstr "Bo Vát"
 
 #. :src: bpy.types.MESH_OT_bevel
 msgid "Cut into selected items at an angle to create bevel or chamfer"
-msgstr "Cắt vào các phần tử đã chọn theo một góc độ để kiến tạo hình bo vát hoặc hình vê bo cạnh"
+msgstr "Cắt vào các phần tử đã chọn theo một góc để tạo phần bo vát hoặc vát cạnh"
 
 #. :src: bpy.types.MESH_OT_bevel.clamp_overlap
 msgid "Do not allow beveled edges/vertices to overlap each other"
@@ -127659,11 +127659,11 @@ msgstr "Hiển thị pháp tuyến của đường cong 3D trong Chế Độ Bi�
 
 #. :src: bpy.types.View3DOverlay.show_edge_bevel_weight
 msgid "Display Bevel Weights"
-msgstr "Hiển Thị Trọng Lượng Bo Vát/Vát"
+msgstr "Hiển Thị Trọng Số Bo Vát"
 
 #. :src: bpy.types.View3DOverlay.show_edge_bevel_weight
 msgid "Display weights created for the Bevel modifier"
-msgstr "Hiển thị trọng lượng đã kiến tạo cho bộ điều chỉnh Bo Vát/Vát"
+msgstr "Hiển thị trọng số được tạo cho bộ điều chỉnh Bo Vát"
 
 #. :src: bpy.types.View3DOverlay.show_edge_crease
 msgid "Display Creases"
@@ -134115,7 +134115,7 @@ msgstr "Kho Chứa"
 
 #: scripts/startup/bl_ui/properties_data_mesh.py:499
 msgid "Vertex Bevel Weight"
-msgstr "Quyền Lượng Đỉnh Bo Vát"
+msgstr "Trọng Số Bo Vát Điểm Đỉnh"
 
 #: scripts/startup/bl_ui/properties_data_mesh.py:500
 msgid "Edge Bevel Weight"
@@ -145910,7 +145910,7 @@ msgstr "Biến hóa đường cong sang mạng lưới để có thể áp dụn
 
 #: source/blender/editors/object/object_modifier.cc:778
 msgid "Applied modifier only changed CV points, not tessellated/bevel vertices"
-msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các Điểm Đỉnh của Đường Cong mà thôi, không tác động đến các điểm đỉnh phân lưới tổ ong/bo vát"
+msgstr "Bộ điều chỉnh được áp dụng chỉ thay đổi các điểm điều khiển của đường cong, không thay đổi các điểm đỉnh được tạo ra khi chia lưới hoặc bo vát"
 
 #: source/blender/editors/object/object_modifier.cc:797
 msgid "Constructive modifiers cannot be applied"
