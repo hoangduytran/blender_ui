@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 08:43+0000\n"
+"PO-Revision-Date: 2026-11-02 08:45+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -97616,15 +97616,15 @@ msgstr "Tập Hợp Mặt từ các Nếp Gấp"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'CREASES'
 msgid "Create Face Sets using Edge Creases as boundaries"
-msgstr "Chế tạo Tập Hợp Mặt dùng các các Nhăn Cạnh làm ranh giới"
+msgstr "Kiến tạo các Tập Hợp Mặt dùng các Nếp Gấp Cạnh làm ranh giới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'BEVEL_WEIGHT'
 msgid "Face Sets from Bevel Weight"
-msgstr "Tập Hợp Mặt từ Trọng Lượng Bo Tròn"
+msgstr "Tập Hợp Mặt từ Trọng Số Bo Tròn"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'BEVEL_WEIGHT'
 msgid "Create Face Sets using Bevel Weights as boundaries"
-msgstr "Tập Hợp Mặt dùng các Quyền Lượng Cạnh Tròn làm ranh giới"
+msgstr "Kiến tạo các Tập Hợp Mặt dùng các Trọng Số Bo Tròn làm ranh giới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'SHARP_EDGES'
 msgid "Face Sets from Sharp Edges"
@@ -97632,7 +97632,7 @@ msgstr "Tập Hợp Mặt từ các Cạnh Sắc Nhọn"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'SHARP_EDGES'
 msgid "Create Face Sets using Sharp Edges as boundaries"
-msgstr "Chế tạo Tập Hợp Mặt dùng các cạnh bén làm ranh giới"
+msgstr "Kiến tạo các Tập Hợp Mặt dùng các Cạnh Sắc làm ranh giới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'FACE_MAPS'
 msgid "Face Sets from Face Maps"
@@ -97640,7 +97640,7 @@ msgstr "Tập Hợp Mặt Từ Bản Đồ Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'FACE_MAPS'
 msgid "Create a Face Set per Face Map"
-msgstr "Chế tạo một Tập Hợp Mặt từng Bản Đồ Mặt"
+msgstr "Kiến tạo một Tập Hợp Mặt cho từng Ánh Xạ Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'FACE_SET_BOUNDARIES'
 msgid "Face Sets from Face Set Boundaries"
@@ -97652,7 +97652,7 @@ msgstr "Chế tạo một Tập Hợp Mặt từng Tập Hợp Mặt cô lập"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.threshold
 msgid "Minimum value to consider a certain attribute a boundary when creating the Face Sets"
-msgstr "Gía trị cực tiểu đề chấp nhận một đặc trưng nhất định là ranh giới khi đang chế tạo Tập Hợp Mặt"
+msgstr "Giá trị tối thiểu để coi một thuộc tính nhất định là ranh giới khi kiến tạo các Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_randomize_colors
 msgctxt "Operator"
@@ -97661,16 +97661,16 @@ msgstr "Ngẫu Nhiên Hóa các Màu Sắc của Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_randomize_colors
 msgid "Generates a new set of random colors to render the Face Sets in the viewport"
-msgstr "Chế tạo một tập hợp màu ngẫu nhiên để kết xuất các Tập Hợp Mặt trong màn chiếu"
+msgstr "Phát sinh một bộ màu ngẫu nhiên mới để kết xuất các Tập Hợp Mặt trong cổng nhìn"
 
 #. :src: bpy.types.SCULPT_OT_loop_to_vertex_colors
 msgctxt "Operator"
 msgid "Vertex Color to Sculpt Vertex Color"
-msgstr "Màu Đỉnh thành Màu Đỉnh Khắc"
+msgstr "Màu Điểm Đỉnh thành Màu Điểm Đỉnh Điêu Khắc"
 
 #. :src: bpy.types.SCULPT_OT_loop_to_vertex_colors
 msgid "Copy the active loop color layer to the vertex color"
-msgstr "Chép lớp của màu vòng hoạt động đến màu đỉnh"
+msgstr "Sao chép tầng màu vòng mạch đang hoạt động sang Màu Điểm Đỉnh"
 
 #. :src: bpy.types.SCULPT_OT_mask_by_color
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'SCULPT', 'builtin.mask_by_color'
@@ -97709,27 +97709,27 @@ msgstr "Lượng thay đổi trong màu sắc tác động đến sự sinh tạ
 #. :src: bpy.types.SCULPT_OT_mask_expand
 msgctxt "Operator"
 msgid "Mask Expand"
-msgstr "Mở Rộng Mặt Nạ"
+msgstr "Mở Rộng Màn Chắn Lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand
 msgid "Expands a mask from the initial active vertex under the cursor"
-msgstr "Mở mộng một mặt nạ khởi động từ đỉnh hoạt động ở dưới con trỏ"
+msgstr "Mở rộng một màn chắn lọc từ điểm đỉnh đang hoạt động ban đầu nằm dưới con trỏ"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.create_face_set
 msgid "Expand Face Mask"
-msgstr "Mở Rộng Mặt Nạ Mặt"
+msgstr "Mở Rộng Màn Chắn Lọc Mặt"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.create_face_set
 msgid "Expand a new Face Mask instead of the sculpt mask"
-msgstr "Mở rộng một Mặt Nạ Mặt thay thế mặt nặ khắc"
+msgstr "Mở rộng một Màn Chắn Lọc Mặt mới thay cho màn chắn lọc điêu khắc"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.edge_sensitivity
 msgid "Edge Detection Sensitivity"
-msgstr "Độ Nhạy Cảm"
+msgstr "Độ Mẫn Cảm Phát Hiện Cạnh"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.edge_sensitivity
 msgid "Sensitivity for expanding the mask across sculpted sharp edges when using normals to generate the mask"
-msgstr "Độ nhạy cảm cho mở rộng mặt nạ qua cạnh bén được khắc khi đang sử dụng pháp tuyến đề chế tạo mặt nạ"
+msgstr "Độ mẫn cảm khi mở rộng màn chắn lọc vượt qua các cạnh sắc đã được điêu khắc, khi dùng pháp tuyến để phát sinh màn chắn lọc"
 
 #. :src: bpy.types.SCULPT_OT_mask_expand.invert
 msgid "Invert the new mask"
