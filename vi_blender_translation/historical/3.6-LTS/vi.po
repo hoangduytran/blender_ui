@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-02 19:22+0000\n"
+"PO-Revision-Date: 2026-11-02 19:24+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -115487,7 +115487,7 @@ msgstr "Đường Dẫn Thư Viện"
 #. :src: bpy.types.PointCache.use_library_path
 #. :src: bpy.types.PointCacheItem.use_library_path
 msgid "Use this file's path for the disk cache when library linked into another file (for local bakes per scene file, disable this option)"
-msgstr "Dùng đường dẫn của tập tin này làm bộ đệm nhớ trên đĩa khi thư viện kết nối với một tập tin khác (hãy tắt tùy chọn này đối với các nướng địa phương cho tập tin của cảnh)"
+msgstr "Sử dụng đường dẫn của tập tin này cho bộ nhớ đệm trên đĩa khi thư viện được liên kết vào một tập tin khác (để có các bản nướng cục bộ cho từng tập tin cảnh thì tắt tùy chọn này)"
 
 #. :src: bpy.types.PointCacheItem
 msgid "Point cache for physics simulations"
@@ -115503,7 +115503,7 @@ msgstr "Bộ sưu tập các bộ nhớ đệm điểm"
 
 #. :src: bpy.types.PolygonFloatProperties
 msgid "Polygon Float Properties"
-msgstr "Tính Chất Float của Đa Giác"
+msgstr "Tính Chất Số Thực của Đa Giác"
 
 #. :src: bpy.types.PolygonFloatProperties
 #. :src: bpy.types.VertexFloatProperties
@@ -115512,7 +115512,7 @@ msgstr "Tập hợp các tính chất số thực (float)"
 
 #. :src: bpy.types.PolygonIntProperties
 msgid "Polygon Int Properties"
-msgstr "Tính Chất Int của Đa Giác"
+msgstr "Tính Chất Số Nguyên của Đa Giác"
 
 #. :src: bpy.types.PolygonIntProperties
 #. :src: bpy.types.VertexIntProperties
@@ -115521,7 +115521,7 @@ msgstr "Tập hợp các tính chất số nguyên (Integer)"
 
 #. :src: bpy.types.PolygonStringProperties
 msgid "Polygon String Properties"
-msgstr "Tính Chất String của Đa Giác"
+msgstr "Tính Chất Chuỗi Ký Tự của Đa Giác"
 
 #. :src: bpy.types.PolygonStringProperties
 #. :src: bpy.types.VertexStringProperties
@@ -115586,11 +115586,11 @@ msgstr "Xương liên hệ với Xương Tư Thế này"
 
 #. :src: bpy.types.PoseBone.bone_group
 msgid "Bone group this pose channel belongs to"
-msgstr "Nhóm xương sở hữu kênh dạng đứng này"
+msgstr "Nhóm xương mà kênh tư thế này trực thuộc"
 
 #. :src: bpy.types.PoseBone.bone_group_index
 msgid "Bone group this pose channel belongs to (0 means no group)"
-msgstr "Nhóm xương sở hữu kênh dạng đứng này (0 nghĩa là không có nhóm)"
+msgstr "Nhóm xương mà kênh tư thế này trực thuộc (0 nghĩa là không có nhóm)"
 
 #. :src: bpy.types.PoseBone.child
 msgid "Child of this pose bone"
@@ -115619,19 +115619,19 @@ msgstr "Điều chỉnh mức xoay chiều của hình dạng tùy chỉnh"
 
 #. :src: bpy.types.PoseBone.custom_shape_scale_xyz
 msgid "Custom Shape Scale"
-msgstr "Tỷ Lệ của Hình Dạng Tùy Chọn"
+msgstr "Tỷ Lệ của Hình Dạng Tùy Chỉnh"
 
 #. :src: bpy.types.PoseBone.custom_shape_scale_xyz
 msgid "Adjust the size of the custom shape"
-msgstr "Điều chỉnh kích thước của hình dạng tùy chọn"
+msgstr "Điều chỉnh kích thước của hình dạng tùy chỉnh"
 
 #. :src: bpy.types.PoseBone.custom_shape_transform
 msgid "Custom Shape Transform"
-msgstr "Biến Hóa của Hình Dạng Tùy Chọn"
+msgstr "Biến Hóa của Hình Dạng Tùy Chỉnh"
 
 #. :src: bpy.types.PoseBone.custom_shape_transform
 msgid "Bone that defines the display transform of this custom shape"
-msgstr "Xương xác định hiển thị biến hóa của hình dạng tùy chọn này"
+msgstr "Xương xác định biến hóa hiển thị của hình dạng tùy chỉnh này"
 
 #. :src: bpy.types.PoseBone.custom_shape_translation
 msgid "Custom Shape Translation"
@@ -115651,11 +115651,11 @@ msgstr "Vị trí đầu xương của kênh"
 
 #. :src: bpy.types.PoseBone.ik_linear_weight
 msgid "IK Lin Weight"
-msgstr "Trọng Lượng IK Tuyến Tính"
+msgstr "Trọng Số IK Tuyến Tính"
 
 #. :src: bpy.types.PoseBone.ik_linear_weight
 msgid "Weight of scale constraint for IK"
-msgstr "Trọng lượng của ràng buộc tỷ lệ cho IK"
+msgstr "Trọng số của ràng buộc tỷ lệ cho IK"
 
 #. :src: bpy.types.PoseBone.ik_max_x
 msgid "IK X Maximum"
@@ -115696,11 +115696,11 @@ msgstr "Tối Thiểu IK Z"
 #. :src: bpy.types.PoseBone.ik_rotation_weight
 #: scripts/startup/bl_ui/properties_data_bone.py:403
 msgid "IK Rotation Weight"
-msgstr "Trọng Lượng Xoay Chiều IK"
+msgstr "Trọng Số Xoay Chiều IK"
 
 #. :src: bpy.types.PoseBone.ik_rotation_weight
 msgid "Weight of rotation constraint for IK"
-msgstr "Trọng lượng của ràng buộc xoay chiều cho IK"
+msgstr "Trọng số của ràng buộc xoay chiều cho IK"
 
 #. :src: bpy.types.PoseBone.ik_stiffness_x
 msgid "IK X Stiffness"
@@ -115805,7 +115805,7 @@ msgstr "Đổi Tỷ Lệ cho Khít với Chiều Dài của Xương"
 
 #. :src: bpy.types.PoseBone.use_custom_shape_bone_size
 msgid "Scale the custom object by the bone length"
-msgstr "Đổi tỷ lệ đối tượng tùy chọn theo chiều dài của xương"
+msgstr "Đổi tỷ lệ đối tượng tùy chỉnh theo chiều dài của xương"
 
 #. :src: bpy.types.PoseBone.use_ik_limit_x
 msgid "IK X Limit"
@@ -115845,7 +115845,7 @@ msgstr "Điều Khiển IK Xoay Chiều"
 
 #. :src: bpy.types.PoseBone.use_ik_rotation_control
 msgid "Apply channel rotation as IK constraint"
-msgstr "Áp dụng sự xoay chiều của kênh như là ràng buộc IK"
+msgstr "Áp dụng xoay chiều của kênh như là ràng buộc IK"
 
 #. :src: bpy.types.PoseBoneConstraints
 msgid "PoseBone Constraints"
@@ -115869,7 +115869,7 @@ msgstr "Phân Vùng Hoạt Động"
 
 #. :src: bpy.types.Preferences.active_section
 msgid "Active section of the preferences shown in the user interface"
-msgstr "Khúc hoạt động của tùy chọn người dùng được hiển thị trong giao diện người dùng"
+msgstr "Phân vùng đang hoạt động của cài đặt sở thích được hiển thị trong giao diện người dùng"
 
 #. :src: bpy.types.Preferences.app_template
 msgid "Application Template"
@@ -115920,7 +115920,7 @@ msgstr "Cài đặt sở thích đã thay đổi"
 #. :src: bpy.types.Preferences.keymap
 #. :src: bpy.types.PreferencesKeymap
 msgid "Shortcut setup for keyboards and other input devices"
-msgstr "Sắp đặt đường tắt cho bàn phím và các thiết bị khác"
+msgstr "Sắp đặt đường tắt cho bàn phím và các thiết bị đầu vào khác"
 
 #. :src: bpy.types.Preferences.system
 #. :src: bpy.types.PreferencesSystem
@@ -115952,7 +115952,7 @@ msgstr "Góc Nhìn & các Điều Khiển"
 #. :src: bpy.types.Preferences.view
 #. :src: bpy.types.PreferencesView
 msgid "Preferences related to viewing data"
-msgstr "Cài đặt sở thích liên quan đến việc duyệt trình dữ liệu"
+msgstr "Cài đặt sở thích liên quan đến việc xem dữ liệu"
 
 #. :src: bpy.types.PreferencesApps.show_corner_split
 msgid "Corner Splitting"
@@ -116016,11 +116016,11 @@ msgstr "Độ đục của các Đường Cong-F chưa chọn, so với nền đ
 
 #. :src: bpy.types.PreferencesEdit.grease_pencil_default_color
 msgid "Annotation Default Color"
-msgstr "Màu Sắc Mặc Định của Ghi Chú"
+msgstr "Màu Sắc Mặc Định của Chú Thích"
 
 #. :src: bpy.types.PreferencesEdit.grease_pencil_default_color
 msgid "Color of new annotation layers"
-msgstr "Màu sắc của các tầng chú thích mới"
+msgstr "Màu sắc của các tầng lớp chú thích mới"
 
 #. :src: bpy.types.PreferencesEdit.grease_pencil_eraser_radius
 msgid "Grease Pencil Eraser Radius"
@@ -116040,7 +116040,7 @@ msgstr "Khoảng cách mà chuột được di chuyển trước khi nét vẽ �
 
 #. :src: bpy.types.PreferencesEdit.grease_pencil_manhattan_distance
 msgid "Grease Pencil Manhattan Distance"
-msgstr "Khoảng cách Manhattan của Bút Chì Dầu"
+msgstr "Khoảng Cách Manhattan của Bút Chì Dầu"
 
 #. :src: bpy.types.PreferencesEdit.grease_pencil_manhattan_distance
 msgid "Pixels moved by mouse per axis when drawing stroke"
@@ -116048,11 +116048,11 @@ msgstr "Số điểm ảnh chuột được di chuyển trên mỗi trục khi v
 
 #. :src: bpy.types.PreferencesEdit.keyframe_new_handle_type
 msgid "New Handles Type"
-msgstr "Loại Tay Cầm cho Cái Mới"
+msgstr "Thể Loại Tay Cầm Mới"
 
 #. :src: bpy.types.PreferencesEdit.keyframe_new_handle_type
 msgid "Handle type for handles of new keyframes"
-msgstr "Loại tay cầm cho các khung khóa mới"
+msgstr "Kiểu tay cầm cho các khung khóa mới"
 
 #. :src: bpy.types.PreferencesEdit.keyframe_new_interpolation_type
 msgctxt "Action"
@@ -116165,7 +116165,7 @@ msgstr "Điều Chỉnh Khóa Con Trỏ"
 
 #. :src: bpy.types.PreferencesEdit.use_cursor_lock_adjust
 msgid "Place the cursor without 'jumping' to the new location (when lock-to-cursor is used)"
-msgstr "Đặt con trỏ mà không cần 'nhảy' sang vị trí mới (khi sử dụng khóa-vào-con trỏ )"
+msgstr "Đặt con trỏ mà không cần 'nhảy' sang vị trí mới (khi sử dụng khóa-vào-con-trỏ)"
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_action
 msgid "Duplicate Action"
@@ -116193,7 +116193,7 @@ msgstr "Làm cho dữ liệu máy quay phim cùng được sao chép với đố
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_curve
 msgid "Causes curve data to be duplicated with the object"
-msgstr "Làm cho dữ liệu cong cùng được sao chép với đối tượng"
+msgstr "Làm cho dữ liệu đường cong cùng được sao chép với đối tượng"
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_curves
 msgid "Duplicate Curves"
@@ -116205,11 +116205,11 @@ msgstr "Làm cho dữ liệu đường cong cùng được sao chép với đố
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_grease_pencil
 msgid "Duplicate GPencil"
-msgstr "Sao Chép Bút Sáp"
+msgstr "Nhân Đôi Bút Chì Dầu"
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_grease_pencil
 msgid "Causes grease pencil data to be duplicated with the object"
-msgstr "Chép lại dữ liệu bút sáp với đối tượng"
+msgstr "Làm cho dữ liệu bút chì dầu cùng được sao chép với đối tượng"
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_lattice
 msgid "Duplicate Lattice"
@@ -116221,19 +116221,19 @@ msgstr "Làm cho dữ liệu lưới rào cùng được sao chép với đối 
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_light
 msgid "Duplicate Light"
-msgstr "Nhân Đôi Ánh Sáng"
+msgstr "Nhân Đôi Đèn"
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_light
 msgid "Causes light data to be duplicated with the object"
-msgstr "Làm cho dữ liệu ánh sáng được sao chép với đối tượng"
+msgstr "Làm cho dữ liệu đèn được sao chép với đối tượng"
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_lightprobe
 msgid "Duplicate Light Probe"
-msgstr "Nhân Đôi Bộ Thăm Dò Ánh Sáng"
+msgstr "Nhân Đôi Đầu Dò Ánh Sáng"
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_lightprobe
 msgid "Causes light probe data to be duplicated with the object"
-msgstr "Làm cho dữ liệu bộ thăm dò ánh sáng được sao chép với đối tượng"
+msgstr "Làm cho dữ liệu đầu dò ánh sáng được sao chép với đối tượng"
 
 #. :src: bpy.types.PreferencesEdit.use_duplicate_material
 msgid "Duplicate Material"
@@ -116414,11 +116414,11 @@ msgstr "Bật cơ sở mã nguồn EEVEE mới, yêu cầu khởi động lại"
 
 #. :src: bpy.types.PreferencesExperimental.override_auto_resync
 msgid "Override Auto Resync"
-msgstr "Vượt Quyền Cho Đồng Bộ Lại Tự Động"
+msgstr "Tự Động Tái Đồng Bộ Hóa Vượt Quyền"
 
 #. :src: bpy.types.PreferencesExperimental.override_auto_resync
 msgid "Enable library overrides automatic resync detection and process on file load. Disable when dealing with older .blend files that need manual Resync (Enforce) handling"
-msgstr "Bật đồ vượt quyền thư viện được tự động phát hiện đồng bộ lại và qúa trình khi nạp tập tin. Tắt khi xử lý tập tin .blend cũ hơn vì cần đồng bộ lại (Bắt Buộc) bằng tay."
+msgstr "Bật tính năng tự động phát hiện và xử lý tái đồng bộ hóa vượt quyền thư viện khi nạp tập tin. Tắt khi làm việc với các tập tin .blend cũ cần xử lý Tái Đồng Bộ Hóa (Bắt Buộc) thủ công"
 
 #. :src: bpy.types.PreferencesExperimental.show_asset_debug_info
 msgid "Asset Debug Info"
@@ -116494,7 +116494,7 @@ msgstr ""
 
 #. :src: bpy.types.PreferencesExperimental.use_override_templates
 msgid "Override Templates"
-msgstr "Bố Cục Mẫu Đồ Vượt Quyền"
+msgstr "Các Bản Mẫu Vượt Quyền"
 
 #. :src: bpy.types.PreferencesExperimental.use_override_templates
 #, fuzzy
