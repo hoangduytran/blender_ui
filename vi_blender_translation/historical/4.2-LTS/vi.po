@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-02 19:06+0000\n"
+"PO-Revision-Date: 2026-11-02 19:18+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -123006,7 +123006,7 @@ msgstr "Chuỗi Ký Tự thành Đường Cong"
 
 #. :src: bpy.types.VertexPaint
 msgid "Properties of vertex and weight paint mode"
-msgstr "Tính chất của chế độ điểm đỉnh và sơn trọng lượng"
+msgstr "Tính chất của chế độ sơn điểm đỉnh và sơn trọng số"
 
 #. :src: bpy.types.VertexPaint.use_group_restrict
 msgid "Restrict"
@@ -123046,7 +123046,7 @@ msgstr "Bộ sưu tập các màu trong bảng"
 
 #. :src: bpy.types.PaletteColors.active
 msgid "Active Palette Color"
-msgstr "Màu trong Bảng đang Sử Dụng"
+msgstr "Màu trong Bảng đang Hoạt Động"
 
 #. :src: bpy.types.Panel
 msgid "Panel containing UI elements"
@@ -123159,7 +123159,7 @@ msgstr "Hiển Thị Màn Chắn Lọc"
 
 #. :src: bpy.types.CLIP_PT_proxy
 msgid "Proxy/Timecode"
-msgstr "Đại Diện/Mã Thời Gian"
+msgstr "Bản Đại Diện/Mã Thời Gian"
 
 #. :src: bpy.types.CLIP_PT_stabilization
 msgid "Stabilization"
@@ -123227,7 +123227,7 @@ msgstr "Cấu hình giám sát đặt trước"
 
 #. :src: bpy.types.CLIP_PT_tracking_settings_presets
 msgid "Tracking Presets"
-msgstr "Sắp Đặt Trước"
+msgstr "Sắp Đặt Sẵn về Giám Sát"
 
 #. :src: bpy.types.CLOTH_PT_presets
 msgid "Cloth Presets"
@@ -123415,15 +123415,15 @@ msgstr "Lượt về Sương Mù"
 
 #. :src: bpy.types.DATA_PT_EEVEE_light_distance
 msgid "Custom Distance"
-msgstr "Khoảng Cách Tùy Chọn"
+msgstr "Khoảng Cách Tùy Chỉnh"
 
 #. :src: bpy.types.DATA_PT_EEVEE_shadow_cascaded_shadow_map
 msgid "Cascaded Shadow Map"
-msgstr "Ánh Xạ Bóng Tối Đổ Xa Dần"
+msgstr "Ánh Xạ Bóng Ngả Phân Tầng Bậc"
 
 #. :src: bpy.types.DATA_PT_EEVEE_shadow_contact
 msgid "Contact Shadows"
-msgstr "Bóng Tối Tiếp Xúc"
+msgstr "Bóng Ngả Tiếp Xúc"
 
 #. :src: bpy.types.DATA_PT_camera_display_composition_guides
 msgid "Composition Guides"
@@ -123465,7 +123465,7 @@ msgstr "Điều Chỉnh"
 #. :src: bpy.types.DATA_PT_lightprobe
 #. :src: bpy.types.DATA_PT_lightprobe_eevee_next
 msgid "Probe"
-msgstr "Bộ Dò Ánh Sáng"
+msgstr "Đầu Dò Ánh Sáng"
 
 #. :src: bpy.types.DATA_PT_lightprobe_bake_capture
 #. :src: bpy.types.DATA_PT_lightprobe_capture
@@ -123550,7 +123550,7 @@ msgstr "Mặt Trời"
 
 #. :src: bpy.types.FILEBROWSER_PT_advanced_filter
 msgid "Advanced Filter"
-msgstr "Thao Tác Thanh Lọc Cấp Tiến"
+msgstr "Thao Tác Thanh Lọc Cao Cấp"
 
 #. :src: bpy.types.FILEBROWSER_PT_bookmarks_favorites
 #. :src: bpy.types.FILEBROWSER_PT_bookmarks_recents
@@ -123973,7 +123973,7 @@ msgstr "Làm Mềm Mại"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'VERTEX_GPENCIL', 'builtin_brush.Smear'
 msgctxt "Operator"
 msgid "Smear"
-msgstr "Bôi Nhọ"
+msgstr "Bôi Nhòe"
 
 #. :src: bpy.types.IMAGE_PT_tools_active Tools: 'PAINT', 'builtin_brush.Clone'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'SCULPT_GREASE_PENCIL', 'builtin_brush.Clone'
@@ -124030,7 +124030,7 @@ msgstr "Sắp Đặt về Nguyên Vật Liệu"
 
 #. :src: bpy.types.MATERIAL_PT_gpencil_material_presets
 msgid "Material Presets"
-msgstr "Nguyên Vật Liệu Sắp Đặt Sẵn"
+msgstr "Sắp Đặt Sẵn về Nguyên Vật Liệu"
 
 #. :src: bpy.types.MATERIAL_PT_gpencil_slots
 msgid "Grease Pencil Material Slots"
@@ -124114,7 +124114,7 @@ msgstr "Phát Xạ"
 #. :src: bpy.types.PHYSICS_PT_softbody_field_weights
 #. :src: bpy.types.SCENE_PT_rigid_body_field_weights
 msgid "Field Weights"
-msgstr "Trọng Lượng Trường"
+msgstr "Trọng Số Trường"
 
 #. :src: bpy.types.PARTICLE_PT_force_fields
 msgid "Force Field Settings"
@@ -124143,7 +124143,7 @@ msgstr "Va Đập"
 
 #. :src: bpy.types.PARTICLE_PT_hair_dynamics_presets
 msgid "Hair Dynamics Presets"
-msgstr "Cấu Hình về Động Lực Học của Tóc"
+msgstr "Sắp Đặt Sẵn về Động Lực Học của Tóc"
 
 #. :src: bpy.types.PARTICLE_PT_hair_dynamics_structure
 msgid "Structure"
