@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 16:42+0000\n"
+"PO-Revision-Date: 2026-11-02 16:44+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -104568,7 +104568,7 @@ msgstr "Bao Gồm Con Cái"
 
 #. :src: bpy.types.WM_OT_collada_export.include_children
 msgid "Export all children of selected objects (even if not selected)"
-msgstr "Xuất toàn bộ con cái của đối tượng được chọn (ngay cả khi không được chọn)"
+msgstr "Xuất khẩu toàn bộ con cái của các đối tượng được chọn (ngay cả khi không được chọn)"
 
 #. :src: bpy.types.WM_OT_collada_export.include_shapekeys
 msgid "Include Shape Keys"
@@ -104576,7 +104576,7 @@ msgstr "Bao Gồm Hình Mẫu"
 
 #. :src: bpy.types.WM_OT_collada_export.include_shapekeys
 msgid "Export all Shape Keys from Mesh Objects"
-msgstr "Xuất toàn bộ các Hình Mẫu từ Đối Tượng Khung Lưới"
+msgstr "Xuất khẩu toàn bộ các Hình Mẫu từ các Đối Tượng Khung Lưới"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_bind_info
 #. :src: bpy.types.WM_OT_collada_import.keep_bind_info
@@ -104586,23 +104586,23 @@ msgstr "Lưu Giữ Thông Tin Kết Buộc"
 #. :src: bpy.types.WM_OT_collada_export.keep_bind_info
 #. :src: bpy.types.WM_OT_collada_import.keep_bind_info
 msgid "Store Bindpose information in custom bone properties for later use during Collada export"
-msgstr "Lưu giữ thông tin Bindpose (Tư Thế Kết Buộc) trong tính chất tùy chọn của xương để dùng sau này trong khi xuất ra định dạng Collada"
+msgstr "Lưu giữ thông tin Tư Thế Kết Buộc trong các tính chất tùy chỉnh của xương để sử dụng sau này trong khi xuất khẩu sang định dạng Collada"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_flat_curves
 msgid "All Keyed Curves"
-msgstr "Hết Đường Cong Có Bức Ảnh Mẫu"
+msgstr "Toàn Bộ các Đường Cong đã Khóa Hóa"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_flat_curves
 msgid "Export also curves which have only one key or are totally flat"
-msgstr "Cũng xuất đường cong thì chỉ có một bức ảnh mẫu hay là bằng bằng phẳng hoàn toàn"
+msgstr "Xuất khẩu cả các đường cong chỉ có một khung khóa hoặc hoàn toàn không đổi giá trị"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_keyframes
 msgid "Keep Keyframes"
-msgstr "Giữ Bức Ảnh Mẫu"
+msgstr "Giữ Khung Khóa"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_keyframes
 msgid "Use existing keyframes as additional sample points (this helps when you want to keep manual tweaks)"
-msgstr "Dùng bức ảnh đang tồn tại làm điểm mẫu vật thêm (này giúp giữ các chỉnh sửa làm bằng tay)"
+msgstr "Sử dụng các khung khóa hiện có làm điểm mẫu vật bổ sung (điều này giúp ích khi bạn muốn giữ lại các chỉnh sửa thủ công)"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_smooth_curves
 msgid "Keep Smooth curves"
@@ -104610,7 +104610,7 @@ msgstr "Giữ đường cong Mịn"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_smooth_curves
 msgid "Export also the curve handles (if available) (this does only work when the inverse parent matrix is the unity matrix, otherwise you may end up with odd results)"
-msgstr "Cũng xuất tay cầm đường cong (nếu có) (này chỉ hoạt động khi ma trận phụ huynh đảo nghịch là ma tận dơn vị, nếu không bạn có thể được kết qủa không hợp ý)"
+msgstr "Xuất khẩu cả các tay cầm của đường cong (nếu có) (việc làm này chỉ hoạt động khi ma trận phụ huynh nghịch đảo là ma trận đơn vị, nếu không bạn có thể nhận được các kết quả kỳ quặc)"
 
 #. :src: bpy.types.WM_OT_collada_export.limit_precision
 msgid "Limit Precision"
@@ -104630,7 +104630,7 @@ msgstr "Chế độ tương thích với SL, OpenSim (Mô Phỏng Mở) và các
 
 #. :src: bpy.types.WM_OT_collada_export.prop_bc_export_ui_section
 msgid "Export Section"
-msgstr "Xuất Phần"
+msgstr "Phần Xuất Khẩu"
 
 #. :src: bpy.types.WM_OT_collada_export.prop_bc_export_ui_section
 msgid "Only for User Interface organization"
@@ -104642,7 +104642,7 @@ msgstr "Phần xuất dữ liệu"
 
 #. :src: bpy.types.WM_OT_collada_export.prop_bc_export_ui_section:'geometry'
 msgid "Geom"
-msgstr "Hình Dạng"
+msgstr "Hình Học"
 
 #. :src: bpy.types.WM_OT_collada_export.prop_bc_export_ui_section:'geometry'
 msgid "Geometry export section"
