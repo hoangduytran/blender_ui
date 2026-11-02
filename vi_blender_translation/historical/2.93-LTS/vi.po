@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 19:28+0000\n"
+"PO-Revision-Date: 2026-11-02 19:32+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -102094,7 +102094,7 @@ msgstr "Dây Mịn Màng Chế Độ Biên Soạn"
 
 #. :src: bpy.types.PreferencesSystem.use_edit_mode_smooth_wire
 msgid "Enable Edit-Mode edge smoothing, reducing aliasing, requires restart"
-msgstr "Bật mịn hóa cạnh của Chế Độ Biên Soạn, giảm răng cưa, cần khởi động lại"
+msgstr "Bật làm mịn các đường cạnh trong Chế Độ Biên Soạn để giảm hiện tượng răng cưa; cần khởi động lại Blender"
 
 #. :src: bpy.types.PreferencesSystem.use_overlay_smooth_wire
 msgid "Overlay Smooth Wires"
@@ -102118,15 +102118,15 @@ msgstr "Chọn Lọc theo Chiều Sâu OpenGL"
 
 #. :src: bpy.types.PreferencesSystem.use_select_pick_depth
 msgid "Use the depth buffer for picking 3D View selection (without this the front most object may not be selected first)"
-msgstr "Dùng đệm độ sâu cho sự lựa chọn Màn 3D (nếu không sử dụng, có lẻ đối tượng phía trước nhất không được chọn trước)"
+msgstr "Sử dụng bộ đệm độ sâu để chọn lựa trong Góc Nhìn 3D (nếu không dùng, đối tượng ở phía trước nhất có thể sẽ không được chọn trước)"
 
 #. :src: bpy.types.PreferencesSystem.use_sequencer_disk_cache
 msgid "Use Disk Cache"
-msgstr "Dùng Đệm Chứa Đĩa"
+msgstr "Sử Dụng Bộ Nhớ Đệm trên Đĩa"
 
 #. :src: bpy.types.PreferencesSystem.use_sequencer_disk_cache
 msgid "Store cached images to disk"
-msgstr "Chứa các ảnh vào đệm chứa đĩa"
+msgstr "Lưu các hình ảnh trong bộ nhớ đệm vào đĩa"
 
 #. :src: bpy.types.PreferencesSystem.use_studio_light_edit
 msgid "Edit Studio Light"
@@ -102138,11 +102138,11 @@ msgstr "Xem kết quả của trình biên soạn ánh sáng studio trong cổng
 
 #. :src: bpy.types.PreferencesSystem.vbo_collection_rate
 msgid "VBO Collection Rate"
-msgstr "Tần Số Thu Lượm VBO"
+msgstr "Tần Số Thu Dọn VBO"
 
 #. :src: bpy.types.PreferencesSystem.vbo_collection_rate
 msgid "Number of seconds between each run of the GL Vertex buffer object garbage collector"
-msgstr "Số lượng giây giữa mỗi lần được chạy bộ gồm rác Đối Tượng Đệm Đỉnh GL"
+msgstr "Số giây giữa các lần thi hành của bộ dọn rác (garbage collector) đối tượng bộ đệm Điểm Đỉnh GL"
 
 #. :src: bpy.types.PreferencesSystem.vbo_time_out
 msgid "VBO Time Out"
@@ -102150,7 +102150,7 @@ msgstr "Thời Hạn của VBO"
 
 #. :src: bpy.types.PreferencesSystem.vbo_time_out
 msgid "Time since last access of a GL Vertex buffer object in seconds after which it is freed (set to 0 to keep vbo allocated)"
-msgstr "Thời gian từ lần cuối được dùng một Đối Tượng Đệm Đỉnh GL sau nó được thả (đơn vị giây, đặc = 0 cho giữ Đối Tượng Đệm Đỉnh)"
+msgstr "Nếu một VBO (vùng đệm điểm đỉnh của GL) không được dùng đến trong số giây này thì nó sẽ bị xóa khỏi bộ nhớ (đặt là 0 để luôn luôn giữ lại VBO)"
 
 #. :src: bpy.types.PreferencesSystem.viewport_aa
 #. :src: bpy.types.SceneDisplay.viewport_aa
