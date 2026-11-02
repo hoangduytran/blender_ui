@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 20:17+0000\n"
+"PO-Revision-Date: 2026-11-02 20:22+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -103558,7 +103558,7 @@ msgstr "Số Lần Bật Nẩy Ánh Sáng trước khi Dùng Độ Che Khuất M
 
 #. :src: bpy.types.CyclesRenderSettings.ao_samples
 msgid "Ambient Occlusion Samples"
-msgstr "Lượng Mẫu Vật THTQXMT"
+msgstr "Lượng Mẫu Vật Độ Che Khuất Ánh Sáng Môi Trường"
 
 #. :src: bpy.types.CyclesRenderSettings.ao_samples
 msgid "Number of ambient occlusion samples to render for each AA sample"
@@ -103583,11 +103583,11 @@ msgstr "Tùy ứng làm nhòe mờ các bộ tô màu bóng bẩy sau các bật
 
 #. :src: bpy.types.CyclesRenderSettings.camera_cull_margin
 msgid "Camera Cull Margin"
-msgstr "Khoảng Giới Hạn Loại Trừ của Máy Quay Phim"
+msgstr "Khoảng Giới Hạn Loại Bỏ của Máy Quay Phim"
 
 #. :src: bpy.types.CyclesRenderSettings.camera_cull_margin
 msgid "Margin for the camera space culling"
-msgstr "Khoảng giới hạn sử dụng để loại trừ trong không gian máy quay phim"
+msgstr "Khoảng giới hạn sử dụng để loại bỏ trong không gian máy quay phim"
 
 #. :src: bpy.types.CyclesRenderSettings.caustics_reflective
 msgid "Reflective Caustics"
@@ -103635,7 +103635,7 @@ msgstr "BVH Năng Động"
 
 #. :src: bpy.types.CyclesRenderSettings.debug_bvh_type:'DYNAMIC_BVH'
 msgid "Objects can be individually updated, at the cost of slower render time"
-msgstr "Các đối tượng có được cập nhật riêng biệt, mặc dù kết xuất sẽ chậm hơn"
+msgstr "Các đối tượng có thể được cập nhật riêng biệt, mặc dù kết xuất sẽ chậm hơn"
 
 #. :src: bpy.types.CyclesRenderSettings.debug_bvh_type:'STATIC_BVH'
 msgid "Static BVH"
@@ -103749,7 +103749,7 @@ msgstr "Bộ Khử Nhiễu"
 
 #. :src: bpy.types.CyclesRenderSettings.denoiser
 msgid "Denoise the image with the selected denoiser. For denoising the image after rendering, denoising data render passes also adapt to the selected denoiser"
-msgstr "Bớt nhiễu hình ảnh bằng bộ bớt nhiễu đã chọn. Để bớt nhiễu tronh hình ảnh sau kết xuất, các vòng kết xuất bớt nhiễu cũng được ứng phố với bộ bớt nhiễu đã chọn"
+msgstr "Khử nhiễu hình ảnh bằng bộ khử nhiễu đã chọn. Khi khử nhiễu hình ảnh sau kết xuất, các lượt kết xuất dữ liệu khử nhiễu cũng thích ứng với bộ khử nhiễu đã chọn"
 
 #. :src: bpy.types.CyclesRenderSettings.device
 #: scripts/addons/cycles/ui.py:2030
