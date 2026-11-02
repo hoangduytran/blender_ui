@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-02 17:16+0000\n"
+"PO-Revision-Date: 2026-11-02 17:17+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -85637,11 +85637,11 @@ msgstr "Thanh Công Cụ"
 #. :src: bpy.types.WM_OT_toolbar_fallback_pie
 msgctxt "Operator"
 msgid "Fallback Tool Pie Menu"
-msgstr "Công Cụ Dự Bị của Trình Đơn Rẻ Quạt"
+msgstr "Trình Đơn Rẻ Quạt Công Cụ Dự Bị"
 
 #. :src: bpy.types.WM_OT_toolbar_prompt
 msgid "Leader key like functionality for accessing tools"
-msgstr "Chức năng tương tự như khóa dẫn đầu dành cho việc tiếp cận các công cụ"
+msgstr "Chức năng tương tự như phím dẫn đầu để tiếp cận các công cụ"
 
 #. :src: bpy.types.WM_OT_toolbar_prompt
 msgctxt "Operator"
@@ -128437,11 +128437,11 @@ msgstr "Đường dẫn thứ yếu đến tính chất được đặt bằng �
 
 #. :src: bpy.types.WM_OT_radial_control.fill_color_override_path
 msgid "Fill Color Override Path"
-msgstr "Đường Dẫn Thay Thế của Màu Tô"
+msgstr "Đường Dẫn của Màu Tô Vượt Quyền"
 
 #. :src: bpy.types.WM_OT_radial_control.fill_color_override_test_path
 msgid "Fill Color Override Test"
-msgstr "Thí Điểm Thay Thế Màu Tô"
+msgstr "Kiểm Tra Màu Tô Vượt Quyền"
 
 #. :src: bpy.types.WM_OT_radial_control.fill_color_path
 msgid "Fill Color Path"
@@ -128502,7 +128502,7 @@ msgstr "Đường dẫn đến tính chất sử dụng để đặt độ thu-p
 #. :src: bpy.types.WM_OT_read_factory_settings
 msgctxt "Operator"
 msgid "Load Factory Settings"
-msgstr "Nạp Sắp Đặt của Xưởng Sản Xuất"
+msgstr "Nạp Sắp Đặt của Nhà Sản Xuất"
 
 #. :src: bpy.types.WM_OT_read_factory_settings
 msgid "Load factory default startup file and preferences. To make changes permanent, use \"Save Startup File\" and \"Save Preferences\""
@@ -128523,7 +128523,7 @@ msgstr "Duy Mẫu Ứng Dụng Khởi Động của Xưởng Sản Xuất"
 #: scripts/startup/bl_ui/space_userpref.py:152
 msgctxt "Operator"
 msgid "Load Factory Preferences"
-msgstr "Nạp Cài Đặt Sở Thích của Xưởng Sản Xuất"
+msgstr "Nạp Cài Đặt Sở Thích của Nhà Sản Xuất"
 
 #. :src: bpy.types.WM_OT_read_factory_userpref
 msgid "Load factory default preferences. To make changes to preferences permanent, use \"Save Preferences\""
@@ -128536,12 +128536,12 @@ msgstr "Tái Nạp Tập Tin Lịch Sử"
 
 #. :src: bpy.types.WM_OT_read_history
 msgid "Reloads history and bookmarks"
-msgstr "Đọc lại lịch sử và các dấu trang"
+msgstr "Nạp lại lịch sử và các dấu trang"
 
 #. :src: bpy.types.WM_OT_read_homefile
 msgctxt "Operator"
 msgid "Reload Start-Up File"
-msgstr "Đọc Lại Tập Tin Khởi Động"
+msgstr "Nạp Lại Tập Tin Khởi Động"
 
 #. :src: bpy.types.WM_OT_read_homefile
 msgid "Open the default file"
@@ -128610,7 +128610,7 @@ msgstr "Thời Hạn"
 
 #. :src: bpy.types.WM_OT_redraw_timer.time_limit
 msgid "Seconds to run the test for (override iterations)"
-msgstr "Số giây để chạy thử nghiệm (thay thế số lần lặp lại)"
+msgstr "Số giây để chạy thử nghiệm (vượt quyền số lần lặp lại)"
 
 #. :src: bpy.types.WM_OT_redraw_timer.type:'DRAW'
 msgid "Draw Region"
@@ -128715,7 +128715,7 @@ msgstr "Tái Ánh Xạ Tương Đối"
 #. :src: bpy.types.WM_OT_save_as_mainfile.relative_remap
 #. :src: bpy.types.WM_OT_save_mainfile.relative_remap
 msgid "Remap relative paths when saving to a different directory"
-msgstr "Bố trí lại các đường dẫn tương đối khi lưu sang một thư mục khác"
+msgstr "Ánh xạ lại các đường dẫn tương đối khi lưu sang một thư mục khác"
 
 #. :src: bpy.types.WM_OT_save_as_mainfile.show_save_modified_images_dialog
 #. :src: bpy.types.WM_OT_save_mainfile.show_save_modified_images_dialog
@@ -128871,7 +128871,7 @@ msgstr "Xen Kẽ"
 #. :src: bpy.types.Stereo3dDisplay.display_mode:'INTERLACE'
 #. :src: bpy.types.Stereo3dFormat.display_mode:'INTERLACE'
 msgid "Render views for left and right eyes interlaced in a single image (3D-ready monitor is required)"
-msgstr "Kết xuất các góc nhìn cho mắt trái và phải, xen kẽ nhau, thành một hình ảnh (đòi hỏi phải có màn hình 3D Sẵn Sàng)"
+msgstr "Kết xuất các góc nhìn cho mắt trái và phải, xen kẽ nhau, thành một hình ảnh (đòi hỏi phải có màn hình 3D sẵn sàng)"
 
 #. :src: bpy.types.WM_OT_set_stereo_3d.display_mode:'TIMESEQUENTIAL'
 #. :src: bpy.types.Stereo3dDisplay.display_mode:'TIMESEQUENTIAL'
@@ -129098,7 +129098,7 @@ msgstr "Xuất Khẩu USD"
 
 #. :src: bpy.types.WM_OT_usd_export
 msgid "Export current scene in a USD archive"
-msgstr "Xuất Khẩu cảnh hiện tại ra kho USD"
+msgstr "Xuất khẩu cảnh hiện tại ra kho USD"
 
 #. :src: bpy.types.WM_OT_usd_export.accessibility_description
 msgid "Set the accessibility description for the exported stage's default prim"
