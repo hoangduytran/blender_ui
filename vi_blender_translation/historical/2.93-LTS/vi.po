@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 08:49+0000\n"
+"PO-Revision-Date: 2026-11-02 08:51+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -89425,7 +89425,7 @@ msgstr "Đổi Tỷ Lệ để Phủ Kín"
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.fit_method:'FILL'
 #. :src: bpy.types.SequencerToolSettings.fit_method:'FILL'
 msgid "Scale image to completely fill the canvas"
-msgstr "Phóng to hình ảnh cho đầy toàn bộ mặt sơn"
+msgstr "Đổi tỷ lệ hình ảnh để phủ kín toàn bộ khung vẽ"
 
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add.fit_method:'STRETCH'
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.fit_method:'STRETCH'
@@ -89455,17 +89455,17 @@ msgstr "Giữ nguyên khổ ảnh"
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add.set_view_transform
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.set_view_transform
 msgid "Set view transform"
-msgstr "Đặt biến hóa màn chiếu"
+msgstr "Đặt Biến Hóa Góc Nhìn"
 
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add.set_view_transform
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add.set_view_transform
 msgid "Set appropriate view transform based on media colorspace"
-msgstr "Đặt biến hóa màn chiếu đúng tùy không gian màu của truyền thông"
+msgstr "Đặt biến hóa góc nhìn thích hợp dựa trên không gian màu sắc của tư liệu"
 
 #. :src: bpy.types.SEQUENCER_OT_images_separate
 msgctxt "Operator"
 msgid "Separate Images"
-msgstr "Phân Tách Hình Ảnh"
+msgstr "Tách Riêng Hình Ảnh"
 
 #. :src: bpy.types.SEQUENCER_OT_images_separate
 msgid "On image sequence strips, it returns a strip for each image"
@@ -89482,7 +89482,7 @@ msgstr "Khóa Dải"
 
 #. :src: bpy.types.SEQUENCER_OT_lock
 msgid "Lock strips so they can't be transformed"
-msgstr "Khóa đoạn cho không thể được biến hóa chúng nó"
+msgstr "Khóa các dải để chúng không thể bị biến hóa"
 
 #. :src: bpy.types.SEQUENCER_OT_mask_strip_add
 msgctxt "Operator"
@@ -89509,7 +89509,7 @@ msgstr "Tháo Siêu Dải"
 
 #. :src: bpy.types.SEQUENCER_OT_meta_separate
 msgid "Put the contents of a metastrip back in the sequencer"
-msgstr "Đặt nội dung của một siêu dải trở lại bộ phối hình"
+msgstr "Đặt nội dung của một siêu dải trở lại trình phối hình"
 
 #. :src: bpy.types.SEQUENCER_OT_meta_toggle
 msgctxt "Operator"
@@ -89518,7 +89518,7 @@ msgstr "Bật/Tắt Siêu Dải"
 
 #. :src: bpy.types.SEQUENCER_OT_meta_toggle
 msgid "Toggle a metastrip (to edit enclosed strips)"
-msgstr "Bật/Tắt siêu trình tự (để biên soạn các dải gói ở trong)"
+msgstr "Bật/tắt siêu dải (để biên soạn các dải gói ở trong)"
 
 #. :src: bpy.types.SEQUENCER_OT_movie_strip_add
 msgctxt "Operator"
@@ -89544,7 +89544,7 @@ msgstr "Dùng tần số khung hình phim để giữ âm thanh và video đồn
 #. :src: bpy.types.SEQUENCER_OT_movieclip_strip_add
 msgctxt "Operator"
 msgid "Add MovieClip Strip"
-msgstr "Thêm Dải về Đoạn Phim"
+msgstr "Thêm Dải Đoạn Phim"
 
 #. :src: bpy.types.SEQUENCER_OT_movieclip_strip_add
 msgid "Add a movieclip strip to the sequencer"
@@ -89595,7 +89595,7 @@ msgstr "Dán"
 
 #. :src: bpy.types.SEQUENCER_OT_paste
 msgid "Paste strips from clipboard"
-msgstr "Dán các đoạn từ bảng dán"
+msgstr "Dán các dải từ bảng nhớ tạm"
 
 #. :src: bpy.types.SEQUENCER_OT_paste.keep_offset
 msgid "Keep strip offset to playhead when pasting"
@@ -89612,7 +89612,7 @@ msgstr "Đổi đầu vào của dải hiệu ứng"
 
 #. :src: bpy.types.SEQUENCER_OT_rebuild_proxy
 msgid "Rebuild all selected proxies and timecode indices using the job system"
-msgstr "Tái dựng toàn bộ các đại diện và chỉ số mã thời gian dùng hệ thống công việc (job system)"
+msgstr "Tái dựng toàn bộ các bản đại diện được chọn và chỉ số mã thời gian dùng hệ thống công việc (job system)"
 
 #. :src: bpy.types.SEQUENCER_OT_refresh_all
 msgctxt "Operator"
@@ -89661,7 +89661,7 @@ msgstr "Thêm Dải về Cảnh"
 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add
 msgid "Add a strip to the sequencer using a blender scene as a source"
-msgstr "Thêm một dải vào bộ phối hình dùng cảnh của Blender làm nguồn"
+msgstr "Thêm một dải vào trình phối hình dùng cảnh của blender làm nguồn"
 
 #. :src: bpy.types.SEQUENCER_OT_select
 msgid "Select a strip (last selected becomes the \"active strip\")"
@@ -89721,7 +89721,7 @@ msgstr "Thể Loại Toàn Cầu"
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.type:'TYPE_BASIC'
 msgid "All strips of same basic type (graphical or sound)"
-msgstr "Hết đoạn cùng loại cơ bản (đồ họa hay âm thanh)"
+msgstr "Toàn bộ các dải có cùng thể loại cơ bản (đồ họa hay âm thanh)"
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.type:'TYPE_EFFECT'
 msgid "Shared strip effect type (if active strip is not an effect one, select all non-effect strips)"
@@ -89745,7 +89745,7 @@ msgstr "Hiệu Ứng/Kết Nối"
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.type:'EFFECT_LINK'
 msgid "Other strips affected by the active one (sharing some time, and below or effect-assigned)"
-msgstr "Các dải khác bị ảnh hưởng bởi dải đang hoạt động (cùng phân hưởng đoạn thời gian nào đó, và ở dưới hay do hiệu ứng chỉ định)"
+msgstr "Các dải khác bị ảnh hưởng bởi dải đang hoạt động (cùng chia sẻ một đoạn thời gian nào đó, và ở dưới hay được ấn định cho hiệu ứng)"
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.type:'OVERLAP'
 #: scripts/startup/bl_ui/properties_mask_common.py:141
@@ -89762,7 +89762,7 @@ msgstr "Cùng Kênh"
 
 #. :src: bpy.types.SEQUENCER_OT_select_grouped.use_active_channel
 msgid "Only consider strips on the same channel as the active one"
-msgstr "Chỉ dùng các dải trên cùng kênh với kênh đang hoạt động"
+msgstr "Chỉ cân nhắc các dải trên cùng kênh với dải đang hoạt động"
 
 #. :src: bpy.types.SEQUENCER_OT_select_handles
 msgctxt "Operator"
@@ -89817,7 +89817,7 @@ msgstr "Chọn Bên"
 
 #. :src: bpy.types.SEQUENCER_OT_select_side
 msgid "Select strips on the nominated side of the selected strips"
-msgstr "Chọn các dải nằm phía bên được đề đạt của dải được chọn"
+msgstr "Chọn các dải nằm phía bên được chỉ định của dải được chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_select_side.side
 msgid "The side to which the selection is applied"
@@ -89904,7 +89904,7 @@ msgstr "Giữ âm thanh trong bộ nhớ đệm"
 #. :src: bpy.types.SEQUENCER_OT_sound_strip_add.mono
 #. :src: bpy.types.SOUND_OT_open.mono
 msgid "Merge all the sound's channels into one"
-msgstr "Hội nhập toàn bộ các kênh âm thanh thành một kênh"
+msgstr "Hợp nhất toàn bộ các kênh âm thanh thành một kênh"
 
 #. :src: bpy.types.SEQUENCER_OT_split
 msgid "Split the selected strips in two"
@@ -89924,7 +89924,7 @@ msgstr "Bỏ Qua Lựa Chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_split.ignore_selection
 msgid "Make cut event if strip is not selected preserving selection state after cut"
-msgstr "Làm sự kiện cắt nếu đoạn chưa được chọn "
+msgstr "Thực hiện cắt kể cả khi dải chưa được chọn, giữ nguyên trạng thái lựa chọn sau khi cắt"
 
 #. :src: bpy.types.SEQUENCER_OT_split.side
 msgid "The side that remains selected after splitting"
@@ -89985,7 +89985,7 @@ msgstr "Cân Bằng Trắng"
 #. :src: bpy.types.SEQUENCER_OT_strip_modifier_add.type:'TONEMAP'
 #. :src: bpy.types.SequenceModifier.type:'TONEMAP'
 msgid "Tone Map"
-msgstr "Ánh Xạ Sắc Thái"
+msgstr "Ánh Xạ Tông Màu"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_modifier_copy
 msgctxt "Operator"
@@ -90077,7 +90077,7 @@ msgstr "Phương pháp vừa hóa"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_transform_fit.fit_method:'FIT'
 msgid "Scale image so fits in preview"
-msgstr "Phónt to hình ảnh cho vừa trong duyệt trước"
+msgstr "Đổi tỷ lệ hình ảnh để khít vừa trong phần duyệt trước"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_transform_fit.fit_method:'FILL'
 msgid "Scale image so it fills preview completely"
