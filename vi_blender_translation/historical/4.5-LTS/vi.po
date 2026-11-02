@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-02 19:02+0000\n"
+"PO-Revision-Date: 2026-11-02 19:04+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -124728,7 +124728,7 @@ msgstr "Sắp Ô X"
 
 #. :src: bpy.types.Paint.tile_x
 msgid "Tile along X axis"
-msgstr "Số ô theo trục X"
+msgstr "Sắp ô dọc theo trục X"
 
 #. :src: bpy.types.Paint.tile_y
 msgid "Tile Y"
@@ -124748,7 +124748,7 @@ msgstr "Sắp ô theo trục Z"
 
 #. :src: bpy.types.Paint.use_cavity
 msgid "Mask painting according to mesh geometry cavity"
-msgstr "Sơn màn chắn lọc tùy theo hố hốc trong hình học của khung lưới"
+msgstr "Chắn lọc quá trình sơn tùy theo khe hốc trong hình học của khung lưới"
 
 #. :src: bpy.types.Paint.use_sculpt_delay_updates
 msgid "Delay Viewport Updates"
@@ -124764,11 +124764,11 @@ msgstr "Hòa Nhòe Đối Xứng"
 
 #. :src: bpy.types.Paint.use_symmetry_feather
 msgid "Reduce the strength of the brush where it overlaps symmetrical daubs"
-msgstr "Giảm cường độ đầu bút nơi nó đè gối lên các vết lem nhem đối xứng"
+msgstr "Giảm cường độ đầu bút nơi nó đè gối lên các chấm sơn đối xứng"
 
 #. :src: bpy.types.Paint.use_symmetry_x
 msgid "Symmetry X"
-msgstr "Đối xứng X"
+msgstr "Đối Xứng X"
 
 #. :src: bpy.types.Paint.use_symmetry_x
 msgid "Mirror brush across the X axis"
@@ -124776,7 +124776,7 @@ msgstr "Phản chiếu đối xứng đầu bút sang bên kia trục X"
 
 #. :src: bpy.types.Paint.use_symmetry_y
 msgid "Symmetry Y"
-msgstr "Đối xứng Y"
+msgstr "Đối Xứng Y"
 
 #. :src: bpy.types.Paint.use_symmetry_y
 msgid "Mirror brush across the Y axis"
@@ -124784,7 +124784,7 @@ msgstr "Phản chiếu đối xứng đầu bút sang bên kia trục Y"
 
 #. :src: bpy.types.Paint.use_symmetry_z
 msgid "Symmetry Z"
-msgstr "Đối xứng Z"
+msgstr "Đối Xứng Z"
 
 #. :src: bpy.types.Paint.use_symmetry_z
 msgid "Mirror brush across the Z axis"
@@ -124873,11 +124873,11 @@ msgstr "Lượng phối màu khi sơn trên những hình ảnh byte"
 
 #. :src: bpy.types.ImagePaint.interpolation
 msgid "Texture filtering type"
-msgstr "Thao tác thanh lọc chất liệu"
+msgstr "Kiểu thanh lọc chất liệu"
 
 #. :src: bpy.types.ImagePaint.invert_stencil
 msgid "Invert the stencil layer"
-msgstr "Đảo ngược lớp khuôn in"
+msgstr "Đảo ngược tầng khuôn in"
 
 #. :src: bpy.types.ImagePaint.missing_materials
 msgid "Missing Materials"
@@ -124964,7 +124964,7 @@ msgstr "Hình ảnh dùng làm khuôn in"
 
 #. :src: bpy.types.ImagePaint.use_backface_culling
 msgid "Cull"
-msgstr "Loại Trừ"
+msgstr "Loại Bỏ"
 
 #. :src: bpy.types.ImagePaint.use_backface_culling
 msgid "Ignore faces pointing away from the view (faster)"
@@ -125016,7 +125016,7 @@ msgstr "Phương Pháp Tinh Chỉnh Chi Tiết"
 
 #. :src: bpy.types.Sculpt.detail_refine_method
 msgid "In dynamic-topology mode, how to add or remove mesh detail"
-msgstr "Trong chế độ liên kết cấu trúc động, phương pháp để thêm hay xóa chi tiết của khung lưới"
+msgstr "Trong chế độ cấu trúc động, phương pháp để thêm hay xóa chi tiết của khung lưới"
 
 #. :src: bpy.types.Sculpt.detail_refine_method:'SUBDIVIDE'
 msgid "Subdivide Edges"
@@ -125036,11 +125036,11 @@ msgstr "Thu các cạnh ngắn lại để loại bỏ các chi tiết của khu
 
 #. :src: bpy.types.Sculpt.detail_refine_method:'SUBDIVIDE_COLLAPSE'
 msgid "Subdivide Collapse"
-msgstr "Phân Hóa và Thu Lại"
+msgstr "Phân Chia và Thu Lại"
 
 #. :src: bpy.types.Sculpt.detail_refine_method:'SUBDIVIDE_COLLAPSE'
 msgid "Both subdivide long edges and collapse short edges to refine mesh detail"
-msgstr "Sử dụng cả hai phương pháp: phân hóa các cạnh dài và thu các cạnh ngắn lại để tinh chỉnh chi tiết của khung lưới"
+msgstr "Sử dụng cả hai phương pháp: phân chia các cạnh dài và thu các cạnh ngắn lại để tinh chỉnh chi tiết của khung lưới"
 
 #. :src: bpy.types.Sculpt.detail_size
 msgid "Detail Size"
@@ -125048,7 +125048,7 @@ msgstr "Cỡ Chi Tiết"
 
 #. :src: bpy.types.Sculpt.detail_size
 msgid "Maximum edge length for dynamic topology sculpting (in pixels)"
-msgstr "Chiều dài cạnh tối đa dành cho điêu khắc với liên kết cấu trúc động (trong số điểm ảnh)"
+msgstr "Chiều dài cạnh tối đa dành cho điêu khắc với Cấu Trúc Động (trong số điểm ảnh)"
 
 #. :src: bpy.types.Sculpt.detail_type_method
 msgid "Detail Type Method"
