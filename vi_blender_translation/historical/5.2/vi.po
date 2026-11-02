@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-02 08:47+0000\n"
+"PO-Revision-Date: 2026-11-02 08:49+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -84857,13 +84857,13 @@ msgstr "Thi Hành một Sắp Đặt Sẵn Python"
 
 #. :src: bpy.types.SEQUENCER_OT_crossfade_sounds
 msgid "Do cross-fading volume animation of two selected sound strips"
-msgstr "Hoạt họa âm lượng hòa trộn xuyên kênh của hai dải âm thanh được chọn"
+msgstr "Tạo hoạt họa âm lượng chuyển tiếp mờ dần giữa hai dải âm thanh được chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_crossfade_sounds
 #: scripts/startup/bl_ui/space_sequencer.py:1352
 msgctxt "Operator"
 msgid "Crossfade Sounds"
-msgstr "Hòa Trộn Âm Thanh Xuyên Kênh"
+msgstr "Chuyển Tiếp Mờ Dần Âm Thanh"
 
 #. :src: bpy.types.SEQUENCER_OT_deinterlace_selected_movies
 msgid "Deinterlace all selected movie sources"
@@ -120261,7 +120261,7 @@ msgstr "Tự động bắt đầu dịch chuyển (translate) các dải bằng 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add_new.overlap
 #. :src: bpy.types.SEQUENCER_OT_sound_strip_add.overlap
 msgid "Allow Overlap"
-msgstr "Cho Phép Chồng Đè Lên Nhau"
+msgstr "Cho Phép Đè Gối Lên Nhau"
 
 #. :src: bpy.types.SEQUENCER_OT_add_scene_strip_from_scene_asset.overlap
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.overlap
@@ -120397,7 +120397,7 @@ msgstr "Loại thao tác tách phân sẽ thi hành trên các dải"
 #. :src: bpy.types.SEQUENCER_OT_change_effect_type
 msgctxt "Operator"
 msgid "Change Effect Type"
-msgstr "Đổi Kiểu Hiệu Ứng"
+msgstr "Đổi Loại Hiệu Ứng"
 
 #. :src: bpy.types.SEQUENCER_OT_change_effect_type
 msgid "Replace effect strip with another that takes the same number of inputs"
@@ -120656,7 +120656,7 @@ msgstr "Sử Dụng Bản Giữ Chỗ"
 
 #. :src: bpy.types.SEQUENCER_OT_change_path.use_placeholders
 msgid "Use placeholders for missing frames of the strip"
-msgstr "Sử dụng những phần giữ chỗ cho các khung hình còn thiếu của dải"
+msgstr "Sử dụng giữ chỗ cho các khung hình còn thiếu vắng của dải phim"
 
 #. :src: bpy.types.SEQUENCER_OT_change_scene
 #: scripts/startup/bl_ui/space_sequencer.py:627
@@ -120797,7 +120797,7 @@ msgstr "Độ dài của dải theo số khung hình, hoặc độ dài của m�
 
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.type
 msgid "Sequencer effect type"
-msgstr "Kiểu hiệu ứng của trình phối hình"
+msgstr "Loại hiệu ứng của Trình Phối Hình"
 
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.width
 #. :src: bpy.types.ColorStrip.width
@@ -120807,7 +120807,7 @@ msgstr ""
 #. :src: bpy.types.SEQUENCER_OT_enable_proxies
 msgctxt "Operator"
 msgid "Set Selected Strip Proxies"
-msgstr "Đặt Tính Chất Đại Diện cho Dải được Chọn"
+msgstr "Đặt Bản Đại Diện cho các Dải được Chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_enable_proxies
 msgid "Enable selected proxies on all selected Movie and Image strips"
@@ -120846,7 +120846,7 @@ msgstr "Xuất Khẩu Phụ Đề"
 
 #. :src: bpy.types.SEQUENCER_OT_export_subtitles
 msgid "Export .srt file containing text strips"
-msgstr "Xuất Khẩu tập tin .srt có chứa các dải văn bản"
+msgstr "Xuất khẩu tập tin .srt có chứa các dải văn bản"
 
 #. :src: bpy.types.SEQUENCER_OT_fades_add.duration_seconds
 msgid "Fade Duration"
@@ -120870,23 +120870,23 @@ msgstr "Phai Mờ Dần Vào và Ra"
 
 #. :src: bpy.types.SEQUENCER_OT_fades_add.type:'IN_OUT'
 msgid "Fade selected strips in and out"
-msgstr "Phai mờ dần các dải được chọn từ trong ra cả hai phía"
+msgstr "Phai mờ dần vào và ra các dải được chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_fades_add.type:'IN'
 msgid "Fade In"
-msgstr "Phai Mờ Dần Từ Ngoài Vào"
+msgstr "Phai Mờ Dần Vào"
 
 #. :src: bpy.types.SEQUENCER_OT_fades_add.type:'IN'
 msgid "Fade in selected strips"
-msgstr "Phai mờ dần các dải được chọn từ ngoài vào"
+msgstr "Phai mờ dần vào các dải được chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_fades_add.type:'OUT'
 msgid "Fade Out"
-msgstr "Phai Mờ Dần Từ Trong Ra"
+msgstr "Phai Mờ Dần Ra"
 
 #. :src: bpy.types.SEQUENCER_OT_fades_add.type:'OUT'
 msgid "Fade out selected strips"
-msgstr "Phai mờ dần các dải được chọn từ trong ra"
+msgstr "Phai mờ dần ra các dải được chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_fades_add.type:'CURSOR_FROM'
 msgid "From Current Frame"
@@ -120911,7 +120911,7 @@ msgstr "Chèn Khoảng Cách Trống"
 
 #. :src: bpy.types.SEQUENCER_OT_gap_insert
 msgid "Insert gap at current frame to first strips at the right, independent of selection or locked state of strips"
-msgstr "Chèn thêm khe hở vào giữa khung hình hiện tại với dải đầu tiên bên phải, không phụ thuộc vào sự lựa chọn hay trạng thái khóa của dải"
+msgstr "Chèn thêm khoảng cách trống vào giữa khung hình hiện tại với dải đầu tiên bên phải, không phụ thuộc vào sự lựa chọn hay trạng thái khóa của dải"
 
 #. :src: bpy.types.SEQUENCER_OT_gap_insert.frames
 msgid "Frames to insert after current strip"
@@ -120924,11 +120924,11 @@ msgstr "Xóa Khoảng Cách Trống"
 
 #. :src: bpy.types.SEQUENCER_OT_gap_remove
 msgid "Remove gap at current frame to first strip at the right, independent of selection or locked state of strips"
-msgstr "Xóa khe hở giữa khung hình hiện tại đến dải đầu tiên ở bên phải, không phụ thuộc vào sự lựa chọn hay trạng thái khóa của các dải"
+msgstr "Xóa khoảng cách trống giữa khung hình hiện tại đến dải đầu tiên ở bên phải, không phụ thuộc vào sự lựa chọn hay trạng thái khóa của các dải"
 
 #. :src: bpy.types.SEQUENCER_OT_gap_remove.all
 msgid "All Gaps"
-msgstr "Toàn bộ các Khoảng Cách Trống"
+msgstr "Toàn Bộ các Khoảng Cách Trống"
 
 #. :src: bpy.types.SEQUENCER_OT_gap_remove.all
 msgid "Do all gaps to right of current frame"
@@ -120937,7 +120937,7 @@ msgstr "Xóa toàn bộ các khoảng cách trống ở bên phải khung hình 
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add
 msgctxt "Operator"
 msgid "Add Image Strip"
-msgstr "Thêm Dải về Hình Ảnh"
+msgstr "Thêm Dải Hình Ảnh"
 
 #. :src: bpy.types.SEQUENCER_OT_image_strip_add
 msgid "Add an image or image sequence to the sequencer"
