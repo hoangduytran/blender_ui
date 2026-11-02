@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.83.0 Beta (b'c204e3348c85')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-06-01 09:45+0000\n"
-"PO-Revision-Date: 2026-11-02 17:17+0000\n"
+"PO-Revision-Date: 2026-11-02 19:02+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -88826,7 +88826,7 @@ msgstr "Khi được chọn, tóc sẽ được xuất khẩu dưới dạng cá
 
 #. :src: bpy.types.WM_OT_usd_export.export_materials
 msgid "When checked, the viewport settings of materials are exported as USD preview materials, and material assignments are exported as geometry subsets"
-msgstr "Khi được chọn, xuất cài đặt cuả màn chiếu của đối tượng bằng vật liệu duyệt trước USD, và xuất chỉ định vật liệu bằng hạ tập hợp hình dạng"
+msgstr "Khi được chọn, các cài đặt cổng nhìn của nguyên vật liệu sẽ được xuất khẩu dưới dạng nguyên vật liệu duyệt trước USD, và các ấn định nguyên vật liệu được xuất khẩu dưới dạng tập hợp hình học con"
 
 #. :src: bpy.types.WM_OT_usd_export.export_normals
 msgid "When checked, normals of exported meshes are included in the export"
@@ -88843,7 +88843,7 @@ msgstr "Khi được chọn, toàn bộ các ánh xạ UV của các khung lư�
 
 #. :src: bpy.types.WM_OT_usd_export.selected_objects_only
 msgid "Only selected objects are exported. Unselected parents of selected objects are exported as empty transform"
-msgstr "Chỉ đối tượng đã chọn được kết xuất. Xuất các phụ huynh của đối tượng chưa chọn bằng biến hóa trống rỗng"
+msgstr "Duy các đối tượng được chọn mới được xuất khẩu. Các phụ huynh chưa được chọn của các đối tượng được chọn sẽ được xuất khẩu dưới dạng biến hóa rỗng"
 
 #. :src: bpy.types.WM_OT_usd_export.use_instancing
 #. :src: bpy.types.OBJECT_PT_instancing
@@ -88852,7 +88852,7 @@ msgstr "Thực Thể Hóa"
 
 #. :src: bpy.types.WM_OT_usd_export.use_instancing
 msgid "When checked, instanced objects are exported as references in USD. When unchecked, instanced objects are exported as real objects"
-msgstr "Khi được chọn, xuất đối tượng thực thể bằng tham chiếu trong USD. Khi không được chọn, xuất đối tượng thực thể bằng đối tượng thật"
+msgstr "Khi được chọn, các đối tượng thực thể hóa sẽ được xuất khẩu dưới dạng tham chiếu trong USD. Khi không được chọn, các đối tượng thực thể hóa sẽ được xuất khẩu thành các đối tượng thật"
 
 #. :src: bpy.types.WM_OT_userpref_autoexec_path_add
 msgctxt "Operator"
@@ -88983,7 +88983,7 @@ msgstr "Thế Giới Mới"
 
 #. :src: bpy.types.WORLD_OT_new
 msgid "Create a new world Data-Block"
-msgstr "Kiến tạo một Khối Dữ Liệu thế giới mới"
+msgstr "Kiến tạo một khối dữ liệu thế giới mới"
 
 #. :src: bpy.types.PackedFile
 msgid "External file packed into the .blend file"
@@ -88999,7 +88999,7 @@ msgstr "Cỡ của tập tin đóng gói trong đơn vị byte"
 
 #. :src: bpy.types.Paint.brush
 msgid "Active Brush"
-msgstr "Đầu Bút đang Hoạt Động"
+msgstr "Đầu bút đang hoạt động"
 
 #. :src: bpy.types.Paint.cavity_curve
 msgid "Editable cavity curve"
@@ -89007,7 +89007,7 @@ msgstr "Đường cong có thể biên soạn cho khe hốc"
 
 #. :src: bpy.types.Paint.input_samples
 msgid "Average multiple input samples together to smooth the brush stroke"
-msgstr "Lấy trung bình nhiều mẫu vật đầu vào với nhau để nắn mượt nét vẽ của đầu bút"
+msgstr "Lấy trung bình nhiều mẫu vật đầu vào để nắn mượt nét vẽ của đầu bút"
 
 #. :src: bpy.types.Paint.palette
 msgid "Active Palette"
