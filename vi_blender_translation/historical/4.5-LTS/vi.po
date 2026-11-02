@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-02 16:42+0000\n"
+"PO-Revision-Date: 2026-11-02 16:44+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -121627,7 +121627,7 @@ msgstr "Bao Gồm Con Cái"
 
 #. :src: bpy.types.WM_OT_collada_export.include_children
 msgid "Export all children of selected objects (even if not selected)"
-msgstr "Xuất toàn bộ con cái của đối tượng được chọn (ngay cả khi không được chọn)"
+msgstr "Xuất khẩu toàn bộ con cái của các đối tượng được chọn (ngay cả khi không được chọn)"
 
 #. :src: bpy.types.WM_OT_collada_export.include_shapekeys
 msgid "Include Shape Keys"
@@ -121635,7 +121635,7 @@ msgstr "Bao Gồm Hình Mẫu"
 
 #. :src: bpy.types.WM_OT_collada_export.include_shapekeys
 msgid "Export all Shape Keys from Mesh Objects"
-msgstr "Xuất toàn bộ các Hình Mẫu từ Đối Tượng Khung Lưới"
+msgstr "Xuất khẩu toàn bộ các Hình Mẫu từ các Đối Tượng Khung Lưới"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_bind_info
 #. :src: bpy.types.WM_OT_collada_import.keep_bind_info
@@ -121645,23 +121645,23 @@ msgstr "Lưu Giữ Thông Tin Kết Buộc"
 #. :src: bpy.types.WM_OT_collada_export.keep_bind_info
 #. :src: bpy.types.WM_OT_collada_import.keep_bind_info
 msgid "Store Bindpose information in custom bone properties for later use during Collada export"
-msgstr "Lưu giữ thông tin Bindpose (Tư Thế Kết Buộc) trong tính chất tùy chọn của xương để dùng sau này trong khi xuất ra định dạng Collada"
+msgstr "Lưu giữ thông tin Tư Thế Kết Buộc trong các tính chất tùy chỉnh của xương để sử dụng sau này trong khi xuất khẩu sang định dạng Collada"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_flat_curves
 msgid "All Keyed Curves"
-msgstr "Toàn bộ các đường cong đã khóa hóa"
+msgstr "Toàn Bộ các Đường Cong đã Khóa Hóa"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_flat_curves
 msgid "Export also curves which have only one key or are totally flat"
-msgstr "Đồng thời Xuất Khẩu các đường cong chỉ có một khóa hoặc hoàn toàn phẳng lặng"
+msgstr "Xuất khẩu cả các đường cong chỉ có một khung khóa hoặc hoàn toàn không đổi giá trị"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_keyframes
 msgid "Keep Keyframes"
-msgstr "Giữ các Khung Khóa"
+msgstr "Giữ Khung Khóa"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_keyframes
 msgid "Use existing keyframes as additional sample points (this helps when you want to keep manual tweaks)"
-msgstr "Sử dụng các khung khóa hiện tại như các điểm mẫu vật bổ sung (điều này sẽ có giúp cho mình nếu bạn muốn duy trì các hiệu chỉnh thủ công)"
+msgstr "Sử dụng các khung khóa hiện có làm điểm mẫu vật bổ sung (điều này giúp ích khi bạn muốn giữ lại các chỉnh sửa thủ công)"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_smooth_curves
 msgid "Keep Smooth curves"
@@ -121669,7 +121669,7 @@ msgstr "Duy Trì các Đường Cong Mượt Mà"
 
 #. :src: bpy.types.WM_OT_collada_export.keep_smooth_curves
 msgid "Export also the curve handles (if available) (this does only work when the inverse parent matrix is the unity matrix, otherwise you may end up with odd results)"
-msgstr "Xuất Khẩu cả các tay cầm của đường cong (nếu có) (cái này chỉ làm việc khi ma trận phụ huynh đảo ngược là ma trận của Unity, nếu không, chúng có thể tạo ra những kết quả bất thường)"
+msgstr "Xuất khẩu cả các tay cầm của đường cong (nếu có) (việc làm này chỉ hoạt động khi ma trận phụ huynh nghịch đảo là ma trận đơn vị, nếu không bạn có thể nhận được các kết quả kỳ quặc)"
 
 #. :src: bpy.types.WM_OT_collada_export.limit_precision
 msgid "Limit Precision"
@@ -121689,7 +121689,7 @@ msgstr "Chế độ tương thích với Second Life, OpenSimulator và các th�
 
 #. :src: bpy.types.WM_OT_collada_export.prop_bc_export_ui_section
 msgid "Export Section"
-msgstr "Bộ Phận Xuất Khẩu Liệu"
+msgstr "Phần Xuất Khẩu"
 
 #. :src: bpy.types.WM_OT_collada_export.prop_bc_export_ui_section
 msgid "Only for User Interface organization"
