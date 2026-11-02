@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-02 16:52+0000\n"
+"PO-Revision-Date: 2026-11-02 16:54+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -81848,17 +81848,17 @@ msgstr "Đặt một giá trị ngữ cảnh"
 #. :src: bpy.types.WM_OT_context_set_boolean
 msgctxt "Operator"
 msgid "Context Set Boolean"
-msgstr "Ngữ Cảnh Đặt Giá Trị Bool"
+msgstr "Ngữ Cảnh Đặt Boolean"
 
 #. :src: bpy.types.WM_OT_context_set_enum
 msgctxt "Operator"
 msgid "Context Set Enum"
-msgstr "Ngữ Cảnh Đặt Enum"
+msgstr "Ngữ Cảnh Đặt Liệt Kê (Enum)"
 
 #. :src: bpy.types.WM_OT_context_set_float
 msgctxt "Operator"
 msgid "Context Set Float"
-msgstr "Đặt Số Thực"
+msgstr "Ngữ Cảnh Đặt Số Thực"
 
 #. :src: bpy.types.WM_OT_context_set_id
 msgid "Set a context value to an ID data-block"
@@ -81872,7 +81872,7 @@ msgstr "Đặt ID cho Thư Viện"
 #. :src: bpy.types.WM_OT_context_set_int
 msgctxt "Operator"
 msgid "Context Set"
-msgstr "Ngữ Cảnh Thiết Lập"
+msgstr "Ngữ Cảnh Đặt"
 
 #. :src: bpy.types.WM_OT_context_set_string
 msgctxt "Operator"
@@ -81892,7 +81892,7 @@ msgstr "Ngữ Cảnh Bật/Tắt"
 #. :src: bpy.types.WM_OT_context_toggle_enum
 msgctxt "Operator"
 msgid "Context Toggle Values"
-msgstr "Ngữ Cảnh Bật/Tắt các Giá Trị"
+msgstr "Ngữ Cảnh Bật/Tắt Giá Trị"
 
 #. :src: bpy.types.WM_OT_doc_view
 msgid "Open online reference docs in a web browser"
@@ -121929,7 +121929,7 @@ msgstr "Đảo nghịch đầu vào của chuột"
 #. :src: bpy.types.WM_OT_context_set_int.value
 #. :src: bpy.types.WM_OT_context_set_string.value
 msgid "Assign value"
-msgstr "Chỉ định giá trị"
+msgstr "Ấn định giá trị"
 
 #. :src: bpy.types.WM_OT_context_scale_int.always_step
 msgid "Always Step"
@@ -121942,12 +121942,12 @@ msgstr "Luôn luôn điều chỉnh giá trị ít nhất là 1 đơn vị khi '
 #. :src: bpy.types.WM_OT_context_set_boolean.value
 #. :src: bpy.types.WM_OT_context_set_float.value
 msgid "Assignment value"
-msgstr "Giá trị chỉ định"
+msgstr "Giá trị ấn định"
 
 #. :src: bpy.types.WM_OT_context_set_enum.value
 #. :src: bpy.types.WM_OT_context_set_value.value
 msgid "Assignment value (as a string)"
-msgstr "Giá trị chỉ định (chuỗi ký tự)"
+msgstr "Giá trị ấn định (chuỗi ký tự)"
 
 #. :src: bpy.types.WM_OT_context_set_float.relative
 #. :src: bpy.types.WM_OT_context_set_int.relative
@@ -121961,16 +121961,16 @@ msgstr "Có thể (tùy ý) vượt quyền ngữ cảnh với một mô-đun"
 #. :src: bpy.types.WM_OT_context_toggle_enum.value_1
 #. :src: bpy.types.WM_OT_context_toggle_enum.value_2
 msgid "Toggle enum"
-msgstr "Bật/tắt liệt kê (enum)"
+msgstr "Chuyển đổi liệt kê (enum)"
 
 #. :src: bpy.types.WM_OT_debug_menu
 msgctxt "Operator"
 msgid "Debug Menu"
-msgstr "Trình Đơn Hiệu Chỉnh Lỗi"
+msgstr "Trình Đơn Gỡ Lỗi"
 
 #. :src: bpy.types.WM_OT_debug_menu
 msgid "Open a popup to set the debug level"
-msgstr "Mở trình đơn bật lên để đặt mức độ hiệu chỉnh lỗi"
+msgstr "Mở trình đơn bật lên để đặt mức độ gỡ lỗi"
 
 #. :src: bpy.types.WM_OT_debug_menu.debug_value
 msgid "Debug Value"
