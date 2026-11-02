@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-02 17:12+0000\n"
+"PO-Revision-Date: 2026-11-02 17:16+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -105625,12 +105625,12 @@ msgstr "Thêm hay xóa một sắp đặt sẵn của Thao Tác"
 #. :src: bpy.types.WM_OT_owner_disable
 msgctxt "Operator"
 msgid "Disable UI Tag"
-msgstr "Tắt Nhãn Giao Diện"
+msgstr "Tắt Nhãn UI"
 
 #. :src: bpy.types.WM_OT_owner_disable
 #. :src: bpy.types.WM_OT_owner_enable
 msgid "Enable workspace owner ID"
-msgstr "Bật ID chủ công trường"
+msgstr "Bật ID chủ sở hữu của không gian làm việc"
 
 #. :src: bpy.types.WM_OT_owner_disable.owner_id
 #. :src: bpy.types.WM_OT_owner_enable.owner_id
@@ -105746,7 +105746,7 @@ msgstr "Xóa những duyệt trước khối dữ liệu (chỉ dành cho một 
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type
 msgid "Data-Block Type"
-msgstr "Kiểu Khối Dữ Liệu"
+msgstr "Thể Loại Khối Dữ Liệu"
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type
 msgid "Which data-block previews to clear"
@@ -105758,7 +105758,7 @@ msgstr "Toàn Bộ các Thể Loại"
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type:'GEOMETRY'
 msgid "All Geometry Types"
-msgstr "Toàn Bộ các Kiểu Hình Học"
+msgstr "Toàn Bộ các Thể Loại Hình Học"
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type:'GEOMETRY'
 msgid "Clear previews for scenes, collections and objects"
@@ -105766,7 +105766,7 @@ msgstr "Xóa sạch các duyệt trước về cảnh, bộ sưu tập và đố
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type:'SHADING'
 msgid "All Shading Types"
-msgstr "Toàn Bộ các Kiểu Tô Bóng"
+msgstr "Toàn Bộ các Thể Loại Tô Bóng"
 
 #. :src: bpy.types.WM_OT_previews_clear.id_type:'SHADING'
 msgid "Clear previews for materials, lights, worlds, textures and images"
@@ -105779,7 +105779,7 @@ msgstr "Làm Tươi Lại Duyệt Trước về Khối Dữ Liệu"
 
 #. :src: bpy.types.WM_OT_previews_ensure
 msgid "Ensure data-block previews are available and up-to-date (to be saved in .blend file, only for some types like materials, textures, etc.)"
-msgstr "Đảm bảo các trường hợp duyệt trước dữ liệu là sẵn có để sử dụng và được cập nhật với những thay đổi mới nhất (sẽ được lưu trong tập tin .blend, song chỉ dành cho một số thể loại như nguyên vật liệu, chất liệu, v.v. mà thôi)"
+msgstr "Đảm bảo các duyệt trước khối dữ liệu sẵn có và được cập nhật với những thay đổi mới nhất (sẽ được lưu trong tập tin .blend, song chỉ dành cho một số thể loại như nguyên vật liệu, chất liệu, v.v. mà thôi)"
 
 #. :src: bpy.types.WM_OT_properties_add
 msgctxt "Operator"
@@ -105806,7 +105806,7 @@ msgstr "Biên soạn data_path (đường_dẫn_dữ_liệu) tính chất"
 
 #. :src: bpy.types.WM_OT_properties_context_change
 msgid "Jump to a different tab inside the properties editor"
-msgstr "Nhảy đến một mục khác trong trình biên soạn tính chất"
+msgstr "Nhảy đến một thẻ khác trong Trình Biên Soạn Tính Chất"
 
 #. :src: bpy.types.WM_OT_properties_context_change.context
 #: source/blender/editors/space_buttons/buttons_context.c:1246
