@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-02 09:13+0000\n"
+"PO-Revision-Date: 2026-11-02 09:15+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -84971,7 +84971,7 @@ msgstr "Xuất Khẩu Trình Bổ Sung I18n"
 
 #. :src: bpy.types.UI_OT_i18n_addon_translation_import
 msgid "Import given add-on's translation data from PO files"
-msgstr "Nhập Khẩu dữ liệu phiên dịch của trình bổ sung từ các tập PO"
+msgstr "Nhập khẩu dữ liệu phiên dịch của trình bổ sung chỉ định từ các tập tin PO"
 
 #. :src: bpy.types.UI_OT_i18n_addon_translation_import
 msgctxt "Operator"
@@ -84980,17 +84980,17 @@ msgstr "Nhập Khẩu Trình Bổ Sung I18n"
 
 #. :src: bpy.types.UI_OT_i18n_addon_translation_invoke
 msgid "Wrapper operator which will invoke given op after setting its module_name"
-msgstr "Thao tác bao bọc sẽ gọi tác vụ chỉ định sau khi đặt module_name (tên mô-đun) của nó"
+msgstr "Thao tác bao bọc sẽ gọi thao tác chỉ định sau khi đặt module_name (tên mô-đun) của nó"
 
 #. :src: bpy.types.UI_OT_i18n_addon_translation_invoke
 #. :src: bpy.types.UI_OT_i18n_addon_translation_update
 msgctxt "Operator"
 msgid "Update I18n Add-on"
-msgstr "Nâng Cấp Trình Bổ Sung I18n"
+msgstr "Cập Nhật Trình Bổ Sung I18n"
 
 #. :src: bpy.types.UI_OT_i18n_addon_translation_update
 msgid "Update given add-on's translation data (found as a py tuple in the add-on's source code)"
-msgstr "Cập nhật dữ liệu phiên dịch của trình bổ sung chỉ định (một tập hợp 'py' trong mã nguồn của trình bổ sung)"
+msgstr "Cập nhật dữ liệu dịch của trình bổ sung đã chỉ định (được tìm thấy dưới dạng một tuple Python trong mã nguồn của trình bổ sung)"
 
 #. :src: bpy.types.UI_OT_i18n_cleanuptranslation_work_repo
 msgid "Clean up i18n working repository (po files)"
@@ -85035,7 +85035,7 @@ msgstr "Khởi động sắp đặt cho các thao tác cập nhật tập tin i1
 #. :src: bpy.types.UI_OT_i18n_updatetranslation_init_settings
 msgctxt "Operator"
 msgid "Init I18n Update Settings"
-msgstr "Khởi Động các Sắp Đặt Nâng Cấp I18n"
+msgstr "Khởi Động các Sắp Đặt Cập Nhật I18n"
 
 #. :src: bpy.types.UI_OT_i18n_updatetranslation_settings_select
 msgid "(De)select (or invert selection of) all languages for i18n files update operators"
@@ -85044,7 +85044,7 @@ msgstr "Chọn/hủy chọn (hay đảo nghịch sự lựa chọn) toàn bộ c
 #. :src: bpy.types.UI_OT_i18n_updatetranslation_settings_select
 msgctxt "Operator"
 msgid "Init I18n Update Select Languages"
-msgstr "Khởi Động I18n Nâng Cấp các Ngôn Ngữ được Chọn"
+msgstr "Khởi Động Chọn các Ngôn Ngữ Cập Nhật I18n"
 
 #. :src: bpy.types.UI_OT_i18n_updatetranslation_statistics
 msgid "Create or extend a 'i18n_info.txt' Text datablock"
@@ -124067,7 +124067,7 @@ msgstr "Xuất Khẩu (sinh tạo) một tập tin POT nữa"
 
 #. :src: bpy.types.UI_OT_i18n_addon_translation_export.use_update_existing
 msgid "Update Existing"
-msgstr "Cập Nhật Tồn Tại"
+msgstr "Cập Nhật Tập Tin Hiện Có"
 
 #. :src: bpy.types.UI_OT_i18n_addon_translation_export.use_update_existing
 msgid "Update existing po files, if any, instead of overwriting them"
