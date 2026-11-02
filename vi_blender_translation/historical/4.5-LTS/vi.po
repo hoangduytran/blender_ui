@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-02 19:26+0000\n"
+"PO-Revision-Date: 2026-11-02 19:28+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -130106,7 +130106,7 @@ msgstr "Bay Lượn"
 
 #. :src: bpy.types.PreferencesInput.navigation_mode:'FLY'
 msgid "Use fly dynamics to navigate the scene"
-msgstr "Dùng động năng bay lượn để điều hướng cảnh"
+msgstr "Sử dụng động lực học bay lượn để điều hướng cảnh"
 
 #. :src: bpy.types.PreferencesInput.ndof_deadzone
 msgid "Deadzone"
@@ -130143,7 +130143,7 @@ msgstr ""
 
 #. :src: bpy.types.PreferencesInput.ndof_navigation_mode
 msgid "NDOF View Navigate"
-msgstr "Điều Hành Góc Nhìn trong NDOF"
+msgstr "Điều Hướng Góc Nhìn trong NDOF"
 
 #. :src: bpy.types.PreferencesInput.ndof_navigation_mode
 msgid "3D Mouse Navigation Mode"
@@ -130264,7 +130264,7 @@ msgstr "Ngưỡng Tối Đa"
 
 #. :src: bpy.types.PreferencesInput.pressure_threshold_max
 msgid "Raw input pressure value that is interpreted as 100% by Blender"
-msgstr "Giá trị áp lực thực cung cấp được Blender phiên dịch là 100%"
+msgstr "Giá trị áp lực gốc (nguyên bản) từ bút vẽ mà Blender coi là 100%"
 
 #. :src: bpy.types.PreferencesInput.tablet_api
 msgid "Tablet API"
@@ -130356,7 +130356,7 @@ msgstr "Độ Sâu Tự Động"
 
 #. :src: bpy.types.PreferencesInput.use_mouse_depth_navigate
 msgid "Use the depth under the mouse to improve view pan/rotate/zoom functionality"
-msgstr "Dùng độ sâu ở dưới chuột để gia tăng tầm nhìn đối với chức năng quét/xoay/thu-phóng"
+msgstr "Sử dụng độ sâu ở dưới chuột để cải thiện chức năng lia/xoay chiều/thu-phóng góc nhìn"
 
 #. :src: bpy.types.PreferencesInput.use_mouse_emulate_3_button
 #: scripts/startup/bl_ui/space_userpref.py:1858
@@ -130365,7 +130365,7 @@ msgstr "Mô Phỏng Chuột 3 Nút"
 
 #. :src: bpy.types.PreferencesInput.use_mouse_emulate_3_button
 msgid "Emulate Middle Mouse with Alt+Left Mouse"
-msgstr "Mô Phỏng Nút Chuột Giữa bằng tập hợp Alt+Nút Chuột Trái"
+msgstr "Mô phỏng nút chuột giữa bằng tổ hợp Alt+Nút Chuột Trái"
 
 #. :src: bpy.types.PreferencesInput.use_multitouch_gestures
 msgid "Multi-touch Gestures"
@@ -130377,11 +130377,11 @@ msgstr "Sử dụng cử chỉ đa chạm (multi-touch gestures) để điều h
 
 #. :src: bpy.types.PreferencesInput.use_numeric_input_advanced
 msgid "Default to Advanced Numeric Input"
-msgstr "Đặt Chế Độ Nhập Số Cấp Tiến là Mặc Định"
+msgstr "Đặt Chế Độ Nhập Số Cao Cấp là Mặc Định"
 
 #. :src: bpy.types.PreferencesInput.use_numeric_input_advanced
 msgid "When entering numbers while transforming, default to advanced mode for full math expression evaluation"
-msgstr "Khi nhập các con số trong khi biến hóa, đặt chế độ mặc định là chế độ cấp tiến để có thể tính toán các biểu thức toán học toàn phần"
+msgstr "Khi nhập các con số trong khi biến hóa, đặt chế độ mặc định là chế độ cao cấp để có thể tính toán các biểu thức toán học toàn phần"
 
 #. :src: bpy.types.PreferencesInput.use_rotate_around_active
 msgid "Orbit Around Selection"
@@ -130417,11 +130417,11 @@ msgstr "Bàn xoay giữ cho trục Z thẳng đứng trong khi đang quỹ đạ
 
 #. :src: bpy.types.PreferencesInput.view_rotate_method:'TRACKBALL'
 msgid "Trackball allows you to tumble your view at any angle"
-msgstr "Hình cầu điều khiển cho phép bạn đảo góc nhìn của mình ở bất cứ góc độ nào"
+msgstr "Chế độ Trackball (xoay kiểu bi lăn) cho phép bạn đảo góc nhìn của mình ở bất cứ góc độ nào"
 
 #. :src: bpy.types.PreferencesInput.view_rotate_sensitivity_trackball
 msgid "Scale trackball orbit sensitivity"
-msgstr "Tỷ lệ hóa độ nhạy trong khi quỹ đạo dùng hình cầu điều khiển"
+msgstr "Tỷ lệ hóa độ nhạy trong khi quỹ đạo dùng trackball (chuột bi lăn)"
 
 #. :src: bpy.types.PreferencesInput.view_rotate_sensitivity_turntable
 msgid "Rotation amount per pixel to control how fast the viewport orbits"
@@ -130521,7 +130521,7 @@ msgstr ""
 
 #. :src: bpy.types.PreferencesSystem.audio_device
 msgid "Audio Device"
-msgstr "Thiết bị Âm Thanh"
+msgstr "Thiết Bị Âm Thanh"
 
 #. :src: bpy.types.PreferencesSystem.audio_device
 msgid "Audio output device"
@@ -130537,7 +130537,7 @@ msgstr "Bộ Đệm Pha Trộn Âm Thanh"
 
 #. :src: bpy.types.PreferencesSystem.audio_mixing_buffer
 msgid "Number of samples used by the audio mixing buffer"
-msgstr "Dùng số lượng mẫu vật sử dụng bởi bộ đệm pha trộn âm thanh"
+msgstr "Số lượng mẫu vật được bộ đệm pha trộn âm thanh sử dụng"
 
 #. :src: bpy.types.PreferencesSystem.audio_mixing_buffer:'SAMPLES_256'
 msgid "256 Samples"
@@ -130637,7 +130637,7 @@ msgstr "Đặt định dạng mẫu vật âm thanh là số nguyên 24 bit có 
 
 #. :src: bpy.types.PreferencesSystem.audio_sample_format:'S32'
 msgid "32-bit Signed"
-msgstr "32 Bit Có Dấu"
+msgstr "32-Bit có Dấu"
 
 #. :src: bpy.types.PreferencesSystem.audio_sample_format:'S32'
 msgid "Set audio sample format to 32-bit signed integer"
@@ -130701,11 +130701,11 @@ msgstr "Cắt Xén Alpha"
 
 #. :src: bpy.types.PreferencesSystem.gl_clip_alpha
 msgid "Clip alpha below this threshold in the 3D textured view"
-msgstr "Cắt xén alpha dưới giới hạn này trong chế độ xem chất liệu 3D"
+msgstr "Cắt bỏ alpha dưới ngưỡng này trong góc nhìn 3D có chất liệu"
 
 #. :src: bpy.types.PreferencesSystem.gl_texture_limit
 msgid "GL Texture Limit"
-msgstr "Giới Hạn Chất Liệu Gl"
+msgstr "Giới Hạn Chất Liệu GL"
 
 #. :src: bpy.types.PreferencesSystem.gl_texture_limit
 msgid "Limit the texture size to save graphics memory"
@@ -130779,7 +130779,7 @@ msgstr "Phương pháp sử dụng để hiển thị các hình ảnh trên mà
 
 #. :src: bpy.types.PreferencesSystem.image_draw_method:'AUTO'
 msgid "Automatically choose method based on GPU and image"
-msgstr "Tự động chọn phương pháp dựa trên GPU và hình ảnh"
+msgstr "Tự động chọn phương pháp trên cơ sở GPU và hình ảnh"
 
 #. :src: bpy.types.PreferencesSystem.image_draw_method:'2DTEXTURE'
 msgid "2D Texture"
@@ -130811,7 +130811,7 @@ msgstr "Loại Thiết Bị Tính Toán Cũ"
 
 #. :src: bpy.types.PreferencesSystem.legacy_compute_device_type
 msgid "For backwards compatibility only"
-msgstr "Duy dành cho tương thích ngược"
+msgstr "Chỉ dành cho tương thích ngược"
 
 #. :src: bpy.types.PreferencesSystem.light_ambient
 #. :src: bpy.types.StudioLight.light_ambient
@@ -130946,7 +130946,7 @@ msgstr "Độ dày đường nét và kích thước điểm được đề xu�
 #. :src: bpy.types.PreferencesSystem.ui_scale
 #. :src: bpy.types.PreferencesView.ui_scale
 msgid "UI Scale"
-msgstr "Đổi Tỷ Lệ Giao Diện Người Dùng"
+msgstr "Tỷ Lệ Giao Diện Người Dùng"
 
 #. :src: bpy.types.PreferencesSystem.ui_scale
 msgid "Size multiplier to use when displaying custom user interface elements, so that they are scaled correctly on screens with different DPI. This value is based on operating system DPI settings and Blender display scale."
