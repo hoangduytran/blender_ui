@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-04 11:08+0000\n"
+"PO-Revision-Date: 2026-11-04 11:10+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -143973,7 +143973,7 @@ msgstr "Hệ Số Bán Kính"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_radius
 msgid "Interaction radius is a factor of 4 * particle size"
-msgstr "Bán kính tương tác = 4 * kích thước hạt"
+msgstr "Bán kính tương tác là hệ số của 4 * kích thước hạt"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_repulsion
 msgid "Factor Repulsion"
@@ -143989,7 +143989,7 @@ msgstr "Hệ Số Chiều Dài của Trạng Thái Nghỉ"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_rest_length
 msgid "Spring rest length is a factor of 2 * particle size"
-msgstr "Chiều dài lực đàn hồi ở trạng thái nghỉ là một thừa số của 2 * cỡ của hạt"
+msgstr "Chiều dài lực đàn hồi ở trạng thái nghỉ là một hệ số của 2 * kích thước hạt"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_stiff_viscosity
 msgid "Factor Stiff Viscosity"
@@ -143997,7 +143997,7 @@ msgstr "Hệ Số Độ Sệt của Tính Nhớt"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_stiff_viscosity
 msgid "Stiff viscosity is a factor of normal viscosity"
-msgstr "Độ sệt của tính nhớt là một hệ số của chất nhớt bình thường"
+msgstr "Độ sệt của tính nhớt là một hệ số của độ nhớt bình thường"
 
 #. :src: bpy.types.SPHFluidSettings.use_initial_rest_length
 msgid "Initial Rest Length"
@@ -144025,11 +144025,11 @@ msgstr "Chiều Hướng của Ánh Sáng"
 
 #. :src: bpy.types.SceneDisplay.light_direction
 msgid "Direction of the light for shadows and highlights"
-msgstr "Chiều hướng của ánh sáng dành cho các bóng tối và các chi tiết nêu bật"
+msgstr "Chiều hướng của ánh sáng dành cho các bóng tối và các điểm nhấn"
 
 #. :src: bpy.types.SceneDisplay.matcap_ssao_attenuation
 msgid "Attenuation constant"
-msgstr "Hằng số suy yếu"
+msgstr "Hằng số suy giảm"
 
 #. :src: bpy.types.SceneDisplay.matcap_ssao_distance
 msgid "Distance of object that contribute to the cavity/edge effect"
@@ -144103,11 +144103,11 @@ msgstr "Áp dụng nhòe mờ cho mỗi mẫu lấy rung nhẹ hòng giảm bớ
 
 #. :src: bpy.types.SceneEEVEE.bokeh_threshold
 msgid "Sprite Threshold"
-msgstr "Ngưỡng của Nhiễu Sáng Đột Ngột"
+msgstr "Ngưỡng Sprite"
 
 #. :src: bpy.types.SceneEEVEE.bokeh_threshold
 msgid "Brightness threshold for using sprite base depth of field"
-msgstr "Giới hạn cường độ sáng cho việc sử dụng trường ảnh cơ sở nhiễu sáng đột ngột (sprite base depth of field)"
+msgstr "Giới hạn cường độ sáng để sử dụng hiệu ứng độ sâu trường ảnh dựa trên sprite; tức là ngưỡng độ sáng mà từ đó Blender tạo một “đốm bokeh”"
 
 #. :src: bpy.types.SceneEEVEE.clamp_surface_direct
 msgid "Clamp Surface Direct"
