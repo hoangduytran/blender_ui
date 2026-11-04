@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 22:47+0000\n"
+"PO-Revision-Date: 2026-11-04 22:48+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -131463,17 +131463,17 @@ msgstr "Điểm Đỉnh Nét Bút Chì Dầu (Làm Nhòe Mờ)"
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Vertex (Average)"
-msgstr "Đỉnh Nét Bút Sáp (Trung Bình)"
+msgstr "Điểm Đỉnh Nét Bút Chì Dầu (Lấy Trung Bình)"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Vertex (Smear)"
-msgstr "Đỉnh Nét Bút Sáp (Bẩn)"
+msgstr "Điểm Đỉnh Nét Bút Chì Dầu (Bôi Nhòe)"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Vertex (Replace)"
-msgstr "Đỉnh Nét Bút Sáp (Thay Thế)"
+msgstr "Điểm Đỉnh Nét Bút Chì Dầu (Thay Thế)"
 
 #. :src: KM_HIERARCHY.EMPTY
 msgctxt "WindowManager"
@@ -131584,7 +131584,7 @@ msgstr "Cử Chỉ Hình Hộp"
 #. :src: KM_HIERARCHY.EMPTY
 msgctxt "WindowManager"
 msgid "Standard Modal Map"
-msgstr "Ánh Xạ Mô Thái Tiêu Chuẩn"
+msgstr "Ánh Xạ Phím Mô Thái Tiêu Chuẩn"
 
 #. :src: KM_HIERARCHY.EMPTY:'APPLY'
 msgctxt "WindowManager"
@@ -131594,7 +131594,7 @@ msgstr "Áp Dụng"
 #. :src: KM_HIERARCHY.EMPTY
 msgctxt "WindowManager"
 msgid "Transform Modal Map"
-msgstr "Ánh Xạ Mô Thái của Biến Hóa"
+msgstr "Ánh Xạ Phím Mô Thái Biến Hóa"
 
 #. :src: KM_HIERARCHY.EMPTY:'AXIS_X'
 msgctxt "WindowManager"
@@ -131734,7 +131734,7 @@ msgstr "Chế Độ Chuẩn Xác"
 #. :src: KM_HIERARCHY.EMPTY
 msgctxt "WindowManager"
 msgid "Eyedropper Modal Map"
-msgstr "Ánh Xạ Mô Thái của Ống Nhỏ Mắt"
+msgstr "Ánh Xạ Phím Mô Thái của Ống Nghiệm"
 
 #. :src: KM_HIERARCHY.EMPTY:'SAMPLE_CONFIRM'
 msgctxt "WindowManager"
@@ -131754,7 +131754,7 @@ msgstr "Hoàn Lại Quá trình Lấy Mẫu Vật"
 #. :src: KM_HIERARCHY.EMPTY
 msgctxt "WindowManager"
 msgid "Eyedropper ColorRamp PointSampling Map"
-msgstr "Ánh Xạ Mẫu Vật Chấm Điểm Dốc Màu của Ống Nhỏ Mắt"
+msgstr "Ánh Xạ Mẫu Vật Chấm Điểm Dốc Màu của Ống Nghiệm"
 
 #. :src: KM_HIERARCHY.EMPTY:'SAMPLE_SAMPLE'
 msgctxt "WindowManager"
@@ -131798,7 +131798,7 @@ msgstr "Dán và Nướng"
 
 #: scripts/addons/cycles/operators.py:112
 msgid "Denoising completed"
-msgstr "Quá trình lọc nhiễu đã hoàn tất"
+msgstr "Đã hoàn tất khử nhiễu"
 
 #: scripts/addons/cycles/operators.py:89
 #, python-format
@@ -131807,11 +131807,11 @@ msgstr "Không tìm thấy khung hình '%s'. Hoạt họa nhất định phải 
 
 #: scripts/addons/cycles/osl.py:19
 msgid "OSL shader compilation succeeded"
-msgstr "Sự biên dịch bộ tô bóng OSL đã thành công"
+msgstr "Biên dịch bộ tô bóng OSL thành công"
 
 #: scripts/addons/cycles/osl.py:108
 msgid "OSL script compilation failed, see console for errors"
-msgstr "Sự biên dịch tập lệnh bộ tô bóng OSL bị thất bại. Xin xem các lỗi in ở bàn giao tiếp"
+msgstr "Biên dịch tập lệnh bộ tô bóng OSL thất bại. Xin xem các lỗi in ở bàn giao tiếp"
 
 #: scripts/addons/cycles/osl.py:97
 msgid "No text or file specified in node, nothing to compile"
@@ -131828,7 +131828,7 @@ msgstr "Tập lệnh tô bóng bên ngoài phải có đuôi .osl hay .oso, ho�
 #: scripts/addons/cycles/osl.py:93
 #, python-format
 msgid "Can't read OSO bytecode to store in node at %r"
-msgstr "Không thể đọc mã byte OSO ( định dạng Open Shading Compiled Object:Vật Thể được Biên Dịch của Tô Bóng Mở) để lưu trong nút tại %r"
+msgstr "Không thể đọc mã byte OSO (Open Shading Compiled Object: Mã Đối Tượng đã Biên Dịch của Ngôn Ngữ Tô Bóng Mở) tại %r để lưu vào nút"
 
 #: scripts/addons/cycles/osl.py:51
 msgid "Failed to write .oso file next to external .osl file at "
@@ -131902,7 +131902,7 @@ msgstr "Số Nhân"
 
 #: scripts/addons/cycles/ui.py:344
 msgid "Dicing Rate Render"
-msgstr "Tỷ Lệ Phân Hóa Cho Kết Xuất"
+msgstr "Tần Số Phân Hóa khi Kết Xuất"
 
 #: scripts/addons/cycles/ui.py:349
 msgid "Offscreen Scale"
@@ -131935,7 +131935,7 @@ msgstr "Cửa Chập Quét Mành"
 
 #: scripts/addons/cycles/ui.py:609
 msgid "Roughness Threshold"
-msgstr "Giới Hạn của Độ Thô Ráp"
+msgstr "Ngưỡng của Độ Thô Ráp"
 
 #: scripts/addons/cycles/ui.py:778
 msgid "Surfaces"
@@ -131987,7 +131987,7 @@ msgstr "Kết Xuất"
 #: scripts/startup/bl_ui/properties_world.py:101
 #: scripts/startup/bl_ui/properties_world.py:133
 msgid "No output node"
-msgstr "Không có nút xuất"
+msgstr "Không có nút đầu ra"
 
 #: scripts/addons/cycles/ui.py:1618
 #: scripts/addons/cycles/ui.py:1791
@@ -132052,7 +132052,7 @@ msgstr "Mức Phân Hóa Đường Cong"
 
 #: scripts/addons/cycles/ui.py:501
 msgid "AO Factor"
-msgstr "Hệ Số Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Hệ Số Che Khuất Ánh Sáng Môi Trường"
 
 #: scripts/addons/cycles/ui.py:506
 msgid "Viewport Bounces"
@@ -132146,7 +132146,7 @@ msgstr "Mục tiêu không hợp lệ %r (nhất định phải là 'ARMATURE' (
 
 #: scripts/addons/io_anim_camera.py:146
 msgid "Cameras & Markers (.py)"
-msgstr "Máy Quay Phim & Dấu Đánh (.py)"
+msgstr "Máy Quay Phim & Dấu Mốc (.py)"
 
 #: scripts/addons/io_curve_svg/import_svg.py:1883
 #, python-format
@@ -132155,11 +132155,11 @@ msgstr "Không thể phân tích XML (Extensible Markup Language: Ngôn ngữ đ
 
 #: scripts/addons/io_import_images_as_planes.py:1144
 msgid "Images as Planes"
-msgstr "Ảnh là Mặt Phẳng"
+msgstr "Hình Ảnh dưới dạng Mặt Phẳng"
 
 #: scripts/addons/io_import_images_as_planes.py:754
 msgid "Import Options:"
-msgstr "Tùy Chọn Nhập:"
+msgstr "Tùy Chọn Nhập Khẩu:"
 
 #: scripts/addons/io_import_images_as_planes.py:767
 msgid "Compositing Nodes:"
@@ -153955,7 +153955,7 @@ msgstr "Không phải là cây nút tô bóng hoặc hình học"
 
 #: source/blender/nodes/shader/nodes/node_shader_ambient_occlusion.cc:16
 msgid "AO"
-msgstr "THTMT"
+msgstr "Độ Che Khuất Ánh Sáng Môi Trường"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_anisotropic.cc:18
 #: source/blender/nodes/shader/nodes/node_shader_subsurface_scattering.cc:21
