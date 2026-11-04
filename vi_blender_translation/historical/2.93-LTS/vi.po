@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 23:21+0000\n"
+"PO-Revision-Date: 2026-11-04 23:23+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -119029,17 +119029,17 @@ msgstr "%s không được hỗ trợ"
 #: scripts/addons/io_import_images_as_planes.py:856
 #, python-format
 msgid "Cannot generate materials for unknown %s render engine"
-msgstr "Không thể chế tạo vật liệu cho động cơ kết xuất %s lạ"
+msgstr "Không thể sinh tạo nguyên vật liệu cho động cơ kết xuất %s chưa biết đến"
 
 #: scripts/addons/io_import_images_as_planes.py:860
 #, python-format
 msgid "Generating Cycles/EEVEE compatible material, but won't be visible with %s engine"
-msgstr "Đang chế tạo vật liệu thích hợp với Cycles/EEVEE, nhưng không thể hiển thị với động cơ %s"
+msgstr "Đang sinh tạo nguyên vật liệu tương thích với Cycles/EEVEE, nhưng sẽ không hiển thị với động cơ %s"
 
 #: scripts/addons/io_scene_fbx/export_fbx_bin.py:1082
 #, python-format
 msgid "Mesh '%s' has polygons with more than 4 vertices, cannot compute/export tangent space for it"
-msgstr "Khung lưới '%s' có một hoặc nhiều đa giác hơn 4 điểm đỉnh. Không thể tính toán/xuất khẩu không gian tiếp tuyến cho nó được"
+msgstr "Khung lưới '%s' có một hoặc nhiều đa giác với hơn 4 điểm đỉnh. Không thể tính toán/xuất khẩu không gian tiếp tuyến cho nó được"
 
 #: scripts/addons/io_scene_fbx/import_fbx.py:2400
 #, python-format
@@ -119059,12 +119059,12 @@ msgstr "Không tìm thấy 'GlobalSettings' (Sắp Đặt Toàn Cầu) trong t�
 #: scripts/addons/io_scene_fbx/import_fbx.py:2517
 #, python-format
 msgid "No 'Objects' found in file %r"
-msgstr "Không tìm thấy 'Đối Tượng' trong tập tin %r"
+msgstr "Không tìm thấy 'Objects' (các đối tượng) trong tập tin %r"
 
 #: scripts/addons/io_scene_fbx/import_fbx.py:2520
 #, python-format
 msgid "No 'Connections' found in file %r"
-msgstr "Không tìm thấy 'Kết Nối' trong tập tin %r"
+msgstr "Không tìm thấy 'Connections' (Kết Nối) trong tập tin %r"
 
 #: scripts/addons/io_scene_fbx/import_fbx.py:2411
 #, python-format
@@ -119081,12 +119081,12 @@ msgstr "Các mặt được tam giác hóa"
 
 #: scripts/addons/object_print3d_utils/operators.py:418
 msgid "Modified: + vertices, + edges, + faces"
-msgstr "Được Sửa Đổi: + đỉnh, + cạnh, + mặt"
+msgstr "Đã sửa đổi: + điểm đỉnh, + cạnh, + mặt"
 
 #: scripts/addons/object_print3d_utils/operators.py:593
 #: scripts/addons/object_print3d_utils/operators.py:615
 msgid "Scaled by "
-msgstr "Đã Phong to "
+msgstr "Đổi tỷ lệ "
 
 #: scripts/addons/object_print3d_utils/operators.py:633
 msgid "Object has zero volume"
