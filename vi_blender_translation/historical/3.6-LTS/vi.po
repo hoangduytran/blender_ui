@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-04 22:31+0000\n"
+"PO-Revision-Date: 2026-11-04 22:33+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -128997,7 +128997,7 @@ msgstr "Chỉ số khe nguyên vật liệu của đường cong này"
 #. :src: bpy.types.Spline.order_u
 #: scripts/startup/bl_ui/properties_data_curve.py:305
 msgid "Order U"
-msgstr "Bậc chiều U"
+msgstr "Bậc Chiều U"
 
 #. :src: bpy.types.Spline.order_u
 msgid "NURBS order in the U direction. Higher values make each point influence a greater area, but have worse performance"
@@ -129005,7 +129005,7 @@ msgstr ""
 
 #. :src: bpy.types.Spline.order_v
 msgid "Order V"
-msgstr "Bậc chiều V"
+msgstr "Bậc Chiều V"
 
 #. :src: bpy.types.Spline.order_v
 msgid "NURBS order in the V direction. Higher values make each point influence a greater area, but have worse performance"
@@ -129118,7 +129118,7 @@ msgstr "Điểm của chốt trục không có tay cầm"
 
 #. :src: bpy.types.SplinePoint.weight
 msgid "NURBS weight"
-msgstr "Trọng lượng NURBS"
+msgstr "Trọng số NURBS"
 
 #. :src: bpy.types.SplinePoints
 msgid "Spline Points"
@@ -129247,23 +129247,23 @@ msgstr "Có Điểm Nhấn Phản Xạ Chuẩn"
 
 #. :src: bpy.types.StudioLight.has_specular_highlight_pass
 msgid "Studio light image file has separate \"diffuse\" and \"specular\" passes"
-msgstr "Tập tin hình ảnh của bố trí ánh sáng studio có các lượt \"khuếch xạ\" và \"phản xạ chuẩn\" riêng biệt"
+msgstr "Tập tin hình ảnh của bố trí ánh sáng studio có các lượt \"khuếch tán\" và \"phản xạ chuẩn\" riêng biệt"
 
 #. :src: bpy.types.StudioLight.path_irr_cache
 msgid "Irradiance Cache Path"
-msgstr "Đường Dẵn Đệm Chứa Sự Rọi"
+msgstr "Đường Dẫn Bộ Nhớ Đệm Suất Bức Xạ"
 
 #. :src: bpy.types.StudioLight.path_irr_cache
 msgid "Path where the irradiance cache is stored"
-msgstr "Đường dẫn đến chỗ giữ đệm chứa sự rọi"
+msgstr "Đường dẫn nơi lưu bộ nhớ đệm suất bức xạ"
 
 #. :src: bpy.types.StudioLight.path_sh_cache
 msgid "SH Cache Path"
-msgstr "Đường Dẫn Đệm Chứa Giao Động Hình Cầu"
+msgstr "Đường Dẫn Bộ Nhớ Đệm Hàm Điều Hòa Cầu (SH)"
 
 #. :src: bpy.types.StudioLight.path_sh_cache
 msgid "Path where the spherical harmonics cache is stored"
-msgstr "Dương dẫn đến chỗ đệm chứa giao động hình cầu"
+msgstr "Đường dẫn nơi lưu bộ nhớ đệm của các hàm điều hòa cầu"
 
 #. :src: bpy.types.StudioLight.solid_lights
 msgid "Lights user to display objects in solid draw mode"
@@ -129436,11 +129436,11 @@ msgstr "Chế độ sử dụng để áp dụng chất liệu"
 
 #. :src: bpy.types.TextureSlot.color
 msgid "Default color for textures that don't return RGB or when RGB to intensity is enabled"
-msgstr "Màu mặc định cho chất liệu không cung cấp giá trị RGB, hoặc khi Đổi RGB sang Cường Độ"
+msgstr "Màu mặc định cho chất liệu không cung cấp giá trị RGB, hoặc khi Đổi RGB sang Cường Độ được bật"
 
 #. :src: bpy.types.TextureSlot.default_value
 msgid "Value to use for Ref, Spec, Amb, Emit, Alpha, RayMir, TransLu and Hard"
-msgstr "Giá trị sử dụng cho Phản Xạ, Phản Xạ Chuẩn, Cộng Hưởng Môi Trường, Phát Xạ, Alpha, Đối Xứng Tia, Trong Mờ, và Độ Cứng"
+msgstr "Giá trị sử dụng cho Phản Xạ, Phản Xạ Chuẩn, Môi Trường, Phát Xạ, Alpha, Phản Quang Dò Tia, Trong Mờ, và Độ Cương/Cứng"
 
 #. :src: bpy.types.TextureSlot.name
 msgid "Texture slot name"
@@ -129482,7 +129482,7 @@ msgstr "Xoay chiều của chất liệu đầu bút"
 #. :src: bpy.types.BrushTextureSlot.has_texture_angle
 #. :src: bpy.types.BrushTextureSlot.has_texture_angle_source
 msgid "Has Texture Angle Source"
-msgstr "Nguồn có Góc Độ Chất Liệu"
+msgstr "Có Nguồn Góc Độ Chất Liệu"
 
 #. :src: bpy.types.BrushTextureSlot.map_mode:'STENCIL'
 #. :src: bpy.types.BrushTextureSlot.mask_map_mode:'STENCIL'
@@ -129503,11 +129503,11 @@ msgstr "Góc ngẫu nhiên của chất liệu đầu bút"
 
 #. :src: bpy.types.LineStyleTextureSlot
 msgid "LineStyle Texture Slot"
-msgstr "Khe Chất Liệu Phong Cách Nét"
+msgstr "Khe Chất Liệu Phong Cách Đường Nét"
 
 #. :src: bpy.types.LineStyleTextureSlot
 msgid "Texture slot for textures in a LineStyle data-block"
-msgstr "Khe cho các chất liệu trong khối dữ liệu phong cách nét"
+msgstr "Khe cho các chất liệu trong khối dữ liệu Phong Cách Đường Nét"
 
 #. :src: bpy.types.LineStyleTextureSlot.alpha_factor
 msgid "Alpha Factor"
@@ -129541,11 +129541,11 @@ msgstr "Dùng tọa độ toàn cầu làm tọa độ chất liệu"
 
 #. :src: bpy.types.LineStyleTextureSlot.texture_coords:'ALONG_STROKE'
 msgid "Along stroke"
-msgstr "Dọc theo đường nét"
+msgstr "Dọc theo nét vẽ"
 
 #. :src: bpy.types.LineStyleTextureSlot.texture_coords:'ALONG_STROKE'
 msgid "Use stroke length for texture coordinates"
-msgstr "Dùng chiều dài nét cho tọa độ chất liệu"
+msgstr "Sử dụng chiều dài nét vẽ cho tọa độ chất liệu"
 
 #. :src: bpy.types.LineStyleTextureSlot.texture_coords:'ORCO'
 #. :src: bpy.types.ParticleSettingsTextureSlot.texture_coords:'ORCO'
@@ -129558,7 +129558,7 @@ msgstr "Chất liệu tác động giá trị alpha"
 
 #. :src: bpy.types.LineStyleTextureSlot.use_map_color_diffuse
 msgid "The texture affects basic color of the stroke"
-msgstr "Chất liệu tác động màu cơ bản của nét"
+msgstr "Chất liệu tác động màu cơ bản của nét vẽ"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot
 msgid "Particle Settings Texture Slot"
@@ -129574,20 +129574,20 @@ msgstr "Hệ Số Khóm"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.clump_factor
 msgid "Amount texture affects child clump"
-msgstr "Lượng chất liệu ảnh hưởng độ kết khối của con"
+msgstr "Lượng chất liệu ảnh hưởng độ khóm lại của con cái"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.damp_factor
 msgid "Damp Factor"
-msgstr "Hệ Số Suy Giảm"
+msgstr "Hệ Số Giảm Chấn"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.damp_factor
 msgid "Amount texture affects particle damping"
-msgstr "Lượng chất liệu tác động sự suy giảm của hạt"
+msgstr "Lượng chất liệu tác động sự giảm chấn của hạt"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.density_factor
 #: source/blender/nodes/geometry/nodes/node_geo_distribute_points_on_faces.cc:47
 msgid "Density Factor"
-msgstr "Hệ Số Tỷ Trọng"
+msgstr "Hệ Số Mật Độ"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.density_factor
 msgid "Amount texture affects particle density"
@@ -129647,7 +129647,7 @@ msgstr "Đối tượng dùng để ánh xạ với tọa độ chất liệu c�
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.rough_factor
 msgid "Rough Factor"
-msgstr "Hệ Số Ráp"
+msgstr "Hệ Số Độ Thô Ráp"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.rough_factor
 msgid "Amount texture affects child roughness"
@@ -129675,7 +129675,7 @@ msgstr "Sợi / Hạt"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.texture_coords:'STRAND'
 msgid "Use normalized strand texture coordinate (1D) or particle age (X) and trail position (Y)"
-msgstr "Dùng tọa độ chất liệu của sợi đã bình thường hóa (1D) hoặc tuổi thọ hạt (X) và vị trí của đường chuyển động (Y)"
+msgstr "Sử dụng tọa độ chất liệu của sợi đã bình thường hóa (1D) hoặc tuổi của hạt (X) và vị trí trong vệt đuôi (Y)"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.time_factor
 msgid "Emission Time Factor"
@@ -129695,11 +129695,11 @@ msgstr "Lượng chất liệu tác động độ xoắn vặn của con cái"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_clump
 msgid "Affect the child clumping"
-msgstr "Tác động sự kết khối của con cái"
+msgstr "Tác động sự tạo khóm của con cái"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_damp
 msgid "Affect the particle velocity damping"
-msgstr "Tác động sự suy giảm vận tốc của hạt"
+msgstr "Tác động giảm chấn vận tốc của hạt"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_density
 msgid "Affect the density of the particles"
@@ -129716,7 +129716,7 @@ msgstr "Điều khiển trường lực của hạt"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_gravity
 msgid "Affect the particle gravity"
-msgstr "Điều khiển hấp dẫn hạt"
+msgstr "Điều khiển trọng lực của hạt"
 
 #. :src: bpy.types.ParticleSettingsTextureSlot.use_map_kink_amp
 msgid "Kink Amplitude"
@@ -129816,7 +129816,7 @@ msgstr "Màu sử dụng cho bề mặt của các xương"
 
 #. :src: bpy.types.ThemeBoneColorSet.select
 msgid "Color used for selected bones"
-msgstr "Màu sử dụng cho xương lựa chọn"
+msgstr "Màu sử dụng cho xương được chọn"
 
 #. :src: bpy.types.ThemeBoneColorSet.show_colored_constraints
 msgid "Colored Constraints"
@@ -129996,7 +129996,7 @@ msgstr "Sắp đặt cho không gian danh sách"
 #. :src: bpy.types.ThemeClipEditor.strips
 #. :src: bpy.types.ThemeNLAEditor.strips
 msgid "Strips"
-msgstr "Dải Phim"
+msgstr "Dải"
 
 #. :src: bpy.types.ThemeClipEditor.strips_selected
 #. :src: bpy.types.ThemeNLAEditor.strips_selected
@@ -130009,7 +130009,7 @@ msgstr "Dải được Chọn"
 #. :src: bpy.types.ThemeNLAEditor.time_marker_line
 #. :src: bpy.types.ThemeSequenceEditor.time_marker_line
 msgid "Marker Line"
-msgstr "Đường Ký Hiệu"
+msgstr "Đường Dấu Mốc"
 
 #. :src: bpy.types.ThemeClipEditor.time_marker_line_selected
 #. :src: bpy.types.ThemeDopeSheet.time_marker_line_selected
@@ -130017,7 +130017,7 @@ msgstr "Đường Ký Hiệu"
 #. :src: bpy.types.ThemeNLAEditor.time_marker_line_selected
 #. :src: bpy.types.ThemeSequenceEditor.time_marker_line_selected
 msgid "Marker Line Selected"
-msgstr "Đường Ký Hiệu Được Chọn"
+msgstr "Đường Dấu Mốc được Chọn"
 
 #. :src: bpy.types.ThemeClipEditor.time_scrub_background
 #. :src: bpy.types.ThemeDopeSheet.time_scrub_background
@@ -130025,7 +130025,7 @@ msgstr "Đường Ký Hiệu Được Chọn"
 #. :src: bpy.types.ThemeNLAEditor.time_scrub_background
 #. :src: bpy.types.ThemeSequenceEditor.time_scrub_background
 msgid "Scrubbing/Markers Region"
-msgstr "Vùng Kéo/Ký Hiệu"
+msgstr "Vùng Rà Quét/Dấu Mốc"
 
 #. :src: bpy.types.ThemeCollectionColor
 msgid "Theme Collection Color"
@@ -130093,15 +130093,15 @@ msgstr "Kênh của Bảng Hành Động"
 #. :src: bpy.types.ThemeDopeSheet.dopesheet_subchannel
 #. :src: bpy.types.ThemeGraphEditor.dopesheet_subchannel
 msgid "Dope Sheet Sub-channel"
-msgstr "Hạ-Kênh Bảng Hoạt Hình"
+msgstr "Kênh Phụ của Bảng Hành Động"
 
 #. :src: bpy.types.ThemeDopeSheet.interpolation_line
 msgid "Interpolation Line"
-msgstr "Nét Suy Nội"
+msgstr "Đường Nội Suy"
 
 #. :src: bpy.types.ThemeDopeSheet.interpolation_line
 msgid "Color of lines showing non-bezier interpolation modes"
-msgstr "Màu của nét cho xem các chế độ vô Bezier"
+msgstr "Màu của các đường biểu thị các chế độ nội suy không phải Bezier"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe
 msgid "Color of Keyframe"
@@ -130129,19 +130129,19 @@ msgstr "Màu của đường viền khung khóa được chọn"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_breakdown
 msgid "Breakdown Keyframe"
-msgstr "Khung Khóa Phân Tích"
+msgstr "Khung Khóa Tư Thế Trung Gian"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_breakdown
 msgid "Color of breakdown keyframe"
-msgstr "Màu của khung khóa phân tích"
+msgstr "Màu của khung khóa tư thế trung gian"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_breakdown_selected
 msgid "Breakdown Keyframe Selected"
-msgstr "Khung Khóa Phân Tích được Chọn"
+msgstr "Khung Khóa Tư Thế Trung Gian được Chọn"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_breakdown_selected
 msgid "Color of selected breakdown keyframe"
-msgstr "Màu của khung khóa phân tích được chọn"
+msgstr "Màu của khung khóa tư thế trung gian được chọn"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_extreme
 msgid "Extreme Keyframe"
@@ -130228,7 +130228,7 @@ msgstr "Phạm Vi Duyệt Trước"
 #. :src: bpy.types.ThemeNLAEditor.preview_range
 #. :src: bpy.types.ThemeSequenceEditor.preview_range
 msgid "Color of preview range overlay"
-msgstr "Màu vẽ lồng phân khoảng duyệt trước"
+msgstr "Màu vẽ lồng Phạm Vi Duyệt Trước"
 
 #. :src: bpy.types.ThemeDopeSheet.simulated_frames
 #, fuzzy
