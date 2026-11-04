@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-04 21:24+0000\n"
+"PO-Revision-Date: 2026-11-04 21:26+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -142738,7 +142738,7 @@ msgstr "Dùng Bộ Điều Chỉnh Tuyến Tính"
 
 #. :src: bpy.types.Strip.use_linear_modifiers
 msgid "Calculate modifiers in linear space instead of sequencer's space"
-msgstr "Tính toán các bộ điều chỉnh trong không gian tuyến tính thay vì không gian của bộ phối hình"
+msgstr "Tính toán các bộ điều chỉnh trong không gian tuyến tính thay vì không gian của trình phối hình"
 
 #. :src: bpy.types.EffectStrip
 msgid "Sequence strip applying an effect on the images created by other strips"
@@ -142823,7 +142823,7 @@ msgstr "Chớp/Giật"
 #. :src: bpy.types.MovieStrip.strobe
 #. :src: bpy.types.SceneStrip.strobe
 msgid "Only display every nth frame"
-msgstr "Chỉ hiển thị khung hình ở vị trí thứ n mà thôi"
+msgstr "Duy hiển thị mỗi khung hình thứ n"
 
 #. :src: bpy.types.EffectStrip.use_deinterlace
 #. :src: bpy.types.ImageStrip.use_deinterlace
@@ -142833,7 +142833,7 @@ msgstr "Chỉ hiển thị khung hình ở vị trí thứ n mà thôi"
 #. :src: bpy.types.MovieStrip.use_deinterlace
 #. :src: bpy.types.SceneStrip.use_deinterlace
 msgid "Remove fields from video movies"
-msgstr "Xóa các trường khỏi phim video"
+msgstr "Loại bỏ các trường khỏi phim video"
 
 #. :src: bpy.types.EffectStrip.use_flip_x
 #. :src: bpy.types.ImageStrip.use_flip_x
@@ -142881,7 +142881,7 @@ msgstr "Đổi dữ liệu cung cấp thành dữ liệu số thực (float)"
 #. :src: bpy.types.MovieStrip.use_proxy
 #. :src: bpy.types.SceneStrip.use_proxy
 msgid "Use a preview proxy and/or time-code index for this strip"
-msgstr "Dùng đại diện duyệt trước và/hoặc chỉ số mã thời gian cho đoạn phim này"
+msgstr "Sử dụng đại diện duyệt trước và/hoặc chỉ số mã thời gian cho đoạn phim này"
 
 #. :src: bpy.types.EffectStrip.use_reverse_frames
 #. :src: bpy.types.ImageStrip.use_reverse_frames
@@ -143060,7 +143060,7 @@ msgstr "Dải Nhòe Mờ Gaus"
 
 #. :src: bpy.types.GaussianBlurStrip
 msgid "Sequence strip creating a gaussian blur"
-msgstr "Dải trình tự tạo mờ nhòe Gaus"
+msgstr "Dải Trình Tự tạo mờ nhòe gauss"
 
 #. :src: bpy.types.GaussianBlurStrip.size_x
 msgid "Size of the blur along X axis"
@@ -143318,7 +143318,7 @@ msgstr "Dải Biến Hóa"
 
 #. :src: bpy.types.TransformStrip
 msgid "Sequence strip applying affine transformations to other strips"
-msgstr "Dải trình tự áp dụng biến đổi Afin tới các dải khác"
+msgstr "Dải trình tự để áp dụng các biến hóa affine lên các dải khác"
 
 #. :src: bpy.types.TransformStrip.interpolation
 msgid "Method to determine how missing pixels are created"
@@ -143338,11 +143338,11 @@ msgstr "Góc độ để xoay đầu vào"
 
 #. :src: bpy.types.TransformStrip.scale_start_x
 msgid "Amount to scale the input in the X axis"
-msgstr "Lượng tỷ lệ đổi đầu vào trên trục X"
+msgstr "Lượng đổi tỷ lệ đầu vào trên trục X"
 
 #. :src: bpy.types.TransformStrip.scale_start_y
 msgid "Amount to scale the input in the Y axis"
-msgstr "Lượng tỷ lệ đổi đầu vào trên trục Y"
+msgstr "Lượng đổi tỷ lệ đầu vào trên trục Y"
 
 #. :src: bpy.types.TransformStrip.translate_start_x
 #. :src: bpy.types.StripTransform.offset_x
@@ -143426,7 +143426,7 @@ msgstr "Đơn"
 #. :src: bpy.types.WipeStrip.transition_type:'DOUBLE'
 msgctxt "Sequence"
 msgid "Double"
-msgstr "Gấp Đôi"
+msgstr "Đôi"
 
 #. :src: bpy.types.WipeStrip.transition_type:'IRIS'
 msgctxt "Sequence"
@@ -143459,7 +143459,7 @@ msgstr "Dải trình tự để nạp một video từ một màn chắn lọc"
 
 #. :src: bpy.types.MaskStrip.mask
 msgid "Mask that this sequence uses"
-msgstr "Màn chắn mà trình tự này đang sử dụng"
+msgstr "Màn chắn lọc mà trình tự này đang sử dụng"
 
 #. :src: bpy.types.MetaStrip
 #. :src: bpy.types.ThemeSequenceEditor.meta_strip
@@ -143484,7 +143484,7 @@ msgstr "Dải MovieClip"
 
 #. :src: bpy.types.MovieClipStrip
 msgid "Sequence strip to load a video from the clip editor"
-msgstr "Dải trình tự để nạp một video từ trình biên soạn phim"
+msgstr "Dải trình tự để nạp một video từ trình biên soạn đoạn phim vào"
 
 #. :src: bpy.types.MovieClipStrip.clip
 msgid "Movie clip that this sequence uses"
@@ -143543,7 +143543,7 @@ msgstr "Cảnh mà trình tự này đang sử dụng"
 
 #. :src: bpy.types.SceneStrip.scene_camera
 msgid "Camera Override"
-msgstr "Thay Thế Máy Quay Phim"
+msgstr "Vượt Quyền Máy Quay Phim"
 
 #. :src: bpy.types.SceneStrip.scene_camera
 msgid "Override the scene's active camera"
@@ -143551,7 +143551,7 @@ msgstr "Vượt quyền máy quay phim đang hoạt động của cảnh"
 
 #. :src: bpy.types.SceneStrip.scene_input
 msgid "Input type to use for the Scene strip"
-msgstr "Loại đầu vào sử dụng cho đoạn phim của Cảnh"
+msgstr "Loại đầu vào sử dụng cho dải Cảnh"
 
 #. :src: bpy.types.SceneStrip.scene_input:'CAMERA'
 msgid "Use the Scene's 3D camera as input"
