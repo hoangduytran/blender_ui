@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 22:39+0000\n"
+"PO-Revision-Date: 2026-11-04 22:41+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -116959,7 +116959,7 @@ msgstr "Đèn của Cảnh"
 #. :src: bpy.types.View3DShading.use_scene_lights
 #. :src: bpy.types.View3DShading.use_scene_lights_render
 msgid "Render lights and light probes of the scene"
-msgstr "Kết xuất ánh sáng và các đầu thăm dò ánh sáng của cảnh"
+msgstr "Kết xuất các đèn và các đầu dò ánh sáng của cảnh"
 
 #. :src: bpy.types.View3DShading.use_scene_world
 #. :src: bpy.types.View3DShading.use_scene_world_render
@@ -117028,7 +117028,7 @@ msgstr "Bộ sưu tập tầng lớp đang hoạt động trong phân cấp củ
 
 #. :src: bpy.types.ViewLayer.cycles
 msgid "Cycles ViewLayer Settings"
-msgstr "Sắp Đặt về Tầng Lớp Góc Nhìn của Máy Kết Xuất Cycles"
+msgstr "Sắp Đặt về Tầng Góc Nhìn của Máy Kết Xuất Cycles"
 
 #. :src: bpy.types.ViewLayer.depsgraph
 msgid "Dependencies in the scene data"
@@ -117042,11 +117042,11 @@ msgstr "Cài Đặt Eevee"
 #. :src: bpy.types.ViewLayer.eevee
 #. :src: bpy.types.ViewLayerEEVEE
 msgid "View layer settings for Eevee"
-msgstr "Cài đặt lớp màn cho Eevee"
+msgstr "Các sắp đặt tầng góc nhìn cho Eevee"
 
 #. :src: bpy.types.ViewLayer.layer_collection
 msgid "Root of collections hierarchy of this view layer,its 'collection' pointer property is the same as the scene's master collection"
-msgstr "Rể của tầng bậc sưu tập của lớp hiển thị này, đặc tính của con chỉ sưu tập của nó giống hệt sưu tập chủ của cảnh"
+msgstr "Gốc của cây phân cấp bộ sưu tập trong tầng góc nhìn này; tính chất con trỏ 'collection' [bộ sưu tập] của nó giống với bộ sưu tập chủ của cảnh"
 
 #. :src: bpy.types.ViewLayer.material_override
 #: source/blender/gpencil_modifiers/intern/MOD_gpencilarray.c:344
@@ -117055,7 +117055,7 @@ msgstr "Vượt Quyền Nguyên Vật Liệu"
 
 #. :src: bpy.types.ViewLayer.material_override
 msgid "Material to override all other materials in this view layer"
-msgstr "Nguyên vật liệu dùng để thay thế toàn bộ các nguyên vật liệu khác trong Tầng Góc Nhìn này"
+msgstr "Nguyên vật liệu dùng để vượt quyền toàn bộ các nguyên vật liệu khác trong tầng góc nhìn này"
 
 #. :src: bpy.types.ViewLayer.objects
 msgid "All the objects in this layer"
@@ -117087,7 +117087,7 @@ msgstr "Bật hoặc tắt khả năng kết xuất của Tầng Góc Nhìn này
 
 #. :src: bpy.types.ViewLayer.use_freestyle
 msgid "Render stylized strokes in this Layer"
-msgstr "Kết xuất các nét đã sắp đặt mốt trong Tầng này"
+msgstr "Kết xuất các nét vẽ cách điệu trong tầng lớp này"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_accurate
 msgid "Cryptomatte Accurate"
@@ -117103,7 +117103,7 @@ msgstr "Tài Sản của Lớp Vẽ Lồng Bí Mật"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_asset
 msgid "Render cryptomatte asset pass, for isolating groups of objects with the same parent"
-msgstr "Kết xuất lượt về tài sản của Lớp Vẽ Lồng Bí Mật, dành cho các nhóm đối tượng biệt lập có cùng một phụ huynh"
+msgstr "Kết xuất lượt về tài sản của Cryptomatte (lớp vẽ lồng bí mật), để biệt lập các nhóm đối tượng có cùng một phụ huynh"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_material
 msgid "Cryptomatte Material"
@@ -117123,7 +117123,7 @@ msgstr "Kết xuất lượt về đối tượng lớp vẽ lồng bí mật, h
 
 #. :src: bpy.types.ViewLayerEEVEE.use_pass_bloom
 msgid "Deliver bloom pass"
-msgstr "Đưa vòng nở"
+msgstr "Thực hiện lượt về sáng lóa"
 
 #. :src: bpy.types.ViewLayerEEVEE.use_pass_volume_direct
 msgid "Deliver volume direct light pass"
@@ -117159,7 +117159,7 @@ msgstr "Thô"
 
 #. :src: bpy.types.VolumeDisplay.wireframe_detail:'COARSE'
 msgid "Display one box or point for each intermediate tree node"
-msgstr "Đối với mỗi nút trung gian trong cây nút, hiển thị một hình hộp hoặc một điểm cho chúng"
+msgstr "Hiển thị một hình hộp hoặc một điểm cho mỗi nút cây trung gian"
 
 #. :src: bpy.types.VolumeDisplay.wireframe_detail:'FINE'
 msgid "Fine"
@@ -117167,7 +117167,7 @@ msgstr "Tinh Tế"
 
 #. :src: bpy.types.VolumeDisplay.wireframe_detail:'FINE'
 msgid "Display box for each leaf node containing 8x8 voxels"
-msgstr "Hiển thị hộp cho mỗi giao điểm lá chứa thể tích 8x8"
+msgstr "Hiển thị hình hộp cho mỗi nút nhánh lá chứa 8x8 thể tích tử"
 
 #. :src: bpy.types.VolumeDisplay.wireframe_type
 msgid "Type of wireframe display"
@@ -117231,7 +117231,7 @@ msgstr "Không phải là dữ liệu, màn chắn lọc bool của thể tích 
 
 #. :src: bpy.types.VolumeGrid.data_type:'VECTOR_FLOAT'
 msgid "Float Vector"
-msgstr "Vectơ Số Thật Dấu Phẩy Động"
+msgstr "Véctơ Số Thực Dấu Phẩy Động"
 
 #. :src: bpy.types.VolumeGrid.data_type:'VECTOR_FLOAT'
 msgid "3D float vector"
@@ -117239,7 +117239,7 @@ msgstr "Véctơ 3D số thực float"
 
 #. :src: bpy.types.VolumeGrid.data_type:'VECTOR_DOUBLE'
 msgid "Double Vector"
-msgstr "Vector Chính Xác Kép"
+msgstr "Vectơ Độ Chính Xác Kép"
 
 #. :src: bpy.types.VolumeGrid.data_type:'VECTOR_DOUBLE'
 msgid "3D double vector"
@@ -117255,7 +117255,7 @@ msgstr "Véctơ 3D số nguyên"
 
 #. :src: bpy.types.VolumeGrid.data_type:'POINTS'
 msgid "Points (Unsupported)"
-msgstr "Tập Hợp Điểm (Chưa hỗ trợ)"
+msgstr "Điểm (chưa Hỗ Trợ)"
 
 #. :src: bpy.types.VolumeGrid.data_type:'POINTS'
 msgid "Points grid, currently unsupported by volume objects"
@@ -117316,7 +117316,7 @@ msgstr "Đường Dẫn Tập Tin của Khung Hình"
 
 #. :src: bpy.types.VolumeGrids.frame_filepath
 msgid "Volume file used for loading the volume at the current frame. Empty if the volume has not be loaded or the frame only exists in memory"
-msgstr "Tệp thể tích dùng cho nhập thể tích tại bức hiện tại. Trống rỗng nếu thể tích chưa được nhập hoặc bức chỉ tồn tại trong bộ nhớ"
+msgstr "Tập tin thể tích dùng để nạp thể tích tại khung hình hiện tại. Trống nếu thể tích chưa được nạp hoặc khung hình chỉ tồn tại trong bộ nhớ"
 
 #. :src: bpy.types.VolumeGrids.is_loaded
 msgid "List of grids and metadata are loaded in memory"
@@ -117332,7 +117332,7 @@ msgstr "Sắp đặt về kết xuất đối tượng thể tích"
 
 #. :src: bpy.types.VolumeRender.space
 msgid "Specify volume density and step size  in object or world space"
-msgstr "Chỉ định tỉ trọng thể tích và kích thước bước trong không gian đối tượng hay thế giới"
+msgstr "Xác định độ dày đặc của thể tích và kích thước bước trong không gian đối tượng hoặc không gian thế giới"
 
 #. :src: bpy.types.VolumeRender.space:'OBJECT'
 msgid "Keep volume opacity and detail the same regardless of object scale"
@@ -117368,11 +117368,11 @@ msgstr "Hệ số tốc độ khi quan sát chung quanh, giá trị càng cao th
 
 #. :src: bpy.types.WalkNavigation.teleport_time
 msgid "Teleport Duration"
-msgstr "Khoảng Thời Lượng Viễn Tải"
+msgstr "Thời Lượng Viễn Tải"
 
 #. :src: bpy.types.WalkNavigation.teleport_time
 msgid "Interval of time warp when teleporting in navigation mode"
-msgstr "Khoảng thời gian biến dạng khi viễn tải trong chế độ điều hướng"
+msgstr "Khoảng thời gian chuyển tiếp khi viễn tải trong chế độ điều hướng"
 
 #. :src: bpy.types.WalkNavigation.use_gravity
 msgid "Walk with gravity, or free navigate"
@@ -117404,7 +117404,7 @@ msgstr "Tốc độ chuẩn dành cho đi bộ và bay lượn"
 
 #. :src: bpy.types.WalkNavigation.walk_speed_factor
 msgid "Multiplication factor when using the fast or slow modifiers"
-msgstr "Hệ số nhân khi sử dụng các bộ điều chỉnh về nhanh hay chậm"
+msgstr "Hệ số nhân khi sử dụng các phím bổ trợ tăng/giảm tốc"
 
 #. :src: bpy.types.WorkSpaceTool
 msgid "Work Space Tool"
@@ -117433,7 +117433,7 @@ msgstr "Ánh sáng cho khối dữ liệu Thế Giới"
 
 #. :src: bpy.types.WorldLighting.distance
 msgid "Length of rays, defines how far away other faces give occlusion effect"
-msgstr "Chiều dài của các tia xạ, xác định khoảng cách các mặt khác cách xa là bao nhiêu, trước khi có hiệu ứng mờ khuất đi"
+msgstr "Chiều dài của các tia xạ, xác định các mặt khác cách xa tối đa bao nhiêu mà vẫn còn gây ra hiệu ứng mờ khuất"
 
 #. :src: bpy.types.WorldLighting.use_ambient_occlusion
 msgid "Use Ambient Occlusion"
@@ -117441,7 +117441,7 @@ msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường"
 
 #. :src: bpy.types.WorldLighting.use_ambient_occlusion
 msgid "Use Ambient Occlusion to add shadowing based on distance between objects"
-msgstr "Dùng Độ Che Khuất Ánh Sáng Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các đối tượng"
+msgstr "Sử dụng Độ Che Khuất Ánh Sáng Môi Trường để cộng thêm bóng tối dựa vào khoảng cách giữa các đối tượng"
 
 #. :src: bpy.types.WorldMistSettings
 msgid "World Mist"
@@ -117497,7 +117497,7 @@ msgstr "Làm cho mờ khuất đối tượng đi bằng màu môi trường, c�
 
 #. :src: bpy.types.XrSessionSettings.base_pose_angle
 msgid "Rotation angle around the Z-Axis to apply the rotation deltas from the VR headset to"
-msgstr "Góc độ xoay chiều quanh trục-Z để áp dụng các xoay chiều delta từ bộ đầu VR sang"
+msgstr "Góc xoay quanh Trục-Z để áp dụng các xoay chiều delta từ bộ đầu VR sang"
 
 #. :src: bpy.types.XrSessionSettings.base_pose_location
 msgid "Coordinates to apply translation deltas from the VR headset to"
@@ -117509,7 +117509,7 @@ msgstr "Đối Tượng Tư Thế Cơ Sở"
 
 #. :src: bpy.types.XrSessionSettings.base_pose_object
 msgid "Object to take the location and rotation to which translation and rotation deltas from the VR headset will be applied to"
-msgstr "Đối tượng mà vị trí và xoay chiều của nó sẽ được đặt chiểu theo dịch chuyển và xoay chiều delta của bộ đầu VR"
+msgstr "Đối tượng cung cấp vị trí và xoay chiều cơ sở, mà dịch chuyển và xoay chiều delta từ bộ đầu VR sẽ được áp dụng vào"
 
 #. :src: bpy.types.XrSessionSettings.base_pose_type
 msgid "Base Pose Type"
@@ -117517,7 +117517,7 @@ msgstr "Kiểu Tư Thế Cơ Sở"
 
 #. :src: bpy.types.XrSessionSettings.base_pose_type
 msgid "Define where the location and rotation for the VR view come from, to which translation and rotation deltas from the VR headset will be applied to"
-msgstr "Xác định xem vị trí và xoay chiều của góc nhìn VR đến từ đâu. Vị trí và xoay chiều này sẽ được áp dụng cho dịch chuyển và xoay chiều delta của bộ đầu VR"
+msgstr "Xác định xem vị trí và xoay chiều của góc nhìn VR đến từ đâu; dịch chuyển và xoay chiều delta từ bộ đầu VR sẽ được áp dụng vào vị trí và xoay chiều này"
 
 #. :src: bpy.types.XrSessionSettings.base_pose_type:'SCENE_CAMERA'
 msgid "Follow the active scene camera to define the VR view's base pose"
@@ -117529,7 +117529,7 @@ msgstr "Chiểu theo biến hóa của một đối tượng để xác định 
 
 #. :src: bpy.types.XrSessionSettings.base_pose_type:'CUSTOM'
 msgid "Follow a custom transformation to define the VR view's base pose"
-msgstr "Chiểu theo một biến hóa tùy chỉnh xác định tư thế cơ sở của góc nhìn VR"
+msgstr "Chiểu theo một biến hóa tùy chỉnh để xác định tư thế cơ sở của góc nhìn VR"
 
 #. :src: bpy.types.XrSessionSettings.clip_end
 msgid "VR viewport far clipping distance"
@@ -117545,7 +117545,7 @@ msgstr "Theo Dõi Vị Trí"
 
 #. :src: bpy.types.XrSessionSettings.use_positional_tracking
 msgid "Allow VR headsets to affect the location in virtual space, in addition to the rotation"
-msgstr "Cho phép bộ đầu VR tác động đến vị trí trong không gian thực tế ảo, bên cạnh sự xoay chiều"
+msgstr "Cho phép bộ đầu VR tác động đến vị trí trong không gian thực tế ảo, bên cạnh xoay chiều"
 
 #. :src: bpy.types.XrSessionState
 msgid "Session State"
@@ -117557,15 +117557,15 @@ msgstr "Vị Trí Tư Thế Quan Sát"
 
 #. :src: bpy.types.XrSessionState.viewer_pose_location
 msgid "Last known location of the viewer pose (center between the eyes) in world space"
-msgstr "Vị trí được biết đến trước đây của tư thế quan sát (điểm tâm nằm giữa hai mắt) trong không gian thế giới"
+msgstr "Vị trí được biết sau cùng của tư thế quan sát (điểm tâm nằm giữa hai mắt) trong không gian thế giới"
 
 #. :src: bpy.types.XrSessionState.viewer_pose_rotation
 msgid "Viewer Pose Rotation"
-msgstr "Chiều Xoay của Tư Thế Quan Sát"
+msgstr "Xoay Chiều của Tư Thế Quan Sát"
 
 #. :src: bpy.types.XrSessionState.viewer_pose_rotation
 msgid "Last known rotation of the viewer pose (center between the eyes) in world space"
-msgstr "Xoay chiều sau cùng của tư thế quan sát (giữa hai mắt) trong không gian thế giới"
+msgstr "Xoay chiều được biết sau cùng của tư thế quan sát (điểm tâm nằm giữa hai mắt) trong không gian thế giới"
 
 #. :src: bpy.types.wmOwnerID
 msgid "Work Space UI Tag"
@@ -117574,7 +117574,7 @@ msgstr "Nhãn UI Không Gian Làm Việc"
 #. :src: bpy.types.wmOwnerIDs
 #. :src: bpy.types.wmTools
 msgid "WorkSpace UI Tags"
-msgstr "Nhãn Giao Diện Người Dùng (UI) của không gian làm việc"
+msgstr "Các Nhãn UI Không Gian Làm Việc"
 
 #. :src: Generated operator category
 msgctxt "Operator"
@@ -117594,12 +117594,12 @@ msgstr "Khung Rối:"
 #. :src: Generated operator category
 msgctxt "Operator"
 msgid "Asset:"
-msgstr "Tích Sản:"
+msgstr "Tài Sản:"
 
 #. :src: Generated operator category
 msgctxt "Operator"
 msgid "Blender_id:"
-msgstr "Tên_Blender:"
+msgstr "Blender ID:"
 
 #. :src: Generated operator category
 msgctxt "Operator"
@@ -117619,7 +117619,7 @@ msgstr "Nút Bấm:"
 #. :src: Generated operator category
 msgctxt "Operator"
 msgid "Cachefile:"
-msgstr "Tập Tin Bộ Đệm Nhớ:"
+msgstr "Tập Tin Bộ Nhớ Đệm:"
 
 #. :src: Generated operator category
 msgctxt "Operator"
@@ -117639,7 +117639,7 @@ msgstr "Vải Vóc:"
 #. :src: Generated operator category
 msgctxt "Operator"
 msgid "Collection:"
-msgstr "Sưu_tập:"
+msgstr "Bộ Sưu Tập:"
 
 #. :src: Generated operator category
 msgctxt "Operator"
@@ -117674,22 +117674,22 @@ msgstr "Biên Soạn:"
 #. :src: Generated operator category
 msgctxt "Operator"
 msgid "Export_animation:"
-msgstr "Xuất Hoạt Họa:"
+msgstr "Xuất Khẩu Hoạt Họa:"
 
 #. :src: Generated operator category
 msgctxt "Operator"
 msgid "Export_anim:"
-msgstr "Xuất hoạt họa:"
+msgstr "Xuất Khẩu Hoạt Họa:"
 
 #. :src: Generated operator category
 msgctxt "Operator"
 msgid "Export_mesh:"
-msgstr "Xuất Khung Lưới:"
+msgstr "Xuất Khẩu Khung Lưới:"
 
 #. :src: Generated operator category
 msgctxt "Operator"
 msgid "Export_scene:"
-msgstr "Xuất Cảnh:"
+msgstr "Xuất Khẩu Cảnh:"
 
 #. :src: Generated operator category
 msgctxt "Operator"
