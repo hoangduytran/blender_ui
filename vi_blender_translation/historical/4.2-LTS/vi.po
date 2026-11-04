@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-04 11:04+0000\n"
+"PO-Revision-Date: 2026-11-04 11:06+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -134083,7 +134083,7 @@ msgstr "Vượt Quyền các Sắp Đặt của Cảnh"
 
 #. :src: bpy.types.RenderSettings.use_sequencer_override_scene_strip
 msgid "Use workbench render settings from the sequencer scene, instead of each individual scene used in the strip"
-msgstr "Sử dụng các sắp đặt kết xuất workbench (kết xuất thử nghiệm trong khi làm việc) từ cảnh của trình phối hình, thay vì từng cá nhân cảnh riêng biệt sử dụng trong dải"
+msgstr "Sử dụng cài đặt kết xuất Workbench (Bàn Công Việc) từ cảnh của trình phối hình, thay vì từ từng cảnh riêng dùng trong dải"
 
 #. :src: bpy.types.RenderSettings.use_simplify
 msgid "Use Simplify"
@@ -134108,7 +134108,7 @@ msgstr "Kết Xuất Một Tầng Lớp"
 
 #. :src: bpy.types.RenderSettings.use_single_layer
 msgid "Only render the active layer. Only affects rendering from the interface, ignored for rendering from command line"
-msgstr "Duy kết xuất tầng đang hoạt động. Chỉ tác động đến quá trình kết xuất từ giao diện mà thôi, nếu kết xuất bằng dòng lệnh thì cái này sẽ bị bỏ qua"
+msgstr "Duy kết xuất tầng đang hoạt động. Chỉ tác động đến quá trình kết xuất từ giao diện, bỏ qua nếu kết xuất bằng dòng lệnh"
 
 #. :src: bpy.types.RenderSettings.use_spherical_stereo
 msgid "Use Spherical Stereo"
@@ -134116,7 +134116,7 @@ msgstr "Dùng Lập Thể Hình Cầu"
 
 #. :src: bpy.types.RenderSettings.use_spherical_stereo
 msgid "Active render engine supports spherical stereo rendering"
-msgstr "Bộ máy kết xuất đang hoạt động hỗ trợ kết xuất lập thể hình cầu"
+msgstr "Động cơ kết xuất đang hoạt động hỗ trợ kết xuất lập thể hình cầu"
 
 #. :src: bpy.types.RenderSettings.use_stamp
 msgid "Stamp Output"
@@ -134165,19 +134165,19 @@ msgstr "Bao gồm phạm vi khung hình kết xuất trong siêu dữ liệu c�
 
 #. :src: bpy.types.RenderSettings.use_stamp_hostname
 msgid "Stamp Hostname"
-msgstr "Rập Tên Máy"
+msgstr "Đóng Dấu Tên Máy Chủ"
 
 #. :src: bpy.types.RenderSettings.use_stamp_hostname
 msgid "Include the hostname of the machine that rendered the frame"
-msgstr "Bao gồm tên máy (hostname) đã kết xuất khung hình"
+msgstr "Bao gồm tên máy chủ (hostname) của máy đã kết xuất khung hình"
 
 #. :src: bpy.types.RenderSettings.use_stamp_labels
 msgid "Stamp Labels"
-msgstr "Rập Nhãn Hiệu"
+msgstr "Đóng Dấu Nhãn Tên"
 
 #. :src: bpy.types.RenderSettings.use_stamp_labels
 msgid "Display stamp labels (\"Camera\" in front of camera name, etc.)"
-msgstr "Hiển thị các nhãn hiệu rập (\"Máy Quay Phim\" trước tên của máy quay phim, v.v.)"
+msgstr "Hiển thị các nhãn hiệu đóng dấu (\"Máy Quay Phim\" trước tên của máy quay phim, v.v.)"
 
 #. :src: bpy.types.RenderSettings.use_stamp_lens
 msgid "Stamp Lens"
@@ -134225,7 +134225,7 @@ msgstr "Bao gồm tên của cảnh đang hoạt động trong siêu dữ liệu
 
 #. :src: bpy.types.RenderSettings.use_stamp_sequencer_strip
 msgid "Stamp Sequence Strip"
-msgstr "Đóng Dấu Dải Trình tự"
+msgstr "Đóng Dấu Dải Trình Tự"
 
 #. :src: bpy.types.RenderSettings.use_stamp_sequencer_strip
 msgid "Include the name of the foreground sequence strip in image metadata"
@@ -134351,7 +134351,7 @@ msgstr "Giới Hạn Góc Trên của X"
 
 #. :src: bpy.types.RigidBodyConstraint.limit_ang_x_upper
 msgid "Upper limit of X axis rotation"
-msgstr "Giới hạn trên của sự xoay chiều quanh trục X"
+msgstr "Giới hạn trên của xoay chiều quanh trục X"
 
 #. :src: bpy.types.RigidBodyConstraint.limit_ang_y_lower
 msgid "Lower Y Angle Limit"
@@ -134359,7 +134359,7 @@ msgstr "Giới Hạn Góc Dưới của Y"
 
 #. :src: bpy.types.RigidBodyConstraint.limit_ang_y_lower
 msgid "Lower limit of Y axis rotation"
-msgstr "Giới hạn dưới của sự xoay chiều quanh trục Y"
+msgstr "Giới hạn dưới của xoay chiều quanh trục Y"
 
 #. :src: bpy.types.RigidBodyConstraint.limit_ang_y_upper
 msgid "Upper Y Angle Limit"
@@ -134367,7 +134367,7 @@ msgstr "Giới Hạn Góc Trên của Y"
 
 #. :src: bpy.types.RigidBodyConstraint.limit_ang_y_upper
 msgid "Upper limit of Y axis rotation"
-msgstr "Giới hạn trên của sự xoay chiều quanh trục Y"
+msgstr "Giới hạn trên của xoay chiều quanh trục Y"
 
 #. :src: bpy.types.RigidBodyConstraint.limit_ang_z_lower
 msgid "Lower Z Angle Limit"
@@ -134375,7 +134375,7 @@ msgstr "Giới Hạn Góc Dưới của Z"
 
 #. :src: bpy.types.RigidBodyConstraint.limit_ang_z_lower
 msgid "Lower limit of Z axis rotation"
-msgstr "Giới hạn dưới của sự xoay chiều quanh trục Z"
+msgstr "Giới hạn dưới của xoay chiều quanh trục Z"
 
 #. :src: bpy.types.RigidBodyConstraint.limit_ang_z_upper
 msgid "Upper Z Angle Limit"
@@ -134383,7 +134383,7 @@ msgstr "Giới Hạn Góc Trên của Z"
 
 #. :src: bpy.types.RigidBodyConstraint.limit_ang_z_upper
 msgid "Upper limit of Z axis rotation"
-msgstr "Giới hạn trên của sự xoay chiều quanh trục Z"
+msgstr "Giới hạn trên của xoay chiều quanh trục Z"
 
 #. :src: bpy.types.RigidBodyConstraint.limit_lin_x_lower
 msgid "Lower X Limit"
@@ -134623,7 +134623,7 @@ msgstr "Có Thể Bị Phá Hủy"
 
 #. :src: bpy.types.RigidBodyConstraint.use_breaking
 msgid "Constraint can be broken if it receives an impulse above the threshold"
-msgstr "Ràng buộc có thể bị phá hủy nếu nó nhận được một xung cao hơn giới hạn"
+msgstr "Ràng buộc có thể bị phá hủy nếu nó nhận được một xung lượng cao hơn giới hạn"
 
 #. :src: bpy.types.RigidBodyConstraint.use_limit_ang_x
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:450
@@ -134670,7 +134670,7 @@ msgstr "Mô Tơ Góc"
 
 #. :src: bpy.types.RigidBodyConstraint.use_motor_ang
 msgid "Enable angular motor"
-msgstr "Bật Mô Tơ Góc"
+msgstr "Bật mô tơ góc"
 
 #. :src: bpy.types.RigidBodyConstraint.use_motor_lin
 msgid "Linear Motor"
@@ -134682,11 +134682,11 @@ msgstr "Bật mô tơ tuyến tính"
 
 #. :src: bpy.types.RigidBodyConstraint.use_override_solver_iterations
 msgid "Override Solver Iterations"
-msgstr "Đổi Số Lần Lặp Lại Giải Nghiệm"
+msgstr "Vượt Quyền Số Lần Lặp Lại Giải Nghiệm"
 
 #. :src: bpy.types.RigidBodyConstraint.use_override_solver_iterations
 msgid "Override the number of solver iterations for this constraint"
-msgstr "Đổi số lần lặp lại giải nghiệm cho ràng buộc này"
+msgstr "Vượt quyền số lần lặp lại giải nghiệm cho ràng buộc này"
 
 #. :src: bpy.types.RigidBodyConstraint.use_spring_ang_x
 msgid "X Angle Spring"
@@ -134771,7 +134771,7 @@ msgstr "Khoảng cách giới hạn từ bề mặt của đối tượng nơi s
 
 #. :src: bpy.types.RigidBodyObject.collision_shape
 msgid "Collision Shape"
-msgstr "Hình Dạng Khối Va Đập"
+msgstr "Hình Dạng Va Đập"
 
 #. :src: bpy.types.RigidBodyObject.collision_shape
 msgid "Collision Shape of object in Rigid Body Simulations"
@@ -134783,7 +134783,7 @@ msgstr "Vận Tốc Góc Giới Hạn trước khi Giải Hoạt"
 
 #. :src: bpy.types.RigidBodyObject.deactivate_angular_velocity
 msgid "Angular Velocity below which simulation stops simulating object"
-msgstr "Vận Tốc Góc mà dưới nó bộ mô phỏng sẽ ngưng đối tượng được mô phỏng"
+msgstr "Vận tốc góc mà dưới mức đó bộ mô phỏng sẽ ngưng mô phỏng đối tượng"
 
 #. :src: bpy.types.RigidBodyObject.deactivate_linear_velocity
 msgid "Linear Velocity Deactivation Threshold"
@@ -134791,11 +134791,11 @@ msgstr "Vận Tốc Tuyến Tính Giới Hạn trước khi Giải Hoạt"
 
 #. :src: bpy.types.RigidBodyObject.deactivate_linear_velocity
 msgid "Linear Velocity below which simulation stops simulating object"
-msgstr "Vận Tốc Tuyến Tính mà dưới nó bộ mô phỏng sẽ ngưng đối tượng được mô phỏng"
+msgstr "Vận tốc tuyến tính mà dưới mức đó bộ mô phỏng sẽ ngưng mô phỏng đối tượng"
 
 #. :src: bpy.types.RigidBodyObject.enabled
 msgid "Rigid Body actively participates to the simulation"
-msgstr "Thân Cứng Năng Động tham gia mô phỏng"
+msgstr "Thân cứng tham gia vào mô phỏng một cách chủ động"
 
 #. :src: bpy.types.RigidBodyObject.friction
 msgid "Resistance of object to movement"
