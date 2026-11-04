@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-04 21:30+0000\n"
+"PO-Revision-Date: 2026-11-04 22:29+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -145620,7 +145620,7 @@ msgstr "Bảo vệ hình mẫu khỏi việc vô tình điêu khắc và chỉnh
 
 #. :src: bpy.types.ShapeKey.mute
 msgid "Toggle this shape key"
-msgstr "Bật/Tắt hình mẫu này"
+msgstr "Bật/tắt hình mẫu này"
 
 #. :src: bpy.types.ShapeKey.name
 msgid "Name of Shape Key"
@@ -145636,7 +145636,7 @@ msgstr "Hình Mẫu Tương Đối"
 
 #. :src: bpy.types.ShapeKey.relative_key
 msgid "Shape used as a relative key"
-msgstr "Hình dạng sử dụng làm hình mẫu tương đối"
+msgstr "Hình mẫu dùng làm khóa tương đối"
 
 #. :src: bpy.types.ShapeKey.select
 msgid "Shape key selection state"
@@ -145664,7 +145664,7 @@ msgstr "Giá trị của hình mẫu tại khung hình hiện tại"
 
 #. :src: bpy.types.ShapeKey.vertex_group
 msgid "Vertex weight group, to blend with basis shape"
-msgstr "Nhóm trọng lượng điểm đỉnh, để pha trộn với hình mẫu cơ bản"
+msgstr "Nhóm trọng số điểm đỉnh, để pha trộn với hình mẫu cơ bản"
 
 #. :src: bpy.types.ShapeKeyBezierPoint
 msgid "Shape Key Bézier Point"
@@ -145808,7 +145808,7 @@ msgstr "Chiều dài Lực Đàn Hồi Tối Đa * Kích Thước Hình Cầu"
 
 #. :src: bpy.types.SoftBodySettings.collision_type:'MINMAX'
 msgid "AvMinMax"
-msgstr "TrungBình_Tối_Đa/Thiểu"
+msgstr "Trung Bình Tối Thiểu/Tối Đa"
 
 #. :src: bpy.types.SoftBodySettings.collision_type:'MINMAX'
 msgid "(Min+Max)/2 * Ball Size"
@@ -145832,7 +145832,7 @@ msgstr "Ma sát chung của môi trường cho các chuyển động của đi�
 
 #. :src: bpy.types.SoftBodySettings.fuzzy
 msgid "Fuzziness while on collision, high values make collision handling faster but less stable"
-msgstr "Độ mờ ám trong khi va đập, giá trị càng cao làm cho việc thi hành sự va đập càng nhanh, song cũng bất ổn định hơn"
+msgstr "Độ mơ hồ trong khi va đập, giá trị càng cao làm cho việc thi hành sự va đập càng nhanh, song cũng bất ổn định hơn"
 
 #. :src: bpy.types.SoftBodySettings.goal_default
 msgid "Default Goal (vertex target position) value"
@@ -145840,11 +145840,11 @@ msgstr "Giá trị Mục Tiêu Mặc Định (vị trí mục tiêu của điể
 
 #. :src: bpy.types.SoftBodySettings.goal_max
 msgid "Goal maximum, vertex weights are scaled to match this range"
-msgstr "Tối đa của mục tiêu. Trọng lượng điểm đỉnh sẽ được tỷ lệ hóa để khớp với phạm vi này"
+msgstr "Tối đa của mục tiêu. Trọng số điểm đỉnh sẽ được tỷ lệ hóa để khớp với phạm vi này"
 
 #. :src: bpy.types.SoftBodySettings.goal_min
 msgid "Goal minimum, vertex weights are scaled to match this range"
-msgstr "Tối thiểu của mục tiêu. Trọng lượng điểm đỉnh sẽ được tỷ lệ hóa để khớp với phạm vi này"
+msgstr "Tối thiểu của mục tiêu. Trọng số điểm đỉnh sẽ được tỷ lệ hóa để khớp với phạm vi này"
 
 #. :src: bpy.types.SoftBodySettings.gravity
 #: scripts/startup/bl_ui/properties_physics_common.py:315
@@ -145857,11 +145857,11 @@ msgstr "Áp dụng trọng lực vào chuyển động của điểm"
 
 #. :src: bpy.types.SoftBodySettings.location_mass_center
 msgid "Center of Mass"
-msgstr "Tâm của khối lượng"
+msgstr "Tâm của Khối Lượng"
 
 #. :src: bpy.types.SoftBodySettings.location_mass_center
 msgid "Location of center of mass"
-msgstr "Vị trí Tâm của khối lượng"
+msgstr "Vị trí tâm của khối lượng"
 
 #. :src: bpy.types.SoftBodySettings.mass
 msgid "General Mass value"
@@ -145993,7 +145993,7 @@ msgstr "Nhóm Điểm Đỉnh Mục Tiêu"
 
 #. :src: bpy.types.SoftBodySettings.vertex_group_goal
 msgid "Control point weight values"
-msgstr "Trọng lượng của điểm điều khiển"
+msgstr "Trọng số của điểm điều khiển"
 
 #. :src: bpy.types.SoftBodySettings.vertex_group_mass
 msgid "Mass Vertex Group"
@@ -146009,11 +146009,11 @@ msgstr "Nhóm Điểm Đỉnh Lực Đàn Hồi"
 
 #. :src: bpy.types.SoftBodySettings.vertex_group_spring
 msgid "Control point spring strength values"
-msgstr "Các giá trị của điểm điều khiển cường độ lực đàn hồi"
+msgstr "Các giá trị cường độ lực đàn hồi của điểm điều khiển"
 
 #. :src: bpy.types.Space
 msgid "Space data for a screen area"
-msgstr "Dữ liệu không gian cho một vùng màn hình"
+msgstr "Dữ liệu không gian cho một khu vực màn hình"
 
 #. :src: bpy.types.Space.show_locked_time
 msgid "Sync Visible Range"
@@ -146104,19 +146104,19 @@ msgstr "Kiểu Hiển Thị Cạnh"
 #. :src: bpy.types.SpaceClipEditor.mask_display_type
 #. :src: bpy.types.SpaceImageEditor.mask_display_type
 msgid "Display type for mask splines"
-msgstr "Kiểu hiển thị cho các chốt trục chắn lọc (mask splines)"
+msgstr "Kiểu hiển thị cho các chốt trục của màn chắn lọc (mask splines)"
 
 #. :src: bpy.types.SpaceClipEditor.mask_display_type:'OUTLINE'
 #. :src: bpy.types.SpaceImageEditor.mask_display_type:'OUTLINE'
 #. :src: bpy.types.SpaceUVEditor.edge_display_type:'OUTLINE'
 msgid "Display white edges with black outline"
-msgstr "Hiển thị các cạnh màu trắng với đường viền màu đen"
+msgstr "Hiển thị các cạnh trắng với đường viền đen"
 
 #. :src: bpy.types.SpaceClipEditor.mask_display_type:'DASH'
 #. :src: bpy.types.SpaceImageEditor.mask_display_type:'DASH'
 #. :src: bpy.types.SpaceUVEditor.edge_display_type:'DASH'
 msgid "Display dashed black-white edges"
-msgstr "Hiển thị cạnh vạch đứt đoạn trắng-đen"
+msgstr "Hiển thị các cạnh đường gạch ngang đen-trắng"
 
 #. :src: bpy.types.SpaceClipEditor.mask_display_type:'BLACK'
 #. :src: bpy.types.SpaceImageEditor.mask_display_type:'BLACK'
@@ -146193,7 +146193,7 @@ msgstr "Chiều dài của đường dẫn được hiển thị, trong số khu
 #. :src: bpy.types.SpaceGraphEditor.pivot_point
 #. :src: bpy.types.ToolSettings.transform_pivot_point
 msgid "Pivot center for rotation/scaling"
-msgstr "Tâm điểm tựa cho sự xoay chiều/sự thay đổi tỷ lệ"
+msgstr "Tâm điểm tựa cho xoay chiều/đổi tỷ lệ"
 
 #. :src: bpy.types.SpaceClipEditor.pivot_point:'BOUNDING_BOX_CENTER'
 #. :src: bpy.types.SpaceImageEditor.pivot_point:'BOUNDING_BOX_CENTER'
@@ -146318,7 +146318,7 @@ msgstr "Hiển thị khung lưới đồ thị về sự bóp méo của thấu 
 
 #. :src: bpy.types.SpaceClipEditor.show_marker_pattern
 msgid "Show Marker Pattern"
-msgstr "Hiển Thị Mô Hình Dấu Mốc"
+msgstr "Hiển Thị Vùng Mẫu của Dấu Giám Sát"
 
 #. :src: bpy.types.SpaceClipEditor.show_marker_pattern
 msgid "Show pattern boundbox for markers"
@@ -146335,7 +146335,7 @@ msgstr "Hiển thị hình hộp giới hạn vùng tìm kiếm cho các dấu m
 #. :src: bpy.types.SpaceClipEditor.show_mask_overlay
 #. :src: bpy.types.SpaceImageEditor.show_mask_overlay
 msgid "Show Mask Overlay"
-msgstr "Hiển Thị Lớp Lồng của Màn Chắn Lọc"
+msgstr "Hiển Thị Vẽ Lồng của Màn Chắn Lọc"
 
 #. :src: bpy.types.SpaceClipEditor.show_mask_spline
 #. :src: bpy.types.SpaceImageEditor.show_mask_spline
@@ -146460,7 +146460,7 @@ msgstr "Đồ Thị"
 
 #. :src: bpy.types.SpaceClipEditor.view:'GRAPH'
 msgid "Show graph view for active element"
-msgstr "Hiển thị biểu đồ cho yếu tố đang hoạt động"
+msgstr "Hiển thị góc nhìn đồ thị cho yếu tố đang hoạt động"
 
 #. :src: bpy.types.SpaceClipEditor.view:'DOPESHEET'
 msgctxt "MovieClip"
@@ -146654,12 +146654,12 @@ msgstr "Hiển thị các dấu mốc trực thuộc hành động đang hoạt 
 #. :src: bpy.types.SpaceDopeSheetEditor.show_sliders
 #. :src: bpy.types.SpaceGraphEditor.show_sliders
 msgid "Show Sliders"
-msgstr "Hiển Thị Khung Trượt"
+msgstr "Hiển Thị Thanh Trượt"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.show_sliders
 #. :src: bpy.types.SpaceGraphEditor.show_sliders
 msgid "Show sliders beside F-Curve channels"
-msgstr "Hiển thị khung trượt giá trị bên lề các kênh Đường Cong-F"
+msgstr "Hiển thị thanh trượt giá trị bên lề các kênh Đường Cong-F"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.use_auto_merge_keyframes
 #. :src: bpy.types.SpaceGraphEditor.use_auto_merge_keyframes
@@ -146750,11 +146750,11 @@ msgstr "Thư Mục Gần Đây"
 
 #. :src: bpy.types.SpaceFileBrowser.recent_folders_active
 msgid "Active Recent Folder"
-msgstr "Thư Mục Gần Đây Sử Dụng"
+msgstr "Thư Mục Gần Đây Hiện Hoạt"
 
 #. :src: bpy.types.SpaceFileBrowser.recent_folders_active
 msgid "Index of active recent folder (-1 if none)"
-msgstr "Chỉ số của thư mục gần đây sử dụng (-1 nếu không có)"
+msgstr "Chỉ số của thư mục gần đây hiện hoạt (-1 nếu không có)"
 
 #. :src: bpy.types.SpaceFileBrowser.system_bookmarks
 msgid "System Bookmarks"
