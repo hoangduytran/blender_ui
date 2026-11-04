@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 21:20+0000\n"
+"PO-Revision-Date: 2026-11-04 21:22+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -107347,27 +107347,27 @@ msgstr "Dịch lệch ngẫu nhiên vị trí máy quay phim để tạo độ n
 
 #. :src: bpy.types.SceneEEVEE.use_gtao
 msgid "Enable ambient occlusion to simulate medium scale indirect shadowing"
-msgstr "Bật Độ Che Khuất Ánh Sáng Môi Trường để mô phỏng bóng tối gián tiếp ở quy mô trung bình"
+msgstr "Bật độ che khuất ánh sáng môi trường để mô phỏng bóng tối gián tiếp ở quy mô trung bình"
 
 #. :src: bpy.types.SceneEEVEE.use_gtao_bent_normals
 msgid "Bent Normals"
-msgstr "Pháp Tuyến Bể"
+msgstr "Pháp Tuyến Bẻ Cong"
 
 #. :src: bpy.types.SceneEEVEE.use_gtao_bent_normals
 msgid "Compute main non occluded direction to sample the environment"
-msgstr "Tính hướng chánh không bị che khuất để lấy mẫu vật từ môi trường"
+msgstr "Tính toán hướng chính không bị che khuất để lấy mẫu môi trường"
 
 #. :src: bpy.types.SceneEEVEE.use_gtao_bounce
 msgid "Bounces Approximation"
-msgstr "Xấp Xỉ Nhồi"
+msgstr "Xấp Xỉ Ánh Sáng Bật Nảy"
 
 #. :src: bpy.types.SceneEEVEE.use_gtao_bounce
 msgid "An approximation to simulate light bounces giving less occlusion on brighter objects"
-msgstr "Một xấp xỉ để mô phỏng nhồi ánh sáng, giảm che khuất cho đối tượng sáng"
+msgstr "Một tính toán ước chừng để mô phỏng sự bật nảy của ánh sáng, giảm sự che khuất trên các đối tượng sáng hơn"
 
 #. :src: bpy.types.SceneEEVEE.use_motion_blur
 msgid "Enable motion blur effect (only in camera view)"
-msgstr "Bật hiệu ứng mờ hóa (chỉ cho màn máy quay phim)"
+msgstr "Bật hiệu ứng nhòe mờ chuyển động (chỉ trong góc nhìn máy quay phim)"
 
 #. :src: bpy.types.SceneEEVEE.use_overscan
 #: scripts/startup/bl_ui/properties_render.py:495
@@ -107392,15 +107392,15 @@ msgstr "Bóng Tối Mềm"
 
 #. :src: bpy.types.SceneEEVEE.use_soft_shadows
 msgid "Randomize shadowmaps origin to create soft shadows"
-msgstr "Ngẫu nhiên hóa gốc tọa độ của bản đồ bóng tối để chế tạo bóng tối mềm"
+msgstr "Ngẫu nhiên hóa gốc tọa độ của ánh xạ bóng ngả để kiến tạo bóng tối mềm"
 
 #. :src: bpy.types.SceneEEVEE.use_ssr
 msgid "Enable screen space reflection"
-msgstr "Bật phản xạ trong không gian màn"
+msgstr "Bật phản quang trong không gian màn hình"
 
 #. :src: bpy.types.SceneEEVEE.use_ssr_halfres
 msgid "Half Res Trace"
-msgstr "Dò Tia Nữa Độ Phân Giải"
+msgstr "Dò Tia ở Nửa Độ Phân Giải"
 
 #. :src: bpy.types.SceneEEVEE.use_ssr_halfres
 msgid "Raytrace at a lower resolution"
@@ -107408,11 +107408,11 @@ msgstr "Dò tia dùng độ phân giải thấp hơn"
 
 #. :src: bpy.types.SceneEEVEE.use_ssr_refraction
 msgid "Screen Space Refractions"
-msgstr "Khúc Xạ Không Gian Màn"
+msgstr "Khúc Xạ Không Gian Màn Hình"
 
 #. :src: bpy.types.SceneEEVEE.use_ssr_refraction
 msgid "Enable screen space Refractions"
-msgstr "Bật Khúc Xạ trong không gian màn"
+msgstr "Bật Khúc Xạ trong không gian màn hình"
 
 #. :src: bpy.types.SceneEEVEE.use_taa_reprojection
 msgid "Viewport Denoising"
@@ -107424,11 +107424,11 @@ msgstr "Giảm nhiễu dùng phương pháp tái phóng chiếu theo thời gian
 
 #. :src: bpy.types.SceneEEVEE.use_volumetric_lights
 msgid "Enable scene light interactions with volumetrics"
-msgstr "Bất tương tác ánh sáng với các thể tich"
+msgstr "Bật tương tác của ánh sáng trong cảnh với các thể tích"
 
 #. :src: bpy.types.SceneEEVEE.use_volumetric_shadows
 msgid "Generate shadows from volumetric material (Very expensive)"
-msgstr "Chế tạo bóng tối từ vật liệu thê tích (rất chậm)"
+msgstr "Sinh tạo bóng tối từ nguyên vật liệu thể tích (rất chậm)"
 
 #. :src: bpy.types.SceneEEVEE.volumetric_end
 msgid "End distance of the volumetric effect"
@@ -107464,7 +107464,7 @@ msgstr "Khoảng cách khởi đầu của hiệu ứng thể tích"
 
 #. :src: bpy.types.SceneEEVEE.volumetric_tile_size
 msgid "Control the quality of the volumetric effects (lower size increase vram usage and quality)"
-msgstr "Điều khiển chất lượng của hiệu ứng thể tích (kích cỡ càng nhỏ càng tăng dùng bộ nhớ độ họa và chất lượng)"
+msgstr "Điều khiển chất lượng của hiệu ứng thể tích (kích cỡ càng nhỏ càng tăng mức sử dụng VRAM và chất lượng)"
 
 #. :src: bpy.types.SceneEEVEE.volumetric_tile_size:'2'
 msgid "2 px"
