@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-04 21:22+0000\n"
+"PO-Revision-Date: 2026-11-04 21:24+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -112840,7 +112840,7 @@ msgstr "Loại dải hiệu ứng Chuyển Tiếp Mờ Dần"
 #: source/blender/sequencer/intern/utils.cc:127
 msgctxt "Sequence"
 msgid "Add"
-msgstr "Thêm"
+msgstr "Cộng"
 
 #. :src: bpy.types.SEQUENCER_OT_change_effect_type.type:'ADD'
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.type:'ADD'
@@ -112853,7 +112853,7 @@ msgstr "Loại dải hiệu ứng Cộng Thêm"
 #: scripts/startup/bl_ui/space_sequencer.py:823
 msgctxt "Sequence"
 msgid "Subtract"
-msgstr "Khấu Trừ"
+msgstr "Trừ"
 
 #. :src: bpy.types.SEQUENCER_OT_change_effect_type.type:'SUBTRACT'
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.type:'SUBTRACT'
@@ -112894,7 +112894,7 @@ msgstr "Loại dải hiệu ứng Alpha Dưới"
 #: source/blender/sequencer/intern/utils.cc:125
 msgctxt "Sequence"
 msgid "Gamma Cross"
-msgstr "Hòa Trộn Gamma"
+msgstr "Giao Hòa Gamma"
 
 #. :src: bpy.types.SEQUENCER_OT_change_effect_type.type:'GAMMA_CROSS'
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.type:'GAMMA_CROSS'
@@ -113007,7 +113007,7 @@ msgstr "Tầng Điều Chỉnh"
 #: source/blender/sequencer/intern/utils.cc:155
 msgctxt "Sequence"
 msgid "Gaussian Blur"
-msgstr "Nhòe Mờ Gaus"
+msgstr "Nhòe Mờ Gauss"
 
 #. :src: bpy.types.SEQUENCER_OT_change_effect_type.type:'TEXT'
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.type:'TEXT'
@@ -135857,7 +135857,7 @@ msgstr "Kết Xuất Bút Chì Dầu"
 
 #. :src: bpy.types.SceneGpencil
 msgid "Render settings"
-msgstr "Sắp Đặt về Kết Xuất"
+msgstr "Cài đặt kết xuất"
 
 #. :src: bpy.types.SceneGpencil.antialias_threshold
 msgid "Anti-Aliasing Threshold"
@@ -135929,11 +135929,11 @@ msgstr "Hậu tố được thêm vào các hình ảnh kết xuất cho góc nh
 
 #. :src: bpy.types.SceneRenderView.name
 msgid "Render view name"
-msgstr "Tên của khung nhìn kết xuất"
+msgstr "Tên của góc nhìn kết xuất"
 
 #. :src: bpy.types.SceneRenderView.use
 msgid "Disable or enable the render view"
-msgstr "Tắt hay bật khung nhìn kết xuất"
+msgstr "Tắt hay bật góc nhìn kết xuất"
 
 #. :src: bpy.types.Scopes
 msgid "Scopes for statistical view of an image"
@@ -135941,7 +135941,7 @@ msgstr "Kế đo lường hiển thị thống kê của hình ảnh"
 
 #. :src: bpy.types.Scopes.accuracy
 msgid "Proportion of original image source pixel lines to sample"
-msgstr "Tỷ lệ tương ứng của các đường điểm ảnh trong hình ảnh nguồn để lấy mẫu"
+msgstr "Tỷ lệ số dòng điểm ảnh của hình ảnh nguồn gốc được dùng để lấy mẫu"
 
 #. :src: bpy.types.Scopes.histogram
 msgid "Histogram for viewing image statistics"
@@ -135958,7 +135958,7 @@ msgstr "Độ Đục của Véctơ Kế"
 #. :src: bpy.types.Scopes.vectorscope_alpha
 #. :src: bpy.types.Scopes.waveform_alpha
 msgid "Opacity of the points"
-msgstr "Độ Đục của các điểm"
+msgstr "Độ đục của các điểm"
 
 #. :src: bpy.types.Scopes.vectorscope_mode
 #, fuzzy
@@ -136004,7 +136004,7 @@ msgstr "Thư Mục Tập Lệnh Python"
 
 #. :src: bpy.types.Sequence
 msgid "Sequence strip in the sequence editor"
-msgstr "Dải trình tự trong bộ phối hình"
+msgstr "Dải trình tự trong trình phối hình"
 
 #. :src: bpy.types.Sequence.blend_alpha
 msgid "Blend Opacity"
@@ -136018,7 +136018,7 @@ msgstr "Lượng phần trăm mà màu của dải ảnh hưởng đến các d�
 #. :src: bpy.types.Sequence.blend_type
 #. :src: bpy.types.ColorMixSequence.blend_effect
 msgid "Method for controlling how the strip combines with other strips"
-msgstr "Phương pháp điều chế sự pha trộn của các dải phim"
+msgstr "Phương pháp điều khiển cách dải kết hợp với các dải khác"
 
 #. :src: bpy.types.Sequence.blend_type:'ALPHA_UNDER'
 msgid "Alpha Under"
@@ -136048,7 +136048,7 @@ msgstr "Nhãn màu đánh dấu cho một dải"
 
 #. :src: bpy.types.Sequence.effect_fader
 msgid "Effect Fader Position"
-msgstr "Vị trí hiệu ứng mờ dần"
+msgstr "Vị Trí Hiệu Ứng Mờ Dần"
 
 #. :src: bpy.types.Sequence.effect_fader
 msgid "Custom fade value"
@@ -136056,11 +136056,11 @@ msgstr "Giá trị mờ dần tùy chỉnh"
 
 #. :src: bpy.types.Sequence.frame_duration
 msgid "The length of the contents of this strip before the handles are applied"
-msgstr "Chiều dài nội dung của đoạn phim này kể từ điểm trước vị trí của tay cầm (bao gồm cả khoảng cách của tay cầm)"
+msgstr "Chiều dài nội dung của dải này trước khi áp dụng các tay cầm"
 
 #. :src: bpy.types.Sequence.frame_final_duration
 msgid "The length of the contents of this strip after the handles are applied"
-msgstr "Chiều dài nội dung của dải này cho đến điểm sau vị trí của tay cầm (bao gồm cả khoảng cách của tay cầm)"
+msgstr "Chiều dài nội dung của dải này sau khi đã áp dụng các tay cầm"
 
 #. :src: bpy.types.Sequence.frame_final_end
 msgid "End frame displayed in the sequence editor after offsets are applied"
@@ -136076,7 +136076,7 @@ msgstr "Dịch Chuyển ở Cuối"
 
 #. :src: bpy.types.Sequence.frame_start
 msgid "X position where the strip begins"
-msgstr "Vị trí X khởi đầu của đoạn phim"
+msgstr "Vị trí X khởi đầu của dải"
 
 #. :src: bpy.types.Sequence.lock
 msgid "Lock strip so that it cannot be transformed"
@@ -136092,11 +136092,11 @@ msgstr "Vô hiệu hóa dải phim để không thể xem thấy nó ở đầu 
 
 #. :src: bpy.types.Sequence.override_cache_settings
 msgid "Override Cache Settings"
-msgstr "Vượt Quyền các Sắp Đặt về Bộ Đệm Nhớ"
+msgstr "Vượt Quyền Sắp Đặt Bộ Nhớ Đệm"
 
 #. :src: bpy.types.Sequence.override_cache_settings
 msgid "Override global cache settings"
-msgstr "Vượt quyền các sắp đặt toàn cầu về bộ đệm nhớ"
+msgstr "Vượt quyền sắp đặt bộ nhớ đệm toàn cầu"
 
 #. :src: bpy.types.Sequence.select_left_handle
 msgid "Left Handle Selected"
@@ -136125,7 +136125,7 @@ msgstr "Hình Ảnh"
 #: source/blender/sequencer/intern/utils.cc:109
 msgctxt "Sequence"
 msgid "Meta"
-msgstr "Siêu Đối Tượng"
+msgstr "Siêu Dải"
 
 #. :src: bpy.types.Sequence.type:'SCENE'
 #: source/blender/sequencer/intern/utils.cc:113
@@ -136173,22 +136173,22 @@ msgstr "Thả Trên"
 #. :src: bpy.types.Sequence.use_cache_composite
 #. :src: bpy.types.SequenceEditor.use_cache_composite
 msgid "Cache Composite"
-msgstr "Lưu Hình Ảnh Tổng Hợp trong Bộ Nhớ Đệm"
+msgstr "Lưu Ảnh Tổng Hợp trong Bộ Nhớ Đệm"
 
 #. :src: bpy.types.Sequence.use_cache_composite
 #. :src: bpy.types.SequenceEditor.use_cache_composite
 msgid "Cache intermediate composited images, for faster tweaking of stacked strips at the cost of memory usage"
-msgstr "Lưu các hình ảnh tổng hợp trung gian trong bộ nhớ đệm để hiệu chỉnh các dải chồng tầng trong ngăn xếp nhanh hơn, tuy sẽ tiêu tốn bộ nhớ nhiều hơn"
+msgstr "Lưu các hình ảnh tổng hợp trung gian trong bộ nhớ đệm, để hiệu chỉnh các dải xếp chồng nhanh hơn, tuy sẽ tiêu tốn bộ nhớ nhiều hơn"
 
 #. :src: bpy.types.Sequence.use_cache_preprocessed
 #. :src: bpy.types.SequenceEditor.use_cache_preprocessed
 msgid "Cache Preprocessed"
-msgstr "Lưu Bản Xử Lý Trước trong Bộ Nhớ Đệm"
+msgstr "Lưu Đệm Ảnh đã Tiền Xử Lý"
 
 #. :src: bpy.types.Sequence.use_cache_preprocessed
 #. :src: bpy.types.SequenceEditor.use_cache_preprocessed
 msgid "Cache preprocessed images, for faster tweaking of effects at the cost of memory usage"
-msgstr "Lưu các hình ảnh đã xử lý trước trong bộ nhớ đệm, để hiệu chỉnh được nhanh hơn, tuy sẽ tiêu tốn bộ nhớ nhiều hơn"
+msgstr "Lưu đệm các hình ảnh đã tiền xử lý để điều chỉnh hiệu ứng nhanh hơn, đổi lại sử dụng nhiều bộ nhớ hơn"
 
 #. :src: bpy.types.Sequence.use_cache_raw
 #. :src: bpy.types.SequenceEditor.use_cache_raw
