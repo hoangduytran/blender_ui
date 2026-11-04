@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-04 23:37+0000\n"
+"PO-Revision-Date: 2026-11-04 23:45+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -138968,7 +138968,7 @@ msgstr "Không có dữ liệu hoạt họa để chuyển đổi trên đối t
 
 #: scripts/startup/bl_operators/object.py:289
 msgid "Modifiers cannot be added to object: "
-msgstr "Không thể thêm cụ sửa đổi cho đối tượng: "
+msgstr "Không thể thêm bộ điều chỉnh cho đối tượng: "
 
 #: scripts/startup/bl_operators/object.py:819
 #, python-format
@@ -138983,7 +138983,7 @@ msgstr "Đối tượng: %s, Mạng lưới '%s' có %d vòng lặp (cho %d mặ
 #: scripts/startup/bl_operators/object.py:551
 #, python-format
 msgid "Could not add a new UV map to object '%s' (Mesh '%s')"
-msgstr "Không thêm được một bản đồ UV mới cho đối tượng '%s' (Mạng Lưới '%s')"
+msgstr "Không thể thêm ánh xạ UV mới cho đối tượng '%s' (Khung Lưới '%s')"
 
 #: scripts/startup/bl_operators/object_align.py:404
 msgid "No objects with bound-box selected"
@@ -139100,13 +139100,13 @@ msgid ""
 "Couldn't run external animation player with command %r\n"
 "%s"
 msgstr ""
-"Không thể chạy bộ hát hoạt hình ngoại bộ dùng lệnh %r\n"
+"Không thể chạy trình phát hoạt họa bên ngoài bằng lệnh %r\n"
 "%s"
 
 #: scripts/startup/bl_operators/sequencer.py:237
 #, python-format
 msgid "Added fade animation to %d %s"
-msgstr "Thêm phai hoạt hình cho %d %s"
+msgstr "Đã thêm hoạt họa mờ dần cho %d %s"
 
 #: scripts/startup/bl_operators/sequencer.py:40
 msgid "Select 2 sound strips"
@@ -139149,7 +139149,7 @@ msgstr "Mô đun Đã Cài Đặt (%s) từ %r vào %r"
 #: scripts/startup/bl_operators/userpref.py:777
 #, python-format
 msgid "Add-on path %r could not be found"
-msgstr "Không thể tìm được đường dẫn đồ kèm %r"
+msgstr "Không thể tìm thấy đường dẫn trình bổ sung %r"
 
 #: scripts/startup/bl_operators/userpref.py:938
 #, python-format
@@ -139187,7 +139187,7 @@ msgstr "Cài đặt ánh xạ phím bị thất bại: %s"
 #: scripts/startup/bl_operators/userpref.py:455
 #, python-format
 msgid "This script was written Blender version %d.%d.%d and might not function (correctly), though it is enabled"
-msgstr "Văn thảo được ghi bởi phiên bản Blender %d.%d.%d và có thể không hoạt động (đúng), nhưng nó được bật"
+msgstr "Tập lệnh này được viết cho phiên bản Blender %d.%d.%d và có thể không hoạt động (đúng cách), mặc dù nó đã được bật"
 
 #: scripts/startup/bl_operators/userpref.py:543
 #: scripts/startup/bl_operators/userpref.py:682
@@ -139200,12 +139200,12 @@ msgstr "Tập tin đã cài đặt vào %r rồi"
 #: scripts/startup/bl_operators/userpref.py:658
 #, python-format
 msgid "Source file is in the add-on search path: %r"
-msgstr "Tập tin nguồn đang ở trong đường dẫn tìm kiếm của đồ kèm: %r"
+msgstr "Tập tin nguồn nằm trong đường dẫn tìm kiếm của trình bổ sung: %r"
 
 #: scripts/startup/bl_operators/userpref.py:796
 #, python-format
 msgid "Remove Add-on: %r?"
-msgstr "Xóa Đồ Kèm: %r?"
+msgstr "Xóa Trình Bổ Sung: %r?"
 
 #: scripts/startup/bl_operators/userpref.py:798
 #, python-format
@@ -139288,7 +139288,7 @@ msgstr "Không tìm được tập tin '%s'"
 #: scripts/startup/bl_operators/wm.py:1334
 #, python-format
 msgid "No reference available %r, Update info in 'rna_manual_reference.py' or callback to bpy.utils.manual_map()"
-msgstr "Không có tham chiếu %r, Nâng cấp thông tin tron 'rna_manual_reference.py' hay kêu lại đến bpy.utils.manual_map()"
+msgstr "Không có tham chiếu %r; hãy cập nhật thông tin trong 'rna_manual_reference.py' hoặc hàm gọi lại của bpy.utils.manual_map()"
 
 #: scripts/startup/bl_operators/wm.py:1805
 msgid "Direct execution not supported"
@@ -139351,7 +139351,7 @@ msgstr "Nhật Ký Phát Hành"
 #: scripts/startup/bl_operators/wm.py:3298
 msgctxt "Operator"
 msgid "Development Fund"
-msgstr "Qũy Đóng Góp Phát Triển"
+msgstr "Quỹ Phát Triển"
 
 #: scripts/startup/bl_operators/wm.py:3239
 #: scripts/startup/bl_operators/wm.py:3294
@@ -139791,7 +139791,7 @@ msgstr "Không có xương mục tiêu nào được thêm vào cả"
 
 #: scripts/startup/bl_ui/properties_constraint.py:942
 msgid "Weight Position"
-msgstr "Trọng Lượng Vị Trí"
+msgstr "Trọng Số Vị Trí"
 
 #: scripts/startup/bl_ui/properties_data_armature.py:50
 msgid "Layers:"
