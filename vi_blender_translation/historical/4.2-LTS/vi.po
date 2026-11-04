@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-04 21:20+0000\n"
+"PO-Revision-Date: 2026-11-04 21:22+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -135703,23 +135703,23 @@ msgstr "Dịch lệch ngẫu nhiên vị trí máy quay phim để tạo độ n
 
 #. :src: bpy.types.SceneEEVEE.use_gtao
 msgid "Enable ambient occlusion to simulate medium scale indirect shadowing"
-msgstr "Bật Độ Che Khuất Ánh Sáng Môi Trường để mô phỏng bóng tối gián tiếp ở quy mô trung bình"
+msgstr "Bật độ che khuất ánh sáng môi trường để mô phỏng bóng tối gián tiếp ở quy mô trung bình"
 
 #. :src: bpy.types.SceneEEVEE.use_gtao_bent_normals
 msgid "Bent Normals"
-msgstr "Pháp Tuyến Bị Bẻ Cong"
+msgstr "Pháp Tuyến Bẻ Cong"
 
 #. :src: bpy.types.SceneEEVEE.use_gtao_bent_normals
 msgid "Compute main non occluded direction to sample the environment"
-msgstr "Tính toán chiều hướng không bị che khuất chính để lấy mẫu vật môi trường"
+msgstr "Tính toán hướng chính không bị che khuất để lấy mẫu môi trường"
 
 #. :src: bpy.types.SceneEEVEE.use_gtao_bounce
 msgid "Bounces Approximation"
-msgstr "Ước Lượng Số Lần Bật Nẩy"
+msgstr "Xấp Xỉ Ánh Sáng Bật Nảy"
 
 #. :src: bpy.types.SceneEEVEE.use_gtao_bounce
 msgid "An approximation to simulate light bounces giving less occlusion on brighter objects"
-msgstr "Một xấp xỉ để mô phỏng nhồi ánh sáng, giảm che khuất cho đối tượng sáng"
+msgstr "Một tính toán ước chừng để mô phỏng sự bật nảy của ánh sáng, giảm sự che khuất trên các đối tượng sáng hơn"
 
 #. :src: bpy.types.SceneEEVEE.use_overscan
 msgid "Internally render past the image border to avoid screen-space effects disappearing"
@@ -135759,15 +135759,15 @@ msgstr "Bóng Tối Mềm Mại"
 
 #. :src: bpy.types.SceneEEVEE.use_soft_shadows
 msgid "Randomize shadowmaps origin to create soft shadows"
-msgstr "Ngẫu nhiên hóa tọa độ gốc của ánh xạ bóng tối để kiến tạo bóng tối mềm mại"
+msgstr "Ngẫu nhiên hóa gốc tọa độ của ánh xạ bóng ngả để kiến tạo bóng tối mềm"
 
 #. :src: bpy.types.SceneEEVEE.use_ssr
 msgid "Enable screen space reflection"
-msgstr "Cho phép sự phản xạ của không gian màn hình"
+msgstr "Bật phản quang trong không gian màn hình"
 
 #. :src: bpy.types.SceneEEVEE.use_ssr_halfres
 msgid "Half Res Trace"
-msgstr "Dò Tia dùng Một Nửa Độ Phân Giải"
+msgstr "Dò Tia ở Nửa Độ Phân Giải"
 
 #. :src: bpy.types.SceneEEVEE.use_ssr_halfres
 msgid "Raytrace at a lower resolution"
@@ -135775,11 +135775,11 @@ msgstr "Dò tia ở độ phân giải thấp hơn"
 
 #. :src: bpy.types.SceneEEVEE.use_ssr_refraction
 msgid "Screen Space Refractions"
-msgstr "Khúc Xạ trong Không Gian Màn Hình"
+msgstr "Khúc Xạ Không Gian Màn Hình"
 
 #. :src: bpy.types.SceneEEVEE.use_ssr_refraction
 msgid "Enable screen space Refractions"
-msgstr "Bật ảnh hưởng Khúc Xạ trong không gian màn hình"
+msgstr "Bật Khúc Xạ trong không gian màn hình"
 
 #. :src: bpy.types.SceneEEVEE.use_taa_reprojection
 msgid "Viewport Denoising"
@@ -135800,11 +135800,11 @@ msgstr ""
 
 #. :src: bpy.types.SceneEEVEE.use_volumetric_lights
 msgid "Enable scene light interactions with volumetrics"
-msgstr "Cho phép ánh sáng của cảnh tương tác với các thể tích"
+msgstr "Bật tương tác của ánh sáng trong cảnh với các thể tích"
 
 #. :src: bpy.types.SceneEEVEE.use_volumetric_shadows
 msgid "Generate shadows from volumetric material (Very expensive)"
-msgstr "Sinh tạo bóng tối từ nguyên vật liệu thể tích (Rất đắt giá)"
+msgstr "Sinh tạo bóng tối từ nguyên vật liệu thể tích (rất chậm)"
 
 #. :src: bpy.types.SceneEEVEE.volumetric_end
 msgid "End distance of the volumetric effect"
