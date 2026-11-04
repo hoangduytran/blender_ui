@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 21:24+0000\n"
+"PO-Revision-Date: 2026-11-04 21:26+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -118781,11 +118781,11 @@ msgstr "Dùng Bộ Điều Chỉnh Tuyến Tính"
 
 #. :src: bpy.types.Sequence.use_linear_modifiers
 msgid "Calculate modifiers in linear space instead of sequencer's space"
-msgstr "Tính toán các bộ điều chỉnh trong không gian tuyến tính thay vì không gian của bộ phối hình"
+msgstr "Tính toán các bộ điều chỉnh trong không gian tuyến tính thay vì không gian của trình phối hình"
 
 #. :src: bpy.types.EffectSequence
 msgid "Effect Sequence"
-msgstr "Dãy Hiệu Ứng"
+msgstr "Trình Tự Hiệu Ứng"
 
 #. :src: bpy.types.EffectSequence
 msgid "Sequence strip applying an effect on the images created by other strips"
@@ -118860,7 +118860,7 @@ msgstr "Chớp/Giật"
 #. :src: bpy.types.MovieSequence.strobe
 #. :src: bpy.types.SceneSequence.strobe
 msgid "Only display every nth frame"
-msgstr "Chỉ hiển thị khung hình ở vị trí thứ n mà thôi"
+msgstr "Duy hiển thị mỗi khung hình thứ n"
 
 #. :src: bpy.types.EffectSequence.use_deinterlace
 #. :src: bpy.types.ImageSequence.use_deinterlace
@@ -118870,7 +118870,7 @@ msgstr "Chỉ hiển thị khung hình ở vị trí thứ n mà thôi"
 #. :src: bpy.types.MovieSequence.use_deinterlace
 #. :src: bpy.types.SceneSequence.use_deinterlace
 msgid "Remove fields from video movies"
-msgstr "Xóa các trường khỏi phim video"
+msgstr "Loại bỏ các trường khỏi phim video"
 
 #. :src: bpy.types.EffectSequence.use_flip_x
 #. :src: bpy.types.ImageSequence.use_flip_x
@@ -118918,7 +118918,7 @@ msgstr "Đổi dữ liệu cung cấp thành dữ liệu số thực (float)"
 #. :src: bpy.types.MovieSequence.use_proxy
 #. :src: bpy.types.SceneSequence.use_proxy
 msgid "Use a preview proxy and/or time-code index for this strip"
-msgstr "Dùng một đại lý duyệt trước và/hay chỉ số mã thời gian cho đoạn này"
+msgstr "Sử dụng đại diện duyệt trước và/hoặc chỉ số mã thời gian cho đoạn phim này"
 
 #. :src: bpy.types.EffectSequence.use_reverse_frames
 #. :src: bpy.types.ImageSequence.use_reverse_frames
@@ -119062,7 +119062,7 @@ msgstr "Dịch chuyển đầu của hoạt họa (điểm cắt đầu)"
 
 #. :src: bpy.types.AlphaOverSequence
 msgid "Alpha Over Sequence"
-msgstr "Trình Tự Alpha Trên"
+msgstr "Trình Tự Alpha Chồng Lên"
 
 #. :src: bpy.types.AlphaUnderSequence
 msgid "Alpha Under Sequence"
@@ -119070,7 +119070,7 @@ msgstr "Trình Tự Alpha Dưới"
 
 #. :src: bpy.types.ColorMixSequence
 msgid "Color Mix Sequence"
-msgstr "Quản Lý Trình Tự Màu"
+msgstr "Trình Tự Hòa Trộn Màu"
 
 #. :src: bpy.types.ColorSequence
 msgid "Color Sequence"
@@ -119098,7 +119098,7 @@ msgstr "Trình Tự Mờ Nhòe Gauss"
 
 #. :src: bpy.types.GaussianBlurSequence
 msgid "Sequence strip creating a gaussian blur"
-msgstr "Dải trình tự tạo mờ nhòe Gaus"
+msgstr "Dải Trình Tự tạo mờ nhòe gauss"
 
 #. :src: bpy.types.GaussianBlurSequence.size_x
 msgid "Size of the blur along X axis"
@@ -119110,7 +119110,7 @@ msgstr "Kích thước mờ nhòe dọc theo trục Y"
 
 #. :src: bpy.types.GlowSequence
 msgid "Glow Sequence"
-msgstr "Dải Hừng Sáng"
+msgstr "Trình Tự Hừng Sáng"
 
 #. :src: bpy.types.GlowSequence
 msgid "Sequence strip creating a glow effect"
@@ -119170,7 +119170,7 @@ msgstr "Trình Tự Nhân"
 
 #. :src: bpy.types.OverDropSequence
 msgid "Over Drop Sequence"
-msgstr "Trình Tự Thả Lên"
+msgstr "Trình Tự Thả Trên"
 
 #. :src: bpy.types.SpeedControlSequence
 msgid "SpeedControl Sequence"
@@ -119243,11 +119243,11 @@ msgstr "Dải trình tự tạo văn bản"
 
 #. :src: bpy.types.TextSequence.align_x
 msgid "Align the text along the X axis, relative to the text bounds"
-msgstr "Sắp xếp văn bản theo trục X, tương đối với ranh giới của văn bản"
+msgstr "Căn chỉnh văn bản theo trục X, tương đối với ranh giới của văn bản"
 
 #. :src: bpy.types.TextSequence.align_y
 msgid "Align the text along the Y axis, relative to the text bounds"
-msgstr "Sắp xếp văn bản theo trục Y, tương đối với ranh giới của văn bản"
+msgstr "Căn chỉnh văn bản theo trục Y, tương đối với ranh giới của văn bản"
 
 #. :src: bpy.types.TextSequence.box_color
 msgid "Box Color"
@@ -119309,7 +119309,7 @@ msgstr "Trình Tự Biến Hóa"
 
 #. :src: bpy.types.TransformSequence
 msgid "Sequence strip applying affine transformations to other strips"
-msgstr "Dải trình tự áp dụng biến đổi Afin tới các dải khác"
+msgstr "Dải trình tự để áp dụng các biến hóa affine lên các dải khác"
 
 #. :src: bpy.types.TransformSequence.interpolation
 msgid "Method to determine how missing pixels are created"
@@ -119329,11 +119329,11 @@ msgstr "Góc độ để xoay đầu vào"
 
 #. :src: bpy.types.TransformSequence.scale_start_x
 msgid "Amount to scale the input in the X axis"
-msgstr "Lượng tỷ lệ đổi đầu vào trên trục X"
+msgstr "Lượng đổi tỷ lệ đầu vào trên trục X"
 
 #. :src: bpy.types.TransformSequence.scale_start_y
 msgid "Amount to scale the input in the Y axis"
-msgstr "Lượng tỷ lệ đổi đầu vào trên trục Y"
+msgstr "Lượng đổi tỷ lệ đầu vào trên trục Y"
 
 #. :src: bpy.types.TransformSequence.translate_start_x
 #. :src: bpy.types.SequenceTransform.offset_x
@@ -119387,7 +119387,7 @@ msgstr "Chiều rộng của cạnh nhòe mờ, trong đơn vị phần trăm, t
 
 #. :src: bpy.types.WipeSequence.direction
 msgid "Wipe direction"
-msgstr "Hướng Gạt"
+msgstr "Hướng gạt"
 
 #. :src: bpy.types.WipeSequence.direction:'OUT'
 #: scripts/startup/bl_ui/properties_data_bone.py:149
@@ -119414,7 +119414,7 @@ msgstr "Đơn"
 #. :src: bpy.types.WipeSequence.transition_type:'DOUBLE'
 msgctxt "Sequence"
 msgid "Double"
-msgstr "Gấp Đôi"
+msgstr "Đôi"
 
 #. :src: bpy.types.WipeSequence.transition_type:'IRIS'
 msgctxt "Sequence"
@@ -119454,7 +119454,7 @@ msgstr "Nhân tốc độ hát lại"
 
 #. :src: bpy.types.MaskSequence
 msgid "Mask Sequence"
-msgstr "Trình Tự Màn Chắn"
+msgstr "Trình Tự Màn Chắn Lọc"
 
 #. :src: bpy.types.MaskSequence
 msgid "Sequence strip to load a video from a mask"
@@ -119462,7 +119462,7 @@ msgstr "Dải trình tự để nạp một video từ một màn chắn lọc"
 
 #. :src: bpy.types.MaskSequence.mask
 msgid "Mask that this sequence uses"
-msgstr "Màn chắn mà trình tự này đang sử dụng"
+msgstr "Màn chắn lọc mà trình tự này đang sử dụng"
 
 #. :src: bpy.types.MetaSequence
 msgid "Meta Sequence"
@@ -119477,11 +119477,11 @@ msgstr "Dải trình tự để nhóm các dải khác lại thành một"
 #. :src: bpy.types.SequencesMeta
 #. :src: bpy.types.SequencesTopLevel
 msgid "Sequences"
-msgstr "Các trình Tự"
+msgstr "Các Trình Tự"
 
 #. :src: bpy.types.MetaSequence.sequences
 msgid "Sequences nested in meta strip"
-msgstr "Các trình tự đệ quy trong siêu trình tự"
+msgstr "Các Trình Tự lồng trong siêu dải"
 
 #. :src: bpy.types.MovieClipSequence
 msgid "MovieClip Sequence"
@@ -119489,7 +119489,7 @@ msgstr "Trình Tự Đoạn Phim"
 
 #. :src: bpy.types.MovieClipSequence
 msgid "Sequence strip to load a video from the clip editor"
-msgstr "Dải trình tự để nạp một video từ trình biên soạn phim"
+msgstr "Dải trình tự để nạp một video từ trình biên soạn đoạn phim vào"
 
 #. :src: bpy.types.MovieClipSequence.fps
 #. :src: bpy.types.MovieSequence.fps
@@ -119539,7 +119539,7 @@ msgstr "Trình Tự Cảnh"
 
 #. :src: bpy.types.SceneSequence
 msgid "Sequence strip to used the rendered image of a scene"
-msgstr "Dải trình tự dùng để kết xuất hình ảnh của một cảnh"
+msgstr "Dải trình tự để dùng hình ảnh đã kết xuất của một cảnh"
 
 #. :src: bpy.types.SceneSequence.scene
 msgid "Scene that this sequence uses"
@@ -119547,15 +119547,15 @@ msgstr "Cảnh mà trình tự này đang sử dụng"
 
 #. :src: bpy.types.SceneSequence.scene_camera
 msgid "Camera Override"
-msgstr "Thay Thế Máy Quay Phim"
+msgstr "Vượt Quyền Máy Quay Phim"
 
 #. :src: bpy.types.SceneSequence.scene_camera
 msgid "Override the scenes active camera"
-msgstr "Thay thế máy quay phim đang hoạt động của cảnh"
+msgstr "Vượt quyền máy quay phim đang hoạt động của cảnh"
 
 #. :src: bpy.types.SceneSequence.scene_input
 msgid "Input type to use for the Scene strip"
-msgstr "Loại đầu vào sử dụng cho đoạn phim của Cảnh"
+msgstr "Loại đầu vào sử dụng cho dải Cảnh"
 
 #. :src: bpy.types.SceneSequence.scene_input:'CAMERA'
 msgid "Use the Scene's 3D camera as input"
