@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 21:30+0000\n"
+"PO-Revision-Date: 2026-11-04 22:29+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -109454,7 +109454,7 @@ msgstr "Kiểu nội suy cho các hình mẫu tuyệt đối"
 
 #. :src: bpy.types.ShapeKey.mute
 msgid "Toggle this shape key"
-msgstr "Bật/tắt mẫu dạng này"
+msgstr "Bật/tắt hình mẫu này"
 
 #. :src: bpy.types.ShapeKey.name
 msgid "Name of Shape Key"
@@ -109466,7 +109466,7 @@ msgstr "Hình Mẫu Tương Đối"
 
 #. :src: bpy.types.ShapeKey.relative_key
 msgid "Shape used as a relative key"
-msgstr "Hình dạng sử dụng làm hình mẫu tương đối"
+msgstr "Hình mẫu dùng làm khóa tương đối"
 
 #. :src: bpy.types.ShapeKey.slider_max
 msgid "Slider Max"
@@ -109490,7 +109490,7 @@ msgstr "Giá trị của hình mẫu tại khung hình hiện tại"
 
 #. :src: bpy.types.ShapeKey.vertex_group
 msgid "Vertex weight group, to blend with basis shape"
-msgstr "Nhóm trọng lượng điểm đỉnh, để pha trộn với hình mẫu cơ bản"
+msgstr "Nhóm trọng số điểm đỉnh, để pha trộn với hình mẫu cơ bản"
 
 #. :src: bpy.types.ShapeKeyBezierPoint
 msgid "Shape Key Bezier Point"
@@ -109623,7 +109623,7 @@ msgstr "Chiều dài Lực Đàn Hồi Tối Đa * Kích Thước Hình Cầu"
 
 #. :src: bpy.types.SoftBodySettings.collision_type:'MINMAX'
 msgid "AvMinMax"
-msgstr "TrungBình_Tối_Đa/Thiểu"
+msgstr "Trung Bình Tối Thiểu/Tối Đa"
 
 #. :src: bpy.types.SoftBodySettings.collision_type:'MINMAX'
 msgid "(Min+Max)/2 * Ball Size"
@@ -109647,7 +109647,7 @@ msgstr "Ma sát chung của môi trường cho các chuyển động của đi�
 
 #. :src: bpy.types.SoftBodySettings.fuzzy
 msgid "Fuzziness while on collision, high values make collision handling faster but less stable"
-msgstr "Độ mờ ám trong khi va đập, giá trị càng cao làm cho việc thi hành sự va đập càng nhanh, song cũng bất ổn định hơn"
+msgstr "Độ mơ hồ trong khi va đập, giá trị càng cao làm cho việc thi hành sự va đập càng nhanh, song cũng bất ổn định hơn"
 
 #. :src: bpy.types.SoftBodySettings.goal_default
 msgid "Default Goal (vertex target position) value"
@@ -109655,11 +109655,11 @@ msgstr "Giá trị Mục Tiêu Mặc Định (vị trí mục tiêu của điể
 
 #. :src: bpy.types.SoftBodySettings.goal_max
 msgid "Goal maximum, vertex weights are scaled to match this range"
-msgstr "Tối đa của mục tiêu. Trọng lượng điểm đỉnh sẽ được tỷ lệ hóa để khớp với phạm vi này"
+msgstr "Tối đa của mục tiêu. Trọng số điểm đỉnh sẽ được tỷ lệ hóa để khớp với phạm vi này"
 
 #. :src: bpy.types.SoftBodySettings.goal_min
 msgid "Goal minimum, vertex weights are scaled to match this range"
-msgstr "Tối thiểu của mục tiêu. Trọng lượng điểm đỉnh sẽ được tỷ lệ hóa để khớp với phạm vi này"
+msgstr "Tối thiểu của mục tiêu. Trọng số điểm đỉnh sẽ được tỷ lệ hóa để khớp với phạm vi này"
 
 #. :src: bpy.types.SoftBodySettings.gravity
 #: scripts/startup/bl_ui/properties_physics_common.py:332
@@ -109672,11 +109672,11 @@ msgstr "Áp dụng trọng lực vào chuyển động của điểm"
 
 #. :src: bpy.types.SoftBodySettings.location_mass_center
 msgid "Center of Mass"
-msgstr "Tâm của khối lượng"
+msgstr "Tâm của Khối Lượng"
 
 #. :src: bpy.types.SoftBodySettings.location_mass_center
 msgid "Location of center of mass"
-msgstr "Vị trí Tâm của khối lượng"
+msgstr "Vị trí tâm của khối lượng"
 
 #. :src: bpy.types.SoftBodySettings.mass
 msgid "General Mass value"
@@ -109800,7 +109800,7 @@ msgstr "Nhóm Điểm Đỉnh Mục Tiêu"
 
 #. :src: bpy.types.SoftBodySettings.vertex_group_goal
 msgid "Control point weight values"
-msgstr "Trọng lượng của điểm điều khiển"
+msgstr "Trọng số của điểm điều khiển"
 
 #. :src: bpy.types.SoftBodySettings.vertex_group_mass
 msgid "Control point mass values"
@@ -109812,11 +109812,11 @@ msgstr "Nhóm Điểm Đỉnh Lực Đàn Hồi"
 
 #. :src: bpy.types.SoftBodySettings.vertex_group_spring
 msgid "Control point spring strength values"
-msgstr "Các giá trị của điểm điều khiển cường độ lực đàn hồi"
+msgstr "Các giá trị cường độ lực đàn hồi của điểm điều khiển"
 
 #. :src: bpy.types.Space
 msgid "Space data for a screen area"
-msgstr "Dữ liệu không gian cho một vùng màn hình"
+msgstr "Dữ liệu không gian cho một khu vực màn hình"
 
 #. :src: bpy.types.Space.show_locked_time
 msgid "Sync Visible Range"
@@ -109892,7 +109892,7 @@ msgstr "Kiểu Hiển Thị Cạnh"
 #. :src: bpy.types.SpaceClipEditor.mask_display_type
 #. :src: bpy.types.SpaceImageEditor.mask_display_type
 msgid "Display type for mask splines"
-msgstr "Kiểu hiển thị cho các chốt trục chắn lọc (mask splines)"
+msgstr "Kiểu hiển thị cho các chốt trục của màn chắn lọc (mask splines)"
 
 #. :src: bpy.types.SpaceClipEditor.mask_display_type:'OUTLINE'
 #. :src: bpy.types.SpaceImageEditor.mask_display_type:'OUTLINE'
@@ -109906,7 +109906,7 @@ msgstr "Đường Viền"
 #. :src: bpy.types.SpaceImageEditor.mask_display_type:'OUTLINE'
 #. :src: bpy.types.SpaceUVEditor.edge_display_type:'OUTLINE'
 msgid "Display white edges with black outline"
-msgstr "Hiển thị các cạnh màu trắng với đường viền màu đen"
+msgstr "Hiển thị các cạnh trắng với đường viền đen"
 
 #. :src: bpy.types.SpaceClipEditor.mask_display_type:'DASH'
 #. :src: bpy.types.SpaceImageEditor.mask_display_type:'DASH'
@@ -109918,7 +109918,7 @@ msgstr "Gạch Ngang"
 #. :src: bpy.types.SpaceImageEditor.mask_display_type:'DASH'
 #. :src: bpy.types.SpaceUVEditor.edge_display_type:'DASH'
 msgid "Display dashed black-white edges"
-msgstr "Hiển thị cạnh vạch đứt đoạn trắng-đen"
+msgstr "Hiển thị các cạnh đường gạch ngang đen-trắng"
 
 #. :src: bpy.types.SpaceClipEditor.mask_display_type:'BLACK'
 #. :src: bpy.types.SpaceImageEditor.mask_display_type:'BLACK'
@@ -109974,7 +109974,7 @@ msgstr "Chiều dài của đường dẫn được hiển thị, trong số khu
 #. :src: bpy.types.SpaceGraphEditor.pivot_point
 #. :src: bpy.types.ToolSettings.transform_pivot_point
 msgid "Pivot center for rotation/scaling"
-msgstr "Tâm điểm tựa cho sự xoay chiều/sự thay đổi tỷ lệ"
+msgstr "Tâm điểm tựa cho xoay chiều/đổi tỷ lệ"
 
 #. :src: bpy.types.SpaceClipEditor.pivot_point:'BOUNDING_BOX_CENTER'
 #. :src: bpy.types.SpaceGraphEditor.pivot_point:'BOUNDING_BOX_CENTER'
@@ -110094,7 +110094,7 @@ msgstr "Hiển Thị Chuyển Động của Giám Sát"
 
 #. :src: bpy.types.SpaceClipEditor.show_graph_tracks_motion
 msgid "Display the speed curves (in \"x\" direction red, in \"y\" direction green) for the selected tracks"
-msgstr "Hiển thị các đồ thị tốc độ (hướng \"x\" màu đỏ, hướng \"y\" màu lục) cho các dấu giám sát được chọn"
+msgstr "Hiển thị các đường cong tốc độ (hướng \"x\" màu đỏ, hướng \"y\" màu lục) cho các dấu giám sát được chọn"
 
 #. :src: bpy.types.SpaceClipEditor.show_green_channel
 msgid "Show Green Channel"
@@ -110114,7 +110114,7 @@ msgstr "Hiển thị khung lưới đồ thị về sự bóp méo của thấu 
 
 #. :src: bpy.types.SpaceClipEditor.show_marker_pattern
 msgid "Show Marker Pattern"
-msgstr "Hiển Thị Mô Hình Dấu Mốc"
+msgstr "Hiển Thị Vùng Mẫu của Dấu Giám Sát"
 
 #. :src: bpy.types.SpaceClipEditor.show_marker_pattern
 msgid "Show pattern boundbox for markers"
@@ -110131,12 +110131,12 @@ msgstr "Hiển thị hình hộp giới hạn vùng tìm kiếm cho các dấu m
 #. :src: bpy.types.SpaceClipEditor.show_mask_overlay
 #. :src: bpy.types.SpaceImageEditor.show_mask_overlay
 msgid "Show Mask Overlay"
-msgstr "Hiển Thị Lớp Lồng của Màn Chắn Lọc"
+msgstr "Hiển Thị Vẽ Lồng của Màn Chắn Lọc"
 
 #. :src: bpy.types.SpaceClipEditor.show_mask_smooth
 #. :src: bpy.types.SpaceImageEditor.show_mask_smooth
 msgid "Display Smooth Splines"
-msgstr "Hiển Thị Mẫu Cong Mịn"
+msgstr "Hiển Thị Chốt Trục Mịn"
 
 #. :src: bpy.types.SpaceClipEditor.show_metadata
 #. :src: bpy.types.SpaceSequenceEditor.show_metadata
@@ -110275,7 +110275,7 @@ msgstr "Đồ Thị"
 
 #. :src: bpy.types.SpaceClipEditor.view:'GRAPH'
 msgid "Show graph view for active element"
-msgstr "Hiển thị biểu đồ cho yếu tố đang hoạt động"
+msgstr "Hiển thị góc nhìn đồ thị cho yếu tố đang hoạt động"
 
 #. :src: bpy.types.SpaceClipEditor.view:'DOPESHEET'
 msgctxt "MovieClip"
@@ -110329,31 +110329,31 @@ msgstr "Dữ liệu không gian của Bảng Hành Động"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.action
 msgid "Action displayed and edited in this space"
-msgstr "Hành động được hiển thị và chỉnh sửa trong không gian này"
+msgstr "Hành động được hiển thị và biên soạn trong không gian này"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.auto_snap
 #. :src: bpy.types.SpaceGraphEditor.auto_snap
 #. :src: bpy.types.SpaceNLA.auto_snap
 msgid "Auto Snap"
-msgstr "Tự Động Bám Dính"
+msgstr "Tự Động Bắt Dính"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.auto_snap
 #. :src: bpy.types.SpaceGraphEditor.auto_snap
 #. :src: bpy.types.SpaceNLA.auto_snap
 msgid "Automatic time snapping settings for transformations"
-msgstr "Sắp đặt tự động bám dính vào thời gian cho các biến hóa"
+msgstr "Sắp đặt tự động bắt dính các biến hóa vào thời gian"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.auto_snap:'NONE'
 #. :src: bpy.types.SpaceGraphEditor.auto_snap:'NONE'
 #. :src: bpy.types.SpaceNLA.auto_snap:'NONE'
 msgid "No Auto-Snap"
-msgstr "Không Tự Động Bám Dính"
+msgstr "Không Tự Động Bắt Dính"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.auto_snap:'STEP'
 #. :src: bpy.types.SpaceGraphEditor.auto_snap:'STEP'
 #. :src: bpy.types.SpaceNLA.auto_snap:'STEP'
 msgid "Snap to 1.0 frame intervals"
-msgstr "Bám dính vào các phân khoảng 1.0 khung hình"
+msgstr "Bắt dính vào các phân khoảng 1.0 khung hình"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.auto_snap:'TIME_STEP'
 #. :src: bpy.types.SpaceGraphEditor.auto_snap:'TIME_STEP'
@@ -110365,7 +110365,7 @@ msgstr "Phân Bước theo Giây"
 #. :src: bpy.types.SpaceGraphEditor.auto_snap:'TIME_STEP'
 #. :src: bpy.types.SpaceNLA.auto_snap:'TIME_STEP'
 msgid "Snap to 1.0 second intervals"
-msgstr "Bám dính vào các phân khoảng 1.0 giây"
+msgstr "Bắt dính vào các phân khoảng 1.0 giây"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.auto_snap:'FRAME'
 #. :src: bpy.types.SpaceGraphEditor.auto_snap:'FRAME'
@@ -110377,7 +110377,7 @@ msgstr "Khung Hình Gần Nhất"
 #. :src: bpy.types.SpaceGraphEditor.auto_snap:'FRAME'
 #. :src: bpy.types.SpaceNLA.auto_snap:'FRAME'
 msgid "Snap to actual frames (nla-action time)"
-msgstr "Bám dính vào khung hình (thời gian hành động của NLA)"
+msgstr "Bắt dính vào khung hình (thời gian hành động của NLA)"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.auto_snap:'SECOND'
 #. :src: bpy.types.SpaceGraphEditor.auto_snap:'SECOND'
@@ -110389,7 +110389,7 @@ msgstr "Giây Đồng Hồ Gần Nhất"
 #. :src: bpy.types.SpaceGraphEditor.auto_snap:'SECOND'
 #. :src: bpy.types.SpaceNLA.auto_snap:'SECOND'
 msgid "Snap to actual seconds (nla-action time)"
-msgstr "Bám dính vào số giây (thời gian hành động của NLA)"
+msgstr "Bắt dính vào số giây (thời gian hành động của NLA)"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.auto_snap:'MARKER'
 #. :src: bpy.types.SpaceGraphEditor.auto_snap:'MARKER'
@@ -110499,7 +110499,7 @@ msgstr "Hiển Thị Tay Cầm và Nội Suy"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.show_interpolation
 msgid "Display keyframe handle types and non-bezier interpolation modes"
-msgstr "Hiện loại của tay cầm bức mẫu và chế độ suy nội vô bezier"
+msgstr "Hiển thị các kiểu tay cầm khung khóa và các chế độ nội suy không phải Bezier"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.show_markers
 #. :src: bpy.types.SpaceGraphEditor.show_markers
@@ -110526,12 +110526,12 @@ msgstr "Hiển thị các dấu mốc trực thuộc hành động đang hoạt 
 #. :src: bpy.types.SpaceDopeSheetEditor.show_sliders
 #. :src: bpy.types.SpaceGraphEditor.show_sliders
 msgid "Show Sliders"
-msgstr "Hiển Thị Khung Trượt"
+msgstr "Hiển Thị Thanh Trượt"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.show_sliders
 #. :src: bpy.types.SpaceGraphEditor.show_sliders
 msgid "Show sliders beside F-Curve channels"
-msgstr "Hiển thị khung trượt giá trị bên lề các kênh Đường Cong-F"
+msgstr "Hiển thị thanh trượt giá trị bên lề các kênh Đường Cong-F"
 
 #. :src: bpy.types.SpaceDopeSheetEditor.use_auto_merge_keyframes
 msgid "Auto-Merge Keyframes"
@@ -110609,11 +110609,11 @@ msgstr "Thư Mục Gần Đây"
 
 #. :src: bpy.types.SpaceFileBrowser.recent_folders_active
 msgid "Active Recent Folder"
-msgstr "Thư Mục Gần Đây Sử Dụng"
+msgstr "Thư Mục Gần Đây Hiện Hoạt"
 
 #. :src: bpy.types.SpaceFileBrowser.recent_folders_active
 msgid "Index of active recent folder (-1 if none)"
-msgstr "Chỉ số của thư mục gần đây sử dụng (-1 nếu không có)"
+msgstr "Chỉ số của thư mục gần đây hiện hoạt (-1 nếu không có)"
 
 #. :src: bpy.types.SpaceFileBrowser.system_bookmarks
 #: scripts/startup/bl_ui/space_userpref.py:1454
