@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 22:29+0000\n"
+"PO-Revision-Date: 2026-11-04 22:31+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -110690,7 +110690,7 @@ msgstr "Biên soạn điều vận"
 
 #. :src: bpy.types.SpaceGraphEditor.pivot_point:'INDIVIDUAL_ORIGINS'
 msgid "Individual Centers"
-msgstr "Trọng Tâm Cá Nhân"
+msgstr "Trung Tâm Cá Nhân"
 
 #. :src: bpy.types.SpaceGraphEditor.show_cursor
 #: source/blender/editors/space_graph/graph_buttons.c:1449
@@ -110715,7 +110715,7 @@ msgstr "Hiển thị tay cầm của các điểm điều khiển Bezier"
 
 #. :src: bpy.types.SpaceGraphEditor.use_auto_merge_keyframes
 msgid "AutoMerge Keyframes"
-msgstr "Tự Động Hòa Nhập Khung Khóa"
+msgstr "Tự Động Hợp Nhất Khung Khóa"
 
 #. :src: bpy.types.SpaceGraphEditor.use_auto_normalization
 msgid "Auto Normalization"
@@ -110731,7 +110731,7 @@ msgstr "Dùng Hiển Thị Chất Lượng Cao"
 
 #. :src: bpy.types.SpaceGraphEditor.use_beauty_drawing
 msgid "Display F-Curves using Anti-Aliasing and other fancy effects (disable for better performance)"
-msgstr "Hiển thị Cong-F bằng Khử Răng Cưa và các hiệu ứng xa xỉ (tắt cho hiệu suất cao hơn)"
+msgstr "Hiển thị các Đường Cong-F bằng Khử Răng Cưa và các hiệu ứng cầu kỳ khác (tắt đi để có hiệu suất cao hơn)"
 
 #. :src: bpy.types.SpaceGraphEditor.use_normalization
 msgid "Use Normalization"
@@ -110803,7 +110803,7 @@ msgstr "Hiển thị hình ảnh với các màu RGB (đỏ, lục, lam)"
 
 #. :src: bpy.types.SpaceImageEditor.display_channels:'ALPHA'
 msgid "Display  alpha transparency channel"
-msgstr "Hiển thị kênh độ đục"
+msgstr "Hiển thị kênh độ trong alpha"
 
 #. :src: bpy.types.SpaceImageEditor.display_channels:'Z_BUFFER'
 msgid "Z-Buffer"
@@ -110829,7 +110829,7 @@ msgstr "Trình Biên Soạn UV"
 
 #. :src: bpy.types.SpaceImageEditor.mode:'UV'
 msgid "UV edit in mesh editmode"
-msgstr "Biên tập UV trong chế độ biên tập mạng lưới"
+msgstr "Biên soạn UV trong Chế Độ Biên Soạn khung lưới"
 
 #. :src: bpy.types.SpaceImageEditor.mode:'PAINT'
 #. :src: bpy.types.SpaceImageEditor.ui_mode:'PAINT'
@@ -110839,7 +110839,7 @@ msgstr "Chế độ sơn hình ảnh 2D"
 #. :src: bpy.types.SpaceImageEditor.mode:'MASK'
 #. :src: bpy.types.SpaceImageEditor.ui_mode:'MASK'
 msgid "Mask editing"
-msgstr "Biên soạn màn chắn"
+msgstr "Biên soạn màn chắn lọc"
 
 #. :src: bpy.types.SpaceImageEditor.overlay
 #. :src: bpy.types.SpaceView3D.overlay
@@ -110868,11 +110868,11 @@ msgstr "Dùng đối tượng đang hoạt động làm điểm tựa"
 
 #. :src: bpy.types.SpaceImageEditor.sample_histogram
 msgid "Line Sample"
-msgstr "Mẫu vật theo đường vẽ"
+msgstr "Lấy Mẫu Vật theo Đường Vẽ"
 
 #. :src: bpy.types.SpaceImageEditor.sample_histogram
 msgid "Sampled colors along line"
-msgstr "Lấy mẫu vật màu sắc dọc theo đường vẽ"
+msgstr "Các màu sắc đã lấy mẫu dọc theo đường vẽ"
 
 #. :src: bpy.types.SpaceImageEditor.scopes
 msgid "Scopes to visualize image statistics"
@@ -111068,7 +111068,7 @@ msgstr "Vị trí để thêm các nút mới"
 
 #. :src: bpy.types.SpaceNodeEditor.edit_tree
 msgid "Edit Tree"
-msgstr "Biên Soạn Cây"
+msgstr "Cây Biên Soạn"
 
 #. :src: bpy.types.SpaceNodeEditor.edit_tree
 msgid "Node tree being displayed and edited"
@@ -111144,7 +111144,7 @@ msgstr "Biên soạn các nút chất liệu từ Đầu Bút"
 
 #. :src: bpy.types.SpaceNodeEditor.texture_type:'LINESTYLE'
 msgid "Edit texture nodes from Line Style"
-msgstr "Biên soạn các nút chất liệu từ Phong Cách Nét"
+msgstr "Biên soạn các nút chất liệu từ Phong Cách Đường Nét"
 
 #. :src: bpy.types.SpaceNodeEditor.tree_type
 msgid "Node tree type to display and edit"
@@ -111156,7 +111156,7 @@ msgstr "Tự Động Kết Xuất"
 
 #. :src: bpy.types.SpaceNodeEditor.use_auto_render
 msgid "Re-render and composite changed layers on 3D edits"
-msgstr "Tái kết xuất và tổng hợp các tầng lớp bị chuyển đổi do những biên soạn thi hành ở môi trường 3D"
+msgstr "Tái kết xuất và tổng hợp các tầng kết xuất bị thay đổi do những biên soạn thi hành ở môi trường 3D"
 
 #. :src: bpy.types.SpaceNodeEditor.use_insert_offset
 msgid "Auto-offset"
@@ -111317,15 +111317,15 @@ msgstr "Chỉ sử dụng những trường hợp hoàn toàn khớp với chu�
 
 #. :src: bpy.types.SpaceOutliner.use_filter_id_type
 msgid "Show only data-blocks of one type"
-msgstr "Hiển thị duy các khối dữ liệu của một thể loại"
+msgstr "Chỉ hiển thị các khối dữ liệu của một thể loại"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_lib_override
 msgid "Show Library Overrides"
-msgstr "Hiện Thay Thế Cho Thư Viện"
+msgstr "Hiển Thị các Vượt Quyền Thư Viện"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_lib_override
 msgid "For libraries with overrides created, show the overridden values"
-msgstr "Cho thư viện đã có thay thế, hiện các giá trị được thay thé"
+msgstr "Đối với các thư viện đã tạo Vượt Quyền, hiển thị các giá trị bị vượt quyền"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_lib_override_system
 msgid "Show System Overrides"
@@ -111357,11 +111357,11 @@ msgstr "Hiển Thị Máy Quay Phim"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_object_camera
 msgid "Show camera objects"
-msgstr "Hiển Thị Đối Tượng Máy Quay Phim"
+msgstr "Hiển thị các đối tượng máy quay phim"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_object_content
 msgid "Show Object Contents"
-msgstr "Hiển Thị Nội Đối Tượng"
+msgstr "Hiển Thị Nội Dung của Đối Tượng"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_object_content
 msgid "Show what is inside the objects elements"
@@ -111373,7 +111373,7 @@ msgstr "Hiển Thị Đối Tượng Trống/Rỗng"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_object_empty
 msgid "Show empty objects"
-msgstr "Hiển Thị Đối Tượng Rỗng"
+msgstr "Hiển thị các đối tượng trống rỗng"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_object_light
 msgid "Show Lights"
@@ -111381,7 +111381,7 @@ msgstr "Hiển Thị Nguồn Sáng"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_object_light
 msgid "Show light objects"
-msgstr "Hiển Thị các đối tượng là nguồn sáng"
+msgstr "Hiển thị các đối tượng là nguồn sáng"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_object_mesh
 msgid "Show Meshes"
@@ -111397,7 +111397,7 @@ msgstr "Hiển Thị các Đối Tượng Khác"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_object_others
 msgid "Show curves, lattices, light probes, fonts, ..."
-msgstr "Hiển thị các đường cong, lưới rào, bộ thăm dò ánh sáng, phông chữ, ..."
+msgstr "Hiển thị các đường cong, lưới rào, đầu dò ánh sáng, phông chữ, ..."
 
 #. :src: bpy.types.SpaceOutliner.use_sort_alpha
 msgid "Sort Alphabetically"
@@ -111413,11 +111413,11 @@ msgstr "Đồng bộ hóa lựa chọn trong mục lục với các trình biên
 
 #. :src: bpy.types.SpacePreferences
 msgid "Space Preferences"
-msgstr "Cài Đặt Sở Thích về Không Gian"
+msgstr "Không Gian Cài Đặt Sở Thích"
 
 #. :src: bpy.types.SpacePreferences
 msgid "Blender preferences space data"
-msgstr "Cài đặt sở thích của Blender về dữ liệu không gian"
+msgstr "Dữ liệu không gian của cài đặt sở thích trong Blender"
 
 #. :src: bpy.types.SpacePreferences.filter_text
 msgid "Search term for filtering in the UI"
@@ -111433,11 +111433,11 @@ msgstr "Thanh lọc dựa trên tên của thao tác"
 
 #. :src: bpy.types.SpacePreferences.filter_type:'KEY'
 msgid "Key-Binding"
-msgstr "Tập Hợp Phím"
+msgstr "Ấn Định Phím"
 
 #. :src: bpy.types.SpacePreferences.filter_type:'KEY'
 msgid "Filter based on key bindings"
-msgstr "Thanh lọc dựa trên những bố trí phím bấm"
+msgstr "Thanh lọc dựa trên những ấn định phím"
 
 #. :src: bpy.types.SpaceProperties
 msgid "Properties Space"
@@ -111569,7 +111569,7 @@ msgstr "Hiển Thị Kênh"
 
 #. :src: bpy.types.SpaceSequenceEditor.display_channel
 msgid "The channel number shown in the image preview. 0 is the result of all strips combined"
-msgstr "Số kênh được hiển thị trong hình ảnh duyệt trước. Số 0 là kết quả kết hợp của toàn bộ các dải"
+msgstr "Kênh số được hiển thị trong cửa sổ duyệt trước hình ảnh. 0 là kết quả từ toàn bộ các dải kết hợp lại"
 
 #. :src: bpy.types.SpaceSequenceEditor.display_mode
 msgid "View mode to use for displaying sequencer output"
@@ -111585,7 +111585,7 @@ msgstr "Véctơ Kế về Màu Sắc"
 
 #. :src: bpy.types.SpaceSequenceEditor.grease_pencil
 msgid "Grease Pencil data for this Preview region"
-msgstr "Dữ liệu Bút Sáp cho vùng Duyệt Trước này"
+msgstr "Dữ liệu Bút Chì Dầu cho vùng Duyệt Trước này"
 
 #. :src: bpy.types.SpaceSequenceEditor.overlay_type
 msgid "Overlay Type"
@@ -111606,7 +111606,7 @@ msgstr "Tham Chiếu"
 
 #. :src: bpy.types.SpaceSequenceEditor.overlay_type:'REFERENCE'
 msgid "Show reference frame only"
-msgstr "Chỉ hiển thị khung hình tham khảo mà thôi"
+msgstr "Chỉ hiển thị khung hình tham chiếu"
 
 #. :src: bpy.types.SpaceSequenceEditor.overlay_type:'CURRENT'
 msgid "Current"
@@ -111630,7 +111630,7 @@ msgstr "Kích thước cảnh"
 
 #. :src: bpy.types.SpaceSequenceEditor.show_backdrop
 msgid "Use Backdrop"
-msgstr "Dùng Màn Nền"
+msgstr "Sử Dụng Phông Nền"
 
 #. :src: bpy.types.SpaceSequenceEditor.show_backdrop
 msgid "Display result under strips"
@@ -111658,7 +111658,7 @@ msgstr "Hiển thị siêu dữ liệu của dải đầu tiên nhìn thấy đ�
 
 #. :src: bpy.types.SpaceSequenceEditor.show_overexposed
 msgid "Show Overexposed"
-msgstr "Hiển Thị Bị Quá Sáng"
+msgstr "Hiển Thị Vùng Quá Sáng"
 
 #. :src: bpy.types.SpaceSequenceEditor.show_overexposed
 msgid "Show overexposed areas with zebra stripes"
@@ -111666,15 +111666,15 @@ msgstr "Hiển thị khu vực bị quá sáng bằng các đường vằn ngự
 
 #. :src: bpy.types.SpaceSequenceEditor.show_safe_areas
 msgid "Show TV title safe and action safe areas in preview"
-msgstr "Hiển thị vùng đảm bảo cho đầu đề và hành động của TV trong duyệt trước"
+msgstr "Hiển thị vùng an toàn cho tựa đề truyền hình và vùng an toàn cho hành động trong duyệt trước"
 
 #. :src: bpy.types.SpaceSequenceEditor.show_separate_color
 msgid "Separate Colors"
-msgstr "Phân Tách Màu Sắc"
+msgstr "Tách Riêng Màu Sắc"
 
 #. :src: bpy.types.SpaceSequenceEditor.show_separate_color
 msgid "Separate color channels in preview"
-msgstr "Tách phân các kênh màu trong duyệt trước"
+msgstr "Tách riêng các kênh màu trong duyệt trước"
 
 #. :src: bpy.types.SpaceSequenceEditor.show_strip_duration
 msgid "Show Duration"
@@ -111694,7 +111694,7 @@ msgstr "Hiển Thị Nguồn"
 
 #. :src: bpy.types.SpaceSequenceEditor.show_strip_source
 msgid "Display path to source file, or name of source datablock"
-msgstr "Hiển thị đường dẩn đến tệp nguồn gốc, hoặc tên của cục dữ liệu nguồn gốc"
+msgstr "Hiển thị đường dẫn tới tập tin nguồn hoặc tên của khối dữ liệu nguồn"
 
 #. :src: bpy.types.SpaceSequenceEditor.show_transform_preview
 msgid "Transform Preview"
@@ -111794,7 +111794,7 @@ msgstr "Đường dẫn bối cảnh đến dữ liệu đang hiển thị"
 
 #. :src: bpy.types.SpaceSpreadsheet.display_context_path_collapsed
 msgid "Display Context Path Collapsed"
-msgstr "Hiển Thị Đường Dẫn Bối Cảnh Bị Sạp"
+msgstr "Hiển Thị Đường Dẫn Ngữ Cảnh Thu Gọn"
 
 #. :src: bpy.types.SpaceSpreadsheet.geometry_component_type
 msgid "Geometry Component"
@@ -111854,11 +111854,11 @@ msgstr "Chỉ bao gồm các hàng tương ứng với các phần tử đã ch�
 
 #. :src: bpy.types.SpaceTextEditor
 msgid "Space Text Editor"
-msgstr "Không Gian Biên Soạn Văn Bản"
+msgstr "Không Gian Trình Biên Soạn Văn Bản"
 
 #. :src: bpy.types.SpaceTextEditor
 msgid "Text editor space data"
-msgstr "Dữ liệu không gian biên soạn văn bản"
+msgstr "Dữ liệu không gian Trình Biên Soạn Văn Bản"
 
 #. :src: bpy.types.SpaceTextEditor.find_text
 msgid "Find Text"
@@ -111931,7 +111931,7 @@ msgstr "Chiều Rộng của Tab"
 
 #. :src: bpy.types.SpaceTextEditor.tab_width
 msgid "Number of spaces to display tabs with"
-msgstr "Dùng số lượng dấu cách để hiển thị các ký tự tab"
+msgstr "Số lượng dấu cách dùng để hiển thị các ký tự tab"
 
 #. :src: bpy.types.SpaceTextEditor.text
 msgid "Text displayed and edited in this space"
@@ -112003,7 +112003,7 @@ msgstr "Điểm cuối của tầm nhìn trong Khung Nhìn 3D"
 
 #. :src: bpy.types.SpaceView3D.clip_start
 msgid "3D View near clipping distance (perspective view only)"
-msgstr "Điểm đầu của tầm nhìn trong Khung Nhìn 3D (duy góc nhìn phối cảnh mà thôi)"
+msgstr "Điểm đầu của tầm nhìn trong Khung Nhìn 3D (chỉ dành cho góc nhìn phối cảnh)"
 
 #. :src: bpy.types.SpaceView3D.icon_from_show_object_viewport
 msgid "Visibility Icon"
@@ -112027,7 +112027,7 @@ msgstr "Trung tâm Góc Nhìn 3D được chốt vào vị trí này của xươ
 
 #. :src: bpy.types.SpaceView3D.lock_camera
 msgid "Lock Camera to View"
-msgstr "Chốt Máy Quay vào Góc Nhìn"
+msgstr "Chốt Máy Quay Phim vào Góc Nhìn"
 
 #. :src: bpy.types.SpaceView3D.lock_camera
 msgid "Enable view navigation within the camera view"
@@ -112076,7 +112076,7 @@ msgstr "Các Vùng của Bốn Góc Nhìn"
 
 #. :src: bpy.types.SpaceView3D.region_quadviews
 msgid "3D regions (the third one defines quad view settings, the fourth one is same as 'region_3d')"
-msgstr "Các Vùng 3D (vùng thứ ba định nghĩa sắp đặt cho bốn góc nhìn, vùng thứ tư thì tương tự như 'region_3d' (vùng_3D))"
+msgstr "Các vùng 3D (vùng thứ ba định nghĩa sắp đặt cho bốn góc nhìn, vùng thứ tư thì tương tự như 'region_3d')"
 
 #. :src: bpy.types.SpaceView3D.shading
 #. :src: bpy.types.View3DShading
@@ -112089,7 +112089,7 @@ msgstr "Hiển Thị Tên Dấu Mốc 3D"
 
 #. :src: bpy.types.SpaceView3D.show_bundle_names
 msgid "Show names for reconstructed tracks objects"
-msgstr "Hiển thị tên cho các đối tượng giám sát được khôi phục lại"
+msgstr "Hiển thị tên cho các dấu giám sát đã khôi phục"
 
 #. :src: bpy.types.SpaceView3D.show_camera_path
 msgid "Show Camera Path"
@@ -112109,15 +112109,15 @@ msgstr "Hiển thị toàn bộ các thể loại Gizmo"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_camera_dof_distance
 msgid "Show Camera Focus Distance"
-msgstr "Hiển Thị Khoảng Cách Hội Tụ của Máy Quay Phim"
+msgstr "Hiển Thị Khoảng Cách Lấy Nét của Máy Quay Phim"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_camera_dof_distance
 msgid "Gizmo to adjust camera focus distance (depends on limits display)"
-msgstr "Gizmo để điều chỉnh khoảng cách hội tụ của máy quay phim (phụ thuộc vào các giới hạn hiển thị)"
+msgstr "Gizmo để điều chỉnh khoảng cách lấy nét của máy quay phim (phụ thuộc vào các giới hạn hiển thị)"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_camera_lens
 msgid "Show Camera Lens"
-msgstr "Hiển Thị Lăng Kính Máy Quay Phim"
+msgstr "Hiển Thị Thấu Kính Máy Quay Phim"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_camera_lens
 msgid "Gizmo to adjust camera focal length or orthographic scale"
@@ -112129,7 +112129,7 @@ msgstr "Gizmo Ngữ Cảnh"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_context
 msgid "Context sensitive gizmos for the active item"
-msgstr "Gizmo mẫn cảm với ngữ cảnh cho đối tượng đang hoạt động"
+msgstr "Các Gizmo thích ứng theo ngữ cảnh cho mục đang hoạt động"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_empty_force_field
 msgid "Show Empty Force Field"
@@ -112173,11 +112173,11 @@ msgstr "Gizmo điều hướng cổng nhìn"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_object_rotate
 msgid "Show Object Rotation"
-msgstr "Hiển Thị Sự Xoay Chiều của Đối Tượng"
+msgstr "Hiển Thị Xoay Chiều của Đối Tượng"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_object_rotate
 msgid "Gizmo to adjust rotation"
-msgstr "Gizmo để điều chỉnh sự xoay chiều"
+msgstr "Gizmo để điều chỉnh xoay chiều"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_object_scale
 msgid "Show Object Scale"
@@ -112189,11 +112189,11 @@ msgstr "Gizmo để điều chỉnh tỷ lệ"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_object_translate
 msgid "Show Object Location"
-msgstr "Hiển Thị Địa Điểm của Đối Tượng"
+msgstr "Hiển Thị Vị Trí của Đối Tượng"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_object_translate
 msgid "Gizmo to adjust location"
-msgstr "Gizmo để điều chỉnh địa điểm"
+msgstr "Gizmo để điều chỉnh vị trí"
 
 #. :src: bpy.types.SpaceView3D.show_gizmo_tool
 msgid "Tool Gizmo"
@@ -112288,7 +112288,7 @@ msgstr "Sử Dụng Máy Quay Phim Cục Bộ"
 
 #. :src: bpy.types.SpaceView3D.use_local_camera
 msgid "Use a local camera in this view, rather than scene's active camera"
-msgstr "Sử dụng máy quay phim địa phương trong góc nhìn này, hơn là sử dụng máy quay phim đang hoạt động của cảnh"
+msgstr "Sử dụng máy quay phim cục bộ trong góc nhìn này, hơn là dùng máy quay phim đang hoạt động của cảnh"
 
 #. :src: bpy.types.SpaceView3D.use_local_collections
 msgid "Local Collections"
@@ -112296,7 +112296,7 @@ msgstr "Bộ Sưu Tập Cục Bộ"
 
 #. :src: bpy.types.SpaceView3D.use_local_collections
 msgid "Display a different set of collections in this viewport"
-msgstr "Hiển thị một bộ bộ sưu tập khác trong cổng nhìn này"
+msgstr "Hiển thị một tập hợp bộ sưu tập khác trong cổng nhìn này"
 
 #. :src: bpy.types.SpaceView3D.use_render_border
 msgid "Use a region within the frame size for rendered viewport (when not viewing through the camera)"
@@ -112325,7 +112325,7 @@ msgstr "Dữ liệu trình biên soạn UV cho không gian của trình biên so
 
 #. :src: bpy.types.SpaceUVEditor.display_stretch_type
 msgid "Display Stretch Type"
-msgstr "Hiển Thị Loại Kéo Ra"
+msgstr "Hiển Thị Thể Loại Kéo Giãn"
 
 #. :src: bpy.types.SpaceUVEditor.display_stretch_type
 msgid "Type of stretch to display"
@@ -112337,7 +112337,7 @@ msgstr "Biến dạng của góc giữa UV và các góc 3D"
 
 #. :src: bpy.types.SpaceUVEditor.display_stretch_type:'AREA'
 msgid "Area distortion between UV and 3D faces"
-msgstr "Biến dạng của diện tích/khu vực giữa UV và các mặt 3D"
+msgstr "Biến dạng của diện tích giữa UV và các mặt 3D"
 
 #. :src: bpy.types.SpaceUVEditor.edge_display_type
 msgid "Display style for UV edges"
@@ -112353,27 +112353,27 @@ msgstr "Trong khi biên soạn, hạn chế để chỉ nằm trong ranh giới 
 
 #. :src: bpy.types.SpaceUVEditor.pixel_snap_mode
 msgid "Snap to Pixels"
-msgstr "Bám Dính vào Điểm Ảnh"
+msgstr "Bắt Dính vào Điểm Ảnh"
 
 #. :src: bpy.types.SpaceUVEditor.pixel_snap_mode
 msgid "Snap UVs to pixels while editing"
-msgstr "Hút dính UV đến điểm ảnh khi đang biên tập"
+msgstr "Bắt dính UV vào điểm ảnh trong khi biên soạn"
 
 #. :src: bpy.types.SpaceUVEditor.pixel_snap_mode:'DISABLED'
 msgid "Don't snap to pixels"
-msgstr "Không hút dính đến điểm ảnh"
+msgstr "Không bắt dính vào điểm ảnh"
 
 #. :src: bpy.types.SpaceUVEditor.pixel_snap_mode:'CORNER'
 msgid "Corner"
-msgstr "Góc Cạnh"
+msgstr "Góc"
 
 #. :src: bpy.types.SpaceUVEditor.pixel_snap_mode:'CORNER'
 msgid "Snap to pixel corners"
-msgstr "Hút dính đến góc giác điểm ảnh"
+msgstr "Bắt dính vào các góc của điểm ảnh"
 
 #. :src: bpy.types.SpaceUVEditor.pixel_snap_mode:'CENTER'
 msgid "Snap to pixel centers"
-msgstr "Hut dính đến trung tâm điểm ảnh"
+msgstr "Bám dính vào tâm của các điểm ảnh"
 
 #. :src: bpy.types.SpaceUVEditor.show_faces
 #. :src: bpy.types.View3DOverlay.show_faces
@@ -112415,11 +112415,11 @@ msgstr "Hiển thị các mặt, với màu tô, chiểu theo sự khác biệt 
 
 #. :src: bpy.types.SpaceUVEditor.show_texpaint
 msgid "Display Texture Paint UVs"
-msgstr "Hiển Thị UV Sơn Họa Tiết "
+msgstr "Hiển Thị UV Sơn Chất Liệu"
 
 #. :src: bpy.types.SpaceUVEditor.show_texpaint
 msgid "Display overlay of texture paint uv layer"
-msgstr "Hiển thị lớp che cho UV sơn họa tiết"
+msgstr "Hiển thị lớp vẽ lồng của tầng UV sơn chất liệu"
 
 #. :src: bpy.types.SpaceUVEditor.sticky_select_mode
 msgid "Sticky Selection Mode"
@@ -112476,7 +112476,7 @@ msgstr "Độ đục của lớp vẽ UV phủ chồng lên"
 
 #. :src: bpy.types.Spline
 msgid "Element of a curve, either NURBS, Bezier or Polyline or a character with text objects"
-msgstr "Phần tử của một đường cong, hoặc là NURBS (Non-uniform rational basis spline), Bézier, Polyline (nhiều đường/nét), hoặc là ký tự trong đối tượng văn bản"
+msgstr "Thành phần của một đường cong, thuộc loại NURBS, Bézier hoặc Đa Tuyến, hoặc một ký tự đối với các đối tượng văn bản"
 
 #. :src: bpy.types.Spline.bezier_points
 msgid "Bezier Points"
@@ -112484,7 +112484,7 @@ msgstr "Bộ Điểm của Bézier"
 
 #. :src: bpy.types.Spline.bezier_points
 msgid "Collection of points for Bezier curves only"
-msgstr "Bộ điểm của duy các đường cong Bézier mà thôi"
+msgstr "Bộ điểm chỉ dành cho các đường cong Bézier"
 
 #. :src: bpy.types.Spline.character_index
 msgid "Character Index"
