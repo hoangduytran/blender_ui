@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-04 22:35+0000\n"
+"PO-Revision-Date: 2026-11-04 22:37+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -144289,7 +144289,7 @@ msgstr "Đồng hồ bấm giờ cho sự kiện của Cửa Sổ"
 
 #. :src: bpy.types.Timer.time_delta
 msgid "Time since last step in seconds"
-msgstr "Thời gian từ bước cuối (trước đây) trong số giây"
+msgstr "Thời gian kể từ bước cuối (trước đây), tính bằng giây"
 
 #. :src: bpy.types.Timer.time_duration
 msgid "Time since the timer started seconds"
@@ -144528,7 +144528,7 @@ msgstr "Góc Nhìn UV Cục Bộ"
 
 #. :src: bpy.types.ToolSettings.show_uv_local_view
 msgid "Display only faces with the currently displayed image assigned"
-msgstr "Duy hiển thị các mặt với hình ảnh biểu hiện hiện tại đã được ấn định cho mà thôi"
+msgstr "Chỉ hiển thị các mặt được ấn định hình ảnh đang hiển thị hiện tại"
 
 #. :src: bpy.types.ToolSettings.snap_angle_increment_2d
 #. :src: bpy.types.ToolSettings.snap_angle_increment_3d
@@ -144634,7 +144634,7 @@ msgstr "Số bước chia nhỏ biến hóa khi bắt dính vào mặt gần nh�
 
 #. :src: bpy.types.ToolSettings.snap_node_element
 msgid "Snap Node Element"
-msgstr "Phần Tử Nút để Bám Dính"
+msgstr "Phần Tử Nút để Bắt Dính"
 
 #. :src: bpy.types.ToolSettings.snap_node_element:'NODE_X'
 msgid "Node X"
@@ -144642,7 +144642,7 @@ msgstr "Nút X"
 
 #. :src: bpy.types.ToolSettings.snap_node_element:'NODE_X'
 msgid "Snap to left/right node border"
-msgstr "Bám dính vào bên trái/phải của ranh giới nút"
+msgstr "Bắt dính vào bên trái/phải của ranh giới nút"
 
 #. :src: bpy.types.ToolSettings.snap_node_element:'NODE_Y'
 msgid "Node Y"
@@ -144650,7 +144650,7 @@ msgstr "Nút Y"
 
 #. :src: bpy.types.ToolSettings.snap_node_element:'NODE_Y'
 msgid "Snap to top/bottom node border"
-msgstr "Bám dính vào phần trên/dưới của ranh giới nút"
+msgstr "Bắt dính vào phần trên/dưới của ranh giới nút"
 
 #. :src: bpy.types.ToolSettings.snap_node_element:'NODE_XY'
 msgid "Node X / Y"
@@ -144658,7 +144658,7 @@ msgstr "Nút X / Y"
 
 #. :src: bpy.types.ToolSettings.snap_node_element:'NODE_XY'
 msgid "Snap to any node border"
-msgstr "Bám dính vào bất cứ ranh giới nào của nút"
+msgstr "Bắt dính vào bất cứ ranh giới nào của nút"
 
 #. :src: bpy.types.ToolSettings.snap_target
 #: scripts/startup/bl_ui/space_image.py:1014
@@ -144676,7 +144676,7 @@ msgstr "Bắt Dính Phần Tử UV"
 
 #. :src: bpy.types.ToolSettings.snap_uv_element:'INCREMENT'
 msgid "Snap to increments of grid"
-msgstr "Bắt dính vào khoảng cách của đồ thị"
+msgstr "Bắt dính vào các bước gia tăng của khung lưới đồ thị"
 
 #. :src: bpy.types.ToolSettings.statvis
 msgid "Mesh Statistics Visualization"
@@ -144689,7 +144689,7 @@ msgstr "Điểm Tựa Biến Hóa"
 #. :src: bpy.types.ToolSettings.unified_paint_settings
 #. :src: bpy.types.UnifiedPaintSettings
 msgid "Unified Paint Settings"
-msgstr "Cài Đặt Sơn Hợp Nhất"
+msgstr "Cài Đặt Sơn Thống Nhất"
 
 #. :src: bpy.types.ToolSettings.use_annotation_stroke_endpoints
 msgid "Only Endpoints"
@@ -144701,11 +144701,11 @@ msgstr "Chỉ dùng phần đầu và cuối của nét vẽ để bắt dính t
 
 #. :src: bpy.types.ToolSettings.use_auto_normalize
 msgid "Weight Paint Auto-Normalize"
-msgstr "Sơn Trọng Lượng Tự Động Bình Thường Hóa"
+msgstr "Sơn Trọng Số Tự Động Bình Thường Hóa"
 
 #. :src: bpy.types.ToolSettings.use_auto_normalize
 msgid "Ensure all bone-deforming vertex groups add up to 1.0 while weight painting"
-msgstr "Đảm bảo là toàn bộ các nhóm điểm đỉnh biến dạng xương được cộng lại thành 1.0 trong khi sơn trọng lượng"
+msgstr "Đảm bảo là toàn bộ các nhóm điểm đỉnh biến dạng xương được cộng lại thành 1.0 trong khi sơn trọng số"
 
 #. :src: bpy.types.ToolSettings.use_edge_path_live_unwrap
 msgid "Changing edge seams recalculates UV unwrap"
@@ -144783,7 +144783,7 @@ msgstr "Duy sơn nét vẽ được chọn"
 
 #. :src: bpy.types.ToolSettings.use_gpencil_weight_data_add
 msgid "Add weight data for new strokes"
-msgstr "Thêm dữ liệu trọng lượng vào các nét vẽ mới"
+msgstr "Thêm dữ liệu trọng số vào các nét vẽ mới"
 
 #. :src: bpy.types.ToolSettings.use_gpencil_weight_data_add
 #, fuzzy
@@ -144792,7 +144792,7 @@ msgstr "Khi tạo các nét vẽ mới, dữ liệu trọng lượng sẽ đư�
 
 #. :src: bpy.types.ToolSettings.use_keyframe_cycle_aware
 msgid "Cycle-Aware Keying"
-msgstr "Khóa Hóa Cảnh Giác về sự Tuần Hoàn"
+msgstr "Khóa Hóa Nhận Biết Tính Tuần Hoàn"
 
 #. :src: bpy.types.ToolSettings.use_keyframe_cycle_aware
 msgid "For channels with cyclic extrapolation, keyframe insertion is automatically remapped inside the cycle time range, and keeps ends in sync. Curves newly added to actions with a Manual Frame Range and Cyclic Animation are automatically made cyclic"
@@ -144809,7 +144809,7 @@ msgstr "Tự động chèn thêm khung khóa cho các Đối Tượng, Xương, 
 
 #. :src: bpy.types.ToolSettings.use_keyframe_insert_keyingset
 msgid "Auto Keyframe Insert Keying Set"
-msgstr "Bộ Khóa Tự Động Chèn Thêm"
+msgstr "Tự Động Chèn Thêm Khung Khóa theo Bộ Khóa"
 
 #. :src: bpy.types.ToolSettings.use_keyframe_insert_keyingset
 msgid "Automatic keyframe insertion using active Keying Set only"
@@ -144817,7 +144817,7 @@ msgstr "Tự động chèn thêm khung khóa từ Bộ Khóa đang hoạt độn
 
 #. :src: bpy.types.ToolSettings.use_lock_relative
 msgid "Weight Paint Lock-Relative"
-msgstr "Sơn Trọng Lượng Khóa Tương Đối"
+msgstr "Sơn Trọng Số Khóa Tương Đối"
 
 #. :src: bpy.types.ToolSettings.use_lock_relative
 msgid "Display bone-deforming groups as if all locked deform groups were deleted, and the remaining ones were re-normalized"
@@ -144841,11 +144841,11 @@ msgstr "Tự động tách phân các cạnh và các mặt"
 
 #. :src: bpy.types.ToolSettings.use_multipaint
 msgid "Weight Paint Multi-Paint"
-msgstr "Sơn Trọng Lượng Đồng Loạt"
+msgstr "Sơn Trọng Số Đồng Loạt"
 
 #. :src: bpy.types.ToolSettings.use_multipaint
 msgid "Paint across the weights of all selected bones, maintaining their relative influence"
-msgstr "Sơn đè lên trọng lượng của toàn bộ các xương được chọn, duy trì ảnh hưởng tương đối của chúng"
+msgstr "Sơn trọng số đồng thời cho toàn bộ các xương đã chọn, song duy trì tỷ lệ ảnh hưởng tương đối giữa chúng"
 
 #. :src: bpy.types.ToolSettings.use_proportional_action
 msgid "Proportional Editing Actions"
@@ -144866,7 +144866,7 @@ msgstr "Chế độ biên soạn cân đối"
 #. :src: bpy.types.ToolSettings.use_proportional_edit_mask
 #. :src: bpy.types.ToolSettings.use_proportional_edit_objects
 msgid "Proportional Editing Objects"
-msgstr "Đối Tượng Biên Soạn Cân Đối"
+msgstr "Biên Soạn Cân Đối các Đối Tượng"
 
 #. :src: bpy.types.ToolSettings.use_proportional_edit_mask
 msgid "Proportional editing mask mode"
@@ -144910,7 +144910,7 @@ msgstr "Căn Chỉnh Xoay Chiều vào Mục Tiêu"
 
 #. :src: bpy.types.ToolSettings.use_snap_align_rotation
 msgid "Align rotation with the snapping target"
-msgstr "Căn chỉnh sự xoay chiều với mục tiêu bắt dính vào"
+msgstr "Căn chỉnh xoay chiều với mục tiêu bắt dính vào"
 
 #. :src: bpy.types.ToolSettings.use_snap_anim
 msgid "Enable snapping when transforming keyframes"
@@ -144918,7 +144918,7 @@ msgstr "Cho phép bắt dính khi biến hóa các khung khóa"
 
 #. :src: bpy.types.ToolSettings.use_snap_backface_culling
 msgid "Exclude back facing geometry from snapping"
-msgstr "Không bắt dính hình học ở mặt sau"
+msgstr "Loại trừ hình học mặt trái khỏi ảnh hưởng bắt dính"
 
 #. :src: bpy.types.ToolSettings.use_snap_edit
 msgid "Snap onto Edited"
@@ -145046,7 +145046,7 @@ msgstr "Duy Vị Trí"
 
 #. :src: bpy.types.ToolSettings.use_transform_pivot_point_align
 msgid "Only transform object locations, without affecting rotation or scaling"
-msgstr "Duy biến hóa địa điểm đối tượng mà thôi, không tác động đến xoay chiều hoặc tỷ lệ"
+msgstr "Duy biến hóa vị trí đối tượng, không tác động đến xoay chiều hoặc tỷ lệ"
 
 #. :src: bpy.types.ToolSettings.use_transform_skip_children
 msgid "Transform Parents"
@@ -145071,7 +145071,7 @@ msgstr "Điêu Khắc UV"
 
 #. :src: bpy.types.ToolSettings.uv_sculpt_all_islands
 msgid "Sculpt All Islands"
-msgstr "Điêu Khắc: Toàn Bộ các Hải Đảo"
+msgstr "Điêu Khắc Toàn Bộ các Hải Đảo"
 
 #. :src: bpy.types.ToolSettings.uv_sculpt_all_islands
 msgid "Brush operates on all islands"
@@ -145131,36 +145131,36 @@ msgstr "Toàn Bộ Các Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.ToolSettings.vertex_group_subset:'BONE_DEFORM'
 msgid "Vertex Groups assigned to Deform Bones"
-msgstr "Nhóm điểm đỉnh chỉ định cho các Xương Biến Dạng"
+msgstr "Nhóm điểm đỉnh ấn định cho các Xương Biến Dạng"
 
 #. :src: bpy.types.ToolSettings.vertex_group_subset:'OTHER_DEFORM'
 msgid "Vertex Groups assigned to non Deform Bones"
-msgstr "Nhóm Điểm Đỉnh đã chỉ định cho Xương Không Biến Dạng"
+msgstr "Nhóm Điểm Đỉnh đã ấn định cho các Xương Không Biến Dạng"
 
 #. :src: bpy.types.ToolSettings.vertex_group_user
 msgid "Mask Non-Group Vertices"
-msgstr "Chắn các Điểm Đỉnh Không Nhóm"
+msgstr "Chắn Lọc các Điểm Đỉnh Ngoại Nhóm"
 
 #. :src: bpy.types.ToolSettings.vertex_group_user
 msgid "Display unweighted vertices"
-msgstr "Hiển thị các điểm đỉnh không có trọng lượng"
+msgstr "Hiển thị các điểm đỉnh không có trọng số"
 
 #. :src: bpy.types.ToolSettings.vertex_group_user:'ACTIVE'
 msgid "Show vertices with no weights in the active group"
-msgstr "Hiển thị các điểm đỉnh không có trọng lượng nằm trong nhóm đang hoạt động"
+msgstr "Hiển thị các điểm đỉnh không có trọng số nằm trong nhóm đang hoạt động"
 
 #. :src: bpy.types.ToolSettings.vertex_group_user:'ALL'
 msgid "Show vertices with no weights in any group"
-msgstr "Hiển thị các điểm đỉnh không có trọng lượng nằm trong bất cứ nhóm nào"
+msgstr "Hiển thị các điểm đỉnh không có trọng số nằm trong bất cứ nhóm nào"
 
 #. :src: bpy.types.ToolSettings.vertex_group_weight
 msgid "Vertex Group Weight"
-msgstr "Trọng Lượng Nhóm Điểm Đỉnh"
+msgstr "Trọng Số Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.ToolSettings.vertex_group_weight
 #. :src: bpy.types.UnifiedPaintSettings.weight
 msgid "Weight to assign in vertex groups"
-msgstr "Trọng lượng để chỉ định trong các nhóm điểm đỉnh"
+msgstr "Trọng số để ấn định trong các nhóm điểm đỉnh"
 
 #. :src: bpy.types.ToolSettings.workspace_tool_type
 msgctxt "View3D"
@@ -145183,7 +145183,7 @@ msgstr "Lựa Chọn"
 
 #. :src: bpy.types.TransformOrientation.name
 msgid "Name of the custom transform orientation"
-msgstr "Tên của định hướng biến hóa tùy chọn"
+msgstr "Tên của định hướng biến hóa tùy chỉnh"
 
 #. :src: bpy.types.TransformOrientationSlot
 msgid "Orientation Slot"
@@ -145235,7 +145235,7 @@ msgstr "Chỉ Số Ô đang Hoạt Động"
 
 #. :src: bpy.types.UDIMTiles.active_index
 msgid "Active index in tiles array"
-msgstr "Chỉ Số đang hoạt động trong mảng các ô"
+msgstr "Chỉ số đang hoạt động trong mảng các ô"
 
 #. :src: bpy.types.UIList
 msgid "UI list containing the elements of a collection"
@@ -145251,7 +145251,7 @@ msgstr "Giá trị của cờ bitflag 'FILTER_ITEM' (mục thanh lọc) dự tr�
 
 #. :src: bpy.types.UIList.bl_idname
 msgid "If this is set, the uilist gets a custom ID, otherwise it takes the name of the class used to define the uilist (for example, if the class name is \"OBJECT_UL_vgroups\", and bl_idname is not set by the script, then bl_idname = \"OBJECT_UL_vgroups\")"
-msgstr "Nếu cái này được xác định thì uilist sẽ có một ID tùy chọn. Nếu không, nó sẽ lấy tên của lớp dùng để xác định uilist này (ví dụ, nếu tên lớp là \"OBJECT_UL_vgroups\", và bl_idname chưa được tập lệnh xác định, thì bl_idname = \"OBJECT_UL_vgroups\")"
+msgstr "Nếu cái này được xác định thì uilist sẽ có một ID tùy chỉnh. Nếu không, nó sẽ lấy tên của lớp dùng để xác định uilist này (ví dụ, nếu tên lớp là \"OBJECT_UL_vgroups\", và bl_idname chưa được tập lệnh xác định, thì bl_idname = \"OBJECT_UL_vgroups\")"
 
 #. :src: bpy.types.UIList.filter_name
 msgid "Filter by Name"
@@ -145279,11 +145279,11 @@ msgstr "Dùng bố trí nhỏ gọn một hàng"
 
 #. :src: bpy.types.UIList.layout_type:'GRID'
 msgid "Grid Layout"
-msgstr "Bố Trí Đồ Thị"
+msgstr "Bố Trí Khung Lưới Đồ Thị"
 
 #. :src: bpy.types.UIList.layout_type:'GRID'
 msgid "Use the grid-based layout"
-msgstr "Sử dụng bố trí kiểu đồ thị tọa độ"
+msgstr "Sử dụng bố trí dựa trên khung lưới đồ thị"
 
 #. :src: bpy.types.UIList.list_id
 msgid "List Name"
@@ -145372,7 +145372,7 @@ msgstr "Đối tượng dùng làm biến hóa của máy chiếu"
 
 #. :src: bpy.types.UnifiedPaintSettings
 msgid "Overrides for some of the active brush's settings"
-msgstr "Những thay thế cho một số sắp đặt của đầu bút đang hoạt động"
+msgstr "Những giá trị vượt quyền cho một số sắp đặt của đầu bút đang hoạt động"
 
 #. :src: bpy.types.UnifiedPaintSettings.size
 msgid "Radius of the brush"
@@ -145397,7 +145397,7 @@ msgstr "Thay vì mỗi đầu bút dùng một bán kính riêng biệt, toàn b
 
 #. :src: bpy.types.UnifiedPaintSettings.use_unified_size
 msgid "Use Unified Radius"
-msgstr "Dùng Bán Kính Đồng Nhất"
+msgstr "Sử Dụng Bán Kính Thống Nhất"
 
 #. :src: bpy.types.UnifiedPaintSettings.use_unified_size
 msgid "Instead of per-brush radius, the radius is shared across brushes"
@@ -145413,11 +145413,11 @@ msgstr "Thay vì mỗi đầu bút dùng một cường độ riêng biệt, to�
 
 #. :src: bpy.types.UnifiedPaintSettings.use_unified_weight
 msgid "Use Unified Weight"
-msgstr "Dùng Trọng Lượng Thống Nhất"
+msgstr "Sử Dụng Trọng Số Thống Nhất"
 
 #. :src: bpy.types.UnifiedPaintSettings.use_unified_weight
 msgid "Instead of per-brush weight, the weight is shared across brushes"
-msgstr "Thay vì mỗi đầu bút dùng một trọng lượng riêng biệt, toàn bộ các đầu bút sẽ sử dụng cùng một trọng lượng"
+msgstr "Thay vì mỗi đầu bút dùng một trọng số riêng biệt, toàn bộ các đầu bút sẽ sử dụng cùng một trọng số"
 
 #. :src: bpy.types.UnitSettings.length_unit
 msgid "Length Unit"
@@ -145465,11 +145465,11 @@ msgstr "Đơn Vị Xoay Chiều"
 
 #. :src: bpy.types.UnitSettings.system_rotation
 msgid "Unit to use for displaying/editing rotation values"
-msgstr "Đơn vị dùng để hiển thị/biên soạn các giá trị của sự xoay chiều"
+msgstr "Đơn vị sử dụng để hiển thị/biên soạn các giá trị xoay chiều"
 
 #. :src: bpy.types.UnitSettings.system_rotation:'DEGREES'
 msgid "Use degrees for measuring angles and rotations"
-msgstr "Dùng đơn vị độ để đo các góc độ và sự xoay chiều"
+msgstr "Sử dụng đơn vị độ để đo các góc độ và xoay chiều"
 
 #. :src: bpy.types.UnitSettings.system_rotation:'RADIANS'
 #: source/blender/blenkernel/intern/unit.cc:1210
@@ -145499,7 +145499,7 @@ msgstr "Tách Biệt Đơn Vị"
 
 #. :src: bpy.types.UnitSettings.use_separate
 msgid "Display units in pairs (e.g. 1m 0cm)"
-msgstr "Hiển thị các đơn vị tách biệt (ví dụ: 1m 0cm)"
+msgstr "Hiển thị các đơn vị theo cặp (ví dụ: 1m 0cm)"
 
 #. :src: bpy.types.UserAssetLibrary
 msgid "Settings to define a reusable library for Asset Browsers to use"
