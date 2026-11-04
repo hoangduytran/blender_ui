@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-04 11:00+0000\n"
+"PO-Revision-Date: 2026-11-04 11:02+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -9687,7 +9687,7 @@ msgstr "Tính chiều cao dựa vào khung lưới có độ phân giải thấp
 
 #. :src: bpy.types.BakeSettings.use_multires
 msgid "Bake from Multires"
-msgstr "Nướng Từ Đa Phân Giải"
+msgstr "Nướng từ Đa Phân Giải"
 
 #. :src: bpy.types.BakeSettings.use_multires
 msgid "Bake directly from multires object"
@@ -142223,7 +142223,7 @@ msgstr "Dưới Bề Mặt Gián Tiếp"
 #. :src: bpy.types.RenderLayer.use_pass_subsurface_indirect
 #. :src: bpy.types.ViewLayer.use_pass_subsurface_indirect
 msgid "Deliver subsurface indirect pass"
-msgstr "Thực hiện lượt về lớp dưới bề mặt gián tiếp"
+msgstr "Thực hiện lượt về dưới bề mặt gián tiếp"
 
 #. :src: bpy.types.RenderLayer.use_pass_transmission_color
 #. :src: bpy.types.ViewLayer.use_pass_transmission_color
@@ -142263,12 +142263,12 @@ msgstr "Bầu Trời"
 #. :src: bpy.types.RenderLayer.use_sky
 #. :src: bpy.types.ViewLayer.use_sky
 msgid "Render Sky in this Layer"
-msgstr "Kết xuất Bầu Trời trong Tầng này"
+msgstr "Kết xuất Bầu Trời trong tầng lớp này"
 
 #. :src: bpy.types.RenderLayer.use_solid
 #. :src: bpy.types.ViewLayer.use_solid
 msgid "Render Solid faces in this Layer"
-msgstr "Kết xuất các mặt Đặc trong Tầng này"
+msgstr "Kết xuất các mặt Đặc trong tầng lớp này"
 
 #. :src: bpy.types.RenderLayer.use_strand
 #. :src: bpy.types.ViewLayer.use_strand
@@ -142278,7 +142278,7 @@ msgstr "Sợi"
 #. :src: bpy.types.RenderLayer.use_strand
 #. :src: bpy.types.ViewLayer.use_strand
 msgid "Render Strands in this Layer"
-msgstr "Kết xuất các Sợi trong Tầng này"
+msgstr "Kết xuất các Sợi trong tầng lớp này"
 
 #. :src: bpy.types.RenderLayer.use_volumes
 #. :src: bpy.types.ViewLayer.use_volumes
@@ -142629,7 +142629,7 @@ msgstr "Cửa Chập"
 
 #. :src: bpy.types.RenderSettings.motion_blur_shutter
 msgid "Time taken in frames between shutter open and close"
-msgstr "Khoảng thời gian sử dụng giữa lúc màn trập đóng và mở, trong đơn vị khung hình"
+msgstr "Khoảng thời gian, tính bằng số khung hình, giữa thời điểm cửa chập mở và đóng"
 
 #. :src: bpy.types.RenderSettings.motion_blur_shutter_curve
 msgid "Curve defining the shutter's openness over time"
@@ -142673,7 +142673,7 @@ msgstr "Kích thước điểm ảnh dành cho kết xuất cổng nhìn"
 
 #. :src: bpy.types.RenderSettings.preview_pixel_size:'AUTO'
 msgid "Automatic pixel size, depends on the user interface scale"
-msgstr "Đổi kích thước điểm ảnh tự động tùy theo tỷ lệ trong giao diện của người dùng"
+msgstr "Kích thước điểm ảnh tự động, tùy theo tỷ lệ của giao diện người dùng"
 
 #. :src: bpy.types.RenderSettings.preview_pixel_size:'1'
 msgid "1×"
@@ -142768,15 +142768,15 @@ msgstr "Đơn giản hóa bản vẽ Bút Chì Dầu"
 #. :src: bpy.types.RenderSettings.simplify_gpencil_antialiasing
 #. :src: bpy.types.ShaderFxPixel.use_antialiasing
 msgid "Antialiasing"
-msgstr "Chống Răng Cưa"
+msgstr "Khử Răng Cưa"
 
 #. :src: bpy.types.RenderSettings.simplify_gpencil_antialiasing
 msgid "Use Antialiasing to smooth stroke edges"
-msgstr "Sử dụng chống răng cưa để làm mịn các cạnh của nét vẽ"
+msgstr "Sử dụng Khử Răng Cưa để làm mịn các cạnh của nét vẽ"
 
 #. :src: bpy.types.RenderSettings.simplify_gpencil_modifier
 msgid "Display modifiers"
-msgstr "Hiển Thị các Bộ Điều Chỉnh"
+msgstr "Hiển thị các bộ điều chỉnh"
 
 #. :src: bpy.types.RenderSettings.simplify_gpencil_onplay
 msgid "Playback Only"
@@ -142919,11 +142919,11 @@ msgstr "Sử Dụng Freestyle"
 
 #. :src: bpy.types.RenderSettings.use_freestyle
 msgid "Draw stylized strokes using Freestyle"
-msgstr "Vẽ các nét đã sắp đặt mốt dùng Freestyle (Phong Cách Tự Do)"
+msgstr "Vẽ các nét cách điệu dùng Freestyle (Phong Cách Tự Do)"
 
 #. :src: bpy.types.RenderSettings.use_high_quality_normals
 msgid "Use high quality tangent space at the cost of lower performance"
-msgstr "Sử dụng không gian tiếp tuyến chất lượng cao tuy sẽ phải trải giá bằng hiệu suất thi hành thấp hơn"
+msgstr "Sử dụng không gian tiếp tuyến chất lượng cao nhưng có hiệu suất thi hành thấp hơn"
 
 #. :src: bpy.types.RenderSettings.use_lock_interface
 #: scripts/startup/bl_ui/space_topbar.py:508
@@ -142961,7 +142961,7 @@ msgstr "Giữ Chỗ"
 
 #. :src: bpy.types.RenderSettings.use_placeholder
 msgid "Create empty placeholder files while rendering frames (similar to Unix 'touch')"
-msgstr "Kiến Tạo tập tin giữ chỗ rỗng trong khi kết xuất các khung hình (giống như chức năng 'touch' (chạm/sờ) của Unix)"
+msgstr "Kiến tạo tập tin giữ chỗ rỗng trong khi kết xuất các khung hình (giống như chức năng 'touch' (chạm/sờ) của Unix)"
 
 #. :src: bpy.types.RenderSettings.use_render_cache
 msgid "Cache Result"
@@ -142969,7 +142969,7 @@ msgstr "Lưu Kết Quả vào Bộ Nhớ Đệm"
 
 #. :src: bpy.types.RenderSettings.use_render_cache
 msgid "Save render cache to EXR files (useful for heavy compositing, Note: affects indirectly rendered scenes)"
-msgstr "Lưu bộ nhớ đệm kết xuất vào tập tin EXR (Có lợi cho quá trình tổng hợp phức tạp. Để ý: gián tiếp ảnh hưởng cảnh kết xuất)"
+msgstr "Lưu bộ nhớ đệm kết xuất vào tập tin EXR (có lợi cho quá trình tổng hợp phức tạp. Để ý: có ảnh hưởng đến cả những cảnh được kết xuất gián tiếp)"
 
 #. :src: bpy.types.RenderSettings.use_sequencer
 msgid "Process the render (and composited) result through the video sequence editor pipeline, if sequencer strips exist"
