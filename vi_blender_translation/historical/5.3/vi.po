@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-11-04 21:01+0000\n"
+"PO-Revision-Date: 2026-11-04 21:24+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -121695,7 +121695,7 @@ msgstr "Phai mờ dần ra khỏi một video, phai mờ dần vào một video 
 #: source/blender/sequencer/intern/utils.cc:132
 msgctxt "Sequence"
 msgid "Add"
-msgstr "Thêm"
+msgstr "Cộng"
 
 #. :src: bpy.types.SEQUENCER_OT_change_effect_type.type:'ADD'
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.type:'ADD'
@@ -121709,7 +121709,7 @@ msgstr "Cộng các kênh màu từ hai video lại với nhau"
 #: source/blender/sequencer/intern/utils.cc:134
 msgctxt "Sequence"
 msgid "Subtract"
-msgstr "Khấu Trừ"
+msgstr "Trừ"
 
 #. :src: bpy.types.SEQUENCER_OT_change_effect_type.type:'SUBTRACT'
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.type:'SUBTRACT'
@@ -121853,7 +121853,7 @@ msgstr "Áp dụng hiệu ứng một cách phi hủy hoại"
 #: source/blender/sequencer/intern/utils.cc:156
 msgctxt "Sequence"
 msgid "Gaussian Blur"
-msgstr "Nhòe Mờ Gaus"
+msgstr "Nhòe Mờ Gauss"
 
 #. :src: bpy.types.SEQUENCER_OT_change_effect_type.type:'GAUSSIAN_BLUR'
 #. :src: bpy.types.SEQUENCER_OT_effect_strip_add.type:'GAUSSIAN_BLUR'
@@ -146242,7 +146242,7 @@ msgstr "Kết Xuất Bút Chì Dầu"
 
 #. :src: bpy.types.SceneGpencil
 msgid "Render settings"
-msgstr "Sắp Đặt về Kết Xuất"
+msgstr "Cài đặt kết xuất"
 
 #. :src: bpy.types.SceneGpencil.aa_samples
 msgid "Anti-Aliasing Samples"
@@ -146338,11 +146338,11 @@ msgstr "Hậu tố được thêm vào các hình ảnh kết xuất cho góc nh
 
 #. :src: bpy.types.SceneRenderView.name
 msgid "Render view name"
-msgstr "Tên của khung nhìn kết xuất"
+msgstr "Tên của góc nhìn kết xuất"
 
 #. :src: bpy.types.SceneRenderView.use
 msgid "Disable or enable the render view"
-msgstr "Tắt hay bật khung nhìn kết xuất"
+msgstr "Tắt hay bật góc nhìn kết xuất"
 
 #. :src: bpy.types.Scopes
 msgid "Scopes for statistical view of an image"
@@ -146350,7 +146350,7 @@ msgstr "Kế đo lường hiển thị thống kê của hình ảnh"
 
 #. :src: bpy.types.Scopes.accuracy
 msgid "Proportion of original image source pixel lines to sample"
-msgstr "Tỷ lệ tương ứng của các đường điểm ảnh trong hình ảnh nguồn để lấy mẫu"
+msgstr "Tỷ lệ số dòng điểm ảnh của hình ảnh nguồn gốc được dùng để lấy mẫu"
 
 #. :src: bpy.types.Scopes.histogram
 msgid "Histogram for viewing image statistics"
@@ -146367,7 +146367,7 @@ msgstr "Độ Đục của Véctơ Kế"
 #. :src: bpy.types.Scopes.vectorscope_alpha
 #. :src: bpy.types.Scopes.waveform_alpha
 msgid "Opacity of the points"
-msgstr "Độ Đục của các điểm"
+msgstr "Độ đục của các điểm"
 
 #. :src: bpy.types.Scopes.vectorscope_mode
 msgid "Vectorscope Mode"
@@ -151199,7 +151199,7 @@ msgstr "Lượng phần trăm mà màu của dải ảnh hưởng đến các d�
 #. :src: bpy.types.Strip.blend_type
 #. :src: bpy.types.ColorMixStrip.blend_effect
 msgid "Method for controlling how the strip combines with other strips"
-msgstr "Phương pháp điều chế sự pha trộn của các dải phim"
+msgstr "Phương pháp điều khiển cách dải kết hợp với các dải khác"
 
 #. :src: bpy.types.Strip.blend_type:'REPLACE'
 msgctxt "Color"
@@ -151284,7 +151284,7 @@ msgstr "Chiều dài dải (tính theo số khung hình) từ tay cầm bên tr�
 
 #. :src: bpy.types.Strip.effect_fader
 msgid "Effect Fader Position"
-msgstr "Vị trí hiệu ứng mờ dần"
+msgstr "Vị Trí Hiệu Ứng Mờ Dần"
 
 #. :src: bpy.types.Strip.effect_fader
 msgid "Custom fade value"
@@ -151292,11 +151292,11 @@ msgstr "Giá trị mờ dần tùy chỉnh"
 
 #. :src: bpy.types.Strip.frame_duration
 msgid "The length of the contents of this strip before the handles are applied"
-msgstr "Chiều dài nội dung của đoạn phim này kể từ điểm trước vị trí của tay cầm (bao gồm cả khoảng cách của tay cầm)"
+msgstr "Chiều dài nội dung của dải này trước khi áp dụng các tay cầm"
 
 #. :src: bpy.types.Strip.frame_final_duration
 msgid "The length of the contents of this strip after the handles are applied"
-msgstr "Chiều dài nội dung của dải này cho đến điểm sau vị trí của tay cầm (bao gồm cả khoảng cách của tay cầm)"
+msgstr "Chiều dài nội dung của dải này sau khi đã áp dụng các tay cầm"
 
 #. :src: bpy.types.Strip.frame_final_end
 msgid "End frame displayed in the sequence editor after offsets are applied"
@@ -151320,7 +151320,7 @@ msgstr "Khoảng cách theo khung hình, tính từ đầu dải"
 
 #. :src: bpy.types.Strip.frame_start
 msgid "X position where the strip begins"
-msgstr "Vị trí X khởi đầu của đoạn phim"
+msgstr "Vị trí X khởi đầu của dải"
 
 #. :src: bpy.types.Strip.left_handle
 msgid "Timeline frame of the left handle and the start frame of the strip"
@@ -151392,7 +151392,7 @@ msgstr "Hình Ảnh"
 #: source/blender/sequencer/intern/utils.cc:112
 msgctxt "Sequence"
 msgid "Meta"
-msgstr "Siêu Đối Tượng"
+msgstr "Siêu Dải"
 
 #. :src: bpy.types.Strip.type:'SCENE'
 #: source/blender/sequencer/intern/utils.cc:116
