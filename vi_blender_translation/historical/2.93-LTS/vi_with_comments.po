@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 00:24+0000\n"
+"PO-Revision-Date: 2026-11-04 21:01+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -7042,7 +7042,7 @@ msgstr "Có Bề Cao"
 
 #. :src: bpy.types.BrushCapabilitiesSculpt.has_jitter
 msgid "Has Jitter"
-msgstr "Có Hốt Hoảng"
+msgstr "Có Ngẫu Động"
 
 #. :src: bpy.types.BrushCapabilitiesSculpt.has_normal_weight
 msgid "Has Crease/Pinch Factor"
@@ -7479,11 +7479,11 @@ msgstr "Lần nào cũng dùng chế độ Màu Đỉnh"
 
 #. :src: bpy.types.BrushGpencilSettings.curve_jitter
 msgid "Curve Jitter"
-msgstr "Đường Cong Hốt Hoảng"
+msgstr "Đường Cong Ngẫu Động"
 
 #. :src: bpy.types.BrushGpencilSettings.curve_jitter
 msgid "Curve used for the jitter effect"
-msgstr "Đường cong được sử dụng cho hiệu ứng hốt hoảng"
+msgstr "Đường cong dùng để điều khiển hiệu ứng ngẫu động"
 
 #. :src: bpy.types.BrushGpencilSettings.curve_random_hue
 #. :src: bpy.types.BrushGpencilSettings.curve_random_pressure
@@ -8320,15 +8320,15 @@ msgstr "Vật Liệu được sử dụng cho vẽ nét với bút này"
 #. :src: bpy.types.ACTION_OT_keyframe_type.type:'JITTER'
 #. :src: bpy.types.ToolSettings.keyframe_type:'JITTER'
 msgid "Jitter"
-msgstr "Hốt Hoảng"
+msgstr "Ngẫu Động"
 
 #. :src: bpy.types.BrushGpencilSettings.pen_jitter
 msgid "Jitter factor for new strokes"
-msgstr "Hệ số hốt hoảng cho nét mới"
+msgstr "Hệ số ngẫu động cho các nét vẽ mới"
 
 #. :src: bpy.types.BrushGpencilSettings.pen_smooth_factor
 msgid "Amount of smoothing to apply after finish newly created strokes, to reduce jitter/noise"
-msgstr "Mức mịn hóa để áp dụng với nét mới vẽ, cho giảm hốt hoảng/nhiễu"
+msgstr "Mức làm mịn áp dụng sau khi hoàn thành các nét vẽ mới để giảm rung lắc/nhiễu"
 
 #. :src: bpy.types.BrushGpencilSettings.pen_smooth_steps
 #. :src: bpy.types.KinematicConstraint.iterations
@@ -8590,11 +8590,11 @@ msgstr "Chỉ đầy các khu vực đang hiển thị trong màn chiếu"
 
 #. :src: bpy.types.BrushGpencilSettings.use_jitter_pressure
 msgid "Use Pressure Jitter"
-msgstr "Sử Dụng Hốt Hoảng Áp Suất"
+msgstr "Sử Dụng Ngẫu Động theo Áp Lực"
 
 #. :src: bpy.types.BrushGpencilSettings.use_jitter_pressure
 msgid "Use tablet pressure for jitter"
-msgstr "Sử dụng áp suất bảng vẽ cho hốt hoảng"
+msgstr "Dùng áp lực của bảng vẽ để điều khiển mức ngẫu động"
 
 #. :src: bpy.types.BrushGpencilSettings.use_material_pin
 msgid "Pin Material"
@@ -29419,7 +29419,7 @@ msgstr "Chỉnh sức màu của nét"
 #. :src: bpy.types.Brush.gpencil_sculpt_tool:'RANDOMIZE'
 #. :src: bpy.types.PAINT_OT_brush_select.gpencil_sculpt_tool:'RANDOMIZE'
 msgid "Introduce jitter/randomness into strokes"
-msgstr "Làm nét bị hốt hoảng/ngẫu nhiên"
+msgstr "Tạo độ lệch ngẫu nhiên trong các nét vẽ"
 
 #. :src: bpy.types.Brush.gpencil_sculpt_tool:'GRAB'
 #. :src: bpy.types.PAINT_OT_brush_select.gpencil_sculpt_tool:'GRAB'
@@ -29630,23 +29630,23 @@ msgstr "Đảo nghịch biến dạng của áp suất trong cố chấp ướt"
 
 #. :src: bpy.types.Brush.jitter
 msgid "Jitter the position of the brush while painting"
-msgstr "Hốt hoảng vị trí của bút khi sơn"
+msgstr "Dịch lệch ngẫu nhiên vị trí đầu bút trong khi sơn"
 
 #. :src: bpy.types.Brush.jitter_absolute
 msgid "Jitter the position of the brush in pixels while painting"
-msgstr "Hốt hoảng vị trí của bút khi sơn (đơn vị điểm ảnh)"
+msgstr "Dịch lệch ngẫu nhiên vị trí đầu bút theo đơn vị điểm ảnh trong khi sơn"
 
 #. :src: bpy.types.Brush.jitter_unit
 msgid "Jitter Unit"
-msgstr "Đơn Vị Hốt Hoảng"
+msgstr "Đơn Vị Ngẫu Động"
 
 #. :src: bpy.types.Brush.jitter_unit
 msgid "Jitter in screen space or relative to brush size"
-msgstr "Hốt hoảng trong không gian màn hoặc tương đối với khổ bút"
+msgstr "Ngẫu động trong không gian màn hình hoặc tính tương đối theo kích thước đầu bút"
 
 #. :src: bpy.types.Brush.jitter_unit:'VIEW'
 msgid "Jittering happens in screen space, in pixels"
-msgstr "Hốt hoảng được xảy ra trong không gian màn (đơn vị điểm ảnh)"
+msgstr "Ngẫu động diễn ra trong không gian màn hình, theo đơn vị điểm ảnh"
 
 #. :src: bpy.types.Brush.jitter_unit:'BRUSH'
 #. :src: bpy.types.DynamicPaintModifier.ui_type:'BRUSH'
@@ -29663,7 +29663,7 @@ msgstr "Bút"
 
 #. :src: bpy.types.Brush.jitter_unit:'BRUSH'
 msgid "Jittering happens relative to the brush size"
-msgstr "Hốt hoảng được xảy ra tương đối với kích thước bút"
+msgstr "Ngẫu động được tính tương đối theo kích thước đầu bút"
 
 #. :src: bpy.types.Brush.mask_stencil_dimension
 msgid "Mask Stencil Dimensions"
@@ -30606,11 +30606,11 @@ msgstr "Bật nhảy cảm áp suất cho bán kính diện tích"
 
 #. :src: bpy.types.Brush.use_pressure_jitter
 msgid "Jitter Pressure"
-msgstr "Áp Suất Hốt Hoảng"
+msgstr "Ngẫu Động theo Áp Lực"
 
 #. :src: bpy.types.Brush.use_pressure_jitter
 msgid "Enable tablet pressure sensitivity for jitter"
-msgstr "Bật nhảy cảm áp suất của bảng vẽ cho hốt hoảng"
+msgstr "Bật cảm ứng áp lực của bảng vẽ để điều khiển mức ngẫu động"
 
 #. :src: bpy.types.Brush.use_pressure_masking
 msgid "Mask Pressure Mode"
@@ -37297,7 +37297,7 @@ msgstr "Làm sao phân phối các hạt trên một phần tử"
 
 #. :src: bpy.types.ParticleSettings.distribution:'JIT'
 msgid "Jittered"
-msgstr "Hốt Hoảng"
+msgstr "Ngẫu Động"
 
 #. :src: bpy.types.ParticleSettings.drag_factor
 msgid "Amount of air drag"
@@ -37450,7 +37450,7 @@ msgstr "Hạt được chế tạo bởi mô phỏng chất lỏng"
 
 #. :src: bpy.types.ParticleSettings.jitter_factor
 msgid "Amount of jitter applied to the sampling"
-msgstr "Lượng hốt hoảng được áp dụng khi lấy mẫu vật"
+msgstr "Mức ngẫu động áp dụng khi lấy mẫu"
 
 #. :src: bpy.types.ParticleSettings.keyed_loops
 msgid "Loop Count"
@@ -56669,7 +56669,7 @@ msgstr "Chỉ cho trị số méo dương: phóng to hình ảnh cho ẩn chỗ 
 
 #. :src: bpy.types.CompositorNodeLensdist.use_jitter
 msgid "Enable/disable jittering (faster, but also noisier)"
-msgstr "Bật/tắt hốt hoảng (lẹ hơn nhưng có nhiễu nhiều hơn)"
+msgstr "Bật/tắt ngẫu động (nhanh hơn, nhưng cũng nhiễu hơn)"
 
 #. :src: bpy.types.CompositorNodeLensdist.use_projector
 msgid "Projector"
@@ -71817,7 +71817,7 @@ msgstr "Hế số thành kiến cho bức nào sự ảnh hưởng nhiều hơn 
 #. :src: bpy.types.GPENCIL_OT_interpolate.smooth_factor
 #. :src: bpy.types.GPENCIL_OT_interpolate_sequence.smooth_factor
 msgid "Amount of smoothing to apply to interpolated strokes, to reduce jitter/noise"
-msgstr "Mức độ mịn hóa để áp dụng cho nét được suy nội, cho giảm bớt hốt hoảng/nhiễu"
+msgstr "Mức làm mịn áp dụng cho các nét vẽ nội suy để giảm rung lắc/nhiễu"
 
 #. :src: bpy.types.GPENCIL_OT_interpolate_reverse
 msgctxt "Operator"
@@ -104156,19 +104156,19 @@ msgstr "Dùng cấu hình mẫu vật ngẫu nhiên của Sobol"
 
 #. :src: bpy.types.CyclesRenderSettings.sampling_pattern:'CORRELATED_MUTI_JITTER'
 msgid "Correlated Multi-Jitter"
-msgstr "Đa Hốt Hoảng Tương Quan"
+msgstr "Đa Ngẫu Động Tương Quan"
 
 #. :src: bpy.types.CyclesRenderSettings.sampling_pattern:'CORRELATED_MUTI_JITTER'
 msgid "Use Correlated Multi-Jitter random sampling pattern"
-msgstr "Dùng Đa Hốt Hoảng Tương Quan mô hình mẫu vật ngẫu nhiên"
+msgstr "Sử dụng kiểu phân bố mẫu ngẫu nhiên Đa Ngẫu Động Tương Quan"
 
 #. :src: bpy.types.CyclesRenderSettings.sampling_pattern:'PROGRESSIVE_MUTI_JITTER'
 msgid "Progressive Multi-Jitter"
-msgstr "Đa-Hố Hoảng Tiến Triểu"
+msgstr "Đa Ngẫu Động Tiệm Tiến"
 
 #. :src: bpy.types.CyclesRenderSettings.sampling_pattern:'PROGRESSIVE_MUTI_JITTER'
 msgid "Use Progressive Multi-Jitter random sampling pattern"
-msgstr "Dùng Đa-Hốt Hoảng tiến triển mô hình mẫu vật ngẫu nhiên"
+msgstr "Sử dụng kiểu phân bố mẫu ngẫu nhiên Đa Ngẫu Động Tiệm Tiến"
 
 #. :src: bpy.types.CyclesRenderSettings.seed
 msgid "Seed value for integrator to get different noise patterns"
@@ -107046,7 +107046,7 @@ msgstr "Mờ Hóa Huốt"
 
 #. :src: bpy.types.SceneEEVEE.bokeh_overblur
 msgid "Apply blur to each jittered sample to reduce under-sampling artifacts"
-msgstr "Áp dụng mờ hóa cho mỗi mẫu hốt hoảng để giảm bớt lỗi lầm thiếu mẫu"
+msgstr "Áp dụng độ nhòe cho từng mẫu được dịch lệch một cách ngẫu nhiên, hòng giảm giả tượng do lấy mẫu không đủ"
 
 #. :src: bpy.types.SceneEEVEE.bokeh_threshold
 msgid "Sprite Threshold"
@@ -107303,7 +107303,7 @@ msgstr "Bề dày điểm ảnh được sử dụng cho phát hiện tia cắt"
 
 #. :src: bpy.types.SceneEEVEE.sss_jitter_threshold
 msgid "Jitter Threshold"
-msgstr "Ngưỡng Hốt Hoảng"
+msgstr "Ngưỡng Ngẫu Động"
 
 #. :src: bpy.types.SceneEEVEE.sss_jitter_threshold
 msgid "Rotate samples that are below this threshold"
@@ -107339,11 +107339,11 @@ msgstr "Lấy mẫu cho toàn bộ điểm ảnh trong vùng tập trung để g
 
 #. :src: bpy.types.SceneEEVEE.use_bokeh_jittered
 msgid "Jitter Camera"
-msgstr "Hốt Hoảng Máy Quay Phim"
+msgstr "Ngẫu Động Máy Quay Phim"
 
 #. :src: bpy.types.SceneEEVEE.use_bokeh_jittered
 msgid "Jitter camera position to create accurate blurring using render samples"
-msgstr "Hốt hoảng vị trí của máy quay phim để chế tạo mờ hóa chính xác dùng mẫu kết xuất"
+msgstr "Dịch lệch ngẫu nhiên vị trí máy quay phim để tạo độ nhòe chính xác bằng các mẫu kết xuất"
 
 #. :src: bpy.types.SceneEEVEE.use_gtao
 msgid "Enable ambient occlusion to simulate medium scale indirect shadowing"
@@ -113587,19 +113587,19 @@ msgstr "Maù của bức mẫu cực đoan khi được chọn"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_jitter
 msgid "Jitter Keyframe"
-msgstr "Mấ Họa Hốt Hoảng"
+msgstr "Khung Khóa Ngẫu Động"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_jitter
 msgid "Color of jitter keyframe"
-msgstr "Màu của bức mẫu hốt hoảng"
+msgstr "Màu của khung khóa ngẫu động"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_jitter_selected
 msgid "Jitter Keyframe Selected"
-msgstr "Bức Mẫu Hốt Hoảng Được Chọn"
+msgstr "Khung Khóa Ngẫu Động Được Chọn"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_jitter_selected
 msgid "Color of selected jitter keyframe"
-msgstr "Màu Của bức mẫu hốt hoảng khi được chọn"
+msgstr "Màu của khung khóa ngẫu động được chọn"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_movehold
 msgid "Moving Hold Keyframe"
@@ -121398,7 +121398,7 @@ msgstr "Cài đặt được dùng cho chất lỏng"
 
 #: scripts/startup/bl_ui/properties_particle.py:331
 msgid "Jittering Amount"
-msgstr "Mức Hốt Hoảng"
+msgstr "Mức Ngẫu Động"
 
 #: scripts/startup/bl_ui/properties_particle.py:1273
 msgid "Scale Randomness"

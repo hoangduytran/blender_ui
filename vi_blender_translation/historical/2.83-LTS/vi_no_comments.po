@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.83.0 Beta (b'c204e3348c85')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-06-01 09:45+0000\n"
-"PO-Revision-Date: 2026-11-04 00:24+0000\n"
+"PO-Revision-Date: 2026-11-04 21:01+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -2202,7 +2202,7 @@ msgid "Has Height"
 msgstr "Có Chiều Cao"
 
 msgid "Has Jitter"
-msgstr "Có Rung Nhẹ"
+msgstr "Có Ngẫu Động"
 
 msgid "Has Crease/Pinch Factor"
 msgstr "Có Hệ Số Miết Nếp Gấp/Nhúm"
@@ -2268,10 +2268,10 @@ msgid "Aspect"
 msgstr "Tỷ Lệ Tương Quan"
 
 msgid "Curve Jitter"
-msgstr "Đường Cong Rung Nhẹ"
+msgstr "Đường Cong Ngẫu Động"
 
 msgid "Curve used for the jitter effect"
-msgstr "Đường Cong sử dụng cho hiệu ứng rung nhẹ"
+msgstr "Đường cong dùng để điều khiển hiệu ứng ngẫu động"
 
 msgid "Curve Sensitivity"
 msgstr "Đường Cong về Độ Nhạy Cảm"
@@ -2466,13 +2466,13 @@ msgid "Material used for strokes drawn using this brush"
 msgstr "Nguyên vật liệu sử dụng cho các nét vẽ dùng đầu bút này"
 
 msgid "Jitter"
-msgstr "Rung Nhẹ"
+msgstr "Ngẫu Động"
 
 msgid "Jitter factor for new strokes"
-msgstr "Hệ số rung nhẹ cho các nét mới"
+msgstr "Hệ số ngẫu động cho các nét vẽ mới"
 
 msgid "Amount of smoothing to apply after finish newly created strokes, to reduce jitter/noise"
-msgstr "Lượng làm mịn/trơn tru áp dụng sau khi hoàn thành các nét vẽ mới kiến tạo, để thuyên giảm rung nhẹ/nhiễu"
+msgstr "Mức làm mịn áp dụng sau khi hoàn thành các nét vẽ mới để giảm rung lắc/nhiễu"
 
 msgid "Iterations"
 msgstr "Số Lần Lặp Lại"
@@ -2565,10 +2565,10 @@ msgid "The brush affects the UV rotation of the point"
 msgstr "Đầu bút tác động đến góc xoay UV của điểm"
 
 msgid "Use Pressure Jitter"
-msgstr "Sử Dụng Rung Nhẹ Áp Lực"
+msgstr "Sử Dụng Ngẫu Động theo Áp Lực"
 
 msgid "Use tablet pressure for jitter"
-msgstr "Dùng áp lực bảng vẽ làm rung nhẹ"
+msgstr "Dùng áp lực của bảng vẽ để điều khiển mức ngẫu động"
 
 msgid "Pin Material"
 msgstr "Ghim Nguyên Vật Liệu Lại"
@@ -12423,7 +12423,7 @@ msgid "Adjust color strength of strokes"
 msgstr "Chỉnh độ đậm của màu trong các nét vẽ"
 
 msgid "Introduce jitter/randomness into strokes"
-msgstr "Gây rung nhẹ/sự ngẫu nhiên trong các nét vẽ"
+msgstr "Tạo độ lệch ngẫu nhiên trong các nét vẽ"
 
 msgid "Translate the set of points initially within the brush circle"
 msgstr "Dịch chuyển tập hợp các điểm, khởi đầu trong vòng chu vi của đầu bút"
@@ -12519,25 +12519,25 @@ msgid "Use Scrape or Fill tool when inverting this brush instead of inverting it
 msgstr "Sử dụng công cụ Cạo hoặc Lấp Đầy khi đảo nghịch đầu bút này, thay vì đảo nghịch hướng dời hình của nó"
 
 msgid "Jitter the position of the brush while painting"
-msgstr "Rung nhẹ vị trí của đầu bút trong khi sơn"
+msgstr "Dịch lệch ngẫu nhiên vị trí đầu bút trong khi sơn"
 
 msgid "Jitter the position of the brush in pixels while painting"
-msgstr "Rung nhẹ vị trí của đầu bút, trong đơn vị điểm ảnh, trong khi sơn"
+msgstr "Dịch lệch ngẫu nhiên vị trí đầu bút theo đơn vị điểm ảnh trong khi sơn"
 
 msgid "Jitter Unit"
-msgstr "Đơn Vị Rung Nhẹ"
+msgstr "Đơn Vị Ngẫu Động"
 
 msgid "Jitter in screen space or relative to brush size"
-msgstr "Rung nhẹ trong không gian màn hình hoặc tương đối với kích thước đầu bút"
+msgstr "Ngẫu động trong không gian màn hình hoặc tính tương đối theo kích thước đầu bút"
 
 msgid "Jittering happens in screen space, in pixels"
-msgstr "Rung nhẹ xảy ra trong không gian màn hình, trong đơn vị điểm ảnh"
+msgstr "Ngẫu động diễn ra trong không gian màn hình, theo đơn vị điểm ảnh"
 
 msgid "Brush"
 msgstr "Đầu Bút"
 
 msgid "Jittering happens relative to the brush size"
-msgstr "Rung nhẹ xảy ra tương đối với kích thước của đầu bút"
+msgstr "Ngẫu động được tính tương đối theo kích thước đầu bút"
 
 msgid "Mask Stencil Dimensions"
 msgstr "Kích Thước Khuôn In Chắn Lọc"
@@ -13035,10 +13035,10 @@ msgid "Keep the position of the last segment in the IK chain fixed"
 msgstr "Giữ cho vị trí của phân đoạn cuối trong chuỗi IK cố định"
 
 msgid "Jitter Pressure"
-msgstr "Áp Lực Rung Nhẹ"
+msgstr "Ngẫu Động theo Áp Lực"
 
 msgid "Enable tablet pressure sensitivity for jitter"
-msgstr "Cho phép cảm ứng áp lực của bàn vẽ để gây rung nhẹ"
+msgstr "Bật cảm ứng áp lực của bảng vẽ để điều khiển mức ngẫu động"
 
 msgid "Mask Pressure Mode"
 msgstr "Chế Độ về Áp Lực Chắn Lọc"
@@ -16893,7 +16893,7 @@ msgid "How to distribute particles on selected element"
 msgstr "Phương pháp phân bổ các hạt trên phần tử đã chọn"
 
 msgid "Jittered"
-msgstr "Rung Nhẹ"
+msgstr "Ngẫu Động"
 
 msgid "Amount of air-drag"
 msgstr "Mức cản trở của không khí"
@@ -16998,7 +16998,7 @@ msgid "Particles were created by a fluid simulation"
 msgstr "Hạt được kiến tạo bởi mô phỏng chất lỏng"
 
 msgid "Amount of jitter applied to the sampling"
-msgstr "Lượng rung nhẹ áp dụng khi lấy mẫu"
+msgstr "Mức ngẫu động áp dụng khi lấy mẫu"
 
 msgid "Loop Count"
 msgstr "Số Lần Lặp"
@@ -28041,7 +28041,7 @@ msgid "For positive distortion factor only: scale image such that black areas ar
 msgstr "Chỉ dành cho hệ số biến dạng dương mà thôi: đổi tỷ lệ hình ảnh sao cho không nhìn thấy những khu vực màu đen nữa"
 
 msgid "Enable/disable jittering (faster, but also noisier)"
-msgstr "Bật/tắt rung nhẹ (nhanh hơn nhưng nhiễu hơn)"
+msgstr "Bật/tắt ngẫu động (nhanh hơn, nhưng cũng nhiễu hơn)"
 
 msgid "Projector"
 msgstr "Máy Chiếu"
@@ -56331,13 +56331,13 @@ msgid "Correlated Multi-Jitter"
 msgstr "Đa Ngẫu Động Tương Quan"
 
 msgid "Use Correlated Multi-Jitter random sampling pattern"
-msgstr "Sử dụng kiểu phân bố mẫu vật ngẫu nhiên Đa Ngẫu Động Tương Quan [Correlated Multi-Jitter, CMJ]"
+msgstr "Sử dụng kiểu phân bố mẫu ngẫu nhiên Đa Ngẫu Động Tương Quan"
 
 msgid "Progressive Multi-Jitter"
 msgstr "Đa Ngẫu Động Tiệm Tiến"
 
 msgid "Use Progressive Multi-Jitter random sampling pattern"
-msgstr "Dùng kiểu phân bố mẫu vật ngẫu nhiên Đa Ngẫu Động Tiệm Tiến"
+msgstr "Sử dụng kiểu phân bố mẫu ngẫu nhiên Đa Ngẫu Động Tiệm Tiến"
 
 msgid "Seed value for integrator to get different noise patterns"
 msgstr "Giá trị mầm cho bộ tích phân để tạo ra các mẫu hình nhiễu khác nhau"
@@ -58530,7 +58530,7 @@ msgid "Pixel thickness used to detect intersection"
 msgstr "Bề dày điểm ảnh được sử dụng cho phát hiện tia cắt"
 
 msgid "Jitter Threshold"
-msgstr "Ngưỡng Hốt Hoảng"
+msgstr "Ngưỡng Ngẫu Động"
 
 msgid "Rotate samples that are below this threshold"
 msgstr "Xoay mẫu vật dưới ngưỡng này"
@@ -62674,16 +62674,16 @@ msgid "Color of selected extreme keyframe"
 msgstr "Màu của khung khóa cường điệu được chọn"
 
 msgid "Jitter Keyframe"
-msgstr "Khung Khóa Rung Nhẹ"
+msgstr "Khung Khóa Ngẫu Động"
 
 msgid "Color of jitter keyframe"
-msgstr "Màu của khung khóa rung nhẹ"
+msgstr "Màu của khung khóa ngẫu động"
 
 msgid "Jitter Keyframe Selected"
-msgstr "Khung Khóa Rung Nhẹ được Chọn"
+msgstr "Khung Khóa Ngẫu Động Được Chọn"
 
 msgid "Color of selected jitter keyframe"
-msgstr "Màu của khung khóa rung nhẹ được chọn"
+msgstr "Màu của khung khóa ngẫu động được chọn"
 
 msgid "Moving Hold Keyframe"
 msgstr "Khung Khóa Duy Trì Chuyển Động"
@@ -68161,7 +68161,7 @@ msgid "Particles/Face"
 msgstr "Số Hạt/Mặt"
 
 msgid "Jittering Amount"
-msgstr "Lượng Rung Nhẹ"
+msgstr "Mức Ngẫu Động"
 
 msgid "Scale Randomness"
 msgstr "Ngẫu Nhiên Hóa Kích Thước"

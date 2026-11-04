@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-11-04 11:12+0000\n"
+"PO-Revision-Date: 2026-11-04 21:01+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -13193,7 +13193,7 @@ msgstr "Có Chiều Cao"
 
 #. :src: bpy.types.BrushCapabilitiesSculpt.has_jitter
 msgid "Has Jitter"
-msgstr "Có Rung Nhẹ"
+msgstr "Có Ngẫu Động"
 
 #. :src: bpy.types.BrushCapabilitiesSculpt.has_normal_radius
 msgid "Has Normal Radius"
@@ -14059,11 +14059,11 @@ msgstr "Khoảng cách ngưỡng giữa các điểm để chuyển đổi"
 
 #. :src: bpy.types.BrushGpencilSettings.curve_jitter
 msgid "Curve Jitter"
-msgstr "Đường Cong Rung Nhẹ"
+msgstr "Đường Cong Ngẫu Động"
 
 #. :src: bpy.types.BrushGpencilSettings.curve_jitter
 msgid "Curve used for the jitter effect"
-msgstr "Đường Cong sử dụng cho hiệu ứng rung nhẹ"
+msgstr "Đường cong dùng để điều khiển hiệu ứng ngẫu động"
 
 #. :src: bpy.types.BrushGpencilSettings.curve_random_hue
 #. :src: bpy.types.BrushGpencilSettings.curve_random_pressure
@@ -14533,11 +14533,11 @@ msgstr "Độ dày của nét viền tương đối với độ dày của đầ
 #. :src: bpy.types.Brush.jitter_absolute
 msgctxt "Brush"
 msgid "Jitter"
-msgstr "Rung Nhẹ"
+msgstr "Ngẫu Động"
 
 #. :src: bpy.types.BrushGpencilSettings.pen_jitter
 msgid "Jitter factor of brush radius for new strokes"
-msgstr "Hệ số rung nhẹ của bán kính đầu bút cho những nét vẽ mới"
+msgstr "Hệ số ngẫu động tính theo bán kính đầu bút cho các nét vẽ mới"
 
 #. :src: bpy.types.BrushGpencilSettings.pen_smooth_factor
 msgctxt "Amount"
@@ -14546,7 +14546,7 @@ msgstr "Làm Mịn"
 
 #. :src: bpy.types.BrushGpencilSettings.pen_smooth_factor
 msgid "Amount of smoothing to apply after finish newly created strokes, to reduce jitter/noise"
-msgstr "Lượng làm mịn/trơn tru áp dụng sau khi hoàn thành các nét vẽ mới kiến tạo, để thuyên giảm rung nhẹ/nhiễu"
+msgstr "Mức làm mịn áp dụng sau khi hoàn thành các nét vẽ mới để giảm rung lắc/nhiễu"
 
 #. :src: bpy.types.BrushGpencilSettings.pen_smooth_steps
 #. :src: bpy.types.KinematicConstraint.iterations
@@ -14900,11 +14900,11 @@ msgstr "Chỉ cho phép tô kín các khu vực nhìn thấy được trong cổ
 
 #. :src: bpy.types.BrushGpencilSettings.use_jitter_pressure
 msgid "Use Pressure Jitter"
-msgstr "Sử Dụng Rung Nhẹ Áp Lực"
+msgstr "Sử Dụng Ngẫu Động theo Áp Lực"
 
 #. :src: bpy.types.BrushGpencilSettings.use_jitter_pressure
 msgid "Use tablet pressure for jitter"
-msgstr "Dùng áp lực bảng vẽ làm rung nhẹ"
+msgstr "Dùng áp lực của bảng vẽ để điều khiển mức ngẫu động"
 
 #. :src: bpy.types.BrushGpencilSettings.use_keep_caps_eraser
 msgid "Keep Caps"
@@ -36733,7 +36733,7 @@ msgstr "Tư thế 'cường điệu', hoặc vì mục đích khác theo nhu c�
 #. :src: bpy.types.GreasePencil.onion_keyframe_type:'JITTER'
 msgctxt "GPencil"
 msgid "Jitter"
-msgstr "Rung Lắc"
+msgstr "Ngẫu Động"
 
 #. :src: bpy.types.GreasePencilFrame.keyframe_type:'JITTER'
 #. :src: bpy.types.GreasePencil.onion_keyframe_type:'JITTER'
@@ -38928,11 +38928,11 @@ msgstr "Đường cong được sử dụng để ánh xạ áp lực sang độ
 
 #. :src: bpy.types.Brush.curve_jitter
 msgid "Pressure Jitter Mapping"
-msgstr "Ánh Xạ Độ Rung tùy theo Áp Lực"
+msgstr "Ánh Xạ Áp Lực sang Ngẫu Động"
 
 #. :src: bpy.types.Brush.curve_jitter
 msgid "Curve used to map pressure to brush jitter"
-msgstr "Đường cong sử dụng để ánh xạ áp lực thành độ rung của đầu bút"
+msgstr "Đường cong dùng để ánh xạ áp lực sang mức ngẫu động của đầu bút"
 
 #. :src: bpy.types.Brush.curve_size
 msgid "Pressure Size Mapping"
@@ -39244,7 +39244,7 @@ msgstr "Ngẫu nhiên"
 
 #. :src: bpy.types.Brush.gpencil_sculpt_brush_type:'RANDOMIZE'
 msgid "Introduce jitter/randomness into strokes"
-msgstr "Gây rung nhẹ/sự ngẫu nhiên trong các nét vẽ"
+msgstr "Tạo độ lệch ngẫu nhiên trong các nét vẽ"
 
 #. :src: bpy.types.Brush.gpencil_sculpt_brush_type:'GRAB'
 msgctxt "GPencil"
@@ -39446,12 +39446,12 @@ msgstr "Chiều cao gây ảnh hưởng của đầu bút vẽ (tức chiều ca
 #. :src: bpy.types.Brush.hue_jitter
 #. :src: bpy.types.UnifiedPaintSettings.hue_jitter
 msgid "Hue Jitter"
-msgstr "Rung Sắc Màu"
+msgstr "Ngẫu Động Sắc Độ"
 
 #. :src: bpy.types.Brush.hue_jitter
 #. :src: bpy.types.UnifiedPaintSettings.hue_jitter
 msgid "Color jitter effect on hue"
-msgstr "Hiệu ứng rung màu theo sắc độ"
+msgstr "Hiệu ứng ngẫu động màu đối với sắc độ"
 
 #. :src: bpy.types.Brush.image_brush_type:'SOFTEN'
 #: source/blender/makesrna/intern/rna_brush.cc:875
@@ -39531,23 +39531,23 @@ msgstr "Đảo ngược sự điều chế áp lực trong sự duy trì độ �
 
 #. :src: bpy.types.Brush.jitter
 msgid "Jitter the position of the brush while painting"
-msgstr "Rung nhẹ vị trí của đầu bút trong khi sơn"
+msgstr "Dịch lệch ngẫu nhiên vị trí đầu bút trong khi sơn"
 
 #. :src: bpy.types.Brush.jitter_absolute
 msgid "Jitter the position of the brush in pixels while painting"
-msgstr "Rung nhẹ vị trí của đầu bút, trong đơn vị điểm ảnh, trong khi sơn"
+msgstr "Dịch lệch ngẫu nhiên vị trí đầu bút theo đơn vị điểm ảnh trong khi sơn"
 
 #. :src: bpy.types.Brush.jitter_unit
 msgid "Jitter Unit"
-msgstr "Đơn Vị Rung Nhẹ"
+msgstr "Đơn Vị Ngẫu Động"
 
 #. :src: bpy.types.Brush.jitter_unit
 msgid "Jitter in screen space or relative to brush size"
-msgstr "Rung nhẹ trong không gian màn hình hoặc tương đối với kích thước đầu bút"
+msgstr "Ngẫu động trong không gian màn hình hoặc tính tương đối theo kích thước đầu bút"
 
 #. :src: bpy.types.Brush.jitter_unit:'VIEW'
 msgid "Jittering happens in screen space, in pixels"
-msgstr "Rung nhẹ xảy ra trong không gian màn hình, trong đơn vị điểm ảnh"
+msgstr "Ngẫu động diễn ra trong không gian màn hình, theo đơn vị điểm ảnh"
 
 #. :src: bpy.types.Brush.jitter_unit:'BRUSH'
 #. :src: bpy.types.SCULPT_OT_mask_from_boundary.settings_source:'BRUSH'
@@ -39564,7 +39564,7 @@ msgstr "Đầu Bút"
 
 #. :src: bpy.types.Brush.jitter_unit:'BRUSH'
 msgid "Jittering happens relative to the brush size"
-msgstr "Rung nhẹ xảy ra tương đối với kích thước của đầu bút"
+msgstr "Ngẫu động được tính tương đối theo kích thước đầu bút"
 
 #. :src: bpy.types.Brush.mask_stencil_dimension
 msgid "Mask Stencil Dimensions"
@@ -39851,12 +39851,12 @@ msgstr "Khoảng thời gian giữa các vết sơn của Đầu Phun Sơn"
 #. :src: bpy.types.Brush.saturation_jitter
 #. :src: bpy.types.UnifiedPaintSettings.saturation_jitter
 msgid "Saturation Jitter"
-msgstr "Rung Nhẹ Độ Bão Hòa"
+msgstr "Ngẫu Động Độ Bão Hòa"
 
 #. :src: bpy.types.Brush.saturation_jitter
 #. :src: bpy.types.UnifiedPaintSettings.saturation_jitter
 msgid "Color jitter effect on saturation"
-msgstr "Hiệu ứng rung màu theo độ bão hòa"
+msgstr "Hiệu ứng ngẫu động màu đối với độ bão hòa"
 
 #. :src: bpy.types.Brush.sculpt_brush_type:'DRAW_SHARP'
 msgctxt "Brush"
@@ -40379,12 +40379,12 @@ msgstr "Xử lý từng màu của điểm ảnh như một vectơ cá nhân tro
 #. :src: bpy.types.Brush.use_color_jitter
 #. :src: bpy.types.UnifiedPaintSettings.use_color_jitter
 msgid "Use Color Jitter"
-msgstr "Sử Dụng Rung Màu"
+msgstr "Sử Dụng Ngẫu Động Màu"
 
 #. :src: bpy.types.Brush.use_color_jitter
 #. :src: bpy.types.UnifiedPaintSettings.use_color_jitter
 msgid "Jitter brush color"
-msgstr "Làm rung nhẹ màu của đầu bút"
+msgstr "Làm biến thiên ngẫu nhiên màu của đầu bút"
 
 #. :src: bpy.types.Brush.use_connected_only
 #. :src: bpy.types.ToolSettings.use_proportional_connected
@@ -40623,11 +40623,11 @@ msgstr "Cho phép sự mẫn cảm với áp lực của bàn vẽ gây tác đ�
 
 #. :src: bpy.types.Brush.use_pressure_jitter
 msgid "Jitter Pressure"
-msgstr "Áp Lực Rung Nhẹ"
+msgstr "Ngẫu Động theo Áp Lực"
 
 #. :src: bpy.types.Brush.use_pressure_jitter
 msgid "Enable tablet pressure sensitivity for jitter"
-msgstr "Cho phép cảm ứng áp lực của bàn vẽ để gây rung nhẹ"
+msgstr "Bật cảm ứng áp lực của bảng vẽ để điều khiển mức ngẫu động"
 
 #. :src: bpy.types.Brush.use_pressure_masking
 msgid "Mask Pressure Mode"
@@ -40793,12 +40793,12 @@ msgstr "Sử dụng áp lực để điều chế sự duy trì độ ướt"
 #. :src: bpy.types.Brush.value_jitter
 #. :src: bpy.types.UnifiedPaintSettings.value_jitter
 msgid "Value Jitter"
-msgstr "Rung Nhẹ Giá Trị Màu"
+msgstr "Ngẫu Động Giá Trị Màu"
 
 #. :src: bpy.types.Brush.value_jitter
 #. :src: bpy.types.UnifiedPaintSettings.value_jitter
 msgid "Color jitter effect on value"
-msgstr "Hiệu ứng rung màu theo giá trị/độ sáng"
+msgstr "Hiệu ứng ngẫu động màu đối với giá trị màu"
 
 #. :src: bpy.types.Brush.weight
 msgid "Vertex weight when brush is applied"
@@ -44863,7 +44863,7 @@ msgstr "Làm nhòe mờ răng cưa của bóng tối bằng cách sử dụng B�
 #. :src: bpy.types.SunLight.shadow_jitter_overblur
 #. :src: bpy.types.World.sun_shadow_jitter_overblur
 msgid "Shadow Jitter Overblur"
-msgstr "Làm Nhòe Bóng Tối Rung Nhẹ Quá Mức"
+msgstr "Độ Nhòe Bổ Sung của Bóng Tối Ngẫu Động"
 
 #. :src: bpy.types.AreaLight.shadow_jitter_overblur
 #. :src: bpy.types.PointLight.shadow_jitter_overblur
@@ -44871,7 +44871,7 @@ msgstr "Làm Nhòe Bóng Tối Rung Nhẹ Quá Mức"
 #. :src: bpy.types.SunLight.shadow_jitter_overblur
 #. :src: bpy.types.World.sun_shadow_jitter_overblur
 msgid "Apply shadow tracing to each jittered sample to reduce under-sampling artifacts"
-msgstr "Áp dụng dò tia bóng tối cho mỗi mẫu vật rung nhẹ hòng thuyên giảm giả tượng sinh ra do lấy mẫu thấp"
+msgstr "Áp dụng truy vết bóng tối cho từng mẫu được dịch lệch ngẫu nhiên để giảm giả tượng do lấy mẫu không đủ"
 
 #. :src: bpy.types.AreaLight.shadow_maximum_resolution
 #. :src: bpy.types.PointLight.shadow_maximum_resolution
@@ -44958,7 +44958,7 @@ msgstr "Giới hạn độ phân giải ở mức 1 đơn vị từ nguồn sán
 #. :src: bpy.types.SunLight.use_shadow_jitter
 #. :src: bpy.types.World.use_sun_shadow_jitter
 msgid "Shadow Jitter"
-msgstr "Rung Nhẹ Bóng Tối"
+msgstr "Ngẫu Động Bóng Tối"
 
 #. :src: bpy.types.AreaLight.use_shadow_jitter
 #. :src: bpy.types.PointLight.use_shadow_jitter
@@ -44966,7 +44966,7 @@ msgstr "Rung Nhẹ Bóng Tối"
 #. :src: bpy.types.SunLight.use_shadow_jitter
 #. :src: bpy.types.World.use_sun_shadow_jitter
 msgid "Enable jittered soft shadows to increase shadow precision (disabled in viewport unless enabled in the render settings). Has a high performance impact."
-msgstr "Bật tính năng làm mềm bóng tối rung nhẹ hòng tăng độ chính xác của bóng đổ (vốn được tắt đi trong cổng chiếu trừ khi được bật lên trong cài đặt về kết xuất). Có tác động lớn đến hiệu suất hoạt động."
+msgstr "Bật bóng tối mềm dùng lấy mẫu ngẫu động để tăng độ chính xác của bóng tối (tắt trong cổng nhìn trừ khi được bật trong cài đặt kết xuất). Tùy chọn này ảnh hưởng lớn đến hiệu năng."
 
 #. :src: bpy.types.PointLight
 msgid "Point Light"
@@ -48901,7 +48901,7 @@ msgstr "Phương pháp phân bổ các hạt trên phần tử đã chọn"
 
 #. :src: bpy.types.ParticleSettings.distribution:'JIT'
 msgid "Jittered"
-msgstr "Rung Nhẹ"
+msgstr "Ngẫu Động"
 
 #. :src: bpy.types.ParticleSettings.drag_factor
 msgid "Amount of air drag"
@@ -49064,7 +49064,7 @@ msgstr "Hạt được kiến tạo bởi mô phỏng chất lỏng"
 
 #. :src: bpy.types.ParticleSettings.jitter_factor
 msgid "Amount of jitter applied to the sampling"
-msgstr "Lượng rung nhẹ áp dụng khi lấy mẫu"
+msgstr "Mức ngẫu động áp dụng khi lấy mẫu"
 
 #. :src: bpy.types.ParticleSettings.keyed_loops
 #: source/blender/editors/sculpt_paint/mesh/sculpt_expand.cc:2517
@@ -56421,7 +56421,7 @@ msgstr "Một tư thế \"cường điệu\" (extreme), hoặc vì mục đích 
 #. :src: bpy.types.ToolSettings.keyframe_type:'JITTER'
 msgctxt "Action"
 msgid "Jitter"
-msgstr "Rung Lắc"
+msgstr "Ngẫu Động"
 
 #. :src: bpy.types.Keyframe.type:'GENERATED'
 #. :src: bpy.types.ToolSettings.keyframe_type:'GENERATED'
@@ -87072,7 +87072,7 @@ msgstr "Cường Điệu"
 #: source/blender/nodes/composite/nodes/node_composite_glare.cc:218
 #: source/blender/nodes/composite/nodes/node_composite_lens_distortion.cc:76
 msgid "Jitter"
-msgstr "Rung Nhẹ"
+msgstr "Ngẫu Động"
 
 #. :src: bpy.types.ACTION_OT_keyframe_type.type:'GENERATED'
 #. :src: bpy.types.ACTION_OT_select_by_type.type:'GENERATED'
@@ -101373,7 +101373,7 @@ msgstr "Hệ số thiên lệch để khung hình có tác động lớn hơn đ
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate.smooth_factor
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.smooth_factor
 msgid "Amount of smoothing to apply to interpolated strokes, to reduce jitter/noise"
-msgstr "Lượng làm mịn áp dụng cho các nét nội suy, hòng để giảm mức rung nhẹ/nhiễu"
+msgstr "Mức làm mịn áp dụng cho các nét vẽ nội suy để giảm rung lắc/nhiễu"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate.use_selection
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.use_selection
@@ -131776,7 +131776,7 @@ msgstr "Hiển thị đường cong độ cứng"
 
 #. :src: bpy.types.Paint.show_jitter_curve
 msgid "Show Jitter Curve"
-msgstr "Hiển Thị Đường Cong Rung Lắc"
+msgstr "Hiển Thị Đường Cong Ngẫu Động"
 
 #. :src: bpy.types.Paint.show_low_resolution
 msgid "Fast Navigate"
@@ -141810,7 +141810,7 @@ msgstr "Lấy mẫu vật nhiều nguồn sáng hiệu quả hơn dựa trên s�
 
 #. :src: bpy.types.CyclesRenderSettings.use_pixel_jitter
 msgid "Use Pixel Jitter"
-msgstr "Sử Dụng Rung Nhẹ Điểm Ảnh"
+msgstr "Sử Dụng Ngẫu Động Điểm Ảnh"
 
 #. :src: bpy.types.CyclesRenderSettings.use_preview_adaptive_sampling
 msgid "Automatically reduce the number of samples per pixel based on estimated noise level, for viewport renders"
@@ -145781,7 +145781,7 @@ msgstr "Nhòe Mờ Thái Quá"
 
 #. :src: bpy.types.SceneEEVEE.bokeh_overblur
 msgid "Apply blur to each jittered sample to reduce under-sampling artifacts"
-msgstr "Áp dụng nhòe mờ cho mỗi mẫu lấy rung nhẹ hòng giảm bớt giả tượng do lấy mẫu không đủ (under-sampling) gây ra"
+msgstr "Áp dụng độ nhòe cho từng mẫu được dịch lệch một cách ngẫu nhiên, hòng giảm giả tượng do lấy mẫu không đủ"
 
 #. :src: bpy.types.SceneEEVEE.bokeh_threshold
 msgid "Sprite Threshold"
@@ -146134,11 +146134,11 @@ msgstr "Giới hạn thời gian kết xuất. Giá trị 0 sẽ vô hiệu hóa
 #. :src: bpy.types.SceneEEVEE.use_bokeh_jittered
 #: scripts/startup/bl_ui/properties_render.py:316
 msgid "Jitter Camera"
-msgstr "Rung Nhẹ Máy Quay Phim"
+msgstr "Ngẫu Động Máy Quay Phim"
 
 #. :src: bpy.types.SceneEEVEE.use_bokeh_jittered
 msgid "Jitter camera position to create accurate blurring using render samples (only for final render)"
-msgstr "Rung lắc vị trí máy quay phim để tạo hiệu ứng làm mờ chính xác bằng cách sử dụng các mẫu vật kết xuất (chỉ dành cho kết xuất cuối cùng mà thôi)"
+msgstr "Dịch lệch ngẫu nhiên vị trí máy quay phim để tạo độ nhòe chính xác bằng các mẫu kết xuất (chỉ áp dụng khi kết xuất cuối cùng)"
 
 #. :src: bpy.types.SceneEEVEE.use_fast_gi
 msgid "Use faster global illumination technique for high roughness surfaces"
@@ -146158,11 +146158,11 @@ msgstr "Bật mô-đun dò tia"
 
 #. :src: bpy.types.SceneEEVEE.use_shadow_jitter_viewport
 msgid "Jittered Shadows (Viewport)"
-msgstr "Bóng Tối Nhiễu Hóa (Cổng Nhìn)"
+msgstr "Bóng Tối Ngẫu Động (Cổng Nhìn)"
 
 #. :src: bpy.types.SceneEEVEE.use_shadow_jitter_viewport
 msgid "Enable jittered shadows on the viewport. (Jittered shadows are always enabled for final renders)."
-msgstr "Bật bóng tối nhiễu hóa trên cổng nhìn. (Bóng tối nhiễu hóa luôn luôn được bật lên đối với bản kết xuất sau cùng)."
+msgstr "Bật bóng tối dùng lấy mẫu ngẫu động trong cổng nhìn. (Bóng tối dùng lấy mẫu ngẫu động luôn được bật khi kết xuất cuối cùng)."
 
 #. :src: bpy.types.SceneEEVEE.use_shadows
 msgid "Enable shadow casting from lights"
@@ -153835,19 +153835,19 @@ msgstr "Màu của khung khóa sinh tạo được chọn"
 
 #. :src: bpy.types.ThemeCommonAnim.keyframe_jitter
 msgid "Jitter Keyframe"
-msgstr "Khung Khóa Rung Nhẹ"
+msgstr "Khung Khóa Ngẫu Động"
 
 #. :src: bpy.types.ThemeCommonAnim.keyframe_jitter
 msgid "Color of jitter keyframe"
-msgstr "Màu của khung khóa rung nhẹ"
+msgstr "Màu của khung khóa ngẫu động"
 
 #. :src: bpy.types.ThemeCommonAnim.keyframe_jitter_selected
 msgid "Jitter Keyframe Selected"
-msgstr "Khung Khóa Rung Nhẹ được Chọn"
+msgstr "Khung Khóa Ngẫu Động Được Chọn"
 
 #. :src: bpy.types.ThemeCommonAnim.keyframe_jitter_selected
 msgid "Color of selected jitter keyframe"
-msgstr "Màu của khung khóa rung nhẹ được chọn"
+msgstr "Màu của khung khóa ngẫu động được chọn"
 
 #. :src: bpy.types.ThemeCommonAnim.keyframe_moving_hold
 msgid "Moving Hold Keyframe"
@@ -169345,7 +169345,7 @@ msgstr "Sắp đặt sử dụng cho chất lỏng"
 
 #: scripts/startup/bl_ui/properties_particle.py:347
 msgid "Jittering Amount"
-msgstr "Lượng Rung Nhẹ"
+msgstr "Mức Ngẫu Động"
 
 #: scripts/startup/bl_ui/properties_particle.py:1400
 msgid "Scale Randomness"
@@ -169997,7 +169997,7 @@ msgstr "Tái Phóng Chiếu theo Thời Gian"
 
 #: scripts/startup/bl_ui/properties_render.py:707
 msgid "Jittered Shadows"
-msgstr "Bóng Tối Nhiễu Hóa"
+msgstr "Bóng Tối Ngẫu Động"
 
 #: scripts/startup/bl_ui/properties_render.py:868
 msgid "Denoising Device"
@@ -196248,7 +196248,7 @@ msgstr "Vị trí nguồn phát tia sáng theo tọa độ chuẩn hóa. 0 là g
 
 #: source/blender/nodes/composite/nodes/node_composite_glare.cc:224
 msgid "The amount of jitter to introduce while computing rays, higher jitter can be faster but can produce grainy or noisy results"
-msgstr "Mức độ dao động cần áp dụng khi tính toán các tia sáng; mức dao động cao hơn có thể giúp tăng tốc độ, song cũng có thể dẫn đến kết quả bị lấm tấm hạt hoặc bị nhiễu"
+msgstr "Mức ngẫu động được thêm vào khi tính toán các tia; mức cao hơn có thể tăng tốc độ nhưng cũng có thể tạo ra kết quả lấm tấm hạt hoặc nhiễu"
 
 #: source/blender/nodes/composite/nodes/node_composite_hue_saturation_value.cc:39
 #: source/blender/nodes/shader/nodes/node_shader_ies_light.cc:23
@@ -196462,7 +196462,7 @@ msgstr "Mức độ quang sai màu được thêm vào quá trình bóp méo"
 
 #: source/blender/nodes/composite/nodes/node_composite_lens_distortion.cc:79
 msgid "Introduces jitter while doing distortion, which can be faster but can produce grainy or noisy results"
-msgstr "Gây rung nhẹ trong khi bóp méo, tuy có thể nhanh hơn, song có thể tạo ra kết quả lốm đốm hạt hoặc nhiễu"
+msgstr "Thêm độ lệch ngẫu nhiên khi làm biến dạng hình ảnh, có thể tăng tốc độ nhưng cũng có thể tạo ra kết quả lấm tấm hạt hoặc nhiễu"
 
 #: source/blender/nodes/composite/nodes/node_composite_lens_distortion.cc:85
 msgid "Scales the image such that it fits entirely in the frame, leaving no empty spaces at the corners"

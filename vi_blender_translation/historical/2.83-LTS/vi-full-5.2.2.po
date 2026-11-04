@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-04 00:24+0000\n"
+"PO-Revision-Date: 2026-11-04 21:01+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -4108,7 +4108,7 @@ msgid "Has Height"
 msgstr "Có Chiều Cao"
 
 msgid "Has Jitter"
-msgstr "Có Rung Nhẹ"
+msgstr "Có Ngẫu Động"
 
 msgid "Has Normal Radius"
 msgstr "Bán Kính Pháp Tuyến"
@@ -4340,10 +4340,10 @@ msgid "Threshold distance between points for conversion"
 msgstr "Khoảng cách ngưỡng giữa các điểm để chuyển đổi"
 
 msgid "Curve Jitter"
-msgstr "Đường Cong Rung Nhẹ"
+msgstr "Đường Cong Ngẫu Động"
 
 msgid "Curve used for the jitter effect"
-msgstr "Đường Cong sử dụng cho hiệu ứng rung nhẹ"
+msgstr "Đường cong dùng để điều khiển hiệu ứng ngẫu động"
 
 msgid "Random Curve"
 msgstr "Đường Cong Ngẫu Nhiên"
@@ -4581,17 +4581,17 @@ msgstr "Độ dày của nét viền tương đối với độ dày của đầ
 
 msgctxt "Brush"
 msgid "Jitter"
-msgstr "Rung Nhẹ"
+msgstr "Ngẫu Động"
 
 msgid "Jitter factor of brush radius for new strokes"
-msgstr "Hệ số rung nhẹ của bán kính đầu bút cho những nét vẽ mới"
+msgstr "Hệ số ngẫu động tính theo bán kính đầu bút cho các nét vẽ mới"
 
 msgctxt "Amount"
 msgid "Smooth"
 msgstr "Làm Mịn"
 
 msgid "Amount of smoothing to apply after finish newly created strokes, to reduce jitter/noise"
-msgstr "Lượng làm mịn/trơn tru áp dụng sau khi hoàn thành các nét vẽ mới kiến tạo, để thuyên giảm rung nhẹ/nhiễu"
+msgstr "Mức làm mịn áp dụng sau khi hoàn thành các nét vẽ mới để giảm rung lắc/nhiễu"
 
 msgid "Iterations"
 msgstr "Số Lần Lặp Lại"
@@ -4739,10 +4739,10 @@ msgid "Fill only visible areas in viewport"
 msgstr "Chỉ cho phép tô kín các khu vực nhìn thấy được trong cổng nhìn mà thôi"
 
 msgid "Use Pressure Jitter"
-msgstr "Sử Dụng Rung Nhẹ Áp Lực"
+msgstr "Sử Dụng Ngẫu Động theo Áp Lực"
 
 msgid "Use tablet pressure for jitter"
-msgstr "Dùng áp lực bảng vẽ làm rung nhẹ"
+msgstr "Dùng áp lực của bảng vẽ để điều khiển mức ngẫu động"
 
 msgid "Keep Caps"
 msgstr "Giữ Nắp Đầu"
@@ -13694,7 +13694,7 @@ msgstr "Tư thế 'cao trào', hoặc vì mục đích khác theo nhu cầu"
 
 msgctxt "GPencil"
 msgid "Jitter"
-msgstr "Rung Lắc"
+msgstr "Ngẫu Động"
 
 msgid "A filler or baked keyframe for keying on ones, or some other purpose as needed"
 msgstr "Một tư thế chèn thêm, hoặc đã được nướng, cho những cái đang được khóa hóa, hoặc vì mục đích khác nào đó theo nhu cầu"
@@ -14812,10 +14812,10 @@ msgid "Constant"
 msgstr "Bất Biến"
 
 msgid "Pressure Jitter Mapping"
-msgstr "Ánh Xạ Độ Rung tùy theo Áp Lực"
+msgstr "Ánh Xạ Áp Lực sang Ngẫu Động"
 
 msgid "Curve used to map pressure to brush jitter"
-msgstr "Đường cong sử dụng để ánh xạ áp lực thành độ rung của đầu bút"
+msgstr "Đường cong dùng để ánh xạ áp lực sang mức ngẫu động của đầu bút"
 
 msgid "Pressure Size Mapping"
 msgstr "Chắn Lọc bằng Áp Lực"
@@ -15033,7 +15033,7 @@ msgid "Randomize"
 msgstr "Ngẫu nhiên"
 
 msgid "Introduce jitter/randomness into strokes"
-msgstr "Gây rung nhẹ/sự ngẫu nhiên trong các nét vẽ"
+msgstr "Tạo độ lệch ngẫu nhiên trong các nét vẽ"
 
 msgctxt "GPencil"
 msgid "Grab"
@@ -15143,10 +15143,10 @@ msgid "Affectable height of brush (i.e. the layer height for the layer tool)"
 msgstr "Chiều cao gây ảnh hưởng của đầu bút vẽ (tức chiều cao tầng lớp cho công cụ tầng lớp)"
 
 msgid "Hue Jitter"
-msgstr "Đường Cong Biến Động"
+msgstr "Ngẫu Động Sắc Độ"
 
 msgid "Color jitter effect on hue"
-msgstr "Hiệu ứng rung màu theo sắc độ"
+msgstr "Hiệu ứng ngẫu động màu đối với sắc độ"
 
 msgctxt "Brush"
 msgid "Soften"
@@ -15204,25 +15204,25 @@ msgid "Invert the modulation of pressure in wet persistence"
 msgstr "Đảo ngược sự điều chế áp lực trong sự duy trì độ ướt"
 
 msgid "Jitter the position of the brush while painting"
-msgstr "Rung nhẹ vị trí của đầu bút trong khi sơn"
+msgstr "Dịch lệch ngẫu nhiên vị trí đầu bút trong khi sơn"
 
 msgid "Jitter the position of the brush in pixels while painting"
-msgstr "Rung nhẹ vị trí của đầu bút, trong đơn vị điểm ảnh, trong khi sơn"
+msgstr "Dịch lệch ngẫu nhiên vị trí đầu bút theo đơn vị điểm ảnh trong khi sơn"
 
 msgid "Jitter Unit"
-msgstr "Đơn Vị Rung Nhẹ"
+msgstr "Đơn Vị Ngẫu Động"
 
 msgid "Jitter in screen space or relative to brush size"
-msgstr "Rung nhẹ trong không gian màn hình hoặc tương đối với kích thước đầu bút"
+msgstr "Ngẫu động trong không gian màn hình hoặc tính tương đối theo kích thước đầu bút"
 
 msgid "Jittering happens in screen space, in pixels"
-msgstr "Rung nhẹ xảy ra trong không gian màn hình, trong đơn vị điểm ảnh"
+msgstr "Ngẫu động diễn ra trong không gian màn hình, theo đơn vị điểm ảnh"
 
 msgid "Brush"
 msgstr "Đầu Bút"
 
 msgid "Jittering happens relative to the brush size"
-msgstr "Rung nhẹ xảy ra tương đối với kích thước của đầu bút"
+msgstr "Ngẫu động được tính tương đối theo kích thước đầu bút"
 
 msgid "Mask Stencil Dimensions"
 msgstr "Kích Thước Khuôn In"
@@ -15399,7 +15399,7 @@ msgid "Saturation Jitter"
 msgstr "Chế Độ Bão Hòa"
 
 msgid "Color jitter effect on saturation"
-msgstr "Hiệu ứng rung màu theo độ bão hòa"
+msgstr "Hiệu ứng ngẫu động màu đối với độ bão hòa"
 
 msgctxt "Brush"
 msgid "Draw Sharp"
@@ -15747,10 +15747,10 @@ msgid "Handle each pixel color as individual vector for displacement (area plane
 msgstr "Xử lý từng màu của điểm ảnh như một vectơ cá nhân trong dịch hình (chỉ ánh xạ mặt phẳng diện tích mà thôi)"
 
 msgid "Use Color Jitter"
-msgstr "Sử Dụng Rung Màu"
+msgstr "Sử Dụng Ngẫu Động Màu"
 
 msgid "Jitter brush color"
-msgstr "Màu đầu bút làm rung"
+msgstr "Làm biến thiên ngẫu nhiên màu của đầu bút"
 
 msgid "Connected Only"
 msgstr "Duy Kết Nối"
@@ -15927,10 +15927,10 @@ msgid "Enable tablet pressure sensitivity for area radius"
 msgstr "Cho phép sự mẫn cảm với áp lực của bàn vẽ gây tác động đến bán kính khu vực"
 
 msgid "Jitter Pressure"
-msgstr "Áp Lực Rung Nhẹ"
+msgstr "Ngẫu Động theo Áp Lực"
 
 msgid "Enable tablet pressure sensitivity for jitter"
-msgstr "Cho phép cảm ứng áp lực của bàn vẽ để gây rung nhẹ"
+msgstr "Bật cảm ứng áp lực của bảng vẽ để điều khiển mức ngẫu động"
 
 msgid "Mask Pressure Mode"
 msgstr "Chế Độ về Áp Lực Chắn Lọc"
@@ -16011,7 +16011,7 @@ msgid "Value Jitter"
 msgstr "Thanh Trượt Đổi Giá Trị"
 
 msgid "Color jitter effect on value"
-msgstr "Hiệu ứng rung màu theo giá trị/độ sáng"
+msgstr "Hiệu ứng ngẫu động màu đối với giá trị màu"
 
 msgid "Vertex weight when brush is applied"
 msgstr "Trọng lượng của điểm đỉnh khi đầu bút được áp dụng"
@@ -18309,10 +18309,10 @@ msgid "Blur shadow aliasing using Percentage Closer Filtering"
 msgstr "Làm nhòe mờ răng cưa của bóng tối bằng cách sử dụng Bộ Lọc Phần Trăm Gần Hơn"
 
 msgid "Shadow Jitter Overblur"
-msgstr "Làm Nhòe Bóng Tối Rung Nhẹ Quá Mức"
+msgstr "Độ Nhòe Bổ Sung của Bóng Tối Ngẫu Động"
 
 msgid "Apply shadow tracing to each jittered sample to reduce under-sampling artifacts"
-msgstr "Áp dụng dò tia bóng tối cho mỗi mẫu vật rung nhẹ hòng thuyên giảm giả tượng sinh ra do lấy mẫu thấp"
+msgstr "Áp dụng truy vết bóng tối cho từng mẫu được dịch lệch ngẫu nhiên để giảm giả tượng do lấy mẫu không đủ"
 
 msgid "Shadows Resolution Limit"
 msgstr "Giới Hạn Độ Phân Giải Bóng Tối"
@@ -18357,10 +18357,10 @@ msgid "Limit the resolution at 1 unit from the light origin instead of relative 
 msgstr "Giới hạn độ phân giải ở mức 1 đơn vị từ nguồn sáng, thay vì tương đối với điểm ảnh nằm trong bóng tối"
 
 msgid "Shadow Jitter"
-msgstr "Rung Nhẹ Bóng Tối"
+msgstr "Ngẫu Động Bóng Tối"
 
 msgid "Enable jittered soft shadows to increase shadow precision (disabled in viewport unless enabled in the render settings). Has a high performance impact."
-msgstr "Bật tính năng làm mềm bóng tối rung nhẹ hòng tăng độ chính xác của bóng đổ (vốn được tắt đi trong cổng chiếu trừ khi được bật lên trong cài đặt về kết xuất). Có tác động lớn đến hiệu suất hoạt động."
+msgstr "Bật bóng tối mềm dùng lấy mẫu ngẫu động để tăng độ chính xác của bóng tối (tắt trong cổng nhìn trừ khi được bật trong cài đặt kết xuất). Tùy chọn này ảnh hưởng lớn đến hiệu năng."
 
 msgid "Point Light"
 msgstr "Bóng Đèn"
@@ -20540,7 +20540,7 @@ msgid "How to distribute particles on selected element"
 msgstr "Phương pháp phân bổ các hạt trên yếu tố đã chọn"
 
 msgid "Jittered"
-msgstr "Rung Nhẹ"
+msgstr "Ngẫu Động"
 
 msgid "Amount of air drag"
 msgstr "Lượng lực cản không khí"
@@ -20639,7 +20639,7 @@ msgid "Particles were created by a fluid simulation"
 msgstr "Hạt được kiến tạo bởi mô phỏng chất lỏng"
 
 msgid "Amount of jitter applied to the sampling"
-msgstr "Lượng rung nhẹ áp dụng khi lấy mẫu"
+msgstr "Mức ngẫu động áp dụng khi lấy mẫu"
 
 msgid "Loop Count"
 msgstr "Số lần nhắc lại"
@@ -25012,7 +25012,7 @@ msgstr "Một tư thế \"cường điệu\" (extreme), hoặc vì mục đích 
 
 msgctxt "Action"
 msgid "Jitter"
-msgstr "Rung Lắc"
+msgstr "Ngẫu Động"
 
 msgctxt "Action"
 msgid "Generated"
@@ -42870,7 +42870,7 @@ msgid "Extreme"
 msgstr "Cường Điệu"
 
 msgid "Jitter"
-msgstr "Rung Nhẹ"
+msgstr "Ngẫu Động"
 
 msgid "Generated"
 msgstr "Do Máy Sinh Tạo"
@@ -49963,7 +49963,7 @@ msgid "Bias factor for which frame has more influence on the interpolated stroke
 msgstr "Hệ số thiên lệch để khung hình có tác động lớn hơn đối với các nét vẽ nội suy"
 
 msgid "Amount of smoothing to apply to interpolated strokes, to reduce jitter/noise"
-msgstr "Lượng làm mịn áp dụng cho các nét nội suy, hòng để giảm mức rung nhẹ/nhiễu"
+msgstr "Mức làm mịn áp dụng cho các nét vẽ nội suy để giảm rung lắc/nhiễu"
 
 msgid "Use Selection"
 msgstr "Sử Dụng Lựa Chọn"
@@ -76219,7 +76219,7 @@ msgid "Sample multiple lights more efficiently based on estimated contribution a
 msgstr "Lấy mẫu vật nhiều nguồn sáng hiệu quả hơn dựa trên sự đóng góp ước tính tại mọi điểm tối"
 
 msgid "Use Pixel Jitter"
-msgstr "Sử Dụng Rung Màu"
+msgstr "Sử Dụng Ngẫu Động Điểm Ảnh"
 
 msgid "Automatically reduce the number of samples per pixel based on estimated noise level, for viewport renders"
 msgstr "Tự động giảm số lượng mẫu trên mỗi điểm ảnh dựa trên mức độ nhiễu ước tính. Dành cho kết xuất cổng nhìn"
@@ -78906,7 +78906,7 @@ msgid "Over-blur"
 msgstr "Nhòe Mờ Thái Quá"
 
 msgid "Apply blur to each jittered sample to reduce under-sampling artifacts"
-msgstr "Áp dụng nhòe mờ cho mỗi mẫu lấy rung nhẹ hòng giảm bớt giả tượng do lấy mẫu không đủ (under-sampling) gây ra"
+msgstr "Áp dụng độ nhòe cho từng mẫu được dịch lệch một cách ngẫu nhiên, hòng giảm giả tượng do lấy mẫu không đủ"
 
 msgid "Sprite Threshold"
 msgstr "Ngưỡng của Nhiễu Sáng Đột Ngột"
@@ -79131,10 +79131,10 @@ msgid "Number of samples, unlimited if 0"
 msgstr "Số lượng mẫu vật, vô hạn nếu bằng 0"
 
 msgid "Jitter Camera"
-msgstr "Rung Nhẹ Máy Quay Phim"
+msgstr "Ngẫu Động Máy Quay Phim"
 
 msgid "Jitter camera position to create accurate blurring using render samples (only for final render)"
-msgstr "Rung lắc vị trí máy quay phim để tạo hiệu ứng làm mờ chính xác bằng cách sử dụng các mẫu vật kết xuất (chỉ dành cho kết xuất cuối cùng mà thôi)"
+msgstr "Dịch lệch ngẫu nhiên vị trí máy quay phim để tạo độ nhòe chính xác bằng các mẫu kết xuất (chỉ áp dụng khi kết xuất cuối cùng)"
 
 msgid "Use faster global illumination technique for high roughness surfaces"
 msgstr "Sử dụng kỹ thuật chiếu sáng toàn cầu nhanh hơn cho các bề mặt có độ nhám cao"
@@ -79149,10 +79149,10 @@ msgid "Enable the ray-tracing module"
 msgstr "Bật mô-đun dò tia"
 
 msgid "Jittered Shadows (Viewport)"
-msgstr "Bóng Tối Nhiễu Hóa (Cổng Nhìn)"
+msgstr "Bóng Tối Ngẫu Động (Cổng Nhìn)"
 
 msgid "Enable jittered shadows on the viewport. (Jittered shadows are always enabled for final renders)."
-msgstr "Bật bóng tối nhiễu hóa trên cổng nhìn. (Bóng tối nhiễu hóa luôn luôn được bật lên đối với bản kết xuất sau cùng)."
+msgstr "Bật bóng tối dùng lấy mẫu ngẫu động trong cổng nhìn. (Bóng tối dùng lấy mẫu ngẫu động luôn được bật khi kết xuất cuối cùng)."
 
 msgid "Enable shadow casting from lights"
 msgstr "Cho phép ngả bóng tối từ các nguồn ánh sáng"
@@ -84279,16 +84279,16 @@ msgid "Color of selected generated keyframe"
 msgstr "Màu của khung khóa sinh tạo được chọn"
 
 msgid "Jitter Keyframe"
-msgstr "Khung Khóa Rung Nhẹ"
+msgstr "Khung Khóa Ngẫu Động"
 
 msgid "Color of jitter keyframe"
-msgstr "Màu của khung khóa rung nhẹ"
+msgstr "Màu của khung khóa ngẫu động"
 
 msgid "Jitter Keyframe Selected"
-msgstr "Khung Khóa Rung Nhẹ được Chọn"
+msgstr "Khung Khóa Ngẫu Động Được Chọn"
 
 msgid "Color of selected jitter keyframe"
-msgstr "Màu của khung khóa rung nhẹ được chọn"
+msgstr "Màu của khung khóa ngẫu động được chọn"
 
 msgid "Moving Hold Keyframe"
 msgstr "Khung Khóa Giữ Chuyển Động"
@@ -94842,7 +94842,7 @@ msgid "Settings used for fluid"
 msgstr "Sắp đặt sử dụng cho chất lỏng"
 
 msgid "Jittering Amount"
-msgstr "Lượng Rung Nhẹ"
+msgstr "Mức Ngẫu Động"
 
 msgid "Scale Randomness"
 msgstr "Ngẫu Nhiên Hóa Kích Thước"
@@ -95298,7 +95298,7 @@ msgid "Temporal Reprojection"
 msgstr "Tái Phóng Chiếu theo Thời Gian"
 
 msgid "Jittered Shadows"
-msgstr "Bóng Tối Nhiễu Hóa"
+msgstr "Bóng Tối Ngẫu Động"
 
 msgid "Denoising Device"
 msgstr "Thiết Bị Khử Nhiễu"
@@ -113471,7 +113471,7 @@ msgid "The position of the source of the rays in normalized coordinates. 0 means
 msgstr "Vị trí nguồn phát tia sáng theo tọa độ chuẩn hóa. 0 là góc dưới bên trái và 1 là góc trên bên phải"
 
 msgid "The amount of jitter to introduce while computing rays, higher jitter can be faster but can produce grainy or noisy results"
-msgstr "Mức độ dao động cần áp dụng khi tính toán các tia sáng; mức dao động cao hơn có thể giúp tăng tốc độ, song cũng có thể dẫn đến kết quả bị lấm tấm hạt hoặc bị nhiễu"
+msgstr "Mức ngẫu động được thêm vào khi tính toán các tia; mức cao hơn có thể tăng tốc độ nhưng cũng có thể tạo ra kết quả lấm tấm hạt hoặc nhiễu"
 
 msgid "Fac"
 msgstr "Hệ Số"
@@ -113627,7 +113627,7 @@ msgid "The amount of chromatic aberration to add to the distortion"
 msgstr "Mức độ quang sai màu được thêm vào quá trình bóp méo"
 
 msgid "Introduces jitter while doing distortion, which can be faster but can produce grainy or noisy results"
-msgstr "Gây rung nhẹ trong khi bóp méo, tuy có thể nhanh hơn, song có thể tạo ra kết quả lốm đốm hạt hoặc nhiễu"
+msgstr "Thêm độ lệch ngẫu nhiên khi làm biến dạng hình ảnh, có thể tăng tốc độ nhưng cũng có thể tạo ra kết quả lấm tấm hạt hoặc nhiễu"
 
 msgid "Scales the image such that it fits entirely in the frame, leaving no empty spaces at the corners"
 msgstr "Đổi tỷ lệ hình ảnh sao cho vừa khít hoàn toàn trong khung hình, không để lại khoảng trống nào ở các góc cả"
