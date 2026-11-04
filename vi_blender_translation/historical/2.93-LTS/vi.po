@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 10:52+0000\n"
+"PO-Revision-Date: 2026-11-04 11:00+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -105151,12 +105151,12 @@ msgstr "Toàn Bộ Z"
 #. :src: bpy.types.RenderLayer.use_all_z
 #. :src: bpy.types.ViewLayer.use_all_z
 msgid "Fill in Z values for solid faces in invisible layers, for masking"
-msgstr "Điền các giá trị Z cho những bề mặt đặc trong tầng không nhìn thấy được, dùng cho quá trình chắn lọc"
+msgstr "Điền giá trị độ sâu Z cho các bề mặt đặc trong các tầng lớp không nhìn thấy được, phục vụ cho việc chắn lọc"
 
 #. :src: bpy.types.RenderLayer.use_ao
 #. :src: bpy.types.ViewLayer.use_ao
 msgid "Render Ambient Occlusion in this Layer"
-msgstr "Kết xuất THTQXMT (Ambient Occlusion) trong Lớp này"
+msgstr "Kết xuất Độ Che Khuất Ánh Sáng Môi Trường trong tầng lớp này"
 
 #. :src: bpy.types.RenderLayer.use_edge_enhance
 #. :src: bpy.types.ViewLayer.use_edge_enhance
@@ -105166,17 +105166,17 @@ msgstr "Kết xuất nâng cấp-cạnh trong lớp này (chỉ được dùng c
 #. :src: bpy.types.RenderLayer.use_halo
 #. :src: bpy.types.ViewLayer.use_halo
 msgid "Render Halos in this Layer (on top of Solid)"
-msgstr "Kết Xuất Hào Quang trong Tầng này (chồng lên trên Khối Đặc)"
+msgstr "Kết xuất Hào Quang trong tầng lớp này (chồng lên trên Khối Đặc)"
 
 #. :src: bpy.types.RenderLayer.use_pass_ambient_occlusion
 #. :src: bpy.types.ViewLayer.use_pass_ambient_occlusion
 msgid "Deliver Ambient Occlusion pass"
-msgstr "Thực hiện lượt về THTQXMT (Ambient Occlusion)"
+msgstr "Thực hiện lượt về Độ Che Khuất Ánh Sáng Môi Trường"
 
 #. :src: bpy.types.RenderLayer.use_pass_combined
 #. :src: bpy.types.ViewLayer.use_pass_combined
 msgid "Deliver full combined RGBA buffer"
-msgstr "Thực hiện sự kết hợp toàn thể bộ đệm RGBA"
+msgstr "Thực hiện lượt Kết Hợp (toàn bộ bộ đệm RGBA)"
 
 #. :src: bpy.types.RenderLayer.use_pass_diffuse_color
 #. :src: bpy.types.ViewLayer.use_pass_diffuse_color
@@ -105262,7 +105262,7 @@ msgstr "Dưới Bề Mặt Trực Tiếp"
 #. :src: bpy.types.RenderLayer.use_pass_subsurface_direct
 #. :src: bpy.types.ViewLayer.use_pass_subsurface_direct
 msgid "Deliver subsurface direct pass"
-msgstr "Thực hiện lượt về lớp dưới bề mặt trực tiếp"
+msgstr "Thực hiện lượt về dưới bề mặt trực tiếp"
 
 #. :src: bpy.types.RenderLayer.use_pass_subsurface_indirect
 #. :src: bpy.types.ViewLayer.use_pass_subsurface_indirect
@@ -105272,7 +105272,7 @@ msgstr "Dưới Bề Mặt Gián Tiếp"
 #. :src: bpy.types.RenderLayer.use_pass_subsurface_indirect
 #. :src: bpy.types.ViewLayer.use_pass_subsurface_indirect
 msgid "Deliver subsurface indirect pass"
-msgstr "Thực hiện lượt về lớp dưới bề mặt gián tiếp"
+msgstr "Thực hiện lượt về Dưới Bề Mặt Gián Tiếp"
 
 #. :src: bpy.types.RenderLayer.use_pass_transmission_color
 #. :src: bpy.types.ViewLayer.use_pass_transmission_color
