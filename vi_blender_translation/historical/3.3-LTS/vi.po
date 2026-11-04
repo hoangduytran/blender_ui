@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 11:08+0000\n"
+"PO-Revision-Date: 2026-11-04 11:10+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -117818,7 +117818,7 @@ msgstr "Hệ Số Bán Kính"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_radius
 msgid "Interaction radius is a factor of 4 * particle size"
-msgstr "Bán kính tương tác = 4 * kích thước hạt"
+msgstr "Bán kính tương tác là hệ số của 4 * kích thước hạt"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_repulsion
 msgid "Factor Repulsion"
@@ -117834,7 +117834,7 @@ msgstr "Hệ Số Chiều Dài của Trạng Thái Nghỉ"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_rest_length
 msgid "Spring rest length is a factor of 2 * particle size"
-msgstr "Chiều dài lực đàn hồi ở trạng thái nghỉ là một thừa số của 2 * cỡ của hạt"
+msgstr "Chiều dài lực đàn hồi ở trạng thái nghỉ là một hệ số của 2 * kích thước hạt"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_stiff_viscosity
 msgid "Factor Stiff Viscosity"
@@ -117842,7 +117842,7 @@ msgstr "Hệ Số Độ Sệt của Tính Nhớt"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_stiff_viscosity
 msgid "Stiff viscosity is a factor of normal viscosity"
-msgstr "Độ sệt của tính nhớt là một hệ số của chất nhớt bình thường"
+msgstr "Độ sệt của tính nhớt là một hệ số của độ nhớt bình thường"
 
 #. :src: bpy.types.SPHFluidSettings.use_initial_rest_length
 msgid "Initial Rest Length"
@@ -117870,15 +117870,15 @@ msgstr "Chiều Hướng của Ánh Sáng"
 
 #. :src: bpy.types.SceneDisplay.light_direction
 msgid "Direction of the light for shadows and highlights"
-msgstr "Chiều hướng của ánh sáng dành cho các bóng tối và các chi tiết nêu bật"
+msgstr "Chiều hướng của ánh sáng dành cho các bóng tối và các điểm nhấn"
 
 #. :src: bpy.types.SceneDisplay.matcap_ssao_attenuation
 msgid "Attenuation constant"
-msgstr "Hằng số suy yếu"
+msgstr "Hằng số suy giảm"
 
 #. :src: bpy.types.SceneDisplay.matcap_ssao_distance
 msgid "Distance of object that contribute to the Cavity/Edge effect"
-msgstr "Khoảng cách của đối tượng được góp phần cho hiệu ứng Hang/Cạnh"
+msgstr "Khoảng cách của đối tượng đóng góp vào hiệu ứng Khe Hốc/Cạnh"
 
 #. :src: bpy.types.SceneDisplay.matcap_ssao_samples
 msgid "Number of samples"
@@ -117924,15 +117924,15 @@ msgstr "Phương pháp khử răng cưa khi kết xuất cổng nhìn 3D"
 
 #. :src: bpy.types.SceneEEVEE.bloom_clamp
 msgid "Maximum intensity a bloom pixel can have (0 to disabled)"
-msgstr "Cường độ cực đại của một điểm ảnh nở ra (đặt = 0 để tắt)"
+msgstr "Cường độ cực đại của một điểm ảnh sáng lóa (đặt = 0 để tắt)"
 
 #. :src: bpy.types.SceneEEVEE.bloom_color
 msgid "Color applied to the bloom effect"
-msgstr "Màu để áp dụng cho hiệu ứng nở ra"
+msgstr "Màu để áp dụng cho hiệu ứng sáng lóa"
 
 #. :src: bpy.types.SceneEEVEE.bloom_intensity
 msgid "Blend factor"
-msgstr "Hệ Số Pha Trộn"
+msgstr "Hệ số pha trộn"
 
 #. :src: bpy.types.SceneEEVEE.bloom_knee
 msgid "Knee"
@@ -117940,11 +117940,11 @@ msgstr "Cua Đường"
 
 #. :src: bpy.types.SceneEEVEE.bloom_knee
 msgid "Makes transition between under/over-threshold gradual"
-msgstr "Làm tiến triển từ từ giữa dưới/trên ngưỡng"
+msgstr "Làm cho sự chuyển tiếp giữa dưới/trên ngưỡng diễn ra từ từ"
 
 #. :src: bpy.types.SceneEEVEE.bloom_radius
 msgid "Bloom spread distance"
-msgstr "Khoảng cách tràn nở ra"
+msgstr "Khoảng cách lan tỏa của hiệu ứng Sáng Lóa"
 
 #. :src: bpy.types.SceneEEVEE.bloom_threshold
 msgid "Filters out pixels under this level of brightness"
@@ -117984,11 +117984,11 @@ msgstr "Áp dụng nhòe mờ cho mỗi mẫu lấy rung nhẹ hòng giảm bớ
 
 #. :src: bpy.types.SceneEEVEE.bokeh_threshold
 msgid "Sprite Threshold"
-msgstr "Ngưỡng của Nhiễu Sáng Đột Ngột"
+msgstr "Ngưỡng Sprite"
 
 #. :src: bpy.types.SceneEEVEE.bokeh_threshold
 msgid "Brightness threshold for using sprite base depth of field"
-msgstr "Giới hạn cường độ sáng cho việc sử dụng trường ảnh cơ sở nhiễu sáng đột ngột (sprite base depth of field)"
+msgstr "Giới hạn cường độ sáng để sử dụng hiệu ứng độ sâu trường ảnh dựa trên sprite; tức là ngưỡng độ sáng mà từ đó Blender tạo một “đốm bokeh”"
 
 #. :src: bpy.types.SceneEEVEE.gi_auto_bake
 msgid "Auto Bake"
@@ -117996,11 +117996,11 @@ msgstr "Nướng Tự Động"
 
 #. :src: bpy.types.SceneEEVEE.gi_auto_bake
 msgid "Auto bake indirect lighting when editing probes"
-msgstr "Tự động nướng ánh sáng không trực tiếp khi biên tập ánh sáng kế"
+msgstr "Tự động nướng ánh sáng gián tiếp khi biên soạn các đầu dò ánh sáng"
 
 #. :src: bpy.types.SceneEEVEE.gi_cache_info
 msgid "Light Cache Info"
-msgstr "Thông Tin Đệm Chứa Ánh Sáng"
+msgstr "Thông Tin Bộ Nhớ Đệm Ánh Sáng"
 
 #. :src: bpy.types.SceneEEVEE.gi_cubemap_display_size
 msgid "Cubemap Display Size"
@@ -118008,7 +118008,7 @@ msgstr "Kích Cỡ Hiển Thị Bản Đồ Lập Phương"
 
 #. :src: bpy.types.SceneEEVEE.gi_cubemap_display_size
 msgid "Size of the cubemap spheres to debug captured light"
-msgstr "Kích cỡ của hình cầu bản đồ lập phương để sửa lỗi lầm của ánh sáng được bắt"
+msgstr "Kích cỡ của các hình cầu bản đồ lập phương để điều tra gỡ lỗi ánh sáng đã nắm bắt"
 
 #. :src: bpy.types.SceneEEVEE.gi_cubemap_resolution
 #: scripts/startup/bl_ui/properties_render.py:471
@@ -118064,15 +118064,15 @@ msgstr "4096 điểm ảnh"
 
 #. :src: bpy.types.SceneEEVEE.gi_diffuse_bounces
 msgid "Number of time the light is reinjected inside light grids, 0 disable indirect diffuse light"
-msgstr "Số lần tiêm ánh sáng vào đồ thị ánh sáng, đặt = 0 để tắt"
+msgstr "Số lần ánh sáng được tái bơm nạp vào trong các khung lưới đồ thị ánh sáng, giá trị 0 sẽ vô hiệu hóa ánh sáng khuếch tán gián tiếp"
 
 #. :src: bpy.types.SceneEEVEE.gi_filter_quality
 msgid "Filter Quality"
-msgstr "Chất Lương Bộ Lọc"
+msgstr "Chất Lượng Bộ Lọc"
 
 #. :src: bpy.types.SceneEEVEE.gi_filter_quality
 msgid "Take more samples during cubemap filtering to remove artifacts"
-msgstr "Lấy mẫu vật nhiều hơn khi bộ lọc bản đồ lập phương để khử nhiễu"
+msgstr "Lấy nhiều mẫu vật hơn khi thanh lọc bản đồ lập phương để loại bỏ giả tượng"
 
 #. :src: bpy.types.SceneEEVEE.gi_glossy_clamp
 msgid "Clamp Glossy"
@@ -118080,7 +118080,7 @@ msgstr "Hạn Định Bóng Loáng"
 
 #. :src: bpy.types.SceneEEVEE.gi_glossy_clamp
 msgid "Clamp pixel intensity to reduce noise inside glossy reflections from reflection cubemaps (0 to disabled)"
-msgstr "Kẹp cường độ điểm ảnh để giảm nhiễu trong phạn xạ bóng loáng từ bản đồ lập phương phản xạ (đặt = 0 để tắt)"
+msgstr "Hạn định cường độ điểm ảnh để giảm nhiễu trong phản quang bóng loáng từ các bản đồ lập phương phản quang (đặt = 0 để tắt)"
 
 #. :src: bpy.types.SceneEEVEE.gi_irradiance_display_size
 msgid "Irradiance Display Size"
