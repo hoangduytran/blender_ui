@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-04 23:47+0000\n"
+"PO-Revision-Date: 2026-11-04 23:49+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -167015,12 +167015,12 @@ msgstr "Xoá Biên Soạn"
 
 #: scripts/startup/bl_ui/properties_particle.py:783
 msgid "Use Timing"
-msgstr "Dùng Thời Định"
+msgstr "Sử Dụng Bố Trí Thời Gian"
 
 #: scripts/startup/bl_ui/properties_particle.py:1667
 #: scripts/startup/bl_ui/properties_particle.py:1671
 msgid "Display percentage makes dynamics inaccurate without baking"
-msgstr "Hiển thị phần trăm làm cho động lý học trở nên không chính xác nếu không nướng"
+msgstr "Hiển thị phần trăm làm động lực học không chính xác nếu không nướng"
 
 #: scripts/startup/bl_ui/properties_particle.py:1341
 msgid "Not yet functional"
@@ -167062,11 +167062,11 @@ msgstr "Số Nhân cho Tốc Độ"
 
 #: scripts/startup/bl_ui/properties_physics_cloth.py:89
 msgid "Air Viscosity"
-msgstr "Độ Nhớt Động Học của Không Khí"
+msgstr "Độ Nhớt của Không Khí"
 
 #: scripts/startup/bl_ui/properties_physics_cloth.py:192
 msgid "Max Spring Creation Length"
-msgstr "Chiều Dài Tối Đa của Lực Đàn Hồi trong khi Kiến Tạo"
+msgstr "Chiều Dài Tối Đa của Liên Kết Đàn Hồi trong khi Kiến Tạo"
 
 #: scripts/startup/bl_ui/properties_physics_cloth.py:194
 msgid "Max Creation Diversion"
@@ -167079,16 +167079,16 @@ msgstr "Kiểm Tra Pháp Tuyến Bề Mặt"
 #: scripts/startup/bl_ui/properties_physics_cloth.py:205
 #: scripts/startup/bl_ui/properties_physics_cloth.py:458
 msgid "Max Tension"
-msgstr "Mức Căng Thẳng Tối Đa"
+msgstr "Độ Cứng Chống Kéo Giãn Tối Đa"
 
 #: scripts/startup/bl_ui/properties_physics_cloth.py:207
 #: scripts/startup/bl_ui/properties_physics_cloth.py:459
 msgid "Max Compression"
-msgstr "Mức Nén Tối Đa"
+msgstr "Độ Cứng Chống Nén Tối Đa"
 
 #: scripts/startup/bl_ui/properties_physics_cloth.py:241
 msgid "Custom Volume"
-msgstr "Thể Tích Tùy Chọn"
+msgstr "Thể Tích Tùy Chỉnh"
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #: scripts/startup/bl_ui/properties_physics_cloth.py:295
@@ -167121,7 +167121,7 @@ msgstr "Nhóm Xô Nghiêng"
 
 #: scripts/startup/bl_ui/properties_physics_cloth.py:468
 msgid "Max Shearing"
-msgstr "Mức Xiêu Vẹo Tối Đa"
+msgstr "Độ Cứng Chống Biến Dạng Trượt Tối Đa"
 
 #: scripts/startup/bl_ui/properties_physics_cloth.py:475
 msgid "Bending Group"
@@ -167129,7 +167129,7 @@ msgstr "Nhóm Uốn Cong"
 
 #: scripts/startup/bl_ui/properties_physics_cloth.py:477
 msgid "Max Bending"
-msgstr "Mức Uốn Cong Tối Đa"
+msgstr "Độ Cứng Chống Uốn Cong Tối Đa"
 
 #: scripts/startup/bl_ui/properties_physics_cloth.py:484
 msgid "Shrinking Group"
@@ -167169,7 +167169,7 @@ msgstr "Bộ Nhớ Đệm Hiện Tại thành Nướng"
 #: scripts/startup/bl_ui/properties_physics_common.py:224
 msgctxt "Operator"
 msgid "Delete All Bakes"
-msgstr "Phóng Thích Toàn Bộ Dữ Liệu Nướng"
+msgstr "Xóa Toàn Bộ Dữ Liệu Nướng"
 
 #: scripts/startup/bl_ui/properties_physics_common.py:74
 #: scripts/startup/bl_ui/properties_physics_common.py:76
@@ -167211,12 +167211,12 @@ msgstr "Tùy chọn này được tắt đi cho đến khi tập tin đã đư�
 
 #: scripts/startup/bl_ui/properties_physics_common.py:199
 msgid "Linked object baking requires Disk Cache to be enabled"
-msgstr "Phải bật Bộ Đệm Đĩa lên để nướng đối tượng kết nối"
+msgstr "Phải bật Bộ Nhớ Đệm trên Đĩa để nướng đối tượng kết nối"
 
 #: scripts/startup/bl_ui/properties_physics_common.py:210
 msgctxt "Operator"
 msgid "Delete Bake"
-msgstr "Xóa Nướng"
+msgstr "Xóa Kết Quả Nướng"
 
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:254
 msgctxt "Simulation"
@@ -167231,7 +167231,7 @@ msgstr "Nướng Chuỗi Hình Ảnh"
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:132
 msgctxt "Operator"
 msgid "Remove Canvas"
-msgstr "Xóa Mặt Khung Vẽ"
+msgstr "Xóa Khung Vẽ"
 
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:187
 msgid "Wetness"
@@ -167265,7 +167265,7 @@ msgstr "Xóa Đầu Bút"
 
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:413
 msgid "Displace Type"
-msgstr "Thể Loại Dời hình"
+msgstr "Thể Loại Dời Hình"
 
 #: scripts/startup/bl_ui/properties_physics_dynamicpaint.py:529
 msgid "Color Layer"
@@ -167340,7 +167340,7 @@ msgstr "Số Hạt Tối Đa"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:516
 msgid "Narrow Band Width"
-msgstr "Băng Tần Hẹp"
+msgstr "Độ Rộng Dải Hẹp"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:719
 msgid "Add Resolution"
@@ -167362,15 +167362,15 @@ msgstr "Bong Bóng"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:963
 msgid "Wave Crest Potential Maximum"
-msgstr "Lượng Ngọn Sóng Tối Đa"
+msgstr "Tiềm Năng Đỉnh Sóng Tối Đa"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:968
 msgid "Trapped Air Potential Maximum"
-msgstr "Lượng Bọt Nước Tối Đa"
+msgstr "Tiềm Năng Không Khí bị Lưu Giữ Lại Tối Đa"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:973
 msgid "Kinetic Energy Potential Maximum"
-msgstr "Động Năng Tối Đa"
+msgstr "Tiềm Năng Động Năng Tối Đa"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:979
 msgid "Particle Update Radius"
@@ -167378,11 +167378,11 @@ msgstr "Bán Kính Cập Nhật Hạt"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:983
 msgid "Wave Crest Particle Sampling"
-msgstr "Lượng Mẫu Vật cho Hạt trong Ngọn Sóng"
+msgstr "Lấy Mẫu Hạt Đỉnh Sóng"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:984
 msgid "Trapped Air Particle Sampling"
-msgstr "Mẫu Vật cho Hạt về Bọt Nước"
+msgstr "Lấy Mẫu Hạt Túi Khí"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:988
 msgid "Particle Life Maximum"
@@ -167400,7 +167400,7 @@ msgstr "Lũy Thừa"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1095
 msgid "Surface Tension"
-msgstr "Mức Căng Thẳng của Bề Mặt"
+msgstr "Sức Căng Bề Mặt"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1188
 msgid "Velocity Source"
@@ -167436,7 +167436,7 @@ msgstr "Thường/Dưới"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1190
 msgid "Guide Parent"
-msgstr "Phụ Huynh của Chỉ Dẫn"
+msgstr "Phụ Huynh của Dẫn Hướng"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1520
 msgid "Enable Guides first! Defaulting to Fluid Velocity"
@@ -167453,7 +167453,7 @@ msgstr "Không Gian Trống"
 #: scripts/startup/bl_ui/properties_physics_fluid.py:252
 #: scripts/startup/bl_ui/properties_physics_fluid.py:281
 msgid "Sampling Substeps"
-msgstr "Số Lần Lấy Mẫu Vật"
+msgstr "Số Phân Bước Lấy Mẫu Vật"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:228
 #: scripts/startup/bl_ui/properties_physics_fluid.py:800
@@ -167463,7 +167463,7 @@ msgstr "Số Lần Lấy Mẫu Vật"
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1308
 msgctxt "Operator"
 msgid "Resume"
-msgstr "Phục Hồi và Tiếp Tục"
+msgstr "Tiếp Tục"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:230
 #: scripts/startup/bl_ui/properties_physics_fluid.py:802
@@ -167527,12 +167527,12 @@ msgstr "Nhiên Liệu"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:291
 msgid "Guide Mode"
-msgstr "Chế Độ Chỉ Dẫn"
+msgstr "Chế Độ Dẫn Hướng"
 
 #: scripts/startup/bl_ui/properties_physics_fluid.py:1205
 msgctxt "Operator"
 msgid "Baking Guides - ESC to pause"
-msgstr "Nướng Hướng Dẫn - ESC để tạm ngưng"
+msgstr "Nướng Dẫn Hướng - ESC để tạm ngưng"
 
 #: scripts/startup/bl_ui/properties_physics_geometry_nodes.py:53
 msgctxt "Simulation"
@@ -167685,7 +167685,7 @@ msgstr "Lượng Mẫu Vật SSAA"
 #: scripts/startup/bl_ui/properties_render.py:1119
 #: scripts/startup/bl_ui/properties_render.py:1151
 msgid "Max Child Particles"
-msgstr "Số Hạt Con cái Tối Đa"
+msgstr "Số Hạt Con Cái Tối Đa"
 
 #: scripts/startup/bl_ui/properties_render.py:48
 msgid "Render Engine"
@@ -167701,7 +167701,7 @@ msgstr "Không hỗ trợ màn hình HDR"
 
 #: scripts/startup/bl_ui/properties_scene.py:198
 msgid "General Override"
-msgstr "Vượt Quyền Chung Chung"
+msgstr "Vượt Quyền Chung"
 
 #: scripts/startup/bl_ui/properties_scene.py:229
 msgid "Paths:"
@@ -167729,7 +167729,7 @@ msgstr "Trực Quan"
 
 #: scripts/startup/bl_ui/properties_scene.py:208
 msgid "Active Set Override"
-msgstr "Vượt Quyền Bộ đang Hoạt Động"
+msgstr "Vượt Quyền Bộ Khóa đang Hoạt Động"
 
 #: scripts/startup/bl_ui/properties_scene.py:255
 msgid "Target ID-Block"
@@ -167737,7 +167737,7 @@ msgstr "Khối-ID Mục Tiêu"
 
 #: scripts/startup/bl_ui/properties_scene.py:263
 msgid "Array All Items"
-msgstr "Mảng Hóa Toàn Bộ các Phần Tử"
+msgstr "Toàn Bộ các Phần Tử của Mảng"
 
 #: scripts/startup/bl_ui/properties_scene.py:270
 msgid "F-Curve Grouping"
@@ -167956,7 +167956,7 @@ msgstr "Giám Sát:"
 
 #: scripts/startup/bl_ui/space_clip.py:475
 msgid "Clear:"
-msgstr "Làm Sạch:"
+msgstr "Xóa:"
 
 #: scripts/startup/bl_ui/space_clip.py:486
 msgid "Refine:"
@@ -167968,7 +167968,7 @@ msgstr "Hợp Nhất:"
 
 #: scripts/startup/bl_ui/space_clip.py:533
 msgid "Tripod"
-msgstr "Chân Máy Ảnh"
+msgstr "Chân Máy Quay"
 
 #: scripts/startup/bl_ui/space_clip.py:549
 #: scripts/startup/bl_ui/space_clip.py:927
@@ -167987,13 +167987,13 @@ msgstr "Biến Dạng Tiếp Tuyến"
 #: scripts/startup/bl_ui/space_clip.py:1527
 msgctxt "Operator"
 msgid "Solve Camera Motion"
-msgstr "Lý Giải Chuyển Động của Máy Quay Phim"
+msgstr "Giải Nghiệm Chuyển Động của Máy Quay Phim"
 
 #: scripts/startup/bl_ui/space_clip.py:564
 #: scripts/startup/bl_ui/space_clip.py:1528
 msgctxt "Operator"
 msgid "Solve Object Motion"
-msgstr "Lý Giải Chuyển Động của Đối Tượng"
+msgstr "Giải Nghiệm Chuyển Động của Đối Tượng"
 
 #: scripts/startup/bl_ui/space_clip.py:888
 msgid "Pixel Aspect"
@@ -168001,7 +168001,7 @@ msgstr "Tỷ Lệ Điểm Ảnh"
 
 #: scripts/startup/bl_ui/space_clip.py:1127
 msgid "Build Original:"
-msgstr "Xây Dựng Nguyên Thủy:"
+msgstr "Xây Dựng từ Bản Gốc:"
 
 #: scripts/startup/bl_ui/space_clip.py:1135
 msgid "Build Undistorted:"
@@ -168010,7 +168010,7 @@ msgstr "Xây Dựng từ bản Chưa Biến Dạng:"
 #: scripts/startup/bl_ui/space_clip.py:1152
 msgctxt "Operator"
 msgid "Build Proxy"
-msgstr "Kiến Tạo Đại Diện"
+msgstr "Kiến Tạo Bản Đại Diện"
 
 #: scripts/startup/bl_ui/space_clip.py:1155
 msgid "Proxy Size"
@@ -168092,7 +168092,7 @@ msgstr "Đặt Nền cho Cổng Nhìn"
 #: scripts/startup/bl_ui/space_clip.py:1890
 msgctxt "Operator"
 msgid "Set Floor"
-msgstr "Đặt Sàn Nhà"
+msgstr "Đặt Nền Sàn"
 
 #: scripts/startup/bl_ui/space_clip.py:1968
 msgid "Display Thin"
@@ -168213,7 +168213,7 @@ msgstr "Khớp với Khung Khóa"
 
 #: scripts/startup/bl_ui/space_clip.py:1850
 msgid "Tripod Solver"
-msgstr "Giải Nghiệm Chân Đế"
+msgstr "Giải Nghiệm Chân Máy Quay"
 
 #: scripts/startup/bl_ui/space_clip.py:1856
 msgctxt "Operator"
@@ -168269,7 +168269,7 @@ msgstr "Sao Chép thành Tập Lệnh"
 #: scripts/startup/bl_ui/space_console.py:142
 msgctxt "Operator"
 msgid "Autocomplete"
-msgstr "Tự động Hoàn Chỉnh"
+msgstr "Tự Động Hoàn Chỉnh"
 
 #: scripts/startup/bl_ui/space_console.py:44
 msgctxt "Operator"
@@ -168347,7 +168347,7 @@ msgstr "Chuyển Sang Trình Biên Soạn Đồ Thị"
 #: scripts/startup/bl_ui/space_nla.py:202
 msgctxt "Operator"
 msgid "Before Current Frame"
-msgstr "Trước khung hình hiện tại"
+msgstr "Trước Khung Hình Hiện Tại"
 
 #: scripts/startup/bl_ui/space_dopesheet.py:568
 #: scripts/startup/bl_ui/space_graph.py:302
@@ -168355,7 +168355,7 @@ msgstr "Trước khung hình hiện tại"
 #: scripts/startup/bl_ui/space_nla.py:203
 msgctxt "Operator"
 msgid "After Current Frame"
-msgstr "Sau khung hình hiện tại"
+msgstr "Sau Khung Hình Hiện Tại"
 
 #: scripts/startup/bl_ui/space_dopesheet.py:609
 #: scripts/startup/bl_ui/space_dopesheet.py:898
@@ -168378,7 +168378,7 @@ msgstr "Chế Độ Ngoại Suy"
 #: scripts/startup/bl_ui/space_nla.py:385
 msgctxt "Operator"
 msgid "Snap"
-msgstr "Bám Dính"
+msgstr "Bắt Dính"
 
 #: scripts/startup/bl_ui/space_dopesheet.py:669
 #: scripts/startup/bl_ui/space_graph.py:448
@@ -168412,7 +168412,7 @@ msgstr "Chế Độ Nội Suy"
 #: scripts/startup/bl_ui/space_dopesheet.py:857
 msgctxt "Operator"
 msgid "Easing Mode"
-msgstr "Chế Độ Chậm Rãi"
+msgstr "Chế Độ Chuyển Tiếp"
 
 #: scripts/startup/bl_ui/space_dopesheet.py:693
 #: scripts/startup/bl_ui/space_graph.py:381
@@ -168455,7 +168455,7 @@ msgstr "Đóng Khung Phạm Vi của Cảnh"
 #: scripts/startup/bl_ui/space_nla.py:169
 msgctxt "Operator"
 msgid "Box Select (Axis Range)"
-msgstr "Khoanh Vùng Lựa Chọn Hình Hộp (Phạm Vi Trục)"
+msgstr "Khoanh Vùng Chọn Hình Hộp (Phạm Vi Trục)"
 
 #: scripts/startup/bl_ui/space_dopesheet.py:550
 #: scripts/startup/bl_ui/space_graph.py:285
@@ -168499,19 +168499,19 @@ msgstr "Giảm"
 #: scripts/startup/bl_ui/space_graph.py:292
 msgctxt "Operator"
 msgid "Columns on Selected Keys"
-msgstr "Chọn Cột theo Khóa được Chọn"
+msgstr "Cả Cột trên Khóa được Chọn"
 
 #: scripts/startup/bl_ui/space_dopesheet.py:559
 #: scripts/startup/bl_ui/space_graph.py:293
 msgctxt "Operator"
 msgid "Column on Current Frame"
-msgstr "Cả cột trên Khung Hình Hiện Tại"
+msgstr "Cả Cột trên Khung Hình Hiện Tại"
 
 #: scripts/startup/bl_ui/space_dopesheet.py:561
 #: scripts/startup/bl_ui/space_graph.py:295
 msgctxt "Operator"
 msgid "Columns on Selected Markers"
-msgstr "Cả cột trên Dấu Mốc được Chọn"
+msgstr "Cả Cột trên Dấu Mốc được Chọn"
 
 #: scripts/startup/bl_ui/space_dopesheet.py:562
 #: scripts/startup/bl_ui/space_graph.py:296
@@ -168564,7 +168564,7 @@ msgstr "Bảo Vệ các Kênh"
 #: scripts/startup/bl_ui/space_dopesheet.py:895
 msgctxt "Operator"
 msgid "Unprotect Channels"
-msgstr "Không Bảo Vệ các Kênh"
+msgstr "Hủy Bảo Vệ các Kênh"
 
 #: scripts/startup/bl_ui/space_dopesheet.py:940
 #: scripts/startup/bl_ui/space_graph.py:489
@@ -168839,7 +168839,7 @@ msgstr "Mịn (Cũ)"
 #: scripts/startup/bl_ui/space_graph.py:547
 msgctxt "Operator"
 msgid "Easing Type"
-msgstr "Kiểu Chậm Rãi"
+msgstr "Kiểu Chuyển Tiếp"
 
 #: scripts/startup/bl_ui/space_graph.py:497
 #: scripts/startup/bl_ui/space_graph.py:587
@@ -168872,7 +168872,7 @@ msgstr "Lựa Chọn vào Giá trị Con Trỏ"
 #: scripts/startup/bl_ui/space_graph.py:586
 msgctxt "Operator"
 msgid "Flatten Handles"
-msgstr "Tay Cầm Dát Phẳng"
+msgstr "Dát Phẳng Tay Cầm"
 
 #: scripts/startup/bl_ui/space_graph.py:397
 msgctxt "Operator"
@@ -168996,7 +168996,7 @@ msgstr "Luân Chuyển tới Khe Kết Xuất Tiếp Theo"
 
 #: scripts/startup/bl_ui/space_image.py:112
 msgid "Show Same Material"
-msgstr "Hiển Thị Đồng Nguyên Vật Liệu"
+msgstr "Hiển Thị Cùng Nguyên Vật Liệu"
 
 #: scripts/startup/bl_ui/space_image.py:157
 msgctxt "Operator"
