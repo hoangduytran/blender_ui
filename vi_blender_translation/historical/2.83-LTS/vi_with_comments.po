@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.83.0 Beta (b'c204e3348c85')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-06-01 09:45+0000\n"
-"PO-Revision-Date: 2026-11-02 22:48+0000\n"
+"PO-Revision-Date: 2026-11-04 00:24+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -28860,7 +28860,7 @@ msgstr "Hệ Số Bo Vát Kết Thúc"
 
 #. :src: bpy.types.Curve.bevel_factor_end
 msgid "Factor that defines to where beveling of spline happens (0=to the very beginning, 1=to the very end)"
-msgstr "Hệ số xác định vị trí kết thúc bo vát trên đường cong spline (0 = đầu đường cong, 1 = cuối đường cong)"
+msgstr "Hệ số xác định điểm bo vát đường cong kết thúc ở đâu (0 = tới đầu cùng, 1 = tới cuối cùng)"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_end
 msgid "End Mapping Type"
@@ -28868,7 +28868,7 @@ msgstr "Loại Ánh Xạ Kết Thúc"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_end
 msgid "Determines how the end bevel factor is mapped to a spline"
-msgstr "Xác định cách ánh xạ hệ số kết thúc bo vát lên đường cong spline"
+msgstr "Xác định phương pháp ánh xạ hệ số bo vát ở điểm kết thúc sang một đường cong"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_end:'RESOLUTION'
 #. :src: bpy.types.Curve.bevel_factor_mapping_start:'RESOLUTION'
@@ -28904,7 +28904,7 @@ msgstr "Hệ Số Bắt Đầu Bo Vát"
 
 #. :src: bpy.types.Curve.bevel_factor_start
 msgid "Factor that defines from where beveling of spline happens (0=from the very beginning, 1=from the very end)"
-msgstr "Hệ số xác định vị trí bắt đầu bo vát trên đường cong spline (0 = đầu đường cong, 1 = cuối đường cong)"
+msgstr "Hệ số xác định điểm bo vát đường cong bắt đầu từ đâu (0 = từ đầu cùng, 1 = từ cuối cùng)"
 
 #. :src: bpy.types.Curve.bevel_object
 msgid "Bevel Object"
@@ -28912,7 +28912,7 @@ msgstr "Đối Tượng Bo Vát"
 
 #. :src: bpy.types.Curve.bevel_object
 msgid "Curve object name that defines the bevel shape"
-msgstr "Tên đối tượng đường cong xác định hình dạng bo vát"
+msgstr "Tên đối tượng đường cong xác định hình dạng bo vát cạnh"
 
 #. :src: bpy.types.Curve.bevel_resolution
 msgid "Bevel Resolution"
@@ -29143,7 +29143,7 @@ msgstr "Tô Đầu"
 
 #. :src: bpy.types.Curve.use_fill_caps
 msgid "Fill caps for beveled curves"
-msgstr "Bịt kín các đầu của đường cong bo vát"
+msgstr "Bịt kín đầu các đường cong bo vát"
 
 #. :src: bpy.types.Curve.use_fill_deform
 msgid "Fill Deformed"
@@ -32569,7 +32569,7 @@ msgstr "Tự động mịn hóa (tùy mặt/cạnh mịn/bén và góc giữa c�
 
 #. :src: bpy.types.Mesh.use_customdata_edge_bevel
 msgid "Store Edge Bevel Weight"
-msgstr "Lưu Trọng Số Bo Vát Cạnh"
+msgstr "Lưu Trọng Số Bo Vát của Cạnh"
 
 #. :src: bpy.types.Mesh.use_customdata_edge_crease
 msgid "Store Edge Crease"
@@ -44181,7 +44181,7 @@ msgstr "Trọng Số Bo Vát"
 
 #. :src: bpy.types.MeshEdge.bevel_weight
 msgid "Weight used by the Bevel modifier"
-msgstr "Trọng số được bộ điều chỉnh Bo Vát sử dụng"
+msgstr "Trọng số bộ điều chỉnh bo vát sử dụng"
 
 #. :src: bpy.types.MeshEdge.crease
 msgid "Weight used by the Subdivision Surface modifier for creasing"
@@ -44708,7 +44708,7 @@ msgstr "Đỉnh trong một cục dữ liệu mạng Lưới"
 
 #. :src: bpy.types.MeshVertex.bevel_weight
 msgid "Weight used by the Bevel modifier 'Only Vertices' option"
-msgstr "Trọng số được tùy chọn Duy Điểm Đỉnh của bộ điều chỉnh Bo Vát sử dụng"
+msgstr "Trọng số sử dụng bởi bộ điều chỉnh Bo Vát, tùy chọn 'Duy Điểm Đỉnh'"
 
 #. :src: bpy.types.MeshVertex.index
 msgid "Index of this vertex"
@@ -45562,11 +45562,11 @@ msgstr "Cụ Sửa Đổi Bo Vát"
 
 #. :src: bpy.types.BevelModifier
 msgid "Bevel modifier to make edges and vertices more rounded"
-msgstr "Bộ điều chỉnh bo vát giúp các cạnh và điểm đỉnh tròn hơn"
+msgstr "Bộ điều chỉnh bo vát để làm cho các cạnh và các điểm đỉnh được tròn hơn"
 
 #. :src: bpy.types.BevelModifier.angle_limit
 msgid "Angle above which to bevel edges"
-msgstr "Bo vát các cạnh có góc lớn hơn giá trị này"
+msgstr "Bo vát các cạnh có góc độ cao hơn giá trị góc độ này"
 
 #. :src: bpy.types.BevelModifier.custom_profile
 msgid "Custom Profile Path"
@@ -45639,7 +45639,7 @@ msgstr "Phương Pháp Hạn Chế"
 
 #. :src: bpy.types.BevelModifier.limit_method:'NONE'
 msgid "Bevel the entire mesh by a constant amount"
-msgstr "Bo vát toàn bộ khung lưới với một lượng cố định"
+msgstr "Bo vát toàn bộ khung lưới với một lượng bất biến"
 
 #. :src: bpy.types.BevelModifier.limit_method:'ANGLE'
 msgid "Only bevel edges with sharp enough angles between faces"
@@ -45647,7 +45647,7 @@ msgstr "Chỉ bo vát cạnh có góc đủ bén giữa các mặt"
 
 #. :src: bpy.types.BevelModifier.limit_method:'WEIGHT'
 msgid "Use bevel weights to determine how much bevel is applied in edge mode"
-msgstr "Dùng trọng số bo vát để xác định lượng bo vát áp dụng trong chế độ cạnh"
+msgstr "Sử dụng trọng số bo vát để xác định lượng bo vát được áp dụng trong chế độ cạnh là bao nhiêu"
 
 #. :src: bpy.types.BevelModifier.limit_method:'VGROUP'
 msgid "Use vertex group weights to select whether vertex or edge is beveled"
@@ -45671,7 +45671,7 @@ msgstr "Ký Dấu Vết Sẹo"
 #. :src: bpy.types.BevelModifier.mark_seam
 #. :src: bpy.types.MESH_OT_bevel.mark_seam
 msgid "Mark Seams along beveled edges"
-msgstr "Đánh dấu các đường khâu dọc theo các cạnh được bo vát"
+msgstr "Đánh dấu các Đường Khâu dọc theo các cạnh bo vát"
 
 #. :src: bpy.types.BevelModifier.mark_sharp
 #. :src: bpy.types.MESH_OT_bevel.mark_sharp
@@ -45823,7 +45823,7 @@ msgstr "Trình Bày Tùy Chọn"
 
 #. :src: bpy.types.BevelModifier.use_custom_profile
 msgid "Whether to use a user inputted curve for the bevel's profile"
-msgstr "Có sử dụng đường cong do người dùng nhập để làm tiết diện bo vát hay không"
+msgstr "Sử dụng hay không dùng một đường cong do người dùng nhập vào cho tiết diện của bo vát"
 
 #. :src: bpy.types.BevelModifier.use_only_vertices
 msgid "Only Vertices"
@@ -46232,7 +46232,7 @@ msgstr "Truyền giá trị nhăn"
 #. :src: bpy.types.OBJECT_OT_datalayout_transfer.data_type:'BEVEL_WEIGHT_VERT'
 #. :src: bpy.types.OBJECT_OT_datalayout_transfer.data_type:'BEVEL_WEIGHT_EDGE'
 msgid "Transfer bevel weights"
-msgstr "Truyền trọng số bo vát"
+msgstr "Thuyên chuyển trọng số bo vát"
 
 #. :src: bpy.types.DataTransferModifier.data_types_edges:'FREESTYLE_EDGE'
 #. :src: bpy.types.DataTransferModifier.data_types_polys:'FREESTYLE_FACE'
@@ -63043,7 +63043,7 @@ msgstr "Đặt Bán Kính Cong"
 
 #. :src: bpy.types.CURVE_OT_radius_set
 msgid "Set per-point radius which is used for bevel tapering"
-msgstr "Đặt bán kính tại từng điểm để dùng khi vuốt thon phần bo vát"
+msgstr "Đặt bán kính cho mỗi điểm để sử dụng cho quá trình vuốt thon bo vát"
 
 #. :src: bpy.types.CURVE_OT_reveal
 msgid "Reveal hidden control points"
@@ -70000,7 +70000,7 @@ msgstr "Ưu tiên trượt theo cạnh cho giữ bề rộng đều"
 
 #. :src: bpy.types.MESH_OT_bevel.material
 msgid "Material for bevel faces (-1 means use adjacent faces)"
-msgstr "Nguyên vật liệu cho các mặt bo vát (-1 nghĩa là dùng nguyên vật liệu của các mặt liền kề)"
+msgstr "Nguyên vật liệu dành cho các mặt bo vát (-1 nghĩa là sử dụng các mặt tiếp giáp)"
 
 #. :src: bpy.types.MESH_OT_bevel.profile
 msgid "Controls profile shape (0.5 = round)"
@@ -70016,7 +70016,7 @@ msgstr "Mức để mở rộng hình cung cho mũ tế nội"
 
 #. :src: bpy.types.MESH_OT_bevel.use_custom_profile
 msgid "Use a custom profile for the bevel"
-msgstr "Dùng tiết diện tùy chỉnh cho phần bo vát"
+msgstr "Sử dụng một tiết diện tùy chỉnh cho việc bo vát"
 
 #. :src: bpy.types.MESH_OT_bevel.vertex_only
 msgid "Vertex Only"
@@ -81661,11 +81661,11 @@ msgstr "Chế tạo Tập Hợp Mặt dùng các các Nhăn Cạnh làm ranh gi�
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'BEVEL_WEIGHT'
 msgid "Face Sets From Bevel Weight"
-msgstr "Tập Hợp Mặt Từ Trọng Số Bo Vát"
+msgstr "Tập Hợp Mặt từ Trọng Số Bo Vát"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'BEVEL_WEIGHT'
 msgid "Create Face Sets using Bevel Weights as boundaries"
-msgstr "Tạo các tập hợp mặt bằng cách dùng trọng số bo vát làm ranh giới"
+msgstr "Kiến tạo các Tập Hợp Mặt dùng các Trọng Số Bo Vát làm ranh giới"
 
 #. :src: bpy.types.SCULPT_OT_face_sets_init.mode:'SHARP_EDGES'
 msgid "Face Sets From Sharp Edges"
@@ -108365,7 +108365,7 @@ msgstr "Vẽ Trọng Số Bo Vát"
 
 #. :src: bpy.types.View3DOverlay.show_edge_bevel_weight
 msgid "Display weights created for the Bevel modifier"
-msgstr "Hiển thị trọng số được tạo cho bộ điều chỉnh Bo Vát"
+msgstr "Hiển thị trọng số đã tạo cho bộ điều chỉnh Bo Vát"
 
 #. :src: bpy.types.View3DOverlay.show_edge_crease
 msgid "Draw Creases"
@@ -117375,7 +117375,7 @@ msgstr "Bằng Nhăn Cạnh"
 #: scripts/startup/bl_ui/space_view3d.py:3178
 msgctxt "Operator"
 msgid "By Edge Bevel Weight"
-msgstr "Bằng Trọng Số Bo Vát Cạnh"
+msgstr "Theo Trọng Số Bo Vát Cạnh"
 
 #: scripts/startup/bl_ui/space_view3d.py:3181
 msgctxt "Operator"
@@ -118995,7 +118995,7 @@ msgstr "Mẫu Dạng"
 
 #: source/blender/blenkernel/intern/customdata.c:1564
 msgid "BevelWeight"
-msgstr "Trọng Số Bo Vát"
+msgstr "Trọng Lượng Bo Vát"
 
 #: source/blender/blenkernel/intern/customdata.c:1566
 msgid "SubSurfCrease"
@@ -122864,7 +122864,7 @@ msgstr "Biến đổi đường cong sang mạng lưới để có thể áp d�
 
 #: source/blender/editors/object/object_modifier.c:737
 msgid "Applied modifier only changed CV points, not tessellated/bevel vertices"
-msgstr "Bộ điều chỉnh được áp dụng chỉ thay đổi các điểm điều khiển của đường cong, không thay đổi các điểm đỉnh được tạo ra khi chia lưới hoặc bo vát"
+msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các điểm đỉnh điều khiển của đường cong mà thôi, không tác động đến các điểm đỉnh phân hóa/bo vát"
 
 #: source/blender/editors/object/object_modifier.c:784
 msgid "Modifiers cannot be applied in edit mode"
@@ -125703,7 +125703,7 @@ msgstr "Hiển thị giá trị địa phương"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:593
 msgid "Vertex weight used by Bevel modifier"
-msgstr "Trọng số điểm đỉnh được bộ điều chỉnh Bo Vát sử dụng"
+msgstr "Trọng số điểm đỉnh sử dụng bởi bộ điều chỉnh Bo Vát"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:610
 msgid "X radius used by Skin modifier"
@@ -125715,7 +125715,7 @@ msgstr "Bán kính Y của cụ sửa đổi Da"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:656
 msgid "Edge weight used by Bevel modifier"
-msgstr "Trọng số cạnh được bộ điều chỉnh Bo Vát sử dụng"
+msgstr "Trọng số cạnh sử dụng bởi bộ điều chỉnh Bo Vát"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:671
 msgid "Weight used by the Subdivision Surface modifier"
