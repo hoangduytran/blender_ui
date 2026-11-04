@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 01:00+0000\n"
+"PO-Revision-Date: 2026-11-04 01:01+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -105041,7 +105041,7 @@ msgstr "Có Căn Chỉnh với Trục hay Không"
 
 #. :src: bpy.types.RegionView3D.is_orthographic_side_view
 msgid "Is current view an orthographic side view"
-msgstr "Màn hiện tại là màn trực giao bên hông"
+msgstr "Góc nhìn hiện tại có phải là góc nhìn bên trực giao hay không"
 
 #. :src: bpy.types.RegionView3D.is_perspective
 msgid "Is Perspective"
@@ -105049,7 +105049,7 @@ msgstr "Là Phối Cảnh"
 
 #. :src: bpy.types.RegionView3D.lock_rotation
 msgid "Lock view rotation in side views"
-msgstr "Khóa sự xoay chiều góc nhìn trong các góc nhìn bên"
+msgstr "Khóa xoay chiều góc nhìn trong các góc nhìn bên"
 
 #. :src: bpy.types.RegionView3D.perspective_matrix
 msgid "Perspective Matrix"
@@ -105057,7 +105057,7 @@ msgstr "Ma Trận Phối Cảnh"
 
 #. :src: bpy.types.RegionView3D.perspective_matrix
 msgid "Current perspective matrix (``window_matrix * view_matrix``)"
-msgstr "Ma trận phối cảnh hiện tại (window_matrix [\"ma trận cửa sổ\"] * view_matrix [\"ma trận góc nhìn\"])"
+msgstr "Ma trận phối cảnh hiện tại (``window_matrix [ma trận cửa sổ] * view_matrix [ma trận góc nhìn]``)"
 
 #. :src: bpy.types.RegionView3D.show_sync_view
 msgid "Sync view position between side views"
@@ -105065,7 +105065,7 @@ msgstr "Đồng bộ vị trí góc nhìn giữa các góc nhìn bên"
 
 #. :src: bpy.types.RegionView3D.use_box_clip
 msgid "Clip objects based on what's visible in other side views"
-msgstr "Cắt xén các đối tượng dựa trên cái gì nhìn thấy được trong các góc nhìn bên khác"
+msgstr "Cắt xén hiển thị các đối tượng dựa trên những gì nhìn thấy được trong các hướng nhìn bên khác"
 
 #. :src: bpy.types.RegionView3D.use_clip_planes
 msgid "Use Clip Planes"
@@ -105118,7 +105118,7 @@ msgstr "Xoay Chiều Góc Nhìn"
 #. :src: bpy.types.RegionView3D.view_rotation
 #. :src: bpy.types.View3DCursor.rotation_quaternion
 msgid "Rotation in quaternions (keep normalized)"
-msgstr "Xoay chiều kiểu Quatenion (giữ bình thường hóa)"
+msgstr "Xoay chiều kiểu quaternion (giữ bình thường hóa)"
 
 #. :src: bpy.types.RegionView3D.window_matrix
 msgid "Window Matrix"
@@ -105131,12 +105131,12 @@ msgstr "Ma trận cửa sổ hiện tại"
 #. :src: bpy.types.RenderLayer.invert_zmask
 #. :src: bpy.types.ViewLayer.invert_zmask
 msgid "Zmask Negate"
-msgstr "Đảo Nghịch Màn Chắn Z"
+msgstr "Đảo Nghịch Chắn Lọc Z"
 
 #. :src: bpy.types.RenderLayer.invert_zmask
 #. :src: bpy.types.ViewLayer.invert_zmask
 msgid "For Zmask, only render what is behind solid z values instead of in front"
-msgstr "Dành cho màn chắn hướng Z, chỉ kết xuất cái gì ở phía sau các giá trị Z của khối đặc, thay vì ở phía trước"
+msgstr "Dành cho Chắn Lọc Z, chỉ kết xuất cái gì ở phía sau các giá trị Z của khối đặc, thay vì ở phía trước"
 
 #. :src: bpy.types.RenderLayer.name
 #. :src: bpy.types.ViewLayer.name
