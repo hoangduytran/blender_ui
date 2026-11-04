@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-04 22:43+0000\n"
+"PO-Revision-Date: 2026-11-04 22:48+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -160753,7 +160753,7 @@ msgstr "Cử Chỉ Hình Hộp"
 #. :src: KM_HIERARCHY.EMPTY
 msgctxt "WindowManager"
 msgid "Standard Modal Map"
-msgstr "Ánh Xạ Mô Thái Tiêu Chuẩn"
+msgstr "Ánh Xạ Phím Mô Thái Tiêu Chuẩn"
 
 #. :src: KM_HIERARCHY.EMPTY:'APPLY'
 msgctxt "WindowManager"
@@ -160763,7 +160763,7 @@ msgstr "Áp Dụng"
 #. :src: KM_HIERARCHY.EMPTY
 msgctxt "WindowManager"
 msgid "Transform Modal Map"
-msgstr "Ánh Xạ Mô Thái của Biến Hóa"
+msgstr "Ánh Xạ Phím Mô Thái Biến Hóa"
 
 #. :src: KM_HIERARCHY.EMPTY:'AXIS_X'
 msgctxt "WindowManager"
@@ -160938,7 +160938,7 @@ msgstr "Hạn Định các Dải"
 #. :src: KM_HIERARCHY.EMPTY
 msgctxt "WindowManager"
 msgid "Eyedropper Modal Map"
-msgstr "Ánh Xạ Mô Thái của Ống Nhỏ Mắt"
+msgstr "Ánh Xạ Phím Mô Thái của Ống Nghiệm"
 
 #. :src: KM_HIERARCHY.EMPTY:'SAMPLE_CONFIRM'
 msgctxt "WindowManager"
@@ -160958,7 +160958,7 @@ msgstr "Hoàn Lại Quá trình Lấy Mẫu Vật"
 #. :src: KM_HIERARCHY.EMPTY
 msgctxt "WindowManager"
 msgid "Eyedropper ColorRamp PointSampling Map"
-msgstr "Ánh Xạ Mẫu Vật Chấm Điểm Dốc Màu của Ống Nhỏ Mắt"
+msgstr "Ánh Xạ Mẫu Vật Chấm Điểm Dốc Màu của Ống Nghiệm"
 
 #. :src: KM_HIERARCHY.EMPTY:'SAMPLE_SAMPLE'
 msgctxt "WindowManager"
@@ -161752,7 +161752,7 @@ msgstr "Vật Bắt Bóng Tối có Nhiễu"
 
 #: scripts/addons_core/cycles/operators.py:109
 msgid "Denoising completed"
-msgstr "Quá trình lọc nhiễu đã hoàn tất"
+msgstr "Đã hoàn tất khử nhiễu"
 
 #: scripts/addons_core/cycles/operators.py:86
 #, python-format
@@ -161761,11 +161761,11 @@ msgstr "Không tìm thấy khung hình '%s'. Hoạt họa nhất định phải 
 
 #: scripts/addons_core/cycles/osl.py:23
 msgid "OSL shader compilation succeeded"
-msgstr "Sự biên dịch bộ tô bóng OSL đã thành công"
+msgstr "Biên dịch bộ tô bóng OSL thành công"
 
 #: scripts/addons_core/cycles/osl.py:314
 msgid "OSL script compilation failed, see console for errors"
-msgstr "Sự biên dịch tập lệnh bộ tô bóng OSL bị thất bại. Xin xem các lỗi in ở bàn giao tiếp"
+msgstr "Biên dịch tập lệnh bộ tô bóng OSL thất bại. Xin xem các lỗi in ở bàn giao tiếp"
 
 #: scripts/addons_core/cycles/osl.py:366
 msgid "Custom Camera shader compilation failed, see console for errors"
@@ -161978,7 +161978,7 @@ msgstr "Kiểu Phân Bổ"
 
 #: scripts/addons_core/cycles/ui.py:544
 msgid "Dicing Rate Render"
-msgstr "Tỷ Lệ Phân Hóa Cho Kết Xuất"
+msgstr "Tần Số Phân Hóa khi Kết Xuất"
 
 #: scripts/addons_core/cycles/ui.py:549
 msgid "Offscreen Scale"
@@ -162016,7 +162016,7 @@ msgstr "Cửa Chập Quét Mành"
 
 #: scripts/addons_core/cycles/ui.py:811
 msgid "Roughness Threshold"
-msgstr "Giới Hạn của Độ Thô Ráp"
+msgstr "Ngưỡng của Độ Thô Ráp"
 
 #: scripts/addons_core/cycles/ui.py:906
 msgid "Auto Generate"
@@ -162086,7 +162086,7 @@ msgstr "Kết Xuất"
 #: scripts/startup/bl_ui/properties_world.py:137
 #: scripts/startup/bl_ui/properties_world.py:171
 msgid "No output node"
-msgstr "Không có nút xuất"
+msgstr "Không có nút đầu ra"
 
 #: scripts/addons_core/cycles/ui.py:1677
 #: scripts/addons_core/cycles/ui.py:1879
@@ -162171,7 +162171,7 @@ msgstr "Tần Số Bước khi Kết Xuất"
 
 #: scripts/addons_core/cycles/ui.py:703
 msgid "AO Factor"
-msgstr "Hệ Số Hấp Thụ Quang Xạ Môi Trường"
+msgstr "Hệ Số Che Khuất Ánh Sáng Môi Trường"
 
 #: scripts/addons_core/cycles/ui.py:708
 msgid "Viewport Bounces"
@@ -198592,7 +198592,7 @@ msgstr "Không phải là cây nút tô bóng, hình học hoặc trình tổng 
 
 #: source/blender/nodes/shader/nodes/node_shader_ambient_occlusion.cc:21
 msgid "AO"
-msgstr "THTMT"
+msgstr "Độ Che Khuất Ánh Sáng Môi Trường"
 
 #: source/blender/nodes/shader/nodes/node_shader_background.cc:17
 msgid "Color of the emitted light"
