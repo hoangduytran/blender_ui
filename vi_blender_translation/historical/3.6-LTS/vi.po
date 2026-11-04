@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-04 11:06+0000\n"
+"PO-Revision-Date: 2026-11-04 11:08+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -122630,7 +122630,7 @@ msgstr "Giảm Chấn Tuyến Tính"
 
 #. :src: bpy.types.RigidBodyObject.linear_damping
 msgid "Amount of linear velocity that is lost over time"
-msgstr "Vận tốc tuyến tính sẽ bị suy thoái theo thời gian"
+msgstr "Lượng vận tốc tuyến tính bị suy thoái theo thời gian"
 
 #. :src: bpy.types.RigidBodyObject.mass
 msgid "How much the object 'weighs' irrespective of gravity"
@@ -122688,7 +122688,7 @@ msgstr "Thân cứng biến dạng trong quá trình mô phỏng"
 
 #. :src: bpy.types.RigidBodyObject.use_margin
 msgid "Use custom collision margin (some shapes will have a visible gap around them)"
-msgstr "Dùng lề va đập tùy chọn (một số hình dạng sẽ có khoảng trống có thể thấy được bao quanh chúng )"
+msgstr "Sử dụng lề va đập tùy chỉnh (một số hình dạng sẽ có khoảng trống có thể thấy được bao quanh chúng)"
 
 #. :src: bpy.types.RigidBodyObject.use_start_deactivated
 msgid "Start Deactivated"
@@ -122728,11 +122728,11 @@ msgstr "Đổi tốc độ của mô phỏng"
 
 #. :src: bpy.types.RigidBodyWorld.use_split_impulse
 msgid "Split Impulse"
-msgstr "Phân Tách Xung Lực"
+msgstr "Xung Lực Phân Tách"
 
 #. :src: bpy.types.RigidBodyWorld.use_split_impulse
 msgid "Reduce extra velocity that can build up when objects collide (lowers simulation stability a little so use only when necessary)"
-msgstr "Thuyên giảm sự gia tăng của tốc lực có khả năng xuất hiện và tăng tiến khi các đối tượng va đập với nhau (sẽ hạ thấp sự ổn định của mô phỏng một chút, cho nên chỉ dùng khi cần thiết mà thôi)"
+msgstr "Giảm bớt vận tốc dư thừa có thể tích tụ khi các đối tượng va đập với nhau (sẽ hạ thấp sự ổn định của mô phỏng một chút, cho nên chỉ sử dụng khi cần thiết)"
 
 #. :src: bpy.types.SPHFluidSettings
 msgid "Settings for particle fluids physics"
@@ -122745,7 +122745,7 @@ msgstr "Độ Nổi"
 
 #. :src: bpy.types.SPHFluidSettings.buoyancy
 msgid "Artificial buoyancy force in negative gravity direction based on pressure differences inside the fluid"
-msgstr "Lực nổi nhân tạo nghịch hướng với trọng lực dựa trên sự chênh lệch về áp lực nội bên trong chất lỏng"
+msgstr "Lực nổi (bềnh) nhân tạo nghịch hướng với trọng lực dựa trên sự chênh lệch về áp suất bên trong chất lỏng"
 
 #. :src: bpy.types.SPHFluidSettings.fluid_radius
 msgid "Interaction Radius"
@@ -122794,7 +122794,7 @@ msgstr "Giải Nghiệm SPH"
 
 #. :src: bpy.types.SPHFluidSettings.solver
 msgid "The code used to calculate internal forces on particles"
-msgstr "Mã lập trình sử dụng để tính các lực tác động bên trong hệ thống hạt"
+msgstr "Mã lập trình sử dụng để tính các lực nội tại tác động lên các hạt"
 
 #. :src: bpy.types.SPHFluidSettings.solver:'DDR'
 msgid "Double-Density"
@@ -122802,7 +122802,7 @@ msgstr "Tỷ Trọng Nhân Đôi"
 
 #. :src: bpy.types.SPHFluidSettings.solver:'DDR'
 msgid "An artistic solver with strong surface tension effects (original)"
-msgstr "Giải nghiệm nghệ thuật với hiệu ứng kéo giãn mạnh bề mặt (gốc/nguyên thủy) (Double-Density Relaxation Algorithm)"
+msgstr "Một bộ giải nghiệm mang tính nghệ thuật với các hiệu ứng sức căng bề mặt mạnh (nguyên bản)"
 
 #. :src: bpy.types.SPHFluidSettings.solver:'CLASSICAL'
 msgid "Classical"
@@ -122826,15 +122826,15 @@ msgstr "Số Khung Hình của Lực Đàn Hồi"
 
 #. :src: bpy.types.SPHFluidSettings.spring_frames
 msgid "Create springs for this number of frames since particles birth (0 is always)"
-msgstr "Kiến Tạo lực đàn hồi trong số khung hình này kể từ khi sinh kiến tạo hạt (0 = luôn luôn)"
+msgstr "Kiến tạo lực đàn hồi trong số khung hình này kể từ khi hạt được sinh ra (0 = luôn luôn)"
 
 #. :src: bpy.types.SPHFluidSettings.stiff_viscosity
 msgid "Stiff Viscosity"
-msgstr "Độ sệt của tính nhớt"
+msgstr "Độ Sệt của Tính Nhớt"
 
 #. :src: bpy.types.SPHFluidSettings.stiff_viscosity
 msgid "Creates viscosity for expanding fluid"
-msgstr "Kiến Tạo độ nhớt cho chất lỏng lan tràn"
+msgstr "Kiến tạo độ nhớt cho chất lỏng lan tràn"
 
 #. :src: bpy.types.SPHFluidSettings.stiffness
 msgid "How incompressible the fluid is (speed of sound)"
@@ -122842,11 +122842,11 @@ msgstr "Mức bất khả nén của chất lỏng (tốc độ của âm thanh)
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_density
 msgid "Factor Density"
-msgstr "Tỷ Trọng là Thừa Số"
+msgstr "Hệ Số Mật Độ"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_density
 msgid "Density is calculated as a factor of default density (depends on particle size)"
-msgstr "Tỷ trọng được tính như một thừa số của tỷ trọng mặc định (tùy theo kích thước hạt)"
+msgstr "Mật độ được tính theo hệ số của mật độ mặc định (phụ thuộc vào kích thước hạt)"
 
 #. :src: bpy.types.SPHFluidSettings.use_factor_radius
 msgid "Factor Radius"
