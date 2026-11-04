@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-04 21:26+0000\n"
+"PO-Revision-Date: 2026-11-04 21:28+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -119575,23 +119575,23 @@ msgstr "Hiển thị Chú Thích trong các duyệt trước OpenGL"
 
 #. :src: bpy.types.SoundSequence
 msgid "Sound Sequence"
-msgstr "Dãy Âm Thanh"
+msgstr "Trình Tự Âm Thanh"
 
 #. :src: bpy.types.SoundSequence
 msgid "Sequence strip defining a sound to be played over a period of time"
-msgstr "Đoạn phim xác định một âm thanh được chơi lại qua một giai đoạn thời gian"
+msgstr "Dải trình tự xác định một âm thanh được chơi lại qua một giai đoạn thời gian"
 
 #. :src: bpy.types.SoundSequence.pan
 msgid "Playback panning of the sound (only for Mono sources)"
-msgstr "Chơi lại sự luân chuyển của âm thanh (chỉ cho các nguồn Đơn Kênh (Mono))"
+msgstr "Độ lia của âm thanh khi chơi lại (chỉ cho các nguồn Đơn Kênh (Mono))"
 
 #. :src: bpy.types.SoundSequence.show_waveform
 msgid "Display Waveform"
-msgstr "Hiển Thị Dạng Sóng"
+msgstr "Hiển Thị Hình Sóng"
 
 #. :src: bpy.types.SoundSequence.show_waveform
 msgid "Display the audio waveform inside the strip"
-msgstr "Hiển thị hình sóng âm bên trong đoạn phim"
+msgstr "Hiển thị hình sóng âm bên trong dải"
 
 #. :src: bpy.types.SoundSequence.sound
 msgid "Sound data-block used by this sequence"
@@ -119615,11 +119615,11 @@ msgstr "Phương Pháp Chỉnh Sửa"
 
 #. :src: bpy.types.SequenceColorBalanceData.gain
 msgid "Color balance gain (highlights)"
-msgstr "Khuếch đại cân bằng màu (vùng nêu bật)"
+msgstr "Khuếch đại cân bằng màu (điểm nhấn)"
 
 #. :src: bpy.types.SequenceColorBalanceData.gamma
 msgid "Color balance gamma (midtones)"
-msgstr "Gamma của cân bằng màu (sắc thái ở vùng trung độ (midtones))"
+msgstr "Gamma của cân bằng màu (vùng trung sắc)"
 
 #. :src: bpy.types.SequenceColorBalanceData.invert_gain
 msgid "Inverse Gain"
@@ -119725,11 +119725,11 @@ msgstr "Siêu Ngăn Xếp"
 
 #. :src: bpy.types.SequenceEditor.meta_stack
 msgid "Meta strip stack, last is currently edited meta strip"
-msgstr "Ngăn xếp của siêu đoạn phim, đoạn cuối cùng là siêu đoạn hiện đang biên soạn"
+msgstr "Ngăn xếp của siêu dải, dải cuối cùng là siêu dải hiện đang biên soạn"
 
 #. :src: bpy.types.SequenceEditor.overlay_frame
 msgid "Overlay Offset"
-msgstr "Dịch Chuyển Lớp Lồng"
+msgstr "Dịch Chuyển Vẽ Lồng"
 
 #. :src: bpy.types.SequenceEditor.overlay_frame
 msgid "Number of frames to offset"
@@ -119769,7 +119769,7 @@ msgstr "Toàn Bộ các Trình Tự"
 
 #. :src: bpy.types.SequenceEditor.sequences_all
 msgid "All strips, recursively including those inside metastrips"
-msgstr "Toàn bộ các dải phim - bao gồm toàn bộ các đoạn trong siêu đoạn một cách đệ quy"
+msgstr "Toàn bộ các dải phim - bao gồm toàn bộ các dải trong siêu dải một cách đệ quy"
 
 #. :src: bpy.types.SequenceEditor.show_cache
 #. :src: bpy.types.SpaceDopeSheetEditor.show_cache
@@ -119783,11 +119783,11 @@ msgstr "Trực quan hóa các hình ảnh đã lưu trong bộ nhớ đệm trê
 
 #. :src: bpy.types.SequenceEditor.show_cache_composite
 msgid "Composite Images"
-msgstr "Ghép Ảnh"
+msgstr "Hình Ảnh Tổng Hợp"
 
 #. :src: bpy.types.SequenceEditor.show_cache_composite
 msgid "Visualize cached composite images"
-msgstr "Hiện các ảnh ghép được chứa"
+msgstr "Trực quan hóa các hình ảnh tổng hợp lưu trong bộ nhớ đệm"
 
 #. :src: bpy.types.SequenceEditor.show_cache_final_out
 msgid "Final Images"
@@ -119799,11 +119799,11 @@ msgstr "Trực quan hóa các khung hình hoàn thiện lưu trong bộ nhớ đ
 
 #. :src: bpy.types.SequenceEditor.show_cache_preprocessed
 msgid "Pre-processed Images"
-msgstr "Ảnh Tiền Qúa Trình"
+msgstr "Hình Ảnh Tiền Xử Lý"
 
 #. :src: bpy.types.SequenceEditor.show_cache_preprocessed
 msgid "Visualize cached pre-processed images"
-msgstr "Hiển thị các ảnh tiền qùa trình được chứa"
+msgstr "Trực quan hóa các hình ảnh tiền xử lý lưu trong bộ nhớ đệm"
 
 #. :src: bpy.types.SequenceEditor.show_cache_raw
 msgid "Raw Images"
@@ -119816,7 +119816,7 @@ msgstr "Trực quan hóa các hình ảnh thô/gốc lưu trong bộ nhớ đệ
 #. :src: bpy.types.SequenceEditor.show_overlay_frame
 #. :src: bpy.types.SpaceSequenceEditor.show_overlays
 msgid "Show Overlay"
-msgstr "Hiển Thị Lớp Lồng"
+msgstr "Hiển Thị Vẽ Lồng"
 
 #. :src: bpy.types.SequenceEditor.show_overlay_frame
 msgid "Partial overlay on top of the sequencer with a frame offset"
@@ -119828,19 +119828,19 @@ msgstr "Lưu bản Kết Thúc trong Bộ Nhớ Đệm"
 
 #. :src: bpy.types.SequenceEditor.use_cache_final
 msgid "Cache final image for each frame"
-msgstr "Lưu các hình ảnh kết thúc trong bộ nhớ đệm"
+msgstr "Lưu hình ảnh kết thúc của mỗi khung hình vào bộ nhớ đệm"
 
 #. :src: bpy.types.SequenceEditor.use_cache_preprocessed
 msgid "Cache Pre-processed"
-msgstr "Chứa Tiền Qúa Trình"
+msgstr "Lưu Hình Ảnh Tiền Xử Lý trong Bộ Nhớ Đệm"
 
 #. :src: bpy.types.SequenceEditor.use_cache_preprocessed
 msgid "Cache pre-processed images, for faster tweaking of effects at the cost of memory usage"
-msgstr "Chứa các ảnh tiền qúa trình, cho chỉnh các hiệu ứng nhanh hơn nhưng dùng bộ nhớ nhiều hơn"
+msgstr "Lưu các hình ảnh đã tiền xử lý trong bộ nhớ đệm, để hiệu chỉnh các hiệu ứng nhanh hơn, tuy sẽ tiêu tốn bộ nhớ nhiều hơn"
 
 #. :src: bpy.types.SequenceEditor.use_overlay_frame_lock
 msgid "Overlay Lock"
-msgstr "Khóa Lớp Lồng"
+msgstr "Khóa Vẽ Lồng"
 
 #. :src: bpy.types.SequenceEditor.use_prefetch
 msgid "Prefetch Frames"
@@ -119888,7 +119888,7 @@ msgstr "Chiều rộng ban đầu của hình ảnh"
 
 #. :src: bpy.types.SequenceElements
 msgid "Collection of SequenceElement"
-msgstr "Tập Hợp các Yếu Tố của Trình Tự"
+msgstr "Tập hợp các Phần Tử của Trình Tự"
 
 #. :src: bpy.types.SequenceModifier
 msgid "Modifier for sequence strip"
@@ -119909,7 +119909,7 @@ msgstr "Dải phim được sử dụng làm nguồn màn chắn lọc cung cấ
 
 #. :src: bpy.types.SequenceModifier.input_mask_type
 msgid "Mask Input Type"
-msgstr "Thể Loại Màn Chắn Cung Cấp"
+msgstr "Thể Loại Màn Chắn Lọc Cung Cấp"
 
 #. :src: bpy.types.SequenceModifier.input_mask_type
 msgid "Type of input data used for mask"
@@ -119929,15 +119929,15 @@ msgstr "Thời Gian của Màn Chắn Lọc"
 
 #. :src: bpy.types.SequenceModifier.mask_time
 msgid "Time to use for the Mask animation"
-msgstr "Thời điểm sử dụng hoạt họa Màn Chắn Lọc"
+msgstr "Thời gian sử dụng cho hoạt họa của Màn Chắn Lọc"
 
 #. :src: bpy.types.SequenceModifier.mask_time:'RELATIVE'
 msgid "Mask animation is offset to start of strip"
-msgstr "Hoạt họa Màn Chắn Lọc nằm lệch với điểm đầu của đoạn phim"
+msgstr "Hoạt họa của màn chắn lọc được dịch chuyển tới điểm đầu của dải"
 
 #. :src: bpy.types.SequenceModifier.mask_time:'ABSOLUTE'
 msgid "Mask animation is in sync with scene frame"
-msgstr "Hoạt họa Màn Chắn Lọc đồng hành với khung hình trong cảnh"
+msgstr "Hoạt họa màn chắn lọc đồng bộ với khung hình trong cảnh"
 
 #. :src: bpy.types.SequenceModifier.mute
 msgid "Mute this modifier"
@@ -119949,7 +119949,7 @@ msgstr "Chặn/Tắt sắp đặt mở rộng cho bộ điều chỉnh"
 
 #. :src: bpy.types.BrightContrastModifier
 msgid "Bright/contrast modifier data for sequence strip"
-msgstr "Dữ liệu của bộ điều chỉnh độ (sáng/tương phản) cho dải trình tự"
+msgstr "Dữ liệu của bộ điều chỉnh Độ Sáng/Tương Phản cho dải trình tự"
 
 #. :src: bpy.types.BrightContrastModifier.bright
 #: source/blender/nodes/composite/nodes/node_composite_brightness.cc:19
@@ -119984,7 +119984,7 @@ msgstr "Ánh Xạ Đường Cong"
 
 #. :src: bpy.types.HueCorrectModifier
 msgid "Hue correction modifier for sequence strip"
-msgstr "Bộ điều chỉnh sắc màu cho dải trình tự"
+msgstr "Bộ điều chỉnh Sắc Thái cho dải trình tự"
 
 #. :src: bpy.types.SequencerTonemapModifierData
 msgid "Tone mapping modifier"
@@ -120000,7 +120000,7 @@ msgstr "Bộ điều chỉnh cân bằng trắng cho dải trình tự"
 
 #. :src: bpy.types.WhiteBalanceModifier.white_value
 msgid "White Value"
-msgstr "Giá trị màu trắng"
+msgstr "Giá Trị Màu Trắng"
 
 #. :src: bpy.types.WhiteBalanceModifier.white_value
 msgid "This color defines white in the strip"
@@ -120016,7 +120016,7 @@ msgstr "Bộ sưu tập các bộ điều chỉnh dải"
 
 #. :src: bpy.types.SequenceProxy
 msgid "Sequence Proxy"
-msgstr "Đại Diện của Trình Tự"
+msgstr "Bản Đại Diện của Trình Tự"
 
 #. :src: bpy.types.SequenceProxy
 msgid "Proxy parameters for a sequence strip"
@@ -120040,7 +120040,7 @@ msgstr "Kiến dựng bản đại diện với độ phân giải 75%"
 
 #. :src: bpy.types.SequenceProxy.filepath
 msgid "Location of custom proxy file"
-msgstr "Vị trí của tập tin đại diện tùy chọn"
+msgstr "Vị trí của tập tin đại diện tùy chỉnh"
 
 #. :src: bpy.types.SequenceProxy.quality
 msgid "Quality of proxies to build"
@@ -120068,15 +120068,15 @@ msgstr "Viết đè lên các tập tin đại diện đang tồn tại khi ki�
 
 #. :src: bpy.types.SequenceProxy.use_proxy_custom_directory
 msgid "Use a custom directory to store data"
-msgstr "Dùng thư mục tùy chọn để lưu trữ dữ liệu"
+msgstr "Sử dụng thư mục tùy chỉnh để lưu trữ dữ liệu"
 
 #. :src: bpy.types.SequenceProxy.use_proxy_custom_file
 msgid "Proxy Custom File"
-msgstr "Tập Tin Đại Diện Tùy Chọn"
+msgstr "Tập Tin Đại Diện Tùy Chỉnh"
 
 #. :src: bpy.types.SequenceProxy.use_proxy_custom_file
 msgid "Use a custom file to read proxy data from"
-msgstr "Dùng một tập tin tùy chọn để đọc dữ liệu đại diện"
+msgstr "Sử dụng một tập tin tùy chỉnh để đọc dữ liệu đại diện"
 
 #. :src: bpy.types.SequenceTimelineChannel.lock
 msgid "Lock channel"
@@ -120368,7 +120368,7 @@ msgstr "Tập Hợp các Trình Tự"
 
 #. :src: bpy.types.ShaderFx
 msgid "Effect affecting the grease pencil object"
-msgstr "Hiệu ứng được ảnh hưởng đối tượng bút sáp"
+msgstr "Hiệu ứng tác động đến đối tượng Bút Chì Dầu"
 
 #. :src: bpy.types.ShaderFx.name
 msgid "Effect name"
@@ -120396,7 +120396,7 @@ msgstr "Hiệu Ứng Nhòe Mờ Gauss"
 
 #. :src: bpy.types.ShaderFxBlur
 msgid "Gaussian Blur effect"
-msgstr "Hiệu Ứng Nhòe Mờ Gauss"
+msgstr "Hiệu ứng Nhòe Mờ Gauss"
 
 #. :src: bpy.types.ShaderFxBlur.rotation
 #. :src: bpy.types.ShaderFxGlow.rotation
@@ -120419,7 +120419,7 @@ msgstr "Sử Dụng Độ Sâu Trường Ảnh"
 
 #. :src: bpy.types.ShaderFxBlur.use_dof_mode
 msgid "Blur using camera depth of field"
-msgstr "Làm Nhòe Mờ dùng độ sâu trường ảnh của máy quay phim"
+msgstr "Làm nhòe mờ dùng độ sâu trường ảnh của máy quay phim"
 
 #. :src: bpy.types.ShaderFxColorize
 msgid "Colorize Effect"
@@ -120480,7 +120480,7 @@ msgstr "Đảo chiều hình ảnh theo chiều ngang"
 
 #. :src: bpy.types.ShaderFxFlip.use_flip_y
 msgid "Flip image vertically"
-msgstr "Đảo chiều hình ảnh theo chiều Dọc"
+msgstr "Đảo chiều hình ảnh theo chiều dọc"
 
 #. :src: bpy.types.ShaderFxGlow
 msgid "Glow Effect"
