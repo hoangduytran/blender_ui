@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-04 01:00+0000\n"
+"PO-Revision-Date: 2026-11-04 01:01+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -121037,7 +121037,7 @@ msgstr "Ma Trận Phối Cảnh"
 
 #. :src: bpy.types.RegionView3D.perspective_matrix
 msgid "Current perspective matrix (``window_matrix * view_matrix``)"
-msgstr "Ma trận phối cảnh hiện tại (window_matrix [\"ma trận cửa sổ\"] * view_matrix [\"ma trận góc nhìn\"])"
+msgstr "Ma trận phối cảnh hiện tại (``window_matrix [ma trận cửa sổ] * view_matrix [ma trận góc nhìn]``)"
 
 #. :src: bpy.types.RegionView3D.show_sync_view
 msgid "Sync Zoom/Pan"
@@ -121106,7 +121106,7 @@ msgstr "Xoay Chiều Góc Nhìn"
 #. :src: bpy.types.RegionView3D.view_rotation
 #. :src: bpy.types.View3DCursor.rotation_quaternion
 msgid "Rotation in quaternions (keep normalized)"
-msgstr "Xoay chiều kiểu Quatenion (giữ bình thường hóa)"
+msgstr "Xoay chiều kiểu quaternion (giữ bình thường hóa)"
 
 #. :src: bpy.types.RegionView3D.window_matrix
 msgid "Window Matrix"
