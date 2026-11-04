@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-04 23:35+0000\n"
+"PO-Revision-Date: 2026-11-04 23:37+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -138773,7 +138773,7 @@ msgstr "Hình Xuyến"
 #: scripts/startup/bl_operators/anim.py:340
 #, python-format
 msgid "Removed %d empty and/or fake-user only Actions"
-msgstr "Đã xóa %d Hành Động trống và/hoặc chỉ có Người Dùng Giả"
+msgstr "Đã xóa %d Hành Động trống và/hoặc chỉ có người dùng giả"
 
 #: scripts/startup/bl_operators/anim.py:286
 msgid "Nothing to bake"
@@ -138782,17 +138782,17 @@ msgstr "Không có gì để nướng cả"
 #: scripts/startup/bl_operators/anim.py:425
 #, python-format
 msgid "Complete report available on '%s' text datablock"
-msgstr "Toàn biên bản ở trên cực dữ liệu văn bản '%s'"
+msgstr "Báo cáo đầy đủ có trong khối dữ liệu văn bản '%s'"
 
 #: scripts/startup/bl_operators/anim.py:117
 #, python-format
 msgid "Could not find material or light using Shader Node Tree - %s"
-msgstr "Không tìm được vật liệu hoặc đèn đang dùng Cây Giao Điểm Bộ Tô Sắc - %s"
+msgstr "Không tìm thấy nguyên vật liệu hoặc đèn nào sử dụng Cây Nút Tô Bóng - %s"
 
 #: scripts/startup/bl_operators/anim.py:126
 #, python-format
 msgid "Could not find scene using Compositor Node Tree - %s"
-msgstr "Không tìm được cảnh đang dùng Cây Giao Điểm Bộ Ghép - %s"
+msgstr "Không tìm thấy cảnh nào sử dụng Cây Nút Tổng Hợp - %s"
 
 #: scripts/startup/bl_operators/assets.py:102
 msgid "This asset is stored in the current blend file"
@@ -138851,12 +138851,12 @@ msgstr "Một số chuỗi văn bản đã được sửa chữa, chớ quên l�
 #: scripts/startup/bl_operators/file.py:127
 #, python-format
 msgid "Previews generation process failed for file '%s'!"
-msgstr "Qúa trình chế tạo duyệt trước bị thất bại cho tập tin '%s'!"
+msgstr "Quá trình sinh tạo duyệt trước cho tập tin '%s' đã thất bại!"
 
 #: scripts/startup/bl_operators/file.py:238
 #, python-format
 msgid "Previews clear process failed for file '%s'!"
-msgstr "Qúa trình xóa duyệt trước bị thất bại cho tập tin '%s'!"
+msgstr "Quá trình xóa duyệt trước cho tập tin '%s' đã thất bại!"
 
 #: scripts/startup/bl_operators/freestyle.py:58
 #, fuzzy
@@ -138865,7 +138865,7 @@ msgstr "Chưa đặt máy quay phim hoạt động"
 
 #: scripts/startup/bl_operators/freestyle.py:68
 msgid "Unexpected modifier type: "
-msgstr "Loại bộ điều chỉnh bất ngờ: "
+msgstr "Thể loại bộ điều chỉnh không mong đợi: "
 
 #: scripts/startup/bl_operators/freestyle.py:63
 msgid "Target object not specified"
@@ -138883,7 +138883,7 @@ msgstr "Đường dẫn hình ảnh chưa được ấn định"
 #: scripts/startup/bl_operators/image.py:56
 #, python-format
 msgid "Image path %r not found, image may be packed or unsaved"
-msgstr "Không tìm được đường dẫn hình ảnh '%r', có lẽ hình ảnh đã bị gói lại hay chưa được lưu"
+msgstr "Không tìm thấy đường dẫn hình ảnh %r; hình ảnh có thể đã được đóng gói hoặc chưa được lưu"
 
 #: scripts/startup/bl_operators/image.py:85
 msgid "Image is packed, unpack before editing"
@@ -138900,7 +138900,7 @@ msgstr "Không tìm được hình ảnh '%s'"
 
 #: scripts/startup/bl_operators/image.py:68
 msgid "Image editor could not be launched, ensure that the path in User Preferences > File is valid, and Blender has rights to launch it"
-msgstr "Không được khởi động trình biên soạn hình ảnh, làm chắc đường dẫn trong Tùy Chọn Người Dùng > Tập tin hợp lệ, và Blender có quyển để khởi động nó"
+msgstr "Không thể khởi động trình biên soạn hình ảnh. Hãy đảm bảo rằng đường dẫn trong Cài Đặt Sở Thích > Đường Dẫn Tập Tin là hợp lệ, và Blender có quyền thi hành nó"
 
 #: scripts/startup/bl_operators/image.py:81
 msgid "Context incorrect, image not found"
@@ -138909,12 +138909,12 @@ msgstr "Không đúng ngữ cảnh. Không tìm thấy hình ảnh"
 #: scripts/startup/bl_operators/mesh.py:168
 #, python-format
 msgid "%d mesh(es) with no active UV layer, %d duplicates found in %d mesh(es), mirror may be incomplete"
-msgstr "%d mạng lưới không có lớp UV hoạt động, tìm được %d bản sao trong %d mạng lưới, có lẽ gương bị thiếu"
+msgstr "%d khung lưới không có tầng UV đang hoạt động, tìm thấy %d bản sao trùng lặp trong %d khung lưới, phản chiếu đối xứng có thể chưa hoàn chỉnh"
 
 #: scripts/startup/bl_operators/mesh.py:175
 #, python-format
 msgid "%d mesh(es) with no active UV layer"
-msgstr "%d mạng lưới không có lớp UV hoạt động"
+msgstr "%d khung lưới không có tầng UV đang hoạt động"
 
 #: scripts/startup/bl_operators/mesh.py:179
 #, python-format
@@ -138932,7 +138932,7 @@ msgstr "Không tìm thấy có máy quay phim nào"
 
 #: scripts/startup/bl_operators/object.py:478
 msgid "Other object is not a mesh"
-msgstr "Đối tượng kia không phải là mạng lưới"
+msgstr "Đối tượng còn lại không phải là khung lưới"
 
 #: scripts/startup/bl_operators/object.py:482
 msgid "Other object has no shape key"
@@ -138941,7 +138941,7 @@ msgstr "Đối tượng kia không có hình mẫu"
 #: scripts/startup/bl_operators/object.py:510
 #, python-format
 msgid "Object: %s, Mesh: '%s' has no UVs"
-msgstr "Vật Thê: %s, Mạng Lượi: '%s' không có UV"
+msgstr "Đối Tượng: %s, Khung Lưới: '%s' không có UV"
 
 #: scripts/startup/bl_operators/object.py:127
 msgid "Active camera is not in this scene"
@@ -138950,7 +138950,7 @@ msgstr "Máy quay đang hoạt động không nằm trong cảnh này"
 #: scripts/startup/bl_operators/object.py:367
 #, python-format
 msgid "Skipping '%s', not a mesh"
-msgstr "Bỏ qua '%s', không phải là mạng lưới"
+msgstr "Bỏ qua '%s', không phải là khung lưới"
 
 #: scripts/startup/bl_operators/object.py:372
 #, python-format
@@ -138964,7 +138964,7 @@ msgstr "Mong đợi sự tồn tại của một đối tượng khung lưới k
 #: scripts/startup/bl_operators/object.py:792
 #, python-format
 msgid "No animation data to convert on object: %r"
-msgstr "Đối tượng không có dữ liệu hoạt hình để biến đổi: %r"
+msgstr "Không có dữ liệu hoạt họa để chuyển đổi trên đối tượng: %r"
 
 #: scripts/startup/bl_operators/object.py:289
 msgid "Modifiers cannot be added to object: "
