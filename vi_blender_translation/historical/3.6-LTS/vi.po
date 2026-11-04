@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-04 22:37+0000\n"
+"PO-Revision-Date: 2026-11-04 22:39+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -132842,7 +132842,7 @@ msgstr "Nguồn sáng sử dụng cho bố trí ánh sáng Studio trong chế đ
 
 #. :src: bpy.types.UserSolidLight.diffuse_color
 msgid "Color of the light's diffuse highlight"
-msgstr "Màu của ánh sáng cho các điểm nhấn khuếch xạ nổi bật"
+msgstr "Màu của điểm nhấn khuếch tán của nguồn sáng"
 
 #. :src: bpy.types.UserSolidLight.direction
 msgid "Direction that the light is shining"
@@ -132866,23 +132866,23 @@ msgstr "Màu Đỉnh"
 
 #. :src: bpy.types.VertColors
 msgid "Collection of sculpt vertex colors"
-msgstr "Sưu tập của màu đỉnh khắc"
+msgstr "Bộ sưu tập các Màu Điểm Đỉnh Điêu Khắc"
 
 #. :src: bpy.types.VertColors.active
 msgid "Active Sculpt Vertex Color Layer"
-msgstr "Lớp Màu Đỉnh Khắc Hoạt Động"
+msgstr "Tầng Màu Điểm Đỉnh Điêu Khắc đang Hoạt Động"
 
 #. :src: bpy.types.VertColors.active
 msgid "Active sculpt vertex color layer"
-msgstr "Lớp của màu đỉnh khắc hoạt động"
+msgstr "Tầng màu điểm đỉnh điêu khắc đang hoạt động"
 
 #. :src: bpy.types.VertColors.active_index
 msgid "Active Sculpt Vertex Color Index"
-msgstr "Chỉ Số Màu Đỉnh Khắc Hoạt Động"
+msgstr "Chỉ Số Màu Điểm Đỉnh Điêu Khắc đang Hoạt Động"
 
 #. :src: bpy.types.VertColors.active_index
 msgid "Active sculpt vertex color index"
-msgstr "Chỉ số của màu đỉnh khắc hoạt động"
+msgstr "Chỉ số màu điểm đỉnh điêu khắc đang hoạt động"
 
 #. :src: bpy.types.VertexFloatProperties
 msgid "Vertex Float Properties"
@@ -132898,7 +132898,7 @@ msgstr "Số mã về chỉ số của nhóm điểm đỉnh"
 
 #. :src: bpy.types.VertexGroup.lock_weight
 msgid "Maintain the relative weights for the group"
-msgstr "Duy trì trọng lượng tương đối của nhóm"
+msgstr "Duy trì trọng số tương đối của nhóm"
 
 #. :src: bpy.types.VertexGroups
 msgid "Collection of vertex groups"
@@ -132946,11 +132946,11 @@ msgstr "Sắp Đặt về Vẽ Lồng trong Góc Nhìn 3D"
 
 #. :src: bpy.types.View3DOverlay.backwire_opacity
 msgid "Backwire Opacity"
-msgstr "Độ Đục Sợi Dây Hậu"
+msgstr "Độ Đục của Đường Khung Lưới Phía Sau"
 
 #. :src: bpy.types.View3DOverlay.backwire_opacity
 msgid "Opacity when rendering transparent wires"
-msgstr "Độ đục khi kết xuất sợi dây trong suốt"
+msgstr "Độ đục khi kết xuất các đường khung lưới trong suốt"
 
 #. :src: bpy.types.View3DOverlay.bone_wire_alpha
 msgid "Bone Wireframe Opacity"
@@ -132978,7 +132978,7 @@ msgstr "Phai mờ dần độ đục các tầng lớp Bút Chì Dầu ngoại t
 
 #. :src: bpy.types.View3DOverlay.gpencil_fade_objects
 msgid "Fade factor"
-msgstr "Hệ Số phai Mờ Dần"
+msgstr "Hệ số phai mờ dần"
 
 #. :src: bpy.types.View3DOverlay.gpencil_grid_opacity
 msgid "Canvas grid opacity"
@@ -133043,15 +133043,15 @@ msgstr ""
 
 #. :src: bpy.types.View3DOverlay.sculpt_mode_face_sets_opacity
 msgid "Sculpt Face Sets Opacity"
-msgstr "Điêu khắc: Độ đục của Tập Hợp Mặt"
+msgstr "Điêu Khắc: Độ Đục của Tập Hợp Mặt"
 
 #. :src: bpy.types.View3DOverlay.sculpt_mode_mask_opacity
 msgid "Sculpt Mask Opacity"
-msgstr "Điêu Khắc: Độ đục Màn Chắn Lọc"
+msgstr "Điêu Khắc: Độ Đục Màn Chắn Lọc"
 
 #. :src: bpy.types.View3DOverlay.show_axis_x
 msgid "Display X Axis"
-msgstr "Hiển Thị Trục-X"
+msgstr "Hiển Thị Trục X"
 
 #. :src: bpy.types.View3DOverlay.show_axis_x
 msgid "Show the X axis line"
@@ -133127,7 +133127,7 @@ msgstr "Hiển Thị Sắc Nhọn"
 
 #. :src: bpy.types.View3DOverlay.show_edge_sharp
 msgid "Display sharp edges, used with the Edge Split modifier"
-msgstr "Hiển thị các cạnh sắc nhọn, dùng với bộ điều chỉnh Phân Cạnh"
+msgstr "Hiển thị các cạnh sắc nhọn, dùng với bộ điều chỉnh Phân Tách Cạnh"
 
 #. :src: bpy.types.View3DOverlay.show_edges
 msgid "Display Edges"
@@ -133173,7 +133173,7 @@ msgstr "Bổ Sung"
 
 #. :src: bpy.types.View3DOverlay.show_extras
 msgid "Object details, including empty wire, cameras and other visual guides"
-msgstr "Chi tiết đối tượng, bao gồm mạch lưới trống/rỗng, máy quay phim và các đường trợ giúp trực quan"
+msgstr "Chi tiết đối tượng, bao gồm mạch lưới của các đối tượng trống rỗng, máy quay phim và các đường trợ giúp trực quan"
 
 #. :src: bpy.types.View3DOverlay.show_face_center
 msgid "Display Face Center"
@@ -133250,7 +133250,7 @@ msgstr "Hiện Đường Đồng Mức Quyền Lượng"
 
 #. :src: bpy.types.View3DOverlay.show_look_dev
 msgid "HDRI Preview"
-msgstr "Đự Khán HDRI"
+msgstr "Duyệt Trước HDRI"
 
 #. :src: bpy.types.View3DOverlay.show_look_dev
 msgid "Show HDRI preview spheres"
@@ -133278,7 +133278,7 @@ msgstr "Hiển thị dấu chấm tọa độ gốc ở trung tâm đối tượ
 
 #. :src: bpy.types.View3DOverlay.show_onion_skins
 msgid "Show the Onion Skinning Overlay"
-msgstr "Hiển Thị Lớp Bóc Vỏ Hành"
+msgstr "Hiển thị Lớp Vẽ Lồng Bóc Vỏ Hành"
 
 #. :src: bpy.types.View3DOverlay.show_ortho_grid
 msgid "Display Grid"
@@ -133346,7 +133346,7 @@ msgstr ""
 
 #. :src: bpy.types.View3DOverlay.show_split_normals
 msgid "Display Split Normals"
-msgstr "Hiển Thị Pháp Tuyến Chẻ"
+msgstr "Hiển Thị Pháp Tuyến Tách Phân"
 
 #. :src: bpy.types.View3DOverlay.show_split_normals
 msgid "Display vertex-per-face normals as lines"
@@ -133358,7 +133358,7 @@ msgstr "Hiển thị văn bản vẽ lồng thông tin thống kê về cảnh"
 
 #. :src: bpy.types.View3DOverlay.show_statvis
 msgid "Stat Vis"
-msgstr "Thống Kê"
+msgstr "Trực Quan Hóa Thống Kê"
 
 #. :src: bpy.types.View3DOverlay.show_statvis
 msgid "Display statistical information about the mesh"
@@ -133386,11 +133386,11 @@ msgstr ""
 
 #. :src: bpy.types.View3DOverlay.show_weight
 msgid "Show Weights"
-msgstr "Hiển Thị Trọng Lượng"
+msgstr "Hiển Thị Trọng Số"
 
 #. :src: bpy.types.View3DOverlay.show_weight
 msgid "Display weights in editmode"
-msgstr "Hiển thị trọng lượng trong Chế Độ Biên Soạn"
+msgstr "Hiển thị trọng số trong chế độ biên soạn"
 
 #. :src: bpy.types.View3DOverlay.show_wireframes
 msgid "Show face edges wires"
@@ -133398,11 +133398,11 @@ msgstr "Hiển thị các cạnh mạch lưới của mặt"
 
 #. :src: bpy.types.View3DOverlay.show_wpaint_contours
 msgid "Show Weight Contours"
-msgstr "Hiển Thị Đường Viền Vùng Trọng Lượng"
+msgstr "Hiển Thị Đường Viền Vùng Trọng Số"
 
 #. :src: bpy.types.View3DOverlay.show_wpaint_contours
 msgid "Show contour lines formed by points with the same interpolated weight"
-msgstr "Hiển thị các đường viền công-tua được hình thành bởi các điểm với trọng lượng nội suy tương đồng"
+msgstr "Hiển thị các đường viền công-tua hình thành từ các điểm có cùng trọng số nội suy"
 
 #. :src: bpy.types.View3DOverlay.show_xray_bone
 msgid "Show Bone X-Ray"
@@ -133410,7 +133410,7 @@ msgstr "Hiển Thị Xương X-Quang"
 
 #. :src: bpy.types.View3DOverlay.show_xray_bone
 msgid "Show the bone selection overlay"
-msgstr "Hiển thị lớp vẽ lựa chọn xương"
+msgstr "Hiển thị lớp vẽ lồng lựa chọn xương"
 
 #. :src: bpy.types.View3DOverlay.texture_paint_mode_opacity
 #. :src: bpy.types.View3DOverlay.vertex_paint_mode_opacity
@@ -133420,7 +133420,7 @@ msgstr "Độ Đục của Khuôn-In Chắn Lọc"
 #. :src: bpy.types.View3DOverlay.texture_paint_mode_opacity
 #. :src: bpy.types.View3DOverlay.vertex_paint_mode_opacity
 msgid "Opacity of the texture paint mode stencil mask overlay"
-msgstr "Độ Đục của lớp vẽ lồng khuôn in chắn lọc trong chế độ sơn chất liệu"
+msgstr "Độ đục của lớp vẽ lồng khuôn in chắn lọc trong chế độ sơn chất liệu"
 
 #. :src: bpy.types.View3DOverlay.use_debug_freeze_view_culling
 msgid "Freeze Culling"
@@ -133476,7 +133476,7 @@ msgstr "Sử Dụng Khung Lưới Đồ Thị"
 
 #. :src: bpy.types.View3DOverlay.use_gpencil_grid
 msgid "Display a grid over grease pencil paper"
-msgstr "Hiển thị một đồ thị trên giấy bút sáp"
+msgstr "Hiển thị một khung lưới đồ thị trên giấy bút chì dầu"
 
 #. :src: bpy.types.View3DOverlay.use_gpencil_multiedit_line_only
 msgid "Lines Only"
@@ -133530,11 +133530,11 @@ msgstr ""
 
 #. :src: bpy.types.View3DOverlay.weight_paint_mode_opacity
 msgid "Weight Paint Opacity"
-msgstr "Độ Đục của Sơn Trọng Lượng"
+msgstr "Độ Đục của Sơn Trọng Số"
 
 #. :src: bpy.types.View3DOverlay.weight_paint_mode_opacity
 msgid "Opacity of the weight paint mode overlay"
-msgstr "Độ đục của lớp vẽ chế độ sơn trọng lượng"
+msgstr "Độ Đục của lớp vẽ lồng chế độ sơn trọng số"
 
 #. :src: bpy.types.View3DOverlay.wireframe_opacity
 msgid "Wireframe Opacity"
@@ -133550,11 +133550,11 @@ msgstr "Ngưỡng của Mạch Lưới"
 
 #. :src: bpy.types.View3DOverlay.wireframe_threshold
 msgid "Adjust the angle threshold for displaying edges (1.0 for all)"
-msgstr "Điều chỉnh giới hạn góc độ cho các cạnh đang hiển thị (1.0 để làm toàn bộ)"
+msgstr "Điều chỉnh ngưỡng góc độ để hiển thị các cạnh (1.0 để hiển thị toàn bộ)"
 
 #. :src: bpy.types.View3DOverlay.xray_alpha_bone
 msgid "Opacity to use for bone selection"
-msgstr "Độ đục để sử dụng cho xương lựa chọn"
+msgstr "Độ đục dùng cho việc lựa chọn xương"
 
 #. :src: bpy.types.View3DShading
 msgid "3D View Shading Settings"
@@ -133594,7 +133594,7 @@ msgstr "Phong Cách"
 
 #. :src: bpy.types.View3DShading.background_type:'THEME'
 msgid "Use the theme for background color"
-msgstr "Dùng định nghĩa trong cấu hình kiểu mẫu của hệ thống làm màu của nền"
+msgstr "Sử dụng kiểu mẫu cho màu nền"
 
 #. :src: bpy.types.View3DShading.background_type:'WORLD'
 #. :src: bpy.types.View3DShading.cavity_type:'WORLD'
@@ -133637,7 +133637,7 @@ msgstr "Phương pháp hiển thị chuyển sắc của khe hốc"
 
 #. :src: bpy.types.View3DShading.cavity_type:'WORLD'
 msgid "Cavity shading computed in world space, useful for larger-scale occlusion"
-msgstr "Chuyển sắc của các khe hốc, được tính toán trong không gian thế giới, hữu ích cho sự che khuất đi ở quy mô lớn hơn"
+msgstr "Tô bóng khe hốc, được tính toán trong không gian thế giới, hữu ích cho sự che khuất ở quy mô lớn hơn"
 
 #. :src: bpy.types.View3DShading.cavity_type:'SCREEN'
 #, fuzzy
@@ -133685,7 +133685,7 @@ msgstr "Hiển thị màu của đối tượng"
 #. :src: bpy.types.View3DShading.color_type:'RANDOM'
 #. :src: bpy.types.View3DShading.wireframe_color_type:'RANDOM'
 msgid "Show random object color"
-msgstr "Hiển thị màu của đối tượng ngẫu nhiên"
+msgstr "Hiển thị màu ngẫu nhiên của đối tượng"
 
 #. :src: bpy.types.View3DShading.color_type:'VERTEX'
 #. :src: bpy.types.View3DShading.wireframe_color_type:'VERTEX'
@@ -133727,7 +133727,7 @@ msgstr "Hiển thị dùng ánh sáng studio"
 
 #. :src: bpy.types.View3DShading.light:'MATCAP'
 msgid "Display using matcap material and lighting"
-msgstr "Hiển thị dùng chất liệu matcap và bố trí ánh sáng"
+msgstr "Hiển thị dùng nguyên vật liệu MatCap và bố trí ánh sáng"
 
 #. :src: bpy.types.View3DShading.light:'FLAT'
 msgid "Display using flat lighting"
@@ -133751,7 +133751,7 @@ msgstr "Ánh Sáng Khuếch Tán"
 
 #. :src: bpy.types.View3DShading.render_pass:'SPECULAR_LIGHT'
 msgid "Specular Light"
-msgstr "Đèn Cao Quang"
+msgstr "Ánh Sáng Phản Xạ Chuẩn"
 
 #. :src: bpy.types.View3DShading.render_pass:'VOLUME_LIGHT'
 #. :src: bpy.types.ViewLayerEEVEE.use_pass_volume_direct
@@ -133788,7 +133788,7 @@ msgstr "Độ Đậm của Bóng Tối"
 
 #. :src: bpy.types.View3DShading.shadow_intensity
 msgid "Darkness of shadows"
-msgstr "Độ Đậm của Bóng Tối"
+msgstr "Độ đậm của bóng tối"
 
 #. :src: bpy.types.View3DShading.show_cavity
 #: scripts/startup/bl_ui/properties_paint_common.py:960
@@ -133845,19 +133845,19 @@ msgstr "Độ Đục của Thế Giới"
 
 #. :src: bpy.types.View3DShading.studiolight_background_alpha
 msgid "Show the studiolight in the background"
-msgstr "Hiển thị ánh sáng xưởng phim (studiolight) trên nền"
+msgstr "Hiển thị ánh sáng studio (studiolight) trên nền"
 
 #. :src: bpy.types.View3DShading.studiolight_background_blur
 msgid "Blur the studiolight in the background"
-msgstr "Làm Nhòe Mờ ánh sáng studiolight ở nền"
+msgstr "Làm nhòe mờ ánh sáng studio ở nền"
 
 #. :src: bpy.types.View3DShading.studiolight_intensity
 msgid "Strength of the studiolight"
-msgstr "Cường độ ánh sáng studiolight"
+msgstr "Cường độ ánh sáng studio"
 
 #. :src: bpy.types.View3DShading.studiolight_rotate_z
 msgid "Studiolight Rotation"
-msgstr "Xoay Chiều Ánh Sáng Studiolight"
+msgstr "Xoay Chiều Ánh Sáng Studio"
 
 #. :src: bpy.types.View3DShading.studiolight_rotate_z
 msgid "Rotation of the studiolight around the Z-Axis"
@@ -133895,7 +133895,7 @@ msgstr "Sử dụng độ sâu trường ảnh trong cổng nhìn, dùng các gi
 #. :src: bpy.types.View3DShading.use_scene_lights
 #. :src: bpy.types.View3DShading.use_scene_lights_render
 msgid "Scene Lights"
-msgstr "Ánh Sáng của Cảnh"
+msgstr "Đèn của Cảnh"
 
 #. :src: bpy.types.View3DShading.use_scene_lights
 #. :src: bpy.types.View3DShading.use_scene_lights_render
