@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 05:28+0000\n"
+"PO-Revision-Date: 2026-11-05 05:30+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -143538,12 +143538,12 @@ msgstr "Các Hiệu Ứng Năng Động"
 #: source/blender/editors/gpencil/gpencil_interpolate.c:756
 #: source/blender/editors/gpencil/gpencil_interpolate.c:1248
 msgid "Cannot find valid keyframes to interpolate (Breakdowns keyframes are not allowed)"
-msgstr "/Không thể tìm bức ảnh mẫu hợp lệ để suy nội (không cho dùng hạ bức ảnh mẫu)"
+msgstr "Không thể tìm thấy khung khóa hợp lệ để nội suy (không cho phép sử dụng các khung khóa trung gian)"
 
 #: source/blender/editors/gpencil/gpencil_interpolate.c:764
 #: source/blender/editors/gpencil/gpencil_interpolate.c:1256
 msgid "Cannot interpolate in curve edit mode"
-msgstr "Không thể suy nội trong chế độ biên tập"
+msgstr "Không thể nội suy trong chế độ biên soạn đường cong"
 
 #: source/blender/editors/gpencil/gpencil_interpolate.c:1355
 msgid "Custom interpolation curve does not exist"
@@ -143555,12 +143555,12 @@ msgstr "Dự tính rằng khung hình hiện tại là một khung trung gian"
 
 #: source/blender/editors/gpencil/gpencil_merge.c:590
 msgid "Nothing to merge"
-msgstr "Không có gì để gồm"
+msgstr "Không có gì để hợp nhất"
 
 #: source/blender/editors/gpencil/gpencil_merge.c:585
 #, python-format
 msgid "Merged %d materials of %d"
-msgstr "Đã gồm các vật liệu %d của %d"
+msgstr "Đã hợp nhất %d nguyên vật liệu trong tổng số %d"
 
 #: source/blender/editors/gpencil/gpencil_mesh.cc:183
 msgid "No valid object selected"
@@ -143569,7 +143569,7 @@ msgstr "Chưa chọn đối tượng nào hợp lệ"
 #: source/blender/editors/gpencil/gpencil_mesh.cc:218
 #: source/blender/editors/gpencil/gpencil_trace_ops.c:308
 msgid "Target object not a grease pencil, ignoring!"
-msgstr "Đối tượng mục tiêu không phải là bút sáp, đang bỏ qua!"
+msgstr "Đối tượng mục tiêu không phải là đối tượng bút chì dầu, đang bỏ qua!"
 
 #: source/blender/editors/gpencil/gpencil_mesh.cc:222
 #: source/blender/editors/gpencil/gpencil_trace_ops.c:312
@@ -143578,7 +143578,7 @@ msgstr "Đối tượng mục tiêu dữ liệu-thư viện, bỏ qua!"
 
 #: source/blender/editors/gpencil/gpencil_paint.c:2511
 msgid "Grease Pencil Erase Session: Hold and drag LMB or RMB to erase | ESC/Enter to end  (or click outside this area)"
-msgstr "Phiên Xóa Bút Chì Dầu: Bấm và kéo rê NCT hay NCP để xóa | Bấm ESC/Enter để kết thúc (hoặc bấm vào một chỗ ở ngoài vùng này)"
+msgstr "Phiên Xóa Bút Chì Dầu: Bấm giữ và kéo rê NCT hay NCP để xóa | Bấm ESC/Enter để kết thúc (hoặc bấm ngoài khu vực này)"
 
 #: source/blender/editors/gpencil/gpencil_paint.c:2517
 msgid "Grease Pencil Line Session: Hold and drag LMB to draw | ESC/Enter to end  (or click outside this area)"
