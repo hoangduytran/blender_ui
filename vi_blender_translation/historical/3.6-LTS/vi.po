@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-05 06:16+0000\n"
+"PO-Revision-Date: 2026-11-05 06:18+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -151486,7 +151486,7 @@ msgstr "Bạn cần phải lựa chọn một trình tự các điểm đỉnh k
 #: source/blender/editors/mesh/editmesh_inset.c:70
 #, python-format
 msgid "Confirm: Enter/LClick, Cancel: (Esc/RClick), Thickness: %s, Depth (Ctrl to tweak): %s (%s), Outset (O): (%s), Boundary (B): (%s), Individual (I): (%s)"
-msgstr "Phê Chuẩn: Enter/Bấm trái, Hủy: (Esc/Bấm phải), Độ dày: %s, Độ Sâu (Ctrl để hiệu chỉnh): %s (%s), Cắt Ngoài (O): (%s), Ranh giới (B): (%s), Cá nhân (I): (%s)"
+msgstr "Phê Chuẩn: Enter/Bấm trái, Hủy: (Esc/Bấm phải), Độ dày: %s, Độ Sâu (Ctrl để hiệu chỉnh): %s (%s), Cắt Ngoại (O): (%s), Ranh giới (B): (%s), Cá nhân (I): (%s)"
 
 #: source/blender/editors/mesh/editmesh_intersect.c:147
 #: source/blender/editors/mesh/editmesh_intersect.c:344
@@ -151514,7 +151514,7 @@ msgstr "Không có đối tượng khác đã được chọn nào có mạch l�
 
 #: source/blender/editors/mesh/editmesh_loopcut.c:464
 msgid "Select a ring to be cut, use mouse-wheel or page-up/down for number of cuts, hold Alt for smooth"
-msgstr "Chọn một mạch lưới để cắt, dùng bánh xe chuột hoặc nút Page-up/down để điều chỉnh số lượng mạch lưới cắt, giữ phím Alt xuống để chỉnh độ mịn"
+msgstr "Chọn một vành cạnh để cắt, sử dụng bánh xe chuột hoặc nút Page-up/down (Lên trang/xuống) để điều chỉnh số lượng đường cắt, giữ phím Alt xuống để chỉnh độ mịn"
 
 #: source/blender/editors/mesh/editmesh_loopcut.c:686
 #, python-format
@@ -151523,7 +151523,7 @@ msgstr "Số Đường Cắt: %s, Độ Mịn: %s (Alt)"
 
 #: source/blender/editors/mesh/editmesh_loopcut.c:391
 msgid "Loop cut does not work well on deformed edit mesh display"
-msgstr "Mạch lưới cắt không hoạt động bình thường khi hiển thị khung lưới biên soạn bị biến dạng"
+msgstr "Công cụ Cắt Vòng Cạnh không hoạt động bình thường khi hiển thị khung lưới biên soạn bị biến dạng"
 
 #: source/blender/editors/mesh/editmesh_mask_extract.cc:364
 msgid "Click on the mesh to select a Face Set"
@@ -151536,7 +151536,7 @@ msgstr "Không thể rút ra hình dạng khi hình dạng học động lý đa
 #: source/blender/editors/mesh/editmesh_path.c:915
 #: source/blender/editors/uvedit/uvedit_path.c:855
 msgid "Path selection requires two matching elements to be selected"
-msgstr "Việc lựa chọn đường dẫn đòi hỏi hai phần tử xứng khớp đã được chọn rồi"
+msgstr "Việc lựa chọn đường đi đòi hỏi hai phần tử xứng khớp đã được chọn"
 
 #: source/blender/editors/mesh/editmesh_rip.c:1088
 msgid "Cannot rip selected faces"
@@ -151549,7 +151549,7 @@ msgstr "Không thể tách tập thể các điểm đỉnh trong khi chúng kh�
 #: source/blender/editors/mesh/editmesh_rip.c:1096
 #: source/blender/editors/uvedit/uvedit_rip.c:931
 msgid "Rip failed"
-msgstr "Xé bị thất bại"
+msgstr "Quá trình xé tách thất bại"
 
 #: source/blender/editors/mesh/editmesh_select.cc:1408
 msgid "Vertex select - Shift-Click for multiple modes, Ctrl-Click contracts selection"
@@ -151577,7 +151577,7 @@ msgstr "(Các) đối tượng khung lưới không có điểm đỉnh/cạnh/m
 
 #: source/blender/editors/mesh/editmesh_select.cc:4634
 msgid "Does not work in face selection mode"
-msgstr "Không hoạt động trong chế độ lựa chọn bề mặt"
+msgstr "Không hoạt động trong chế độ lựa chọn mặt"
 
 #: source/blender/editors/mesh/editmesh_select.cc:4943
 msgid "This operator requires an active vertex (last selected)"
@@ -151590,7 +151590,7 @@ msgstr "Phải ở trong chế độ lựa chọn điểm đỉnh"
 #: source/blender/editors/mesh/editmesh_select.cc:4840
 #: source/blender/editors/sculpt_paint/paint_utils.cc:792
 msgid "No weights/vertex groups on object"
-msgstr "Không có trọng lượng/nhóm điểm đỉnh trong đối tượng"
+msgstr "Không có trọng số/nhóm điểm đỉnh trong đối tượng"
 
 #: source/blender/editors/mesh/editmesh_select_similar.c:169
 msgid "No face selected"
@@ -151611,7 +151611,7 @@ msgstr "Không có nhóm điểm đỉnh nào trong số các điểm đỉnh đ
 #: source/blender/editors/mesh/editmesh_tools.cc:8462
 #, python-format
 msgid "%s: confirm, %s: cancel, %s: point to mouse (%s), %s: point to Pivot, %s: point to object origin, %s: reset normals, %s: set & point to 3D cursor, %s: select & point to mesh item, %s: invert normals (%s), %s: spherize (%s), %s: align (%s)"
-msgstr "%s: chấp nhận, %s: hủy, %s: chỉ đến chuột (%s), %s: chỉ đến Điểm Tựa, %s: chỉ đến gốc tọa độ đối tượng, %s: đặt lại pháp tuyến, %s: đặt và chỉ đến con trỏ 3D, %s: chọn và chỉ đến mặt hàng mạng lưới, %s: lật pháp tuyến (%s), %s: hình cầu hóa (%s), %s: sắp xếp (%s)"
+msgstr "%s: chấp nhận, %s: hủy, %s: hướng về chuột (%s), %s: hướng về Điểm Tựa, %s: hướng về gốc tọa độ đối tượng, %s: hoàn lại pháp tuyến, %s: đặt và hướng về Con Trỏ 3D, %s: chọn và hướng về phần tử khung lưới, %s: đảo ngược pháp tuyến (%s), %s: hình cầu hóa (%s), %s: căn chỉnh (%s)"
 
 #: source/blender/editors/mesh/editmesh_tools.cc:1632
 msgid "Invalid selection order"
@@ -151645,7 +151645,7 @@ msgstr "Không có cạnh nào được chọn để thao tác cả"
 
 #: source/blender/editors/mesh/editmesh_tools.cc:4271
 msgid "Mouse path too short"
-msgstr "Đường dẫn của chuột quá ngắn"
+msgstr "Đường di chuyển của chuột quá ngắn"
 
 #: source/blender/editors/mesh/editmesh_tools.cc:4771
 msgid "Selection not supported in object mode"
@@ -151657,7 +151657,7 @@ msgstr "Không có cạnh nào được chọn cả"
 
 #: source/blender/editors/mesh/editmesh_tools.cc:4925
 msgid "No faces filled"
-msgstr "Không có các mặt nào được phủ đầy cả"
+msgstr "Không có mặt nào được lấp kín"
 
 #: source/blender/editors/mesh/editmesh_tools.cc:5806
 msgid "No active vertex group"
