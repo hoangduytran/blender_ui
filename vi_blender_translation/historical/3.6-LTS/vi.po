@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-05 14:28+0000\n"
+"PO-Revision-Date: 2026-11-05 14:30+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -159255,11 +159255,11 @@ msgstr "Loại trình tự phải là 'META'"
 
 #: source/blender/makesrna/intern/rna_sequencer.c:1286
 msgid "Sequence type does not support modifiers"
-msgstr "Thể loại dải phim không được bộ điều chỉnh hỗ trợ"
+msgstr "Thể loại dải phim này không hỗ trợ bộ điều chỉnh"
 
 #: source/blender/makesrna/intern/rna_sequencer.c:1313
 msgid "Modifier was not found in the stack"
-msgstr "Không tìm thấy bộ điều chỉnh nào trong ngăn xếp cả"
+msgstr "Không tìm thấy bộ điều chỉnh trong ngăn xếp"
 
 #: source/blender/makesrna/intern/rna_sequencer.c:1345
 msgid "Recursion detected, can not use this strip"
@@ -159305,7 +159305,7 @@ msgstr "Sequences.new_effect [tạo dải hiệu ứng mới]: hiệu ứng yêu
 #: source/blender/makesrna/intern/rna_sequencer_api.c:544
 #, python-format
 msgid "Sequence '%s' not in scene '%s'"
-msgstr "Dãy '%s' không ở trong cảnh '%s'"
+msgstr "Trình tự '%s' không ở trong cảnh '%s'"
 
 #: source/blender/makesrna/intern/rna_sound_api.c:27
 msgid "Sound not packed"
@@ -159339,7 +159339,7 @@ msgstr "Giám Sát Phim '%s' không thể xóa được"
 
 #: source/blender/makesrna/intern/rna_ui.c:81
 msgid "Region not found in space type"
-msgstr "Vùng không tìm thấy trong thể loại không gian"
+msgstr "Không tìm thấy vùng trong thể loại không gian"
 
 #: source/blender/makesrna/intern/rna_ui.c:291
 #, python-format
@@ -159383,7 +159383,7 @@ msgstr "Không phải là ấn định phím phi mô thái (non-modal)"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:320
 msgid "Can not mix modal/non-modal items"
-msgstr "Không thể pha trộn mặt hàng cách thức/không cách thức"
+msgstr "Không thể trộn lẫn các phần tử mô thái/phi mô thái (modal/non-modal)"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:349
 msgid "Not a modal keymap"
@@ -159403,11 +159403,11 @@ msgstr "Giá trị: chỉ hỗ trợ 'BẤM/THẢ/KHÔNG' (PRESS/RELEASE/NOTHING
 
 #: source/blender/makesrna/intern/rna_wm_api.c:631
 msgid "Value: must be 'PRESS/RELEASE' for keyboard/buttons"
-msgstr "Giá trị: nhận định phải là 'BẤM/THẢ' (PRESS/RELEASE) đối với các nút bàn phím/nút bấm"
+msgstr "Giá trị: nhất định phải là 'BẤM/THẢ' [PRESS/RELEASE] đối với các nút bàn phím/nút bấm"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:637
 msgid "Value: must be 'NOTHING' for motion"
-msgstr "Giá trị: nhận định phải là 'KHÔNG' (NOTHING) đối với chuyển động"
+msgstr "Giá trị: phải là 'NOTHING' đối với sự kiện chuyển động"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:643
 msgid "Value: must be 'PRESS' when unicode is set"
