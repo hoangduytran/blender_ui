@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-11-05 04:34+0000\n"
+"PO-Revision-Date: 2026-11-05 04:36+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -177323,7 +177323,7 @@ msgstr "Kích thước thể tích tử của %f là quá nhỏ để có thể 
 
 #: source/blender/blenkernel/intern/mesh_tangent.cc:97
 msgid "Tangent space can only be computed for tris/quads, aborting"
-msgstr "Chỉ có thể tính toán không gian tiếp tuyến cho tam giác và tứ giác mà thôi. Bỏ qua quá trình"
+msgstr "Chỉ có thể tính toán không gian tiếp tuyến cho tam giác và tứ giác. Bãi bỏ quá trình"
 
 #: source/blender/blenkernel/intern/modifier.cc:1379
 #: source/blender/blenkernel/intern/modifier.cc:1389
@@ -177483,7 +177483,7 @@ msgstr "Lỗi xảy ra trong khi ghi tập tin '%s'"
 #: source/blender/blenkernel/intern/packedFile.cc:383
 #, python-format
 msgid "Saved packed file to: %s"
-msgstr "Lưu tập tin được đóng gói vào: %s"
+msgstr "Đã lưu tập tin được đóng gói vào: %s"
 
 #: source/blender/blenkernel/intern/packedFile.cc:392
 #, python-format
@@ -177612,7 +177612,7 @@ msgstr "Lỗi Bộ Nhớ Cạn Kiệt"
 
 #: source/blender/blenkernel/intern/report.cc:86
 msgid "Undefined Type"
-msgstr "Loại Bất Định"
+msgstr "Thể Loại chưa Xác Định Rõ Ràng"
 
 #: source/blender/blenkernel/intern/rigidbody.cc:1485
 msgid "Cannot add Rigid Body to non mesh object"
@@ -177672,7 +177672,7 @@ msgstr "Cần ít nhất 8 dấu giám sát tương đồng trên cả hai khung
 
 #: source/blender/blenkernel/intern/tracking_solver.cc:318
 msgid "Blender is compiled without motion tracking library"
-msgstr "Bản Blender được biên dịch này không có gắn thư viện giám sát di chuyển"
+msgstr "Bản Blender được biên dịch này không có gắn thư viện giám sát chuyển động"
 
 #: source/blender/blenkernel/intern/undo_system.cc:379
 msgid "Original Mode"
@@ -178072,7 +178072,7 @@ msgstr "Không tìm thấy ID thư viện %s tại đường dẫn dự kiến %
 #: source/blender/blenloader/intern/blend_validate.cc:101
 #, python-format
 msgid "Library ID %s in library %s, this should not happen!"
-msgstr "Chỉ số ID thư viện %s trong thư viện %s, điều này không đúng!"
+msgstr "ID thư viện %s nằm trong thư viện %s, điều này đúng lẽ ra không được xảy ra!"
 
 #: source/blender/blenloader/intern/blend_validate.cc:114
 #, python-format
@@ -178092,7 +178092,7 @@ msgstr "Không tìm thấy ID %s trong thư viện %s nữa!"
 #: source/blender/blenloader/intern/blend_validate.cc:178
 #, python-format
 msgid "ID %s uses shapekey %s, but its 'from' pointer is invalid (%p), fixing..."
-msgstr "ID %s sử dụng hình mẫu %s, song điểm tham chiếu 'từ' (đâu) của nó không hợp lệ (%p), sửa lại..."
+msgstr "ID %s sử dụng hình mẫu %s, song con trỏ tham chiếu 'from (từ nơi)' của nó không hợp lệ (%p), sửa lại..."
 
 #: source/blender/blenloader/intern/blend_validate.cc:201
 #, python-format
@@ -178140,7 +178140,7 @@ msgstr "LIB: Tập tin .blend %s có vẻ như bị hư hại dữ liệu, khôn
 #: source/blender/blenloader/intern/readfile.cc:5221
 #, python-format
 msgid "LIB: Data refers to main .blend file: '%s' from %s"
-msgstr "Thư Viện: Dữ liệu tham chiếu đến tập tin .blend chính: '%s' từ '%s'"
+msgstr "Thư Viện: Dữ liệu tham chiếu đến tập tin .blend chính: '%s' từ %s"
 
 #: source/blender/blenloader/intern/readfile.cc:5203
 #, python-format
@@ -178237,7 +178237,7 @@ msgstr "Thư viện '%s' dường như bị hỏng, chứa các tên ID không h
 
 #: source/blender/blenloader/intern/versioning_270.cc:115
 msgid "GP_Palette"
-msgstr "Bảng_BútSáp"
+msgstr "Bảng Màu Bút Chì Dầu"
 
 #: source/blender/blenloader/intern/versioning_280.cc:2964
 #, python-format
