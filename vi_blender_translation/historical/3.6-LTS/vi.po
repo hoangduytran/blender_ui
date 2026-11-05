@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-04 23:58+0000\n"
+"PO-Revision-Date: 2026-11-05 00:05+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -143801,15 +143801,15 @@ msgstr "Phai Mờ Dần Mặc Định"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1913
 msgid "Strip Offset Start"
-msgstr "Bắt Đầu Dịch Đoạn"
+msgstr "Dịch Chuyển Đầu của Dải"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1926
 msgid "Hold Offset Start"
-msgstr "Giữ Bắt Đầu Dịch"
+msgstr "Dịch Chuyển Giữ ở Đầu"
 
 #: scripts/startup/bl_ui/space_sequencer.py:2139
 msgid "Tracker"
-msgstr "Bộ Theo Dõi"
+msgstr "Giám Sát"
 
 #: scripts/startup/bl_ui/space_sequencer.py:2276
 msgid "Resolutions"
@@ -143817,11 +143817,11 @@ msgstr "Độ Phân Giải"
 
 #: scripts/startup/bl_ui/space_sequencer.py:447
 msgid "Fractional Preview Zoom"
-msgstr "Phóng To Duyệt Trước Phân Số"
+msgstr "Thu-Phóng Duyệt Trước theo Phân Số"
 
 #: scripts/startup/bl_ui/space_sequencer.py:456
 msgid "Show Separate Color Channels"
-msgstr "Hiện Kênh Màu Riêng Nhau"
+msgstr "Hiển Thị các Kênh Màu Tách Riêng"
 
 #: scripts/startup/bl_ui/space_sequencer.py:614
 msgctxt "Operator"
@@ -143848,7 +143848,7 @@ msgstr "Xóa Dải & Dữ Liệu"
 #: scripts/startup/bl_ui/space_sequencer.py:1103
 msgctxt "Operator"
 msgid "Copy Modifiers to Selection"
-msgstr "Chép Cụ Sửa _ổi đến Sự Lựa Chọn"
+msgstr "Sao Chép các Bộ Điều Chỉnh sang các Dải được Chọn"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1117
 msgctxt "Operator"
@@ -143869,7 +143869,7 @@ msgstr "Điều Chỉnh Hiệu Ứng Phai Mờ Dần"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1958
 msgid "Original Frame Range"
-msgstr "Phạm Vi Bức Ảnh Ban Đầu"
+msgstr "Phạm Vi Khung Hình Ban Đầu"
 
 #: scripts/startup/bl_ui/space_sequencer.py:2010
 msgid "Pan Angle"
@@ -144109,7 +144109,7 @@ msgstr "Trình Biên Soạn đang Hoạt Động"
 
 #: scripts/startup/bl_ui/space_time.py:256
 msgid "Properties Editor"
-msgstr "Trình Biên Soạn Đặc Tính"
+msgstr "Trình Biên Soạn Tính Chất"
 
 #: scripts/startup/bl_ui/space_time.py:324
 msgid "Only Active Keying Set"
@@ -144125,7 +144125,7 @@ msgstr "   Thao Tác"
 
 #: scripts/startup/bl_ui/space_toolsystem_common.py:826
 msgid "Drag:"
-msgstr "Lực Kéo:"
+msgstr "Kéo Rê:"
 
 #: scripts/startup/bl_ui/space_toolsystem_common.py:955
 msgid "Unable to find toolbar group"
@@ -144140,9 +144140,9 @@ msgid ""
 "• %s toggles fixed aspect"
 msgstr ""
 "%s\n"
-"• %s bặt/tắt hút dính khi kéo.\n"
-"• %s bật/tắt kéo từ trung tâm.\n"
-"• %s bật/tắt tỉ số cạnh hằng số"
+"• %s bật/tắt bám dính trong khi kéo.\n"
+"• %s bật/tắt kéo từ tâm.\n"
+"• %s bật/tắt tỷ lệ cố định"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:507
 msgid "Depth:"
@@ -144155,7 +144155,7 @@ msgstr "Vuốt Thon Khởi Đầu"
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1672
 #, python-format
 msgid "Weight: %.3f"
-msgstr "Quyền Lượng: %.3f"
+msgstr "Trọng Số: %.3f"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:135
 #, python-format
@@ -144167,12 +144167,12 @@ msgid ""
 "• Ctrl while dragging to snap.\n"
 "• Shift while dragging to measure surface thickness"
 msgstr ""
-"Đo khoảng cách vả góc.\n"
-"• %s chỗ nào cho việc đo mới.\n"
-"• Kéo khúc cây thước để đo một góc.\n"
-"• %s để xóa cây thước hoạt động.\n"
-"• Ctrl khi kéo để hút dính.\n"
-"• Shift khi kéo để đo chiều dày bề mặt\""
+"Đo khoảng cách và góc.\n"
+"• %s tại vị trí bất kỳ để bắt đầu phép đo mới.\n"
+"• Kéo đoạn thước để đo một góc.\n"
+"• %s để xóa thước đang hoạt động.\n"
+"• Ctrl trong khi kéo để bám dính.\n"
+"• Shift trong khi kéo để đo độ dày bề mặt"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:172
 msgid "Annotation:"
@@ -144222,37 +144222,37 @@ msgstr "Thêm hình cầu vào khung lưới một cách tương tác"
 #: scripts/startup/bl_ui/space_topbar.py:224
 msgctxt "Operator"
 msgid "Install Application Template..."
-msgstr "Cài Đặt Bản Mẫu Trình Ứng Dụng..."
+msgstr "Cài Đặt Mẫu Ứng Dụng..."
 
 #: scripts/startup/bl_ui/space_topbar.py:238
 msgctxt "Operator"
 msgid "Unused Data-Blocks"
-msgstr "Cục Dữ Liệu Không Dùng"
+msgstr "Các Khối Dữ Liệu chưa Sử Dụng"
 
 #: scripts/startup/bl_ui/space_topbar.py:242
 msgctxt "Operator"
 msgid "Recursive Unused Data-Blocks"
-msgstr "Cục Dữ Liệu Không Dùng Đệ Quy"
+msgstr "Các Khối Dữ Liệu chưa Sử Dụng (Đệ Quy)"
 
 #: scripts/startup/bl_ui/space_topbar.py:248
 msgctxt "Operator"
 msgid "Unused Linked Data-Blocks"
-msgstr "Cục Dữ Liệu Được Liên Kết Chưa Dùng"
+msgstr "Các Khối Dữ Liệu Kết Nối chưa Sử Dụng"
 
 #: scripts/startup/bl_ui/space_topbar.py:252
 msgctxt "Operator"
 msgid "Recursive Unused Linked Data-Blocks"
-msgstr "Cục Dữ Liệu Được Liên Kết Đệ Quy Chưa Sử Dụng"
+msgstr "Các Khối Dữ Liệu Kết Nối chưa Sử Dụng (Đệ Quy)"
 
 #: scripts/startup/bl_ui/space_topbar.py:258
 msgctxt "Operator"
 msgid "Unused Local Data-Blocks"
-msgstr "Cục Dữ Liệu Địa Phương Chưa Dùng"
+msgstr "Các Khối Dữ Liệu Cục Bộ chưa Sử Dụng"
 
 #: scripts/startup/bl_ui/space_topbar.py:262
 msgctxt "Operator"
 msgid "Recursive Unused Local Data-Blocks"
-msgstr "Cục Dữ Liệu Địa Phương Đệ Quy Chưa Dùng"
+msgstr "Các Khối Dữ Liệu Cục Bộ chưa Sử Dụng (Đệ Quy)"
 
 #: scripts/startup/bl_ui/space_topbar.py:275
 #: scripts/startup/bl_ui/space_topbar.py:744
