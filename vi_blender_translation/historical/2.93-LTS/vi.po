@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 13:19+0000\n"
+"PO-Revision-Date: 2026-11-05 13:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -133814,8 +133814,8 @@ msgid ""
 "Change the object in the current mode\n"
 "* Ctrl to add to the current mode"
 msgstr ""
-"Đổi đối tượng trong chế độ hiện tại\n"
-"* Ctrl để thêm vào chế độ hịan tại"
+"Thay đổi đối tượng trong chế độ hiện tại\n"
+"* Ctrl để thêm vào chế độ hiện tại"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:806
 #: source/blender/io/collada/AnimationImporter.cpp:248
@@ -133836,7 +133836,7 @@ msgstr "Đường dẫn thư viện '%s' đã hợp lệ rồi, xin tái nạp t
 
 #: source/blender/editors/space_outliner/outliner_edit.c:2271
 msgid "). Click here to proceed..."
-msgstr "). Bấm đầy để làm tiếp theo..."
+msgstr "). Bấm vào đây để tiếp tục..."
 
 #: source/blender/editors/space_outliner/outliner_edit.c:325
 msgid "Cannot edit builtin name"
@@ -133848,11 +133848,11 @@ msgstr "Không thể biên soạn tên dãy trình tự"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:334
 msgid "Cannot edit name of an override data-block"
-msgstr "Không thể biên tập tên của một cục dữ liệu thay thế"
+msgstr "Không thể biên soạn tên của một khối dữ liệu vượt quyền"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:340
 msgid "Cannot edit name of master collection"
-msgstr "Không thể biên tập tên của sưu tập chủ"
+msgstr "Không thể biên soạn tên của bộ sưu tập chủ (master)"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:347
 msgid "Cannot edit the path of an indirectly linked library"
@@ -133877,7 +133877,7 @@ msgstr "Thao tác yêu cầu một bộ khóa đang ở chế độ hoạt độ
 #: source/blender/editors/space_outliner/outliner_edit.c:2250
 #: source/blender/editors/space_outliner/outliner_edit.c:2298
 msgid "No orphaned data-blocks to purge"
-msgstr "Không thấy có khối dữ liệu nào mồ côi để thanh tẩy cả"
+msgstr "Không có khối dữ liệu nào mồ côi để thanh lọc"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:461
 #: source/blender/editors/space_outliner/outliner_edit.c:510
@@ -133893,12 +133893,12 @@ msgstr "Không thể xóa id kết nối gián tiếp '%s'"
 #: source/blender/editors/space_outliner/outliner_edit.c:469
 #, python-format
 msgid "Cannot delete id '%s', indirectly used data-blocks need at least one user"
-msgstr "Không thể xóa id '%s' được. Việc sử dụng các khối dữ liệu gián tiếp cần có ít nhất một người dùng"
+msgstr "Không thể xóa id '%s', các khối dữ liệu vốn sử dụng gián tiếp cần có ít nhất một người dùng"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:478
 #, python-format
 msgid "Cannot delete currently visible workspace id '%s'"
-msgstr "Không thể xóa id của không gian làm việc nhìn thấy được '%s'"
+msgstr "Không thể xóa id của không gian làm việc hiện đang hiển thị '%s'"
 
 #: source/blender/editors/space_outliner/outliner_edit.c:589
 #, python-format
@@ -133946,7 +133946,7 @@ msgstr "Lựa chọn lẫn lộn"
 #: source/blender/editors/space_outliner/outliner_tools.c:865
 #, python-format
 msgid "Could not create library override from data-block '%s'"
-msgstr "Không thể chế tạo được đồ thay thế từ cục dữ liệu '%s'"
+msgstr "Không thể tạo vượt quyền thư viện từ khối dữ liệu '%s'"
 
 #: source/blender/editors/space_outliner/outliner_tree.c:984
 msgid "Strip None"
@@ -134017,7 +134017,7 @@ msgstr "Không thể đổi ấn định đầu vào: phát hiện thấy có s�
 
 #: source/blender/editors/space_sequencer/sequencer_edit.c:1314
 msgid "No valid inputs to swap"
-msgstr "Không có nguồn hợp lệ để hoán đổi"
+msgstr "Không có đầu vào hợp lệ để tráo đổi"
 
 #: source/blender/editors/space_sequencer/sequencer_edit.c:1925
 #: source/blender/editors/space_sequencer/sequencer_edit.c:2363
@@ -134038,11 +134038,11 @@ msgstr "Một trong những đầu vào của hiệu ứng chưa được đặt
 
 #: source/blender/editors/space_sequencer/sequencer_edit.c:2688
 msgid "New effect needs more input strips"
-msgstr "Hiệu ứng mới cần được cung cấp nhiều dải phim hơn"
+msgstr "Hiệu ứng mới cần nhiều dải đầu vào hơn"
 
 #: source/blender/editors/space_sequencer/sequencer_edit.c:2935
 msgid "Can't create subtitle file"
-msgstr "Không kiến tạo được tập phụ đề"
+msgstr "Không tạo được tập tin phụ đề"
 
 #: source/blender/editors/space_sequencer/sequencer_edit.c:2952
 msgid "No subtitles (text strips) to export"
@@ -134085,7 +134085,7 @@ msgstr "Tập Tin bị Thay Đổi cả ở Bên Ngoài và Bên Trong Blender"
 
 #: source/blender/editors/space_text/text_ops.c:3836
 msgid "Reload from disk (ignore local changes)"
-msgstr "Nạp lại từ đĩa (bỏ qua các thay đổi địa phương)"
+msgstr "Nạp lại từ đĩa (bỏ qua các thay đổi cục bộ)"
 
 #: source/blender/editors/space_text/text_ops.c:3842
 msgid "Save to disk (ignore outside changes)"
@@ -134094,7 +134094,7 @@ msgstr "Lưu ra đĩa (bỏ qua các thay đổi bên ngoài)"
 #: source/blender/editors/space_text/text_ops.c:3848
 #: source/blender/editors/space_text/text_ops.c:3861
 msgid "Make text internal (separate copy)"
-msgstr "Lưu văn bản nội bộ (tạo bản sao riêng)"
+msgstr "Chuyển văn bản thành dữ liệu nội bộ (bản sao riêng biệt)"
 
 #: source/blender/editors/space_text/text_ops.c:3855
 msgid "File Modified Outside Blender"
@@ -134110,11 +134110,11 @@ msgstr "Tập Tin Bị Xóa Bên Ngoài Blender"
 
 #: source/blender/editors/space_text/text_ops.c:3873
 msgid "Make text internal"
-msgstr "Lưu văn bản nội bộ"
+msgstr "Chuyển văn bản thành dữ liệu nội bộ"
 
 #: source/blender/editors/space_text/text_ops.c:3874
 msgid "Recreate file"
-msgstr "Tái kiến tạo tập tin"
+msgstr "Tái tạo tập tin"
 
 #: source/blender/editors/space_text/text_ops.c:601
 msgid "unknown error writing file"
@@ -134134,7 +134134,7 @@ msgstr "Không thể tái mở tập tin"
 
 #: source/blender/editors/space_text/text_ops.c:784
 msgid "Python script failed, check the message in the system console"
-msgstr "Văn thảo Python bị thât bại, xem tin nhắn trong diện điều khiển của hệ thống"
+msgstr "Tập lệnh Python thất bại, xin xem thông báo trong bàn giao tiếp của hệ thống"
 
 #: source/blender/editors/space_text/text_ops.c:801
 msgid "Python disabled in this build"
@@ -134195,7 +134195,7 @@ msgstr "Z:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:516
 msgid "W:"
-msgstr "Quyền Lượng:"
+msgstr "Trọng Số W:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:571
 msgid "Vertex Data:"
@@ -134208,7 +134208,7 @@ msgstr "Dữ Liệu Điểm Đỉnh:"
 #: source/blender/editors/space_view3d/view3d_buttons.c:586
 #: source/blender/editors/space_view3d/view3d_buttons.c:655
 msgid "Bevel Weight:"
-msgstr "Trọng Lượng Bo Cạnh:"
+msgstr "Trọng Số Bo Vát:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:586
 #: source/blender/editors/space_view3d/view3d_buttons.c:655
