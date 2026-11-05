@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 06:44+0000\n"
+"PO-Revision-Date: 2026-11-05 11:45+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -169166,7 +169166,7 @@ msgstr "Xóa các đường chuyển động của toàn bộ các đối tượ
 
 #: source/blender/editors/object/object_edit.cc:1667
 msgid "Can't edit linked mesh or curve data"
-msgstr "Không thể biên soạn khung lưới kết nối hoặc dữ liệu đường cong"
+msgstr "Không thể biên soạn dữ liệu khung lưới hoặc đường cong kết nối"
 
 #: source/blender/editors/object/object_edit.cc:2127
 msgid "No collection selected"
@@ -169235,7 +169235,7 @@ msgstr "Không thể áp dụng bộ điều chỉnh đối với loại đối 
 
 #: source/blender/editors/object/object_gpencil_modifier.cc:260
 msgid "Modifiers cannot be applied in paint, sculpt or edit mode"
-msgstr "Không thể áp dụng các bộ điều chỉnh trong chế độ sơn, điêu khắc hoặc trong Chế Độ Biên Soạn"
+msgstr "Không thể áp dụng các bộ điều chỉnh trong chế độ Sơn, Điêu Khắc hoặc Biên Soạn"
 
 #: source/blender/editors/object/object_gpencil_modifier.cc:265
 #: source/blender/editors/object/object_gpencil_modifier.cc:270
@@ -169275,12 +169275,12 @@ msgstr "Đã áp dụng bộ điều chỉnh: %s"
 #: source/blender/editors/object/object_gpencil_modifier.cc:848
 #, python-format
 msgid "Source object '%s' is not a grease pencil object"
-msgstr "Đối tượng nguồn '%s' không phải là đối tượng bút sáp"
+msgstr "Đối tượng nguồn '%s' không phải là đối tượng Bút Chì Dầu"
 
 #: source/blender/editors/object/object_gpencil_modifier.cc:861
 #, python-format
 msgid "Destination object '%s' is not a grease pencil object"
-msgstr "Đối tượng địch '%s' không phải là đối tượng bút sáp"
+msgstr "Đối tượng đích '%s' không phải là đối tượng Bút Chì Dầu"
 
 #: source/blender/editors/object/object_gpencil_modifier.cc:433
 #: source/blender/editors/object/object_modifier.cc:1453
@@ -169299,7 +169299,7 @@ msgstr "Đòi hỏi phải có các điểm đỉnh đã được chọn hoặc 
 
 #: source/blender/editors/object/object_hook.cc:586
 msgid "Armature has no active object bone"
-msgstr "Khung Rối không có xương đối tượng hoạt động"
+msgstr "Khung rối không có xương đang hoạt động trong đối tượng"
 
 #: source/blender/editors/object/object_hook.cc:633
 msgid "Cannot add hook with no other selected objects"
@@ -169363,7 +169363,7 @@ msgstr "Hình học đã tính toán đến từ bộ điều chỉnh không có
 
 #: source/blender/editors/object/object_modifier.cc:920
 msgid "Only deforming modifiers can be applied to shapes"
-msgstr "Chỉ những bộ điều chỉnh dùng để biến dạng mới có thể được áp dụng vào các hình dạng mà thôi"
+msgstr "Duy những bộ điều chỉnh dùng để biến dạng mới có thể được áp dụng vào các hình mẫu"
 
 #: source/blender/editors/object/object_modifier.cc:932
 msgid "Modifier is disabled or returned error, skipping apply"
@@ -169383,7 +169383,7 @@ msgstr "Không thể áp dụng bộ điều chỉnh mang tính xây dựng trê
 
 #: source/blender/editors/object/object_modifier.cc:1064
 msgid "Applied modifier only changed CV points, not tessellated/bevel vertices"
-msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các điểm đỉnh điều khiển của đường cong mà thôi, không tác động đến các điểm đỉnh phân hóa/bo vát"
+msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các điểm đỉnh điều khiển của đường cong, không tác động đến các điểm đỉnh phân hóa/bo vát"
 
 #: source/blender/editors/object/object_modifier.cc:1084
 msgid "Constructive modifiers cannot be applied"
@@ -169408,11 +169408,11 @@ msgstr "Bộ điều chỉnh có tính xây dựng không thể áp dụng đư�
 
 #: source/blender/editors/object/object_modifier.cc:2554
 msgid "Reshape can work only with higher levels of subdivisions"
-msgstr "Đổi hình dạng chỉ hoạt động với mức phân hóa cao hơn"
+msgstr "Đổi Hình Dạng chỉ hoạt động với mức phân hóa cao hơn"
 
 #: source/blender/editors/object/object_modifier.cc:2567
 msgid "Second selected mesh object required to copy shape from"
-msgstr "Cần phải có đối tượng thứ hai đã được chọn để sao chép hình dạng từ đó"
+msgstr "Cần có đối tượng khung lưới thứ hai đã được chọn để sao chép hình dạng từ đó sang"
 
 #: source/blender/editors/object/object_modifier.cc:2572
 msgid "Objects do not have the same number of vertices"
