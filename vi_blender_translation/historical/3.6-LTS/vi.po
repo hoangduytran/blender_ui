@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-05 14:38+0000\n"
+"PO-Revision-Date: 2026-11-05 14:40+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -67796,7 +67796,7 @@ msgstr "Thành phần Tóc BSDF để sử dụng"
 #. :src: bpy.types.ShaderNodeBsdfHair.component:'Reflection'
 #: source/blender/nodes/shader/nodes/node_shader_tex_coord.cc:20
 msgid "Reflection"
-msgstr "Phản Quang"
+msgstr "Phản Xạ"
 
 #. :src: bpy.types.ShaderNodeBsdfHair.component:'Reflection'
 msgid "The light that bounces off the surface of the hair"
@@ -162526,7 +162526,7 @@ msgstr "Là Tia Phản Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:15
 msgid "Is Transmission Ray"
-msgstr "Là Tia Lan Truyền"
+msgstr "Là Tia Truyền Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:17
 msgid "Ray Depth"
@@ -162542,11 +162542,11 @@ msgstr "Độ Sâu của Ánh Bóng Bẩy"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:20
 msgid "Transparent Depth"
-msgstr "Độ Sâu của Độ Trong"
+msgstr "Độ Sâu Trong Suốt"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:21
 msgid "Transmission Depth"
-msgstr "Độ Sâu Lan Truyền"
+msgstr "Độ Sâu Truyền Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:201
 msgid "Factor (Non-Uniform)"
@@ -162588,7 +162588,7 @@ msgstr "Tuổi"
 
 #: source/blender/nodes/shader/nodes/node_shader_subsurface_scattering.cc:29
 msgid "BSSRDF"
-msgstr "Bidirectional Scattering Surface Reflectance Distribution Function: Hàm Phân Phối Phản Xạ Bề Mặt Tán Xạ Hai Chiều"
+msgstr "BSSRDF"
 
 #: source/blender/nodes/shader/nodes/node_shader_tex_brick.cc:19
 #: source/blender/nodes/texture/nodes/node_texture_bricks.cc:15
@@ -162747,7 +162747,7 @@ msgstr "Không thể phân phối bộ nhớ cho kết quả kết xuất, bộ 
 #: source/blender/render/intern/pipeline.cc:200
 #, python-format
 msgid "Fra:%d Mem:%.2fM (Peak %.2fM) "
-msgstr "BứcẢnh:%d BộNhớ%.2fM (TốcĐỉnh %.2fM) :"
+msgstr "Khung Hình:%d Bộ Nhớ:%.2fM (Đỉnh %.2fM) "
 
 #: source/blender/render/intern/pipeline.cc:205
 #, python-format
@@ -162768,7 +162768,7 @@ msgstr "Không có khu vực ranh giới nào được chọn cả"
 
 #: source/blender/render/intern/pipeline.cc:1546
 msgid "Border rendering is not supported by sequencer"
-msgstr "Trình Phối Hình không hỗ trợ kết xuất trong Đường Ranh Giới"
+msgstr "Trình Phối Hình không hỗ trợ kết xuất theo khu vực ranh giới"
 
 #: source/blender/render/intern/pipeline.cc:1553
 msgid "No node tree in scene"
@@ -162776,7 +162776,7 @@ msgstr "Không có cây nút trong cảnh"
 
 #: source/blender/render/intern/pipeline.cc:1558
 msgid "No render output node in scene"
-msgstr "Không có nút kết xuất ngõ ra trong cảnh"
+msgstr "Không có nút đầu ra kết xuất trong cảnh"
 
 #: source/blender/render/intern/pipeline.cc:1565
 msgid "All render layers are disabled"
@@ -162814,12 +162814,12 @@ msgstr "%s: không tìm được Lượt Kết Hợp trong tầng kết xuất '
 #: source/blender/render/intern/pipeline.cc:2490
 #, python-format
 msgid "%s: failed to allocate clip buffer '%s'"
-msgstr "%s: không thể phân bổ bộ nhớ để làm bộ đệm cho đoạn phim '%s'"
+msgstr "%s: không thể phân bổ bộ nhớ cho bộ đệm vùng cắt '%s'"
 
 #: source/blender/render/intern/pipeline.cc:2495
 #, python-format
 msgid "%s: incorrect dimensions for partial copy '%s'"
-msgstr "%s: kích thước không hợp lệ cho bản sao cục bộ '%s'"
+msgstr "%s: kích thước không hợp lệ đối với sao chép một phần '%s'"
 
 #: source/blender/render/intern/pipeline.cc:2506
 #: source/blender/render/intern/pipeline.cc:2513
@@ -162860,7 +162860,7 @@ msgstr "Đường Cong"
 #: source/blender/sequencer/intern/modifier.c:966
 msgctxt "Sequence"
 msgid "Hue Correct"
-msgstr "Chỉnh Sắc Màu"
+msgstr "Chỉnh Sắc Thái"
 
 #: source/blender/sequencer/intern/modifier.c:1073
 #, fuzzy
@@ -162871,7 +162871,7 @@ msgstr "Độ Sáng/Sự Chênh Lệch"
 #: source/blender/sequencer/intern/modifier.c:1363
 msgctxt "Sequence"
 msgid "Tonemap"
-msgstr "Điều Chỉnh Sắc Thái"
+msgstr "Ánh Xạ Tông Màu"
 
 #: source/blender/sequencer/intern/strip_edit.c:44
 msgid "Strips must be the same length"
@@ -162888,11 +162888,11 @@ msgstr "Các dải cần phải có số lượng đầu vào giống nhau"
 
 #: source/blender/sequencer/intern/strip_edit.c:221
 msgid "Can not move strip to non-meta strip"
-msgstr "Không thể di chuyển đoạn đến đoạn không phải là siêu đoạn"
+msgstr "Không thể di chuyển dải vào dải không phải là siêu dải"
 
 #: source/blender/sequencer/intern/strip_edit.c:226
 msgid "Strip can not be moved into itself"
-msgstr "Không thể di chuyển đoạn vào một mình"
+msgstr "Không thể di chuyển dải vào chính nó"
 
 #: source/blender/sequencer/intern/strip_edit.c:231
 msgid "Moved strip is already inside provided meta strip"
@@ -162904,7 +162904,7 @@ msgstr "Dải di chuyển là phụ huynh của siêu dải cung cấp"
 
 #: source/blender/sequencer/intern/strip_edit.c:241
 msgid "Can not move strip to different scene"
-msgstr "Không thể di chuyển đoạn đến đoạn khác"
+msgstr "Không thể di chuyển dải sang cảnh khác"
 
 #: source/blender/sequencer/intern/strip_relations.c:349
 #, python-format
@@ -162968,7 +162968,7 @@ msgstr "Duyệt Tập Tin"
 
 #: source/blender/windowmanager/intern/wm_event_system.cc:1661
 msgid "Missing 'window' in context"
-msgstr "Thiếu 'cửa sổ' trong ngữ cảnh"
+msgstr "Thiếu 'window' (cửa sổ) trong ngữ cảnh"
 
 #: source/blender/windowmanager/intern/wm_files.cc:2930
 msgid "Trusted Source [Untrusted Path]"
@@ -163026,7 +163026,7 @@ msgstr "Có lưu các thay đổi trước khi đóng không?"
 
 #: source/blender/windowmanager/intern/wm_files.cc:2226
 msgid "Unable to create user config path"
-msgstr "Không thể kiến tạo đường dẫn theo cấu hình của người dùng"
+msgstr "Không thể tạo đường dẫn theo cấu hình của người dùng"
 
 #: source/blender/windowmanager/intern/wm_files.cc:2267
 msgid "Startup file saved"
