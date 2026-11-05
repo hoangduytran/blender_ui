@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-05 14:34+0000\n"
+"PO-Revision-Date: 2026-11-05 14:36+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -159450,7 +159450,7 @@ msgstr "Không nhận ra thể loại Gizmo '%s'"
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:599
 #, python-format
 msgid "GizmoType '%s' is for a 3D gizmo-group. The 'draw_select' callback is set where only 'test_select' will be used"
-msgstr "GizmoType '%s' [Kiểu Gizmo] dành cho một nhóm Gizmo 3D. Hàm gọi lại 'draw_select' [vẽ để chọn] đã được thiết lập, trong khi chỉ có 'test_select' [kiểm tra lựa chọn] được sử dụng"
+msgstr "GizmoType [Kiểu Gizmo] '%s'dành cho một nhóm Gizmo 3D. Hàm gọi lại 'draw_select' [vẽ để chọn] đã được thiết lập, trong khi chỉ có 'test_select' [kiểm tra lựa chọn] được sử dụng"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:855
 #, python-format
@@ -159764,7 +159764,7 @@ msgstr "Phân Đôi"
 
 #: source/blender/modifiers/intern/MOD_mirror.cc:222
 msgid "Flip UDIM"
-msgstr "Đảo Chiều UDIM"
+msgstr "Đảo Lật UDIM"
 
 #: source/blender/modifiers/intern/MOD_mirror.cc:171
 #, fuzzy
@@ -159774,7 +159774,7 @@ msgstr "Cắt"
 
 #: source/blender/modifiers/intern/MOD_multires.cc:331
 msgid "Level Viewport"
-msgstr "Màn Chiếu Tầng"
+msgstr "Mức Cổng Nhìn"
 
 #: source/blender/modifiers/intern/MOD_multires.cc:405
 msgid "Unsubdivide"
@@ -159910,7 +159910,7 @@ msgstr "ThựcThểHạt"
 
 #: source/blender/modifiers/intern/MOD_particlesystem.cc:263
 msgid "Settings are in the particle tab"
-msgstr "Cài đặt ở trong nhãn hạt"
+msgstr "Các sắp đặt nằm trong thẻ hạt"
 
 #: source/blender/modifiers/intern/MOD_particlesystem.cc:274
 msgctxt "Operator"
@@ -160390,7 +160390,7 @@ msgstr "Dịch Chuyển Y"
 
 #: source/blender/nodes/composite/nodes/node_composite_moviedistortion.cc:33
 msgid "Undistortion"
-msgstr "Không Bóp Méo"
+msgstr "Khử Biến Dạng"
 
 #: source/blender/nodes/composite/nodes/node_composite_normal.cc:30
 #: source/blender/nodes/shader/nodes/node_shader_normal.cc:23
@@ -162328,7 +162328,7 @@ msgstr "Dị Hướng"
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_velvet.cc:13
 #: source/blender/nodes/shader/nodes/node_shader_eevee_specular.cc:36
 msgid "BSDF"
-msgstr "Bidirectional Scattering Distribution Function: Hàm Phân Bổ Tán Xạ Hai Chiều"
+msgstr "BSDF"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_glass.cc:15
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:36
@@ -162349,11 +162349,11 @@ msgstr "Độ Thô Ráp V"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:14
 msgid "Melanin"
-msgstr "Mêlanin"
+msgstr "Hắc Tố"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:15
 msgid "Melanin Redness"
-msgstr "Độ Đỏ của Mêlanin"
+msgstr "Độ Đỏ của Hắc Tố"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:30
 msgid "Radial Roughness"
@@ -162389,7 +162389,7 @@ msgstr "Dị Hướng Dưới Bề Mặt"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:46
 msgid "Specular Tint"
-msgstr "Sắc Thái của Phản Xạ Chuẩn"
+msgstr "Màu Nhuốm của Ánh Phản Xạ Chuẩn"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:56
 msgid "Anisotropic"
@@ -162405,7 +162405,7 @@ msgstr "Nước Láng Bóng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:67
 msgid "Sheen Tint"
-msgstr "Sắc Thái của Ánh Bóng Bảy"
+msgstr "Màu Nhuốm của Nước Láng Bóng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:72
 msgid "Clearcoat"
