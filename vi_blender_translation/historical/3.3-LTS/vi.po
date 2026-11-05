@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 13:55+0000\n"
+"PO-Revision-Date: 2026-11-05 13:57+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -142309,7 +142309,7 @@ msgstr "Hiển thị hành động mà không sắp xếp lại bất cứ thờ
 #: source/blender/editors/animation/anim_channels_defines.c:5130
 #: source/blender/makesrna/intern/rna_access.c:1941
 msgid "Can't edit this property from a linked data-block"
-msgstr "Không thể biên tập đặc tính này từ một cục dữ liệu được liên kết"
+msgstr "Không thể biên tập tính chất này từ một khối dữ liệu liên kết"
 
 #: source/blender/editors/animation/anim_ipo_utils.c:42
 #: source/blender/editors/space_graph/graph_buttons.c:206
@@ -150670,7 +150670,7 @@ msgstr "Đã xóa hết đối tượng đường nét"
 
 #: source/blender/imbuf/intern/thumbs_font.c:21
 msgid "AaBbCc"
-msgstr "AaBbCc"
+msgstr "ẤấỔổỮữĐđ"
 
 #: source/blender/imbuf/intern/thumbs_font.c:21
 msgid "The quick"
@@ -150690,15 +150690,15 @@ msgstr "?<>,.‘“’”[]{}|´` ̉~ 文字"
 
 #: source/blender/makesrna/intern/rna_ID.c:753
 msgid "Override template experimental feature is disabled"
-msgstr "Đặc tính thử nghiệm bố cục mẫu vượt quyền đã tắt rồi"
+msgstr "Tính năng thử nghiệm về mẫu vượt quyền bị tắt"
 
 #: source/blender/makesrna/intern/rna_ID.c:757
 msgid "Unable to create override template for linked data-blocks"
-msgstr "Không thể chế tạo bố cục mẫu đồ vượt quyền cho cục dữ liệu được liên kết"
+msgstr "Không thể tạo mẫu vượt quyền cho các khối dữ liệu được liên kết"
 
 #: source/blender/makesrna/intern/rna_ID.c:761
 msgid "Unable to create override template for overridden data-blocks"
-msgstr "Không thể chế tạo bố cục mẫu vượt quyền cho cục dữ liệu được vượt quyền"
+msgstr "Không thể tạo mẫu vượt quyền cho các khối dữ liệu đã bị vượt quyền"
 
 #: source/blender/makesrna/intern/rna_ID.c:842
 msgid "No new override property created, property already exists"
@@ -150744,15 +150744,15 @@ msgstr "ID '%s' đã kết nối rồi, không thể chỉnh sửa những vư�
 #: source/blender/makesrna/intern/rna_ID.c:950
 #, python-format
 msgid "%s is not compatible with %s 'refresh' options"
-msgstr "%s không phù hợp vởi tùy chọn %s 'hoàn lại'"
+msgstr "%s không tương thích với tùy chọn %s 'refresh'"
 
 #: source/blender/makesrna/intern/rna_access.c:1924
 msgid "This property is for internal use only and can't be edited"
-msgstr "Đặc tính này chỉ cho sử dụng nội bộ và không thể biên tập"
+msgstr "Tính chất này chỉ dành cho sử dụng nội bộ và không thể biên tập"
 
 #: source/blender/makesrna/intern/rna_access.c:1949
 msgid "Can't edit this property from an override data-block"
-msgstr "Không thể biên tập đặc tính này từ một cục dữ liệu vượt quyền"
+msgstr "Không thể biên tập tính chất này từ một khối dữ liệu vượt quyền"
 
 #: source/blender/makesrna/intern/rna_access.c:1955
 msgid "Can't edit this property from a system override data-block"
@@ -150760,7 +150760,7 @@ msgstr "Không thể biên tập đặc tính này từ một cục dữ liệu 
 
 #: source/blender/makesrna/intern/rna_access.c:4387
 msgid "Only boolean, int float and enum properties supported"
-msgstr "Chỉ hỗ trợ đặc tính kiểu bool, số nguyên, số thật và liệt kê"
+msgstr "Chỉ hỗ trợ các tính chất kiểu boolean, số nguyên, số thực và liệt kê"
 
 #: source/blender/makesrna/intern/rna_access.c:4473
 msgid "Only boolean, int and float properties supported"
@@ -150774,12 +150774,12 @@ msgstr "'%s' không có chứa '%s' với tiền tố và hậu tố"
 #: source/blender/makesrna/intern/rna_access.c:978
 #, python-format
 msgid "'%s' doesn't have upper case alpha-numeric prefix"
-msgstr "'%s' không có đuôi chữ hoa-số cái"
+msgstr "'%s' không có tiền tố gồm chữ hoa và chữ số"
 
 #: source/blender/makesrna/intern/rna_access.c:990
 #, python-format
 msgid "'%s' doesn't have an alpha-numeric suffix"
-msgstr "'%s' không có đuôi chữ-số cái"
+msgstr "'%s' không có hậu tố là chữ hoặc số"
 
 #: source/blender/makesrna/intern/rna_access.c:3546
 #, python-format
@@ -150804,7 +150804,7 @@ msgstr "Không tìm thấy tính chất có tên là '%s'"
 #: source/blender/makesrna/intern/rna_access.c:4482
 #, python-format
 msgid "Array length mismatch (got %d, expected more)"
-msgstr "Chiều dài của mảng không khớp (hiện có %d, dự kiến là hơn)"
+msgstr "Chiều dài của mảng không khớp (hiện có %d, dự kiến nhiều hơn)"
 
 #: source/blender/makesrna/intern/rna_action.c:107
 #: source/blender/makesrna/intern/rna_action.c:130
@@ -150827,7 +150827,7 @@ msgstr "Đường Cong-F '%s[%d]' đã tồn tại trong hành động '%s'"
 #: source/blender/makesrna/intern/rna_action.c:143
 #, python-format
 msgid "F-Curve's action group '%s' not found in action '%s'"
-msgstr "Không tìm thấy nhóm hành động của Đường Cong-F '%s' trong hành động '%s'"
+msgstr "Không tìm thấy nhóm hành động '%s' của Đường Cong-F trong hành động '%s'"
 
 #: source/blender/makesrna/intern/rna_action.c:157
 #, python-format
@@ -150837,7 +150837,7 @@ msgstr "Không tìm thấy Đường Cong-F trong hành động '%s'"
 #: source/blender/makesrna/intern/rna_action.c:192
 #, python-format
 msgid "Timeline marker '%s' not found in action '%s'"
-msgstr "Không tìm thấy dấu mốc lịch thời gian '%s' trong hành động '%s'"
+msgstr "Không tìm thấy dấu mốc Lịch Trình Thời Gian '%s' trong hành động '%s'"
 
 #: source/blender/makesrna/intern/rna_action_api.c:30
 msgid "Only armature objects are supported"
@@ -150857,7 +150857,7 @@ msgstr "Không xóa được các đường dẫn của bộ khóa"
 
 #: source/blender/makesrna/intern/rna_animation.c:624
 msgid "No valid driver data to create copy of"
-msgstr "Không có dữ liệu về điều vận hợp lệ nào để kiến tạo bản sao cả"
+msgstr "Không có dữ liệu về điều vận hợp lệ nào để tạo bản sao"
 
 #: source/blender/makesrna/intern/rna_animation.c:661
 msgid "Driver not found in this animation data"
@@ -150876,7 +150876,7 @@ msgstr "Không thể xóa rãnh NLA '%s' được"
 #: source/blender/makesrna/intern/rna_animation.c:646
 #, python-format
 msgid "Driver '%s[%d]' already exists"
-msgstr "Trình Điều Vận '%s[%d]' đã tồn tại"
+msgstr "Điều vận '%s[%d]' đã tồn tại"
 
 #: source/blender/makesrna/intern/rna_animation_api.c:35
 msgid "Invalid context for keying set"
