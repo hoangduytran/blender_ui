@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 12:05+0000\n"
+"PO-Revision-Date: 2026-11-05 12:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -131605,12 +131605,12 @@ msgstr "Chất Lỏng: Không có đường dẫn bộ nhớ đệm vì nó tr�
 #: source/blender/editors/physics/physics_fluid.c:208
 #, python-format
 msgid "Fluid: Could not create cache directory '%s', reset to default '%s'"
-msgstr "Chất Lỏng: Không thể kiến tạo thư mục bộ nhớ đệm '%s'. Hoàn lại về sắp đặt mặc định '%s'"
+msgstr "Chất Lỏng: Không thể tạo thư mục bộ nhớ đệm '%s'. Hoàn lại về sắp đặt mặc định '%s'"
 
 #: source/blender/editors/physics/physics_fluid.c:216
 #, python-format
 msgid "Fluid: Could not use default cache directory '%s', please define a valid cache path manually"
-msgstr "Chất Lỏng: Không thể sử dụng thư mục bộ nhớ đệm mặc định '%s' được, làm ơn thủ công chỉ định một đường dẫn đến bộ nhớ đệm hợp lệ"
+msgstr "Chất Lỏng: Không thể sử dụng thư mục bộ nhớ đệm mặc định '%s', làm ơn chỉ định thủ công một đường dẫn đến bộ nhớ đệm hợp lệ"
 
 #: source/blender/editors/physics/physics_pointcache.c:67
 msgid "Library override data-blocks only support Disk Cache storage"
@@ -131651,7 +131651,7 @@ msgstr "Vỏ Cây"
 
 #: source/blender/editors/physics/rigidbody_object.c:376
 msgid "Beans (Cocoa)"
-msgstr "Đậu (Cacao)"
+msgstr "Hạt (Cacao)"
 
 #: source/blender/editors/physics/rigidbody_object.c:377
 msgid "Beans (Soy)"
@@ -131663,7 +131663,7 @@ msgstr "Gạch (Nén)"
 
 #: source/blender/editors/physics/rigidbody_object.c:379
 msgid "Brick (Common)"
-msgstr "Gạch (Phổ Biến)"
+msgstr "Gạch (Thường)"
 
 #: source/blender/editors/physics/rigidbody_object.c:380
 msgid "Brick (Soft)"
@@ -131699,7 +131699,7 @@ msgstr "Phấn (Đặc)"
 
 #: source/blender/editors/physics/rigidbody_object.c:388
 msgid "Coffee (Fresh/Roast)"
-msgstr "Cà Phê (Tươi/Nướng)"
+msgstr "Cà Phê (Tươi/Rang)"
 
 #: source/blender/editors/physics/rigidbody_object.c:389
 msgid "Concrete"
@@ -131707,7 +131707,7 @@ msgstr "Bê Tông"
 
 #: source/blender/editors/physics/rigidbody_object.c:390
 msgid "Charcoal"
-msgstr "Than"
+msgstr "Than Củi"
 
 #: source/blender/editors/physics/rigidbody_object.c:391
 msgid "Cork"
@@ -131795,7 +131795,7 @@ msgstr "Thạch Cao"
 
 #: source/blender/editors/physics/rigidbody_object.c:413
 msgid "Polystyrene"
-msgstr "Politiron"
+msgstr "Polystyren"
 
 #: source/blender/editors/physics/rigidbody_object.c:414
 msgid "Rubber"
@@ -131839,7 +131839,7 @@ msgstr "Thế Giới Thân Cứng không có dữ liệu vật lý liên quan đ
 
 #: source/blender/editors/render/render_internal.c:411
 msgid "3D Local View"
-msgstr "Góc Nhìn 3D Địa Phương"
+msgstr "Góc Nhìn Cục Bộ 3D"
 
 #: source/blender/editors/render/render_internal.c:418
 #, python-format
@@ -131858,7 +131858,7 @@ msgstr "Thời Gian:%s "
 
 #: source/blender/editors/render/render_internal.c:448
 msgid "| Mem:%.2fM (Peak %.2fM) "
-msgstr "| BộNhớ:%.2fM, (TốcĐỉnh %.2fM) "
+msgstr "| Bộ Nhớ:%.2fM (Đỉnh %.2fM) "
 
 #: source/blender/editors/render/render_internal.c:451
 msgid "| Mem:%.2fM, Peak: %.2fM "
@@ -131886,7 +131886,7 @@ msgstr "Định dạng phim chưa được hỗ trợ"
 #: source/blender/editors/render/render_opengl.c:772
 #, python-format
 msgid "Failed to create OpenGL off-screen buffer, %s"
-msgstr "Không kiến tạo bộ đệm OpenGL ngoại màn hình được, %s"
+msgstr "Không tạo bộ đệm OpenGL ngoại màn hình được, %s"
 
 #: source/blender/editors/render/render_opengl.c:1079
 #, python-format
@@ -131905,7 +131905,7 @@ msgstr "Không thể xóa khe nguyên vật liệu trong Chế Độ Biên Soạ
 
 #: source/blender/editors/render/render_shading.c:1153
 msgid "Lightcache cannot allocate resources"
-msgstr "Đệm chứa ánh sáng không thể giàng được tài nguyên"
+msgstr "Bộ nhớ đệm ánh sáng không thể phân bổ tài nguyên"
 
 #: source/blender/editors/render/render_shading.c:1419
 msgid "No active lineset and associated line style to manipulate the modifier"
@@ -131966,11 +131966,11 @@ msgstr "Không mở cửa sổ được!"
 #: source/blender/editors/scene/scene_edit.c:159
 #, python-format
 msgid "View layer '%s' could not be removed from scene '%s'"
-msgstr "Không thể xóa tầng lớp góc nhìn '%s' khỏi cảnh '%s'"
+msgstr "Không thể xóa tầng góc nhìn '%s' khỏi cảnh '%s' được"
 
 #: source/blender/editors/screen/screen_ops.c:3526
 msgid "Join Areas"
-msgstr "Hội Nhập Vùng"
+msgstr "Hội Nhập Khu Vực"
 
 #: source/blender/editors/screen/screen_ops.c:3539
 msgid "Swap Areas"
@@ -131997,12 +131997,12 @@ msgstr "Hiển Thị các Cài Đặt của Công Cụ"
 #: source/blender/editors/screen/screen_ops.c:4121
 #: source/blender/editors/screen/screen_ops.c:4149
 msgid "Tile Area"
-msgstr "Xếp Ô Vùng"
+msgstr "Xếp Ô Khu Vực"
 
 #: source/blender/editors/screen/screen_ops.c:4121
 #: source/blender/editors/screen/screen_ops.c:4149
 msgid "Maximize Area"
-msgstr "Tối Đa Hóa Diện Tích"
+msgstr "Tối Đa Hóa Khu Vực"
 
 #: source/blender/editors/screen/screen_ops.c:4136
 msgid "Show Footer"
@@ -132018,7 +132018,7 @@ msgstr "Lật sang Trái"
 
 #: source/blender/editors/screen/screen_ops.c:4856
 msgid "Blender Preferences"
-msgstr "Tùy Chọn Blender"
+msgstr "Cài Đặt Sở Thích của Blender"
 
 #: source/blender/editors/screen/screen_ops.c:4922
 msgid "Blender Drivers Editor"
@@ -132042,7 +132042,7 @@ msgstr "Không còn dấu mốc nào để nhảy tới theo hướng này"
 
 #: source/blender/editors/screen/screen_ops.c:3798
 msgid "Only window region can be 4-split"
-msgstr "Duy vùng cửa sổ là có thể phân làm 4 mà thôi"
+msgstr "Chỉ vùng cửa sổ có thể phân làm 4"
 
 #: source/blender/editors/screen/screen_ops.c:3848
 msgid "Only last region can be 4-split"
