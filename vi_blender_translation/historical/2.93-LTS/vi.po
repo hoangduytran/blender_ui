@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 13:13+0000\n"
+"PO-Revision-Date: 2026-11-05 13:15+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -133227,7 +133227,7 @@ msgstr "Lỗi nội bộ xảy ra - khối Dữ Liệu Hoạt Họa (AnimData) k
 
 #: source/blender/editors/space_nla/nla_channels.c:507
 msgid "Cannot push down actions while tweaking a strip's action, exit tweak mode first"
-msgstr "Không thể đẩy các hành động xuống trong khi đang hiệu chỉnh hành động của một dải, hãy thoát khỏi Chế Độ Hiệu Chỉnh trước đi đã"
+msgstr "Không thể đẩy các hành động xuống trong khi đang hiệu chỉnh hành động của một dải, hãy thoát khỏi chế độ hiệu chỉnh trước đi đã"
 
 #: source/blender/editors/space_nla/nla_channels.c:513
 msgid "No active action to push down"
@@ -133253,7 +133253,7 @@ msgstr "Không có khối Dữ Liệu Hoạt Họa nào để bước vào chế
 
 #: source/blender/editors/space_nla/nla_edit.c:167
 msgid "No active strip(s) to enter tweak mode on"
-msgstr "Không có dải phim nào đang hoạt động để bước vào chế độ hiệu chỉnh cả"
+msgstr "Không có dải nào đang hoạt động để bước vào chế độ hiệu chỉnh"
 
 #: source/blender/editors/space_nla/nla_edit.c:221
 msgid "No AnimData blocks in tweak mode to exit from"
@@ -133266,7 +133266,7 @@ msgstr "Không có hành động hợp lệ nào để thêm vào cả"
 
 #: source/blender/editors/space_nla/nla_edit.c:665
 msgid "No active track(s) to add strip to, select an existing track or add one before trying again"
-msgstr "Không có rãnh nào đang hoạt động để thêm dải phim vào cả, chọn một rãnh hiện tồn tại, hoặc cho thêm một rãnh mới trước khi thử lại nhé"
+msgstr "Không có rãnh nào đang hoạt động để thêm dải vào, chọn một rãnh hiện tồn tại, hoặc cho thêm một rãnh mới trước khi thử lại"
 
 #: source/blender/editors/space_nla/nla_edit.c:863
 msgid "Needs at least a pair of adjacent selected strips with a gap between them"
@@ -133280,7 +133280,7 @@ msgstr "Không thể tráo đổi các dải đã chọn vì chúng không khít
 #: source/blender/editors/space_outliner/outliner_tools.c:2429
 #, python-format
 msgid "Action '%s' does not specify what data-blocks it can be used on (try setting the 'ID Root Type' setting from the data-blocks editor for this action to avoid future problems)"
-msgstr "Hành động '%s' không xác định khối dữ liệu nào nó có thể sử dụng (thử đặt 'ID Root Type' (Loại Gốc ID) trong trình biên soạn khối dữ liệu hành động này để tránh những vấn đề trong tương lai)"
+msgstr "Hành động '%s' không xác định nó có thể được sử dụng cho những khối dữ liệu nào (thử đặt 'ID Root Type' (Loại Gốc ID) trong trình biên soạn khối dữ liệu cho hành động này để tránh những vấn đề trong tương lai)"
 
 #: source/blender/editors/space_nla/nla_edit.c:685
 #, python-format
@@ -133290,12 +133290,12 @@ msgstr "Không thể thêm hành động '%s' vì nó không thể được sử
 #: source/blender/editors/space_nla/nla_edit.c:1649
 #, python-format
 msgid "Too many clusters of strips selected in NLA Track (%s): needs exactly 2 to be selected"
-msgstr "Số cụm các đoạn được chọn trong các Rãnh NLA (%s) quá nhiều: cần phải chọn đúng 2 đoạn mà thôi"
+msgstr "Số cụm các dải được chọn trong Rãnh NLA (%s) quá nhiều: cần phải chọn đúng 2 cụm"
 
 #: source/blender/editors/space_nla/nla_edit.c:1661
 #, python-format
 msgid "Too few clusters of strips selected in NLA Track (%s): needs exactly 2 to be selected"
-msgstr "Số cụm các đoạn được chọn trong Rãnh NLA (%s) quá ít: cần phải chọn đúng 2 đoạn"
+msgstr "Số cụm các dải được chọn trong Rãnh NLA (%s) quá ít: cần phải chọn đúng 2 cụm"
 
 #: source/blender/editors/space_nla/nla_edit.c:1704
 #, python-format
@@ -133318,7 +133318,7 @@ msgstr "Kích Thước Nhãn"
 #: source/blender/editors/space_node/drawnode.c:667
 #, python-format
 msgid "Frame: %d"
-msgstr "Khung: %d"
+msgstr "Khung Hình: %d"
 
 #: source/blender/editors/space_node/drawnode.c:857
 #: source/blender/editors/space_node/drawnode.c:3023
@@ -133413,11 +133413,11 @@ msgstr "ID của Lớp Vẽ Lồng (Matte):"
 
 #: source/blender/editors/space_node/drawnode.c:2749
 msgid "Disabled, built without OpenImageDenoise"
-msgstr "Bị tắt, đã xây dựng thiếu OpenImageDenoise (Khử Nhiễu Ảnh Mở)"
+msgstr "Bị tắt đi, bản xây dựng này không có kèm OpenImageDenoise (Khử Nhiễu Hình Ảnh Mở)"
 
 #: source/blender/editors/space_node/drawnode.c:2756
 msgid "Disabled, CPU with SSE4.1 is required"
-msgstr "Đã tắc, yêu cầu CPU có SSE4.1 trở lên"
+msgstr "Bị tắt đi, cần có CPU hỗ trợ SSE4.1"
 
 #: source/blender/editors/space_node/drawnode.c:3230
 #: source/blender/editors/space_node/drawnode.c:3248
@@ -133438,7 +133438,7 @@ msgstr "Không thể thêm đối tượng nút"
 
 #: source/blender/editors/space_node/node_add.c:480
 msgid "Could not find node object socket"
-msgstr "Không tìm được ổ cắm của đối tượng giao điểm"
+msgstr "Không tìm thấy ổ cắm đối tượng của nút"
 
 #: source/blender/editors/space_node/node_add.c:581
 msgid "Could not add texture node"
