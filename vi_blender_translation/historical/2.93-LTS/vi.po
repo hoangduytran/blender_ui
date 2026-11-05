@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 04:42+0000\n"
+"PO-Revision-Date: 2026-11-05 04:44+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -127791,7 +127791,7 @@ msgstr "Không hỗ trợ vòng cạnh đóng kín"
 
 #: source/blender/bmesh/operators/bmo_fill_grid.c:674
 msgid "Loops are not connected by wire/boundary edges"
-msgstr "Vòng mạch không kết nối với nhau bởi các cạnh lưới/ranh giới"
+msgstr "Vòng cạnh không kết nối với nhau bởi các cạnh dây/ranh giới"
 
 #: source/blender/bmesh/operators/bmo_fill_grid.c:683
 msgid "Connecting edge loops overlap"
@@ -127803,15 +127803,15 @@ msgstr "Đòi hỏi ít nhất ba điểm đỉnh trở lên"
 
 #: source/blender/bmesh/operators/bmo_subdivide_edgering.c:1145
 msgid "No edge rings found"
-msgstr "Không tìm thấy vành đai cạnh nào cả"
+msgstr "Không tìm thấy vành cạnh nào"
 
 #: source/blender/bmesh/operators/bmo_subdivide_edgering.c:1169
 msgid "Edge-ring pair isn't connected"
-msgstr "Đôi vành đai cạnh không kết nối với nhau"
+msgstr "Đôi vành cạnh không kết nối với nhau"
 
 #: source/blender/bmesh/operators/bmo_subdivide_edgering.c:1181
 msgid "Edge-rings are not connected"
-msgstr "Các vành đai-cạnh không kết nối với nhau"
+msgstr "Các vành cạnh không kết nối với nhau"
 
 #: source/blender/draw/engines/basic/basic_engine.c:251
 msgid "Basic"
@@ -127819,11 +127819,11 @@ msgstr "Cơ Bản"
 
 #: source/blender/draw/engines/eevee/eevee_lightcache.c:241
 msgid "Incompatible Light cache version, please bake again"
-msgstr "Phiên bản đệm chứa Ánh Sáng không phù hợp, làm ơn nướng lần nữa"
+msgstr "Phiên bản bộ nhớ đệm ánh sáng không tương thích, xin hãy nướng lại"
 
 #: source/blender/draw/engines/eevee/eevee_lightcache.c:248
 msgid "Error: Light cache is too big for the GPU to be loaded"
-msgstr "Sai lầm: Đệm chứa Ánh Sáng qúa to để nhập vào GPU"
+msgstr "Lỗi: Bộ nhớ đệm ánh sáng quá lớn để nạp vào GPU"
 
 #: source/blender/draw/engines/eevee/eevee_lightcache.c:255
 msgid "Error: Light cache dimensions not supported by the GPU"
@@ -127831,24 +127831,24 @@ msgstr "Sai lầm: GPU không hỗ trợ cỡ thước của đệm chứa Ánh 
 
 #: source/blender/draw/engines/eevee/eevee_lightcache.c:262
 msgid "Baking light cache"
-msgstr "Đang nướng đệm chứa ánh sáng"
+msgstr "Đang nướng bộ nhớ đệm ánh sáng"
 
 #: source/blender/draw/engines/eevee/eevee_lightcache.c:268
 msgid "Error: LightCache is too large and will not be saved to disk"
-msgstr "Sai lầm: Đệm chứa Ánh Sáng qúa to và sẽ không được lưu vào đĩa"
+msgstr "Lỗi: Bộ nhớ đệm ánh sáng quá lớn và sẽ không được lưu vào đĩa"
 
 #: source/blender/draw/engines/eevee/eevee_lightcache.c:280
 #, python-format
 msgid "%d Ref. Cubemaps, %d Irr. Samples (%s in memory)"
-msgstr "%d Bản Đồ Lập Phương Phản Xạ, %d Mẫu Vật Sự Rọi (%s trong bộ nhớ) "
+msgstr "%d Bản Đồ Lập Phương Phản Xạ, %d Mẫu Vật Bức Xạ (%s trong bộ nhớ)"
 
 #: source/blender/draw/engines/eevee/eevee_lightcache.c:287
 msgid "No light cache in this scene"
-msgstr "Không có đệm chứa trong cảnh này"
+msgstr "Không có bộ nhớ đệm ánh sáng trong cảnh này"
 
 #: source/blender/draw/engines/gpencil/gpencil_engine.c:990
 msgid "GpencilMode"
-msgstr "ChếĐộBútSắp"
+msgstr "GpencilMode"
 
 #: source/blender/draw/engines/image/image_engine.c:406
 msgid "UV/Image"
@@ -127874,7 +127874,7 @@ msgstr "Đường Cong-F hữu hình trong Trình Biên Soạn Đồ Thị"
 
 #: source/blender/editors/animation/anim_channels_defines.c:4934
 msgid "Grease Pencil layer is visible in the viewport"
-msgstr "Tầng Bút Chì Dầu hữu hình trong cổng nhìn"
+msgstr "Tầng lớp Bút Chì Dầu hữu hình trong cổng nhìn"
 
 #: source/blender/editors/animation/anim_channels_defines.c:4937
 #: source/blender/editors/animation/anim_channels_defines.c:4943
@@ -127899,7 +127899,7 @@ msgstr "Khả năng biên soạn của các khung khóa cho kênh này"
 
 #: source/blender/editors/animation/anim_channels_defines.c:4976
 msgid "Editability of NLA Strips in this track"
-msgstr "Khả năng biên soạn của Các Đoạn NLA trong rãnh này"
+msgstr "Khả năng biên soạn của các Dải NLA trong rãnh này"
 
 #: source/blender/editors/animation/anim_channels_defines.c:4985
 msgid "Does F-Curve contribute to result"
@@ -127907,11 +127907,11 @@ msgstr "Đường Cong-F có đóng góp phần mình vào kết quả hay khôn
 
 #: source/blender/editors/animation/anim_channels_defines.c:4988
 msgid "Temporarily disable NLA stack evaluation (i.e. only the active action is evaluated)"
-msgstr "Tạm thời không cho phép ngăn xếp NLA ước tính nữa (tức là chỉ hành động đang hoạt động là được ước tính mà thôi)"
+msgstr "Tạm thời không cho phép ngăn xếp NLA tính toán nữa (tức là chỉ hành động đang hoạt động được tính toán)"
 
 #: source/blender/editors/animation/anim_channels_defines.c:4992
 msgid "Shows all keyframes during animation playback and enabled all frames for editing (uncheck to use only the current keyframe during animation playback and editing)"
-msgstr "Hiện hết bức mẫu khi đang hát lại hoạt hình và hết bức mẫu được bật cho biên tập (gỡ đăng ký để chỉ dùng bức hiện tại khi đang hát lại hoạt hình và biên tập)"
+msgstr "Hiển thị tất cả khung khóa trong khi phát hoạt họa và cho phép biên soạn tất cả khung hình (bỏ đánh dấu để chỉ dùng khung khóa hiện tại trong khi chơi lại và biên soạn hoạt họa)"
 
 #: source/blender/editors/animation/anim_channels_defines.c:4997
 msgid "Do channels contribute to result (toggle channel muting)"
@@ -127977,7 +127977,7 @@ msgstr "Hạn định khung hình cuối nội trong phạm vi kết xuất hợ
 #: source/blender/editors/animation/anim_ops.c:79
 #: source/blender/editors/animation/anim_ops.c:296
 msgid "Expected an animation area to be active"
-msgstr "Dự kiến là một khu vực hoạt họa sẽ đi vào tình trạng hoạt động"
+msgstr "Dự kiến khu vực đang hoạt động phải là một khu vực hoạt họa"
 
 #: source/blender/editors/animation/drivers.c:699
 msgid "Paste driver: no driver to paste"
