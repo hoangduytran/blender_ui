@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-05 05:26+0000\n"
+"PO-Revision-Date: 2026-11-05 05:28+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -149865,7 +149865,7 @@ msgstr "Tầng lớp đã được thêm vào"
 
 #: source/blender/editors/gpencil_legacy/gpencil_data.c:3806
 msgid "Maximum number of masking layers reached"
-msgstr "Đã tới số lượng lớp mặt nạ tối đa"
+msgstr "Đã đạt tới số lượng tối đa các tầng lớp chắn lọc cho phép"
 
 #: source/blender/editors/gpencil_legacy/gpencil_data.c:1499
 #: source/blender/editors/gpencil_legacy/gpencil_data.c:1546
@@ -149880,7 +149880,7 @@ msgstr "Không thể  đổi đến vật liệu không tồn tại (chỉ số 
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:167
 msgid "No active GP data"
-msgstr "Không có dữ liệu bút sáp hoạt động"
+msgstr "Không có dữ liệu Bút Chì Dầu đang hoạt động"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:922
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:1491
@@ -149894,7 +149894,7 @@ msgstr "Không có dữ liệu bút sáp hoạt động"
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:5113
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:5326
 msgid "Not implemented!"
-msgstr "Chưa được thành lập!"
+msgstr "Chưa được thực hiện!"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:1640
 msgid "No strokes to paste, select and copy some points before trying again"
@@ -149902,7 +149902,7 @@ msgstr "Không có nét nào để dán. Hãy chọn và sao chép một số đ
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:1651
 msgid "Can not paste strokes when active layer is hidden or locked"
-msgstr "Không thể dán các nét vẽ khi tầng đang hoạt động ẩn khuất hoặc bị khóa"
+msgstr "Không thể dán các nét vẽ khi tầng lớp đang hoạt động bị ẩn khuất hoặc bị khóa"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:2090
 msgid "No grease pencil data"
@@ -149922,7 +149922,7 @@ msgstr ""
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:5025
 msgid "Cannot separate an object with one layer only"
-msgstr "Không thể chia riêng một đối tượng chỉ có một lớp"
+msgstr "Không thể tách phân một đối tượng chỉ có một tầng lớp"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:5041
 #: source/blender/editors/mesh/editmesh_tools.cc:4736
@@ -149938,7 +149938,7 @@ msgstr "Chưa chọn cái gì cả"
 #: source/blender/editors/gpencil_legacy/gpencil_select.c:2184
 #: source/blender/editors/gpencil_legacy/gpencil_select.c:2432
 msgid "No active area"
-msgstr "Không có vùng đang hoạt động"
+msgstr "Không có khu vực đang hoạt động"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:1864
 #, python-format
@@ -149948,7 +149948,7 @@ msgstr "Không có tầng lớp số %d"
 #: source/blender/editors/gpencil_legacy/gpencil_edit.c:3627
 #, python-format
 msgid "Too many strokes selected, only joined first %d strokes"
-msgstr "Qúa nhiều nét được chọn, chỉ được kết nối %d nét đầu"
+msgstr "Quá nhiều nét vẽ được chọn, chỉ chắp nối %d nét vẽ đầu tiên"
 
 #: source/blender/editors/gpencil_legacy/gpencil_fill.c:2294
 #, python-format
@@ -149966,7 +149966,7 @@ msgstr ""
 
 #: source/blender/editors/gpencil_legacy/gpencil_fill.c:2550
 msgid "Fill tool needs active material"
-msgstr "Công cụ phủ kín cần có nguyên vật liệu đang hoạt động"
+msgstr "Công cụ Tô Phủ Kín cần có nguyên vật liệu đang hoạt động"
 
 #: source/blender/editors/gpencil_legacy/gpencil_fill.c:2796
 msgid "Unable to fill unclosed areas"
@@ -149976,11 +149976,11 @@ msgstr "Không thể tô đầy vùng chưa đóng"
 #: source/blender/editors/gpencil_legacy/gpencil_paint.c:2296
 #: source/blender/editors/gpencil_legacy/gpencil_primitive.c:1256
 msgid "No available frame for creating stroke"
-msgstr "Không có bức ảnh nào có thể dùng cho chế tạo nét"
+msgstr "Không có khung hình nào khả dụng để tạo nét vẽ"
 
 #: source/blender/editors/gpencil_legacy/gpencil_fill.c:2342
 msgid "Active region not valid for filling operator"
-msgstr "Vùng Hoạt Động không hợp lệ cho thao tác tô đầy"
+msgstr "Vùng Hoạt Động không hợp lệ cho thao tác tô phủ kín"
 
 #: source/blender/editors/gpencil_legacy/gpencil_interpolate.c:597
 msgid "GPencil Interpolation: "
@@ -149988,7 +149988,7 @@ msgstr "Nội Suy Bút Chì Dầu: "
 
 #: source/blender/editors/gpencil_legacy/gpencil_interpolate.c:611
 msgid "ESC/RMB to cancel, Enter/LMB to confirm, WHEEL/MOVE to adjust factor"
-msgstr "ESC/NCP (RMB) để hủy (cancel), Enter/NCT (LMB) để chấp nhận, BÁNH XE/DI CHUYỂN để điều chỉnh hệ số"
+msgstr "ESC/NCP để hủy, Enter/NCT để chấp nhận, BÁNH XE/DI CHUYỂN để điều chỉnh hệ số"
 
 #: source/blender/editors/gpencil_legacy/gpencil_interpolate.c:1509
 #: source/blender/makesrna/intern/rna_curve.c:69
