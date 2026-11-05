@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 04:40+0000\n"
+"PO-Revision-Date: 2026-11-05 04:42+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -127743,7 +127743,7 @@ msgstr "Không thể kết nối các điểm đỉnh được"
 
 #: source/blender/bmesh/intern/bmesh_operators.c:47
 msgid "Could not dissolve faces"
-msgstr "Không thể tiêu hủy các bề mặt được"
+msgstr "Không thể hòa tan các bề mặt"
 
 #: source/blender/bmesh/intern/bmesh_operators.c:48
 msgid "Invalid selection"
@@ -127755,7 +127755,7 @@ msgstr "Lỗi trong nội bộ khung lưới xảy ra"
 
 #: source/blender/bmesh/intern/bmesh_operators.c:50
 msgid "Convex hull failed"
-msgstr "Vỏ lồi bị thất bại"
+msgstr "Bao lồi thất bại"
 
 #: source/blender/bmesh/operators/bmo_bisect_plane.c:52
 msgid "Zero normal given"
@@ -127767,19 +127767,19 @@ msgstr "Phải chọn ít nhất hai vòng cạnh mới được"
 
 #: source/blender/bmesh/operators/bmo_bridge.c:583
 msgid "Select an even number of loops to bridge pairs"
-msgstr "Chọn một số vòng mạch là số chẵn để có thể cầu nối các đôi với nhau được"
+msgstr "Chọn một số vòng cạnh là số chẵn để có thể cầu nối các đôi với nhau được"
 
 #: source/blender/bmesh/operators/bmo_bridge.c:598
 msgid "Selected loops must have equal edge counts"
-msgstr "Các vòng mạch đã chọn cần có số cạnh bằng nhau"
+msgstr "Các vòng cạnh đã chọn cần có số cạnh bằng nhau"
 
 #: source/blender/bmesh/operators/bmo_dissolve.c:203
 msgid "Could not find boundary of dissolve region"
-msgstr "Không tìm được ranh giới của vùng tiêu hủy"
+msgstr "Không tìm được ranh giới của vùng hòa tan"
 
 #: source/blender/bmesh/operators/bmo_dissolve.c:222
 msgid "Could not create merged face"
-msgstr "Không kiến tạo được bề mặt hội nhập"
+msgstr "Không tạo được bề mặt hợp nhất"
 
 #: source/blender/bmesh/operators/bmo_fill_grid.c:619
 msgid "Select two edge loops or a single closed edge loop from which two edge loops can be calculated"
@@ -127787,7 +127787,7 @@ msgstr "Chọn hai vòng cạnh hoặc một đơn vòng cạnh đóng kín mà 
 
 #: source/blender/bmesh/operators/bmo_fill_grid.c:636
 msgid "Closed loops unsupported"
-msgstr "Không hỗ trợ vòng mạch kín"
+msgstr "Không hỗ trợ vòng cạnh đóng kín"
 
 #: source/blender/bmesh/operators/bmo_fill_grid.c:674
 msgid "Loops are not connected by wire/boundary edges"
