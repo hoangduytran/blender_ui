@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 14:28+0000\n"
+"PO-Revision-Date: 2026-11-05 14:30+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -136192,11 +136192,11 @@ msgstr "Không thể xóa được mô-đun phong cách '%s'"
 
 #: source/blender/makesrna/intern/rna_sequencer.c:1254
 msgid "Sequence type does not support modifiers"
-msgstr "Thể loại dải phim không được bộ điều chỉnh hỗ trợ"
+msgstr "Thể loại dải phim này không hỗ trợ bộ điều chỉnh"
 
 #: source/blender/makesrna/intern/rna_sequencer.c:1281
 msgid "Modifier was not found in the stack"
-msgstr "Không tìm thấy bộ điều chỉnh nào trong ngăn xếp cả"
+msgstr "Không tìm thấy bộ điều chỉnh trong ngăn xếp"
 
 #: source/blender/makesrna/intern/rna_sequencer.c:1313
 msgid "Recursion detected, can not use this strip"
@@ -136242,7 +136242,7 @@ msgstr "Sequences.new_effect [tạo dải hiệu ứng mới]: hiệu ứng yêu
 #: source/blender/makesrna/intern/rna_sequencer_api.c:525
 #, python-format
 msgid "Sequence '%s' not in scene '%s'"
-msgstr "Dãy '%s' không ở trong cảnh '%s'"
+msgstr "Trình tự '%s' không ở trong cảnh '%s'"
 
 #: source/blender/makesrna/intern/rna_sound_api.c:43
 msgid "Sound not packed"
@@ -136255,7 +136255,7 @@ msgstr "Giám Sát Phim '%s' không thể xóa được"
 
 #: source/blender/makesrna/intern/rna_ui.c:95
 msgid "Region not found in space type"
-msgstr "Vùng không tìm thấy trong thể loại không gian"
+msgstr "Không tìm thấy vùng trong thể loại không gian"
 
 #: source/blender/makesrna/intern/rna_ui.c:282
 #, python-format
@@ -136265,7 +136265,7 @@ msgstr "Lớp bảng (panel) đang đăng ký: '%s' quá dài, chiều dài tố
 #: source/blender/makesrna/intern/rna_ui.c:303
 #, python-format
 msgid "Registering panel class: '%s' has category '%s' "
-msgstr "Đang đăng ký lớp bảng: '%s' có thứ loại '%s' "
+msgstr "Đang đăng ký lớp bảng: '%s' có hạng mục '%s' "
 
 #: source/blender/makesrna/intern/rna_ui.c:353
 #, python-format
@@ -136298,7 +136298,7 @@ msgstr "Đường dẫn loại trừ không còn hợp lệ nữa"
 #: source/blender/makesrna/intern/rna_userdef.c:877
 #, python-format
 msgid "Registering add-on preferences class: '%s' is too long, maximum length is %d"
-msgstr "Lớp cấu hình cho trình bổ sung (add-on) đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
+msgstr "Đang đăng ký lớp cài đặt sở thích của trình bổ sung (add-on): '%s' quá dài, chiều dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_vfont_api.c:43
 msgid "Font not packed"
@@ -136307,7 +136307,7 @@ msgstr "Phông chưa được đóng gói"
 #: source/blender/makesrna/intern/rna_wm.c:1172
 #, python-format
 msgid "Registering key-config preferences class: '%s' is too long, maximum length is %d"
-msgstr "Đang đăng ký lớp tùy chọn cho mẫu bàn phím: '%s' quá dài, bề dài tối đa là %d"
+msgstr "Đang đăng ký lớp cài đặt sở thích của cấu hình phím: '%s' quá dài, chiều dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_wm.c:1679
 #, python-format
@@ -136320,7 +136320,7 @@ msgstr "Không phải là ấn định phím phi mô thái (non-modal)"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:288
 msgid "Can not mix modal/non-modal items"
-msgstr "Không thể pha trộn mặt hàng cách thức/không cách thức"
+msgstr "Không thể trộn lẫn các phần tử mô thái/phi mô thái (modal/non-modal)"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:320
 msgid "Not a modal keymap"
@@ -136340,11 +136340,11 @@ msgstr "Giá trị: chỉ hỗ trợ 'BẤM/THẢ/KHÔNG' (PRESS/RELEASE/NOTHING
 
 #: source/blender/makesrna/intern/rna_wm_api.c:607
 msgid "Value: must be 'PRESS/RELEASE' for keyboard/buttons"
-msgstr "Giá trị: nhận định phải là 'BẤM/THẢ' (PRESS/RELEASE) đối với các nút bàn phím/nút bấm"
+msgstr "Giá trị: nhất định phải là 'BẤM/THẢ' [PRESS/RELEASE] đối với các nút bàn phím/nút bấm"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:613
 msgid "Value: must be 'NOTHING' for motion"
-msgstr "Giá trị: nhận định phải là 'KHÔNG' (NOTHING) đối với chuyển động"
+msgstr "Giá trị: phải là 'NOTHING' đối với sự kiện chuyển động"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:619
 msgid "Value: must be 'PRESS' when unicode is set"
