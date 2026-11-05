@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 04:46+0000\n"
+"PO-Revision-Date: 2026-11-05 04:48+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -128168,17 +128168,17 @@ msgstr "Bộ Khóa '%s' - đã thành công trong việc thêm %d khung khóa v�
 #: source/blender/editors/animation/keyframing.c:1917
 #, python-format
 msgid "Successfully added %d keyframes for keying set '%s'"
-msgstr "Đã thêm %d khung khóa cho Bộ Khóa '%s'"
+msgstr "Đã thêm %d khung khóa cho bộ khóa '%s'"
 
 #: source/blender/editors/animation/keyframing.c:2104
 #, python-format
 msgid "Active Keying Set '%s' not found"
-msgstr "Không tìm được Tập Bức Mẫu hoạt động '%s'"
+msgstr "Không tìm thấy Bộ Khóa đang hoạt động '%s'"
 
 #: source/blender/editors/animation/keyframing.c:2133
 #, python-format
 msgid "Successfully removed %d keyframes for keying set '%s'"
-msgstr "Đã xóa %d khung khóa khỏi Bộ Khóa '%s'"
+msgstr "Đã xóa %d khung khóa cho bộ khóa '%s'"
 
 #: source/blender/editors/animation/keyframing.c:2330
 #, python-format
@@ -128237,7 +128237,7 @@ msgstr "Không có Bộ Khóa đang hoạt động nào để xóa đường d�
 
 #: source/blender/editors/animation/keyingsets.c:326
 msgid "Cannot add property to built in keying set"
-msgstr "Không thể thêm tính chất với Bộ Khóa gắn sẵn được"
+msgstr "Không thể thêm tính chất vào bộ khóa gắn sẵn"
 
 #: source/blender/editors/animation/keyingsets.c:411
 msgid "No active Keying Set to remove property from"
@@ -128259,11 +128259,11 @@ msgstr "Tính chất đã được thêm vào Bộ Khóa: '%s'"
 #: source/blender/editors/animation/keyingsets.c:1072
 #, python-format
 msgid "Skipping path in keying set, as it has no ID (KS = '%s', path = '%s[%d]')"
-msgstr "Bỏ qua đường dẫn trong Bộ Khóa, vì nó không có ID (ks = '%s', đường dẫn '%s[%d]')"
+msgstr "Bỏ qua đường dẫn trong bộ khóa, vì nó không có ID (KS = '%s', đường dẫn = '%s[%d]')"
 
 #: source/blender/editors/armature/armature_edit.c:393
 msgid "No region view3d available"
-msgstr "Không thấy có vùng Khung Nhìn 3D (RegionView3D) nào có thể sử dụng được cả"
+msgstr "Không có vùng khung nhìn 3d nào khả dụng"
 
 #: source/blender/editors/armature/armature_edit.c:406
 msgid "No active bone set"
@@ -128295,7 +128295,7 @@ msgstr "Quá nhiều điểm được chọn: %d"
 #: source/blender/editors/armature/armature_edit.c:1124
 #, python-format
 msgid "Aligned bone '%s' to parent"
-msgstr "Căn chỉnh xương '%s' với phụ huynh"
+msgstr "Căn chỉnh xương '%s' theo xương phụ huynh"
 
 #: source/blender/editors/armature/armature_edit.c:1149
 #, python-format
@@ -128308,7 +128308,7 @@ msgstr "Đối tượng đang hoạt động không phải là khung rối đư�
 
 #: source/blender/editors/armature/armature_relations.c:714
 msgid "Separated bones"
-msgstr "Xương đã được phân tách"
+msgstr "Đã tách riêng các xương"
 
 #: source/blender/editors/armature/armature_select.c:2271
 msgid "Unselectable bone in chain"
@@ -128316,7 +128316,7 @@ msgstr "Xương trong dây chuyền không thể lựa chọn được"
 
 #: source/blender/editors/armature/meshlaplacian.c:808
 msgid "Bone Heat Weighting: failed to find solution for one or more bones"
-msgstr "Đo Trọng Lượng bằng Nhiệt của Xương: thất bại trong việc tìm giải nghiệm cho một hoặc nhiều xương"
+msgstr "Đo Trọng Số bằng Nhiệt của Xương: thất bại trong việc tìm giải nghiệm cho một hoặc nhiều xương"
 
 #: source/blender/editors/armature/pose_edit.c:117
 #: source/blender/editors/space_outliner/outliner_select.c:124
@@ -128330,7 +128330,7 @@ msgstr "Việc hoàn tác sự ẩn giấu chỉ có thể làm được bằng 
 #: source/blender/editors/armature/pose_group.c:65
 #: source/blender/makesrna/intern/rna_pose.c:143
 msgid "Cannot edit bone groups for proxies or library overrides"
-msgstr "Không thể biên tập nhóm xương cho đại lý hoặc đồ thay thế cho thư viện"
+msgstr "Không thể biên soạn các nhóm xương cho bản đại diện hoặc Vượt Quyền Thư Viện"
 
 #: source/blender/editors/armature/pose_lib.c:447
 msgid "Add New"
