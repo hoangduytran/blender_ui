@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.83.0 Beta (b'c204e3348c85')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-06-01 09:45+0000\n"
-"PO-Revision-Date: 2026-11-05 13:17+0000\n"
+"PO-Revision-Date: 2026-11-05 13:19+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -125117,7 +125117,7 @@ msgstr "Không thể xóa bộ sưu tập được liên kết '%s', nó đang �
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.c:738
 msgid "Link inside Collection"
-msgstr "Kết nối vào trong Bộ Sưu Tập"
+msgstr "Liên Kết vào trong Bộ Sưu Tập"
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.c:746
 #: source/blender/editors/space_outliner/outliner_dragdrop.c:756
@@ -125138,7 +125138,7 @@ msgstr "Di chuyển vào trong bộ sưu tập (Ctrl để kết nối, Shift đ
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.c:369
 msgid "Can't edit library linked object(s)"
-msgstr "Không thể biên tập (các) đối tượng thư viện được liên kết"
+msgstr "Không thể biên tập (các) đối tượng thư viện liên kết"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1074
 msgid "Use view layer for rendering"
@@ -125150,7 +125150,7 @@ msgid ""
 "* Shift to set children"
 msgstr ""
 "Tạm thời ẩn giấu trong cổng nhìn\n"
-"* Shift để cũng đặt cho các con cái nữa"
+"* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1137
 msgid ""
@@ -125158,7 +125158,7 @@ msgid ""
 "* Shift to set children"
 msgstr ""
 "Tắt lựa chọn trong cổng nhìn\n"
-"* Shift để cũng đặt cho các con cái nữa"
+"* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1162
 msgid ""
@@ -125166,7 +125166,7 @@ msgid ""
 "* Shift to set children"
 msgstr ""
 "Tắt toàn cục trong các cổng nhìn\n"
-"* Shift để đặt cả cho các con cái nữa"
+"* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1187
 msgid ""
@@ -125174,7 +125174,7 @@ msgid ""
 "* Shift to set children"
 msgstr ""
 "Tắt toàn cục khi kết xuất\n"
-"* Shift để đặt cả cho các con cái nữa"
+"* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1302
 #: source/blender/editors/space_outliner/outliner_draw.c:1347
@@ -125196,42 +125196,60 @@ msgid ""
 "Temporarily hide in viewport\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tạm thời ẩn trong màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Tạm thời ẩn giấu trong cổng nhìn\n"
+"* Ctrl để cô lập bộ sưu tập\n"
+"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1477
 msgid ""
 "Mask out objects in collection from view layer\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections"
-msgstr "Dùng mặt nạ để trừ loại đối tượng trong sưu tập từ lớp hiển thị* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Lọc bỏ các đối tượng trong bộ sưu tập ra khỏi tầng góc nhìn\n"
+"* Giữ Ctrl để cô lập bộ sưu tập\n"
+"* Giữ Shift để đặt cho các bộ sưu tập bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1507
 msgid ""
 "Objects in collection only contribute indirectly (through shadows and reflections) in the view layer\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections"
-msgstr "Đối tượng trong sưu tập chỉ góp phần kiểu gián tiếp (bằng bóng tối và phản xạ) trong lớp hiển thị* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Các đối tượng trong bộ sưu tập chỉ đóng góp gián tiếp (thông qua bóng đổ và phản chiếu) trong tầng góc nhìn\n"
+"* Giữ Ctrl để cô lập bộ sưu tập\n"
+"* Giữ Shift để đặt cho các bộ sưu tập bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1539
 msgid ""
 "Globally disable in viewports\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt trong hết màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Tắt toàn cục trong các cổng nhìn\n"
+"* Ctrl để cô lập bộ sưu tập\n"
+"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1576
 msgid ""
 "Globally disable in renders\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt trong hết kết xuất* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Tắt toàn cục khi kết xuất\n"
+"* Ctrl để cô lập bộ sưu tập\n"
+"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1611
 msgid ""
 "Disable selection in viewport\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt sự lựa chọn trong màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Tắt lựa chọn trong cổng nhìn\n"
+"* Ctrl để cô lập bộ sưu tập\n"
+"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.c:1681
 msgid "Number of users of this data-block"
