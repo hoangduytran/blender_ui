@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 00:13+0000\n"
+"PO-Revision-Date: 2026-11-05 04:34+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -141150,19 +141150,19 @@ msgstr "Khung lưới nguồn và đích không có cùng số lượng cạnh. 
 
 #: source/blender/blenkernel/intern/data_transfer.c:1567
 msgid "Source or destination meshes do not have any edges, cannot transfer edge data"
-msgstr "Khung lưới nguồn hoặc đích không có bất cứ cạnh nào cả. Không thể chuyển giao dữ liệu cạnh được"
+msgstr "Khung lưới nguồn hoặc đích không có cạnh nào. Không thể thuyên chuyển dữ liệu cạnh"
 
 #: source/blender/blenkernel/intern/data_transfer.c:1639
 msgid "Source and destination meshes do not have the same amount of face corners, 'Topology' mapping cannot be used in this case"
-msgstr "Khung lưới nguồn và đích không có cùng số lượng góc trên bề mặt. Không thể sử dụng ánh xạ 'cấu trúc liên kết' trong trường hợp này được"
+msgstr "Khung lưới nguồn và đích không có cùng số lượng góc trên bề mặt. Không thể sử dụng ánh xạ 'Cấu Trúc Liên Kết' trong trường hợp này"
 
 #: source/blender/blenkernel/intern/data_transfer.c:1653
 msgid "Source or destination meshes do not have any faces, cannot transfer corner data"
-msgstr "Khung lưới nguồn hoặc đích không có bất cứ mặt nào cả. Không thể thuyên chuyển dữ liệu về góc cạnh được"
+msgstr "Khung lưới nguồn hoặc đích không có mặt nào. Không thể thuyên chuyển dữ liệu về góc của mặt"
 
 #: source/blender/blenkernel/intern/data_transfer.c:1729
 msgid "Source and destination meshes do not have the same amount of faces, 'Topology' mapping cannot be used in this case"
-msgstr "Khung lưới nguồn và đích không có cùng số lượng bề mặt. Không thể sử dụng ánh xạ 'cấu trúc liên kết' trong trường hợp này được"
+msgstr "Khung lưới nguồn và đích không có cùng số lượng bề mặt. Không thể sử dụng ánh xạ 'Cấu Trúc Liên Kết' trong trường hợp này"
 
 #: source/blender/blenkernel/intern/data_transfer.c:1743
 msgid "Source or destination meshes do not have any faces, cannot transfer face data"
@@ -141211,7 +141211,7 @@ msgstr "Bề Mặt"
 #: source/blender/blenkernel/intern/fcurve_driver.c:867
 msgctxt "Action"
 msgid "var"
-msgstr "biến"
+msgstr "var"
 
 #: source/blender/blenkernel/intern/fmodifier.c:232
 msgid "Generator"
@@ -141237,7 +141237,7 @@ msgstr "Phân Bước"
 #: source/blender/makesrna/intern/rna_gpencil.c:608
 #: source/blender/makesrna/intern/rna_gpencil.c:637
 msgid "GP_Layer"
-msgstr "Lớp_GP"
+msgstr "GP_Layer"
 
 #: source/blender/blenkernel/intern/image.cc:1394
 msgid "Cannot pack multiview images from raw data currently..."
@@ -141297,7 +141297,7 @@ msgstr "Trong quá trình tái đồng bộ khối dữ liệu %s, %d trường 
 #: source/blender/blenkernel/intern/lib_override.cc:3146
 #, python-format
 msgid "Data corruption: data-block '%s' is using itself as library override reference"
-msgstr "Dữ liệu hư: cục dữ liệu '%s' đang dùng một mình nó cho làm tham chiếu cho đồ vượt quyền thư viện"
+msgstr "Dữ liệu bị hỏng: khối dữ liệu '%s' đang dùng chính nó làm tham chiếu Vượt Quyền Thư Viện"
 
 #: source/blender/blenkernel/intern/lib_override.cc:3156
 #, python-format
