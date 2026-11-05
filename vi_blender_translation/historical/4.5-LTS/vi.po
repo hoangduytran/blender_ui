@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-05 04:44+0000\n"
+"PO-Revision-Date: 2026-11-05 04:46+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -165541,7 +165541,7 @@ msgstr "Không thể chèn thêm %i khung khóa do không có ảnh hưởng NLA
 #: source/blender/animrig/intern/keyframing.cc:518
 #, python-format
 msgid "Could not insert keyframe, as RNA path is invalid for the given ID (ID = %s, path = %s)"
-msgstr "Không thể cộng thêm khung khóa vào được, vì đường dẫn RNA là không hợp lệ đối với ID đã cho (ID = %s, đường dẫn = %s)"
+msgstr "Không thể chèn thêm khung khóa, vì đường dẫn RNA là không hợp lệ đối với ID cung cấp (ID = %s, đường dẫn = %s)"
 
 #: source/blender/animrig/intern/keyframing.cc:562
 #, python-format
@@ -167716,7 +167716,7 @@ msgstr "Thất bại trong việc hợp nhất bất kỳ hoạt họa nào. Lư
 #: source/blender/editors/animation/anim_ops.cc:129
 #: source/blender/editors/animation/anim_ops.cc:858
 msgid "Expected an animation area to be active"
-msgstr "Dự kiến khu vực đang hoạt động phải là một khu vực hoạt họa"
+msgstr "Kỳ vọng khu vực đang hoạt động phải là một khu vực hoạt họa"
 
 #: source/blender/editors/animation/anim_ops.cc:1224
 msgid "Action is already layered"
@@ -167736,7 +167736,7 @@ msgstr "Không có điều vận nào để sao chép các biến số từ nó 
 
 #: source/blender/editors/animation/drivers.cc:715
 msgid "Driver has no variables to copy"
-msgstr "Điều Vận chưa có biến số nào để có thể sao chép"
+msgstr "Điều vận chưa có biến số nào để sao chép"
 
 #: source/blender/editors/animation/drivers.cc:735
 msgid "No driver variables in the internal clipboard to paste"
@@ -167832,7 +167832,7 @@ msgstr "Bộ Khóa thất bại trong việc chèn thêm các khung khóa vào"
 
 #: source/blender/editors/animation/keyframing.cc:598
 msgid "Keying set failed to remove any keyframes"
-msgstr "Việc xóa bất cứ khung khóa nào trong bộ bị thất bại"
+msgstr "Bộ khóa hóa không thể xóa bất kỳ khung khóa nào"
 
 #: source/blender/editors/animation/keyframing.cc:1011
 msgid "This property cannot be animated as it will not get updated correctly"
@@ -167840,7 +167840,7 @@ msgstr "Tính chất này không thể hoạt họa được vì nó sẽ không
 
 #: source/blender/editors/animation/keyframing.cc:1064
 msgid "Failed to resolve path to property, try manually specifying this using a Keying Set instead"
-msgstr "Việc phân tích đường dẫn tới tính chất bị thất bại. Thay vì, xin hãy thử xác định cái này dùng một Bộ Khóa một cách thủ công"
+msgstr "Không thể xác định đường dẫn đến tính chất này; thay vào đó, xin hãy thử xác định đường dẫn này thủ công bằng một Bộ Khóa Hóa"
 
 #: source/blender/editors/animation/keyframing.cc:1332
 msgid "No active Keying Set"
