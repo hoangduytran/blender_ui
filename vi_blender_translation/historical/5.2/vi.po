@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-05 04:46+0000\n"
+"PO-Revision-Date: 2026-11-05 04:48+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -173980,7 +173980,7 @@ msgstr "Không thể xóa khung khóa được, vì đường dẫn RNA với ID
 #: source/blender/animrig/intern/keyingsets.cc:449
 #, python-format
 msgid "Skipping path in keying set, as it has no ID (KS = '%s', path = '%s[%d]')"
-msgstr "Bỏ qua đường dẫn trong Bộ Khóa, vì nó không có ID (ks = '%s', đường dẫn '%s[%d]')"
+msgstr "Bỏ qua đường dẫn trong bộ khóa, vì nó không có ID (KS = '%s', đường dẫn = '%s[%d]')"
 
 #: source/blender/animrig/intern/nla.cc:191
 #: source/blender/editors/animation/keyframing.cc:100
@@ -176609,7 +176609,7 @@ msgstr "Bộ Khóa '%s' - đã thành công trong việc thêm %d khung khóa v�
 #: source/blender/editors/animation/keyframing.cc:227
 #, python-format
 msgid "Successfully added %d keyframes for keying set '%s'"
-msgstr "Đã thêm %d khung khóa vào Bộ Khóa '%s'"
+msgstr "Đã thêm %d khung khóa cho bộ khóa '%s'"
 
 #: source/blender/editors/animation/keyframing.cc:345
 msgid "Unsupported context mode"
@@ -176632,7 +176632,7 @@ msgstr "'%s' không thể chỉnh sửa được"
 #: source/blender/editors/animation/keyframing.cc:653
 #, python-format
 msgid "Successfully removed %d keyframes for keying set '%s'"
-msgstr "Đã xóa %d khung khóa khỏi Bộ Khóa '%s'"
+msgstr "Đã xóa %d khung khóa cho bộ khóa '%s'"
 
 #: source/blender/editors/animation/keyframing.cc:871
 #: source/blender/editors/animation/keyframing.cc:1014
@@ -176701,7 +176701,7 @@ msgstr "Không có đường dẫn của Bộ Khóa đang hoạt động nào đ
 
 #: source/blender/editors/animation/keyingsets.cc:294
 msgid "Cannot add property to built in keying set"
-msgstr "Không thể thêm tính chất với Bộ Khóa gắn sẵn được"
+msgstr "Không thể thêm tính chất vào bộ khóa gắn sẵn"
 
 #: source/blender/editors/animation/keyingsets.cc:372
 msgid "No active Keying Set to remove property from"
@@ -176739,7 +176739,7 @@ msgstr "Xóa xương đã chọn nhé?"
 
 #: source/blender/editors/armature/armature_edit.cc:390
 msgid "No region view3d available"
-msgstr "Không thấy có vùng Khung Nhìn 3D (RegionView3D) nào có thể sử dụng được cả"
+msgstr "Không có vùng khung nhìn 3d nào khả dụng"
 
 #: source/blender/editors/armature/armature_edit.cc:402
 msgid "No active bone set"
@@ -176771,7 +176771,7 @@ msgstr "Quá nhiều điểm được chọn: %d"
 #: source/blender/editors/armature/armature_edit.cc:1142
 #, python-format
 msgid "Aligned bone '%s' to parent"
-msgstr "Căn chỉnh xương '%s' với phụ huynh"
+msgstr "Căn chỉnh xương '%s' theo xương phụ huynh"
 
 #: source/blender/editors/armature/armature_edit.cc:1169
 #, python-format
@@ -176789,7 +176789,7 @@ msgstr "Đối tượng đang hoạt động không phải là khung rối đư�
 
 #: source/blender/editors/armature/armature_relations.cc:833
 msgid "Separated bones"
-msgstr "Xương đã được phân tách"
+msgstr "Đã tách riêng các xương"
 
 #: source/blender/editors/armature/armature_relations.cc:373
 #, python-format
@@ -176938,7 +176938,7 @@ msgstr "Cái này cần một Khung Rối cục bộ hoặc một vượt quyề
 
 #: source/blender/editors/armature/meshlaplacian.cc:793
 msgid "Bone Heat Weighting: failed to find solution for one or more bones"
-msgstr "Đo Trọng Lượng bằng Nhiệt của Xương: thất bại trong việc tìm giải nghiệm cho một hoặc nhiều xương"
+msgstr "Đo Trọng Số bằng Nhiệt của Xương: thất bại trong việc tìm giải nghiệm cho một hoặc nhiều xương"
 
 #: source/blender/editors/armature/meshlaplacian.cc:1541
 msgid "Failed to find bind solution (increase precision?)"
