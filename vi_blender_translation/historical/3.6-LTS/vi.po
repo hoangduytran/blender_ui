@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-05 04:34+0000\n"
+"PO-Revision-Date: 2026-11-05 04:36+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -147741,7 +147741,7 @@ msgstr "Dữ liệu bị hỏng: khối dữ liệu '%s' đang dùng chính nó 
 #: source/blender/blenkernel/intern/lib_override.cc:3859
 #, python-format
 msgid "Data corruption: data-block '%s' is using another local data-block ('%s') as library override reference"
-msgstr "Dữ liệu hư: cục dữ liệu '%s' đang dùng một cục dữ liệu địa phương ('%s') làm tham chiếu cho đồ vượt quyền thư viện"
+msgstr "Dữ liệu bị hỏng: khối dữ liệu '%s' đang dùng một khối dữ liệu cục bộ khác ('%s') làm tham chiếu Vượt Quyền Thư Viện"
 
 #: source/blender/blenkernel/intern/mask.cc:341
 #: source/blender/blenkernel/intern/mask.cc:383
@@ -147750,7 +147750,7 @@ msgstr "MaskLayer"
 
 #: source/blender/blenkernel/intern/mesh_tangent.cc:106
 msgid "Tangent space can only be computed for tris/quads, aborting"
-msgstr "Chỉ có thể tính toán không gian tiếp tuyến cho tam giác và tứ giác mà thôi. Bỏ qua quá trình"
+msgstr "Chỉ có thể tính toán không gian tiếp tuyến cho tam giác và tứ giác. Bãi bỏ quá trình"
 
 #: source/blender/blenkernel/intern/mesh_tangent.cc:140
 msgid "Tangent space computation needs loop normals, none found, aborting"
@@ -147784,7 +147784,7 @@ msgstr "[Hành Động Cất Giữ]"
 #: source/blender/blenkernel/intern/object.cc:891
 #, python-format
 msgid "Non-Empty object '%s' cannot duplicate collection '%s' anymore in Blender 2.80, removed instancing"
-msgstr "Đối Tượng không phải Đối Tượng Rỗng '%s' không thể sao chép nữa sưu tập '%s' trong Blender 2.80"
+msgstr "Đối tượng không phải là kiểu Trống Rỗng '%s' không thể thực thể hóa bộ sưu tập '%s' nữa trong Blender 2.80; thiết lập thực thể hóa đã bị loại bỏ"
 
 #: source/blender/blenkernel/intern/object.cc:910
 #, fuzzy, python-format
@@ -147828,7 +147828,7 @@ msgstr "LightProbe"
 
 #: source/blender/blenkernel/intern/object_facemap.c:115
 msgid "FaceMap"
-msgstr "BảnĐồMặt"
+msgstr "Ánh Xạ Mặt"
 
 #: source/blender/blenkernel/intern/packedFile.c:281
 msgid "No new files have been packed"
@@ -147862,7 +147862,7 @@ msgstr "Lỗi xảy ra trong khi ghi tập tin '%s'"
 #: source/blender/blenkernel/intern/packedFile.c:329
 #, python-format
 msgid "Saved packed file to: %s"
-msgstr "Lưu tập tin được đóng gói vào: %s"
+msgstr "Đã lưu tập tin được đóng gói vào: %s"
 
 #: source/blender/blenkernel/intern/packedFile.c:338
 #, python-format
@@ -147961,11 +147961,11 @@ msgstr "Lỗi Bộ Nhớ Cạn Kiệt"
 
 #: source/blender/blenkernel/intern/report.c:45
 msgid "Undefined Type"
-msgstr "Loại Bất Định"
+msgstr "Thể Loại chưa Xác Định Rõ Ràng"
 
 #: source/blender/blenkernel/intern/rigidbody.c:1480
 msgid "Can't add Rigid Body to non mesh object"
-msgstr "Không thể cộng thêm Thân Cứng vào đối tượng phi khung lưới"
+msgstr "Không thể cho thêm Thân Cứng vào đối tượng phi khung lưới"
 
 #: source/blender/blenkernel/intern/rigidbody.c:1486
 msgid "Can't create Rigid Body world"
@@ -147997,7 +147997,7 @@ msgstr "Cần ít nhất 8 dấu giám sát tương đồng trên cả hai khung
 
 #: source/blender/blenkernel/intern/tracking_solver.cc:314
 msgid "Blender is compiled without motion tracking library"
-msgstr "Bản Blender được biên dịch này không có gắn thư viện giám sát di chuyển"
+msgstr "Bản Blender được biên dịch này không có gắn thư viện giám sát chuyển động"
 
 #: source/blender/blenkernel/intern/undo_system.cc:349
 msgid "Original Mode"
@@ -148406,7 +148406,7 @@ msgstr "Không tìm thấy ID thư viện %s tại đường dẫn dự kiến %
 #: source/blender/blenloader/intern/blend_validate.cc:92
 #, python-format
 msgid "Library ID %s in library %s, this should not happen!"
-msgstr "Chỉ số ID thư viện %s trong thư viện %s, điều này không đúng!"
+msgstr "ID thư viện %s nằm trong thư viện %s, điều này đúng lẽ ra không được xảy ra!"
 
 #: source/blender/blenloader/intern/blend_validate.cc:105
 #, fuzzy, python-format
@@ -148426,7 +148426,7 @@ msgstr "Không tìm thấy ID %s trong thư viện %s nữa!"
 #: source/blender/blenloader/intern/blend_validate.cc:171
 #, python-format
 msgid "ID %s uses shapekey %s, but its 'from' pointer is invalid (%p), fixing..."
-msgstr "ID %s sử dụng hình mẫu %s, song điểm tham chiếu 'từ' (đâu) của nó không hợp lệ (%p), sửa lại..."
+msgstr "ID %s sử dụng hình mẫu %s, song con trỏ tham chiếu 'from (từ nơi)' của nó không hợp lệ (%p), sửa lại..."
 
 #: source/blender/blenloader/intern/blend_validate.cc:194
 #, python-format
@@ -148435,7 +148435,7 @@ msgstr "Dạng mẫu %s có một con trỏ 'từ' không hợp lệ (%p), nó s
 
 #: source/blender/blenloader/intern/readfile.cc:1117
 msgid "insufficient content"
-msgstr "không đú nội dung"
+msgstr "không đủ nội dung"
 
 #: source/blender/blenloader/intern/readfile.cc:1177
 msgid "unknown error reading file"
@@ -148457,7 +148457,7 @@ msgstr "Thư viện '%s', '%s' có nhiều thực thể, lưu và nạp lại!"
 #: source/blender/blenloader/intern/readfile.cc:4202
 #, python-format
 msgid "LIB: Data refers to main .blend file: '%s' from %s"
-msgstr "Thư Viện: Dữ liệu tham chiếu đến tập tin .blend chính: '%s' từ '%s'"
+msgstr "Thư Viện: Dữ liệu tham chiếu đến tập tin .blend chính: '%s' từ %s"
 
 #: source/blender/blenloader/intern/readfile.cc:4710
 #, python-format
@@ -148515,7 +148515,7 @@ msgstr "Không thể mở '%s': %s"
 
 #: source/blender/blenloader/intern/versioning_270.c:101
 msgid "GP_Palette"
-msgstr "Bảng_BútSáp"
+msgstr "Bảng Màu Bút Chì Dầu"
 
 #: source/blender/blenloader/intern/versioning_280.c:1217
 #, python-format
@@ -148525,7 +148525,7 @@ msgstr "Ẩn Giấu %d"
 #: source/blender/blenloader/intern/versioning_280.c:1889
 #: source/blender/blenloader/intern/versioning_280.c:1899
 msgid "Eevee material conversion problem. Error in console"
-msgstr "Vấn đề biến đổi vật liệu. Xem sai lầm trong diện điều khiển"
+msgstr "Vấn đề về chuyển đổi nguyên vật liệu trong máy kết xuất Eevee. Xem thông báo về lỗi lầm trong cửa sổ bàn giao tiếp (console)"
 
 #: source/blender/blenloader/intern/versioning_defaults.cc:73
 msgid "2D_Animation"
