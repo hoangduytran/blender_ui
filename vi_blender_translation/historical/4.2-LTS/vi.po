@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 13:53+0000\n"
+"PO-Revision-Date: 2026-11-05 13:55+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -174227,7 +174227,7 @@ msgstr "(Tuyến Tính)"
 
 #: source/blender/editors/transform/transform_generics.cc:1362
 msgid "(Constant)"
-msgstr "(Hằng Số)"
+msgstr "(Bất Biến)"
 
 #: source/blender/editors/transform/transform_generics.cc:1365
 msgid "(Sphere)"
@@ -174239,7 +174239,7 @@ msgstr "(Ngẫu Nhiên)"
 
 #: source/blender/editors/transform/transform_generics.cc:1371
 msgid "(InvSquare)"
-msgstr "(Đảo Nghịch Bậc Hai)"
+msgstr "(Đảo Nghịch Bình Phương)"
 
 #: source/blender/editors/transform/transform_mode.cc:541
 #, python-format
@@ -174332,12 +174332,12 @@ msgstr "Góc Uốn Cong: %.3f Bán Kính: %.4f Alt, Hạn Định %s"
 #: source/blender/editors/transform/transform_mode_boneenvelope.cc:50
 #, python-format
 msgid "Envelope: %s"
-msgstr "Phong Bì: %s"
+msgstr "Phong Bao: %s"
 
 #: source/blender/editors/transform/transform_mode_boneenvelope.cc:53
 #, python-format
 msgid "Envelope: %3f"
-msgstr "Phong Bì: %3f"
+msgstr "Phong Bao: %3f"
 
 #: source/blender/editors/transform/transform_mode_boneroll.cc:52
 #, python-format
@@ -174383,7 +174383,7 @@ msgstr "Chế Độ Chuẩn Xác"
 
 #: source/blender/editors/transform/transform_mode_edge_slide.cc:788
 msgid "Edge Slide: "
-msgstr "Đẩy Trượt Cạnh: "
+msgstr "Trượt Đẩy Cạnh: "
 
 #: source/blender/editors/transform/transform_mode_gpopacity.cc:52
 #, python-format
@@ -174539,15 +174539,15 @@ msgstr "(F) Lật: %s, "
 #: source/blender/editors/transform/transform_mode_vert_slide.cc:511
 #, python-format
 msgid "Alt or (C)lamp: %s"
-msgstr "Alt hay (C) hạn định: %s"
+msgstr "Alt hay (C) Hạn Định: %s"
 
 #: source/blender/editors/transform/transform_ops.cc:263
 msgid "Create Orientation's 'use' parameter only valid in a 3DView context"
-msgstr "Tham số 'sử dụng' trong 'Kiến Tạo Định Hướng' chỉ có giá trị trong ngữ cảnh Khung Nhìn 3D (3DView) thôi"
+msgstr "Tham số 'use' (sử dụng) trong 'Kiến Tạo Định Hướng' chỉ có giá trị trong ngữ cảnh Khung Nhìn 3D"
 
 #: source/blender/editors/transform/transform_ops.cc:270
 msgid "Unable to create orientation"
-msgstr "Không thể kiến tạo định hướng"
+msgstr "Không thể tạo định hướng"
 
 #: source/blender/editors/transform/transform_orientations.cc:784
 msgid "global"
@@ -174753,7 +174753,7 @@ msgstr "Chỉ có thể chọn các điểm đỉnh đã được ghim xuống t
 #: source/blender/editors/uvedit/uvedit_smart_stitch.cc:273
 #, python-format
 msgid "Mode(TAB) %s, (S)nap %s, (M)idpoints %s, (L)imit %.2f (Alt Wheel adjust) %s, Switch (I)sland, shift select vertices"
-msgstr "Chế độ (TAB) %s, (S) Bám vào %s, (M) Trung điểm %s, (L) Giới hạn %.2f (Alt + Bánh Xe để chỉnh sửa) %s, (I) Đổi hải đảo, Shift chọn các điểm đỉnh"
+msgstr "Chế độ (TAB) %s, (S) Bắt dính %s, (M) Trung điểm %s, (L) Giới hạn %.2f (Alt + Bánh Xe Chuột để chỉnh sửa) %s, (I) Đổi hải đảo, Shift chọn các điểm đỉnh"
 
 #: source/blender/editors/uvedit/uvedit_smart_stitch.cc:2312
 msgid "Could not initialize stitching on any selected object"
@@ -174767,7 +174767,7 @@ msgstr ""
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.cc:829
 #, python-format
 msgid "Minimize Stretch. Blend %.2f"
-msgstr "Tối Giản sự Kéo Giãn. Pha Trộn %.2f"
+msgstr "Giảm Thiểu Kéo Giãn. Pha Trộn %.2f"
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.cc:831
 msgid "Press + and -, or scroll wheel to set blending"
@@ -174793,7 +174793,7 @@ msgstr "Đối tượng có tỷ lệ không đồng nhất, quá trình mở g�
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.cc:2494
 msgid "Object has negative scale, unwrap will operate on a non-flipped version of the mesh"
-msgstr "Đối tượng có tỷ lệ âm, quá trình mở gói sẽ thao tác với phiên bản khung lưới chưa lật đổi"
+msgstr "Đối tượng có tỷ lệ âm, quá trình mở gói sẽ thao tác với phiên bản khung lưới chưa bị đảo lật"
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.cc:2504
 msgid "Subdivision Surface modifier needs to be first to work with unwrap"
@@ -174814,11 +174814,11 @@ msgstr "Freestyle: Nạp khung lưới"
 
 #: source/blender/freestyle/intern/blender_interface/FRS_freestyle.cpp:468
 msgid "Freestyle: View map creation"
-msgstr "Freestyle: Kiến tạo bản đồ góc nhìn"
+msgstr "Freestyle: Kiến tạo ánh xạ khung nhìn"
 
 #: source/blender/freestyle/intern/blender_interface/FRS_freestyle.cpp:642
 msgid "Freestyle: Stroke rendering"
-msgstr "Freestyle: Kết xuất đường nét"
+msgstr "Freestyle: Kết xuất nét vẽ"
 
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_armature.cc:171
 #: source/blender/modifiers/intern/MOD_armature.cc:224
