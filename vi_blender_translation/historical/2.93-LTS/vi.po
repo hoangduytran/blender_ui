@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 04:44+0000\n"
+"PO-Revision-Date: 2026-11-05 04:46+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -127977,7 +127977,7 @@ msgstr "Hạn định khung hình cuối nội trong phạm vi kết xuất hợ
 #: source/blender/editors/animation/anim_ops.c:79
 #: source/blender/editors/animation/anim_ops.c:296
 msgid "Expected an animation area to be active"
-msgstr "Dự kiến khu vực đang hoạt động phải là một khu vực hoạt họa"
+msgstr "Kỳ vọng khu vực đang hoạt động phải là một khu vực hoạt họa"
 
 #: source/blender/editors/animation/drivers.c:699
 msgid "Paste driver: no driver to paste"
@@ -127989,7 +127989,7 @@ msgstr "Không có điều vận nào để sao chép các biến số từ nó 
 
 #: source/blender/editors/animation/drivers.c:770
 msgid "Driver has no variables to copy"
-msgstr "Điều Vận chưa có biến số nào để có thể sao chép"
+msgstr "Điều vận chưa có biến số nào để sao chép"
 
 #: source/blender/editors/animation/drivers.c:791
 msgid "No driver variables in clipboard to paste"
@@ -128066,7 +128066,7 @@ msgstr "Không có con trỏ RNA nào khả dĩ có thể để lấy lại các
 
 #: source/blender/editors/animation/keyframing.c:1144
 msgid "Could not insert keyframe due to zero NLA influence or base value"
-msgstr "Không thể chèn bức mẫu vì sự ảnh hưởng NLA hay giá trị cơ sở bằng không"
+msgstr "Không thể chèn khung khóa do ảnh hưởng NLA hoặc giá trị cơ sở bằng không"
 
 #: source/blender/editors/animation/keyframing.c:1261
 msgid "No F-Curve to add keyframes to"
@@ -128098,7 +128098,7 @@ msgstr "Không có Bộ Khóa nào đang hoạt động cả"
 
 #: source/blender/editors/animation/keyframing.c:2144
 msgid "Keying set failed to remove any keyframes"
-msgstr "Việc xóa bất cứ khung khóa nào trong bộ bị thất bại"
+msgstr "Bộ khóa hóa không thể xóa bất kỳ khung khóa nào"
 
 #: source/blender/editors/animation/keyframing.c:2468
 msgid "This property cannot be animated as it will not get updated correctly"
@@ -128106,7 +128106,7 @@ msgstr "Tính chất này không thể hoạt họa được vì nó sẽ không
 
 #: source/blender/editors/animation/keyframing.c:2539
 msgid "Failed to resolve path to property, try manually specifying this using a Keying Set instead"
-msgstr "Việc phân tích đường dẫn tới tính chất bị thất bại. Thay vì, xin hãy thử xác định cái này dùng một Bộ Khóa một cách thủ công"
+msgstr "Không thể xác định đường dẫn đến tính chất này; thay vào đó, xin hãy thử xác định đường dẫn này thủ công bằng một Bộ Khóa Hóa"
 
 #: source/blender/editors/animation/keyframing.c:313
 #, python-format
@@ -128122,17 +128122,17 @@ msgstr "Đường Cong-F với đường dẫn '%s[%d]' không thể khung khóa
 #: source/blender/editors/animation/keyframing.c:1439
 #, python-format
 msgid "Could not insert keyframe, as RNA path is invalid for the given ID (ID = %s, path = %s)"
-msgstr "Không thể cộng thêm khung khóa vào được, vì đường dẫn RNA là không hợp lệ đối với ID đã cho (ID = %s, đường dẫn = %s)"
+msgstr "Không thể chèn thêm khung khóa, vì đường dẫn RNA là không hợp lệ đối với ID cung cấp (ID = %s, đường dẫn = %s)"
 
 #: source/blender/editors/animation/keyframing.c:1433
 #, python-format
 msgid "No ID block to insert keyframe in (path = %s)"
-msgstr "Không có khối ID nào để có thể cộng thêm khung khóa vào (đường dẫn = %s)"
+msgstr "Không có khối ID nào để chèn thêm khung khóa vào (đường dẫn = %s)"
 
 #: source/blender/editors/animation/keyframing.c:1454
 #, python-format
 msgid "Could not insert keyframe, as this type does not support animation data (ID = %s, path = %s)"
-msgstr "Không thể cộng thêm khung khóa vào được, vì thể loại này không hỗ trợ dữ liệu hoạt họa (ID = %s, đường dẫn %s)"
+msgstr "Không thể chèn thêm khung khóa, vì thể loại này không hỗ trợ dữ liệu hoạt họa (ID = %s, đường dẫn = %s)"
 
 #: source/blender/editors/animation/keyframing.c:1664
 #, python-format
@@ -128168,7 +128168,7 @@ msgstr "Bộ Khóa '%s' - đã thành công trong việc thêm %d khung khóa v�
 #: source/blender/editors/animation/keyframing.c:1917
 #, python-format
 msgid "Successfully added %d keyframes for keying set '%s'"
-msgstr "Đã thêm %d khung khóa vào Bộ Khóa '%s'"
+msgstr "Đã thêm %d khung khóa cho Bộ Khóa '%s'"
 
 #: source/blender/editors/animation/keyframing.c:2104
 #, python-format
