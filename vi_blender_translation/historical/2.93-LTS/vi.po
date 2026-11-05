@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 06:26+0000\n"
+"PO-Revision-Date: 2026-11-05 06:44+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -130745,7 +130745,7 @@ msgstr "Không có đối tượng khung lồng hợp lệ"
 
 #: source/blender/editors/object/object_bake_api.c:1311
 msgid "Invalid cage object, the cage mesh must have the same number of faces as the active object"
-msgstr "Đối tượng khung lưới lồng không hợp lệ, khung lưới lồng phải có cùng số lượng mặt phẳng với đối tượng đang hoạt động"
+msgstr "Đối tượng khung lồng không hợp lệ, khung lưới lồng phải có cùng số lượng mặt phẳng với đối tượng đang hoạt động"
 
 #: source/blender/editors/object/object_bake_api.c:1405
 msgid "Error handling selected objects"
@@ -130852,7 +130852,7 @@ msgstr "Đối tượng đang hoạt động không có chứa bộ sưu tập n
 
 #: source/blender/editors/object/object_collection.c:487
 msgid "Could not add the collection because it is overridden"
-msgstr "Không thể thêm vào sưu tập vì nó đang bị thay thế"
+msgstr "Không thể thêm bộ sưu tập vì nó đã bị vượt quyền"
 
 #: source/blender/editors/object/object_collection.c:493
 msgid "Could not add the collection because it is linked"
@@ -130872,7 +130872,7 @@ msgstr "Tới Xương Đang Hoạt Động"
 
 #: source/blender/editors/object/object_constraint.c:2380
 msgid "To Active Object"
-msgstr "Tới Đối Tượng Đang Hoạt Động"
+msgstr "Tới Đối Tượng đang Hoạt Động"
 
 #: source/blender/editors/object/object_constraint.c:2386
 msgid "To New Empty Object"
@@ -130884,7 +130884,7 @@ msgstr "Không có Mục Tiêu"
 
 #: source/blender/editors/object/object_constraint.c:981
 msgid "Could not find constraint data for Child-Of Set Inverse"
-msgstr "Không tìm thấy dữ liệu ràng buộc cho thao tác Đảo Nghịch của Con Cái Của"
+msgstr "Không tìm thấy dữ liệu ràng buộc cho thao tác Đặt Nghịch Đảo trong ràng buộc Con Cái của"
 
 #: source/blender/editors/object/object_constraint.c:1033
 #: source/blender/editors/object/object_constraint.c:1293
@@ -130901,11 +130901,11 @@ msgstr "Đường dẫn đã được hoạt họa rồi"
 
 #: source/blender/editors/object/object_constraint.c:1233
 msgid "Could not find constraint data for ObjectSolver Set Inverse"
-msgstr "Không tìm thấy dữ liệu ràng buộc cho thao tác Đặt Đảo Ngược của Trình Giải Nghiệm Đối Tượng (ObjectSolver Set Inverse)"
+msgstr "Không tìm thấy dữ liệu ràng buộc cho thao tác Đặt Nghịch Đảo của ràng buộc Giải Nghiệm Đối Tượng"
 
 #: source/blender/editors/object/object_constraint.c:1803
 msgid "No active bone with constraints for copying"
-msgstr "Không có xương đang hoạt động có ràng buộc cho chép"
+msgstr "Không tìm thấy xương đang hoạt động có ràng buộc để sao chép"
 
 #: source/blender/editors/object/object_constraint.c:2064
 msgid "No active pose bone to add a constraint to"
@@ -130943,7 +130943,7 @@ msgstr "Không thể biên soạn các ràng buộc đến từ dữ liệu kế
 
 #: source/blender/editors/object/object_data_transfer.c:430
 msgid "Operator is frozen, changes to its settings won't take effect until you unfreeze it"
-msgstr "Thao tác bị phong tỏa, các thay đổi trong sắp đặt của nó sẽ không có tác động gì trước khi bạn phóng thích nó đã"
+msgstr "Thao tác đang bị khóa, những thay đổi trong sắp đặt của nó sẽ không có hiệu lực cho đến khi bạn mở khóa"
 
 #: source/blender/editors/object/object_data_transfer.c:339
 #, python-format
