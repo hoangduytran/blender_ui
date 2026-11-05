@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 06:14+0000\n"
+"PO-Revision-Date: 2026-11-05 06:16+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -144163,7 +144163,7 @@ msgstr "Phân Tán các Mốc Dừng Đồng Đều"
 
 #: source/blender/editors/interface/interface_templates.c:3472
 msgid "Eyedropper"
-msgstr "Ống Nhỏ Mắt"
+msgstr "Ống Nghiệm"
 
 #: source/blender/editors/interface/interface_templates.c:3478
 msgid "Reset Color Ramp"
@@ -144201,7 +144201,7 @@ msgstr "Hoàn Lại Khung Nhìn"
 
 #: source/blender/editors/interface/interface_templates.c:4371
 msgid "Extend Horizontal"
-msgstr "Mở Rộng Chiều Ngang"
+msgstr "Nới Rộng Chiều Ngang"
 
 #: source/blender/editors/interface/interface_templates.c:4386
 msgid "Extend Extrapolated"
@@ -144248,7 +144248,7 @@ msgstr "Khối dữ liệu thư viện kết nối trực tiếp, bấm chuột 
 
 #: source/blender/editors/interface/interface_templates.c:1380
 msgid "Library override of linked data-block, click to make fully local"
-msgstr "Đồ vượt quyền thư viện của cục dữ liệu được liên kết, bấm cho địa phương hóa"
+msgstr "Vượt Quyền Thư Viện của khối dữ liệu được kết nối, bấm chuột để cục bộ hóa hoàn toàn"
 
 #: source/blender/editors/interface/interface_templates.c:1405
 msgid "Display number of users of this data (click to make a single-user copy)"
@@ -144266,7 +144266,7 @@ msgstr "Ngắt kết nối của khối dữ liệu (Shift + Bấm chuột để
 #: source/blender/editors/interface/interface_templates.c:2907
 #: source/blender/editors/util/ed_util_ops.cc:52
 msgid "Can't edit external library data"
-msgstr "Không thể biên tập dữ lịệu thư viện ngoại bộ"
+msgstr "Không thể biên tập dữ liệu thư viện ngoại bộ"
 
 #: source/blender/editors/interface/interface_templates.c:2751
 msgid "Reset operator defaults"
@@ -144283,7 +144283,7 @@ msgstr "Xóa vị trí đang hoạt động"
 #: source/blender/editors/interface/interface_templates.c:3662
 #: source/blender/editors/interface/interface_templates.c:3693
 msgid "Choose active color stop"
-msgstr "Chọn điểm đánh dấu màu đang hoạt động"
+msgstr "Chọn mốc dừng màu đang hoạt động"
 
 #: source/blender/editors/interface/interface_templates.c:4614
 #: source/blender/editors/interface/interface_templates.c:5231
@@ -144314,7 +144314,7 @@ msgstr "Đảo Ngược Đường Dẫn"
 
 #: source/blender/editors/interface/interface_templates.c:5287
 msgid "Toggle Profile Clipping"
-msgstr "Bật/Tắt khả năng Cắt Cụt Mặt Cắt"
+msgstr "Bật/Tắt Cắt Xén Tiết Diện"
 
 #: source/blender/editors/interface/interface_templates.c:6207
 msgid "Stop this job"
@@ -144454,7 +144454,7 @@ msgstr "Duyệt Không Gian Làm Việc sẽ được kết nối"
 
 #: source/blender/editors/interface/interface_templates.c:1080
 msgid "Browse LightProbe to be linked"
-msgstr "Trình duyệt Ánh Sáng Kế cho liên kết"
+msgstr "Duyệt Đầu Dò Ánh Sáng sẽ được kết nối"
 
 #: source/blender/editors/interface/interface_templates.c:1082
 msgid "Browse Curves Data to be linked"
@@ -144462,11 +144462,11 @@ msgstr "Duyệt thảo Dữ Liệu Đường Cong sẽ được liên kết"
 
 #: source/blender/editors/interface/interface_templates.c:1084
 msgid "Browse Point Cloud Data to be linked"
-msgstr "Duyệt Dữ Liệu Mây Điểm Chấm sẽ được Kết Nối"
+msgstr "Duyệt Dữ Liệu về Đám Mây Điểm sẽ được kết nối"
 
 #: source/blender/editors/interface/interface_templates.c:1086
 msgid "Browse Volume Data to be linked"
-msgstr "Duyệt Thảo Dữ Liệu Thể Tích sẽ được Kết Nối"
+msgstr "Duyệt Dữ Liệu về Thể Tích sẽ được kết nối"
 
 #: source/blender/editors/interface/interface_templates.c:1088
 msgid "Browse Simulation to be linked"
@@ -144686,7 +144686,7 @@ msgstr "Tùy Chọn Chất Liệu"
 
 #: source/blender/editors/io/io_collada.c:296
 msgid "Only Selected Map"
-msgstr "Chỉ Bản Độ Được Chọn"
+msgstr "Duy Ánh Xạ UV được Chọn"
 
 #: source/blender/editors/io/io_collada.c:300
 msgid "Export Data Options"
@@ -144707,24 +144707,24 @@ msgstr "Tùy Chọn Nhập Dữ Liệu"
 
 #: source/blender/editors/io/io_collada.c:112
 msgid "Can't create export file"
-msgstr "Không thể kiến tạo tập tin xuất"
+msgstr "Không thể tạo tập tin xuất khẩu"
 
 #: source/blender/editors/io/io_collada.c:118
 #: source/blender/editors/space_sequencer/sequencer_edit.c:3155
 msgid "Can't overwrite export file"
-msgstr "Không thể ghi đè lên tập tin xuất"
+msgstr "Không thể ghi đè lên tập tin xuất khẩu"
 
 #: source/blender/editors/io/io_collada.c:226
 msgid "No objects selected -- Created empty export file"
-msgstr "Không có đối tượng nào được chọn cả -- Đã tạo tập tin xuất rỗng"
+msgstr "Không có đối tượng nào đã được chọn cả -- Tạo tập tin xuất khẩu rỗng vậy"
 
 #: source/blender/editors/io/io_collada.c:230
 msgid "Error during export (see Console)"
-msgstr "Lỗi trong khi xuất (xem Bàn Giao Tiếp)"
+msgstr "Lỗi trong khi xuất khẩu (xem Bàn Giao Tiếp)"
 
 #: source/blender/editors/io/io_collada.c:741
 msgid "Parsing errors in Document (see Blender Console)"
-msgstr "Sai lầm phân tích ngữ pháp trong Tài Liệu (xem Diện Điều Khiển Blender)"
+msgstr "Lỗi phân tích cú pháp trong tài liệu (xem Bàn Giao Tiếp của Blender)"
 
 #: source/blender/editors/io/io_gpencil_export.c:194
 #: source/blender/editors/io/io_gpencil_export.c:347
@@ -144851,7 +144851,7 @@ msgstr "Kiểu Giao Cắt"
 #: source/blender/editors/mesh/editmesh_bevel.c:170
 #, python-format
 msgid "%s: Confirm, %s: Cancel, %s: Mode (%s), %s: Width (%s), %s: Segments (%d), %s: Profile (%.3f), %s: Clamp Overlap (%s), %s: Affect (%s), %s: Outer Miter (%s), %s: Inner Miter (%s), %s: Harden Normals (%s), %s: Mark Seam (%s), %s: Mark Sharp (%s), %s: Profile Type (%s), %s: Intersection (%s)"
-msgstr "%s: Chấp Nhận, %s: Hủy, %s: Chế Độ (%s), %s: Bề Rộng (%s), %s: Số Khúc (%d), %s: Mặt Cắt (%.3f), %s: Kẹp Lấn Trên (%s), %s: Ảnh Hưởng (%s), %s: Mũ Tế Ngoại (%s), %s: Mũ Tế Nội (%s), %s: Pháp Tuyến Cứng Hóa (%s), %s: Ký Dấu Vết Sẹo (%s), %s: Ký Dấu Bén (%s), %s: Loại Trình Bày (%s), %s: Giao Cắt (%s)"
+msgstr "%s: Chấp Nhận, %s: Hủy, %s: Chế Độ (%s), %s: Chiều Rộng (%s), %s: Phân Đoạn (%d), %s: Tiết Diện (%.3f), %s: Chống Đè Gối Lên Nhau (%s), %s: Tác Động (%s), %s: Góc Cắt Bên Ngoài (%s), %s: Góc Cắt Bên Trong (%s), %s: Cương Pháp Tuyến (%s), %s: Đánh Dấu Đường Khâu (%s), %s: Đánh Dấu là Sắc Nhọn (%s), %s: Thể Loại Tiết Diện (%s), %s: Giao Cắt (%s)"
 
 #: source/blender/editors/mesh/editmesh_bisect.c:166
 msgid "LMB: Click and drag to draw cut line"
