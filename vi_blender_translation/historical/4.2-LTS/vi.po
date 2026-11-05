@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 05:26+0000\n"
+"PO-Revision-Date: 2026-11-05 05:28+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -166091,7 +166091,7 @@ msgstr "Tầng lớp đã được thêm vào"
 
 #: source/blender/editors/gpencil_legacy/gpencil_data.cc:3825
 msgid "Maximum number of masking layers reached"
-msgstr "Đã sử dụng đến số tầng màn chắn tối đa cho phép"
+msgstr "Đã đạt tới số lượng tối đa các tầng lớp chắn lọc cho phép"
 
 #: source/blender/editors/gpencil_legacy/gpencil_data.cc:1506
 #: source/blender/editors/gpencil_legacy/gpencil_data.cc:1554
@@ -166106,7 +166106,7 @@ msgstr "Không thể đổi sang nguyên vật liệu không tồn tại (chỉ 
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.cc:163
 msgid "No active GP data"
-msgstr "Không có dữ liệu Bút Chì Dầu nào đang hoạt động cả"
+msgstr "Không có dữ liệu Bút Chì Dầu đang hoạt động"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.cc:1014
 #: source/blender/editors/gpencil_legacy/gpencil_edit.cc:1588
@@ -166149,7 +166149,7 @@ msgstr "Chế độ Biên Soạn Đường Cong chưa được hỗ trợ"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.cc:5146
 msgid "Cannot separate an object with one layer only"
-msgstr "Không thể chia riêng một đối tượng chỉ có một lớp"
+msgstr "Không thể tách phân một đối tượng chỉ có một tầng lớp"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.cc:5162
 #: source/blender/editors/grease_pencil/intern/grease_pencil_edit.cc:2142
@@ -166166,7 +166166,7 @@ msgstr "Chưa chọn cái gì cả"
 #: source/blender/editors/gpencil_legacy/gpencil_select.cc:2190
 #: source/blender/editors/gpencil_legacy/gpencil_select.cc:2433
 msgid "No active area"
-msgstr "Không có vùng đang hoạt động"
+msgstr "Không có khu vực đang hoạt động"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.cc:1965
 #, python-format
@@ -166176,7 +166176,7 @@ msgstr "Không có tầng lớp số %d"
 #: source/blender/editors/gpencil_legacy/gpencil_edit.cc:3739
 #, python-format
 msgid "Too many strokes selected, only joined first %d strokes"
-msgstr "Quá nhiều nét vẽ được chọn, chỉ hội nhập %d nét vẽ đầu tiên mà thôi"
+msgstr "Quá nhiều nét vẽ được chọn, chỉ chắp nối %d nét vẽ đầu tiên"
 
 #: source/blender/editors/gpencil_legacy/gpencil_fill.cc:2300
 #: source/blender/editors/sculpt_paint/grease_pencil_draw_ops.cc:521
@@ -166198,7 +166198,7 @@ msgstr "Nét Vẽ: TẮT"
 #: source/blender/editors/sculpt_paint/grease_pencil_draw_ops.cc:860
 #: source/blender/editors/sculpt_paint/grease_pencil_draw_ops.cc:864
 msgid "Fill tool needs active material"
-msgstr "Công cụ phủ kín cần có nguyên vật liệu đang hoạt động"
+msgstr "Công cụ Tô Phủ Kín cần có nguyên vật liệu đang hoạt động"
 
 #: source/blender/editors/gpencil_legacy/gpencil_fill.cc:2802
 msgid "Unable to fill unclosed areas"
@@ -166208,11 +166208,11 @@ msgstr "Không thể phủ kín các khu vực còn mở"
 #: source/blender/editors/gpencil_legacy/gpencil_paint.cc:2328
 #: source/blender/editors/gpencil_legacy/gpencil_primitive.cc:1267
 msgid "No available frame for creating stroke"
-msgstr "Không có bức nào có thể dùng cho chế tạo nét"
+msgstr "Không có khung hình nào khả dụng để tạo nét vẽ"
 
 #: source/blender/editors/gpencil_legacy/gpencil_fill.cc:2348
 msgid "Active region not valid for filling operator"
-msgstr "Vùng đang hoạt động không hợp lệ cho thao tác tô kín"
+msgstr "Vùng Hoạt Động không hợp lệ cho thao tác tô phủ kín"
 
 #: source/blender/editors/gpencil_legacy/gpencil_interpolate.cc:599
 msgid "GPencil Interpolation: "
@@ -166220,7 +166220,7 @@ msgstr "Nội Suy Bút Chì Dầu: "
 
 #: source/blender/editors/gpencil_legacy/gpencil_interpolate.cc:613
 msgid "ESC/RMB to cancel, Enter/LMB to confirm, WHEEL/MOVE to adjust factor"
-msgstr "ESC/NCP (RMB) để hủy (cancel), Enter/NCT (LMB) để chấp nhận, BÁNH XE/DI CHUYỂN để điều chỉnh hệ số"
+msgstr "ESC/NCP để hủy, Enter/NCT để chấp nhận, BÁNH XE/DI CHUYỂN để điều chỉnh hệ số"
 
 #: source/blender/editors/gpencil_legacy/gpencil_interpolate.cc:1512
 #: source/blender/makesrna/intern/rna_curve.cc:69
