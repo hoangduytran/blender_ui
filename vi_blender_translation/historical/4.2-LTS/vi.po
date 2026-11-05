@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 13:19+0000\n"
+"PO-Revision-Date: 2026-11-05 13:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -172959,8 +172959,8 @@ msgid ""
 "Change the object in the current mode\n"
 "* Ctrl to add to the current mode"
 msgstr ""
-"Đổi đối tượng trong chế độ hiện tại\n"
-"* Ctrl để thêm vào chế độ hịan tại"
+"Thay đổi đối tượng trong chế độ hiện tại\n"
+"* Ctrl để thêm vào chế độ hiện tại"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:735
 #, python-format
@@ -173032,7 +173032,7 @@ msgstr "Thao tác yêu cầu một bộ khóa đang ở chế độ hoạt độ
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:2289
 msgid "No orphaned data-blocks to purge"
-msgstr "Không thấy có khối dữ liệu nào mồ côi để thanh tẩy cả"
+msgstr "Không có khối dữ liệu nào mồ côi để thanh lọc"
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:481
 #, python-format
@@ -173053,12 +173053,12 @@ msgstr "Không thể xóa id kết nối gián tiếp '%s'"
 #: source/blender/editors/space_outliner/outliner_edit.cc:498
 #, python-format
 msgid "Cannot delete id '%s', indirectly used data-blocks need at least one user"
-msgstr "Không thể xóa id '%s' được. Việc sử dụng các khối dữ liệu gián tiếp cần có ít nhất một người dùng"
+msgstr "Không thể xóa id '%s', các khối dữ liệu vốn sử dụng gián tiếp cần có ít nhất một người dùng"
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:507
 #, python-format
 msgid "Cannot delete currently visible workspace id '%s'"
-msgstr "Không thể xóa id của không gian làm việc nhìn thấy được '%s'"
+msgstr "Không thể xóa id của không gian làm việc hiện đang hiển thị '%s'"
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:628
 #, python-format
@@ -173397,7 +173397,7 @@ msgstr "Không thể đổi ấn định đầu vào: phát hiện thấy có s�
 
 #: source/blender/editors/space_sequencer/sequencer_edit.cc:1271
 msgid "No valid inputs to swap"
-msgstr "Không có nguồn hợp lệ để hoán đổi"
+msgstr "Không có đầu vào hợp lệ để tráo đổi"
 
 #: source/blender/editors/space_sequencer/sequencer_edit.cc:2462
 msgid "Please select two strips"
@@ -173409,11 +173409,11 @@ msgstr "Một trong những đầu vào của hiệu ứng chưa được đặt
 
 #: source/blender/editors/space_sequencer/sequencer_edit.cc:2621
 msgid "New effect needs more input strips"
-msgstr "Hiệu ứng mới cần được cung cấp nhiều dải phim hơn"
+msgstr "Hiệu ứng mới cần nhiều dải đầu vào hơn"
 
 #: source/blender/editors/space_sequencer/sequencer_edit.cc:2968
 msgid "Can't create subtitle file"
-msgstr "Không kiến tạo được tập phụ đề"
+msgstr "Không tạo được tập tin phụ đề"
 
 #: source/blender/editors/space_sequencer/sequencer_edit.cc:2983
 msgid "No subtitles (text strips) to export"
@@ -173545,7 +173545,7 @@ msgstr "Tập Tin bị Thay Đổi cả ở Bên Ngoài và Bên Trong Blender"
 
 #: source/blender/editors/space_text/text_ops.cc:4231
 msgid "Reload from disk (ignore local changes)"
-msgstr "Nạp lại từ đĩa (bỏ qua các thay đổi địa phương)"
+msgstr "Nạp lại từ đĩa (bỏ qua các thay đổi cục bộ)"
 
 #: source/blender/editors/space_text/text_ops.cc:4237
 msgid "Save to disk (ignore outside changes)"
@@ -173554,7 +173554,7 @@ msgstr "Lưu ra đĩa (bỏ qua các thay đổi bên ngoài)"
 #: source/blender/editors/space_text/text_ops.cc:4243
 #: source/blender/editors/space_text/text_ops.cc:4256
 msgid "Make text internal (separate copy)"
-msgstr "Lưu văn bản nội bộ (tạo bản sao riêng)"
+msgstr "Chuyển văn bản thành dữ liệu nội bộ (bản sao riêng biệt)"
 
 #: source/blender/editors/space_text/text_ops.cc:4250
 msgid "File Modified Outside Blender"
@@ -173570,11 +173570,11 @@ msgstr "Tập Tin Bị Xóa Bên Ngoài Blender"
 
 #: source/blender/editors/space_text/text_ops.cc:4270
 msgid "Make text internal"
-msgstr "Lưu văn bản nội bộ"
+msgstr "Chuyển văn bản thành dữ liệu nội bộ"
 
 #: source/blender/editors/space_text/text_ops.cc:4275
 msgid "Recreate file"
-msgstr "Tái kiến tạo tập tin"
+msgstr "Tái tạo tập tin"
 
 #: source/blender/editors/space_text/text_ops.cc:699
 msgid "unknown error writing file"
@@ -173758,7 +173758,7 @@ msgstr "Z:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.cc:594
 msgid "W:"
-msgstr "Quyền Lượng:"
+msgstr "Trọng Số W:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.cc:643
 msgid "Vertex Data:"
@@ -173771,7 +173771,7 @@ msgstr "Dữ Liệu Điểm Đỉnh:"
 #: source/blender/editors/space_view3d/view3d_buttons.cc:656
 #: source/blender/editors/space_view3d/view3d_buttons.cc:732
 msgid "Bevel Weight:"
-msgstr "Trọng Lượng Bo Cạnh:"
+msgstr "Trọng Số Bo Vát:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.cc:656
 #: source/blender/editors/space_view3d/view3d_buttons.cc:732
