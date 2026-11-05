@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.80 (sub 75) (b'8e1516b7bcca')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-07-29 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 04:34+0000\n"
+"PO-Revision-Date: 2026-11-05 04:36+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -111097,11 +111097,11 @@ msgstr "MaskLayer"
 
 #: source/blender/blenkernel/intern/mesh_tangent.c:144
 msgid "Tangent space can only be computed for tris/quads, aborting"
-msgstr "Chỉ có thể tính toán không gian tiếp tuyến cho tam giác và tứ giác mà thôi. Bãi bỏ quá trình"
+msgstr "Chỉ có thể tính toán không gian tiếp tuyến cho tam giác và tứ giác. Bãi bỏ quá trình"
 
 #: source/blender/blenkernel/intern/mesh_tangent.c:170
 msgid "Mikktspace failed to generate tangents for this mesh!"
-msgstr "Mikktspace thất bại trong việc sinh tạo các tiếp tuyến cho khung lưới này!"
+msgstr "Mikktspace không sinh tạo được các tiếp tuyến cho khung lưới này!"
 
 #: source/blender/blenkernel/intern/mesh_tangent.c:205
 msgid "Tangent space computation needs loop normals, none found, aborting"
@@ -111272,11 +111272,11 @@ msgstr "Lỗi Bộ Nhớ Cạn Kiệt"
 
 #: source/blender/blenkernel/intern/report.c:61
 msgid "Undefined Type"
-msgstr "Thể Loại Chưa Xác Định Rõ Ràng"
+msgstr "Thể Loại chưa Xác Định Rõ Ràng"
 
 #: source/blender/blenkernel/intern/rigidbody.c:1345
 msgid "Can't add Rigid Body to non mesh object"
-msgstr "Không thể cộng thêm Thân Cứng vào đối tượng phi khung lưới"
+msgstr "Không thể cho thêm Thân Cứng vào đối tượng phi khung lưới"
 
 #: source/blender/blenkernel/intern/rigidbody.c:1351
 msgid "Can't create Rigid Body world"
@@ -111442,7 +111442,7 @@ msgstr "ID %s sử dụng hình mẫu %s, song con trỏ tham chiếu 'from (t�
 
 #: source/blender/blenloader/intern/readfile.c:1311
 msgid "insufficient content"
-msgstr "không đủ dữ liệu"
+msgstr "không đủ nội dung"
 
 #: source/blender/blenloader/intern/readfile.c:1335
 #: source/blender/blenloader/intern/readfile.c:1371
