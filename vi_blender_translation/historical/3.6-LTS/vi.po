@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-05 04:48+0000\n"
+"PO-Revision-Date: 2026-11-05 04:50+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -149290,7 +149290,7 @@ msgstr "Bộ Khóa không chứa đường dẫn nào cả"
 
 #: source/blender/editors/armature/pose_slide.c:942
 msgid "Push Pose"
-msgstr "Tư Thế Cường Điệu"
+msgstr "Cường Điệu Tư Thế"
 
 #: source/blender/editors/armature/pose_slide.c:945
 msgid "Relax Pose"
@@ -149306,15 +149306,15 @@ msgstr "Công Cụ Trượt Đẩy"
 
 #: source/blender/editors/armature/pose_slide.c:962
 msgid "[X]/Y/Z axis only (X to clear)"
-msgstr "Chỉ trục [X]/Y/Z (X để xóa)"
+msgstr "Duy trục [X]/Y/Z (X để xóa)"
 
 #: source/blender/editors/armature/pose_slide.c:965
 msgid "X/[Y]/Z axis only (Y to clear)"
-msgstr "Chỉ trục X/[Y]/Z (Y để xóa)"
+msgstr "Duy trục X/[Y]/Z (Y để xóa)"
 
 #: source/blender/editors/armature/pose_slide.c:968
 msgid "X/Y/[Z] axis only (Z to clear)"
-msgstr "Chỉ trục X/Y/[Z] (Z để xóa)"
+msgstr "Duy trục X/Y/[Z] (Z để xóa)"
 
 #: source/blender/editors/armature/pose_slide.c:973
 msgid "X/Y/Z = Axis Constraint"
@@ -149323,31 +149323,31 @@ msgstr "X/Y/Z = Ràng Buộc Trục"
 #: source/blender/editors/armature/pose_slide.c:983
 #, python-format
 msgid "[G]/R/S/B/C - Location only (G to clear) | %s"
-msgstr "[G]/R/S/B/C - Chỉ vị trí (G để xóa) | %s"
+msgstr "[G]/R/S/B/C - Duy vị trí (G để xóa) | %s"
 
 #: source/blender/editors/armature/pose_slide.c:986
 #, python-format
 msgid "G/[R]/S/B/C - Rotation only (R to clear) | %s"
-msgstr "G/[R]/S/B/C - Chỉ xoay (R để xóa) | %s"
+msgstr "G/[R]/S/B/C - Duy xoay chiều (R để xóa) | %s"
 
 #: source/blender/editors/armature/pose_slide.c:989
 #, python-format
 msgid "G/R/[S]/B/C - Scale only (S to clear) | %s"
-msgstr "G/R/[S]/B/C - Chỉ phóng to (S để xóa) | %s"
+msgstr "G/R/[S]/B/C - Duy đổi tỷ lệ (S để xóa) | %s"
 
 #: source/blender/editors/armature/pose_slide.c:992
 #, python-format
 msgid "G/R/S/[B]/C - Bendy Bone properties only (B to clear) | %s"
-msgstr "G/R/S/[B]/C - Chỉ đặc tính Xương Dẻo (B để xóa) | %s"
+msgstr "G/R/S/[B]/C - Duy tính chất Xương-Dẻo (B để xóa) | %s"
 
 #: source/blender/editors/armature/pose_slide.c:995
 #, python-format
 msgid "G/R/S/B/[C] - Custom Properties only (C to clear) | %s"
-msgstr "G/R/S/B/[C] - Chỉ Đặc Tính Tự Tạo (C để xóa) | %s"
+msgstr "G/R/S/B/[C] - Duy Tính Chất Tùy Chỉnh (C để xóa) | %s"
 
 #: source/blender/editors/armature/pose_slide.c:998
 msgid "G/R/S/B/C - Limit to Transform/Property Set"
-msgstr "G/R/S/B/C - Hạn chế đến Đặt Biến Hóa/Đặc Tính"
+msgstr "G/R/S/B/C - Hạn chế trong Tập Hợp Biến Hóa/Tính Chất"
 
 #: source/blender/editors/armature/pose_slide.c:1002
 msgid "[H] - Toggle bone visibility"
@@ -149498,7 +149498,7 @@ msgstr "Không thể chẻ riêng đường cong có bức ảnh mẫu đỉnh"
 
 #: source/blender/editors/curve/editcurve.c:1430
 msgid "Cannot separate current selection"
-msgstr "Không thể tách rẽ lựa chọn hiện tại được"
+msgstr "Không thể tách riêng lựa chọn hiện tại"
 
 #: source/blender/editors/curve/editcurve.c:1511
 msgid "Cannot split current selection"
@@ -149522,7 +149522,7 @@ msgstr "Độ phân giải không khớp"
 
 #: source/blender/editors/curve/editcurve.c:4744
 msgid "Cannot make segment"
-msgstr "Không thể tạo đoạn thẳng"
+msgstr "Không thể tạo phân đoạn"
 
 #: source/blender/editors/curve/editcurve.c:5123
 msgid "Cannot spin"
@@ -149530,11 +149530,11 @@ msgstr "Không thể xoay tròn được"
 
 #: source/blender/editors/curve/editcurve.c:6001
 msgid "Cannot duplicate current selection"
-msgstr "Không thể sao chép lựa chọn hiện tại"
+msgstr "Không thể nhân đôi lựa chọn hiện tại"
 
 #: source/blender/editors/curve/editcurve.c:6797
 msgid "Only bezier curves are supported"
-msgstr "Chỉ hỗ trợ cong Bezier"
+msgstr "Chỉ hỗ trợ đường cong Bezier"
 
 #: source/blender/editors/curve/editcurve.c:6928
 msgid "Active object is not a selected curve"
