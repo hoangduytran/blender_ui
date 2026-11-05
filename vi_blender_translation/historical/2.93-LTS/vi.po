@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 13:53+0000\n"
+"PO-Revision-Date: 2026-11-05 13:55+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -134647,7 +134647,7 @@ msgstr "(Tuyến Tính)"
 
 #: source/blender/editors/transform/transform_generics.c:1257
 msgid "(Constant)"
-msgstr "(Hằng Số)"
+msgstr "(Bất Biến)"
 
 #: source/blender/editors/transform/transform_generics.c:1260
 msgid "(Sphere)"
@@ -134659,7 +134659,7 @@ msgstr "(Ngẫu Nhiên)"
 
 #: source/blender/editors/transform/transform_generics.c:1266
 msgid "(InvSquare)"
-msgstr "(Đảo Nghịch Bậc Hai)"
+msgstr "(Đảo Nghịch Bình Phương)"
 
 #: source/blender/editors/transform/transform_mode.c:536
 #, python-format
@@ -134748,17 +134748,17 @@ msgstr "Góc Cong: %s Bán Kính: %s Alt, Hạn Định %s"
 #: source/blender/editors/transform/transform_mode_bend.c:132
 #, python-format
 msgid "Bend Angle: %.3f Radius: %.4f, Alt, Clamp %s"
-msgstr "Góc Cong: %.3f Bán Kính: %.4f Alt, Hạn Định %s"
+msgstr "Góc Uốn Cong: %.3f Bán Kính: %.4f, Alt, Hạn Định %s"
 
 #: source/blender/editors/transform/transform_mode_boneenvelope.c:64
 #, python-format
 msgid "Envelope: %s"
-msgstr "Phong Bì: %s"
+msgstr "Phong Bao: %s"
 
 #: source/blender/editors/transform/transform_mode_boneenvelope.c:67
 #, python-format
 msgid "Envelope: %3f"
-msgstr "Phong Bì: %3f"
+msgstr "Phong Bao: %3f"
 
 #: source/blender/editors/transform/transform_mode_boneroll.c:65
 #, python-format
@@ -134785,47 +134785,47 @@ msgstr "Thu Nhỏ/Phình To: %3f"
 #: source/blender/editors/transform/transform_mode_edge_bevelweight.c:68
 #, python-format
 msgid "Bevel Weight: +%s %s"
-msgstr "Trọng Lượng Bo Vát: +%s %s"
+msgstr "Trọng Số Bo Vát: +%s %s"
 
 #: source/blender/editors/transform/transform_mode_edge_bevelweight.c:71
 #, python-format
 msgid "Bevel Weight: %s %s"
-msgstr "Trọng Lượng Bo Vát: %s %s"
+msgstr "Trọng Số Bo Vát: %s %s"
 
 #: source/blender/editors/transform/transform_mode_edge_bevelweight.c:77
 #, python-format
 msgid "Bevel Weight: +%.3f %s"
-msgstr "Trọng Lượng Bo Vát: +%.3f %s"
+msgstr "Trọng Số Bo Vát: +%.3f %s"
 
 #: source/blender/editors/transform/transform_mode_edge_bevelweight.c:80
 #, python-format
 msgid "Bevel Weight: %.3f %s"
-msgstr "Trọng Lượng Bo Vát: %.3f %s"
+msgstr "Trọng Số Bo Vát: %.3f %s"
 
 #: source/blender/editors/transform/transform_mode_edge_crease.c:68
 #, python-format
 msgid "Crease: +%s %s"
-msgstr "Nhăn: +%s %s"
+msgstr "Nếp Gấp: +%s %s"
 
 #: source/blender/editors/transform/transform_mode_edge_crease.c:71
 #, python-format
 msgid "Crease: %s %s"
-msgstr "Nhăn: %s %s"
+msgstr "Nếp Gấp: %s %s"
 
 #: source/blender/editors/transform/transform_mode_edge_crease.c:77
 #, python-format
 msgid "Crease: +%.3f %s"
-msgstr "Nhăn: +%.3f %s"
+msgstr "Nếp Gấp: +%.3f %s"
 
 #: source/blender/editors/transform/transform_mode_edge_crease.c:80
 #, python-format
 msgid "Crease: %.3f %s"
-msgstr "Nhăn: %.3f %s"
+msgstr "Nếp Gấp: %.3f %s"
 
 #: source/blender/editors/transform/transform_mode_edge_seq_slide.c:75
 #, python-format
 msgid "Sequence Slide: %s%s, ("
-msgstr "Trượt Trình tự Ảnh: %s%s, ("
+msgstr "Trượt Đẩy Trình Tự: %s%s, ("
 
 #: source/blender/editors/transform/transform_mode_edge_seq_slide.c:84
 #, python-format
@@ -134834,7 +134834,7 @@ msgstr " hay Alt) Kéo Dài để khít vừa %s"
 
 #: source/blender/editors/transform/transform_mode_edge_slide.c:1477
 msgid "Edge Slide: "
-msgstr "Đẩy Trượt Cạnh: "
+msgstr "Trượt Đẩy Cạnh: "
 
 #: source/blender/editors/transform/transform_mode_edge_slide.c:1487
 #: source/blender/editors/transform/transform_mode_vert_slide.c:611
@@ -134852,7 +134852,7 @@ msgstr "(F) Lật: %s, "
 #: source/blender/editors/transform/transform_mode_vert_slide.c:617
 #, python-format
 msgid "Alt or (C)lamp: %s"
-msgstr "Alt hay (C) hạn định: %s"
+msgstr "Alt hay (C) Hạn Định: %s"
 
 #: source/blender/editors/transform/transform_mode_gpopacity.c:66
 #, python-format
@@ -134905,7 +134905,7 @@ msgstr "Xô Nghiêng: %s %s"
 #: source/blender/editors/transform/transform_mode_shear.c:146
 #, python-format
 msgid "Shear: %.3f %s (Press X or Y to set shear axis)"
-msgstr "Xiêu Vẹo: %.3f %s (bấm X hay Y để đặt trục làm xiêu vẹo)"
+msgstr "Xô Nghiêng: %.3f %s (bấm X hay Y để đặt trục xô nghiêng)"
 
 #: source/blender/editors/transform/transform_mode_shrink_fatten.c:77
 msgid "Shrink/Fatten: "
@@ -134964,7 +134964,7 @@ msgstr "Chuột Bi Lăn: %.2f %.2f %s"
 #: source/blender/editors/transform/transform_mode_translate.c:130
 #, python-format
 msgid "AutoIK-Len: %d"
-msgstr "IK Tự Động Độ Dài: %d"
+msgstr "Độ Dài IK Tự Động: %d"
 
 #: source/blender/editors/transform/transform_mode_translate.c:212
 msgid "right"
@@ -134989,11 +134989,11 @@ msgstr "Trượt Đẩy Điểm Đỉnh: "
 
 #: source/blender/editors/transform/transform_ops.c:270
 msgid "Create Orientation's 'use' parameter only valid in a 3DView context"
-msgstr "Tham số 'sử dụng' trong 'Kiến Tạo Định Hướng' chỉ có giá trị trong ngữ cảnh Khung Nhìn 3D (3DView) thôi"
+msgstr "Tham số 'use' (sử dụng) trong 'Kiến Tạo Định Hướng' chỉ có giá trị trong ngữ cảnh Khung Nhìn 3D"
 
 #: source/blender/editors/transform/transform_ops.c:277
 msgid "Unable to create orientation"
-msgstr "Không thể kiến tạo định hướng"
+msgstr "Không thể tạo định hướng"
 
 #: source/blender/editors/transform/transform_orientations.c:649
 msgid "global"
@@ -135050,15 +135050,15 @@ msgstr "Không thể sử dụng mặt có diện tích = 0"
 
 #: source/blender/editors/undo/ed_undo.c:190
 msgid "Checking sanity of current .blend file *BEFORE* undo step"
-msgstr "Đang kiểm tra sự hợp lệ của tệp .blend *TRƯỚC* hủy bước"
+msgstr "Đang kiểm tra sự hợp lệ của tập tin .blend hiện tại *TRƯỚC* bước hoàn tác"
 
 #: source/blender/editors/undo/ed_undo.c:259
 msgid "Checking sanity of current .blend file *AFTER* undo step"
-msgstr "Đang kiểm ta sự hợp lệ của tệp .blend *SAU* hủy bước"
+msgstr "Đang kiểm tra sự hợp lệ của tập tin .blend hiện tại *SAU* bước hoàn tác"
 
 #: source/blender/editors/undo/ed_undo.c:573
 msgid "Undo disabled at startup"
-msgstr "Hủy bước được tắt khi khởi động"
+msgstr "Hoàn tác bị tắt khi khởi động"
 
 #: source/blender/editors/util/ed_util.c:338
 msgid "Unpack File"
@@ -135103,12 +135103,12 @@ msgstr "Không thể phân tách lựa chọn trong khi 'đồng bộ hóa lựa
 #: source/blender/editors/uvedit/uvedit_smart_stitch.c:294
 #, python-format
 msgid "Mode(TAB) %s, (S)nap %s, (M)idpoints %s, (L)imit %.2f (Alt Wheel adjust) %s, Switch (I)sland, shift select vertices"
-msgstr "Chế độ (TAB) %s, (S) Bám vào %s, (M) Trung điểm %s, (L) Giới hạn %.2f (Alt + Bánh Xe để chỉnh sửa) %s, (I) Đổi hải đảo, Shift chọn các điểm đỉnh"
+msgstr "Chế độ (TAB) %s, (S) Bắt dính %s, (M) Trung điểm %s, (L) Giới hạn %.2f (Alt + Bánh Xe Chuột để chỉnh sửa) %s, (I) Đổi hải đảo, Shift chọn các điểm đỉnh"
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.c:756
 #, python-format
 msgid "Minimize Stretch. Blend %.2f"
-msgstr "Tối Giản sự Kéo Giãn. Pha Trộn %.2f"
+msgstr "Giảm Thiểu Kéo Giãn. Pha Trộn %.2f"
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.c:758
 msgid "Press + and -, or scroll wheel to set blending"
@@ -135120,7 +135120,7 @@ msgstr "Đối tượng có tỷ lệ không đồng nhất, quá trình mở g�
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.c:1785
 msgid "Object has negative scale, unwrap will operate on a non-flipped version of the mesh"
-msgstr "Đối tượng có tỷ lệ âm, quá trình mở gói sẽ thao tác với phiên bản khung lưới chưa lật đổi"
+msgstr "Đối tượng có tỷ lệ âm, quá trình mở gói sẽ thao tác với phiên bản khung lưới chưa bị đảo lật"
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.c:1795
 msgid "Subdivision Surface modifier needs to be first to work with unwrap"
@@ -135141,11 +135141,11 @@ msgstr "Freestyle: Nạp khung lưới"
 
 #: source/blender/freestyle/intern/blender_interface/FRS_freestyle.cpp:489
 msgid "Freestyle: View map creation"
-msgstr "Freestyle: Kiến tạo bản đồ góc nhìn"
+msgstr "Freestyle: Kiến tạo ánh xạ khung nhìn"
 
 #: source/blender/freestyle/intern/blender_interface/FRS_freestyle.cpp:671
 msgid "Freestyle: Stroke rendering"
-msgstr "Freestyle: Kết xuất đường nét"
+msgstr "Freestyle: Kết xuất nét vẽ"
 
 #: source/blender/freestyle/intern/system/PythonInterpreter.h:79
 #, python-format
