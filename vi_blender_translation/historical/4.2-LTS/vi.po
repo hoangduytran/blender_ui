@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 14:46+0000\n"
+"PO-Revision-Date: 2026-11-05 14:48+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -182407,12 +182407,12 @@ msgstr "Không thấy có gì biểu thị cả (sau khi thử tái định vị
 #: source/blender/windowmanager/intern/wm_files_link.cc:183
 #, python-format
 msgid "Can't append data-block '%s' of type '%s'"
-msgstr "Không thể bổ sung thêm khối dữ liệu '%s' thuộc loại '%s'"
+msgstr "Không thể bổ sung thêm khối dữ liệu '%s' thuộc kiểu '%s'"
 
 #: source/blender/windowmanager/intern/wm_files_link.cc:190
 #, python-format
 msgid "Can't link data-block '%s' of type '%s'"
-msgstr "Không thể liên kết khối dữ liệu '%s' thuộc loại '%s'"
+msgstr "Không thể liên kết khối dữ liệu '%s' thuộc kiểu '%s'"
 
 #: source/blender/windowmanager/intern/wm_files_link.cc:229
 #, python-format
@@ -182449,7 +182449,7 @@ msgstr "Đang thử nạp lại thư viện '%s' từ đường dẫn không h�
 #: source/blender/windowmanager/intern/wm_files_link.cc:713
 #, python-format
 msgid "Trying to reload or relocate library '%s' to invalid path '%s'"
-msgstr "Thử đọc lại hoặc thử tìm lại thư viện '%s' tới đường dẫn không hợp lệ '%s'"
+msgstr "Đang thử nạp lại hoặc tái định vị thư viện '%s' tới đường dẫn không hợp lệ '%s'"
 
 #: source/blender/windowmanager/intern/wm_files_link.cc:722
 #, python-format
@@ -182458,7 +182458,7 @@ msgstr "Không thể định vị thư viện '%s' cho tập tin blend hiện t�
 
 #: source/blender/windowmanager/intern/wm_keymap.cc:1148
 msgid "Win"
-msgstr "CửaSổ"
+msgstr "Win"
 
 #: source/blender/windowmanager/intern/wm_keymap.cc:1150
 msgid "OS"
@@ -182466,7 +182466,7 @@ msgstr "OS"
 
 #: source/blender/windowmanager/intern/wm_keymap.cc:1156
 msgid "Bksp"
-msgstr "TrởNgược"
+msgstr "Bksp"
 
 #: source/blender/windowmanager/intern/wm_keymap.cc:1161
 msgid "Esc"
@@ -182508,7 +182508,7 @@ msgstr "Bật/Tắt Bàn Giao Tiếp của Hệ Thống"
 
 #: source/blender/windowmanager/intern/wm_operators.cc:1928
 msgid "No operator in context"
-msgstr "Không có Thao Tác nào trong ngữ cảnh cả"
+msgstr "Không có thao tác nào trong ngữ cảnh"
 
 #: source/blender/windowmanager/intern/wm_operators.cc:2877
 msgid "Property cannot be both boolean and float"
@@ -182560,7 +182560,7 @@ msgstr "Không tìm thấy %s"
 #: source/blender/windowmanager/intern/wm_operators.cc:1772
 #, python-format
 msgid "Operator '%s' does not have register enabled, incorrect invoke function"
-msgstr "Thao tác '%s' chưa cho bật đăng ký (register). Hàm kích hoạt (invoke) sai mất rồi"
+msgstr "Thao tác '%s' chưa cho bật đăng ký [register], hàm kích hoạt [invoke] sai"
 
 #: source/blender/windowmanager/intern/wm_operators.cc:1781
 #, python-format
@@ -182590,18 +182590,18 @@ msgstr "%d × %s: %.4f mili giây, trung bình: %.8f mili giây"
 #: source/blender/windowmanager/intern/wm_platform_support.cc:127
 msgctxt "WindowManager"
 msgid "Limited Platform Support"
-msgstr "Sự Hỗ Trợ Nền Tảng (hệ điều hành) có Giới Hạn"
+msgstr "Hỗ Trợ Nền Tảng có Giới Hạn"
 
 #: source/blender/windowmanager/intern/wm_platform_support.cc:132
 msgctxt "WindowManager"
 msgid "Your graphics card or driver has limited support. It may work, but with issues."
-msgstr "Sự hỗ trợ cho thẻ đồ họa hoặc trình điều vận của bạn có giới hạn (phần mềm không hoạt động tốt với nó). Nó có thể hoạt động, song sẽ có vấn đề."
+msgstr "Thẻ đồ họa hoặc trình điều vận của bạn chỉ được hỗ trợ có giới hạn. Nó có thể hoạt động, song sẽ có vấn đề."
 
 #: source/blender/windowmanager/intern/wm_platform_support.cc:142
 #: source/blender/windowmanager/intern/wm_platform_support.cc:178
 msgctxt "WindowManager"
 msgid "Newer graphics drivers may be available to improve Blender support."
-msgstr "Có thể trình điều vận thẻ đồ họa mới hơn tồn tại và cải thiện tính năng hỗ trợ của Blender."
+msgstr "Có thể đã có các trình điều vận đồ họa mới hơn giúp Blender được hỗ trợ tốt hơn."
 
 #: source/blender/windowmanager/intern/wm_platform_support.cc:145
 #: source/blender/windowmanager/intern/wm_platform_support.cc:182
@@ -182612,7 +182612,7 @@ msgstr "Thẻ đồ họa:"
 #: source/blender/windowmanager/intern/wm_platform_support.cc:156
 msgctxt "WindowManager"
 msgid "Platform Unsupported"
-msgstr "Không hỗ trợ nền tảng/hệ điều hành hiện có"
+msgstr "Nền Tảng không được Hỗ Trợ"
 
 #: source/blender/windowmanager/intern/wm_platform_support.cc:162
 msgctxt "WindowManager"
@@ -182627,12 +182627,12 @@ msgstr "Nâng cấp lên phiên bản macOS mới nhất có thể cải thiện
 #: source/blender/windowmanager/intern/wm_platform_support.cc:172
 msgctxt "WindowManager"
 msgid "Your graphics card or driver is not supported."
-msgstr "Không hỗ trợ thẻ đồ họa hoặc trình điều vận của bạn."
+msgstr "Thẻ đồ họa hoặc trình điều vận của bạn không được hỗ trợ."
 
 #: source/blender/windowmanager/intern/wm_platform_support.cc:189
 msgctxt "WindowManager"
 msgid "The program will now close."
-msgstr "Phần mềm bây giờ sẽ đóng lại/ngưng hoạt động."
+msgstr "Bây giờ chương trình sẽ đóng lại."
 
 #: source/blender/windowmanager/intern/wm_stereo.cc:354
 #, fuzzy
