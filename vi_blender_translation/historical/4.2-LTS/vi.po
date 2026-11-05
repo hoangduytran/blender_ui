@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 14:24+0000\n"
+"PO-Revision-Date: 2026-11-05 14:26+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -176397,7 +176397,7 @@ msgstr "Không tìm thấy nét vẽ trong khung hình Bút Chì Dầu"
 
 #: source/blender/makesrna/intern/rna_gpencil_legacy.cc:1024
 msgid "Frame not found in grease pencil layer"
-msgstr "Không tìm thấy khung hình trong tầng của bút chì dầu"
+msgstr "Không tìm thấy khung hình trong tầng lớp bút chì dầu"
 
 #: source/blender/makesrna/intern/rna_gpencil_legacy.cc:1062
 #: source/blender/makesrna/intern/rna_gpencil_legacy.cc:1079
@@ -176406,7 +176406,7 @@ msgstr "Không tìm thấy tầng lớp trong dữ liệu Bút Chì Dầu"
 
 #: source/blender/makesrna/intern/rna_gpencil_legacy.cc:1109
 msgid "Mask not found in mask list"
-msgstr "Không tìm thấy Màn Chắn Lọc trong danh sách màn chắn lọc"
+msgstr "Không tìm thấy màn chắn lọc trong danh sách màn chắn lọc"
 
 #: source/blender/makesrna/intern/rna_gpencil_legacy.cc:1007
 #, python-format
@@ -176423,7 +176423,7 @@ msgstr "Sửa Đổi"
 #: source/blender/makesrna/intern/rna_modifier.cc:2005
 #, python-format
 msgid "Cannot assign material '%s', it has to be used by the grease pencil object already"
-msgstr "Không thể chỉ định vật liệu '%s', nó cần bút sáp được sử dụng trước"
+msgstr "Không thể ấn định nguyên vật liệu '%s'; nguyên vật liệu này phải được đối tượng bút chì dầu sử dụng từ trước"
 
 #: source/blender/makesrna/intern/rna_image_api.cc:145
 msgid "Image not packed"
@@ -176591,7 +176591,7 @@ msgstr "Không tìm thấy ánh xạ UV '%s'"
 #: source/blender/makesrna/intern/rna_mesh_api.cc:114
 #, python-format
 msgid "Number of custom normals is not number of loops (%f / %d)"
-msgstr "Số lượng pháp tuyến tùy chỉnh khác với số lượng vòng lặp (%f / %d)"
+msgstr "Số lượng pháp tuyến tùy chỉnh khác với số lượng vòng mạch (%f / %d)"
 
 #: source/blender/makesrna/intern/rna_mesh_api.cc:135
 #, python-format
@@ -176605,7 +176605,7 @@ msgstr "Siêu cầu '%s' không chứa chốt trục đã cho"
 
 #: source/blender/makesrna/intern/rna_modifier.cc:1203
 msgid "Negative vertex index in vertex_indices_set"
-msgstr "Chỉ số điểm đỉnh âm trong bộ_chỉ số_điểm đỉnh (vertex_indices_set)"
+msgstr "Chỉ số điểm đỉnh âm trong bộ chỉ số điểm đỉnh (vertex_indices_set)"
 
 #: source/blender/makesrna/intern/rna_modifier.cc:1218
 #, python-format
@@ -176614,7 +176614,7 @@ msgstr "Chỉ số %d bị trùng lặp trong bộ chỉ số điểm đỉnh (v
 
 #: source/blender/makesrna/intern/rna_nla.cc:535
 msgid "Unable to create new strip"
-msgstr "Không thể kiến tạo một dải mới"
+msgstr "Không thể tạo một dải mới"
 
 #: source/blender/makesrna/intern/rna_nla.cc:543
 msgid "Unable to add strip (the track does not have any space to accommodate this new strip)"
@@ -176675,7 +176675,7 @@ msgstr "Không thể tìm thấy kiểu ổ cắm vốn được hỗ trợ"
 #: source/blender/makesrna/intern/rna_nodetree.cc:2276
 #: source/blender/makesrna/intern/rna_nodetree.cc:2312
 msgid "Unable to create socket"
-msgstr "Không thể kiến tạo ổ cắm"
+msgstr "Không thể tạo ổ cắm"
 
 #: source/blender/makesrna/intern/rna_node_tree_interface.cc:563
 msgid "Unable to create panel"
@@ -176788,7 +176788,7 @@ msgstr "Đăng ký lớp cây nút: '%s', bl_idname '%s' không thể hủy đă
 #: source/blender/makesrna/intern/rna_nodetree.cc:1010
 #, python-format
 msgid "Node tree '%s' has undefined type %s"
-msgstr "Cây nút '%s' có thể loại chưa được xác định '%s'"
+msgstr "Cây nút '%s' có kiểu %s chưa được định nghĩa"
 
 #: source/blender/makesrna/intern/rna_nodetree.cc:1106
 #, python-format
@@ -176856,11 +176856,11 @@ msgstr "Không thể định vị mục '%s' trong nút"
 
 #: source/blender/makesrna/intern/rna_object.cc:547
 msgid "Can only assign evaluated data to evaluated object, or original data to original object"
-msgstr "Chỉ có thể ấn định dữ liệu đã tính toán vào đối tượng đã dự tính, hoặc dữ liệu gốc vào đối tượng nguồn mà thôi"
+msgstr "Chỉ có thể ấn định dữ liệu đã tính toán vào đối tượng đã tính toán, hoặc dữ liệu gốc vào đối tượng gốc"
 
 #: source/blender/makesrna/intern/rna_object.cc:866
 msgid "Only empty objects support collection instances"
-msgstr "Chỉ có các đối tượng rỗng là hỗ trợ các thực thể bộ sưu tập mà thôi"
+msgstr "Chỉ các đối tượng rỗng mới hỗ trợ tạo thực thể bộ sưu tập"
 
 #: source/blender/makesrna/intern/rna_object.cc:870
 msgid "Cannot set instance-collection as object belongs in collection being instanced, thus causing a cycle"
@@ -176954,12 +176954,12 @@ msgstr "Chỉ số điểm đỉnh không hợp lệ tồn tại trong danh sác
 #: source/blender/makesrna/intern/rna_object_api.cc:115
 #, python-format
 msgid "Object '%s' can't be selected because it is not in View Layer '%s'!"
-msgstr "Không thể chọn đối tượng '%s' vì nó không ở trong Màn Hiển Thị '%s'!"
+msgstr "Không thể chọn đối tượng '%s' vì nó không ở trong Tầng Góc Nhìn '%s'!"
 
 #: source/blender/makesrna/intern/rna_object_api.cc:150
 #, python-format
 msgid "Object '%s' can't be hidden because it is not in View Layer '%s'!"
-msgstr "Không thể giấu đối tượng '%s' vì nó không ở trong Màn Hiển Thị '%s'!"
+msgstr "Không thể giấu đối tượng '%s' vì nó không ở trong Tầng Góc Nhìn '%s'!"
 
 #: source/blender/makesrna/intern/rna_object_api.cc:239
 #, python-format
@@ -176989,7 +176989,7 @@ msgstr "'to_space' '%s' là không hợp lệ khi không có không gian tùy ch
 #: source/blender/makesrna/intern/rna_object_api.cc:478
 #, python-format
 msgid "Object '%s' does not support shapes"
-msgstr "Đối tượng '%s' không hỗ trợ các hình dạng"
+msgstr "Đối tượng '%s' không hỗ trợ các hình mẫu"
 
 #: source/blender/makesrna/intern/rna_object_api.cc:582
 #, python-format
@@ -176999,7 +176999,7 @@ msgstr "Đối tượng '%s' không có dữ liệu khung lưới đã tính to�
 #: source/blender/makesrna/intern/rna_object_api.cc:692
 #, python-format
 msgid "Object '%s' could not create internal data for finding nearest point"
-msgstr "Đối tượng '%s' không tạo được dữ liệu nội bộ dùng để lùng tìm điểm gần nhất"
+msgstr "Đối tượng '%s' không tạo được dữ liệu nội bộ để tìm điểm gần nhất"
 
 #: source/blender/makesrna/intern/rna_object_api.cc:811
 #, python-format
