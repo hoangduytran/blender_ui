@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.80 (sub 75) (b'8e1516b7bcca')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-07-29 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 11:53+0000\n"
+"PO-Revision-Date: 2026-11-05 11:55+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -114818,7 +114818,7 @@ msgstr "Đối tượng thư viện mồ côi đã được thêm vào cảnh hi
 
 #: source/blender/editors/object/object_relations.c:2411
 msgid "Can only make library override for a referenced object or collection"
-msgstr "Chỉ có thể làm đồ thay thế thư viện cho một đối tượng hay sưu tập được tham chiếu"
+msgstr "Chỉ có thể tạo sự vượt quyền thư viện cho một đối tượng hay bộ sưu tập tham chiếu"
 
 #: source/blender/editors/object/object_relations.c:2703
 msgid "Incorrect context for running object data unlink"
@@ -114865,7 +114865,7 @@ msgstr "Ngữ cảnh thiếu 'shaderfx' [hiệu ứng tô bóng]"
 
 #: source/blender/editors/object/object_shader_fx.c:313
 msgid "Cannot edit shaderfxs coming from library override"
-msgstr "Không thể biên soạn các hiệu ứng tô bóng kế thừa từ dữ liệu liên kết trong Vượt Quyền Thư Viện"
+msgstr "Không thể biên soạn các hiệu ứng tô bóng kế thừa từ dữ liệu liên kết trong vượt quyền thư viện"
 
 #: source/blender/editors/object/object_transform.c:871
 msgid "Objects have no data to transform"
@@ -114877,7 +114877,7 @@ msgstr "Không thể áp dụng vào khung rối có nhiều người dùng"
 
 #: source/blender/editors/object/object_transform.c:1347
 msgid "Grease Pencil Object does not support this set origin option"
-msgstr "Đối Tượng Bút Chì Dầu không hỗ trợ tùy chọn đặt tọa độ gốc này"
+msgstr "Đối tượng Bút Chì Dầu không hỗ trợ tùy chọn đặt tọa độ gốc này"
 
 #: source/blender/editors/object/object_transform.c:566
 #, python-format
@@ -114907,12 +114907,12 @@ msgstr "Phông chỉ có thể áp dụng tỷ lệ: \"%s\""
 #: source/blender/editors/object/object_transform.c:638
 #, python-format
 msgid "Can't apply to a GP datablock where all layers are parented: Object \"%s\", %s \"%s\", aborting"
-msgstr "Không thể áp dụng vào một khối dữ liệu bút chì dầu khi toàn bộ các tầng lớp đều có phụ huynh: Đối tượng \"%s\", %s \"%s\". Bãi bỏ"
+msgstr "Không thể áp dụng vào một khối dữ liệu Bút Chì Dầu khi toàn bộ các tầng lớp đều có phụ huynh: Đối tượng \"%s\", %s \"%s\". Bãi bỏ"
 
 #: source/blender/editors/object/object_transform.c:650
 #, python-format
 msgid "Can't apply to GP datablock with no layers: Object \"%s\", %s \"%s\", aborting"
-msgstr "Không thể áp dụng vào khối dữ liệu bút chì dầu không có tầng lớp nào: Đối tượng \"%s\", %s \"%s\". Bãi bỏ"
+msgstr "Không thể áp dụng vào khối dữ liệu Bút Chì Dầu không có tầng lớp nào: Đối tượng \"%s\", %s \"%s\". Bãi bỏ"
 
 #: source/blender/editors/object/object_transform.c:665
 #, python-format
