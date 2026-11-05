@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 14:34+0000\n"
+"PO-Revision-Date: 2026-11-05 14:36+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -177659,7 +177659,7 @@ msgstr "Không nhận ra thể loại Gizmo '%s'"
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:601
 #, python-format
 msgid "GizmoType '%s' is for a 3D gizmo-group. The 'draw_select' callback is set where only 'test_select' will be used"
-msgstr "GizmoType '%s' [Kiểu Gizmo] dành cho một nhóm Gizmo 3D. Hàm gọi lại 'draw_select' [vẽ để chọn] đã được thiết lập, trong khi chỉ có 'test_select' [kiểm tra lựa chọn] được sử dụng"
+msgstr "GizmoType [Kiểu Gizmo] '%s'dành cho một nhóm Gizmo 3D. Hàm gọi lại 'draw_select' [vẽ để chọn] đã được thiết lập, trong khi chỉ có 'test_select' [kiểm tra lựa chọn] được sử dụng"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:844
 #, python-format
@@ -178043,7 +178043,7 @@ msgstr "Phân Đôi"
 
 #: source/blender/modifiers/intern/MOD_mirror.cc:224
 msgid "Flip UDIM"
-msgstr "Đảo Chiều UDIM"
+msgstr "Đảo Lật UDIM"
 
 #: source/blender/modifiers/intern/MOD_mirror.cc:174
 msgctxt "Mesh"
@@ -178713,7 +178713,7 @@ msgstr "Dịch Chuyển Y"
 
 #: source/blender/nodes/composite/nodes/node_composite_moviedistortion.cc:43
 msgid "Undistortion"
-msgstr "Không Bóp Méo"
+msgstr "Khử Biến Dạng"
 
 #: source/blender/nodes/composite/nodes/node_composite_normal.cc:31
 #: source/blender/nodes/shader/nodes/node_shader_normal.cc:28
@@ -181067,7 +181067,7 @@ msgstr ""
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_transparent.cc:14
 #: source/blender/nodes/shader/nodes/node_shader_eevee_specular.cc:36
 msgid "BSDF"
-msgstr "Bidirectional Scattering Distribution Function: Hàm Phân Bổ Tán Xạ Hai Chiều"
+msgstr "BSDF"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_glass.cc:16
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:74
@@ -181099,11 +181099,11 @@ msgstr "Độ Thô Ráp V"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:20
 msgid "Melanin"
-msgstr "Mêlanin"
+msgstr "Hắc Tố"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:26
 msgid "Melanin Redness"
-msgstr "Độ Đỏ của Mêlanin"
+msgstr "Độ Đỏ của Hắc Tố"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:60
 msgid "Radial Roughness"
