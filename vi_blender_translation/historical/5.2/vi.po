@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-05 13:59+0000\n"
+"PO-Revision-Date: 2026-11-05 14:26+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -190293,7 +190293,7 @@ msgstr "Tính toán không gian tiếp tuyến cần có Ánh Xạ UV, song khô
 #: source/blender/makesrna/intern/rna_mesh_api.cc:148
 #, python-format
 msgid "Number of custom normals is not number of loops (%f / %d)"
-msgstr "Số lượng pháp tuyến tùy chỉnh khác với số lượng vòng lặp (%f / %d)"
+msgstr "Số lượng pháp tuyến tùy chỉnh khác với số lượng vòng mạch (%f / %d)"
 
 #: source/blender/makesrna/intern/rna_mesh_api.cc:169
 #, python-format
@@ -190312,7 +190312,7 @@ msgstr "Sửa Đổi"
 
 #: source/blender/makesrna/intern/rna_modifier.cc:1236
 msgid "Negative vertex index in vertex_indices_set"
-msgstr "Chỉ số điểm đỉnh âm trong bộ_chỉ số_điểm đỉnh (vertex_indices_set)"
+msgstr "Chỉ số điểm đỉnh âm trong bộ chỉ số điểm đỉnh (vertex_indices_set)"
 
 #: source/blender/makesrna/intern/rna_modifier.cc:1251
 #, python-format
@@ -190332,7 +190332,7 @@ msgstr "Không thể ấn định nguyên vật liệu '%s' được, nó phải
 
 #: source/blender/makesrna/intern/rna_nla.cc:621
 msgid "Unable to create new strip"
-msgstr "Không thể kiến tạo một dải mới"
+msgstr "Không thể tạo một dải mới"
 
 #: source/blender/makesrna/intern/rna_nla.cc:629
 msgid "Unable to add strip (the track does not have any space to accommodate this new strip)"
@@ -190370,7 +190370,7 @@ msgstr "Không thể tìm thấy kiểu ổ cắm vốn được hỗ trợ"
 #: source/blender/makesrna/intern/rna_nodetree.cc:2759
 #: source/blender/makesrna/intern/rna_nodetree.cc:2800
 msgid "Unable to create socket"
-msgstr "Không thể kiến tạo ổ cắm"
+msgstr "Không thể tạo ổ cắm"
 
 #: source/blender/makesrna/intern/rna_node_tree_interface.cc:789
 msgid "Unable to create panel"
@@ -190501,7 +190501,7 @@ msgstr "Đăng ký lớp cây nút: '%s', bl_idname '%s' không thể hủy đă
 #: source/blender/makesrna/intern/rna_nodetree.cc:1176
 #, python-format
 msgid "Node tree '%s' has undefined type %s"
-msgstr "Cây nút '%s' có thể loại chưa được xác định '%s'"
+msgstr "Cây nút '%s' có kiểu %s chưa được định nghĩa"
 
 #: source/blender/makesrna/intern/rna_nodetree.cc:1275
 #, python-format
@@ -190569,11 +190569,11 @@ msgstr "Không thể định vị mục '%s' trong nút"
 
 #: source/blender/makesrna/intern/rna_object.cc:540
 msgid "Can only assign evaluated data to evaluated object, or original data to original object"
-msgstr "Chỉ có thể ấn định dữ liệu đã tính toán vào đối tượng đã dự tính, hoặc dữ liệu gốc vào đối tượng nguồn mà thôi"
+msgstr "Chỉ có thể ấn định dữ liệu đã tính toán vào đối tượng đã tính toán, hoặc dữ liệu gốc vào đối tượng gốc"
 
 #: source/blender/makesrna/intern/rna_object.cc:844
 msgid "Only empty objects support collection instances"
-msgstr "Chỉ có các đối tượng rỗng là hỗ trợ các thực thể bộ sưu tập mà thôi"
+msgstr "Chỉ các đối tượng rỗng mới hỗ trợ tạo thực thể bộ sưu tập"
 
 #: source/blender/makesrna/intern/rna_object.cc:848
 #, fuzzy
@@ -190703,7 +190703,7 @@ msgstr "'to_space' '%s' là không hợp lệ khi không có không gian tùy ch
 #: source/blender/makesrna/intern/rna_object_api.cc:496
 #, python-format
 msgid "Object '%s' does not support shapes"
-msgstr "Đối tượng '%s' không hỗ trợ các hình dạng"
+msgstr "Đối tượng '%s' không hỗ trợ các hình mẫu"
 
 #: source/blender/makesrna/intern/rna_object_api.cc:616
 #, python-format
@@ -190713,7 +190713,7 @@ msgstr "Đối tượng '%s' không có dữ liệu khung lưới đã tính to�
 #: source/blender/makesrna/intern/rna_object_api.cc:722
 #, python-format
 msgid "Object '%s' could not create internal data for finding nearest point"
-msgstr "Đối tượng '%s' không tạo được dữ liệu nội bộ dùng để lùng tìm điểm gần nhất"
+msgstr "Đối tượng '%s' không tạo được dữ liệu nội bộ để tìm điểm gần nhất"
 
 #: source/blender/makesrna/intern/rna_palette.cc:48
 #, python-format
