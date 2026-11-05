@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-05 13:17+0000\n"
+"PO-Revision-Date: 2026-11-05 13:19+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -155600,19 +155600,19 @@ msgstr "Hơn một bộ sưu tập được chọn"
 
 #: source/blender/editors/space_outliner/outliner_collections.cc:246
 msgid "Can't add a new collection to linked/override scene"
-msgstr "Không thể thêm một sưu tập mới vào cảnh được liên kết/vượt quyền"
+msgstr "Không thể thêm bộ sưu tập mới vào cảnh liên kết/vượt quyền"
 
 #: source/blender/editors/space_outliner/outliner_collections.cc:594
 msgid "No active collection"
-msgstr "Không có sưu tập hoạt động"
+msgstr "Không có bộ sưu tập đang hoạt động"
 
 #: source/blender/editors/space_outliner/outliner_collections.cc:625
 msgid "Can't duplicate the master collection"
-msgstr "Không thể sao chép sưu tập chủ"
+msgstr "Không thể sao chép bộ sưu tập chủ (master)"
 
 #: source/blender/editors/space_outliner/outliner_collections.cc:630
 msgid "Could not find a valid parent collection for the new duplicate, it won't be linked to any view layer"
-msgstr "Không tìm được một sưu tập phụ huynh hợp lệ cho bản sao, nó sẽ không được liên kết với bất cứ lớp nào"
+msgstr "Không tìm được một bộ sưu tập phụ huynh hợp lệ cho bản sao mới, nó sẽ không được liên kết với bất cứ tầng góc nhìn nào"
 
 #: source/blender/editors/space_outliner/outliner_collections.cc:703
 msgid "Cannot add a collection to a linked/override collection/scene"
@@ -155620,7 +155620,7 @@ msgstr "Không thể thêm một bộ sưu tập vào một cảnh/bộ sưu t�
 
 #: source/blender/editors/space_outliner/outliner_collections.cc:1628
 msgid "Can't add a color tag to a linked collection"
-msgstr "Không thể thêm một nhẵn màu vào một sưu tập được liên kết"
+msgstr "Không thể thêm nhãn màu vào bộ sưu tập liên kết"
 
 #: source/blender/editors/space_outliner/outliner_collections.cc:395
 #, python-format
@@ -155653,7 +155653,7 @@ msgstr "Kết nối trước bộ sưu tập"
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.cc:1257
 msgid "Move before collection"
-msgstr "Di chuyển về đứng trước bộ sưu tập"
+msgstr "Di chuyển lên trước bộ sưu tập"
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.cc:1258
 msgid "Link between collections"
@@ -155669,7 +155669,7 @@ msgstr "Kết nối sau bộ sưu tập"
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.cc:1261
 msgid "Move after collection"
-msgstr "Chuyển về đứng sau bộ sưu tập"
+msgstr "Di chuyển xuống sau bộ sưu tập"
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.cc:1283
 msgid "Link inside collection"
@@ -155677,7 +155677,7 @@ msgstr "Liên kết bên trong bộ sưu tập"
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.cc:1292
 msgid "Move inside collection (Ctrl to link, Shift to parent)"
-msgstr "Truyền trong sưu tập (Ctrl để liên kết, Shift để làm phụ huynh)"
+msgstr "Di chuyển vào trong bộ sưu tập (Ctrl để kết nối, Shift để phụ huynh hóa)"
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.cc:1294
 msgid "Move inside collection (Ctrl to link)"
@@ -155696,28 +155696,32 @@ msgid ""
 "Temporarily hide in viewport\n"
 "* Shift to set children"
 msgstr ""
-"Tạm thời ẩn trong màn chiếu\n"
-"* Shift để đặt con cái"
+"Tạm thời ẩn giấu trong cổng nhìn\n"
+"* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1203
 msgid ""
 "Disable selection in viewport\n"
 "* Shift to set children"
-msgstr "Tắt sự lựa chọn trong màn chiếu* Shift để đặt con cái"
+msgstr ""
+"Tắt lựa chọn trong cổng nhìn\n"
+"* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1228
 msgid ""
 "Globally disable in viewports\n"
 "* Shift to set children"
-msgstr "Tắt trong hết màn chiếu* Shift để đặt con cái"
+msgstr ""
+"Tắt toàn cục trong các cổng nhìn\n"
+"* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1253
 msgid ""
 "Globally disable in renders\n"
 "* Shift to set children"
 msgstr ""
-"Tắt trong hết kết xuất\n"
-"* Shift để đặt con cái"
+"Tắt toàn cục khi kết xuất\n"
+"* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1368
 #: source/blender/editors/space_outliner/outliner_draw.cc:1416
@@ -155750,42 +155754,60 @@ msgid ""
 "Temporarily hide in viewport\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tạm thời ẩn trong màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Tạm thời ẩn giấu trong cổng nhìn\n"
+"* Ctrl để cô lập bộ sưu tập\n"
+"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1569
 msgid ""
 "Mask out objects in collection from view layer\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections"
-msgstr "Dùng mặt nạ để trừ loại đối tượng trong sưu tập từ lớp hiển thị* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Lọc bỏ các đối tượng trong bộ sưu tập ra khỏi tầng góc nhìn\n"
+"* Giữ Ctrl để cô lập bộ sưu tập\n"
+"* Giữ Shift để đặt cho các bộ sưu tập bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1599
 msgid ""
 "Objects in collection only contribute indirectly (through shadows and reflections) in the view layer\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections"
-msgstr "Đối tượng trong sưu tập chỉ góp phần kiểu gián tiếp (bằng bóng tối và phản xạ) trong lớp hiển thị* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Các đối tượng trong bộ sưu tập chỉ đóng góp gián tiếp (thông qua bóng đổ và phản chiếu) trong tầng góc nhìn\n"
+"* Giữ Ctrl để cô lập bộ sưu tập\n"
+"* Giữ Shift để đặt cho các bộ sưu tập bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1631
 msgid ""
 "Globally disable in viewports\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt trong hết màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Tắt toàn cục trong các cổng nhìn\n"
+"* Ctrl để cô lập bộ sưu tập\n"
+"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1668
 msgid ""
 "Globally disable in renders\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt trong hết kết xuất* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Tắt toàn cục khi kết xuất\n"
+"* Ctrl để cô lập bộ sưu tập\n"
+"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1703
 msgid ""
 "Disable selection in viewport\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt sự lựa chọn trong màn chiếu* Ctrl để cô lập sưu tập* Shift để đặt trong sưu tập và đối tượng"
+msgstr ""
+"Tắt lựa chọn trong cổng nhìn\n"
+"* Ctrl để cô lập bộ sưu tập\n"
+"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1776
 msgid "Number of users of this data-block"
