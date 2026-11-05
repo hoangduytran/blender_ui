@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 06:18+0000\n"
+"PO-Revision-Date: 2026-11-05 06:20+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -145068,12 +145068,12 @@ msgstr "Không hỗ trợ sử dụng Tọa Độ Gốc Cá Nhân làm điểm t
 
 #: source/blender/editors/mesh/editmesh_tools.c:9363
 msgid "Can only copy one custom normal, vertex normal or face normal"
-msgstr "Chỉ có thể sao chép một pháp tuyến tùy chọn, pháp tuyến điểm đỉnh hoặc pháp tuyến mặt mà thôi"
+msgstr "Chỉ có thể sao chép một pháp tuyến tùy chỉnh, pháp tuyến điểm đỉnh hoặc pháp tuyến mặt"
 
 #: source/blender/editors/mesh/editmesh_tools.c:436
 #, python-format
 msgid "Removed: %d vertices, %d edges, %d faces"
-msgstr "Xóa: %d điểm đỉnh, %d cạnh, %d các mặt"
+msgstr "Đã xóa: %d điểm đỉnh, %d cạnh, %d mặt"
 
 #: source/blender/editors/mesh/editmesh_tools.c:2404
 #, python-format
@@ -145083,7 +145083,7 @@ msgstr "Không thể xoay %d cạnh"
 #: source/blender/editors/mesh/editmesh_tools.c:3614
 #, python-format
 msgid "Removed %d vertice(s)"
-msgstr "Đã xóa %d đỉnh"
+msgstr "Đã xóa %d điểm đỉnh"
 
 #: source/blender/editors/mesh/editmesh_tools.c:8002
 #, python-format
@@ -145180,7 +145180,7 @@ msgstr "Không có dữ liệu khung lưới để hội nhập"
 
 #: source/blender/editors/mesh/meshtools.cc:779
 msgid "Selected meshes must have equal numbers of vertices"
-msgstr "Các khung lưới đã chọn phải có số lượng điểm đỉnh, cạnh và mặt bằng nhau"
+msgstr "Các khung lưới đã chọn phải có số lượng điểm đỉnh bằng nhau"
 
 #: source/blender/editors/mesh/meshtools.cc:782
 msgid "No additional selected meshes with equal vertex count to join"
@@ -145189,7 +145189,7 @@ msgstr "Không còn khung lưới nào đã chọn có số lượng điểm đ�
 #: source/blender/editors/mesh/meshtools.cc:396
 #, python-format
 msgid "Joining results in %d vertices, limit is %ld"
-msgstr "Sự hòa nhập đạt được kết quả là %d điểm đỉnh, giới hạn là %ld"
+msgstr "Hội nhập cho kết quả là %d điểm đỉnh, giới hạn là %ld"
 
 #: source/blender/editors/object/object_add.cc:2000
 msgid "SoundTrack"
@@ -145198,7 +145198,7 @@ msgstr "RãnhÂmThanh"
 #: source/blender/editors/object/object_add.cc:739
 msgctxt "Light"
 msgid "IrradianceVolume"
-msgstr "ThểTíchSựRọi"
+msgstr "IrradianceVolume"
 
 #: source/blender/editors/object/object_add.cc:741
 msgctxt "Light"
