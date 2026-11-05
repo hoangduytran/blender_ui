@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 14:32+0000\n"
+"PO-Revision-Date: 2026-11-05 14:34+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -151878,7 +151878,7 @@ msgstr "Không thể xóa Ấn Định Phím (KeyMapItem) '%s' khỏi '%s'"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:432
 msgid "Modal key-maps not supported for add-on key-config"
-msgstr "Đối với cấu hình phím cho trình bổ sung, bố trí phím mô thái sẽ không được hỗ trợ"
+msgstr "Các ánh xạ phím mô thái không được hỗ trợ cho cấu hình phím của phần bổ sung"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:478
 #: source/blender/makesrna/intern/rna_wm_api.c:490
@@ -151888,12 +151888,12 @@ msgstr "Không thể xóa Cấu Hình Phím '%s'"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:840
 msgid "Area type does not support gizmos"
-msgstr "Loại khu vực không hỗ trợ đồ đạc"
+msgstr "Loại khu vực không hỗ trợ Gizmo"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:453
 #, python-format
 msgid "Registering gizmo class: '%s' is too long, maximum length is %d"
-msgstr "Đăng ký lớp đồ đạc: '%s' quá dài, bề dài tối đa là %d"
+msgstr "Đăng ký lớp Gizmo: '%s' quá dài, chiều dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:579
 #, python-format
@@ -151903,7 +151903,7 @@ msgstr "Không nhận ra thể loại Gizmo '%s'"
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:586
 #, python-format
 msgid "GizmoType '%s' is for a 3D gizmo-group. The 'draw_select' callback is set where only 'test_select' will be used"
-msgstr "LoạiĐồĐạc '%s' được dùng cho một nhóm đồ đạc 3D. Kêu lại 'draw_select' được đặt khi chỉ được dùng 'test_select'"
+msgstr "GizmoType '%s' [Kiểu Gizmo] dành cho một nhóm Gizmo 3D. Hàm gọi lại 'draw_select' [vẽ để chọn] đã được thiết lập, trong khi chỉ có 'test_select' [kiểm tra lựa chọn] được sử dụng"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:824
 #, python-format
