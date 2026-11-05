@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 13:21+0000\n"
+"PO-Revision-Date: 2026-11-05 13:53+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -134213,7 +134213,7 @@ msgstr "Trọng Số Bo Vát:"
 #: source/blender/editors/space_view3d/view3d_buttons.c:586
 #: source/blender/editors/space_view3d/view3d_buttons.c:655
 msgid "Mean Bevel Weight:"
-msgstr "Trọng Lượng Bo Cạnh Trung Bình:"
+msgstr "Trọng Số Bo Vát Trung Bình:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:605
 msgid "Radius X:"
@@ -134250,7 +134250,7 @@ msgstr "Nếp Gấp Trung Bình:"
 #: source/blender/editors/space_view3d/view3d_buttons.c:694
 #: source/blender/editors/space_view3d/view3d_buttons.c:805
 msgid "Weight:"
-msgstr "Trọng Lượng:"
+msgstr "Trọng Số:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:712
 msgid "Radius:"
@@ -134263,7 +134263,7 @@ msgstr "Xoay Nghiêng:"
 #: source/blender/editors/space_view3d/view3d_buttons.c:750
 #: source/blender/editors/space_view3d/view3d_buttons.c:825
 msgid "Mean Weight:"
-msgstr "Trọng Lượng Trung Bình:"
+msgstr "Trọng Số Trung Bình:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:766
 msgid "Mean Radius:"
@@ -134303,11 +134303,11 @@ msgstr "Hiển thị các giá trị toàn cầu"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:561
 msgid "Displays local values"
-msgstr "Hiển thị các giá trị địa phương"
+msgstr "Hiển thị các giá trị cục bộ"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:596
 msgid "Vertex weight used by Bevel modifier"
-msgstr "Trọng lượng điểm đỉnh sử dụng bởi bộ điều chỉnh Bo Cạnh"
+msgstr "Trọng số điểm đỉnh sử dụng bởi bộ điều chỉnh Bo Vát"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:615
 msgid "X radius used by Skin modifier"
@@ -134319,16 +134319,16 @@ msgstr "Bán kính Y sử dụng bởi bộ điều chỉnh Da"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:665
 msgid "Edge weight used by Bevel modifier"
-msgstr "Trọng lượng cạnh sử dụng bởi bộ điều chỉnh Bo Cạnh"
+msgstr "Trọng số cạnh sử dụng bởi bộ điều chỉnh Bo Vát"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:682
 msgid "Weight used by the Subdivision Surface modifier"
-msgstr "Trọng lượng sử dụng bởi bộ điều chỉnh Bề Mặt Phân Hóa"
+msgstr "Trọng số sử dụng bởi bộ điều chỉnh Bề Mặt Phân Hóa"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:760
 #: source/blender/editors/space_view3d/view3d_buttons.c:835
 msgid "Weight used for Soft Body Goal"
-msgstr "Trọng lượng sử dụng cho Mục Tiêu của Thân Mềm"
+msgstr "Trọng số sử dụng cho Mục Tiêu của Thân Mềm"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:776
 msgid "Radius of curve control points"
@@ -134340,7 +134340,7 @@ msgstr "Xoay nghiêng các điểm điều khiển của đường cong"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:1315
 msgid "Normalize weights of active vertex (if affected groups are unlocked)"
-msgstr "Bình thường hóa trọng lượng của điểm đỉnh đang hoạt động (nếu các nhóm ảnh hưởng không bị khóa)"
+msgstr "Bình thường hóa trọng số của điểm đỉnh đang hoạt động (nếu các nhóm ảnh hưởng không bị khóa)"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:1331
 msgid "Copy active vertex to other selected vertices (if affected groups are unlocked)"
@@ -134348,7 +134348,7 @@ msgstr "Sao chép điểm đỉnh đang hoạt động sang các điểm đỉnh
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:1650
 msgid "Vertex Weights"
-msgstr "Trọng Lượng Điểm Đỉnh"
+msgstr "Trọng Số Điểm Đỉnh"
 
 #: source/blender/editors/space_view3d/view3d_buttons.c:1671
 msgid "No active object found"
@@ -134412,7 +134412,7 @@ msgstr "Máy Quay Phim Trực Giao"
 
 #: source/blender/editors/space_view3d/view3d_draw.c:1234
 msgid "Camera Panoramic"
-msgstr "Máy Quay Phim Màn Ảnh Rộng"
+msgstr "Máy Quay Phim Toàn Cảnh"
 
 #: source/blender/editors/space_view3d/view3d_draw.c:1238
 msgid "Object as Camera"
@@ -134467,7 +134467,7 @@ msgstr "Không thể cho đối tượng có các ràng buộc bay được"
 #: source/blender/editors/space_view3d/view3d_gizmo_ruler.c:1194
 #: source/blender/editors/space_view3d/view3d_gizmo_ruler.c:1269
 msgid "Gizmos hidden in this view"
-msgstr "Dụng cụ bị ẩn giấu trong góc nhìn này"
+msgstr "Gizmo bị ẩn giấu trong góc nhìn này"
 
 #: source/blender/editors/space_view3d/view3d_header.c:157
 msgid "Vertex select - Shift-Click for multiple modes, Ctrl-Click contracts selection"
@@ -134525,7 +134525,7 @@ msgstr "Không thể di chuyển một đối tượng có các ràng buộc"
 
 #: source/blender/editors/transform/transform.c:1340
 msgid "Auto Keying On"
-msgstr "Bật Khung Khóa Tự Động"
+msgstr "Tự Động Khóa Hóa đang Bật"
 
 #: source/blender/editors/transform/transform.c:739
 msgid "along X"
@@ -134613,7 +134613,7 @@ msgstr " theo trục Z %s"
 
 #: source/blender/editors/transform/transform_convert_armature.c:752
 msgid "Cannot change Pose when 'Rest Position' is enabled"
-msgstr "Không thể đổi Tư Thế khi 'Vị Trí Nghỉ' được bật"
+msgstr "Không thể đổi Tư Thế khi 'Tư Thế Nghỉ' được bật"
 
 #: source/blender/editors/transform/transform_convert_armature.c:843
 msgid "Bone selection count error"
@@ -134627,7 +134627,7 @@ msgstr "Dữ liệu kết nối không thể biến hóa được trong không g
 
 #: source/blender/editors/transform/transform_convert_object_texspace.c:63
 msgid "Unsupported object type for text-space transform"
-msgstr "Thể loại đối tượng chưa được hỗ trợ để biến hóa trong không gian chất liệu"
+msgstr "Thể loại đối tượng không được hỗ trợ cho thao tác biến hóa không gian chất liệu"
 
 #: source/blender/editors/transform/transform_generics.c:1245
 msgid "(Sharp)"
@@ -134635,7 +134635,7 @@ msgstr "(Đột Ngột)"
 
 #: source/blender/editors/transform/transform_generics.c:1248
 msgid "(Smooth)"
-msgstr "(Mềm Mại)"
+msgstr "(Mịn Màng)"
 
 #: source/blender/editors/transform/transform_generics.c:1251
 msgid "(Root)"
