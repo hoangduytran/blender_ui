@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-11-05 14:28+0000\n"
+"PO-Revision-Date: 2026-11-05 14:30+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -193710,7 +193710,7 @@ msgstr "Thể loại dải không hỗ trợ bộ điều chỉnh"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:1830
 msgid "Modifier was not found in the stack"
-msgstr "Không tìm thấy bộ điều chỉnh nào trong ngăn xếp cả"
+msgstr "Không tìm thấy bộ điều chỉnh trong ngăn xếp"
 
 #: source/blender/makesrna/intern/rna_sequencer.cc:1860
 msgid "Recursion detected, cannot use this strip"
@@ -193855,7 +193855,7 @@ msgstr "Đăng ký lớp bảng:"
 
 #: source/blender/makesrna/intern/rna_ui.cc:102
 msgid "Region not found in space type"
-msgstr "Vùng không tìm thấy trong thể loại không gian"
+msgstr "Không tìm thấy vùng trong thể loại không gian"
 
 #: source/blender/makesrna/intern/rna_ui.cc:311
 #, python-format
@@ -194189,11 +194189,11 @@ msgstr "Giá trị: chỉ hỗ trợ 'BẤM/THẢ/KHÔNG' (PRESS/RELEASE/NOTHING
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:772
 msgid "Value: must be 'PRESS/RELEASE' for keyboard/buttons"
-msgstr "Giá trị: nhận định phải là 'BẤM/THẢ' (PRESS/RELEASE) đối với các nút bàn phím/nút bấm"
+msgstr "Giá trị: nhất định phải là 'BẤM/THẢ' [PRESS/RELEASE] đối với các nút bàn phím/nút bấm"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:778
 msgid "Value: must be 'NOTHING' for motion"
-msgstr "Giá trị: nhận định phải là 'KHÔNG' (NOTHING) đối với chuyển động"
+msgstr "Giá trị: phải là 'NOTHING' đối với sự kiện chuyển động"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:784
 msgid "Value: must be 'PRESS' when unicode is set"
