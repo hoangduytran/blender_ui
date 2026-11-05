@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-05 14:38+0000\n"
+"PO-Revision-Date: 2026-11-05 14:40+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -75348,7 +75348,7 @@ msgstr "Thành phần Tóc BSDF để sử dụng"
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:100
 #: source/blender/nodes/shader/nodes/node_shader_tex_coord.cc:21
 msgid "Reflection"
-msgstr "Phản Quang"
+msgstr "Phản Xạ"
 
 #. :src: bpy.types.ShaderNodeBsdfHair.component:'Reflection'
 msgid "The light that bounces off the surface of the hair"
@@ -185876,7 +185876,7 @@ msgstr "Là Tia Phản Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:16
 msgid "Is Transmission Ray"
-msgstr "Là Tia Lan Truyền"
+msgstr "Là Tia Truyền Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:17
 msgid "Is Volume Scatter Ray"
@@ -185896,11 +185896,11 @@ msgstr "Độ Sâu của Ánh Bóng Bẩy"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:22
 msgid "Transparent Depth"
-msgstr "Độ Sâu của Độ Trong"
+msgstr "Độ Sâu Trong Suốt"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:23
 msgid "Transmission Depth"
-msgstr "Độ Sâu Lan Truyền"
+msgstr "Độ Sâu Truyền Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_mapping.cc:21
 msgid "The vector to be transformed"
@@ -186012,7 +186012,7 @@ msgstr "Tuổi"
 
 #: source/blender/nodes/shader/nodes/node_shader_subsurface_scattering.cc:38
 msgid "BSSRDF"
-msgstr "Bidirectional Scattering Surface Reflectance Distribution Function: Hàm Phân Phối Phản Xạ Bề Mặt Tán Xạ Hai Chiều"
+msgstr "BSSRDF"
 
 #: source/blender/nodes/shader/nodes/node_shader_tex_brick.cc:32
 #: source/blender/nodes/texture/nodes/node_texture_bricks.cc:18
@@ -186406,7 +186406,7 @@ msgstr "Không có khu vực ranh giới nào được chọn cả"
 
 #: source/blender/render/intern/pipeline.cc:1859
 msgid "Border rendering is not supported by sequencer"
-msgstr "Trình Phối Hình không hỗ trợ kết xuất trong Đường Ranh Giới"
+msgstr "Trình Phối Hình không hỗ trợ kết xuất theo khu vực ranh giới"
 
 #: source/blender/render/intern/pipeline.cc:1866
 msgid "No node tree in scene"
@@ -186414,7 +186414,7 @@ msgstr "Không có cây nút trong cảnh"
 
 #: source/blender/render/intern/pipeline.cc:1871
 msgid "No render output node in scene"
-msgstr "Không có nút kết xuất ngõ ra trong cảnh"
+msgstr "Không có nút đầu ra kết xuất trong cảnh"
 
 #: source/blender/render/intern/pipeline.cc:1882
 msgid "All render layers are disabled"
@@ -186452,12 +186452,12 @@ msgstr "%s: không tìm được Lượt Kết Hợp trong tầng kết xuất '
 #: source/blender/render/intern/pipeline.cc:2841
 #, python-format
 msgid "%s: failed to allocate clip buffer '%s'"
-msgstr "%s: không thể phân bổ bộ nhớ để làm bộ đệm cho đoạn phim '%s'"
+msgstr "%s: không thể phân bổ bộ nhớ cho bộ đệm vùng cắt '%s'"
 
 #: source/blender/render/intern/pipeline.cc:2846
 #, python-format
 msgid "%s: incorrect dimensions for partial copy '%s'"
-msgstr "%s: kích thước không hợp lệ cho bản sao cục bộ '%s'"
+msgstr "%s: kích thước không hợp lệ đối với sao chép một phần '%s'"
 
 #: source/blender/render/intern/pipeline.cc:2857
 #: source/blender/render/intern/pipeline.cc:2864
@@ -186503,7 +186503,7 @@ msgstr "Đường Cong"
 #: source/blender/sequencer/intern/modifier.cc:1136
 msgctxt "Sequence"
 msgid "Hue Correct"
-msgstr "Chỉnh Sắc Màu"
+msgstr "Chỉnh Sắc Thái"
 
 #: source/blender/sequencer/intern/modifier.cc:1145
 msgctxt "Sequence"
@@ -186518,7 +186518,7 @@ msgstr "Cân Bằng Trắng"
 #: source/blender/sequencer/intern/modifier.cc:1172
 msgctxt "Sequence"
 msgid "Tonemap"
-msgstr "Điều Chỉnh Sắc Thái"
+msgstr "Ánh Xạ Tông Màu"
 
 #: source/blender/sequencer/intern/modifier.cc:1181
 msgctxt "Sequence"
@@ -186630,7 +186630,7 @@ msgstr "Duyệt Tập Tin"
 
 #: source/blender/windowmanager/intern/wm_event_system.cc:1768
 msgid "Missing 'window' in context"
-msgstr "Thiếu 'cửa sổ' trong ngữ cảnh"
+msgstr "Thiếu 'window' (cửa sổ) trong ngữ cảnh"
 
 #: source/blender/windowmanager/intern/wm_files.cc:2572
 msgid "Overwrite Startup File"
@@ -186803,7 +186803,7 @@ msgstr "Không thể viết đè lên các tập tin vốn được quản lý b
 
 #: source/blender/windowmanager/intern/wm_files.cc:2511
 msgid "Unable to create user config path"
-msgstr "Không thể kiến tạo đường dẫn theo cấu hình của người dùng"
+msgstr "Không thể tạo đường dẫn theo cấu hình của người dùng"
 
 #: source/blender/windowmanager/intern/wm_files.cc:2556
 msgid "Startup file saved"
