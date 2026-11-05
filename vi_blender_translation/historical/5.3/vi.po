@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-11-05 13:19+0000\n"
+"PO-Revision-Date: 2026-11-05 13:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -188814,7 +188814,7 @@ msgstr "Thao tác yêu cầu một bộ khóa đang ở chế độ hoạt độ
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:2581
 msgid "No orphaned data-blocks to purge"
-msgstr "Không thấy có khối dữ liệu nào mồ côi để thanh tẩy cả"
+msgstr "Không có khối dữ liệu nào mồ côi để thanh lọc"
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:2587
 msgid "Attempt to delete scenes as part of a purge operation, should never happen"
@@ -188843,12 +188843,12 @@ msgstr "Không thể xóa id kết nối gián tiếp '%s'"
 #: source/blender/editors/space_outliner/outliner_edit.cc:605
 #, python-format
 msgid "Cannot delete id '%s', indirectly used data-blocks need at least one user"
-msgstr "Không thể xóa id '%s' được. Việc sử dụng các khối dữ liệu gián tiếp cần có ít nhất một người dùng"
+msgstr "Không thể xóa id '%s', các khối dữ liệu vốn sử dụng gián tiếp cần có ít nhất một người dùng"
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:614
 #, python-format
 msgid "Cannot delete currently visible workspace id '%s'"
-msgstr "Không thể xóa id của không gian làm việc nhìn thấy được '%s'"
+msgstr "Không thể xóa id của không gian làm việc hiện đang hiển thị '%s'"
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:634
 #, python-format
@@ -189724,7 +189724,7 @@ msgstr "Tập Tin bị Thay Đổi cả ở Bên Ngoài và Bên Trong Blender"
 
 #: source/blender/editors/space_text/text_ops.cc:4254
 msgid "Reload from disk (ignore local changes)"
-msgstr "Nạp lại từ đĩa (bỏ qua các thay đổi địa phương)"
+msgstr "Nạp lại từ đĩa (bỏ qua các thay đổi cục bộ)"
 
 #: source/blender/editors/space_text/text_ops.cc:4256
 msgid "Save to disk (ignore outside changes)"
@@ -189733,7 +189733,7 @@ msgstr "Lưu ra đĩa (bỏ qua các thay đổi bên ngoài)"
 #: source/blender/editors/space_text/text_ops.cc:4258
 #: source/blender/editors/space_text/text_ops.cc:4268
 msgid "Make text internal (separate copy)"
-msgstr "Lưu văn bản nội bộ (tạo bản sao riêng)"
+msgstr "Chuyển văn bản thành dữ liệu nội bộ (bản sao riêng biệt)"
 
 #: source/blender/editors/space_text/text_ops.cc:4264
 msgid "File Modified Outside Blender"
@@ -189749,11 +189749,11 @@ msgstr "Tập Tin Bị Xóa Bên Ngoài Blender"
 
 #: source/blender/editors/space_text/text_ops.cc:4279
 msgid "Make text internal"
-msgstr "Lưu văn bản nội bộ"
+msgstr "Chuyển văn bản thành dữ liệu nội bộ"
 
 #: source/blender/editors/space_text/text_ops.cc:4281
 msgid "Recreate file"
-msgstr "Tái kiến tạo tập tin"
+msgstr "Tái tạo tập tin"
 
 #: source/blender/editors/space_text/text_ops.cc:730
 msgid "unknown error writing file"
@@ -189958,7 +189958,7 @@ msgstr "Z:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.cc:1080
 msgid "W:"
-msgstr "Quyền Lượng:"
+msgstr "Trọng Số W:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.cc:1129
 msgid "Vertex Data:"
@@ -189971,7 +189971,7 @@ msgstr "Dữ Liệu Điểm Đỉnh:"
 #: source/blender/editors/space_view3d/view3d_buttons.cc:1141
 #: source/blender/editors/space_view3d/view3d_buttons.cc:1216
 msgid "Bevel Weight:"
-msgstr "Trọng Lượng Bo Cạnh:"
+msgstr "Trọng Số Bo Vát:"
 
 #: source/blender/editors/space_view3d/view3d_buttons.cc:1141
 #: source/blender/editors/space_view3d/view3d_buttons.cc:1216
