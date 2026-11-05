@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 14:32+0000\n"
+"PO-Revision-Date: 2026-11-05 14:34+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -177639,7 +177639,7 @@ msgstr "Không tìm thấy Chi Mục Bố Trí Bàn Phím '%s' trong Cấu Hình
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:470
 msgid "Modal key-maps not supported for add-on key-config"
-msgstr "Đối với cấu hình phím cho trình bổ sung, bố trí phím mô thái sẽ không được hỗ trợ"
+msgstr "Các ánh xạ phím mô thái không được hỗ trợ cho cấu hình phím của phần bổ sung"
 
 #: source/blender/makesrna/intern/rna_wm_api.cc:516
 #, python-format
@@ -177659,7 +177659,7 @@ msgstr "Không nhận ra thể loại Gizmo '%s'"
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:601
 #, python-format
 msgid "GizmoType '%s' is for a 3D gizmo-group. The 'draw_select' callback is set where only 'test_select' will be used"
-msgstr "GizmoType (kiểu Gizmo) '%s' là dành cho nhóm-gizmo 3D. Hàm gọi lại 'draw_select' cần phải được đặt ở nơi mà 'test_select' sẽ được sử dụng"
+msgstr "GizmoType '%s' [Kiểu Gizmo] dành cho một nhóm Gizmo 3D. Hàm gọi lại 'draw_select' [vẽ để chọn] đã được thiết lập, trong khi chỉ có 'test_select' [kiểm tra lựa chọn] được sử dụng"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.cc:844
 #, python-format
