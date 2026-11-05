@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 11:53+0000\n"
+"PO-Revision-Date: 2026-11-05 11:55+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -146083,7 +146083,7 @@ msgstr "Không thể ngắt kết nối dữ liệu đối tượng này"
 #: source/blender/editors/object/object_relations.c:2287
 #, python-format
 msgid "Collection '%s' (instantiated by the active object) is not overridable"
-msgstr "Không thể vượt quyền bộ sưu tập '%s' (được thực thể hóa thành bởi đối tượng đang hoạt động) được"
+msgstr "Không thể vượt quyền bộ sưu tập '%s' (vốn đã thực thể hóa bởi đối tượng đang hoạt động)"
 
 #: source/blender/editors/object/object_relations.c:2302
 #, python-format
@@ -146109,7 +146109,7 @@ msgstr "Trình kiến tạo lại thể tích tử thất bại trong việc ki�
 
 #: source/blender/editors/object/object_remesh.cc:91
 msgid "The remesher cannot worked on linked or override data"
-msgstr "Bộ mạng lưới lại không thể tác dụng dữ liệu được liên kết hay vượt quyền"
+msgstr "Trình tạo lại khung lưới không thể hoạt động trên dữ liệu liên kết hoặc vượt quyền"
 
 #: source/blender/editors/object/object_remesh.cc:96
 msgid "The remesher cannot run from edit mode"
@@ -146193,7 +146193,7 @@ msgstr "Không thể áp dụng vào khung rối có nhiều người dùng"
 
 #: source/blender/editors/object/object_transform.cc:1620
 msgid "Grease Pencil Object does not support this set origin option"
-msgstr "Đối Tượng Bút Sáp không hỗ trợ tùy chọn cho đặt gốc tọa độ này"
+msgstr "Đối tượng Bút Chì Dầu không hỗ trợ tùy chọn đặt tọa độ gốc này"
 
 #: source/blender/editors/object/object_transform.cc:1632
 msgid "Curves Object does not support this set origin operation"
@@ -146202,7 +146202,7 @@ msgstr "Đối Tượng Đường Cong không hỗ trợ thao tác đặt tọa 
 #: source/blender/editors/object/object_transform.cc:747
 #, python-format
 msgid "Font's can only have scale applied: \"%s\""
-msgstr "Phông chỉ có thể đổi tỷ lệ được: \"%s\""
+msgstr "Phông chỉ có thể áp dụng tỷ lệ: \"%s\""
 
 #: source/blender/editors/object/object_transform.cc:770
 #, python-format
@@ -146294,7 +146294,7 @@ msgstr "Nhóm điểm đỉnh bị khóa rồi"
 #: source/blender/editors/object/object_vgroup.c:3746
 #, python-format
 msgid "%d vertex weights limited"
-msgstr "Hạn định %d trọng lượng điểm đỉnh"
+msgstr "Giới hạn %d trọng số điểm đỉnh"
 
 #: source/blender/editors/object/object_vgroup.c:3865
 #, python-format
