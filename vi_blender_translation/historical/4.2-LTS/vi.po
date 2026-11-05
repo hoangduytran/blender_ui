@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 12:05+0000\n"
+"PO-Revision-Date: 2026-11-05 12:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -169995,12 +169995,12 @@ msgstr "Chất Lỏng: Không có đường dẫn bộ nhớ đệm vì nó tr�
 #: source/blender/editors/physics/physics_fluid.cc:193
 #, python-format
 msgid "Fluid: Could not create cache directory '%s', reset to default '%s'"
-msgstr "Chất Lỏng: Không thể kiến tạo thư mục bộ nhớ đệm '%s'. Hoàn lại về sắp đặt mặc định '%s'"
+msgstr "Chất Lỏng: Không thể tạo thư mục bộ nhớ đệm '%s'. Hoàn lại về sắp đặt mặc định '%s'"
 
 #: source/blender/editors/physics/physics_fluid.cc:201
 #, python-format
 msgid "Fluid: Could not use default cache directory '%s', please define a valid cache path manually"
-msgstr "Chất Lỏng: Không thể sử dụng thư mục bộ nhớ đệm mặc định '%s' được, làm ơn thủ công chỉ định một đường dẫn đến bộ nhớ đệm hợp lệ"
+msgstr "Chất Lỏng: Không thể sử dụng thư mục bộ nhớ đệm mặc định '%s', làm ơn chỉ định thủ công một đường dẫn đến bộ nhớ đệm hợp lệ"
 
 #: source/blender/editors/physics/physics_fluid.cc:339
 #: source/blender/editors/physics/physics_fluid.cc:447
@@ -170059,7 +170059,7 @@ msgstr "Vỏ Cây"
 
 #: source/blender/editors/physics/rigidbody_object.cc:366
 msgid "Beans (Cocoa)"
-msgstr "Đậu (Cacao)"
+msgstr "Hạt (Cacao)"
 
 #: source/blender/editors/physics/rigidbody_object.cc:367
 msgid "Beans (Soy)"
@@ -170071,7 +170071,7 @@ msgstr "Gạch (Nén)"
 
 #: source/blender/editors/physics/rigidbody_object.cc:369
 msgid "Brick (Common)"
-msgstr "Gạch (Phổ Biến)"
+msgstr "Gạch (Thường)"
 
 #: source/blender/editors/physics/rigidbody_object.cc:370
 msgid "Brick (Soft)"
@@ -170107,7 +170107,7 @@ msgstr "Phấn (Đặc)"
 
 #: source/blender/editors/physics/rigidbody_object.cc:376
 msgid "Coffee (Fresh/Roast)"
-msgstr "Cà Phê (Tươi/Nướng)"
+msgstr "Cà Phê (Tươi/Rang)"
 
 #: source/blender/editors/physics/rigidbody_object.cc:377
 msgid "Concrete"
@@ -170115,7 +170115,7 @@ msgstr "Bê Tông"
 
 #: source/blender/editors/physics/rigidbody_object.cc:378
 msgid "Charcoal"
-msgstr "Than"
+msgstr "Than Củi"
 
 #: source/blender/editors/physics/rigidbody_object.cc:379
 msgid "Cork"
@@ -170203,7 +170203,7 @@ msgstr "Thạch Cao"
 
 #: source/blender/editors/physics/rigidbody_object.cc:401
 msgid "Polystyrene"
-msgstr "Politiron"
+msgstr "Polystyren"
 
 #. :src: Preset from cloth
 #: source/blender/editors/physics/rigidbody_object.cc:402
@@ -170300,7 +170300,7 @@ msgstr "Định dạng phim chưa được hỗ trợ"
 #: source/blender/editors/render/render_opengl.cc:754
 #, python-format
 msgid "Failed to create OpenGL off-screen buffer, %s"
-msgstr "Không kiến tạo bộ đệm OpenGL ngoại màn hình được, %s"
+msgstr "Không tạo bộ đệm OpenGL ngoại màn hình được, %s"
 
 #: source/blender/editors/render/render_opengl.cc:1073
 #, python-format
@@ -170397,7 +170397,7 @@ msgstr "Không mở cửa sổ được!"
 #: source/blender/editors/scene/scene_edit.cc:203
 #, python-format
 msgid "View layer '%s' could not be removed from scene '%s'"
-msgstr "Không thể xóa tầng lớp góc nhìn '%s' khỏi cảnh '%s'"
+msgstr "Không thể xóa tầng góc nhìn '%s' khỏi cảnh '%s' được"
 
 #: source/blender/editors/screen/screen_edit.cc:392
 msgid "A narrow vertical area interferes with this operation"
@@ -170409,7 +170409,7 @@ msgstr "Một diện tích chiều ngang, hẹp, can thiệp cản trở hoạt 
 
 #: source/blender/editors/screen/screen_ops.cc:3795
 msgid "Join Areas"
-msgstr "Hội Nhập Vùng"
+msgstr "Hội Nhập Khu Vực"
 
 #: source/blender/editors/screen/screen_ops.cc:3808
 msgid "Swap Areas"
@@ -170421,7 +170421,7 @@ msgstr "Khôi Phục các Khu Vực"
 
 #: source/blender/editors/screen/screen_ops.cc:4391
 msgid "Maximize Area"
-msgstr "Tối Đa Hóa Diện Tích"
+msgstr "Tối Đa Hóa Khu Vực"
 
 #: source/blender/editors/screen/screen_ops.cc:4398
 msgid "Full Screen Area"
@@ -170457,7 +170457,7 @@ msgstr "Đảo xuống Dưới Đáy"
 
 #: source/blender/editors/screen/screen_ops.cc:5239
 msgid "Blender Preferences"
-msgstr "Cài đặt sở thích của Blender"
+msgstr "Cài Đặt Sở Thích của Blender"
 
 #: source/blender/editors/screen/screen_ops.cc:5335
 msgid "Blender Drivers Editor"
