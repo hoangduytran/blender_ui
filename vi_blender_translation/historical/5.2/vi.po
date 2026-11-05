@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-05 14:38+0000\n"
+"PO-Revision-Date: 2026-11-05 14:40+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -78017,7 +78017,7 @@ msgstr "Thành phần Tóc BSDF để sử dụng"
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:139
 #: source/blender/nodes/shader/nodes/node_shader_tex_coord.cc:23
 msgid "Reflection"
-msgstr "Phản Quang"
+msgstr "Phản Xạ"
 
 #. :src: bpy.types.ShaderNodeBsdfHair.component:'Reflection'
 msgid "The light that bounces off the surface of the hair"
@@ -150855,7 +150855,7 @@ msgstr "Đường Cong"
 #: source/blender/sequencer/intern/modifiers/MOD_hue_correct.cc:161
 msgctxt "Sequence"
 msgid "Hue Correct"
-msgstr "Chỉnh Sắc Màu"
+msgstr "Chỉnh Sắc Thái"
 
 #. :src: bpy.types.StripModifier.type:'TONEMAP'
 msgctxt "Sequence"
@@ -199230,7 +199230,7 @@ msgstr "Là Tia Phản Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:18
 msgid "Is Transmission Ray"
-msgstr "Là Tia Lan Truyền"
+msgstr "Là Tia Truyền Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:19
 msgid "Is Volume Scatter Ray"
@@ -199250,11 +199250,11 @@ msgstr "Độ Sâu của Ánh Bóng Bẩy"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:24
 msgid "Transparent Depth"
-msgstr "Độ Sâu của Độ Trong"
+msgstr "Độ Sâu Trong Suốt"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:25
 msgid "Transmission Depth"
-msgstr "Độ Sâu Lan Truyền"
+msgstr "Độ Sâu Truyền Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:26
 msgid "Portal Depth"
@@ -199456,7 +199456,7 @@ msgstr "Va Chạm Bản Thân"
 
 #: source/blender/nodes/shader/nodes/node_shader_subsurface_scattering.cc:55
 msgid "BSSRDF"
-msgstr "Bidirectional Scattering Surface Reflectance Distribution Function: Hàm Phân Phối Phản Xạ Bề Mặt Tán Xạ Hai Chiều"
+msgstr "BSSRDF"
 
 #: source/blender/nodes/shader/nodes/node_shader_tex_brick.cc:42
 #: source/blender/nodes/texture/nodes/node_texture_bricks.cc:20
@@ -199845,7 +199845,7 @@ msgstr "Không có khu vực ranh giới nào được chọn cả"
 
 #: source/blender/render/intern/pipeline.cc:1735
 msgid "Border rendering is not supported by sequencer"
-msgstr "Trình Phối Hình không hỗ trợ kết xuất trong Đường Ranh Giới"
+msgstr "Trình Phối Hình không hỗ trợ kết xuất theo khu vực ranh giới"
 
 #: source/blender/render/intern/pipeline.cc:1742
 msgid "No Group Output or File Output nodes in scene"
@@ -199887,7 +199887,7 @@ msgstr "%s: không tìm được Lượt Kết Hợp trong tầng kết xuất '
 #: source/blender/render/intern/pipeline.cc:2738
 #, python-format
 msgid "%s: incorrect dimensions for partial copy '%s'"
-msgstr "%s: kích thước không hợp lệ cho bản sao cục bộ '%s'"
+msgstr "%s: kích thước không hợp lệ đối với sao chép một phần '%s'"
 
 #: source/blender/render/intern/pipeline.cc:2749
 #: source/blender/render/intern/pipeline.cc:2756
@@ -199932,7 +199932,7 @@ msgstr "Bộ Điều Chỉnh Cân Bằng"
 #: source/blender/sequencer/intern/modifiers/MOD_tonemap.cc:364
 msgctxt "Sequence"
 msgid "Tonemap"
-msgstr "Điều Chỉnh Sắc Thái"
+msgstr "Ánh Xạ Tông Màu"
 
 #: source/blender/sequencer/intern/strip_edit.cc:48
 msgid "Strips must be the same length"
@@ -200065,7 +200065,7 @@ msgstr "Tài sản '%s' vẫn đang diễn tiến việc tải xuống"
 
 #: source/blender/windowmanager/intern/wm_event_system.cc:1838
 msgid "Missing 'window' in context"
-msgstr "Thiếu 'cửa sổ' trong ngữ cảnh"
+msgstr "Thiếu 'window' (cửa sổ) trong ngữ cảnh"
 
 #: source/blender/windowmanager/intern/wm_files.cc:2577
 msgid "Overwrite Startup File"
@@ -200279,7 +200279,7 @@ msgstr "Không thể viết đè lên các tập tin vốn được quản lý b
 
 #: source/blender/windowmanager/intern/wm_files.cc:2523
 msgid "Unable to create user config path"
-msgstr "Không thể kiến tạo đường dẫn theo cấu hình của người dùng"
+msgstr "Không thể tạo đường dẫn theo cấu hình của người dùng"
 
 #: source/blender/windowmanager/intern/wm_files.cc:2563
 msgid "Startup file saved"
