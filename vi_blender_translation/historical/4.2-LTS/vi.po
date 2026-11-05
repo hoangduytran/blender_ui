@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 13:11+0000\n"
+"PO-Revision-Date: 2026-11-05 13:13+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -171531,7 +171531,7 @@ msgstr "Thêm một Biến Điều Vận (Driver Variable) để theo dõi đầ
 
 #: source/blender/editors/space_graph/graph_buttons.cc:1176
 msgid "Invalid variable name, click here for details"
-msgstr "Tên ẩn số không hợp lệ, bấm vào đây để xem chi tiết"
+msgstr "Tên biến số không hợp lệ, bấm vào đây để xem chi tiết"
 
 #: source/blender/editors/space_graph/graph_buttons.cc:1192
 msgid "Delete target variable"
@@ -171551,7 +171551,7 @@ msgstr "Xem bảng các Bộ Điều Chỉnh ở dưới"
 
 #: source/blender/editors/space_graph/graph_buttons.cc:577
 msgid "F-Curve doesn't have any keyframes as it only contains sampled points"
-msgstr "Đường Cong-F không có khung khóa nào vì nó chỉ có chứa các điểm lấy mẫu vật"
+msgstr "Đường Cong-F không có khung khóa nào vì nó chỉ chứa các điểm đã lấy mẫu"
 
 #: source/blender/editors/space_graph/graph_buttons.cc:581
 msgid "No active keyframe on F-Curve"
@@ -171619,7 +171619,7 @@ msgstr "Lỗi: Điều vận sẽ là vô dụng nếu không có các đầu v�
 
 #: source/blender/editors/space_graph/graph_buttons.cc:1080
 msgid "TIP: Use F-Curves for procedural animation instead"
-msgstr "KHUYÊN: Nên sử dụng các Đường Cong-F đối với thủ tục hoạt họa thì hơn"
+msgstr "KHUYÊN: Nên sử dụng các Đường Cong-F cho hoạt họa thủ tục thì hơn"
 
 #: source/blender/editors/space_graph/graph_buttons.cc:1081
 msgid "F-Modifiers can generate curves for those too"
@@ -171636,7 +171636,7 @@ msgstr "Thêm/Biên Soạn Điều Vận"
 #: source/blender/editors/space_graph/graph_buttons.cc:664
 msgctxt "Operator"
 msgid "Invalid Variable Name"
-msgstr "Tên Ẩn Số Không Hợp Lệ"
+msgstr "Tên Biến Số không Hợp Lệ"
 
 #: source/blender/editors/space_graph/graph_edit.cc:1815
 msgid "<No ID>"
@@ -171672,7 +171672,7 @@ msgstr "Định dạng âm thanh chưa được hỗ trợ"
 
 #: source/blender/editors/space_graph/graph_edit.cc:2029
 msgid "No Euler Rotation F-Curves to fix up"
-msgstr "Không có Đường Cong-F cho sự xoay chiều Euler để chỉnh sửa"
+msgstr "Không có Đường Cong-F cho xoay chiều Euler để chỉnh sửa"
 
 #: source/blender/editors/space_graph/graph_edit.cc:2048
 msgid "No Euler Rotations could be corrected"
@@ -171979,22 +171979,22 @@ msgstr "Đã Lưu %s"
 #: source/blender/editors/space_image/image_ops.cc:2374
 #, python-format
 msgid "Packed library image can't be saved: \"%s\" from \"%s\""
-msgstr "Hình ảnh thư viện đóng gói không thể lưu được: \"%s\" từ \"%s\""
+msgstr "Không thể lưu hình ảnh thư viện đã đóng gói: \"%s\" từ \"%s\""
 
 #: source/blender/editors/space_image/image_ops.cc:2382
 #, python-format
 msgid "Image can't be saved, use a different file format: \"%s\""
-msgstr "Hình ảnh không thể lưu được. Hãy sử dụng một định dạng tập tin khác: \"%s\""
+msgstr "Không thể lưu hình ảnh, sử dụng một định dạng tập tin khác: \"%s\""
 
 #: source/blender/editors/space_image/image_ops.cc:2391
 #, python-format
 msgid "Multiple images can't be saved to an identical path: \"%s\""
-msgstr "Lưu nhiều hình ảnh vào cùng một đường dẫn: \"%s\" là điều không thể làm được"
+msgstr "Nhiều hình ảnh không thể lưu vào cùng một đường dẫn: \"%s\""
 
 #: source/blender/editors/space_image/image_ops.cc:2401
 #, python-format
 msgid "Image can't be saved, no valid file path: \"%s\""
-msgstr "Hình ảnh không thể lưu được. Đường dẫn: \"%s\" không hợp lệ"
+msgstr "Không thể lưu hình ảnh, không có đường dẫn tập tin hợp lệ: \"%s\""
 
 #: source/blender/editors/space_image/image_ops.cc:2054
 msgid "can't save image while rendering"
@@ -172041,7 +172041,7 @@ msgstr "Mở Gói %d Tập Tin"
 
 #: source/blender/editors/space_info/info_ops.cc:261
 msgid "No packed files to unpack"
-msgstr "Không thấy có các tập tin đóng gói để tháo gỡ"
+msgstr "Không có tập tin đóng gói nào để mở gói"
 
 #: source/blender/editors/space_info/info_ops.cc:342
 msgid "No packed file"
@@ -172057,12 +172057,12 @@ msgstr "Không thể đặt đường dẫn tuyệt đối với một tập tin
 
 #: source/blender/editors/space_info/info_stats.cc:557
 msgid "(Key) "
-msgstr "(Khóa) "
+msgstr "(Hình Mẫu) "
 
 #: source/blender/editors/space_info/info_stats.cc:564
 #, python-format
 msgid "Verts:%s/%s | Edges:%s/%s | Faces:%s/%s | Tris:%s"
-msgstr "Đỉnh:%s/%s | Cạnh:%s/%s | B.Mặt:%s/%s | T.Giác:%s"
+msgstr "Điểm Đỉnh:%s/%s | Cạnh:%s/%s | Mặt:%s/%s | Tam Giác:%s"
 
 #: source/blender/editors/space_info/info_stats.cc:577
 #, python-format
