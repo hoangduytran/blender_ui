@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-05 06:14+0000\n"
+"PO-Revision-Date: 2026-11-05 06:16+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -169627,7 +169627,7 @@ msgstr "Phân Tán các Mốc Dừng Đồng Đều"
 
 #: source/blender/editors/interface/templates/interface_template_color_ramp.cc:154
 msgid "Eyedropper"
-msgstr "Ống Nhỏ Mắt"
+msgstr "Ống Nghiệm"
 
 #: source/blender/editors/interface/templates/interface_template_color_ramp.cc:163
 msgid "Reset Color Ramp"
@@ -169649,7 +169649,7 @@ msgstr "Xóa vị trí đang hoạt động"
 #: source/blender/editors/interface/templates/interface_template_color_ramp.cc:336
 #: source/blender/editors/interface/templates/interface_template_color_ramp.cc:361
 msgid "Choose active color stop"
-msgstr "Chọn điểm đánh dấu màu đang hoạt động"
+msgstr "Chọn mốc dừng màu đang hoạt động"
 
 #: source/blender/editors/interface/templates/interface_template_constraint.cc:72
 #: source/blender/modifiers/intern/MOD_ui_common.cc:277
@@ -169690,7 +169690,7 @@ msgstr "Hoàn Lại Khung Nhìn"
 
 #: source/blender/editors/interface/templates/interface_template_curve_mapping.cc:223
 msgid "Extend Horizontal"
-msgstr "Mở Rộng Chiều Ngang"
+msgstr "Nới Rộng Chiều Ngang"
 
 #: source/blender/editors/interface/templates/interface_template_curve_mapping.cc:245
 msgid "Extend Extrapolated"
@@ -169775,7 +169775,7 @@ msgstr "Đảo Ngược Đường Dẫn"
 
 #: source/blender/editors/interface/templates/interface_template_curve_profile.cc:341
 msgid "Toggle Profile Clipping"
-msgstr "Bật/Tắt khả năng Cắt Cụt Mặt Cắt"
+msgstr "Bật/Tắt Cắt Xén Tiết Diện"
 
 #: source/blender/editors/interface/templates/interface_template_grease_pencil_layer_tree.cc:87
 #, python-brace-format
@@ -169947,7 +169947,7 @@ msgstr "Duyệt Không Gian Làm Việc sẽ được kết nối"
 
 #: source/blender/editors/interface/templates/interface_template_id.cc:855
 msgid "Browse LightProbe to be linked"
-msgstr "Duyệt Điểm Thăm Dò Ánh Sáng sẽ được kết nối"
+msgstr "Duyệt Đầu Dò Ánh Sáng sẽ được kết nối"
 
 #: source/blender/editors/interface/templates/interface_template_id.cc:857
 msgid "Browse Curves Data to be linked"
@@ -169955,11 +169955,11 @@ msgstr "Duyệt thảo Dữ Liệu Đường Cong sẽ được liên kết"
 
 #: source/blender/editors/interface/templates/interface_template_id.cc:859
 msgid "Browse Point Cloud Data to be linked"
-msgstr "Duyệt Dữ Liệu Mây Điểm Chấm sẽ được Kết Nối"
+msgstr "Duyệt Dữ Liệu về Đám Mây Điểm sẽ được kết nối"
 
 #: source/blender/editors/interface/templates/interface_template_id.cc:861
 msgid "Browse Volume Data to be linked"
-msgstr "Duyệt Thảo Dữ Liệu Thể Tích sẽ được Kết Nối"
+msgstr "Duyệt Dữ Liệu về Thể Tích sẽ được kết nối"
 
 #: source/blender/editors/interface/templates/interface_template_id.cc:875
 msgid "Browse ID data to be linked"
@@ -170267,7 +170267,7 @@ msgstr "Tập tin này được quản lý bởi hệ thống tài sản Blender
 
 #: source/blender/editors/interface/templates/interface_templates_intern.hh:22
 msgid "Can't edit external library data"
-msgstr "Không thể biên soạn dữ liệu thư viện bên ngoài"
+msgstr "Không thể biên tập dữ liệu thư viện ngoại bộ"
 
 #: source/blender/editors/io/io_alembic.cc:174
 msgid "Samples Transform"
@@ -170322,7 +170322,7 @@ msgstr "Các Tùy Chọn về Chất Liệu"
 
 #: source/blender/editors/io/io_collada.cc:283
 msgid "Only Selected Map"
-msgstr "Duy Bản Đồ được Chọn"
+msgstr "Duy Ánh Xạ UV được Chọn"
 
 #: source/blender/editors/io/io_collada.cc:287
 msgid "Export Data Options"
@@ -170343,24 +170343,24 @@ msgstr "Các Tùy Chọn về Nhập Khẩu Dữ Liệu"
 
 #: source/blender/editors/io/io_collada.cc:102
 msgid "Can't create export file"
-msgstr "Không thể kiến tạo tập tin xuất"
+msgstr "Không thể tạo tập tin xuất khẩu"
 
 #: source/blender/editors/io/io_collada.cc:108
 #: source/blender/editors/space_sequencer/sequencer_edit.cc:3106
 msgid "Can't overwrite export file"
-msgstr "Không thể ghi đè lên tập tin xuất"
+msgstr "Không thể ghi đè lên tập tin xuất khẩu"
 
 #: source/blender/editors/io/io_collada.cc:218
 msgid "No objects selected -- Created empty export file"
-msgstr "Không có đối tượng nào được chọn cả -- Đã tạo tập tin xuất rỗng"
+msgstr "Không có đối tượng nào đã được chọn cả -- Tạo tập tin xuất khẩu rỗng vậy"
 
 #: source/blender/editors/io/io_collada.cc:222
 msgid "Error during export (see Console)"
-msgstr "Lỗi trong khi xuất (xem Bàn Giao Tiếp)"
+msgstr "Lỗi trong khi xuất khẩu (xem Bàn Giao Tiếp)"
 
 #: source/blender/editors/io/io_collada.cc:760
 msgid "Parsing errors in Document (see Blender Console)"
-msgstr "Quá trình phân tích phát hiện lỗi trong Tài Liệu (xem Bàn Giao Tiếp của Blender)"
+msgstr "Lỗi phân tích cú pháp trong tài liệu (xem Bàn Giao Tiếp của Blender)"
 
 #: source/blender/editors/io/io_drop_import_file.cc:198
 msgid "Multiple file handlers can be used, drop to pick which to use"
