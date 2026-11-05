@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-05 13:53+0000\n"
+"PO-Revision-Date: 2026-11-05 13:55+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -187767,7 +187767,7 @@ msgstr "(Tuyến Tính)"
 
 #: source/blender/editors/transform/transform_generics.cc:1381
 msgid "(Constant)"
-msgstr "(Hằng Số)"
+msgstr "(Bất Biến)"
 
 #: source/blender/editors/transform/transform_generics.cc:1384
 msgid "(Sphere)"
@@ -187779,7 +187779,7 @@ msgstr "(Ngẫu Nhiên)"
 
 #: source/blender/editors/transform/transform_generics.cc:1390
 msgid "(InvSquare)"
-msgstr "(Đảo Nghịch Bậc Hai)"
+msgstr "(Đảo Nghịch Bình Phương)"
 
 #: source/blender/editors/transform/transform_mode.cc:575
 #, python-format
@@ -187872,12 +187872,12 @@ msgstr "Góc Uốn Cong: %.3f, Bán Kính: %.4f, Alt: Hạn Định %s"
 #: source/blender/editors/transform/transform_mode_boneenvelope.cc:52
 #, python-format
 msgid "Envelope: %s"
-msgstr "Phong Bì: %s"
+msgstr "Phong Bao: %s"
 
 #: source/blender/editors/transform/transform_mode_boneenvelope.cc:55
 #, python-format
 msgid "Envelope: %3f"
-msgstr "Phong Bì: %3f"
+msgstr "Phong Bao: %3f"
 
 #: source/blender/editors/transform/transform_mode_boneroll.cc:54
 #, python-format
@@ -187922,7 +187922,7 @@ msgstr "Đặt Cơ Sở Bám Dính"
 
 #: source/blender/editors/transform/transform_mode_edge_slide.cc:805
 msgid "Edge Slide: "
-msgstr "Đẩy Trượt Cạnh: "
+msgstr "Trượt Đẩy Cạnh: "
 
 #: source/blender/editors/transform/transform_mode_edge_slide.cc:895
 msgid "'Edge Slide' is only supported in mesh edit mode"
@@ -188078,11 +188078,11 @@ msgstr ""
 
 #: source/blender/editors/transform/transform_ops.cc:271
 msgid "Create Orientation's 'use' parameter only valid in a 3DView context"
-msgstr "Tham số 'sử dụng' trong 'Kiến Tạo Định Hướng' chỉ có giá trị trong ngữ cảnh Khung Nhìn 3D (3DView) thôi"
+msgstr "Tham số 'use' (sử dụng) trong 'Kiến Tạo Định Hướng' chỉ có giá trị trong ngữ cảnh Khung Nhìn 3D"
 
 #: source/blender/editors/transform/transform_ops.cc:278
 msgid "Unable to create orientation"
-msgstr "Không thể kiến tạo định hướng"
+msgstr "Không thể tạo định hướng"
 
 #: source/blender/editors/transform/transform_orientations.cc:834
 msgid "global"
@@ -188352,7 +188352,7 @@ msgstr "Việc khâu đính chỉ hoạt động nếu có ít hơn %i đối t�
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.cc:1129
 #, python-format
 msgid "Minimize Stretch. Blend %.2f"
-msgstr "Tối Giản sự Kéo Giãn. Pha Trộn %.2f"
+msgstr "Giảm Thiểu Kéo Giãn. Pha Trộn %.2f"
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.cc:1131
 msgid "Press + and -, or scroll wheel to set blending"
@@ -188380,7 +188380,7 @@ msgstr "Đối tượng có tỷ lệ không đồng nhất, quá trình mở g�
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.cc:2907
 msgid "Object has negative scale, unwrap will operate on a non-flipped version of the mesh"
-msgstr "Đối tượng có tỷ lệ âm, quá trình mở gói sẽ thao tác với phiên bản khung lưới chưa lật đổi"
+msgstr "Đối tượng có tỷ lệ âm, quá trình mở gói sẽ thao tác với phiên bản khung lưới chưa bị đảo lật"
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.cc:2917
 msgid "Subdivision Surface modifier needs to be first to work with unwrap"
@@ -188409,11 +188409,11 @@ msgstr "Freestyle: Nạp khung lưới"
 
 #: source/blender/freestyle/intern/blender_interface/FRS_freestyle.cpp:465
 msgid "Freestyle: View map creation"
-msgstr "Freestyle: Kiến tạo bản đồ góc nhìn"
+msgstr "Freestyle: Kiến tạo ánh xạ khung nhìn"
 
 #: source/blender/freestyle/intern/blender_interface/FRS_freestyle.cpp:639
 msgid "Freestyle: Stroke rendering"
-msgstr "Freestyle: Kết xuất đường nét"
+msgstr "Freestyle: Kết xuất nét vẽ"
 
 #: source/blender/geometry/intern/realize_instances.cc:1405
 msgid "Realized point cloud has too many points."
