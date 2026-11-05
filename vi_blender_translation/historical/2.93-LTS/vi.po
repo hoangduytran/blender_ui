@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 11:53+0000\n"
+"PO-Revision-Date: 2026-11-05 11:55+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -131305,7 +131305,7 @@ msgstr "Đối tượng thư viện mồ côi đã được thêm vào cảnh hi
 
 #: source/blender/editors/object/object_relations.c:2396
 msgid "Can only make library override for a referenced object or collection"
-msgstr "Chỉ có thể làm đồ thay thế thư viện cho một đối tượng hay sưu tập được tham chiếu"
+msgstr "Chỉ có thể tạo sự vượt quyền thư viện cho một đối tượng hay bộ sưu tập tham chiếu"
 
 #: source/blender/editors/object/object_relations.c:2754
 msgid "Incorrect context for running object data unlink"
@@ -131318,27 +131318,27 @@ msgstr "Không thể ngắt kết nối dữ liệu đối tượng này"
 #: source/blender/editors/object/object_relations.c:2414
 #, python-format
 msgid "Collection '%s' (instantiated by the active object) is not overridable"
-msgstr "Không thể vượt quyền bộ sưu tập '%s' (được thực thể hóa thành bởi đối tượng đang hoạt động) được"
+msgstr "Không thể vượt quyền bộ sưu tập '%s' (vốn đã thực thể hóa bởi đối tượng đang hoạt động)"
 
 #: source/blender/editors/object/object_relations.c:2428
 #, python-format
 msgid "Active object '%s' is not overridable"
-msgstr "Không thể thay thế cho Đối tượng hoạt động '%s'"
+msgstr "Không thể vượt quyền đối tượng đang hoạt động '%s'"
 
 #: source/blender/editors/object/object_relations.c:2440
 #, python-format
 msgid "Could not find an overridable collection containing object '%s'"
-msgstr "Không tìm được một sưu tập thay thế nào mà chứa đối tượng '%s'"
+msgstr "Không tìm được bộ sưu tập có thể vượt quyền chứa đối tượng '%s'"
 
 #: source/blender/editors/object/object_relations.c:2562
 #: source/blender/editors/space_outliner/outliner_tools.c:770
 #, python-format
 msgid "Could not create a library override from proxy '%s' (might use already local data?)"
-msgstr "Không thể chế tạo một thư viện thay thế từ đại lý '%s' (có lẻ dùng dữ liệu địa phương)"
+msgstr "Không thể tạo vượt quyền thư viện từ bản đại diện '%s' (có thể nó đang dùng dữ liệu đã được cục bộ hóa?)"
 
 #: source/blender/editors/object/object_remesh.c:594
 msgid "Move the mouse to change the voxel size. LMB: confirm size, ESC/RMB: cancel"
-msgstr "Di chuyển chuột để đổi kích thước của thể tích tử. CNT: xác nhận kích thước, ESC/CHP: hủy"
+msgstr "Di chuyển chuột để thay đổi kích thước của thể tích tử. NCT: xác nhận kích thước, ESC/NCP: hủy"
 
 #: source/blender/editors/object/object_remesh.c:137
 msgid "Voxel remesher cannot run with a voxel size of 0.0"
@@ -131350,7 +131350,7 @@ msgstr "Trình kiến tạo lại thể tích tử thất bại trong việc ki�
 
 #: source/blender/editors/object/object_remesh.c:106
 msgid "The remesher cannot worked on linked or override data"
-msgstr "Bộ mạng lưới lại không thể hoạt động với dữ liệu liên kết hay dữ liệu thay thế"
+msgstr "Trình tạo lại khung lưới không thể hoạt động trên dữ liệu liên kết hoặc vượt quyền"
 
 #: source/blender/editors/object/object_remesh.c:111
 msgid "The remesher cannot run from edit mode"
@@ -131406,7 +131406,7 @@ msgstr "Đã xóa hiệu ứng: %s"
 
 #: source/blender/editors/object/object_shader_fx.c:372
 msgid "Cannot edit shaderfxs coming from library override"
-msgstr "Không thể biên tập hiệu ứng bộ tô sắc đến từ đồ thay thế thư viện"
+msgstr "Không thể biên soạn các hiệu ứng tô bóng kế thừa từ dữ liệu liên kết trong vượt quyền thư viện"
 
 #: source/blender/editors/object/object_transform.c:943
 msgid "Objects have no data to transform"
@@ -131418,7 +131418,7 @@ msgstr "Không thể áp dụng vào khung rối có nhiều người dùng"
 
 #: source/blender/editors/object/object_transform.c:1421
 msgid "Grease Pencil Object does not support this set origin option"
-msgstr "Đối Tượng Bút Sáp không hỗ trợ tùy chọn cho đặt gốc tọa độ này"
+msgstr "Đối tượng Bút Chì Dầu không hỗ trợ tùy chọn đặt tọa độ gốc này"
 
 #: source/blender/editors/object/object_transform.c:637
 #, python-format
@@ -131443,17 +131443,17 @@ msgstr "Không thể áp dụng vào đường cong có hình mẫu: Đối tư�
 #: source/blender/editors/object/object_transform.c:686
 #, python-format
 msgid "Font's can only have scale applied: \"%s\""
-msgstr "Phông chỉ có thể đổi tỷ lệ được: \"%s\""
+msgstr "Phông chỉ có thể áp dụng tỷ lệ: \"%s\""
 
 #: source/blender/editors/object/object_transform.c:709
 #, python-format
 msgid "Can't apply to a GP datablock where all layers are parented: Object \"%s\", %s \"%s\", aborting"
-msgstr "Không thể áp dụng với một cục dữ liệu bút sáp khi toàn bộ lớp có phụ huynh: Đối tượng \"%s\", %s \"%s\", đang hủy"
+msgstr "Không thể áp dụng vào một khối dữ liệu Bút Chì Dầu khi toàn bộ các tầng lớp đều có phụ huynh: Đối tượng \"%s\", %s \"%s\". Bãi bỏ"
 
 #: source/blender/editors/object/object_transform.c:721
 #, python-format
 msgid "Can't apply to GP datablock with no layers: Object \"%s\", %s \"%s\", aborting"
-msgstr "Không thể áp dụng với cục dữ liệu bút sáp khi không có lớp nào: Đối tượng \"%s\", %s \"%s\", đang hủy"
+msgstr "Không thể áp dụng vào khối dữ liệu Bút Chì Dầu không có tầng lớp nào: Đối tượng \"%s\", %s \"%s\". Bãi bỏ"
 
 #: source/blender/editors/object/object_transform.c:736
 #, python-format
@@ -131502,7 +131502,7 @@ msgstr "Nhóm điểm đỉnh bị khóa rồi"
 #: source/blender/editors/object/object_vgroup.c:3768
 #, python-format
 msgid "%d vertex weights limited"
-msgstr "Hạn định %d trọng lượng điểm đỉnh"
+msgstr "Giới hạn %d trọng số điểm đỉnh"
 
 #: source/blender/editors/object/object_vgroup.c:3936
 #, python-format
