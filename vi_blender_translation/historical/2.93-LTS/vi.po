@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 13:09+0000\n"
+"PO-Revision-Date: 2026-11-05 13:11+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -132558,15 +132558,15 @@ msgstr "Không có đối tượng để áp dụng định hướng vào"
 
 #: source/blender/editors/space_clip/tracking_ops_orient.c:407
 msgid "Three tracks with bundles are needed to orient the floor"
-msgstr "Cần ba dấu giám sát có bộ điểm để định hướng sàn"
+msgstr "Cần ba dấu giám sát có bộ điểm để định hướng nền sàn"
 
 #: source/blender/editors/space_clip/tracking_ops_orient.c:541
 msgid "Single track with bundle should be selected to define axis"
-msgstr "Nên chọn một dấu giám sát có nhóm điểm để xác định trục"
+msgstr "Nên chọn một dấu giám sát có bộ điểm để xác định trục"
 
 #: source/blender/editors/space_clip/tracking_ops_orient.c:617
 msgid "Two tracks with bundles should be selected to set scale"
-msgstr "Nên chọn hai dấu giám sát có nhóm điểm để đặt tỷ lệ"
+msgstr "Nên chọn hai dấu giám sát có bộ điểm để đặt tỷ lệ"
 
 #: source/blender/editors/space_clip/tracking_ops_plane.c:60
 msgid "Need at least 4 selected point tracks to create a plane"
@@ -132574,7 +132574,7 @@ msgstr "Cần phải lựa chọn ít nhất 4 điểm giám sát để kiến t
 
 #: source/blender/editors/space_clip/tracking_ops_solve.c:139
 msgid "Some data failed to reconstruct (see console for details)"
-msgstr "Một số dữ liệu không tái dựng được (xem bàn giao tiếp để biết thêm chi tiết)"
+msgstr "Một số dữ liệu không khôi phục được (xem bàn giao tiếp để biết thêm chi tiết)"
 
 #: source/blender/editors/space_clip/tracking_ops_solve.c:144
 #, python-format
@@ -132583,19 +132583,19 @@ msgstr "Sai số tái phóng chiếu trung bình: %.2f điểm ảnh"
 
 #. :src: source/blender/editors/space_clip/tracking_ops_track.c:409
 msgid "Track the selected markers backward for the entire clip"
-msgstr "Theo dõi lùi các dấu được chọn cho toàn bộ đoạn"
+msgstr "Giám sát các dấu mốc đã chọn ngược trở lại cho toàn bộ đoạn phim"
 
 #. :src: source/blender/editors/space_clip/tracking_ops_track.c:412
 msgid "Track the selected markers backward by one frame"
-msgstr "Theo dõi lùi các dấu được chọn một bức"
+msgstr "Giám sát các dấu mốc đã chọn ngược trở lại một khung hình"
 
 #. :src: source/blender/editors/space_clip/tracking_ops_track.c:415
 msgid "Track the selected markers forward for the entire clip"
-msgstr "Theo dõi tới các dấu được chọn cho toàn bộ đoạn"
+msgstr "Giám sát các dấu mốc đã chọn về phía trước cho toàn bộ đoạn phim"
 
 #. :src: source/blender/editors/space_clip/tracking_ops_track.c:418
 msgid "Track the selected markers forward by one frame"
-msgstr "Theo dõi tới các dấu được chọn một bức"
+msgstr "Giám sát các dấu mốc đã chọn về phía trước một khung hình"
 
 #: source/blender/editors/space_file/file_draw.c:102
 msgid "File path"
@@ -132607,7 +132607,7 @@ msgstr "Không tìm được thư viện"
 
 #: source/blender/editors/space_file/file_draw.c:1048
 msgid "Set up the library or edit libraries in the Preferences, File Paths section"
-msgstr "Cài đặt thư viện hay biện tập các thư viện trong phần Tùy Chọn, Đường Dẫn Tệp"
+msgstr "Thiết lập thư viện hoặc biên soạn các thư viện trong phần Cài Đặt Sở Thích, Đường Dẫn Tập Tin"
 
 #: source/blender/editors/space_file/file_draw.c:724
 #: source/blender/windowmanager/intern/wm_files.c:2450
@@ -132629,23 +132629,23 @@ msgstr "Chưa được cung cấp thư mục phụ huynh"
 
 #: source/blender/editors/space_file/file_ops.c:2281
 msgid "Could not create new folder name"
-msgstr "Không kiến tạo được tên thư mục mới"
+msgstr "Không tạo được tên thư mục mới"
 
 #: source/blender/editors/space_file/file_ops.c:2290
 #, python-format
 msgid "'%s' given path is OS-invalid, creating '%s' path instead"
-msgstr "Đường dẫn đã cho '%s' không hợp lệ với Hệ Điều Hành. Thay vào đó, kiến tạo đường dẫn '%s'"
+msgstr "Đường dẫn đã cho '%s' không hợp lệ với hệ điều hành. Thay vào đó, tạo đường dẫn '%s'"
 
 #: source/blender/editors/space_file/file_ops.c:2304
 #, python-format
 msgid "Could not create new folder: %s"
-msgstr "Không kiến tạo được thư mục mới: %s"
+msgstr "Không tạo được thư mục mới: %s"
 
 #: source/blender/editors/space_file/file_ops.c:2826
 #: source/blender/editors/space_file/file_ops.c:2829
 #, python-format
 msgid "Could not delete file or directory: %s"
-msgstr "Không xóa được tệp hay thư mục: %s"
+msgstr "Không xóa được tập tin hay thư mục: %s"
 
 #: source/blender/editors/space_file/file_panels.c:117
 #: source/blender/windowmanager/intern/wm_files.c:3288
@@ -132704,7 +132704,7 @@ msgstr "Con Trỏ X"
 
 #: source/blender/editors/space_graph/graph_buttons.c:172
 msgid "Cursor to Selection"
-msgstr "Con Trỏ sang Sự Lựa Chọn"
+msgstr "Con Trỏ về Lựa Chọn"
 
 #: source/blender/editors/space_graph/graph_buttons.c:173
 msgid "Cursor Value to Selection"
