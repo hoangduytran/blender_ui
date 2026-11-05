@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-05 13:13+0000\n"
+"PO-Revision-Date: 2026-11-05 13:15+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -174925,7 +174925,7 @@ msgstr "Không có khối Dữ Liệu Hoạt Họa nào để bước vào chế
 
 #: source/blender/editors/space_nla/nla_edit.cc:169
 msgid "No active strip(s) to enter tweak mode on"
-msgstr "Không có dải phim nào đang hoạt động để bước vào chế độ hiệu chỉnh cả"
+msgstr "Không có dải nào đang hoạt động để bước vào chế độ hiệu chỉnh"
 
 #: source/blender/editors/space_nla/nla_edit.cc:228
 msgid "No AnimData blocks in tweak mode to exit from"
@@ -174933,7 +174933,7 @@ msgstr "Không có khối Dữ Liệu Hoạt Họa nào trong chế độ hiệu
 
 #: source/blender/editors/space_nla/nla_edit.cc:637
 msgid "No active track(s) to add strip to, select an existing track or add one before trying again"
-msgstr "Không có rãnh nào đang hoạt động để thêm dải phim vào cả, chọn một rãnh hiện tồn tại, hoặc cho thêm một rãnh mới trước khi thử lại nhé"
+msgstr "Không có rãnh nào đang hoạt động để thêm dải vào, chọn một rãnh hiện tồn tại, hoặc cho thêm một rãnh mới trước khi thử lại"
 
 #: source/blender/editors/space_nla/nla_edit.cc:668
 #: source/blender/editors/space_outliner/outliner_tools.cc:3192
@@ -174956,7 +174956,7 @@ msgstr "Không thể tráo đổi các dải đã chọn vì chúng không khít
 #: source/blender/editors/space_outliner/outliner_tools.cc:3198
 #, python-format
 msgid "Action '%s' does not specify what data-blocks it can be used on (try setting the 'ID Root Type' setting from the data-blocks editor for this action to avoid future problems)"
-msgstr "Hành động '%s' không xác định khối dữ liệu nào nó có thể sử dụng (thử đặt 'ID Root Type' (Loại Gốc ID) trong trình biên soạn khối dữ liệu hành động này để tránh những vấn đề trong tương lai)"
+msgstr "Hành động '%s' không xác định nó có thể được sử dụng cho những khối dữ liệu nào (thử đặt 'ID Root Type' (Loại Gốc ID) trong trình biên soạn khối dữ liệu cho hành động này để tránh những vấn đề trong tương lai)"
 
 #: source/blender/editors/space_nla/nla_edit.cc:704
 #, python-format
@@ -174966,12 +174966,12 @@ msgstr "Không thể thêm hành động '%s' vì nó không thể được sử
 #: source/blender/editors/space_nla/nla_edit.cc:1661
 #, python-format
 msgid "Too many clusters of strips selected in NLA Track (%s): needs exactly 2 to be selected"
-msgstr "Số cụm các đoạn được chọn trong các Rãnh NLA (%s) quá nhiều: cần phải chọn đúng 2 đoạn mà thôi"
+msgstr "Số cụm các dải được chọn trong Rãnh NLA (%s) quá nhiều: cần phải chọn đúng 2 cụm"
 
 #: source/blender/editors/space_nla/nla_edit.cc:1673
 #, python-format
 msgid "Too few clusters of strips selected in NLA Track (%s): needs exactly 2 to be selected"
-msgstr "Số cụm các đoạn được chọn trong Rãnh NLA (%s) quá ít: cần phải chọn đúng 2 đoạn"
+msgstr "Số cụm các dải được chọn trong Rãnh NLA (%s) quá ít: cần phải chọn đúng 2 cụm"
 
 #: source/blender/editors/space_nla/nla_edit.cc:1723
 #, python-format
@@ -174993,7 +174993,7 @@ msgstr "Lỗi nội bộ xảy ra - khối Dữ Liệu Hoạt Họa (AnimData) k
 
 #: source/blender/editors/space_nla/nla_tracks.cc:431
 msgid "Cannot push down actions while tweaking a strip's action, exit tweak mode first"
-msgstr "Không thể đẩy các hành động xuống trong khi đang hiệu chỉnh hành động của một đoạn phim, hãy thoát khỏi chế độ hiệu chỉnh trước đã"
+msgstr "Không thể đẩy các hành động xuống trong khi đang hiệu chỉnh hành động của một dải, hãy thoát khỏi chế độ hiệu chỉnh trước đi đã"
 
 #: source/blender/editors/space_nla/nla_tracks.cc:439
 msgid "No active action to push down"
@@ -175046,7 +175046,7 @@ msgstr "Kích Thước Nhãn"
 #: source/blender/editors/space_node/drawnode.cc:311
 #, python-format
 msgid "Frame: %d"
-msgstr "Khung: %d"
+msgstr "Khung Hình: %d"
 
 #: source/blender/editors/space_node/drawnode.cc:570
 msgid "Matte Objects:"
