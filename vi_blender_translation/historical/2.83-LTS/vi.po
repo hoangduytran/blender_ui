@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.83.0 Beta (b'c204e3348c85')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-06-01 09:45+0000\n"
-"PO-Revision-Date: 2026-11-05 14:28+0000\n"
+"PO-Revision-Date: 2026-11-05 14:30+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -127597,7 +127597,7 @@ msgstr "Không phải là ấn định phím phi mô thái (non-modal)"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:282
 msgid "Can not mix modal/non-modal items"
-msgstr "Không thể trộn lẫn các phần tử mô thái/phi mô thái (modal/non-modal) được"
+msgstr "Không thể trộn lẫn các phần tử mô thái/phi mô thái (modal/non-modal)"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:314
 msgid "Not a modal keymap"
@@ -127617,11 +127617,11 @@ msgstr "Giá trị: chỉ hỗ trợ 'BẤM/THẢ/KHÔNG' (PRESS/RELEASE/NOTHING
 
 #: source/blender/makesrna/intern/rna_wm_api.c:595
 msgid "Value: must be 'PRESS/RELEASE' for keyboard/buttons"
-msgstr "Giá trị: nhất định phải là 'BẤM/THẢ' (PRESS/RELEASE) đối với các nút bàn phím/nút bấm"
+msgstr "Giá trị: nhất định phải là 'BẤM/THẢ' [PRESS/RELEASE] đối với các nút bàn phím/nút bấm"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:601
 msgid "Value: must be 'NOTHING' for motion"
-msgstr "Giá trị: nhất định phải là 'KHÔNG' (NOTHING) đối với chuyển động"
+msgstr "Giá trị: phải là 'NOTHING' đối với sự kiện chuyển động"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:607
 msgid "Value: must be 'PRESS' when unicode is set"
