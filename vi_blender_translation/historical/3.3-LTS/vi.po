@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 14:26+0000\n"
+"PO-Revision-Date: 2026-11-05 14:28+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -151579,7 +151579,7 @@ msgstr "Đối tượng '%s' không tạo được dữ liệu nội bộ để 
 #: source/blender/makesrna/intern/rna_object_api.c:788
 #, python-format
 msgid "Object '%s' is not valid for this operation! Only curves are supported"
-msgstr "Đối tượng '%s' không hợp lệ cho thao tác này! Chỉ được hỗ trợ đường cong"
+msgstr "Đối tượng '%s' không hợp lệ cho thao tác này! Chỉ hỗ trợ đường cong mà thôi"
 
 #: source/blender/makesrna/intern/rna_palette.c:42
 #, python-format
@@ -151631,7 +151631,7 @@ msgstr "Xương '%s' không phải là Xương-Dẻo!"
 #: source/blender/makesrna/intern/rna_pose_api.c:55
 #, python-format
 msgid "Bone '%s' has out of date B-Bone segment data!"
-msgstr "Xương '%s' có dữ liệu khúc Xương-B lỗi thời!"
+msgstr "Xương '%s' có dữ liệu phân đoạn Xương-Dẻo lỗi thời!"
 
 #: source/blender/makesrna/intern/rna_pose_api.c:59
 #, python-format
@@ -151645,7 +151645,7 @@ msgstr "Lớp động cơ kết xuất đang đăng ký: '%s' quá dài, chiều
 
 #: source/blender/makesrna/intern/rna_rigidbody.c:824
 msgid "A non convex collision shape was passed to the function, use only convex collision shapes"
-msgstr "Một hình va đập không lồi đã được giao cho hàm số, chỉ sử dụng các hình va đập lồi mà thôi"
+msgstr "Một hình dạng va đập không phải là hình lồi đã được đưa vào hàm. Chỉ sử dụng các hình dạng va đập lồi"
 
 #: source/blender/makesrna/intern/rna_rigidbody.c:832
 msgid "Rigidbody world was not properly initialized, need to step the simulation first"
@@ -151667,7 +151667,7 @@ msgstr "Không tìm thấy Tầng Góc Nhìn '%s' trong cảnh '%s'"
 #: source/blender/makesrna/intern/rna_scene.c:1578
 #, python-format
 msgid "Render view '%s' could not be removed from scene '%s'"
-msgstr "Không thể xóa được khung nhìn kết xuất '%s' khỏi cảnh '%s'"
+msgstr "Không thể xóa góc nhìn kết xuất '%s' khỏi cảnh '%s'"
 
 #: source/blender/makesrna/intern/rna_scene.c:2124
 #, python-format
