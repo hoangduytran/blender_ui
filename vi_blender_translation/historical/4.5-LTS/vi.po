@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-05 04:42+0000\n"
+"PO-Revision-Date: 2026-11-05 04:44+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -167279,7 +167279,7 @@ msgstr "Không hỗ trợ vòng cạnh đóng kín"
 
 #: source/blender/bmesh/operators/bmo_fill_grid.cc:669
 msgid "Loops are not connected by wire/boundary edges"
-msgstr "Vòng mạch không kết nối với nhau bởi các cạnh lưới/ranh giới"
+msgstr "Vòng cạnh không kết nối với nhau bởi các cạnh dây/ranh giới"
 
 #: source/blender/bmesh/operators/bmo_fill_grid.cc:677
 msgid "Connecting edge loops overlap"
@@ -167291,15 +167291,15 @@ msgstr "Đòi hỏi ít nhất ba điểm đỉnh trở lên"
 
 #: source/blender/bmesh/operators/bmo_subdivide_edgering.cc:1177
 msgid "No edge rings found"
-msgstr "Không tìm thấy vành đai cạnh nào cả"
+msgstr "Không tìm thấy vành cạnh nào"
 
 #: source/blender/bmesh/operators/bmo_subdivide_edgering.cc:1201
 msgid "Edge-ring pair isn't connected"
-msgstr "Đôi vành đai cạnh không kết nối với nhau"
+msgstr "Đôi vành cạnh không kết nối với nhau"
 
 #: source/blender/bmesh/operators/bmo_subdivide_edgering.cc:1213
 msgid "Edge-rings are not connected"
-msgstr "Các vành đai-cạnh không kết nối với nhau"
+msgstr "Các vành cạnh không kết nối với nhau"
 
 #: source/blender/bmesh/operators/bmo_utils.cc:619
 #: source/blender/bmesh/operators/bmo_utils.cc:720
@@ -167504,7 +167504,7 @@ msgstr "Đường Cong-F hữu hình trong Trình Biên Soạn Đồ Thị"
 
 #: source/blender/editors/animation/anim_channels_defines.cc:5777
 msgid "Grease Pencil layer is visible in the viewport"
-msgstr "Tầng Bút Chì Dầu hữu hình trong cổng nhìn"
+msgstr "Tầng lớp Bút Chì Dầu hữu hình trong cổng nhìn"
 
 #: source/blender/editors/animation/anim_channels_defines.cc:5780
 msgid "Toggle visibility of Channels in Graph Editor for editing"
@@ -167532,7 +167532,7 @@ msgstr "Khả năng biên soạn của các khung khóa cho kênh này"
 
 #: source/blender/editors/animation/anim_channels_defines.cc:5819
 msgid "Editability of NLA Strips in this track"
-msgstr "Khả năng biên soạn của Các Đoạn NLA trong rãnh này"
+msgstr "Khả năng biên soạn của các Dải NLA trong rãnh này"
 
 #: source/blender/editors/animation/anim_channels_defines.cc:5828
 msgid "Does F-Curve contribute to result"
@@ -167540,7 +167540,7 @@ msgstr "Đường Cong-F có đóng góp phần mình vào kết quả hay khôn
 
 #: source/blender/editors/animation/anim_channels_defines.cc:5831
 msgid "Temporarily disable NLA stack evaluation (i.e. only the active action is evaluated)"
-msgstr "Tạm thời không cho phép ngăn xếp NLA ước tính nữa (tức là chỉ hành động đang hoạt động là được ước tính mà thôi)"
+msgstr "Tạm thời không cho phép ngăn xếp NLA tính toán nữa (tức là chỉ hành động đang hoạt động được tính toán)"
 
 #: source/blender/editors/animation/anim_channels_defines.cc:5835
 msgid "Show all keyframes during animation playback and enable all frames for editing (uncheck to use only the current keyframe during animation playback and editing)"
@@ -167716,7 +167716,7 @@ msgstr "Thất bại trong việc hợp nhất bất kỳ hoạt họa nào. Lư
 #: source/blender/editors/animation/anim_ops.cc:129
 #: source/blender/editors/animation/anim_ops.cc:858
 msgid "Expected an animation area to be active"
-msgstr "Dự kiến là một khu vực hoạt họa sẽ đi vào tình trạng hoạt động"
+msgstr "Dự kiến khu vực đang hoạt động phải là một khu vực hoạt họa"
 
 #: source/blender/editors/animation/anim_ops.cc:1224
 msgid "Action is already layered"
