@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.2.0 Release Candidate (b'988bf2b88f3b')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-15 07:57+0000\n"
-"PO-Revision-Date: 2026-11-05 04:34+0000\n"
+"PO-Revision-Date: 2026-11-05 04:36+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -163659,7 +163659,7 @@ msgstr "Chưa được hỗ trợ trong chế độ điêu khắc"
 
 #: source/blender/blenkernel/intern/mesh_tangent.cc:108
 msgid "Tangent space can only be computed for tris/quads, aborting"
-msgstr "Chỉ có thể tính toán không gian tiếp tuyến cho tam giác và tứ giác mà thôi. Bỏ qua quá trình"
+msgstr "Chỉ có thể tính toán không gian tiếp tuyến cho tam giác và tứ giác. Bãi bỏ quá trình"
 
 #: source/blender/blenkernel/intern/mesh_tangent.cc:131
 #, python-format
@@ -163798,7 +163798,7 @@ msgstr "Lỗi xảy ra trong khi ghi tập tin '%s'"
 #: source/blender/blenkernel/intern/packedFile.cc:341
 #, python-format
 msgid "Saved packed file to: %s"
-msgstr "Lưu tập tin được đóng gói vào: %s"
+msgstr "Đã lưu tập tin được đóng gói vào: %s"
 
 #: source/blender/blenkernel/intern/packedFile.cc:350
 #, python-format
@@ -163913,11 +163913,11 @@ msgstr "Lỗi Bộ Nhớ Cạn Kiệt"
 
 #: source/blender/blenkernel/intern/report.cc:49
 msgid "Undefined Type"
-msgstr "Loại Bất Định"
+msgstr "Thể Loại chưa Xác Định Rõ Ràng"
 
 #: source/blender/blenkernel/intern/rigidbody.cc:1575
 msgid "Can't add Rigid Body to non mesh object"
-msgstr "Không thể cộng thêm Thân Cứng vào đối tượng phi khung lưới"
+msgstr "Không thể cho thêm Thân Cứng vào đối tượng phi khung lưới"
 
 #: source/blender/blenkernel/intern/rigidbody.cc:1581
 msgid "Can't create Rigid Body world"
@@ -163974,7 +163974,7 @@ msgstr "Cần ít nhất 8 dấu giám sát tương đồng trên cả hai khung
 
 #: source/blender/blenkernel/intern/tracking_solver.cc:311
 msgid "Blender is compiled without motion tracking library"
-msgstr "Bản Blender được biên dịch này không có gắn thư viện giám sát di chuyển"
+msgstr "Bản Blender được biên dịch này không có gắn thư viện giám sát chuyển động"
 
 #: source/blender/blenkernel/intern/undo_system.cc:367
 msgid "Original Mode"
@@ -164415,7 +164415,7 @@ msgstr "Không tìm thấy ID thư viện %s tại đường dẫn dự kiến %
 #: source/blender/blenloader/intern/blend_validate.cc:100
 #, python-format
 msgid "Library ID %s in library %s, this should not happen!"
-msgstr "Chỉ số ID thư viện %s trong thư viện %s, điều này không đúng!"
+msgstr "ID thư viện %s nằm trong thư viện %s, điều này đúng lẽ ra không được xảy ra!"
 
 #: source/blender/blenloader/intern/blend_validate.cc:113
 #, python-format
@@ -164435,7 +164435,7 @@ msgstr "Không tìm thấy ID %s trong thư viện %s nữa!"
 #: source/blender/blenloader/intern/blend_validate.cc:179
 #, python-format
 msgid "ID %s uses shapekey %s, but its 'from' pointer is invalid (%p), fixing..."
-msgstr "ID %s sử dụng hình mẫu %s, song điểm tham chiếu 'từ' (đâu) của nó không hợp lệ (%p), sửa lại..."
+msgstr "ID %s sử dụng hình mẫu %s, song con trỏ tham chiếu 'from (từ nơi)' của nó không hợp lệ (%p), sửa lại..."
 
 #: source/blender/blenloader/intern/blend_validate.cc:202
 #, python-format
@@ -164444,7 +164444,7 @@ msgstr "Hình mẫu %s có con trỏ 'từ' (from) (%p) không hợp lệ, nó s
 
 #: source/blender/blenloader/intern/readfile.cc:1186
 msgid "insufficient content"
-msgstr "nội dung không đầy đủ"
+msgstr "không đủ nội dung"
 
 #: source/blender/blenloader/intern/readfile.cc:1246
 msgid "unknown error reading file"
@@ -164466,7 +164466,7 @@ msgstr "Thư viện '%s', '%s' có nhiều thực thể, lưu và nạp lại!"
 #: source/blender/blenloader/intern/readfile.cc:3999
 #, python-format
 msgid "LIB: Data refers to main .blend file: '%s' from %s"
-msgstr "Thư Viện: Dữ liệu tham chiếu đến tập tin .blend chính: '%s' từ '%s'"
+msgstr "Thư Viện: Dữ liệu tham chiếu đến tập tin .blend chính: '%s' từ %s"
 
 #: source/blender/blenloader/intern/readfile.cc:4506
 #, python-format
@@ -164528,7 +164528,7 @@ msgstr "Không thể mở '%s': %s"
 
 #: source/blender/blenloader/intern/versioning_270.cc:109
 msgid "GP_Palette"
-msgstr "Bảng_BútSáp"
+msgstr "Bảng Màu Bút Chì Dầu"
 
 #: source/blender/blenloader/intern/versioning_280.cc:2983
 #, python-format
