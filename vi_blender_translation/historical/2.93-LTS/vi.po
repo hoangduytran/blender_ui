@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 13:11+0000\n"
+"PO-Revision-Date: 2026-11-05 13:13+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -132732,7 +132732,7 @@ msgstr "Xem bảng các Bộ Điều Chỉnh ở dưới"
 
 #: source/blender/editors/space_graph/graph_buttons.c:601
 msgid "F-Curve doesn't have any keyframes as it only contains sampled points"
-msgstr "Đường Cong-F không có khung khóa nào vì nó chỉ có chứa các điểm lấy mẫu vật"
+msgstr "Đường Cong-F không có khung khóa nào vì nó chỉ chứa các điểm đã lấy mẫu"
 
 #: source/blender/editors/space_graph/graph_buttons.c:605
 msgid "No active keyframe on F-Curve"
@@ -132768,7 +132768,7 @@ msgstr "Tính Chất Điều Vận:"
 
 #: source/blender/editors/space_graph/graph_buttons.c:1311
 msgid "Driver Settings:"
-msgstr "Cài Đặt Đồ Dắt:"
+msgstr "Cài Đặt Điều Vận:"
 
 #: source/blender/editors/space_graph/graph_buttons.c:1317
 msgid "Show in Drivers Editor"
@@ -132813,7 +132813,7 @@ msgstr "Lỗi: Điều vận sẽ là vô dụng nếu không có các đầu v�
 
 #: source/blender/editors/space_graph/graph_buttons.c:1030
 msgid "TIP: Use F-Curves for procedural animation instead"
-msgstr "KHUYÊN: Nên sử dụng các Đường Cong-F đối với thủ tục hoạt họa thì hơn"
+msgstr "KHUYÊN: Nên sử dụng các Đường Cong-F cho hoạt họa thủ tục thì hơn"
 
 #: source/blender/editors/space_graph/graph_buttons.c:1031
 msgid "F-Modifiers can generate curves for those too"
@@ -132825,7 +132825,7 @@ msgstr "Thêm một Biến Điều Vận (Driver Variable) để theo dõi đầ
 
 #: source/blender/editors/space_graph/graph_buttons.c:1131
 msgid "Invalid variable name, click here for details"
-msgstr "Tên ẩn số không hợp lệ, bấm vào đây để xem chi tiết"
+msgstr "Tên biến số không hợp lệ, bấm vào đây để xem chi tiết"
 
 #: source/blender/editors/space_graph/graph_buttons.c:1149
 msgid "Delete target variable"
@@ -132846,7 +132846,7 @@ msgstr "Thêm/Biên Soạn Điều Vận"
 #: source/blender/editors/space_graph/graph_buttons.c:684
 msgctxt "Operator"
 msgid "Invalid Variable Name"
-msgstr "Tên Ẩn Số Không Hợp Lệ"
+msgstr "Tên Biến Số không Hợp Lệ"
 
 #: source/blender/editors/space_graph/graph_edit.c:1755
 msgid "<No ID>"
@@ -132882,7 +132882,7 @@ msgstr "Định dạng âm thanh chưa được hỗ trợ"
 
 #: source/blender/editors/space_graph/graph_edit.c:1963
 msgid "No Euler Rotation F-Curves to fix up"
-msgstr "Không có Đường Cong-F cho sự xoay chiều Euler để chỉnh sửa"
+msgstr "Không có Đường Cong-F cho xoay chiều Euler để chỉnh sửa"
 
 #: source/blender/editors/space_graph/graph_edit.c:1982
 msgid "No Euler Rotations could be corrected"
@@ -132942,7 +132942,7 @@ msgstr "Toàn thể %d kênh xoay chiều đã được thanh lọc"
 
 #: source/blender/editors/space_graph/graph_slider_ops.c:186
 msgid "Decimate Keyframes"
-msgstr "Cắt Chẻ Bức Mẫu"
+msgstr "Tiêu Hao Khung Khóa"
 
 #: source/blender/editors/space_image/image_buttons.c:96
 #: source/blender/editors/space_image/image_buttons.c:608
@@ -133007,7 +133007,7 @@ msgstr " byte RGB"
 
 #: source/blender/editors/space_image/image_buttons.c:1242
 msgid " + Z"
-msgstr "+ Z"
+msgstr " + Z"
 
 #: source/blender/editors/space_image/image_buttons.c:1265
 #, python-format
@@ -133043,13 +133043,13 @@ msgstr "Không có hình ảnh nào đã bị thay đổi cả"
 
 #: source/blender/editors/space_image/image_ops.c:3046
 msgid "Packing movies, image sequences or tiled images not supported"
-msgstr "Không hỗ trợ gói lại phim, trình tự hình ảnh hay hình ảnh ô"
+msgstr "Không hỗ trợ đóng gói phim, trình tự hình ảnh hay hình ảnh xếp ô"
 
 #: source/blender/editors/space_image/image_ops.c:3116
 #: source/blender/editors/space_image/image_ops.c:3150
 #: source/blender/makesrna/intern/rna_image_api.c:175
 msgid "Unpacking movies, image sequences or tiled images not supported"
-msgstr "Không hỗ trợ gở gói phim, trình tự hình ảnh hay hình ảnh ô"
+msgstr "Không hỗ trợ mở gói phim, trình tự hình ảnh hay hình ảnh xếp ô"
 
 #: source/blender/editors/space_image/image_ops.c:3756
 msgid "Can not set border from a cropped render"
@@ -133087,22 +133087,22 @@ msgstr "Đã Lưu %s"
 #: source/blender/editors/space_image/image_ops.c:2344
 #, python-format
 msgid "Packed library image can't be saved: \"%s\" from \"%s\""
-msgstr "Không thể lưu hình ảnh gói lại trong thư viện: \"%s\" từ \"%s\""
+msgstr "Không thể lưu hình ảnh thư viện đã đóng gói: \"%s\" từ \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2352
 #, python-format
 msgid "Image can't be saved, use a different file format: \"%s\""
-msgstr "Không thể lưu hình ảnh, dùng một định dạng tệp khác: \"%s\""
+msgstr "Không thể lưu hình ảnh, sử dụng một định dạng tập tin khác: \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2361
 #, python-format
 msgid "Multiple images can't be saved to an identical path: \"%s\""
-msgstr "Nhiều ảnh không thễ lưu vào một đường dẫn giống nhau: \"%s\""
+msgstr "Nhiều hình ảnh không thể lưu vào cùng một đường dẫn: \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2371
 #, python-format
 msgid "Image can't be saved, no valid file path: \"%s\""
-msgstr "Không thể lưu hình ảnh, không có đường dẫn tệp hợp lệ: \"%s\""
+msgstr "Không thể lưu hình ảnh, không có đường dẫn tập tin hợp lệ: \"%s\""
 
 #: source/blender/editors/space_image/image_ops.c:2037
 msgid "can't save image while rendering"
@@ -133119,7 +133119,7 @@ msgstr "Mở Gói %d Tập Tin"
 
 #: source/blender/editors/space_info/info_ops.c:239
 msgid "No packed files to unpack"
-msgstr "Không thấy có các tập tin đóng gói để tháo gỡ"
+msgstr "Không có tập tin đóng gói nào để mở gói"
 
 #: source/blender/editors/space_info/info_ops.c:316
 msgid "No packed file"
@@ -133139,12 +133139,12 @@ msgstr "Khớp Nối"
 
 #: source/blender/editors/space_info/info_stats.c:519
 msgid "(Key) "
-msgstr "(Khóa) "
+msgstr "(Hình Mẫu) "
 
 #: source/blender/editors/space_info/info_stats.c:525
 #, python-format
 msgid "Verts:%s/%s | Edges:%s/%s | Faces:%s/%s | Tris:%s"
-msgstr "Đỉnh:%s/%s | Cạnh:%s/%s | B.Mặt:%s/%s | T.Giác:%s"
+msgstr "Điểm Đỉnh:%s/%s | Cạnh:%s/%s | Mặt:%s/%s | Tam Giác:%s"
 
 #: source/blender/editors/space_info/info_stats.c:537
 #, python-format
@@ -133227,7 +133227,7 @@ msgstr "Lỗi nội bộ xảy ra - khối Dữ Liệu Hoạt Họa (AnimData) k
 
 #: source/blender/editors/space_nla/nla_channels.c:507
 msgid "Cannot push down actions while tweaking a strip's action, exit tweak mode first"
-msgstr "Không thể đẩy các hành động xuống trong khi đang hiệu chỉnh hành động của một đoạn phim, hãy thoát khỏi chế độ hiệu chỉnh trước đã"
+msgstr "Không thể đẩy các hành động xuống trong khi đang hiệu chỉnh hành động của một dải, hãy thoát khỏi Chế Độ Hiệu Chỉnh trước đi đã"
 
 #: source/blender/editors/space_nla/nla_channels.c:513
 msgid "No active action to push down"
