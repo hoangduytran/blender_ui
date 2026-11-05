@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-05 04:52+0000\n"
+"PO-Revision-Date: 2026-11-05 05:20+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -149534,7 +149534,7 @@ msgstr "Không thể nhân đôi lựa chọn hiện tại"
 
 #: source/blender/editors/curve/editcurve.c:6797
 msgid "Only bezier curves are supported"
-msgstr "Duy hỗ trợ đường cong Bezier"
+msgstr "Duy hỗ trợ đường cong bezier"
 
 #: source/blender/editors/curve/editcurve.c:6928
 msgid "Active object is not a selected curve"
@@ -149593,7 +149593,7 @@ msgstr "Hình Tròn Surf"
 #: source/blender/editors/curve/editcurve_add.c:89
 msgctxt "Curve"
 msgid "SurfPatch"
-msgstr "Mặt Phẳng Surf"
+msgstr "SurfPatch"
 
 #: source/blender/editors/curve/editcurve_add.c:91
 msgctxt "Curve"
@@ -149699,28 +149699,28 @@ msgstr "Thao tác không được phép thi hành trong chế độ chỉnh sử
 #: source/blender/editors/gpencil_legacy/annotate_paint.c:1945
 #: source/blender/editors/gpencil_legacy/annotate_paint.c:1977
 msgid "Annotation Create Poly: LMB click to place next stroke vertex | ESC/Enter to end  (or click outside this area)"
-msgstr "Lời Ghi Chú Chế Tạo Đa Giác: bấm NCT để dán đỉnh nét tiếp theo | ESC/Enter để kết thúc (hay bấm ra ngoài khu vực này)"
+msgstr "Chú Thích Kiến Tạo Đa Giác: bấm NCT để đặt điểm đỉnh tiếp theo của nét vẽ | ESC/Enter để kết thúc (hoặc bấm ra ngoài khu vực này)"
 
 #: source/blender/editors/gpencil_legacy/annotate_paint.c:1961
 msgid "Annotation Eraser: Hold and drag LMB or RMB to erase | ESC/Enter to end  (or click outside this area)"
-msgstr "Lời Ghi Chú Cục Gôm: Bấm giữ và kéo NCT hay NCP để bôi | ESC/Enter để kết thúc (hay bấm ra ngoài khu vực này)"
+msgstr "Chú Thích Tẩy Xóa: Bấm giữ và kéo NCT hay NCP để tẩy xóa | ESC/Enter để kết thúc (hay bấm ra ngoài khu vực này)"
 
 #: source/blender/editors/gpencil_legacy/annotate_paint.c:1966
 msgid "Annotation Line Draw: Hold and drag LMB to draw | ESC/Enter to end  (or click outside this area)"
-msgstr "Lời Ghi Chú Vẽ Đường: Bấm giữ và kéo NCT để vẽ | ESC/Enter cho kết thúc (hay bấm ra ngoài khu vực này)"
+msgstr "Chú Thích Vẽ Đường Thẳng: Bấm giữ và kéo NCT để vẽ | ESC/Enter để kết thúc (hoặc bấm ra ngoài khu vực này)"
 
 #: source/blender/editors/gpencil_legacy/annotate_paint.c:1971
 msgid "Annotation Freehand Draw: Hold and drag LMB to draw | E/ESC/Enter to end  (or click outside this area)"
-msgstr "Lời Ghi Chú Vẽ Tự Do: Bấm và kéo NCT để vẽ | E/ESC/Enter cho kết thúc (hay bấm ra ngoài khu vực này)"
+msgstr "Chú Thích Vẽ Tự Do: Bấm giữ và kéo NCT để vẽ | E/ESC/Enter để kết thúc (hay bấm ra ngoài khu vực này)"
 
 #: source/blender/editors/gpencil_legacy/annotate_paint.c:1983
 msgid "Annotation Session: ESC/Enter to end   (or click outside this area)"
-msgstr "Phiên Chạy Lời Ghi Chú: Bấm ESC/Enter để kết thúc   (hay bấm ra ngoài khu vực này)"
+msgstr "Phiên Sử Dụng Chú Thích: Bấm ESC/Enter để kết thúc (hay bấm ra ngoài khu vực này)"
 
 #: source/blender/editors/gpencil_legacy/annotate_paint.c:2047
 #: source/blender/editors/gpencil_legacy/gpencil_paint.c:2873
 msgid "Cannot paint stroke"
-msgstr "Không thể sơn đường nét"
+msgstr "Không thể sơn nét vẽ"
 
 #: source/blender/editors/gpencil_legacy/annotate_paint.c:2297
 msgid "Nothing to erase"
@@ -149728,7 +149728,7 @@ msgstr "Không có gì để xóa cả"
 
 #: source/blender/editors/gpencil_legacy/annotate_paint.c:223
 msgid "Annotation operator is already active"
-msgstr "Thao tác lới ghi chú đang hoạt động rồi"
+msgstr "Thao tác Chú Thích đã hoạt động rồi"
 
 #: source/blender/editors/gpencil_legacy/annotate_paint.c:226
 msgid "Failed to find Annotation data to draw into"
@@ -149763,11 +149763,11 @@ msgstr "Màu Ghi"
 
 #: source/blender/editors/gpencil_legacy/gpencil_armature.c:480
 msgid "Unable to add a new Armature modifier to object"
-msgstr "Không được thêm một cụ sửa đổi Cốt mới đến đối tượng"
+msgstr "Không thể thêm một bộ điều chỉnh Khung Rối mới vào đối tượng"
 
 #: source/blender/editors/gpencil_legacy/gpencil_armature.c:493
 msgid "The existing Armature modifier is already using a different Armature object"
-msgstr "Cụ sửa đổi đang tồn tại đang dùng một đối tượng Cốt khác rồi"
+msgstr "Bộ điều chỉnh Khung Rối hiện có đang dùng một đối tượng Khung Rối khác"
 
 #: source/blender/editors/gpencil_legacy/gpencil_armature.c:581
 msgid "The grease pencil object need an Armature modifier"
