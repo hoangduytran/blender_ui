@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-11-05 13:02+0000\n"
+"PO-Revision-Date: 2026-11-05 13:09+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -186450,7 +186450,7 @@ msgstr "Đường Dẫn Tập Tin:"
 
 #: source/blender/editors/space_clip/clip_buttons.cc:455
 msgid "Track is locked"
-msgstr "Rãnh bị khóa"
+msgstr "Giám sát bị khóa"
 
 #: source/blender/editors/space_clip/clip_buttons.cc:524
 msgid "Position:"
@@ -186514,19 +186514,19 @@ msgstr "Vị trí-Y của dấu mốc tại khung hình trong tọa độ màn h
 
 #: source/blender/editors/space_clip/clip_buttons.cc:583
 msgid "X-offset to parenting point"
-msgstr "Dịch chuyển-X khỏi điểm gốc"
+msgstr "Dịch chuyển-X so với điểm phụ huynh"
 
 #: source/blender/editors/space_clip/clip_buttons.cc:597
 msgid "Y-offset to parenting point"
-msgstr "Dịch chuyển-Y khỏi điểm gốc"
+msgstr "Dịch chuyển-Y so với điểm phụ huynh"
 
 #: source/blender/editors/space_clip/clip_buttons.cc:623
 msgid "Width of marker's pattern in screen coordinates"
-msgstr "Chiều rộng vùng hình mẫu để nhận dạng của dấu mốc trong tọa độ màn hình"
+msgstr "Chiều rộng vùng kiểu mẫu của dấu mốc trong tọa độ màn hình"
 
 #: source/blender/editors/space_clip/clip_buttons.cc:637
 msgid "Height of marker's pattern in screen coordinates"
-msgstr "Chiều cao vùng mẫu hình để nhận dạng của dấu mốc trong tọa độ màn hình"
+msgstr "Chiều cao vùng kiểu mẫu của dấu mốc trong tọa độ màn hình"
 
 #: source/blender/editors/space_clip/clip_buttons.cc:663
 msgid "X-position of search at frame relative to marker's position"
@@ -186647,11 +186647,11 @@ msgstr "Không thể xóa đối tượng dùng để giám sát máy quay phim"
 
 #: source/blender/editors/space_clip/tracking_ops_detect.cc:68
 msgid "Feature detection requires valid clip frame"
-msgstr "Phát hiện hình thể đòi hỏi khung hình của phim hợp lệ"
+msgstr "Thao tác phát hiện điểm đặc trưng đòi hỏi đoạn phim phải có khung hình hợp lệ, khả truy xuất"
 
 #: source/blender/editors/space_clip/tracking_ops_orient.cc:174
 msgid "At least one track with bundle should be selected to define origin position"
-msgstr "Nên chọn ít nhất một dấu giám sát có nhóm điểm để xác định vị trí tọa độ gốc"
+msgstr "Nên chọn ít nhất một dấu giám sát có bộ điểm để xác định vị trí tọa độ gốc"
 
 #: source/blender/editors/space_clip/tracking_ops_orient.cc:184
 #: source/blender/editors/space_clip/tracking_ops_orient.cc:406
@@ -186662,7 +186662,7 @@ msgstr "Không có đối tượng để áp dụng định hướng vào"
 
 #: source/blender/editors/space_clip/tracking_ops_orient.cc:397
 msgid "Three tracks with bundles are needed to orient the floor"
-msgstr "Cần ba dấu giám sát có nhóm điểm để xác định định hướng của sàn"
+msgstr "Cần ba dấu giám sát có bộ điểm để định hướng sàn"
 
 #: source/blender/editors/space_clip/tracking_ops_orient.cc:532
 msgid "Single track with bundle should be selected to define axis"
