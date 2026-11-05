@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-05 13:57+0000\n"
+"PO-Revision-Date: 2026-11-05 13:59+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -135483,7 +135483,7 @@ msgstr "Bộ sưu tập '%s' không nằm trong bộ sưu tập '%s'"
 
 #: source/blender/makesrna/intern/rna_color.c:379
 msgid "Element not found in element collection or last element"
-msgstr "Hoặc là không tìm thấy yếu tố trong bộ sưu tập các phần tử hoặc nó là yếu tố cuối cùng"
+msgstr "Hoặc là không tìm thấy phần tử trong bộ sưu tập các phần tử, hoặc nó là phần tử cuối cùng"
 
 #: source/blender/makesrna/intern/rna_color.c:390
 msgid "Unable to remove curve point"
@@ -135512,11 +135512,11 @@ msgstr "Mục tiêu không nằm trong danh sách mục tiêu của ràng buộc
 
 #: source/blender/makesrna/intern/rna_curve.c:664
 msgid "Bezier spline cannot have points added"
-msgstr "Không thể cộng thêm điểm vào đường cong Bézier"
+msgstr "Không thể cộng thêm điểm vào chốt trục Bézier"
 
 #: source/blender/makesrna/intern/rna_curve.c:683
 msgid "Only Bezier splines can be added"
-msgstr "Chỉ có thể cộng thêm đường cong Bézier mà thôi"
+msgstr "Chỉ có thể cộng thêm chốt trục Bézier"
 
 #: source/blender/makesrna/intern/rna_curve.c:733
 #, python-format
@@ -135529,7 +135529,7 @@ msgstr "Không thể loại bỏ điểm của đường dẫn"
 
 #: source/blender/makesrna/intern/rna_curveprofile.c:142
 msgid "CurveProfile table not initialized, call initialize()"
-msgstr "Bảng Mặt Cắt Đường Cong (CurveProfile) chưa được khởi thủy. Hãy gọi hàm initialize()"
+msgstr "Bảng Tiết Diện Đường Cong (CurveProfile) chưa được khởi tạo. Hãy gọi hàm initialize() [kích hoạt]"
 
 #: source/blender/makesrna/intern/rna_depsgraph.c:274
 #: source/blender/makesrna/intern/rna_layer.c:218
@@ -135546,7 +135546,7 @@ msgstr "Khung khóa không nằm trong Đường Cong-F"
 
 #: source/blender/makesrna/intern/rna_fcurve.c:1097
 msgid "Control point not in Envelope F-Modifier"
-msgstr "Điểm điều khiển không nằm trong Bộ Điều Chỉnh Phong Bao"
+msgstr "Điểm điều khiển không nằm trong Bộ Điều Chỉnh-F Phong Bao"
 
 #: source/blender/makesrna/intern/rna_fcurve.c:678
 #, python-format
@@ -135596,7 +135596,7 @@ msgstr "Các Nhóm: chỉ số ra ngoài phạm vi"
 #: source/blender/makesrna/intern/rna_gpencil.c:851
 #: source/blender/makesrna/intern/rna_gpencil.c:876
 msgid "GPencilStrokePoints: index out of range"
-msgstr "ĐiểmNétBútSáp: chỉ số ngoài phạm vi"
+msgstr "GPencilStrokePoints: chỉ số nằm ngoài phạm vi"
 
 #: source/blender/makesrna/intern/rna_gpencil.c:904
 #: source/blender/makesrna/intern/rna_gpencil.c:923
