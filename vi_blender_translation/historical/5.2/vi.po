@@ -129190,7 +129190,7 @@ msgstr "Đổi tỷ lệ mét trên mỗi đơn vị của cảnh thành 0.3048"
 #. :src: bpy.types.WM_OT_usd_export.convert_scene_units:'YARDS'
 #: source/blender/blenkernel/intern/unit.cc:341
 msgid "Yards"
-msgstr ""
+msgstr "Thước Anh"
 
 #. :src: bpy.types.WM_OT_usd_export.convert_scene_units:'YARDS'
 msgid "Scene meters per unit to 0.9144"
@@ -140040,7 +140040,7 @@ msgstr ""
 
 #. :src: bpy.types.CyclesRenderSettings.texture_limit
 msgid "Limit texture size used by viewport rendering"
-msgstr ""
+msgstr "Giới hạn kích thước chất liệu sử dụng trong quá trình kết xuất cổng nhìn"
 
 #. :src: bpy.types.CyclesRenderSettings.texture_limit:'OFF'
 #. :src: bpy.types.CyclesRenderSettings.texture_limit_render:'OFF'
@@ -140050,7 +140050,7 @@ msgstr "Không Giới Hạn"
 #. :src: bpy.types.CyclesRenderSettings.texture_limit:'OFF'
 #. :src: bpy.types.CyclesRenderSettings.texture_limit_render:'OFF'
 msgid "No texture size limit"
-msgstr ""
+msgstr "Không có giới hạn kích thước chất liệu"
 
 #. :src: bpy.types.CyclesRenderSettings.texture_limit:'128'
 #. :src: bpy.types.CyclesRenderSettings.texture_limit_render:'128'
@@ -140088,13 +140088,12 @@ msgid "Limit texture size to 8192 pixels"
 msgstr ""
 
 #. :src: bpy.types.CyclesRenderSettings.texture_limit_render
-#, fuzzy
 msgid "Render Texture Limit"
-msgstr "Giới Hạn Chất Liệu Gl"
+msgstr "Giới Hạn Chất Liệu khi Kết Xuất"
 
 #. :src: bpy.types.CyclesRenderSettings.texture_limit_render
 msgid "Limit texture size used by final rendering"
-msgstr ""
+msgstr "Giới hạn kích thước chất liệu sử dụng trong quá trình kết xuất sau cùng"
 
 #. :src: bpy.types.CyclesRenderSettings.texture_resolution
 msgid "Viewport Texture Resolution"
