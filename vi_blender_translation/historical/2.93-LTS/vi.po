@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-06 12:17+0000\n"
+"PO-Revision-Date: 2026-11-06 13:06+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -103705,7 +103705,7 @@ msgstr "AVX2"
 #. :src: bpy.types.CyclesRenderSettings.debug_use_cpu_split_kernel
 #. :src: bpy.types.CyclesRenderSettings.debug_use_cuda_split_kernel
 msgid "Split Kernel"
-msgstr "Tách phân Hạt Nhân"
+msgstr "Tách Phân Hạt Nhân"
 
 #. :src: bpy.types.CyclesRenderSettings.debug_use_cpu_sse2
 msgid "SSE2"
@@ -103725,11 +103725,11 @@ msgstr "Biên Dịch Tùy Ứng"
 
 #. :src: bpy.types.CyclesRenderSettings.debug_use_hair_bvh
 msgid "Use Hair BVH"
-msgstr "Dùng BVH cho Tóc"
+msgstr "Sử dụng BVH cho Tóc"
 
 #. :src: bpy.types.CyclesRenderSettings.debug_use_hair_bvh
 msgid "Use special type BVH optimized for hair (uses more ram but renders faster)"
-msgstr "Dùng thể loại BVH (Bounding Volume Hierarchy : Cây Phân Cấp Giới Hạn Thể Tích) đặc biệt đã được tối ưu hóa cho tóc (sử dụng bộ nhớ nhiều hơn nhưng kết xuất nhanh hơn)"
+msgstr "Sử dụng thể loại BVH (Bounding Volume Hierarchy : Cây Phân Cấp Giới Hạn Thể Tích) đặc biệt đã được tối ưu hóa cho tóc (dùng bộ nhớ nhiều hơn nhưng kết xuất nhanh hơn)"
 
 #. :src: bpy.types.CyclesRenderSettings.debug_use_opencl_debug
 msgid "Debug OpenCL"
@@ -103770,7 +103770,7 @@ msgstr "Tính Toán bằng GPU"
 
 #. :src: bpy.types.CyclesRenderSettings.device:'GPU'
 msgid "Use GPU compute device for rendering, configured in the system tab in the user preferences"
-msgstr "Dùng thiết bị tính toán GPU (Graphic Processing Unit : Bộ Xử Lý Đồ Họa) khi kết xuất, được cấu hình trong bảng hệ thống của cài đặt sở thích của người dùng"
+msgstr "Sử dụng thiết bị tính toán GPU để kết xuất; thiết bị được cấu hình trong thẻ Hệ Thống của Cài Đặt Sở Thích"
 
 #. :src: bpy.types.CyclesRenderSettings.dicing_camera
 msgid "Dicing Camera"
@@ -103945,7 +103945,7 @@ msgstr "Lượng Bật Nẩy Tối Thiểu của Tia Trong Suốt"
 
 #. :src: bpy.types.CyclesRenderSettings.min_transparent_bounces
 msgid "Minimum number of transparent bounces. Setting this higher reduces noise in the first bounces, but can also be less efficient for more complex geometry like hair and volumes"
-msgstr "Số lần bật nẩy tối thiểu qua các bề mặt trong suốt. Tăng giá trị này giúp giảm nhiễu trong những lần bật nẩy đầu tiên, nhưng cũng có thể làm giảm hiệu suất kết xuất đối với các cấu trúc hình học phức tạp hơn, chẳng hạn như tóc và các thể tích"
+msgstr "Số lần xuyên qua bề mặt trong suốt tối thiểu. Tăng giá trị này giúp giảm nhiễu ở những lần đầu, nhưng có thể kém hiệu quả hơn với hình học phức tạp như tóc và thể tích"
 
 #. :src: bpy.types.CyclesRenderSettings.motion_blur_position
 #. :src: bpy.types.SceneEEVEE.motion_blur_position
@@ -104152,7 +104152,7 @@ msgstr "Sobol"
 
 #. :src: bpy.types.CyclesRenderSettings.sampling_pattern:'SOBOL'
 msgid "Use Sobol random sampling pattern"
-msgstr "Dùng kiểu phân bố mẫu vật ngẫu nhiên Sobol"
+msgstr "Sử dụng kiểu phân bố mẫu vật ngẫu nhiên Sobol"
 
 #. :src: bpy.types.CyclesRenderSettings.sampling_pattern:'CORRELATED_MUTI_JITTER'
 msgid "Correlated Multi-Jitter"
@@ -104176,7 +104176,7 @@ msgstr "Giá trị mầm cho bộ tích phân để tạo ra các mẫu hình nh
 
 #. :src: bpy.types.CyclesRenderSettings.shading_system
 msgid "Use Open Shading Language (CPU rendering only)"
-msgstr "Dùng OSL - Ngôn Ngữ Tô Bóng Mở (chỉ kết xuất bằng Bộ Xử Lý mà thôi)"
+msgstr "Sử dụng OSL - Ngôn Ngữ Tô Bóng Mở (chỉ kết xuất bằng Bộ Xử Lý mà thôi)"
 
 #. :src: bpy.types.CyclesRenderSettings.subsurface_samples
 msgid "Subsurface Samples"
