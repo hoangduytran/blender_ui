@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-06 13:06+0000\n"
+"PO-Revision-Date: 2026-11-06 13:08+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -142578,7 +142578,7 @@ msgstr "Lấy siêu dữ liệu từ đâu"
 
 #. :src: bpy.types.RenderSettings.metadata_input:'SCENE'
 msgid "Use metadata from the current scene"
-msgstr "Dùng siêu dữ liệu từ cảnh hiện tại"
+msgstr "Sử dụng siêu dữ liệu từ cảnh hiện tại"
 
 #. :src: bpy.types.RenderSettings.metadata_input:'STRIPS'
 msgid "Sequencer Strips"
@@ -142586,7 +142586,7 @@ msgstr "Dải của Trình Phối Hình"
 
 #. :src: bpy.types.RenderSettings.metadata_input:'STRIPS'
 msgid "Use metadata from the strips in the sequencer"
-msgstr "Dùng siêu dữ liệu từ các dải trong trình phối hình"
+msgstr "Sử dụng siêu dữ liệu từ các dải trong trình phối hình"
 
 #. :src: bpy.types.RenderSettings.motion_blur_position
 msgid "Motion Blur Position"
@@ -142936,11 +142936,11 @@ msgstr "Khóa giao diện trong khi kết xuất để dành thêm bộ nhớ ch
 
 #. :src: bpy.types.RenderSettings.use_motion_blur
 msgid "Use multi-sampled 3D scene motion blur"
-msgstr "Dùng sự nhòe mờ chuyển động cảnh 3D đa mẫu vật"
+msgstr "Sử dụng sự nhòe mờ chuyển động cảnh 3D đa mẫu vật"
 
 #. :src: bpy.types.RenderSettings.use_multiview
 msgid "Use multiple views in the scene"
-msgstr "Dùng đa góc nhìn trong cảnh"
+msgstr "Sử dụng đa góc nhìn trong cảnh"
 
 #. :src: bpy.types.RenderSettings.use_overwrite
 msgid "Overwrite existing files while rendering"
@@ -142961,7 +142961,7 @@ msgstr "Giữ Chỗ"
 
 #. :src: bpy.types.RenderSettings.use_placeholder
 msgid "Create empty placeholder files while rendering frames (similar to Unix 'touch')"
-msgstr "Kiến tạo tập tin giữ chỗ rỗng trong khi kết xuất các khung hình (giống như chức năng 'touch' (chạm/cập nhật thời gian/tạo tập tin) của Unix)"
+msgstr "Kiến tạo các tập tin giữ chỗ rỗng trong khi kết xuất các khung hình (tương tự lệnh 'touch' của Unix)"
 
 #. :src: bpy.types.RenderSettings.use_render_cache
 msgid "Cache Result"
@@ -143010,7 +143010,7 @@ msgstr "Duy kết xuất tầng đang hoạt động. Chỉ tác động đến 
 
 #. :src: bpy.types.RenderSettings.use_spherical_stereo
 msgid "Use Spherical Stereo"
-msgstr "Dùng Lập Thể Hình Cầu"
+msgstr "Sử dụng Lập Thể Hình Cầu"
 
 #. :src: bpy.types.RenderSettings.use_spherical_stereo
 msgid "Active render engine supports spherical stereo rendering"
@@ -143859,7 +143859,7 @@ msgstr "Độ Nổi"
 
 #. :src: bpy.types.SPHFluidSettings.buoyancy
 msgid "Artificial buoyancy force in negative gravity direction based on pressure differences inside the fluid"
-msgstr "Lực nổi (bềnh) nhân tạo nghịch hướng với trọng lực dựa trên sự chênh lệch về áp suất bên trong chất lỏng"
+msgstr "Lực nổi nhân tạo ngược hướng trọng lực, dựa trên chênh lệch áp suất bên trong lưu chất"
 
 #. :src: bpy.types.SPHFluidSettings.fluid_radius
 msgid "Interaction Radius"
@@ -144005,11 +144005,11 @@ msgstr "Chiều Dài Trạng Thái Nghỉ Khởi Đầu"
 
 #. :src: bpy.types.SPHFluidSettings.use_initial_rest_length
 msgid "Use the initial length as spring rest length instead of 2 * particle size"
-msgstr "Dùng chiều dài khởi đầu làm chiều dài của lực đàn hồi ở trạng thái nghỉ, thay vì kích thước hạt * 2"
+msgstr "Sử dụng chiều dài ban đầu làm chiều dài nghỉ của lò xo, thay vì 2 * kích thước hạt"
 
 #. :src: bpy.types.SPHFluidSettings.use_viscoelastic_springs
 msgid "Use viscoelastic springs instead of Hooke's springs"
-msgstr "Dùng lực đàn hồi có tính đàn nhớt, thay vì lực đàn hồi của Hooke"
+msgstr "Sử dụng lực đàn hồi có tính đàn nhớt, thay vì lực đàn hồi của Hooke"
 
 #. :src: bpy.types.SPHFluidSettings.yield_ratio
 msgid "Elastic Limit"
@@ -149632,7 +149632,7 @@ msgstr "Âm Thanh"
 
 #. :src: bpy.types.Strip.use_default_fade
 msgid "Use Default Fade"
-msgstr "Dùng Phai Mờ Dần Mặc Định"
+msgstr "Sử dụng Phai Mờ Dần Mặc Định"
 
 #. :src: bpy.types.Strip.use_default_fade
 msgid "Fade effect using the built-in default (usually makes the transition as long as the effect strip)"
@@ -149681,7 +149681,7 @@ msgstr "Các kênh RGB trong các điểm ảnh trong suốt được kênh alph
 #. :src: bpy.types.SceneStrip.color_multiply
 #. :src: bpy.types.ColorBalanceModifier.color_multiply
 msgid "Multiply Colors"
-msgstr "Nhân Các Màu Lên"
+msgstr "Nhân các Màu Lên"
 
 #. :src: bpy.types.EffectStrip.color_saturation
 #. :src: bpy.types.ImageStrip.color_saturation
@@ -150037,7 +150037,7 @@ msgstr "Dải Nhòe Mờ Gaus"
 
 #. :src: bpy.types.GaussianBlurStrip
 msgid "Sequence strip creating a gaussian blur"
-msgstr "Dải Trình Tự tạo mờ nhòe gauss"
+msgstr "Dải trình tự tạo mờ nhòe Gauss"
 
 #. :src: bpy.types.GaussianBlurStrip.size_x
 msgid "Size of the blur along X axis"
@@ -150458,15 +150458,15 @@ msgstr "Đoạn Phim Ổn Định Hóa 2D"
 
 #. :src: bpy.types.MovieClipStrip.stabilize2d
 msgid "Use the 2D stabilized version of the clip"
-msgstr "Dùng phiên bản đã ổn định hóa 2D của đoạn phim"
+msgstr "Sử dụng phiên bản đã ổn định hóa 2D của đoạn phim"
 
 #. :src: bpy.types.MovieClipStrip.undistort
 msgid "Undistort Clip"
-msgstr "Đoạn Phim Chưa Biến Dạng"
+msgstr "Khử Biến Dạng Đoạn Phim"
 
 #. :src: bpy.types.MovieClipStrip.undistort
 msgid "Use the undistorted version of the clip"
-msgstr "Dùng phiên bản đoạn phim chưa bị biến dạng"
+msgstr "Sử dụng phiên bản đã khử biến dạng của đoạn phim"
 
 #. :src: bpy.types.MovieStrip
 msgid "Sequence strip to load a video"
