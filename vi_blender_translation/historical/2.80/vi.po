@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.80 (sub 75) (b'8e1516b7bcca')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-07-29 00:00+0000\n"
-"PO-Revision-Date: 2026-11-06 13:06+0000\n"
+"PO-Revision-Date: 2026-11-06 13:08+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -91146,7 +91146,7 @@ msgstr "Giữ Chỗ"
 
 #. :src: bpy.types.RenderSettings.use_placeholder
 msgid "Create empty placeholder files while rendering frames (similar to Unix 'touch')"
-msgstr "Kiến tạo tập tin giữ chỗ rỗng trong khi kết xuất các khung hình (giống như chức năng 'touch' (chạm/cập nhật thời gian/tạo tập tin) của Unix)"
+msgstr "Kiến tạo các tập tin giữ chỗ rỗng trong khi kết xuất các khung hình (tương tự lệnh 'touch' của Unix)"
 
 #. :src: bpy.types.RenderSettings.use_render_cache
 msgid "Cache Result"
@@ -91203,7 +91203,7 @@ msgstr "Duy kết xuất tầng đang hoạt động. Chỉ tác động đến 
 
 #. :src: bpy.types.RenderSettings.use_spherical_stereo
 msgid "Use Spherical Stereo"
-msgstr "Sử Dụng Lập Thể Hình Cầu"
+msgstr "Sử dụng Lập Thể Hình Cầu"
 
 #. :src: bpy.types.RenderSettings.use_spherical_stereo
 msgid "Active render engine supports spherical stereo rendering"
@@ -92022,7 +92022,7 @@ msgstr "Độ Nổi"
 
 #. :src: bpy.types.SPHFluidSettings.buoyancy
 msgid "Artificial buoyancy force in negative gravity direction based on pressure differences inside the fluid"
-msgstr "Lực nổi (bềnh) nhân tạo nghịch hướng với trọng lực dựa trên sự chênh lệch về áp suất bên trong chất lỏng"
+msgstr "Lực nổi nhân tạo ngược hướng trọng lực, dựa trên chênh lệch áp suất bên trong lưu chất"
 
 #. :src: bpy.types.SPHFluidSettings.fluid_radius
 msgid "Interaction Radius"
@@ -92162,7 +92162,7 @@ msgstr "Chiều Dài Trạng Thái Nghỉ Khởi Đầu"
 
 #. :src: bpy.types.SPHFluidSettings.use_initial_rest_length
 msgid "Use the initial length as spring rest length instead of 2 * particle size"
-msgstr "Sử dụng chiều dài khởi đầu làm chiều dài của lực đàn hồi ở trạng thái nghỉ, thay vì kích thước hạt * 2"
+msgstr "Sử dụng chiều dài ban đầu làm chiều dài nghỉ của lò xo, thay vì 2 * kích thước hạt"
 
 #. :src: bpy.types.SPHFluidSettings.use_viscoelastic_springs
 msgid "Use viscoelastic springs instead of Hooke's springs"
@@ -93052,7 +93052,7 @@ msgstr "Lưu các hình ảnh thô đọc từ đĩa trong bộ nhớ đệm, đ
 
 #. :src: bpy.types.Sequence.use_default_fade
 msgid "Use Default Fade"
-msgstr "Sử Dụng Phai Mờ Dần Mặc Định"
+msgstr "Sử dụng Phai Mờ Dần Mặc Định"
 
 #. :src: bpy.types.Sequence.use_default_fade
 msgid "Fade effect using the built-in default (usually make transition as long as effect strip)"
@@ -93060,7 +93060,7 @@ msgstr "Hiệu ứng mờ dần sử dụng thủ pháp mặc định gắn sẵ
 
 #. :src: bpy.types.Sequence.use_linear_modifiers
 msgid "Use Linear Modifiers"
-msgstr "Sử Dụng Bộ Điều Chỉnh Tuyến Tính"
+msgstr "Sử dụng Bộ Điều Chỉnh Tuyến Tính"
 
 #. :src: bpy.types.Sequence.use_linear_modifiers
 msgid "Calculate modifiers in linear space instead of sequencer's space"
@@ -93455,7 +93455,7 @@ msgstr "Trình Tự Nhòe Mờ Gauss"
 
 #. :src: bpy.types.GaussianBlurSequence
 msgid "Sequence strip creating a gaussian blur"
-msgstr "Dải Trình Tự tạo mờ nhòe gauss"
+msgstr "Dải trình tự tạo mờ nhòe Gauss"
 
 #. :src: bpy.types.GaussianBlurSequence.size_x
 msgid "Size of the blur along X axis"
@@ -93799,7 +93799,7 @@ msgstr "Khử Biến Dạng Đoạn Phim"
 
 #. :src: bpy.types.MovieClipSequence.undistort
 msgid "Use the undistorted version of the clip"
-msgstr "Sử dụng phiên bản đoạn phim chưa bị biến dạng"
+msgstr "Sử dụng phiên bản đã khử biến dạng của đoạn phim"
 
 #. :src: bpy.types.MovieSequence
 msgid "Movie Sequence"
