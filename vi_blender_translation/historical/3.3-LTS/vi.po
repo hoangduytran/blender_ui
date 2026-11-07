@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-07 10:57+0000\n"
+"PO-Revision-Date: 2026-11-07 10:59+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -31274,7 +31274,7 @@ msgstr "Lượng nhiễu áp dụng vào độ dày"
 
 #. :src: bpy.types.NoiseGpencilModifier.factor_uvs
 msgid "Amount of noise to apply uv rotation"
-msgstr "Lượng nhiễu áp dụng vào xoay chiều của UV"
+msgstr "Lượng nhiễu áp dụng vào góc xoay UV"
 
 #. :src: bpy.types.NoiseGpencilModifier.noise_offset
 msgid "Noise Offset"
@@ -35971,7 +35971,7 @@ msgstr "Nét Cột Trụ Đỉnh"
 
 #. :src: bpy.types.TextCurve.align_y:'TOP_BASELINE'
 msgid "Align to top but use the base-line of the text"
-msgstr "Căn chỉnh về đỉnh song sử dụng nét cột trụ của văn bản"
+msgstr "Căn chỉnh về đỉnh song sử dụng đường cơ sở của văn bản"
 
 #. :src: bpy.types.TextCurve.align_y:'TOP'
 #. :src: bpy.types.GeometryNodeStringToCurves.align_y:'TOP'
@@ -35990,11 +35990,11 @@ msgstr "Căn chỉnh văn bản về đáy"
 
 #. :src: bpy.types.TextCurve.align_y:'BOTTOM_BASELINE'
 msgid "Bottom Base-Line"
-msgstr "Nét Cột Trụ Dưới"
+msgstr "Đường Cơ Sở Dưới"
 
 #. :src: bpy.types.TextCurve.align_y:'BOTTOM_BASELINE'
 msgid "Align text to the bottom but use the base-line of the text"
-msgstr "Căn chỉnh văn bản về đáy nhưng sử dụng nét cột trụ của văn bản"
+msgstr "Căn chỉnh văn bản về đáy nhưng sử dụng đường cơ sở của văn bản"
 
 #. :src: bpy.types.TextCurve.body
 msgid "Body Text"
@@ -55544,7 +55544,7 @@ msgstr "Dùng bộ điều chỉnh Màn Chắn Lọc để che giấu các phầ
 
 #. :src: bpy.types.MaskModifier.armature
 msgid "Armature to use as source of bones to mask"
-msgstr "Khung Rối dùng làm các xương nguồn để chắn lọc"
+msgstr "Khung rối dùng làm các xương nguồn để chắn lọc"
 
 #. :src: bpy.types.MaskModifier.invert_vertex_group
 msgid "Use vertices that are not part of region defined"
@@ -58391,7 +58391,7 @@ msgstr "Dựng chỉ số mã thời gian theo quá trình thu"
 
 #. :src: bpy.types.MovieClipProxy.build_undistorted_100
 msgid "Build proxy resolution 100% of the original undistorted footage dimension"
-msgstr "Xây dựng bản đại diện với độ phân giải bằng 100% kích thước của đoạn phim gốc đã khử biến dạng (chưa biến dạng)"
+msgstr "Xây dựng bản đại diện với độ phân giải bằng 100% kích thước của đoạn phim gốc đã khử biến dạng"
 
 #. :src: bpy.types.MovieClipProxy.build_undistorted_25
 msgid "Build proxy resolution 25% of the original undistorted footage dimension"
@@ -89884,7 +89884,7 @@ msgstr "Móc các điểm đỉnh đã chọn vào đối tượng được ch�
 
 #. :src: bpy.types.OBJECT_OT_hook_add_selob.use_bone
 msgid "Assign the hook to the hook objects active bone"
-msgstr "Ấn định móc cho xương đang hoạt động của đối tượng sử dụng móc"
+msgstr "Ấn định móc vào xương đang hoạt động của đối tượng móc"
 
 #. :src: bpy.types.OBJECT_OT_hook_assign
 msgctxt "Operator"
@@ -90113,7 +90113,7 @@ msgstr "Thêm một hình ảnh tham chiếu vào nền phía sau các đối t�
 #. :src: bpy.types.OBJECT_OT_load_background_image.view_align
 #. :src: bpy.types.OBJECT_OT_load_reference_image.view_align
 msgid "Align to View"
-msgstr "Canh hàng theo (đối mặt với) góc nhìn"
+msgstr "Căn Chỉnh theo Góc Nhìn"
 
 #. :src: bpy.types.OBJECT_OT_load_reference_image
 msgctxt "Operator"
@@ -99517,7 +99517,7 @@ msgstr "Thu-phóng vùng duyệt trước cho khít vừa khu vực"
 #. :src: bpy.types.SEQUENCER_OT_view_ghost_border
 msgctxt "Operator"
 msgid "Border Offset View"
-msgstr "Khoanh Vùng Quan Sát Cục Bộ"
+msgstr "Khoanh Vùng Góc Nhìn Dịch Chuyển"
 
 #. :src: bpy.types.SEQUENCER_OT_view_ghost_border
 msgid "Set the boundaries of the border used for offset view"
@@ -114469,7 +114469,7 @@ msgstr "Sau số lần bật nẩy của ánh sáng này, dùng sức chiếu s�
 
 #. :src: bpy.types.CyclesRenderSettings.ao_bounces_render
 msgid "AO Bounces Render"
-msgstr "Số Lần Bật Nẩy Ánh Sáng trước khi Dùng Độ Che Khuất Môi Trường trong Kết Xuất Cuối Cùng"
+msgstr "Số Lần Bật Nẩy Ánh Sáng Trước khi Dùng Độ Che Khuất Môi Trường trong Kết Xuất Cuối Cùng"
 
 #. :src: bpy.types.CyclesRenderSettings.auto_scrambling_distance
 msgid "Automatic Scrambling Distance"
@@ -115633,7 +115633,7 @@ msgstr "Đổi cỡ Khung Viền Hình Hộp (BBoxes) và các đường tọa �
 
 #. :src: bpy.types.MathVis.in_front
 msgid "Always In Front"
-msgstr "Luôn Luôn ở Đằng Trước"
+msgstr "Luôn Luôn Ở Đằng Trước"
 
 #. :src: bpy.types.MathVis.in_front
 msgid "Draw Points and lines always in front"
@@ -147177,7 +147177,7 @@ msgstr "Được biên dịch không có sự hỗ trợ về âm thanh"
 #: source/blender/editors/space_image/image_ops.c:3116
 #: source/blender/editors/space_image/image_ops.c:3149
 msgid "AutoPack is enabled, so image will be packed again on file save"
-msgstr "Đã bật Tự Động Đóng Gói nên hình ảnh sẽ được gói một lần nữa vào trong tập tin khi lưu"
+msgstr "Đã bật tự động đóng gói nên hình ảnh sẽ được gói một lần nữa vào trong tập tin khi lưu"
 
 #: source/blender/editors/space_action/action_buttons.c:32
 #: source/blender/editors/space_graph/graph_buttons.c:1403
