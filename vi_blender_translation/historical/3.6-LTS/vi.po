@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.6.0 Release Candidate (b'a07063e6a403')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-22 15:00+0000\n"
-"PO-Revision-Date: 2026-11-07 10:59+0000\n"
+"PO-Revision-Date: 2026-11-07 11:01+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -23766,7 +23766,7 @@ msgstr "Nabla"
 
 #. :src: bpy.types.FieldSettings.texture_nabla
 msgid "Defines size of derivative offset used for calculating gradient and curl"
-msgstr "Xác định kích thước của dịch chuyển đạo hàm được sử dụng để tính toán độ dốc và độ uốn quăn"
+msgstr "Xác định độ lớn của bước dịch chuyển khi tính gradient và độ xoáy (curl)"
 
 #. :src: bpy.types.FieldSettings.type
 msgid "Type of field"
@@ -55199,7 +55199,7 @@ msgstr "Đặt trọng số nhóm điểm đỉnh dựa trên khoảng cách t�
 #. :src: bpy.types.Modifier.type:'ARRAY'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'ARRAY'
 msgid "Create copies of the shape with offsets"
-msgstr "Kiến tạo các bản sao của hình dạng đồng dịch chuyển"
+msgstr "Kiến tạo các bản sao của hình dạng với dịch chuyển"
 
 #. :src: bpy.types.Modifier.type:'BEVEL'
 #. :src: bpy.types.ShaderNodeBevel
@@ -79103,7 +79103,7 @@ msgstr "Thêm Vòng Tròn NURBS"
 
 #. :src: bpy.types.CURVE_OT_primitive_nurbs_circle_add
 msgid "Construct a Nurbs Circle"
-msgstr "Tạo một vòng tròn NURBS (Non-uniform rational basis spline)"
+msgstr "Tạo một Vòng Tròn NURBS"
 
 #. :src: bpy.types.CURVE_OT_primitive_nurbs_curve_add
 msgctxt "Operator"
@@ -79112,7 +79112,7 @@ msgstr "Thêm Đường Cong NURBS"
 
 #. :src: bpy.types.CURVE_OT_primitive_nurbs_curve_add
 msgid "Construct a Nurbs Curve"
-msgstr "Kiến tạo một Đường Cong NURBS"
+msgstr "Kiến Tạo một Đường Cong NURBS"
 
 #. :src: bpy.types.CURVE_OT_primitive_nurbs_path_add
 msgctxt "Operator"
@@ -96118,7 +96118,7 @@ msgstr "Hoàn Lại các Giá Trị"
 
 #. :src: bpy.types.OBJECT_OT_transforms_to_deltas.reset_values
 msgid "Clear transform values after transferring to deltas"
-msgstr "Xóa các giá trị biến hóa sau khi thuyên chuyển sang Delta"
+msgstr "Xóa các giá trị biến hóa sau khi thuyên chuyển sang delta"
 
 #. :src: bpy.types.OBJECT_OT_vertex_group_add
 msgctxt "Operator"
@@ -158344,7 +158344,7 @@ msgstr "Không thể loại bỏ điểm của đường dẫn"
 
 #: source/blender/makesrna/intern/rna_curveprofile.c:103
 msgid "CurveProfile table not initialized, call initialize()"
-msgstr "Bảng Tiết Diện Đường Cong [CurveProfile] chưa được khởi tạo. Hãy gọi hàm initialize() [kích hoạt]"
+msgstr "Bảng CurveProfile chưa được khởi tạo. Hãy gọi initialize()"
 
 #: source/blender/makesrna/intern/rna_depsgraph.c:288
 #: source/blender/makesrna/intern/rna_layer.c:230
