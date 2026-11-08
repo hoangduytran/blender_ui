@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.79 (sub 1) (b'a22af1a84b3')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-08 01:00+0000\n"
+"PO-Revision-Date: 2026-11-08 01:02+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -5457,12 +5457,12 @@ msgstr "Những sắp đặt của Bóc Vỏ Hành cho quá trình diễn họa 
 #. :src: bpy.types.AnimVizOnionSkinning.frame_end
 #. :src: bpy.types.Armature.ghost_frame_end
 msgid "End frame of range of Ghosts to display (not for 'Around Current Frame' Onion-skinning method)"
-msgstr "Khung phim cuối cùng trong phạm vi các ảo ảnh cho hiển thị (không dành cho phương pháp Bóc Vỏ Hành 'Chung Quanh Khung Hình Hiện Tại')"
+msgstr "Khung phim cuối cùng trong phạm vi các Bóng Ảo cho hiển thị (không dành cho phương pháp Bóc Vỏ Hành 'Chung Quanh Khung Hình Hiện Tại')"
 
 #. :src: bpy.types.AnimVizOnionSkinning.frame_start
 #. :src: bpy.types.Armature.ghost_frame_start
 msgid "Starting frame of range of Ghosts to display (not for 'Around Current Frame' Onion-skinning method)"
-msgstr "Khung phim đầu tiên trong phạm vi các ảo ảnh cho hiển thị (không dành cho phương pháp Bóc Vỏ Hành 'Chung Quanh Khung Hình Hiện Tại')"
+msgstr "Khung phim đầu tiên trong phạm vi các Bóng Ảo cho hiển thị (không dành cho phương pháp Bóc Vỏ Hành 'Chung Quanh Khung Hình Hiện Tại')"
 
 #. :src: bpy.types.AnimVizOnionSkinning.frame_step
 msgid "Number of frames between ghosts shown (not for 'On Keyframes' Onion-skinning method)"
@@ -14727,7 +14727,7 @@ msgstr "Hiển Thị Phong Cách Đường Nét"
 
 #. :src: bpy.types.DopeSheet.show_linestyles
 msgid "Include visualization of Line Style related Animation data"
-msgstr "Bao gồm sự diễn họa của dữ liệu hoạt họa liên quan đến Phong Cách Đường Nét"
+msgstr "Bao gồm sự diễn họa của dữ liệu Hoạt Họa liên quan đến Phong Cách Đường Nét"
 
 #. :src: bpy.types.DopeSheet.show_materials
 msgid "Display Material"
@@ -17162,7 +17162,7 @@ msgstr "Sử dụng độ dốc của đường cong dẫn dắt vào/ra khung k
 
 #. :src: bpy.types.FCurve.group
 msgid "Action Group that this F-Curve belongs to"
-msgstr "Nhóm hành động mà Đường Cong-F này trực thuộc"
+msgstr "Nhóm Hành Động mà Đường Cong-F này trực thuộc"
 
 #. :src: bpy.types.FCurve.hide
 msgid "F-Curve and its keyframes are hidden in the Graph Editor graphs"
@@ -17680,7 +17680,7 @@ msgstr "Bộ điều chỉnh cho những giá trị của Đường Cong-F"
 
 #. :src: bpy.types.FModifier.active
 msgid "F-Curve Modifier is the one being edited "
-msgstr "Bộ điều chỉnh Đường Cong-F là cái đang biên soạn "
+msgstr "Bộ Điều Chỉnh Đường Cong-F là cái đang biên soạn "
 
 #. :src: bpy.types.FModifier.blend_in
 #. :src: bpy.types.NlaStrip.blend_in
@@ -17721,11 +17721,11 @@ msgstr "Tắt"
 
 #. :src: bpy.types.FModifier.is_valid
 msgid "F-Curve Modifier has invalid settings and will not be evaluated"
-msgstr "Bộ điều chỉnh Đường Cong-F có một số sắp đặt không hợp lệ, do đó sẽ không được tính toán"
+msgstr "Bộ Điều Chỉnh Đường Cong-F có một số sắp đặt không hợp lệ, do đó sẽ không được tính toán"
 
 #. :src: bpy.types.FModifier.mute
 msgid "F-Curve Modifier will not be evaluated"
-msgstr "Bộ điều chỉnh Đường Cong-F sẽ không được tính toán"
+msgstr "Bộ Điều Chỉnh Đường Cong-F sẽ không được tính toán"
 
 #. :src: bpy.types.FModifier.show_expanded
 msgid "F-Curve Modifier's panel is expanded in UI"
@@ -18601,7 +18601,7 @@ msgstr "Chế Độ Chất Liệu"
 
 #. :src: bpy.types.FieldSettings.texture_mode
 msgid "How the texture effect is calculated (RGB & Curl need a RGB texture, else Gradient will be used instead)"
-msgstr "Cách tính ảnh hưởng của chất liệu (RGB & sự uốn quăn cần có một chất liệu RGB, nếu không, thay thế bằng Dốc Màu)"
+msgstr "Cách tính ảnh hưởng của chất liệu (RGB & sự Uốn Quăn cần có một chất liệu RGB, nếu không, thay thế bằng Dốc Màu)"
 
 #. :src: bpy.types.FieldSettings.texture_mode:'GRADIENT'
 #. :src: bpy.types.Brush.gradient
@@ -22610,7 +22610,7 @@ msgstr "Màu trong Bảng"
 
 #. :src: bpy.types.GPencilStroke.color
 msgid "Color from palette used in Stroke"
-msgstr "Màu trong bảng đang sử dụng cho nét vẽ"
+msgstr "Màu trong bảng đang sử dụng cho Nét Vẽ"
 
 #. :src: bpy.types.GPencilStroke.colorname
 msgid "Color Name"
@@ -23888,7 +23888,7 @@ msgstr "Cách Quãng Khung Hình"
 
 #. :src: bpy.types.Armature.ghost_size
 msgid "Frame step for Ghosts (not for 'On Keyframes' Onion-skinning method)"
-msgstr "Số khung hình cách quãng để hiển thị ảo ảnh (không dùng cho phương pháp Bóc Vỏ Hành 'Tại Khung Khóa')"
+msgstr "Số khung hình cách quãng để hiển thị Bóng Ảo (không dùng cho phương pháp Bóc Vỏ Hành 'Tại Khung Khóa')"
 
 #. :src: bpy.types.Armature.ghost_step
 msgid "Ghosting Step"
@@ -25264,7 +25264,7 @@ msgstr "Kích Thước Hiển Thị"
 
 #. :src: bpy.types.Camera.draw_size
 msgid "Apparent size of the Camera object in the 3D View"
-msgstr "Kích thước hiển thị của đối tượng máy quay phim trong Khung Nhìn 3D"
+msgstr "Kích thước hiển thị của đối tượng Máy Quay Phim trong Khung Nhìn 3D"
 
 #. :src: bpy.types.Camera.gpu_dof
 msgid "GPU Depth Of Field"
@@ -26804,7 +26804,7 @@ msgstr "Biên Soạn các nét Bút Chì Dầu thay vì dữ liệu của cổng
 
 #. :src: bpy.types.Group
 msgid "Group of Object data-blocks"
-msgstr "Nhóm của những khối dữ liệu đối tượng"
+msgstr "Nhóm của những khối dữ liệu Đối Tượng"
 
 #. :src: bpy.types.Group.dupli_offset
 msgid "Dupli Offset"
