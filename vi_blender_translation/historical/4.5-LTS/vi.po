@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-11-07 20:59+0000\n"
+"PO-Revision-Date: 2026-11-07 23:30+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -2485,7 +2485,7 @@ msgstr "Tối ưu hóa toàn bộ các hạt nhân. Kết xuất nhanh nhất, s
 
 #. :src: bpy.types.CyclesPreferences.metalrt
 msgid "MetalRT"
-msgstr ""
+msgstr "MetalRT"
 
 #. :src: bpy.types.CyclesPreferences.metalrt
 msgid "MetalRT for ray tracing uses less memory for scenes which use curves extensively, and can give better performance in specific cases"
@@ -2556,7 +2556,7 @@ msgstr "Tạo thêm không gian cho các cảnh lớn khít vừa vặn bằng c
 
 #. :src: bpy.types.CyclesPreferences.use_hiprt
 msgid "HIP RT"
-msgstr ""
+msgstr "HIP RT"
 
 #. :src: bpy.types.CyclesPreferences.use_hiprt
 msgid "HIP RT enables AMD hardware ray tracing on RDNA2 and above"
@@ -7823,7 +7823,7 @@ msgstr "Tay cầm 1 được chọn"
 
 #. :src: bpy.types.BezierSplinePoint.select_left_handle
 msgid "Handle 1 selection status"
-msgstr "Trạng thái chọn tay cầm 1"
+msgstr "Trạng thái chọn Tay Cầm 1"
 
 #. :src: bpy.types.BezierSplinePoint.select_right_handle
 #. :src: bpy.types.Keyframe.select_right_handle
@@ -7832,7 +7832,7 @@ msgstr "Tay cầm 2 được chọn"
 
 #. :src: bpy.types.BezierSplinePoint.select_right_handle
 msgid "Handle 2 selection status"
-msgstr "Trạng thái chọn tay cầm 2"
+msgstr "Trạng thái chọn Tay Cầm 2"
 
 #. :src: bpy.types.BezierSplinePoint.tilt
 #. :src: bpy.types.CURVE_OT_extrude.mode:'TILT'
@@ -21693,11 +21693,11 @@ msgstr "Bán Kính"
 
 #. :src: bpy.types.CurveProfile
 msgid "Profile Path editor used to build a profile path"
-msgstr "Trình biên soạn Đường Dẫn Mặt Cắt Ngang sử dụng để xây dựng một đường dẫn mặt cắt"
+msgstr "Trình biên soạn Đường Dẫn Tiết Diện sử dụng để xây dựng một đường dẫn tiết diện"
 
 #. :src: bpy.types.CurveProfile.points
 msgid "Profile control points"
-msgstr "Điểm điều khiển mặt cắt ngang"
+msgstr "Điểm điều khiển tiết diện"
 
 #. :src: bpy.types.CurveProfile.preset
 msgctxt "Mesh"
@@ -21717,7 +21717,7 @@ msgstr "Đường Vòng Hỗ Trợ"
 
 #. :src: bpy.types.CurveProfile.preset:'SUPPORTS'
 msgid "Loops on each side of the profile"
-msgstr "Các vòng cạnh ở mỗi bên của mặt cắt ngang"
+msgstr "Các vòng cạnh ở mỗi bên của tiết diện"
 
 #. :src: bpy.types.CurveProfile.preset:'CORNICE'
 #: source/blender/editors/interface/templates/interface_template_curve_profile.cc:44
@@ -21788,7 +21788,7 @@ msgstr "Lấy mẫu các cạnh với tay cầm véctơ"
 
 #. :src: bpy.types.CurveProfilePoint
 msgid "Point of a path used to define a profile"
-msgstr "Điểm của một đường dẫn sử dụng để định nghĩa một mặt cắt"
+msgstr "Điểm của một đường dẫn sử dụng để định nghĩa một tiết diện"
 
 #. :src: bpy.types.CurveProfilePoint.handle_type_1
 msgid "First Handle Type"
@@ -21827,11 +21827,11 @@ msgstr "Trạng thái lựa chọn của điểm trên đường dẫn"
 
 #. :src: bpy.types.CurveProfilePoints
 msgid "Profile Point"
-msgstr "Điểm Mặt Cắt"
+msgstr "Điểm Tiết Diện"
 
 #. :src: bpy.types.CurveProfilePoints
 msgid "Collection of Profile Points"
-msgstr "Bộ Sưu Tập các Điểm của Mặt Cắt"
+msgstr "Bộ Sưu Tập các Điểm của Tiết Diện"
 
 #. :src: bpy.types.CurveSlice
 msgid "Curve Slice"
@@ -23944,7 +23944,7 @@ msgstr "PNG"
 #. :src: bpy.types.Image.file_format:'OPEN_EXR'
 #. :src: bpy.types.ImageFormatSettings.file_format:'OPEN_EXR'
 msgid "OpenEXR"
-msgstr ""
+msgstr "OpenEXR"
 
 #. :src: bpy.types.DynamicPaintSurface.image_output_path
 #. :src: bpy.types.RenderSettings.filepath
@@ -24604,7 +24604,7 @@ msgstr "Trọng số của bộ tác động điều hòa"
 #. :src: bpy.types.FieldSettings.type:'LENNARDJ'
 #. :src: bpy.types.OBJECT_OT_effector_add.type:'LENNARDJ'
 msgid "Lennard-Jones"
-msgstr ""
+msgstr "Lennard-Jones"
 
 #. :src: bpy.types.EffectorWeights.lennardjones
 msgid "Lennard-Jones effector weight"
@@ -25108,7 +25108,7 @@ msgstr "MP3"
 
 #. :src: bpy.types.FFmpegSettings.audio_codec:'OPUS'
 msgid "Opus"
-msgstr ""
+msgstr "Opus"
 
 #. :src: bpy.types.FFmpegSettings.audio_codec:'PCM'
 msgid "PCM"
@@ -25173,7 +25173,7 @@ msgstr "Tắt đầu ra của video, để chỉ kết xuất âm thanh mà thô
 
 #. :src: bpy.types.FFmpegSettings.codec:'AV1'
 msgid "AV1"
-msgstr ""
+msgstr "AV1"
 
 #. :src: bpy.types.FFmpegSettings.codec:'H264'
 msgid "H.264"
@@ -25181,15 +25181,15 @@ msgstr "H.264"
 
 #. :src: bpy.types.FFmpegSettings.codec:'H265'
 msgid "H.265 / HEVC"
-msgstr ""
+msgstr "H.265 / HEVC"
 
 #. :src: bpy.types.FFmpegSettings.codec:'WEBM'
 msgid "WebM / VP9"
-msgstr ""
+msgstr "WebM / VP9"
 
 #. :src: bpy.types.FFmpegSettings.codec:'DNXHD'
 msgid "DNxHD"
-msgstr ""
+msgstr "DNxHD"
 
 #. :src: bpy.types.FFmpegSettings.codec:'DV'
 #. :src: bpy.types.FFmpegSettings.format:'DV'
@@ -25206,7 +25206,7 @@ msgstr "Video Flash"
 
 #. :src: bpy.types.FFmpegSettings.codec:'HUFFYUV'
 msgid "HuffYUV"
-msgstr ""
+msgstr "HuffYUV"
 
 #. :src: bpy.types.FFmpegSettings.codec:'MPEG1'
 #. :src: bpy.types.FFmpegSettings.format:'MPEG1'
@@ -25224,7 +25224,7 @@ msgstr ""
 
 #. :src: bpy.types.FFmpegSettings.codec:'PRORES'
 msgid "ProRes"
-msgstr ""
+msgstr "ProRes"
 
 #. :src: bpy.types.FFmpegSettings.codec:'QTRLE'
 msgid "QuickTime Animation"
@@ -25330,27 +25330,27 @@ msgstr ""
 
 #. :src: bpy.types.FFmpegSettings.ffmpeg_prores_profile:'422_PROXY'
 msgid "ProRes 422 Proxy"
-msgstr ""
+msgstr "ProRes 422 Proxy"
 
 #. :src: bpy.types.FFmpegSettings.ffmpeg_prores_profile:'422_LT'
 msgid "ProRes 422 LT"
-msgstr ""
+msgstr "ProRes 422 LT"
 
 #. :src: bpy.types.FFmpegSettings.ffmpeg_prores_profile:'422_STD'
 msgid "ProRes 422"
-msgstr ""
+msgstr "ProRes 422"
 
 #. :src: bpy.types.FFmpegSettings.ffmpeg_prores_profile:'422_HQ'
 msgid "ProRes 422 HQ"
-msgstr ""
+msgstr "ProRes 422 HQ"
 
 #. :src: bpy.types.FFmpegSettings.ffmpeg_prores_profile:'4444'
 msgid "ProRes 4444"
-msgstr ""
+msgstr "ProRes 4444"
 
 #. :src: bpy.types.FFmpegSettings.ffmpeg_prores_profile:'4444_XQ'
 msgid "ProRes 4444 XQ"
-msgstr ""
+msgstr "ProRes 4444 XQ"
 
 #. :src: bpy.types.FFmpegSettings.format
 #. :src: bpy.types.SOUND_OT_mixdown.container
@@ -25368,11 +25368,11 @@ msgstr "MPEG-4"
 #. :src: bpy.types.FFmpegSettings.format:'MKV'
 #. :src: bpy.types.SOUND_OT_mixdown.container:'MATROSKA'
 msgid "Matroska"
-msgstr ""
+msgstr "Matroska"
 
 #. :src: bpy.types.FFmpegSettings.format:'WEBM'
 msgid "WebM"
-msgstr ""
+msgstr "WebM"
 
 #. :src: bpy.types.FFmpegSettings.format:'AVI'
 msgid "AVI"
@@ -25388,7 +25388,7 @@ msgstr "Ogg"
 
 #. :src: bpy.types.FFmpegSettings.format:'QUICKTIME'
 msgid "QuickTime"
-msgstr ""
+msgstr "QuickTime"
 
 #. :src: bpy.types.FFmpegSettings.gopsize
 msgid "Keyframe Interval"
@@ -26801,7 +26801,7 @@ msgstr "Dốc Màu"
 #: scripts/startup/bl_ui/properties_texture.py:213
 #: source/blender/nodes/texture/nodes/node_texture_valToNor.cc:12
 msgid "Nabla"
-msgstr ""
+msgstr "Nabla"
 
 #. :src: bpy.types.FieldSettings.texture_nabla
 msgid "Defines size of derivative offset used for calculating gradient and curl"
@@ -28354,7 +28354,7 @@ msgstr "Định dạng tập tin uni (.uni)"
 #. :src: bpy.types.FluidDomainSettings.cache_particle_format:'OPENVDB'
 #: source/blender/makesrna/intern/rna_fluid.cc:601
 msgid "OpenVDB"
-msgstr ""
+msgstr "OpenVDB"
 
 #. :src: bpy.types.FluidDomainSettings.cache_data_format:'OPENVDB'
 #. :src: bpy.types.FluidDomainSettings.cache_mesh_format:'OPENVDB'
@@ -29171,7 +29171,7 @@ msgstr "Hiệu quả nén cao nhưng chậm"
 
 #. :src: bpy.types.FluidDomainSettings.openvdb_cache_compress_type:'BLOSC'
 msgid "Blosc"
-msgstr ""
+msgstr "Blosc"
 
 #. :src: bpy.types.FluidDomainSettings.openvdb_cache_compress_type:'BLOSC'
 msgid "Multithreaded compression, similar in size and quality as 'Zip'"
@@ -37781,11 +37781,11 @@ msgstr "Tên đối tượng Đường Cong xác định hình dạng bo vát"
 #. :src: bpy.types.Curve.bevel_profile
 #. :src: bpy.types.BevelModifier.custom_profile
 msgid "Custom Profile Path"
-msgstr "Đường Dẫn Mặt Cắt Tùy Chỉnh"
+msgstr "Đường Dẫn Tiết Diện Tùy Chỉnh"
 
 #. :src: bpy.types.Curve.bevel_profile
 msgid "The path for the curve's custom profile"
-msgstr "Đường dẫn cho mặt cắt tùy chọn"
+msgstr "Đường dẫn cho tiết diện tùy chọn"
 
 #. :src: bpy.types.Curve.bevel_resolution
 msgid "Bevel Resolution"
@@ -39671,7 +39671,7 @@ msgstr "Xuất hình ảnh ra định dạng JPEG 2000"
 #. :src: bpy.types.Image.file_format:'TARGA'
 #. :src: bpy.types.ImageFormatSettings.file_format:'TARGA'
 msgid "Targa"
-msgstr ""
+msgstr "Targa"
 
 #. :src: bpy.types.Image.file_format:'TARGA'
 #. :src: bpy.types.ImageFormatSettings.file_format:'TARGA'
@@ -39691,7 +39691,7 @@ msgstr "Xuất hình ảnh ra định dạng Targa không nén"
 #. :src: bpy.types.Image.file_format:'CINEON'
 #. :src: bpy.types.ImageFormatSettings.file_format:'CINEON'
 msgid "Cineon"
-msgstr ""
+msgstr "Cineon"
 
 #. :src: bpy.types.Image.file_format:'CINEON'
 #. :src: bpy.types.ImageFormatSettings.file_format:'CINEON'
@@ -40242,7 +40242,7 @@ msgstr "Thể Loại Nội Suy U"
 #. :src: bpy.types.Lattice.interpolation_type_w:'KEY_CATMULL_ROM'
 #. :src: bpy.types.ShapeKey.interpolation:'KEY_CATMULL_ROM'
 msgid "Catmull-Rom"
-msgstr ""
+msgstr "Catmull-Rom"
 
 #. :src: bpy.types.Lattice.interpolation_type_u:'KEY_BSPLINE'
 #. :src: bpy.types.Lattice.interpolation_type_v:'KEY_BSPLINE'
@@ -44690,11 +44690,11 @@ msgstr "Thuật toán sử dụng để tính toán vật lý, từ nhanh nhất
 #: source/blender/nodes/function/nodes/node_fn_euler_to_rotation.cc:16
 #: source/blender/nodes/function/nodes/node_fn_rotation_to_euler.cc:17
 msgid "Euler"
-msgstr ""
+msgstr "Euler"
 
 #. :src: bpy.types.ParticleSettings.integrator:'VERLET'
 msgid "Verlet"
-msgstr ""
+msgstr "Verlet"
 
 #. :src: bpy.types.ParticleSettings.integrator:'MIDPOINT'
 #. :src: bpy.types.GeometryNodeStringToCurves.pivot_mode:'MIDPOINT'
@@ -45802,7 +45802,7 @@ msgstr "Sắp đặt của thiết bị sẽ sử dụng để hiển thị hìn
 #. :src: bpy.types.RenderSettings.engine:'BLENDER_EEVEE_NEXT'
 #: source/blender/draw/engines/eevee/eevee_engine.cc:78
 msgid "EEVEE"
-msgstr ""
+msgstr "EEVEE"
 
 #. :src: bpy.types.Scene.eevee
 msgid "EEVEE settings for the scene"
@@ -45902,7 +45902,7 @@ msgstr "Cài đặt Bút Chì Dầu cho cảnh"
 #. :src: bpy.types.Scene.hydra
 #. :src: bpy.types.SceneHydra.export_method:'HYDRA'
 msgid "Hydra"
-msgstr ""
+msgstr "Hydra"
 
 #. :src: bpy.types.Scene.hydra
 msgid "Hydra settings for the scene"
@@ -45911,7 +45911,7 @@ msgstr "Các cài đặt của Hydra cho cảnh"
 #. :src: bpy.types.Scene.hydra_storm
 #. :src: bpy.types.HYDRA_STORM
 msgid "Hydra Storm"
-msgstr ""
+msgstr "Hydra Storm"
 
 #. :src: bpy.types.Scene.hydra_storm
 msgid "Hydra Storm properties"
@@ -45939,7 +45939,7 @@ msgstr "Toàn Bộ các Bộ Khóa"
 
 #. :src: bpy.types.Scene.keying_sets_all
 msgid "All Keying Sets available for use (Builtins and Absolute Keying Sets for this Scene)"
-msgstr "Toàn bộ các Bộ Khóa có thể sử dụng (Những Bộ Cài Sẵn và những Bộ Khóa Tuyệt Đối dành cho Cảnh này)"
+msgstr "Toàn Bộ các Bộ Khóa có thể sử dụng (Những Bộ Cài Sẵn và những Bộ Khóa Tuyệt Đối dành cho Cảnh này)"
 
 #. :src: bpy.types.Scene.lock_frame_selection_to_range
 msgid "Lock Frame Selection"
@@ -46078,7 +46078,7 @@ msgstr "Rà Quét Âm Thanh"
 
 #. :src: bpy.types.Scene.use_audio_scrub
 msgid "Play audio from Sequence Editor while scrubbing"
-msgstr "Chơi âm thanh trong khi rà quét (tua) trong trình phối hình"
+msgstr "Chơi âm thanh trong khi rà quét (tua) trong Trình Phối Hình"
 
 #. :src: bpy.types.Scene.use_custom_simulation_range
 msgid "Custom Simulation Range"
@@ -46672,7 +46672,7 @@ msgstr "Thủ tục - chất liệu nhiễu giống đá hoa với các đườn
 #. :src: bpy.types.TextureNodeTexMusgrave
 #. :src: bpy.types.TEXTURE_PT_musgrave
 msgid "Musgrave"
-msgstr ""
+msgstr "Musgrave"
 
 #. :src: bpy.types.Texture.type:'MUSGRAVE'
 msgid "Procedural - highly flexible fractal noise texture"
@@ -46686,7 +46686,7 @@ msgstr "Thủ tục - nhiễu ngẫu nhiên, luôn luôn cho kết quả khác n
 #. :src: bpy.types.TextureNodeTexStucci
 #. :src: bpy.types.TEXTURE_PT_stucci
 msgid "Stucci"
-msgstr ""
+msgstr "Stucci"
 
 #. :src: bpy.types.Texture.type:'STUCCI'
 msgid "Procedural - create a fractal noise texture"
@@ -46697,7 +46697,7 @@ msgstr "Thủ tục - kiến tạo chất liệu nhiễu phân dạng"
 #. :src: bpy.types.TextureNodeTexVoronoi
 #. :src: bpy.types.TEXTURE_PT_voronoi
 msgid "Voronoi"
-msgstr ""
+msgstr "Voronoi"
 
 #. :src: bpy.types.Texture.type:'VORONOI'
 msgid "Procedural - create cell-like patterns based on Worley noise"
@@ -46933,7 +46933,7 @@ msgstr "Perlin Gốc"
 #. :src: bpy.types.StucciTexture.noise_basis:'ORIGINAL_PERLIN'
 #. :src: bpy.types.WoodTexture.noise_basis:'ORIGINAL_PERLIN'
 msgid "Noise algorithm - Original Perlin: Smooth interpolated noise"
-msgstr "Thuật toán tạo nhiễu - Perlin gốc: Nhiễu nội suy mịn màng"
+msgstr "Thuật toán tạo nhiễu - Perlin Gốc: Nhiễu nội suy mịn màng"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'IMPROVED_PERLIN'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'IMPROVED_PERLIN'
@@ -46953,7 +46953,7 @@ msgstr "Perlin Cải Tiến"
 #. :src: bpy.types.StucciTexture.noise_basis:'IMPROVED_PERLIN'
 #. :src: bpy.types.WoodTexture.noise_basis:'IMPROVED_PERLIN'
 msgid "Noise algorithm - Improved Perlin: Smooth interpolated noise"
-msgstr "Thuật toán tạo nhiễu - Perlin cải tiến: Nhiễu nội suy mịn màng"
+msgstr "Thuật toán tạo nhiễu - Perlin Cải Tiến: Nhiễu nội suy mịn màng"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F1'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F1'
@@ -46963,7 +46963,7 @@ msgstr "Thuật toán tạo nhiễu - Perlin cải tiến: Nhiễu nội suy m�
 #. :src: bpy.types.StucciTexture.noise_basis:'VORONOI_F1'
 #. :src: bpy.types.WoodTexture.noise_basis:'VORONOI_F1'
 msgid "Voronoi F1"
-msgstr ""
+msgstr "Voronoi F1"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F1'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F1'
@@ -46983,7 +46983,7 @@ msgstr "Thuật toán tạo nhiễu - Voronoi F1: Cung cấp khoảng cách tớ
 #. :src: bpy.types.StucciTexture.noise_basis:'VORONOI_F2'
 #. :src: bpy.types.WoodTexture.noise_basis:'VORONOI_F2'
 msgid "Voronoi F2"
-msgstr ""
+msgstr "Voronoi F2"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F2'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F2'
@@ -47003,7 +47003,7 @@ msgstr "Thuật toán tạo nhiễu - Voronoi F2: Cung cấp khoảng cách tớ
 #. :src: bpy.types.StucciTexture.noise_basis:'VORONOI_F3'
 #. :src: bpy.types.WoodTexture.noise_basis:'VORONOI_F3'
 msgid "Voronoi F3"
-msgstr ""
+msgstr "Voronoi F3"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F3'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F3'
@@ -47023,7 +47023,7 @@ msgstr "Thuật toán tạo nhiễu - Voronoi F3: Cung cấp khoảng cách tớ
 #. :src: bpy.types.StucciTexture.noise_basis:'VORONOI_F4'
 #. :src: bpy.types.WoodTexture.noise_basis:'VORONOI_F4'
 msgid "Voronoi F4"
-msgstr ""
+msgstr "Voronoi F4"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F4'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F4'
@@ -47043,7 +47043,7 @@ msgstr "Thuật toán tạo nhiễu - Voronoi F4: Cung cấp khoảng cách tớ
 #. :src: bpy.types.StucciTexture.noise_basis:'VORONOI_F2_F1'
 #. :src: bpy.types.WoodTexture.noise_basis:'VORONOI_F2_F1'
 msgid "Voronoi F2-F1"
-msgstr ""
+msgstr "Voronoi F2-F1"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F2_F1'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F2_F1'
@@ -47528,7 +47528,7 @@ msgstr "Cơ Sở Nhiễu 2"
 
 #. :src: bpy.types.MarbleTexture.noise_basis_2:'SIN'
 msgid "Sin"
-msgstr ""
+msgstr "Sin"
 
 #. :src: bpy.types.MarbleTexture.noise_basis_2:'SIN'
 #. :src: bpy.types.WoodTexture.noise_basis_2:'SIN'
@@ -47769,7 +47769,7 @@ msgstr "(x*x+y*y+z*z)"
 #. :src: bpy.types.ShaderNodeTexVoronoi.distance:'MANHATTAN'
 #: scripts/startup/bl_ui/space_userpref.py:476
 msgid "Manhattan"
-msgstr ""
+msgstr "Manhattan"
 
 #. :src: bpy.types.VoronoiTexture.distance_metric:'MANHATTAN'
 msgid "The length of the distance in axial directions"
@@ -47778,7 +47778,7 @@ msgstr "Chiều dài khoảng cách theo các hướng của trục"
 #. :src: bpy.types.VoronoiTexture.distance_metric:'CHEBYCHEV'
 #. :src: bpy.types.ShaderNodeTexVoronoi.distance:'CHEBYCHEV'
 msgid "Chebychev"
-msgstr ""
+msgstr "Chebychev"
 
 #. :src: bpy.types.VoronoiTexture.distance_metric:'CHEBYCHEV'
 msgid "The length of the longest Axial journey"
@@ -47794,7 +47794,7 @@ msgstr "Đặt biến số Minkowski = 0.5"
 
 #. :src: bpy.types.VoronoiTexture.distance_metric:'MINKOVSKY_FOUR'
 msgid "Minkowski 4"
-msgstr ""
+msgstr "Minkowski 4"
 
 #. :src: bpy.types.VoronoiTexture.distance_metric:'MINKOVSKY_FOUR'
 msgid "Set Minkowski variable to 4"
@@ -47803,7 +47803,7 @@ msgstr "Đặt biến số Minkowski = 4"
 #. :src: bpy.types.VoronoiTexture.distance_metric:'MINKOVSKY'
 #. :src: bpy.types.ShaderNodeTexVoronoi.distance:'MINKOWSKI'
 msgid "Minkowski"
-msgstr ""
+msgstr "Minkowski"
 
 #. :src: bpy.types.VoronoiTexture.distance_metric:'MINKOVSKY'
 msgid "Use the Minkowski function to calculate distance (exponent value determines the shape of the boundaries)"
@@ -49019,7 +49019,7 @@ msgstr "Không nén"
 
 #. :src: bpy.types.ImageFormatSettings.exr_codec:'ZIP'
 msgid "ZIP"
-msgstr ""
+msgstr "ZIP"
 
 #. :src: bpy.types.ImageFormatSettings.exr_codec:'ZIP'
 msgid "Lossless zip compression of 16 row image blocks"
@@ -49027,7 +49027,7 @@ msgstr "Nén zip không mất dữ liệu của khối hình ảnh 16 hàng"
 
 #. :src: bpy.types.ImageFormatSettings.exr_codec:'PIZ'
 msgid "PIZ"
-msgstr ""
+msgstr "PIZ"
 
 #. :src: bpy.types.ImageFormatSettings.exr_codec:'PIZ'
 msgid "Lossless wavelet compression, effective for noisy/grainy images"
@@ -49051,7 +49051,7 @@ msgstr "Nén mất dữ liệu giống JPEG trên các khối hình ảnh 256 h�
 
 #. :src: bpy.types.ImageFormatSettings.exr_codec:'ZIPS'
 msgid "ZIPS"
-msgstr ""
+msgstr "ZIPS"
 
 #. :src: bpy.types.ImageFormatSettings.exr_codec:'ZIPS'
 msgid "Lossless zip compression, each image row compressed separately"
@@ -49059,7 +49059,7 @@ msgstr "Nén zip không mất dữ liệu, mỗi hàng hình ảnh được nén
 
 #. :src: bpy.types.ImageFormatSettings.exr_codec:'RLE'
 msgid "RLE"
-msgstr ""
+msgstr "RLE"
 
 #. :src: bpy.types.ImageFormatSettings.exr_codec:'RLE'
 msgid "Lossless run length encoding compression"
@@ -49150,7 +49150,7 @@ msgstr "Chuyển hóa sang không gian màu loga"
 
 #. :src: bpy.types.ImageFormatSettings.use_jpeg2k_cinema_48
 msgid "Cinema (48)"
-msgstr ""
+msgstr "Cinema (48)"
 
 #. :src: bpy.types.ImageFormatSettings.use_jpeg2k_cinema_48
 msgid "Use OpenJPEG Cinema Preset (48fps)"
@@ -49158,7 +49158,7 @@ msgstr "Sử Dụng Cài Đặt Trước của OpenJPEG Cinema (48 khung hình/g
 
 #. :src: bpy.types.ImageFormatSettings.use_jpeg2k_cinema_preset
 msgid "Cinema"
-msgstr ""
+msgstr "Cinema"
 
 #. :src: bpy.types.ImageFormatSettings.use_jpeg2k_cinema_preset
 msgid "Use OpenJPEG Cinema Preset"
@@ -49629,7 +49629,7 @@ msgstr "Tây Bắc"
 #. :src: bpy.types.KeyMapItem.hyper_ui
 #: scripts/modules/rna_keymap_ui.py:247
 msgid "Hyper"
-msgstr ""
+msgstr "Hyper"
 
 #. :src: bpy.types.KeyMapItem.hyper
 msgid "Hyper key pressed, -1 for any state"
@@ -50139,13 +50139,13 @@ msgstr "Cmd"
 #. :src: bpy.types.KeyMapItem.type:'HYPER'
 msgctxt "UI_Events_KeyMaps"
 msgid "Hyper"
-msgstr ""
+msgstr "Hyper"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'HYPER'
 #. :src: bpy.types.KeyMapItem.type:'HYPER'
 #: source/blender/editors/interface/interface_icons_event.cc:270
 msgid "Hyp"
-msgstr ""
+msgstr "Hyp"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'APP'
 #. :src: bpy.types.KeyMapItem.type:'APP'
@@ -50882,7 +50882,7 @@ msgstr "NDOF Đỉnh"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_TOP'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_TOP'
 msgid "Ndof↑"
-msgstr ""
+msgstr "Ndof↑"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_BOTTOM'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_BOTTOM'
@@ -50893,7 +50893,7 @@ msgstr "NDOF Đáy"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_BOTTOM'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_BOTTOM'
 msgid "Ndof↓"
-msgstr ""
+msgstr "Ndof↓"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_LEFT'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_LEFT'
@@ -50904,7 +50904,7 @@ msgstr "NDOF Trái"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_LEFT'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_LEFT'
 msgid "Ndof←"
-msgstr ""
+msgstr "Ndof←"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_RIGHT'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_RIGHT'
@@ -50915,7 +50915,7 @@ msgstr "NDOF Phải"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_RIGHT'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_RIGHT'
 msgid "Ndof→"
-msgstr ""
+msgstr "Ndof→"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_FRONT'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_FRONT'
@@ -51069,7 +51069,7 @@ msgstr "NDOF Cộng"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_PLUS'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_PLUS'
 msgid "Ndof+"
-msgstr ""
+msgstr "Ndof+"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_MINUS'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_MINUS'
@@ -51080,7 +51080,7 @@ msgstr "NDOF Trừ"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_MINUS'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_MINUS'
 msgid "Ndof-"
-msgstr ""
+msgstr "Ndof-"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_V1'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_V1'
@@ -51091,7 +51091,7 @@ msgstr "NDOF Góc Nhìn 1"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_V1'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_V1'
 msgid "NdofView1"
-msgstr ""
+msgstr "NdofView1"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_V2'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_V2'
@@ -51102,7 +51102,7 @@ msgstr "NDOF Góc Nhìn 2"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_V2'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_V2'
 msgid "NdofView2"
-msgstr ""
+msgstr "NdofView2"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_V3'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_V3'
@@ -51113,7 +51113,7 @@ msgstr "NDOF Góc Nhìn 3"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_V3'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_V3'
 msgid "NdofView3"
-msgstr ""
+msgstr "NdofView3"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_SAVE_V1'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_SAVE_V1'
@@ -51124,7 +51124,7 @@ msgstr "NDOF Lưu Góc Nhìn 1"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_SAVE_V1'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_SAVE_V1'
 msgid "NdofSaveView1"
-msgstr ""
+msgstr "NdofSaveView1"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_SAVE_V2'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_SAVE_V2'
@@ -51135,7 +51135,7 @@ msgstr "NDOF Lưu Góc Nhìn 2"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_SAVE_V2'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_SAVE_V2'
 msgid "NdofSaveView2"
-msgstr ""
+msgstr "NdofSaveView2"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_SAVE_V3'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_SAVE_V3'
@@ -51146,7 +51146,7 @@ msgstr "NDOF Lưu Góc Nhìn 3"
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_SAVE_V3'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_SAVE_V3'
 msgid "NdofSaveView3"
-msgstr ""
+msgstr "NdofSaveView3"
 
 #. :src: bpy.types.KeyMapItem.key_modifier:'NDOF_BUTTON_1'
 #. :src: bpy.types.KeyMapItem.type:'NDOF_BUTTON_1'
@@ -55863,7 +55863,7 @@ msgstr "Các Chức Năng Đặc Biệt về Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.NLA_MT_context_menu
 msgid "NLA"
-msgstr ""
+msgstr "NLA"
 
 #. :src: bpy.types.NLA_MT_strips
 #. :src: bpy.types.SEQUENCER_MT_strip
@@ -57610,7 +57610,7 @@ msgstr "Đinh Vít"
 #. :src: bpy.types.Modifier.type:'SCREW'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'SCREW'
 msgid "Lathe around an axis, treating the input mesh as a profile"
-msgstr "Tiện quanh một trục, coi khung lưới cung cấp như một hình khuôn/mặt cắt"
+msgstr "Tiện quanh một trục, coi khung lưới cung cấp như một hình khuôn/tiết diện"
 
 #. :src: bpy.types.Modifier.type:'SKIN'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'SKIN'
@@ -58362,7 +58362,7 @@ msgstr "Bo vát các cạnh có góc độ cao hơn giá trị góc độ này"
 
 #. :src: bpy.types.BevelModifier.custom_profile
 msgid "The path for the custom profile"
-msgstr "Đường dẫn cho mặt cắt tùy chỉnh"
+msgstr "Đường dẫn cho tiết diện tùy chỉnh"
 
 #. :src: bpy.types.BevelModifier.edge_weight
 msgid "Edge Weight"
@@ -58489,17 +58489,17 @@ msgstr "Chỉ số nguyên vật liệu của các mặt được sinh tạo, -1
 #. :src: bpy.types.BevelModifier.miter_inner
 #. :src: bpy.types.MESH_OT_bevel.miter_inner
 msgid "Inner Miter"
-msgstr "Góc Cắt Bên Trong"
+msgstr "Góc Vát Bên Trong"
 
 #. :src: bpy.types.BevelModifier.miter_inner
 #. :src: bpy.types.MESH_OT_bevel.miter_inner
 msgid "Pattern to use for inside of miters"
-msgstr "Kiểu mẫu sử dụng cho các góc cắt bên trong"
+msgstr "Kiểu mẫu sử dụng cho các góc vát bên trong"
 
 #. :src: bpy.types.BevelModifier.miter_inner:'MITER_SHARP'
 #. :src: bpy.types.MESH_OT_bevel.miter_inner:'SHARP'
 msgid "Inside of miter is sharp"
-msgstr "Đường cắt góc bên trong là sắc nhọn"
+msgstr "Góc vát bên trong là sắc nhọn"
 
 #. :src: bpy.types.BevelModifier.miter_inner:'MITER_ARC'
 #. :src: bpy.types.BevelModifier.miter_outer:'MITER_ARC'
@@ -58518,22 +58518,22 @@ msgstr "Đường Cung"
 #. :src: bpy.types.BevelModifier.miter_inner:'MITER_ARC'
 #. :src: bpy.types.MESH_OT_bevel.miter_inner:'ARC'
 msgid "Inside of miter is arc"
-msgstr "Đường cắt góc bên trong là vòng cung"
+msgstr "Góc vát bên trong là vòng cung"
 
 #. :src: bpy.types.BevelModifier.miter_outer
 #. :src: bpy.types.MESH_OT_bevel.miter_outer
 msgid "Outer Miter"
-msgstr "Góc Cắt Bên Ngoài"
+msgstr "Góc Vát Bên Ngoài"
 
 #. :src: bpy.types.BevelModifier.miter_outer
 #. :src: bpy.types.MESH_OT_bevel.miter_outer
 msgid "Pattern to use for outside of miters"
-msgstr "Kiểu mẫu sử dụng cho các đường cắt góc ngoài"
+msgstr "Kiểu mẫu sử dụng cho các góc vát bên ngoài"
 
 #. :src: bpy.types.BevelModifier.miter_outer:'MITER_SHARP'
 #. :src: bpy.types.MESH_OT_bevel.miter_outer:'SHARP'
 msgid "Outside of miter is sharp"
-msgstr "Đường cắt góc bên ngoài là sắc nhọn"
+msgstr "Góc vát bên ngoài là sắc nhọn"
 
 #. :src: bpy.types.BevelModifier.miter_outer:'MITER_PATCH'
 #. :src: bpy.types.MESH_OT_bevel.miter_outer:'PATCH'
@@ -58543,12 +58543,12 @@ msgstr "Chắp Vá"
 #. :src: bpy.types.BevelModifier.miter_outer:'MITER_PATCH'
 #. :src: bpy.types.MESH_OT_bevel.miter_outer:'PATCH'
 msgid "Outside of miter is squared-off patch"
-msgstr "Đường cắt góc bên ngoài là miếng vá được làm vuông đi"
+msgstr "Góc vát bên ngoài là miếng vá được làm vuông đi"
 
 #. :src: bpy.types.BevelModifier.miter_outer:'MITER_ARC'
 #. :src: bpy.types.MESH_OT_bevel.miter_outer:'ARC'
 msgid "Outside of miter is arc"
-msgstr "Đường cắt góc bên ngoài là vòng cung"
+msgstr "Góc vát bên ngoài là vòng cung"
 
 #. :src: bpy.types.BevelModifier.offset_type
 #. :src: bpy.types.MESH_OT_bevel.offset_type
@@ -58593,13 +58593,13 @@ msgstr "Lượng là khoảng cách tuyệt đối dọc theo cạnh kề bên"
 
 #. :src: bpy.types.BevelModifier.profile
 msgid "The profile shape (0.5 = round)"
-msgstr "Hình dạng mặt cắt (0.5 = tròn)"
+msgstr "Hình dạng tiết diện (0.5 = tròn)"
 
 #. :src: bpy.types.BevelModifier.profile_type
 #. :src: bpy.types.MESH_OT_bevel.profile_type
 #: source/blender/editors/mesh/editmesh_bevel.cc:217
 msgid "Profile Type"
-msgstr "Thể Loại Mặt Cắt"
+msgstr "Kiểu Tiết Diện"
 
 #. :src: bpy.types.BevelModifier.profile_type
 #. :src: bpy.types.MESH_OT_bevel.profile_type
@@ -58627,7 +58627,7 @@ msgstr "Số lượng phân đoạn để làm cong các cạnh/điểm đỉnh"
 
 #. :src: bpy.types.BevelModifier.spread
 msgid "Spread distance for inner miter arcs"
-msgstr "Khoảng cách lan tỏa của các vòng cung cho đường cắt góc bên trong"
+msgstr "Khoảng cách lan tỏa của các vòng cung cho góc vát bên trong"
 
 #. :src: bpy.types.BevelModifier.use_clamp_overlap
 #. :src: bpy.types.MESH_OT_bevel.clamp_overlap
@@ -58683,7 +58683,7 @@ msgstr "Lấp kín theo kiểu mẫu mặc định"
 
 #. :src: bpy.types.BevelModifier.vmesh_method:'CUTOFF'
 msgid "A cut-off at the end of each profile before the intersection"
-msgstr "Cắt bỏ tại đầu cuối của mỗi mặt cắt trước điểm giao cắt"
+msgstr "Cắt bỏ tại đầu cuối của mỗi tiết diện trước điểm giao cắt"
 
 #. :src: bpy.types.BevelModifier.width
 #. :src: bpy.types.MESH_OT_bevel.offset
@@ -62549,7 +62549,7 @@ msgstr "Chọn thể loại của thuật toán phân hóa"
 #. :src: bpy.types.SubsurfModifier.subdivision_type:'CATMULL_CLARK'
 #. :src: bpy.types.OBJECT_OT_multires_subdivide.mode:'CATMULL_CLARK'
 msgid "Catmull-Clark"
-msgstr ""
+msgstr "Catmull-Clark"
 
 #. :src: bpy.types.GreasePencilTextureModifier
 msgid "Grease Pencil Texture Modifier"
@@ -65346,7 +65346,7 @@ msgstr "Những điểm đỉnh nào sẽ bị tác động"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'ALL'
 msgid "Affect all vertices (might add some to VGroup A)"
-msgstr "Ảnh hưởng toàn bộ các điểm đỉnh (có thể thêm một số vào nhóm điểm đỉnh A)"
+msgstr "Ảnh hưởng toàn bộ các điểm đỉnh (có thể thêm một số vào Nhóm Điểm Đỉnh A)"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'A'
 msgid "VGroup A"
@@ -65354,7 +65354,7 @@ msgstr "Nhóm Điểm Đỉnh A"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'A'
 msgid "Affect vertices in VGroup A"
-msgstr "Ảnh hưởng các điểm đỉnh trong nhóm điểm đỉnh A"
+msgstr "Ảnh hưởng các điểm đỉnh trong Nhóm Điểm Đỉnh A"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'B'
 msgid "VGroup B"
@@ -65362,7 +65362,7 @@ msgstr "Nhóm Điểm Đỉnh B"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'B'
 msgid "Affect vertices in VGroup B (might add some to VGroup A)"
-msgstr "Ảnh hưởng toàn bộ các điểm đỉnh trong nhóm B (có thể thêm một số vào nhóm điểm đỉnh A)"
+msgstr "Ảnh hưởng toàn bộ các điểm đỉnh trong nhóm B (có thể thêm một số vào Nhóm Điểm Đỉnh A)"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'OR'
 msgid "VGroup A or B"
@@ -65370,7 +65370,7 @@ msgstr "Nhóm Điểm Đỉnh A hoặc B"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'OR'
 msgid "Affect vertices in at least one of both VGroups (might add some to VGroup A)"
-msgstr "Ảnh hưởng các điểm đỉnh trong ít nhất một trong hai nhóm (có thể thêm một số vào nhóm điểm đỉnh A)"
+msgstr "Ảnh hưởng các điểm đỉnh trong ít nhất một trong hai nhóm (có thể thêm một số vào Nhóm Điểm Đỉnh A)"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'AND'
 msgid "VGroup A and B"
@@ -66200,7 +66200,7 @@ msgstr "Mô hình biến dạng phân chia đại diện tốt hơn cho các má
 
 #. :src: bpy.types.MovieTrackingCamera.distortion_model:'NUKE'
 msgid "Nuke"
-msgstr ""
+msgstr "Nuke"
 
 #. :src: bpy.types.MovieTrackingCamera.distortion_model:'NUKE'
 msgid "Nuke distortion model"
@@ -67443,7 +67443,7 @@ msgstr "Dải NLA"
 
 #. :src: bpy.types.NlaStrip.strips
 msgid "NLA Strips that this strip acts as a container for (if it is of type Meta)"
-msgstr "Các dải NLA mà dải này đóng vai trò làm vùng chứa cho chúng (nếu nó thuộc loại Siêu Dải (Meta))"
+msgstr "Các Dải NLA mà dải này đóng vai trò làm vùng chứa cho chúng (nếu nó thuộc loại Siêu Dải (Meta))"
 
 #. :src: bpy.types.NlaStrip.type
 msgid "Type of NLA Strip"
@@ -68055,7 +68055,7 @@ msgstr "Sử dụng xử lý màu YUV (Y - độ sáng, U V - sắc độ)"
 #. :src: bpy.types.CompositorNodeCombineColor.mode:'YCC'
 #. :src: bpy.types.CompositorNodeSeparateColor.mode:'YCC'
 msgid "YCbCr"
-msgstr ""
+msgstr "YCbCr"
 
 #. :src: bpy.types.CompositorNodeChannelMatte.color_space:'YCC'
 msgid "YCbCr (Y - luma, Cb - blue-difference chroma, Cr - red-difference chroma) color space"
@@ -68943,11 +68943,11 @@ msgstr "Giữ Chỗ"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.layer_name
 msgid "Cryptomatte Layer"
-msgstr "Tầng Lớp Vẽ Lồng Bí Mật"
+msgstr "Tầng Lớp Lồng Bí Mật"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.layer_name
 msgid "What Cryptomatte layer is used"
-msgstr "Tầng lớp vẽ lồng bí mật nào được sử dụng"
+msgstr "Tầng Lớp Lồng Bí Mật nào được sử dụng"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.layer_name:'CryptoObject'
 msgid "Use Object layer"
@@ -68963,15 +68963,15 @@ msgstr "Sử Dụng Tầng Lớp Tài Sản"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.source
 msgid "Where the Cryptomatte passes are loaded from"
-msgstr "Nơi các lượt lớp vẽ lồng bí mật được nạp vào"
+msgstr "Nơi các lượt Lớp Lồng Bí Mật được nạp vào"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.source:'RENDER'
 msgid "Use Cryptomatte passes from a render"
-msgstr "Sử dụng các lượt Lớp Vẽ Lồng Bí Mật từ một kết xuất"
+msgstr "Sử dụng các lượt Lớp Lồng Bí Mật từ một kết xuất"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.source:'IMAGE'
 msgid "Use Cryptomatte passes from an image"
-msgstr "Sử dụng các lượt Lớp Vẽ Lồng Bí Mật từ một hình ảnh"
+msgstr "Sử dụng các lượt Lớp Lồng Bí Mật từ một hình ảnh"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.use_auto_refresh
 #. :src: bpy.types.CompositorNodeImage.use_auto_refresh
@@ -69439,22 +69439,22 @@ msgstr "Một bộ lọc làm sắc nét vừa phải"
 #. :src: bpy.types.CompositorNodeFilter.filter_type:'LAPLACE'
 #: source/blender/nodes/composite/nodes/node_composite_filter.cc:63
 msgid "Laplace"
-msgstr ""
+msgstr "Laplace"
 
 #. :src: bpy.types.CompositorNodeFilter.filter_type:'SOBEL'
 #: source/blender/nodes/composite/nodes/node_composite_filter.cc:64
 msgid "Sobel"
-msgstr ""
+msgstr "Sobel"
 
 #. :src: bpy.types.CompositorNodeFilter.filter_type:'PREWITT'
 #: source/blender/nodes/composite/nodes/node_composite_filter.cc:65
 msgid "Prewitt"
-msgstr ""
+msgstr "Prewitt"
 
 #. :src: bpy.types.CompositorNodeFilter.filter_type:'KIRSCH'
 #: source/blender/nodes/composite/nodes/node_composite_filter.cc:66
 msgid "Kirsch"
-msgstr ""
+msgstr "Kirsch"
 
 #. :src: bpy.types.CompositorNodeFilter.filter_type:'SHADOW'
 #. :src: bpy.types.ObjectDisplay.show_shadows
@@ -69821,7 +69821,7 @@ msgstr "Đối Tượng Giám Sát"
 
 #. :src: bpy.types.CompositorNodeKuwahara
 msgid "Kuwahara"
-msgstr ""
+msgstr "Kuwahara"
 
 #. :src: bpy.types.CompositorNodeKuwahara
 msgid "Apply smoothing filter that preserves edges, for stylized and painterly effects"
@@ -70683,7 +70683,7 @@ msgstr ""
 #. :src: bpy.types.NODE_OT_nw_merge_nodes.mode:'ARCTAN2'
 msgctxt "NodeTree"
 msgid "Arctan2"
-msgstr ""
+msgstr "Arctan2"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'ARCTAN2'
 #. :src: bpy.types.ShaderNodeMath.operation:'ARCTAN2'
@@ -72002,7 +72002,7 @@ msgstr "Âm Hóa"
 
 #. :src: bpy.types.FunctionNodeIntegerMath.operation:'NEGATE'
 msgid "-A"
-msgstr ""
+msgstr "-A"
 
 #. :src: bpy.types.FunctionNodeIntegerMath.operation:'POWER'
 msgid "A power B, pow(A,B)"
@@ -75300,7 +75300,7 @@ msgstr "GGX"
 
 #. :src: bpy.types.ShaderNodeBsdfAnisotropic.distribution:'ASHIKHMIN_SHIRLEY'
 msgid "Ashikhmin-Shirley"
-msgstr ""
+msgstr "Ashikhmin-Shirley"
 
 #. :src: bpy.types.ShaderNodeBsdfAnisotropic.distribution:'MULTI_GGX'
 #. :src: bpy.types.ShaderNodeBsdfGlass.distribution:'MULTI_GGX'
@@ -75384,7 +75384,7 @@ msgstr "Mô hình tán xạ tóc gần trường của Chiang và cộng sự n�
 
 #. :src: bpy.types.ShaderNodeBsdfHairPrincipled.model:'HUANG'
 msgid "Huang"
-msgstr ""
+msgstr "Huang"
 
 #. :src: bpy.types.ShaderNodeBsdfHairPrincipled.model:'HUANG'
 msgid "Multi-scale hair scattering model by Huang et al. 2022, suitable for viewing both up close and from a distance, supports elliptical cross-sections and has more precise highlight in forward scattering directions."
@@ -75475,7 +75475,7 @@ msgstr "Phương pháp để kết xuất tán xạ dưới bề mặt"
 #. :src: bpy.types.ShaderNodeBsdfPrincipled.subsurface_method:'BURLEY'
 #. :src: bpy.types.ShaderNodeSubsurfaceScattering.falloff:'BURLEY'
 msgid "Christensen-Burley"
-msgstr ""
+msgstr "Christensen-Burley"
 
 #. :src: bpy.types.ShaderNodeBsdfPrincipled.subsurface_method:'BURLEY'
 #. :src: bpy.types.ShaderNodeSubsurfaceScattering.falloff:'BURLEY'
@@ -75536,7 +75536,7 @@ msgstr "Mô hình tô bóng nước láng bóng"
 
 #. :src: bpy.types.ShaderNodeBsdfSheen.distribution:'ASHIKHMIN'
 msgid "Ashikhmin"
-msgstr ""
+msgstr "Ashikhmin"
 
 #. :src: bpy.types.ShaderNodeBsdfSheen.distribution:'ASHIKHMIN'
 msgid "Classic Ashikhmin velvet (legacy model)"
@@ -75947,7 +75947,7 @@ msgstr "Ánh xạ pháp tuyến không gian thế giới, thích hợp với qu�
 
 #. :src: bpy.types.ShaderNodeNormalMap.uv_map
 msgid "UV Map for tangent space maps"
-msgstr "Ánh xạ UV cho các ánh xạ không gian tiếp tuyến"
+msgstr "Ánh Xạ UV cho các ánh xạ không gian tiếp tuyến"
 
 #. :src: bpy.types.ShaderNodeObjectInfo
 msgid "Retrieve information about the object instance"
@@ -76193,7 +76193,7 @@ msgstr "Tiếp tuyến từ ánh xạ UV"
 
 #. :src: bpy.types.ShaderNodeTangent.uv_map
 msgid "UV Map for tangent generated from UV"
-msgstr "Ánh xạ UV cho tiếp tuyến được sinh tạo từ UV"
+msgstr "Ánh Xạ UV cho tiếp tuyến được sinh tạo từ UV"
 
 #. :src: bpy.types.ShaderNodeTexBrick
 msgid "Brick Texture"
@@ -76715,23 +76715,23 @@ msgstr "Mô hình bầu trời nào nên sử dụng"
 
 #. :src: bpy.types.ShaderNodeTexSky.sky_type:'PREETHAM'
 msgid "Preetham"
-msgstr ""
+msgstr "Preetham"
 
 #. :src: bpy.types.ShaderNodeTexSky.sky_type:'PREETHAM'
 msgid "Preetham 1999"
-msgstr ""
+msgstr "Preetham 1999"
 
 #. :src: bpy.types.ShaderNodeTexSky.sky_type:'HOSEK_WILKIE'
 msgid "Hosek / Wilkie"
-msgstr ""
+msgstr "Hosek / Wilkie"
 
 #. :src: bpy.types.ShaderNodeTexSky.sky_type:'HOSEK_WILKIE'
 msgid "Hosek / Wilkie 2012"
-msgstr ""
+msgstr "Hosek / Wilkie 2012"
 
 #. :src: bpy.types.ShaderNodeTexSky.sky_type:'NISHITA'
 msgid "Nishita"
-msgstr ""
+msgstr "Nishita"
 
 #. :src: bpy.types.ShaderNodeTexSky.sky_type:'NISHITA'
 msgid "Nishita 1993 improved"
@@ -77301,7 +77301,7 @@ msgstr "Hàm pha cho ánh sáng tán xạ"
 #. :src: bpy.types.ShaderNodeVolumeCoefficients.phase:'HENYEY_GREENSTEIN'
 #. :src: bpy.types.ShaderNodeVolumeScatter.phase:'HENYEY_GREENSTEIN'
 msgid "Henyey-Greenstein"
-msgstr ""
+msgstr "Henyey-Greenstein"
 
 #. :src: bpy.types.ShaderNodeVolumeCoefficients.phase:'HENYEY_GREENSTEIN'
 #. :src: bpy.types.ShaderNodeVolumeScatter.phase:'HENYEY_GREENSTEIN'
@@ -77311,7 +77311,7 @@ msgstr "Henyey-Greenstein, hàm pha mặc định cho sự tán xạ ánh sáng"
 #. :src: bpy.types.ShaderNodeVolumeCoefficients.phase:'FOURNIER_FORAND'
 #. :src: bpy.types.ShaderNodeVolumeScatter.phase:'FOURNIER_FORAND'
 msgid "Fournier-Forand"
-msgstr ""
+msgstr "Fournier-Forand"
 
 #. :src: bpy.types.ShaderNodeVolumeCoefficients.phase:'FOURNIER_FORAND'
 #. :src: bpy.types.ShaderNodeVolumeScatter.phase:'FOURNIER_FORAND'
@@ -77321,7 +77321,7 @@ msgstr "Hàm pha Fournier-Forand, sử dụng để tán xạ ánh sáng trong m
 #. :src: bpy.types.ShaderNodeVolumeCoefficients.phase:'DRAINE'
 #. :src: bpy.types.ShaderNodeVolumeScatter.phase:'DRAINE'
 msgid "Draine"
-msgstr ""
+msgstr "Draine"
 
 #. :src: bpy.types.ShaderNodeVolumeCoefficients.phase:'DRAINE'
 #. :src: bpy.types.ShaderNodeVolumeScatter.phase:'DRAINE'
@@ -77331,7 +77331,7 @@ msgstr "Các hàm pha Draine, chủ yếu được sử dụng để tán xạ �
 #. :src: bpy.types.ShaderNodeVolumeCoefficients.phase:'RAYLEIGH'
 #. :src: bpy.types.ShaderNodeVolumeScatter.phase:'RAYLEIGH'
 msgid "Rayleigh"
-msgstr ""
+msgstr "Rayleigh"
 
 #. :src: bpy.types.ShaderNodeVolumeCoefficients.phase:'RAYLEIGH'
 #. :src: bpy.types.ShaderNodeVolumeScatter.phase:'RAYLEIGH'
@@ -81287,7 +81287,7 @@ msgstr " Bám dính chi FK vào chi IK ở khung hình hiện tại"
 #. :src: bpy.types.RIGIFY_OT_fk2ik
 msgctxt "Operator"
 msgid "FK2IK"
-msgstr ""
+msgstr "FK2IK"
 
 #. :src: bpy.types.RIGIFY_OT_get_frame_range
 msgctxt "Operator"
@@ -81301,7 +81301,7 @@ msgstr " Bám dính chi IK vào chi FK ở khung hình hiện tại"
 #. :src: bpy.types.RIGIFY_OT_ik2fk
 msgctxt "Operator"
 msgid "IK2FK"
-msgstr ""
+msgstr "IK2FK"
 
 #. :src: bpy.types.RIGIFY_OT_rotation_pole
 msgctxt "Operator"
@@ -81977,7 +81977,7 @@ msgstr "Thao Tác: Trình Đơn Rẻ Quạt Liệt Kê (Enum)"
 
 #. :src: bpy.types.WM_OT_operator_preset_add
 msgid "Add or remove an Operator Preset"
-msgstr "Thêm hay xóa một sắp đặt sẵn của Thao Tác"
+msgstr "Thêm hay xóa một Sắp Đặt Sẵn của Thao Tác"
 
 #. :src: bpy.types.WM_OT_operator_preset_add
 msgctxt "Operator"
@@ -91806,7 +91806,7 @@ msgstr "Dùng thứ tự xoay chiều đã xác định trong tập tin BVH"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'XYZ'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'XYZ'
 msgid "Euler (XYZ)"
-msgstr ""
+msgstr "Euler (XYZ)"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'XYZ'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'XYZ'
@@ -91816,7 +91816,7 @@ msgstr "Chuyển đổi mọi xoay chiều thành Euler XYZ"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'XZY'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'XZY'
 msgid "Euler (XZY)"
-msgstr ""
+msgstr "Euler (XZY)"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'XZY'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'XZY'
@@ -91826,7 +91826,7 @@ msgstr "Chuyển đổi mọi xoay chiều thành Euler XZY"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'YXZ'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'YXZ'
 msgid "Euler (YXZ)"
-msgstr ""
+msgstr "Euler (YXZ)"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'YXZ'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'YXZ'
@@ -91836,7 +91836,7 @@ msgstr "Chuyển đổi mọi xoay chiều thành Euler YXZ"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'YZX'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'YZX'
 msgid "Euler (YZX)"
-msgstr ""
+msgstr "Euler (YZX)"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'YZX'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'YZX'
@@ -91846,7 +91846,7 @@ msgstr "Chuyển đổi mọi xoay chiều thành Euler YZX"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'ZXY'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'ZXY'
 msgid "Euler (ZXY)"
-msgstr ""
+msgstr "Euler (ZXY)"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'ZXY'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'ZXY'
@@ -91856,7 +91856,7 @@ msgstr "Chuyển đổi mọi xoay chiều thành Euler ZXY"
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'ZYX'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'ZYX'
 msgid "Euler (ZYX)"
-msgstr ""
+msgstr "Euler (ZYX)"
 
 #. :src: bpy.types.EXPORT_ANIM_OT_bvh.rotate_mode:'ZYX'
 #. :src: bpy.types.IMPORT_ANIM_OT_bvh.rotate_mode:'ZYX'
@@ -99831,7 +99831,7 @@ msgstr "Phương pháp để xác định kích thước của cạnh vát/bo v�
 
 #. :src: bpy.types.MESH_OT_bevel.profile
 msgid "Controls profile shape (0.5 = round)"
-msgstr "Điều khiển hình dạng mặt cắt (0.5 = tròn)"
+msgstr "Điều khiển hình dạng tiết diện (0.5 = tròn)"
 
 #. :src: bpy.types.MESH_OT_bevel.release_confirm
 #. :src: bpy.types.MESH_OT_inset.release_confirm
@@ -99873,7 +99873,7 @@ msgstr "Số phân đoạn của cạnh cong"
 
 #. :src: bpy.types.MESH_OT_bevel.spread
 msgid "Amount to spread arcs for arc inner miters"
-msgstr "Mức lan tỏa các vòng cung cho góc cắt bên trong kiểu Đường Cung"
+msgstr "Mức lan tỏa các vòng cung cho góc vát bên trong kiểu Đường Cung"
 
 #. :src: bpy.types.MESH_OT_bevel.vmesh_method
 msgid "The method to use to create meshes at intersections"
@@ -99881,7 +99881,7 @@ msgstr "Phương pháp sử dụng để kiến tạo khung lưới tại các �
 
 #. :src: bpy.types.MESH_OT_bevel.vmesh_method:'CUTOFF'
 msgid "A cutoff at each profile's end before the intersection"
-msgstr "Cắt bỏ tại đầu cuối của mặt cắt, trước khi giao cắt"
+msgstr "Cắt bỏ tại đầu cuối của tiết diện, trước khi giao cắt"
 
 #. :src: bpy.types.MESH_OT_bisect
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_MESH', 'builtin.bisect'
@@ -99985,17 +99985,17 @@ msgstr "Hệ Số Hợp Nhất"
 #. :src: bpy.types.MESH_OT_subdivide_edgering.profile_shape
 msgctxt "Curve"
 msgid "Profile Shape"
-msgstr "Hình Dạng Mặt Cắt"
+msgstr "Hình Dạng Tiết Diện"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.profile_shape
 #. :src: bpy.types.MESH_OT_subdivide_edgering.profile_shape
 msgid "Shape of the profile"
-msgstr "Hình dạng của mặt cắt"
+msgstr "Hình dạng của tiết diện"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.profile_shape_factor
 #. :src: bpy.types.MESH_OT_subdivide_edgering.profile_shape_factor
 msgid "Profile Factor"
-msgstr "Hệ Số Mặt Cắt"
+msgstr "Hệ Số Tiết Diện"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.profile_shape_factor
 #. :src: bpy.types.MESH_OT_subdivide_edgering.profile_shape_factor
@@ -105012,7 +105012,7 @@ msgstr "Chọn định dạng tập tin để lưu vào"
 
 #. :src: bpy.types.NODE_OT_nw_save_viewer.filename_ext:'.rgb'
 msgid "IRIS"
-msgstr ""
+msgstr "IRIS"
 
 #. :src: bpy.types.NODE_OT_nw_save_viewer.filename_ext:'.jp2'
 msgid "JPEG2000"
@@ -105020,11 +105020,11 @@ msgstr "JPEG 2000"
 
 #. :src: bpy.types.NODE_OT_nw_save_viewer.filename_ext:'.tga'
 msgid "TARGA"
-msgstr ""
+msgstr "TARGA"
 
 #. :src: bpy.types.NODE_OT_nw_save_viewer.filename_ext:'.cin'
 msgid "CINEON"
-msgstr ""
+msgstr "CINEON"
 
 #. :src: bpy.types.NODE_OT_nw_save_viewer.filename_ext:'.exr'
 msgid "OPEN_EXR"
@@ -116785,7 +116785,7 @@ msgstr "Định dạng tập tin"
 
 #. :src: bpy.types.SOUND_OT_mixdown.container:'MATROSKA'
 msgid "MKV"
-msgstr ""
+msgstr "MKV"
 
 #. :src: bpy.types.SOUND_OT_mixdown.container:'OGG'
 msgid "Xiph.Org Ogg Container"
@@ -129766,7 +129766,7 @@ msgstr "Máy chơi khung hình nguồn mở"
 
 #. :src: bpy.types.PreferencesFilePaths.animation_player_preset:'FRAMECYCLER'
 msgid "FrameCycler"
-msgstr ""
+msgstr "FrameCycler"
 
 #. :src: bpy.types.PreferencesFilePaths.animation_player_preset:'FRAMECYCLER'
 msgid "Frame player from IRIDAS"
@@ -129782,7 +129782,7 @@ msgstr "Máy chơi khung hình từ Tweak Software"
 
 #. :src: bpy.types.PreferencesFilePaths.animation_player_preset:'MPLAYER'
 msgid "MPlayer"
-msgstr ""
+msgstr "MPlayer"
 
 #. :src: bpy.types.PreferencesFilePaths.animation_player_preset:'MPLAYER'
 msgid "Media player for video and PNG/JPEG/SGI image sequences"
@@ -130502,21 +130502,21 @@ msgstr "Chất lượng của thanh lọc dị hướng"
 #. :src: bpy.types.PreferencesSystem.anisotropic_filter:'FILTER_2'
 #. :src: bpy.types.RenderSettings.preview_pixel_size:'2'
 msgid "2×"
-msgstr ""
+msgstr "2×"
 
 #. :src: bpy.types.PreferencesSystem.anisotropic_filter:'FILTER_4'
 #. :src: bpy.types.RenderSettings.preview_pixel_size:'4'
 msgid "4×"
-msgstr ""
+msgstr "4×"
 
 #. :src: bpy.types.PreferencesSystem.anisotropic_filter:'FILTER_8'
 #. :src: bpy.types.RenderSettings.preview_pixel_size:'8'
 msgid "8×"
-msgstr ""
+msgstr "8×"
 
 #. :src: bpy.types.PreferencesSystem.anisotropic_filter:'FILTER_16'
 msgid "16×"
-msgstr ""
+msgstr "16×"
 
 #. :src: bpy.types.PreferencesSystem.audio_device
 msgid "Audio Device"
@@ -130738,7 +130738,7 @@ msgstr "Sử dụng nền phụ trợ Metal"
 
 #. :src: bpy.types.PreferencesSystem.gpu_backend:'VULKAN'
 msgid "Vulkan"
-msgstr ""
+msgstr "Vulkan"
 
 #. :src: bpy.types.PreferencesSystem.gpu_backend:'VULKAN'
 msgid "Use Vulkan backend"
@@ -132985,7 +132985,7 @@ msgstr "BVH2"
 
 #. :src: bpy.types.CyclesRenderSettings.debug_bvh_layout:'EMBREE'
 msgid "Embree"
-msgstr ""
+msgstr "Embree"
 
 #. :src: bpy.types.CyclesRenderSettings.debug_bvh_time_steps
 msgid "BVH Time Steps"
@@ -133364,7 +133364,7 @@ msgstr "Sử dụng các Cây Tứ Giác Hữu Hướng làm phân phối hữu 
 
 #. :src: bpy.types.CyclesRenderSettings.guiding_distribution_type:'VMM'
 msgid "VMM"
-msgstr ""
+msgstr "VMM"
 
 #. :src: bpy.types.CyclesRenderSettings.guiding_distribution_type:'VMM'
 msgid "Use von Mises-Fisher models as directional distribution"
@@ -133444,7 +133444,7 @@ msgstr "Bộ lọc Gauss"
 
 #. :src: bpy.types.CyclesRenderSettings.pixel_filter_type:'BLACKMAN_HARRIS'
 msgid "Blackman-Harris"
-msgstr ""
+msgstr "Blackman-Harris"
 
 #. :src: bpy.types.CyclesRenderSettings.pixel_filter_type:'BLACKMAN_HARRIS'
 msgid "Blackman-Harris filter"
@@ -135250,7 +135250,7 @@ msgstr "Độ phân giải toàn phần"
 #. :src: bpy.types.SceneEEVEE.fast_gi_resolution:'2'
 #. :src: bpy.types.SceneEEVEE.volumetric_tile_size:'2'
 msgid "1:2"
-msgstr ""
+msgstr "1:2"
 
 #. :src: bpy.types.RaytraceEEVEE.resolution_scale:'2'
 #. :src: bpy.types.SceneEEVEE.fast_gi_resolution:'2'
@@ -135262,7 +135262,7 @@ msgstr "Kết xuất hiệu ứng này ở độ phân giải 50% của kết xu
 #. :src: bpy.types.SceneEEVEE.fast_gi_resolution:'4'
 #. :src: bpy.types.SceneEEVEE.volumetric_tile_size:'4'
 msgid "1:4"
-msgstr ""
+msgstr "1:4"
 
 #. :src: bpy.types.RaytraceEEVEE.resolution_scale:'4'
 #. :src: bpy.types.SceneEEVEE.fast_gi_resolution:'4'
@@ -135274,7 +135274,7 @@ msgstr "Kết xuất hiệu ứng này ở độ phân giải 25% của kết xu
 #. :src: bpy.types.SceneEEVEE.fast_gi_resolution:'8'
 #. :src: bpy.types.SceneEEVEE.volumetric_tile_size:'8'
 msgid "1:8"
-msgstr ""
+msgstr "1:8"
 
 #. :src: bpy.types.RaytraceEEVEE.resolution_scale:'8'
 #. :src: bpy.types.SceneEEVEE.fast_gi_resolution:'8'
@@ -135286,7 +135286,7 @@ msgstr "Kết xuất hiệu ứng này ở độ phân giải 12.5% của kết 
 #. :src: bpy.types.SceneEEVEE.fast_gi_resolution:'16'
 #. :src: bpy.types.SceneEEVEE.volumetric_tile_size:'16'
 msgid "1:16"
-msgstr ""
+msgstr "1:16"
 
 #. :src: bpy.types.RaytraceEEVEE.resolution_scale:'16'
 #. :src: bpy.types.SceneEEVEE.fast_gi_resolution:'16'
@@ -136124,7 +136124,7 @@ msgstr "Kích thước điểm ảnh tự động, tùy theo tỷ lệ của gia
 
 #. :src: bpy.types.RenderSettings.preview_pixel_size:'1'
 msgid "1×"
-msgstr ""
+msgstr "1×"
 
 #. :src: bpy.types.RenderSettings.preview_pixel_size:'1'
 msgid "Render at full resolution"
@@ -137688,37 +137688,37 @@ msgstr "Kích thước của bể bức xạ, kích thước bể lớn hơn s�
 #. :src: bpy.types.SceneEEVEE.gi_irradiance_pool_size:'16'
 #. :src: bpy.types.SceneEEVEE.shadow_pool_size:'16'
 msgid "16 MB"
-msgstr ""
+msgstr "16 MB"
 
 #. :src: bpy.types.SceneEEVEE.gi_irradiance_pool_size:'32'
 #. :src: bpy.types.SceneEEVEE.shadow_pool_size:'32'
 msgid "32 MB"
-msgstr ""
+msgstr "32 MB"
 
 #. :src: bpy.types.SceneEEVEE.gi_irradiance_pool_size:'64'
 #. :src: bpy.types.SceneEEVEE.shadow_pool_size:'64'
 msgid "64 MB"
-msgstr ""
+msgstr "64 MB"
 
 #. :src: bpy.types.SceneEEVEE.gi_irradiance_pool_size:'128'
 #. :src: bpy.types.SceneEEVEE.shadow_pool_size:'128'
 msgid "128 MB"
-msgstr ""
+msgstr "128 MB"
 
 #. :src: bpy.types.SceneEEVEE.gi_irradiance_pool_size:'256'
 #. :src: bpy.types.SceneEEVEE.shadow_pool_size:'256'
 msgid "256 MB"
-msgstr ""
+msgstr "256 MB"
 
 #. :src: bpy.types.SceneEEVEE.gi_irradiance_pool_size:'512'
 #. :src: bpy.types.SceneEEVEE.shadow_pool_size:'512'
 msgid "512 MB"
-msgstr ""
+msgstr "512 MB"
 
 #. :src: bpy.types.SceneEEVEE.gi_irradiance_pool_size:'1024'
 #. :src: bpy.types.SceneEEVEE.shadow_pool_size:'1024'
 msgid "1 GB"
-msgstr ""
+msgstr "1 GB"
 
 #. :src: bpy.types.SceneEEVEE.gi_visibility_resolution
 msgid "Irradiance Visibility Size"
@@ -138024,7 +138024,7 @@ msgstr "Chỉnh sửa tương tác nhanh thông qua sự tích hợp Hydra bản
 
 #. :src: bpy.types.SceneHydra.export_method:'USD'
 msgid "USD"
-msgstr ""
+msgstr "USD"
 
 #. :src: bpy.types.SceneHydra.export_method:'USD'
 msgid "Export scene through USD file, for accurate comparison with USD file export"
@@ -138113,11 +138113,11 @@ msgstr "Diễu Hành"
 
 #. :src: bpy.types.Scopes.waveform_mode:'YCBCR601'
 msgid "YCbCr (ITU 601)"
-msgstr ""
+msgstr "YCbCr (ITU 601)"
 
 #. :src: bpy.types.Scopes.waveform_mode:'YCBCR709'
 msgid "YCbCr (ITU 709)"
-msgstr ""
+msgstr "YCbCr (ITU 709)"
 
 #. :src: bpy.types.Scopes.waveform_mode:'YCBCRJPG'
 msgid "YCbCr (JPEG)"
@@ -142347,7 +142347,7 @@ msgstr "Kiểu nội suy cho yếu tố này của đường cong"
 
 #. :src: bpy.types.Spline.use_bezier_u
 msgid "Bézier U"
-msgstr ""
+msgstr "Bézier U"
 
 #. :src: bpy.types.Spline.use_bezier_u
 msgid "Make this nurbs curve or surface act like a Bézier spline in the U direction"
@@ -142355,7 +142355,7 @@ msgstr "Bắt đường cong nurbs và bề mặt này hành động giống nh�
 
 #. :src: bpy.types.Spline.use_bezier_v
 msgid "Bézier V"
-msgstr ""
+msgstr "Bézier V"
 
 #. :src: bpy.types.Spline.use_bezier_v
 msgid "Make this nurbs surface act like a Bézier spline in the V direction"
@@ -146683,11 +146683,11 @@ msgstr "Điêu Khắc Đường Cong"
 
 #. :src: bpy.types.ToolSettings.custom_bevel_profile_preset
 msgid "Curve Profile Widget"
-msgstr "Thành Tố về Mặt Cắt Đường Cong"
+msgstr "Thành Tố về Tiết Diện Đường Cong"
 
 #. :src: bpy.types.ToolSettings.custom_bevel_profile_preset
 msgid "Used for defining a profile's path"
-msgstr "Sử dụng để định nghĩa một đường dẫn mặt cắt"
+msgstr "Sử dụng để định nghĩa một đường dẫn tiết diện"
 
 #. :src: bpy.types.ToolSettings.double_threshold
 msgid "Threshold distance for Auto Merge"
@@ -147645,7 +147645,7 @@ msgstr "Giá trị của cờ bitflag 'FILTER_ITEM' (mục thanh lọc) dự tr�
 
 #. :src: bpy.types.UIList.bitflag_item_never_show
 msgid "ITEM_NEVER_SHOW"
-msgstr ""
+msgstr "ITEM_NEVER_SHOW"
 
 #. :src: bpy.types.UIList.bitflag_item_never_show
 msgid "Skip the item from displaying in the list"
@@ -149303,7 +149303,7 @@ msgstr "Các lượt về Z, Chỉ Số, pháp tuyến, UV, và vectơ chỉ b�
 
 #. :src: bpy.types.ViewLayer.pass_cryptomatte_depth
 msgid "Cryptomatte Levels"
-msgstr "Số Tầng Phân của Lớp Vẽ Lồng Bí Mật"
+msgstr "Số Tầng Phân của Lớp Lồng Bí Mật"
 
 #. :src: bpy.types.ViewLayer.pass_cryptomatte_depth
 msgid "Sets how many unique objects can be distinguished per pixel"
@@ -149323,15 +149323,15 @@ msgstr "Kết xuất các nét vẽ cách điệu trong Tầng Lớp này"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_accurate
 msgid "Cryptomatte Accurate"
-msgstr "Lớp Vẽ Lồng Bí Mật Chính Xác"
+msgstr "Lớp Lồng Bí Mật Chính Xác"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_accurate
 msgid "Generate a more accurate cryptomatte pass"
-msgstr "Sinh tạo lượt lớp vẽ lồng bí mật (cryptomatte pass) chính xác hơn"
+msgstr "Sinh tạo lượt Lớp Lồng Bí Mật (cryptomatte pass) chính xác hơn"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_asset
 msgid "Cryptomatte Asset"
-msgstr "Tài Sản của Lớp Vẽ Lồng Bí Mật"
+msgstr "Tài Sản của Lớp Lồng Bí Mật"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_asset
 msgid "Render cryptomatte asset pass, for isolating groups of objects with the same parent"
@@ -149339,19 +149339,19 @@ msgstr "Kết xuất lượt Cryptomatte về tài sản để cô lập các nh
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_material
 msgid "Cryptomatte Material"
-msgstr "Nguyên Vật Liệu của Lớp Vẽ Lồng Bí Mật"
+msgstr "Nguyên Vật Liệu của Lớp Lồng Bí Mật"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_material
 msgid "Render cryptomatte material pass, for isolating materials in compositing"
-msgstr "Kết xuất lượt về nguyên vật liệu của Lớp Vẽ Lồng Bí Mật (cryptomatte material), hòng để biệt riêng các nguyên vật liệu trong quá trình tổng hợp"
+msgstr "Kết xuất lượt về nguyên vật liệu của Lớp Lồng Bí Mật (cryptomatte material), hòng để biệt riêng các nguyên vật liệu trong quá trình tổng hợp"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_object
 msgid "Cryptomatte Object"
-msgstr "Đối Tượng Lớp Vẽ Lồng Bí Mật"
+msgstr "Đối Tượng Lớp Lồng Bí Mật"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_object
 msgid "Render cryptomatte object pass, for isolating objects in compositing"
-msgstr "Kết xuất lượt về đối tượng lớp vẽ lồng bí mật, hòng để biệt lập các đối tượng trong quá trình tổng hợp"
+msgstr "Kết xuất lượt về đối tượng Lớp Lồng Bí Mật, hòng để biệt lập các đối tượng trong quá trình tổng hợp"
 
 #. :src: bpy.types.ViewLayer.use_pass_grease_pencil
 msgid "Deliver Grease Pencil render result in a separate pass"
@@ -152030,11 +152030,11 @@ msgstr "Giá Trị đổi dịch chuyển"
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'VALUE_PROFILE'
 msgctxt "WindowManager"
 msgid "Change Profile"
-msgstr "Thay Đổi Mặt Cắt"
+msgstr "Thay Đổi Tiết Diện"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'VALUE_PROFILE'
 msgid "Value changes profile"
-msgstr "Giá trị đổi mặt cắt"
+msgstr "Giá trị đổi tiết diện"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'VALUE_SEGMENTS'
 msgctxt "WindowManager"
@@ -152120,25 +152120,25 @@ msgstr "Bật/tắt cờ hiệu đánh dấu/xóa dấu sắc nhọn"
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'OUTER_MITER_CHANGE'
 msgctxt "WindowManager"
 msgid "Change Outer Miter"
-msgstr "Đổi Góc Cắt Bên Ngoài"
+msgstr "Đổi Góc Vát Bên Ngoài"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'OUTER_MITER_CHANGE'
 msgid "Cycle through outer miter kinds"
-msgstr "Luân chuyển qua các kiểu góc cắt bên ngoài"
+msgstr "Luân chuyển qua các kiểu góc vát bên ngoài"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'INNER_MITER_CHANGE'
 msgctxt "WindowManager"
 msgid "Change Inner Miter"
-msgstr "Đổi Góc Cắt Bên Trong"
+msgstr "Đổi Góc Vát Bên Trong"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'INNER_MITER_CHANGE'
 msgid "Cycle through inner miter kinds"
-msgstr "Luân chuyển qua các kiểu góc cắt bên trong"
+msgstr "Luân chuyển qua các kiểu góc vát bên trong"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'PROFILE_TYPE_CHANGE'
 msgctxt "WindowManager"
 msgid "Cycle through profile types"
-msgstr "Luân chuyển qua các kiểu mặt cắt"
+msgstr "Luân chuyển qua các kiểu tiết diện"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'VERTEX_MESH_CHANGE'
 msgctxt "WindowManager"
@@ -156071,19 +156071,19 @@ msgstr "Bộ Điều Khiển Trò Chơi"
 
 #: scripts/addons_core/viewport_vr_preview/gui.py:203
 msgid "HP Reverb G2"
-msgstr ""
+msgstr "HP Reverb G2"
 
 #: scripts/addons_core/viewport_vr_preview/gui.py:204
 msgid "HTC Vive Cosmos"
-msgstr ""
+msgstr "HTC Vive Cosmos"
 
 #: scripts/addons_core/viewport_vr_preview/gui.py:205
 msgid "HTC Vive Focus"
-msgstr ""
+msgstr "HTC Vive Focus"
 
 #: scripts/addons_core/viewport_vr_preview/gui.py:206
 msgid "Huawei"
-msgstr ""
+msgstr "Huawei"
 
 #: scripts/addons_core/viewport_vr_preview/gui.py:223
 msgid "Note:"
@@ -156655,7 +156655,7 @@ msgstr "Đối tượng {!r} đã có một hệ thống hạt"
 #. :src: Asset name from file procedural_hair_node_assets.blend
 #: scripts/startup/bl_operators/object_quick_effects.py:167
 msgid "Set Hair Curve Profile"
-msgstr "Đặt Mặt Cắt Đường Cong Tóc"
+msgstr "Đặt Tiết Diện Đường Cong Tóc"
 
 #. :src: Asset name from file procedural_hair_node_assets.blend
 #: scripts/startup/bl_operators/object_quick_effects.py:171
@@ -162136,7 +162136,7 @@ msgstr ""
 #: source/blender/editors/mesh/editmesh_bevel.cc:949
 #: source/blender/modifiers/intern/MOD_bevel.cc:379
 msgid "Miter Outer"
-msgstr "Góc Cắt Bên Ngoài"
+msgstr "Góc Vát Bên Ngoài"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:930
 #: source/blender/modifiers/intern/MOD_bevel.cc:392
@@ -164706,7 +164706,7 @@ msgstr "Phần Nghìn ‰"
 #: scripts/startup/bl_ui/space_view3d.py:5370
 msgctxt "Operator"
 msgid "Euro €"
-msgstr ""
+msgstr "Euro €"
 
 #: scripts/startup/bl_ui/space_view3d.py:5371
 msgctxt "Operator"
@@ -166680,7 +166680,7 @@ msgstr "Dặm"
 
 #: source/blender/blenkernel/intern/unit.cc:317
 msgid "Furlongs"
-msgstr ""
+msgstr "Furlongs"
 
 #: source/blender/blenkernel/intern/unit.cc:328
 msgid "Chains"
@@ -166688,7 +166688,7 @@ msgstr "Xích"
 
 #: source/blender/blenkernel/intern/unit.cc:374
 msgid "Thou"
-msgstr ""
+msgstr "Thou"
 
 #: source/blender/blenkernel/intern/unit.cc:452
 msgid "Square Kilometers"
@@ -166942,7 +166942,7 @@ msgstr ""
 #: source/blender/blenkernel/intern/unit.cc:1434
 #: source/blender/blenkernel/intern/unit.cc:1469
 msgid "Kelvin"
-msgstr ""
+msgstr "Kelvin"
 
 #: source/blender/blenkernel/intern/unit.cc:1413
 msgid "Celsius"
@@ -166954,11 +166954,11 @@ msgstr ""
 
 #: source/blender/blenkernel/intern/unit.cc:1492
 msgid "Hertz"
-msgstr ""
+msgstr "Hertz"
 
 #: source/blender/blenkernel/intern/unit.cc:1503
 msgid "Kilohertz"
-msgstr ""
+msgstr "Kilohertz"
 
 #: source/blender/blenkernel/intern/vfont.cc:171
 msgid "fonts"
@@ -170533,7 +170533,7 @@ msgstr "Nhị Thập Diện Cầu Tam Giác Đều"
 #: source/blender/editors/mesh/editmesh_bevel.cc:186
 #: source/blender/editors/mesh/editmesh_bevel.cc:929
 msgid "Profile Shape"
-msgstr "Hình Dạng Mặt Cắt"
+msgstr "Hình Dạng Tiết Diện"
 
 #: source/blender/editors/mesh/editmesh_bevel.cc:195
 msgid "Harden"
@@ -170546,7 +170546,7 @@ msgstr "Bên Ngoài"
 
 #: source/blender/editors/mesh/editmesh_bevel.cc:930
 msgid "Miter Profile Shape"
-msgstr "Hình Dạng Mặt Cắt Góc"
+msgstr "Hình Dạng Tiết Diện Góc Vát"
 
 #: source/blender/editors/mesh/editmesh_bevel.cc:959
 msgid "Intersection Type"
@@ -171056,7 +171056,7 @@ msgstr "Điện Tích"
 #: source/blender/editors/object/object_add.cc:835
 msgctxt "Object"
 msgid "Lennard-Jones"
-msgstr ""
+msgstr "Lennard-Jones"
 
 #: source/blender/editors/object/object_add.cc:837
 msgctxt "Object"
@@ -180579,7 +180579,7 @@ msgstr "Số lượng bản sao quá cao, chúng ta không thể tạo ra số l
 
 #: source/blender/modifiers/intern/MOD_bevel.cc:355
 msgid "Miter Shape"
-msgstr "Hình Dạng của Góc Cắt"
+msgstr "Hình Dạng của Góc Vát"
 
 #: source/blender/modifiers/intern/MOD_boolean.cc:190
 msgid "Cannot execute, intersect only available using exact solver"
@@ -183407,11 +183407,11 @@ msgstr "Đường Cong Tiết Diện"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:26
 msgid "Scale of the profile at each point"
-msgstr "Tỷ lệ của mặt cắt tại mỗi điểm"
+msgstr "Tỷ lệ của tiết diện tại mỗi điểm"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:29
 msgid "If the profile spline is cyclic, fill the ends of the generated mesh with N-gons"
-msgstr "Nếu chốt trục mặt cắt là tuần hoàn (khép kín) thì phủ kín các đầu của khung lưới sinh tạo ra bằng các đa giác (N-gons)"
+msgstr "Nếu chốt trục tiết diện là tuần hoàn (khép kín) thì phủ kín các đầu của khung lưới sinh tạo ra bằng các đa giác (N-gons)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_topology_curve_of_point.cc:12
 #: source/blender/nodes/geometry/nodes/node_geo_curve_topology_points_of_curve.cc:23
@@ -184253,7 +184253,7 @@ msgstr "Số Phân Đoạn của Cạnh nhất định phải ít nhất là 1"
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_cone.cc:107
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_cylinder.cc:104
 msgid "Fill Segments must be at least 1"
-msgstr "Số phân vòng bịt đầu nhất định phải ít nhất là 1"
+msgstr "Số Phân Vòng Bịt Đầu nhất định phải ít nhất là 1"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_cone.cc:29
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_cylinder.cc:28
@@ -187319,12 +187319,12 @@ msgstr "APS-C"
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "APS-C (Canon)"
-msgstr ""
+msgstr "APS-C (Canon)"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "APS-H (Canon)"
-msgstr ""
+msgstr "APS-H (Canon)"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
@@ -187359,27 +187359,27 @@ msgstr "Tương Tự Super 35"
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "Arri Alexa 65"
-msgstr ""
+msgstr "Arri Alexa 65"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "Arri Alexa LF"
-msgstr ""
+msgstr "Arri Alexa LF"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "Arri Alexa Mini & SXT"
-msgstr ""
+msgstr "Arri Alexa Mini & SXT"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "Blackmagic Pocket & Studio"
-msgstr ""
+msgstr "Blackmagic Pocket & Studio"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "Blackmagic Pocket 4K"
-msgstr ""
+msgstr "Blackmagic Pocket 4K"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
@@ -187389,7 +187389,7 @@ msgstr "Blackmagic Pocket 6K"
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "Blackmagic URSA 4.6K"
-msgstr ""
+msgstr "Blackmagic URSA 4.6K"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
@@ -187429,7 +187429,7 @@ msgstr "RED Helium 8K"
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "RED Monstro 8K"
-msgstr ""
+msgstr "RED Monstro 8K"
 
 #. :src: Preset from cloth
 msgid "Cotton"
@@ -187609,11 +187609,11 @@ msgstr "Ogg Theora"
 
 #. :src: Preset from ffmpeg
 msgid "WebM (VP9+Opus)"
-msgstr ""
+msgstr "WebM (VP9+Opus)"
 
 #. :src: Preset from ffmpeg
 msgid "Xvid"
-msgstr ""
+msgstr "Xvid"
 
 #. :src: Preset from fluid
 msgid "Honey"
@@ -187677,11 +187677,11 @@ msgstr "Điểm Ảnh/Mét"
 
 #. :src: Preset from render
 msgid "4K DCI 2160p"
-msgstr ""
+msgstr "4K DCI 2160p"
 
 #. :src: Preset from render
 msgid "4K UHDTV 2160p"
-msgstr ""
+msgstr "4K UHDTV 2160p"
 
 #. :src: Preset from render
 msgid "4K UW 1600p"
@@ -187689,31 +187689,31 @@ msgstr "4K UW 1600p"
 
 #. :src: Preset from render
 msgid "DVCPRO HD 1080p"
-msgstr ""
+msgstr "DVCPRO HD 1080p"
 
 #. :src: Preset from render
 msgid "DVCPRO HD 720p"
-msgstr ""
+msgstr "DVCPRO HD 720p"
 
 #. :src: Preset from render
 msgid "HDTV 1080p"
-msgstr ""
+msgstr "HDTV 1080p"
 
 #. :src: Preset from render
 msgid "HDTV 720p"
-msgstr ""
+msgstr "HDTV 720p"
 
 #. :src: Preset from render
 msgid "HDV 1080p"
-msgstr ""
+msgstr "HDV 1080p"
 
 #. :src: Preset from render
 msgid "HDV NTSC 1080p"
-msgstr ""
+msgstr "HDV NTSC 1080p"
 
 #. :src: Preset from render
 msgid "HDV PAL 1080p"
-msgstr ""
+msgstr "HDV PAL 1080p"
 
 #. :src: Preset from render
 msgid "TV NTSC 16:9"
@@ -187745,7 +187745,7 @@ msgstr "4:3 trong 16:9"
 
 #. :src: Preset from text_editor
 msgid "Visual Studio Code"
-msgstr ""
+msgstr "Visual Studio Code"
 
 #. :src: Preset from tracking_settings
 msgid "Blurry Footage"
@@ -189531,7 +189531,7 @@ msgstr "Khóa xoay chiều theo trục giữa các đầu đường cong"
 
 #. :src: Asset description from file procedural_hair_node_assets.blend
 msgid "Sets the radius attribute of hair curves according to a profile shape"
-msgstr "Đặt thuộc tính bán kính của đường cong tóc theo hình dạng mặt cắt"
+msgstr "Đặt thuộc tính bán kính của đường cong tóc theo hình dạng tiết diện"
 
 #. :src: Socket name from node group Set Hair Curve Profile, file procedural_hair_node_assets.blend
 msgid "Replace Radius"

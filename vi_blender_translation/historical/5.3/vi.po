@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.3.0 Alpha (b'2cef5b8c951a')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 07:47+0000\n"
-"PO-Revision-Date: 2026-11-07 20:59+0000\n"
+"PO-Revision-Date: 2026-11-07 23:30+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -10030,7 +10030,7 @@ msgstr "Tay cầm 1 được chọn"
 
 #. :src: bpy.types.BezierSplinePoint.select_left_handle
 msgid "Handle 1 selection status"
-msgstr "Trạng thái chọn tay cầm 1"
+msgstr "Trạng thái chọn Tay Cầm 1"
 
 #. :src: bpy.types.BezierSplinePoint.select_right_handle
 #. :src: bpy.types.Keyframe.select_right_handle
@@ -10039,7 +10039,7 @@ msgstr "Tay cầm 2 được chọn"
 
 #. :src: bpy.types.BezierSplinePoint.select_right_handle
 msgid "Handle 2 selection status"
-msgstr "Trạng thái chọn tay cầm 2"
+msgstr "Trạng thái chọn Tay Cầm 2"
 
 #. :src: bpy.types.BezierSplinePoint.tilt
 #. :src: bpy.types.CURVE_OT_extrude.mode:'TILT'
@@ -22232,7 +22232,7 @@ msgstr "Kiểu dữ liệu Quaternion, ảnh hưởng đến xoay chiều"
 
 #. :src: bpy.types.GeometryAttributeConstraint.data_type:'FLOAT4X4'
 msgid "4x4 Matrix data type, affects transform"
-msgstr "Kiểu dữ liệu Ma trận 4x4, ảnh hưởng đến biến hóa"
+msgstr "Kiểu dữ liệu Ma Trận 4x4, ảnh hưởng đến biến hóa"
 
 #. :src: bpy.types.GeometryAttributeConstraint.domain
 #. :src: bpy.types.FluidDomainSettings.domain_type
@@ -24754,11 +24754,11 @@ msgstr "Bán Kính"
 
 #. :src: bpy.types.CurveProfile
 msgid "Profile Path editor used to build a profile path"
-msgstr "Trình biên soạn Đường Dẫn Mặt Cắt Ngang sử dụng để xây dựng một đường dẫn mặt cắt"
+msgstr "Trình biên soạn Đường Dẫn Tiết Diện sử dụng để xây dựng một đường dẫn tiết diện"
 
 #. :src: bpy.types.CurveProfile.points
 msgid "Profile control points"
-msgstr "Điểm điều khiển mặt cắt ngang"
+msgstr "Điểm điều khiển tiết diện"
 
 #. :src: bpy.types.CurveProfile.preset
 msgctxt "Mesh"
@@ -24778,7 +24778,7 @@ msgstr "Đường Vòng Hỗ Trợ"
 
 #. :src: bpy.types.CurveProfile.preset:'SUPPORTS'
 msgid "Loops on each side of the profile"
-msgstr "Các vòng cạnh ở mỗi bên của mặt cắt ngang"
+msgstr "Các vòng cạnh ở mỗi bên của tiết diện"
 
 #. :src: bpy.types.CurveProfile.preset:'CORNICE'
 #: source/blender/editors/interface/templates/interface_template_curve_profile.cc:51
@@ -24851,7 +24851,7 @@ msgstr "Lấy mẫu các cạnh với tay cầm véctơ"
 
 #. :src: bpy.types.CurveProfilePoint
 msgid "Point of a path used to define a profile"
-msgstr "Điểm của một đường dẫn sử dụng để định nghĩa một mặt cắt"
+msgstr "Điểm của một đường dẫn sử dụng để định nghĩa một tiết diện"
 
 #. :src: bpy.types.CurveProfilePoint.handle_type_1
 msgid "First Handle Type"
@@ -24887,11 +24887,11 @@ msgstr "Trạng thái lựa chọn của điểm trên đường dẫn"
 
 #. :src: bpy.types.CurveProfilePoints
 msgid "Profile Point"
-msgstr "Điểm Mặt Cắt"
+msgstr "Điểm Tiết Diện"
 
 #. :src: bpy.types.CurveProfilePoints
 msgid "Collection of Profile Points"
-msgstr "Bộ Sưu Tập các Điểm của Mặt Cắt"
+msgstr "Bộ Sưu Tập các Điểm của Tiết Diện"
 
 #. :src: bpy.types.CurveSlice
 msgid "Curve Slice"
@@ -41979,11 +41979,11 @@ msgstr "Tên đối tượng Đường Cong xác định hình dạng bo vát"
 #. :src: bpy.types.Curve.bevel_profile
 #. :src: bpy.types.BevelModifier.custom_profile
 msgid "Custom Profile Path"
-msgstr "Đường Dẫn Mặt Cắt Tùy Chỉnh"
+msgstr "Đường Dẫn Tiết Diện Tùy Chỉnh"
 
 #. :src: bpy.types.Curve.bevel_profile
 msgid "The path for the curve's custom profile"
-msgstr "Đường dẫn cho mặt cắt tùy chọn"
+msgstr "Đường dẫn cho tiết diện tùy chọn"
 
 #. :src: bpy.types.Curve.bevel_resolution
 msgid "Bevel Resolution"
@@ -50239,7 +50239,7 @@ msgstr "Toàn Bộ các Bộ Khóa"
 
 #. :src: bpy.types.Scene.keying_sets_all
 msgid "All Keying Sets available for use (Builtins and Absolute Keying Sets for this Scene)"
-msgstr "Toàn bộ các Bộ Khóa có thể sử dụng (Những Bộ Cài Sẵn và những Bộ Khóa Tuyệt Đối dành cho Cảnh này)"
+msgstr "Toàn Bộ các Bộ Khóa có thể sử dụng (Những Bộ Cài Sẵn và những Bộ Khóa Tuyệt Đối dành cho Cảnh này)"
 
 #. :src: bpy.types.Scene.lock_frame_selection_to_range
 msgid "Lock Frame Selection"
@@ -50448,7 +50448,7 @@ msgstr "Rà Quét Âm Thanh"
 
 #. :src: bpy.types.Scene.use_audio_scrub
 msgid "Play audio from Sequence Editor while scrubbing"
-msgstr "Chơi âm thanh trong khi rà quét (tua) trong trình phối hình"
+msgstr "Chơi âm thanh trong khi rà quét (tua) trong Trình Phối Hình"
 
 #. :src: bpy.types.Scene.use_custom_simulation_range
 msgid "Custom Simulation Range"
@@ -51314,7 +51314,7 @@ msgstr "Perlin Gốc"
 #. :src: bpy.types.StucciTexture.noise_basis:'ORIGINAL_PERLIN'
 #. :src: bpy.types.WoodTexture.noise_basis:'ORIGINAL_PERLIN'
 msgid "Noise algorithm - Original Perlin: Smooth interpolated noise"
-msgstr "Thuật toán tạo nhiễu - Perlin gốc: Nhiễu nội suy mịn màng"
+msgstr "Thuật toán tạo nhiễu - Perlin Gốc: Nhiễu nội suy mịn màng"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'IMPROVED_PERLIN'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'IMPROVED_PERLIN'
@@ -51334,7 +51334,7 @@ msgstr "Perlin Cải Tiến"
 #. :src: bpy.types.StucciTexture.noise_basis:'IMPROVED_PERLIN'
 #. :src: bpy.types.WoodTexture.noise_basis:'IMPROVED_PERLIN'
 msgid "Noise algorithm - Improved Perlin: Smooth interpolated noise"
-msgstr "Thuật toán tạo nhiễu - Perlin cải tiến: Nhiễu nội suy mịn màng"
+msgstr "Thuật toán tạo nhiễu - Perlin Cải Tiến: Nhiễu nội suy mịn màng"
 
 #. :src: bpy.types.CloudsTexture.noise_basis:'VORONOI_F1'
 #. :src: bpy.types.DistortedNoiseTexture.noise_basis:'VORONOI_F1'
@@ -62569,7 +62569,7 @@ msgstr "Đinh Vít"
 #. :src: bpy.types.Modifier.type:'SCREW'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'SCREW'
 msgid "Lathe around an axis, treating the input mesh as a profile"
-msgstr "Tiện quanh một trục, coi khung lưới cung cấp như một hình khuôn/mặt cắt"
+msgstr "Tiện quanh một trục, coi khung lưới cung cấp như một hình khuôn/tiết diện"
 
 #. :src: bpy.types.Modifier.type:'SKIN'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'SKIN'
@@ -63325,7 +63325,7 @@ msgstr "Bo vát các cạnh có góc độ cao hơn giá trị góc độ này"
 
 #. :src: bpy.types.BevelModifier.custom_profile
 msgid "The path for the custom profile"
-msgstr "Đường dẫn cho mặt cắt tùy chỉnh"
+msgstr "Đường dẫn cho tiết diện tùy chỉnh"
 
 #. :src: bpy.types.BevelModifier.edge_weight
 msgid "Edge Weight"
@@ -63453,17 +63453,17 @@ msgstr "Chỉ số nguyên vật liệu của các mặt được sinh tạo, -1
 #. :src: bpy.types.BevelModifier.miter_inner
 #. :src: bpy.types.MESH_OT_bevel.miter_inner
 msgid "Inner Miter"
-msgstr "Góc Cắt Bên Trong"
+msgstr "Góc Vát Bên Trong"
 
 #. :src: bpy.types.BevelModifier.miter_inner
 #. :src: bpy.types.MESH_OT_bevel.miter_inner
 msgid "Pattern to use for inside of miters"
-msgstr "Kiểu mẫu sử dụng cho các góc cắt bên trong"
+msgstr "Kiểu mẫu sử dụng cho các góc vát bên trong"
 
 #. :src: bpy.types.BevelModifier.miter_inner:'MITER_SHARP'
 #. :src: bpy.types.MESH_OT_bevel.miter_inner:'SHARP'
 msgid "Inside of miter is sharp"
-msgstr "Đường cắt góc bên trong là sắc nhọn"
+msgstr "Góc vát bên trong là sắc nhọn"
 
 #. :src: bpy.types.BevelModifier.miter_inner:'MITER_ARC'
 #. :src: bpy.types.BevelModifier.miter_outer:'MITER_ARC'
@@ -63483,22 +63483,22 @@ msgstr "Đường Cung"
 #. :src: bpy.types.BevelModifier.miter_inner:'MITER_ARC'
 #. :src: bpy.types.MESH_OT_bevel.miter_inner:'ARC'
 msgid "Inside of miter is arc"
-msgstr "Đường cắt góc bên trong là vòng cung"
+msgstr "Góc vát bên trong là vòng cung"
 
 #. :src: bpy.types.BevelModifier.miter_outer
 #. :src: bpy.types.MESH_OT_bevel.miter_outer
 msgid "Outer Miter"
-msgstr "Góc Cắt Bên Ngoài"
+msgstr "Góc Vát Bên Ngoài"
 
 #. :src: bpy.types.BevelModifier.miter_outer
 #. :src: bpy.types.MESH_OT_bevel.miter_outer
 msgid "Pattern to use for outside of miters"
-msgstr "Kiểu mẫu sử dụng cho các đường cắt góc ngoài"
+msgstr "Kiểu mẫu sử dụng cho các góc vát bên ngoài"
 
 #. :src: bpy.types.BevelModifier.miter_outer:'MITER_SHARP'
 #. :src: bpy.types.MESH_OT_bevel.miter_outer:'SHARP'
 msgid "Outside of miter is sharp"
-msgstr "Đường cắt góc bên ngoài là sắc nhọn"
+msgstr "Góc vát bên ngoài là sắc nhọn"
 
 #. :src: bpy.types.BevelModifier.miter_outer:'MITER_PATCH'
 #. :src: bpy.types.MESH_OT_bevel.miter_outer:'PATCH'
@@ -63508,12 +63508,12 @@ msgstr "Chắp Vá"
 #. :src: bpy.types.BevelModifier.miter_outer:'MITER_PATCH'
 #. :src: bpy.types.MESH_OT_bevel.miter_outer:'PATCH'
 msgid "Outside of miter is squared-off patch"
-msgstr "Đường cắt góc bên ngoài là miếng vá được làm vuông đi"
+msgstr "Góc vát bên ngoài là miếng vá được làm vuông đi"
 
 #. :src: bpy.types.BevelModifier.miter_outer:'MITER_ARC'
 #. :src: bpy.types.MESH_OT_bevel.miter_outer:'ARC'
 msgid "Outside of miter is arc"
-msgstr "Đường cắt góc bên ngoài là vòng cung"
+msgstr "Góc vát bên ngoài là vòng cung"
 
 #. :src: bpy.types.BevelModifier.offset_type
 #. :src: bpy.types.MESH_OT_bevel.offset_type
@@ -63557,13 +63557,13 @@ msgstr "Lượng là khoảng cách tuyệt đối dọc theo cạnh kề bên"
 
 #. :src: bpy.types.BevelModifier.profile
 msgid "The profile shape (0.5 = round)"
-msgstr "Hình dạng mặt cắt (0.5 = tròn)"
+msgstr "Hình dạng tiết diện (0.5 = tròn)"
 
 #. :src: bpy.types.BevelModifier.profile_type
 #. :src: bpy.types.MESH_OT_bevel.profile_type
 #: source/blender/editors/mesh/editmesh_bevel.cc:240
 msgid "Profile Type"
-msgstr "Thể Loại Mặt Cắt"
+msgstr "Kiểu Tiết Diện"
 
 #. :src: bpy.types.BevelModifier.profile_type
 #. :src: bpy.types.MESH_OT_bevel.profile_type
@@ -63591,7 +63591,7 @@ msgstr "Số lượng phân đoạn để làm cong các cạnh/điểm đỉnh"
 
 #. :src: bpy.types.BevelModifier.spread
 msgid "Spread distance for inner miter arcs"
-msgstr "Khoảng cách lan tỏa của các vòng cung cho đường cắt góc bên trong"
+msgstr "Khoảng cách lan tỏa của các vòng cung cho góc vát bên trong"
 
 #. :src: bpy.types.BevelModifier.use_clamp_overlap
 #. :src: bpy.types.MESH_OT_bevel.clamp_overlap
@@ -63646,7 +63646,7 @@ msgstr "Lấp kín theo kiểu mẫu mặc định"
 
 #. :src: bpy.types.BevelModifier.vmesh_method:'CUTOFF'
 msgid "A cut-off at the end of each profile before the intersection"
-msgstr "Cắt bỏ tại đầu cuối của mỗi mặt cắt trước điểm giao cắt"
+msgstr "Cắt bỏ tại đầu cuối của mỗi tiết diện trước điểm giao cắt"
 
 #. :src: bpy.types.BevelModifier.width
 #. :src: bpy.types.MESH_OT_bevel.offset
@@ -70459,7 +70459,7 @@ msgstr "Những điểm đỉnh nào sẽ bị tác động"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'ALL'
 msgid "Affect all vertices (might add some to VGroup A)"
-msgstr "Ảnh hưởng toàn bộ các điểm đỉnh (có thể thêm một số vào nhóm điểm đỉnh A)"
+msgstr "Ảnh hưởng toàn bộ các điểm đỉnh (có thể thêm một số vào Nhóm Điểm Đỉnh A)"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'A'
 msgid "VGroup A"
@@ -70467,7 +70467,7 @@ msgstr "Nhóm Điểm Đỉnh A"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'A'
 msgid "Affect vertices in VGroup A"
-msgstr "Ảnh hưởng các điểm đỉnh trong nhóm điểm đỉnh A"
+msgstr "Ảnh hưởng các điểm đỉnh trong Nhóm Điểm Đỉnh A"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'B'
 msgid "VGroup B"
@@ -70475,7 +70475,7 @@ msgstr "Nhóm Điểm Đỉnh B"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'B'
 msgid "Affect vertices in VGroup B (might add some to VGroup A)"
-msgstr "Ảnh hưởng toàn bộ các điểm đỉnh trong nhóm B (có thể thêm một số vào nhóm điểm đỉnh A)"
+msgstr "Ảnh hưởng toàn bộ các điểm đỉnh trong nhóm B (có thể thêm một số vào Nhóm Điểm Đỉnh A)"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'OR'
 msgid "VGroup A or B"
@@ -70483,7 +70483,7 @@ msgstr "Nhóm Điểm Đỉnh A hoặc B"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'OR'
 msgid "Affect vertices in at least one of both VGroups (might add some to VGroup A)"
-msgstr "Ảnh hưởng các điểm đỉnh trong ít nhất một trong hai nhóm (có thể thêm một số vào nhóm điểm đỉnh A)"
+msgstr "Ảnh hưởng các điểm đỉnh trong ít nhất một trong hai nhóm (có thể thêm một số vào Nhóm Điểm Đỉnh A)"
 
 #. :src: bpy.types.VertexWeightMixModifier.mix_set:'AND'
 msgid "VGroup A and B"
@@ -72521,7 +72521,7 @@ msgstr "Dải NLA"
 
 #. :src: bpy.types.NlaStrip.strips
 msgid "NLA Strips that this strip acts as a container for (if it is of type Meta)"
-msgstr "Các dải NLA mà dải này đóng vai trò làm vùng chứa cho chúng (nếu nó thuộc loại Siêu Dải (Meta))"
+msgstr "Các Dải NLA mà dải này đóng vai trò làm vùng chứa cho chúng (nếu nó thuộc loại Siêu Dải (Meta))"
 
 #. :src: bpy.types.NlaStrip.type
 msgid "Type of NLA Strip"
@@ -73249,11 +73249,11 @@ msgstr "Giữ Chỗ"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.layer_name
 msgid "Cryptomatte Layer"
-msgstr "Tầng Lớp Vẽ Lồng Bí Mật"
+msgstr "Tầng Lớp Lồng Bí Mật"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.layer_name
 msgid "What Cryptomatte layer is used"
-msgstr "Tầng lớp vẽ lồng bí mật nào được sử dụng"
+msgstr "Tầng Lớp Lồng Bí Mật nào được sử dụng"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.layer_name:'CryptoObject'
 msgid "Use Object layer"
@@ -73269,15 +73269,15 @@ msgstr "Sử Dụng Tầng Lớp Tài Sản"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.source
 msgid "Where the Cryptomatte passes are loaded from"
-msgstr "Nơi các lượt lớp vẽ lồng bí mật được nạp vào"
+msgstr "Nơi các lượt Lớp Lồng Bí Mật được nạp vào"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.source:'RENDER'
 msgid "Use Cryptomatte passes from a render"
-msgstr "Sử dụng các lượt Lớp Vẽ Lồng Bí Mật từ một kết xuất"
+msgstr "Sử dụng các lượt Lớp Lồng Bí Mật từ một kết xuất"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.source:'IMAGE'
 msgid "Use Cryptomatte passes from an image"
-msgstr "Sử dụng các lượt Lớp Vẽ Lồng Bí Mật từ một hình ảnh"
+msgstr "Sử dụng các lượt Lớp Lồng Bí Mật từ một hình ảnh"
 
 #. :src: bpy.types.CompositorNodeCryptomatteV2.use_auto_refresh
 #. :src: bpy.types.CompositorNodeImage.use_auto_refresh
@@ -79922,7 +79922,7 @@ msgstr "Ánh xạ pháp tuyến không gian thế giới, thích hợp với qu�
 
 #. :src: bpy.types.ShaderNodeNormalMap.uv_map
 msgid "UV Map for tangent space maps"
-msgstr "Ánh xạ UV cho các ánh xạ không gian tiếp tuyến"
+msgstr "Ánh Xạ UV cho các ánh xạ không gian tiếp tuyến"
 
 #. :src: bpy.types.ShaderNodeObjectInfo
 msgid "Retrieve information about the object instance"
@@ -80194,7 +80194,7 @@ msgstr "Tiếp tuyến từ ánh xạ UV"
 
 #. :src: bpy.types.ShaderNodeTangent.uv_map
 msgid "UV Map for tangent generated from UV"
-msgstr "Ánh xạ UV cho tiếp tuyến được sinh tạo từ UV"
+msgstr "Ánh Xạ UV cho tiếp tuyến được sinh tạo từ UV"
 
 #. :src: bpy.types.ShaderNodeTexBrick
 msgid "Brick Texture"
@@ -86381,7 +86381,7 @@ msgstr "Thao Tác: Trình Đơn Rẻ Quạt Liệt Kê (Enum)"
 
 #. :src: bpy.types.WM_OT_operator_preset_add
 msgid "Add or remove an Operator Preset"
-msgstr "Thêm hay xóa một sắp đặt sẵn của Thao Tác"
+msgstr "Thêm hay xóa một Sắp Đặt Sẵn của Thao Tác"
 
 #. :src: bpy.types.WM_OT_operator_preset_add
 msgctxt "Operator"
@@ -104879,7 +104879,7 @@ msgstr "Phương pháp để xác định kích thước của cạnh vát/bo v�
 
 #. :src: bpy.types.MESH_OT_bevel.profile
 msgid "Controls profile shape (0.5 = round)"
-msgstr "Điều khiển hình dạng mặt cắt (0.5 = tròn)"
+msgstr "Điều khiển hình dạng tiết diện (0.5 = tròn)"
 
 #. :src: bpy.types.MESH_OT_bevel.release_confirm
 #. :src: bpy.types.MESH_OT_inset.release_confirm
@@ -104920,7 +104920,7 @@ msgstr "Số phân đoạn của cạnh cong"
 
 #. :src: bpy.types.MESH_OT_bevel.spread
 msgid "Amount to spread arcs for arc inner miters"
-msgstr "Mức lan tỏa các vòng cung cho góc cắt bên trong kiểu Đường Cung"
+msgstr "Mức lan tỏa các vòng cung cho góc vát bên trong kiểu Đường Cung"
 
 #. :src: bpy.types.MESH_OT_bevel.vmesh_method
 msgid "The method to use to create meshes at intersections"
@@ -104928,7 +104928,7 @@ msgstr "Phương pháp sử dụng để kiến tạo khung lưới tại các �
 
 #. :src: bpy.types.MESH_OT_bevel.vmesh_method:'CUTOFF'
 msgid "A cutoff at each profile's end before the intersection"
-msgstr "Cắt bỏ tại đầu cuối của mặt cắt, trước khi giao cắt"
+msgstr "Cắt bỏ tại đầu cuối của tiết diện, trước khi giao cắt"
 
 #. :src: bpy.types.MESH_OT_bisect
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_MESH', 'builtin.bisect'
@@ -105041,17 +105041,17 @@ msgstr "Hệ Số Hợp Nhất"
 #. :src: bpy.types.MESH_OT_subdivide_edgering.profile_shape
 msgctxt "Curve"
 msgid "Profile Shape"
-msgstr "Hình Dạng Mặt Cắt"
+msgstr "Hình Dạng Tiết Diện"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.profile_shape
 #. :src: bpy.types.MESH_OT_subdivide_edgering.profile_shape
 msgid "Shape of the profile"
-msgstr "Hình dạng của mặt cắt"
+msgstr "Hình dạng của tiết diện"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.profile_shape_factor
 #. :src: bpy.types.MESH_OT_subdivide_edgering.profile_shape_factor
 msgid "Profile Factor"
-msgstr "Hệ Số Mặt Cắt"
+msgstr "Hệ Số Tiết Diện"
 
 #. :src: bpy.types.MESH_OT_bridge_edge_loops.profile_shape_factor
 #. :src: bpy.types.MESH_OT_subdivide_edgering.profile_shape_factor
@@ -155542,11 +155542,11 @@ msgstr "Điêu Khắc Đường Cong"
 
 #. :src: bpy.types.ToolSettings.custom_bevel_profile_preset
 msgid "Curve Profile Widget"
-msgstr "Thành Tố về Mặt Cắt Đường Cong"
+msgstr "Thành Tố về Tiết Diện Đường Cong"
 
 #. :src: bpy.types.ToolSettings.custom_bevel_profile_preset
 msgid "Used for defining a profile's path"
-msgstr "Sử dụng để định nghĩa một đường dẫn mặt cắt"
+msgstr "Sử dụng để định nghĩa một đường dẫn tiết diện"
 
 #. :src: bpy.types.ToolSettings.double_threshold
 msgid "Threshold distance for Auto Merge"
@@ -158238,7 +158238,7 @@ msgstr "Các lượt về Z, Chỉ Số, pháp tuyến, UV, và vectơ chỉ b�
 
 #. :src: bpy.types.ViewLayer.pass_cryptomatte_depth
 msgid "Cryptomatte Levels"
-msgstr "Số Tầng Phân của Lớp Vẽ Lồng Bí Mật"
+msgstr "Số Tầng Phân của Lớp Lồng Bí Mật"
 
 #. :src: bpy.types.ViewLayer.pass_cryptomatte_depth
 msgid "Sets how many unique objects can be distinguished per pixel"
@@ -158258,15 +158258,15 @@ msgstr "Kết xuất các nét vẽ cách điệu trong Tầng Lớp này"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_accurate
 msgid "Cryptomatte Accurate"
-msgstr "Lớp Vẽ Lồng Bí Mật Chính Xác"
+msgstr "Lớp Lồng Bí Mật Chính Xác"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_accurate
 msgid "Generate a more accurate cryptomatte pass"
-msgstr "Sinh tạo lượt lớp vẽ lồng bí mật (cryptomatte pass) chính xác hơn"
+msgstr "Sinh tạo lượt Lớp Lồng Bí Mật (cryptomatte pass) chính xác hơn"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_asset
 msgid "Cryptomatte Asset"
-msgstr "Tài Sản của Lớp Vẽ Lồng Bí Mật"
+msgstr "Tài Sản của Lớp Lồng Bí Mật"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_asset
 msgid "Render cryptomatte asset pass, for isolating groups of objects with the same parent"
@@ -158274,19 +158274,19 @@ msgstr "Kết xuất lượt Cryptomatte về tài sản để cô lập các nh
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_material
 msgid "Cryptomatte Material"
-msgstr "Nguyên Vật Liệu của Lớp Vẽ Lồng Bí Mật"
+msgstr "Nguyên Vật Liệu của Lớp Lồng Bí Mật"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_material
 msgid "Render cryptomatte material pass, for isolating materials in compositing"
-msgstr "Kết xuất lượt về nguyên vật liệu của Lớp Vẽ Lồng Bí Mật (cryptomatte material), hòng để biệt riêng các nguyên vật liệu trong quá trình tổng hợp"
+msgstr "Kết xuất lượt về nguyên vật liệu của Lớp Lồng Bí Mật (cryptomatte material), hòng để biệt riêng các nguyên vật liệu trong quá trình tổng hợp"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_object
 msgid "Cryptomatte Object"
-msgstr "Đối Tượng Lớp Vẽ Lồng Bí Mật"
+msgstr "Đối Tượng Lớp Lồng Bí Mật"
 
 #. :src: bpy.types.ViewLayer.use_pass_cryptomatte_object
 msgid "Render cryptomatte object pass, for isolating objects in compositing"
-msgstr "Kết xuất lượt về đối tượng lớp vẽ lồng bí mật, hòng để biệt lập các đối tượng trong quá trình tổng hợp"
+msgstr "Kết xuất lượt về đối tượng Lớp Lồng Bí Mật, hòng để biệt lập các đối tượng trong quá trình tổng hợp"
 
 #. :src: bpy.types.ViewLayer.use_pass_grease_pencil
 msgid "Deliver Grease Pencil render result in a separate pass"
@@ -161341,11 +161341,11 @@ msgstr "Giá Trị đổi dịch chuyển"
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'VALUE_PROFILE'
 msgctxt "WindowManager"
 msgid "Change Profile"
-msgstr "Thay Đổi Mặt Cắt"
+msgstr "Thay Đổi Tiết Diện"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'VALUE_PROFILE'
 msgid "Value changes profile"
-msgstr "Giá trị đổi mặt cắt"
+msgstr "Giá trị đổi tiết diện"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'VALUE_SEGMENTS'
 msgctxt "WindowManager"
@@ -161431,25 +161431,25 @@ msgstr "Bật/tắt cờ hiệu đánh dấu/xóa dấu sắc nhọn"
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'OUTER_MITER_CHANGE'
 msgctxt "WindowManager"
 msgid "Change Outer Miter"
-msgstr "Đổi Góc Cắt Bên Ngoài"
+msgstr "Đổi Góc Vát Bên Ngoài"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'OUTER_MITER_CHANGE'
 msgid "Cycle through outer miter kinds"
-msgstr "Luân chuyển qua các kiểu góc cắt bên ngoài"
+msgstr "Luân chuyển qua các kiểu góc vát bên ngoài"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'INNER_MITER_CHANGE'
 msgctxt "WindowManager"
 msgid "Change Inner Miter"
-msgstr "Đổi Góc Cắt Bên Trong"
+msgstr "Đổi Góc Vát Bên Trong"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'INNER_MITER_CHANGE'
 msgid "Cycle through inner miter kinds"
-msgstr "Luân chuyển qua các kiểu góc cắt bên trong"
+msgstr "Luân chuyển qua các kiểu góc vát bên trong"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'PROFILE_TYPE_CHANGE'
 msgctxt "WindowManager"
 msgid "Cycle through profile types"
-msgstr "Luân chuyển qua các kiểu mặt cắt"
+msgstr "Luân chuyển qua các kiểu tiết diện"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'VERTEX_MESH_CHANGE'
 msgctxt "WindowManager"
@@ -163744,7 +163744,7 @@ msgstr "Cần phải có kết nối Internet để cài đặt và cập nhật
 #: scripts/addons_core/bl_pkg/bl_extension_ui.py:1233
 #: scripts/startup/bl_ui/space_userpref.py:2778
 msgid "You can adjust this later from \"System\" preferences."
-msgstr "Bạn có thể điều chỉnh cái này sau trong các cài đặt sở thích \"Hệ thống\"."
+msgstr "Bạn có thể điều chỉnh cái này sau trong các cài đặt sở thích \"Hệ Thống\"."
 
 #: scripts/addons_core/bl_pkg/bl_extension_ui.py:1834
 #: scripts/addons_core/bl_pkg/bl_extension_ui.py:1854
@@ -166999,7 +166999,7 @@ msgstr "Đối tượng {!r} đã có một hệ thống hạt"
 #. :src: Asset name from file procedural_hair_node_assets.blend
 #: scripts/startup/bl_operators/object_quick_effects.py:189
 msgid "Set Hair Curve Profile"
-msgstr "Đặt Mặt Cắt Đường Cong Tóc"
+msgstr "Đặt Tiết Diện Đường Cong Tóc"
 
 #. :src: Asset name from file procedural_hair_node_assets.blend
 #: scripts/startup/bl_operators/object_quick_effects.py:193
@@ -172859,7 +172859,7 @@ msgstr ""
 #: source/blender/editors/mesh/editmesh_bevel.cc:1027
 #: source/blender/modifiers/intern/MOD_bevel.cc:401
 msgid "Miter Outer"
-msgstr "Góc Cắt Bên Ngoài"
+msgstr "Góc Vát Bên Ngoài"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1015
 #: source/blender/modifiers/intern/MOD_bevel.cc:414
@@ -181743,7 +181743,7 @@ msgstr "Đặt Mặt Cắt Đường Cong Tóc"
 #: source/blender/editors/interface/templates/interface_template_curve_profile.cc:123
 msgctxt "Operator"
 msgid "Reset Profile"
-msgstr "Hoàn Lại Mặt Cắt"
+msgstr "Hoàn Lại Tiết Diện"
 
 #: source/blender/editors/interface/templates/interface_template_grease_pencil_layer_tree.cc:89
 #, python-brace-format
@@ -182630,7 +182630,7 @@ msgstr "Nhị Thập Diện Cầu Tam Giác Đều"
 #: source/blender/editors/mesh/editmesh_bevel.cc:209
 #: source/blender/editors/mesh/editmesh_bevel.cc:1007
 msgid "Profile Shape"
-msgstr "Hình Dạng Mặt Cắt"
+msgstr "Hình Dạng Tiết Diện"
 
 #: source/blender/editors/mesh/editmesh_bevel.cc:199
 msgid "Precision mode"
@@ -182647,7 +182647,7 @@ msgstr "Bên Ngoài"
 
 #: source/blender/editors/mesh/editmesh_bevel.cc:1008
 msgid "Miter Profile Shape"
-msgstr "Hình Dạng Mặt Cắt Góc"
+msgstr "Hình Dạng Tiết Diện Góc Vát"
 
 #: source/blender/editors/mesh/editmesh_bevel.cc:1020
 msgid "Seams"
@@ -184714,7 +184714,7 @@ msgstr "Nhóm Điểm Đỉnh đang hoạt động"
 
 #: source/blender/editors/object/object_vgroup.cc:741
 msgid "All Vertex Groups assigned to Selection"
-msgstr "Toàn bộ các Nhóm Điểm Đỉnh được ấn định cho vùng Lựa Chọn"
+msgstr "Toàn Bộ các Nhóm Điểm Đỉnh được ấn định cho vùng Lựa Chọn"
 
 #: source/blender/editors/object/object_vgroup.cc:746
 msgid "All Vertex Groups assigned to Deform Bones"
@@ -194354,7 +194354,7 @@ msgstr "Số lượng bản sao quá cao, chúng ta không thể tạo ra số l
 
 #: source/blender/modifiers/intern/MOD_bevel.cc:378
 msgid "Miter Shape"
-msgstr "Hình Dạng của Góc Cắt"
+msgstr "Hình Dạng của Góc Vát"
 
 #: source/blender/modifiers/intern/MOD_boolean.cc:182
 msgid "Cannot execute, intersect only available using exact solver"
@@ -195831,7 +195831,7 @@ msgstr "Đặt các vùng bên ngoài vùng cắt xén thành trong suốt thay 
 
 #: source/blender/nodes/composite/nodes/node_composite_cryptomatte.cc:624
 msgid "The Cryptomatte node in render mode is only supported for scene compositing"
-msgstr "Nút Lớp Vẽ Lồng Bí Mật ở chế độ kết xuất chỉ được hỗ trợ cho quá trình tổng hợp cảnh mà thôi"
+msgstr "Nút Lớp Lồng Bí Mật ở chế độ kết xuất chỉ được hỗ trợ cho quá trình tổng hợp cảnh mà thôi"
 
 #: source/blender/nodes/composite/nodes/node_composite_cryptomatte.cc:643
 #: source/blender/nodes/composite/nodes/node_composite_render_layers.cc:280
@@ -198076,16 +198076,16 @@ msgstr "Đường Cong Tiết Diện"
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:41
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:42
 msgid "Miter Scale"
-msgstr "Tỷ lệ góc cắt"
+msgstr "Tỷ Lệ Góc Vát"
 
 #. :src: Socket name from node group Curve to Tube, file geometry_nodes_essentials.blend
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:47
 msgid "Miter Scale Limit"
-msgstr "Giới hạn tỷ lệ góc cắt"
+msgstr "Giới Hạn Tỷ Lệ Góc Vát"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:27
 msgid "Curve to convert to a mesh using the given profile"
-msgstr "Đường cong để chuyển đổi thành khung lưới dựa trên mặt cắt đã cho"
+msgstr "Đường cong để chuyển đổi thành khung lưới dựa trên tiết diện đã cho"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:31
 msgid "Curves that are swept along the main curve"
@@ -198093,11 +198093,11 @@ msgstr "Các đường cong (mặt cắt) được vẽ dọc theo đường con
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:36
 msgid "Scale of the profile at each point"
-msgstr "Tỷ lệ của mặt cắt tại mỗi điểm"
+msgstr "Tỷ lệ của tiết diện tại mỗi điểm"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:38
 msgid "If the profile spline is cyclic, fill the ends of the generated mesh with N-gons"
-msgstr "Nếu chốt trục mặt cắt là tuần hoàn (khép kín) thì phủ kín các đầu của khung lưới sinh tạo ra bằng các đa giác (N-gons)"
+msgstr "Nếu chốt trục tiết diện là tuần hoàn (khép kín) thì phủ kín các đầu của khung lưới sinh tạo ra bằng các đa giác (N-gons)"
 
 #. :src: Socket description from node group Curve to Tube, file geometry_nodes_essentials.blend
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:44
@@ -198107,7 +198107,7 @@ msgstr "Thay đổi tỷ lệ đường viền dọc theo trục uốn cong củ
 #. :src: Socket description from node group Curve to Tube, file geometry_nodes_essentials.blend
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:52
 msgid "Angle at which the miter scale stops increasing"
-msgstr "Góc mà tại đó thang đo góc cắt ngừng tăng"
+msgstr "Góc mà tại đó tỷ lệ góc vát ngừng tăng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_points.cc:32
 msgid "Curves to convert to points"
@@ -199448,7 +199448,7 @@ msgstr "Độ lệch phải cuối cùng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:82
 msgid "Miter"
-msgstr "Cắt Góc"
+msgstr "Góc Vát"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:115
 msgid "Vertex Face"
@@ -199492,11 +199492,11 @@ msgstr "Độ lệch trên mỗi đỉnh cho hiệu ứng vát đỉnh (toàn b�
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:85
 msgid "Use a miter for corner"
-msgstr "Sử dụng kiểu cắt góc (miter) cho góc"
+msgstr "Sử dụng góc vát cho góc"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:91
 msgid "Per corner specification of 'spread' for arc miters"
-msgstr "Theo thông số kỹ thuật về “độ mở” cho các góc cắt hình cung"
+msgstr "Theo thông số kỹ thuật về “độ mở” cho các góc vát hình cung"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:96
 msgid "How many pieces is an edge beveled into, or, for vertex bevels, how many segments on the arcs between the edges."
@@ -199504,7 +199504,7 @@ msgstr "Một cạnh được vát thành bao nhiêu phần, hoặc, đối vớ
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:104
 msgid "Superellipse shape parameter, used when there is no Profile, and also used for Arc and Patch miters"
-msgstr "Tham số hình dạng siêu elip, được sử dụng khi không có Profile, và cũng được dùng cho các góc nối Arc và Patch"
+msgstr "Tham số hình dạng siêu elip, được sử dụng khi không có Profile, và cũng được dùng cho các góc vát Arc và Patch"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:109
 msgid "If present, the first curve will be sampled to give a custom profile on edges. The curve should be in the XY plane, going from (0,1,0) to (1,0,0)"
@@ -199560,7 +199560,7 @@ msgstr "Số Phân Đoạn của Cạnh nhất định phải ít nhất là 1"
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_cone.cc:110
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_cylinder.cc:107
 msgid "Fill Segments must be at least 1"
-msgstr "Số phân vòng bịt đầu nhất định phải ít nhất là 1"
+msgstr "Số Phân Vòng Bịt Đầu nhất định phải ít nhất là 1"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_cone.cc:29
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_cylinder.cc:28
@@ -200397,7 +200397,7 @@ msgstr "Trộn toàn bộ các kênh trước khi lấy mẫu âm thanh (ví d�
 
 #: source/blender/nodes/geometry/nodes/node_geo_sample_sound_frequencies.cc:94
 msgid "The channel to sample unless 'All Channels' is checked"
-msgstr "Kênh cần lấy mẫu, trừ khi tùy chọn 'Toàn bộ các kênh' đã được chọn"
+msgstr "Kênh cần lấy mẫu, trừ khi tùy chọn 'Toàn Bộ các Kênh' đã được chọn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sample_sound_frequencies.cc:100
 msgid "Lower bound of the sampled frequency range"
@@ -208871,7 +208871,7 @@ msgstr "Dịch chuyển ngẫu nhiên đối với góc xoay chiều của mỗi
 
 #. :src: Asset description from file procedural_hair_node_assets.blend
 msgid "Sets the radius attribute of hair curves according to a profile shape"
-msgstr "Đặt thuộc tính bán kính của đường cong tóc theo hình dạng mặt cắt"
+msgstr "Đặt thuộc tính bán kính của đường cong tóc theo hình dạng tiết diện"
 
 #. :src: Socket description from node group Set Hair Curve Profile, file procedural_hair_node_assets.blend
 msgid "Factor of the radius at the maximum"
