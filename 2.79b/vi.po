@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.79 (sub 1) (b'a22af1a84b3')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-10-27 22:21+0000\n"
+"PO-Revision-Date: 2026-11-04 21:01+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -6445,7 +6445,7 @@ msgstr "Trái"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'LEFT'
 msgid "Show background image while looking to the left"
-msgstr "Hiển thị ảnh nền khi xem bên trái"
+msgstr "Hiển thị hình ảnh nền khi xem bên trái"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'RIGHT'
 #. :src: bpy.types.CameraStereoData.pivot:'RIGHT'
@@ -6470,15 +6470,15 @@ msgstr "Phải"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'RIGHT'
 msgid "Show background image while looking to the right"
-msgstr "Hiển thị ảnh nền khi xem từ bên phải"
+msgstr "Hiển thị hình ảnh nền khi xem từ bên phải"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'BACK'
 msgid "Show background image in back view"
-msgstr "Hiển thị ảnh nền khi xem từ đằng sau"
+msgstr "Hiển thị hình ảnh nền khi xem từ đằng sau"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'FRONT'
 msgid "Show background image in front view"
-msgstr "Hiển thị ảnh nền khi xem từ đằng trước"
+msgstr "Hiển thị hình ảnh nền khi xem từ đằng trước"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'BOTTOM'
 #. :src: bpy.types.TextCurve.align_y:'BOTTOM'
@@ -6492,7 +6492,7 @@ msgstr "Dưới/Đáy"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'BOTTOM'
 msgid "Show background image in bottom view"
-msgstr "Hiển thị ảnh nền khi xem từ dưới lên"
+msgstr "Hiển thị hình ảnh nền khi xem từ dưới lên"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'TOP'
 #. :src: bpy.types.TextCurve.align_y:'TOP'
@@ -6506,7 +6506,7 @@ msgstr "Trên/Đỉnh"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'TOP'
 msgid "Show background image in top view"
-msgstr "Hiển thị ảnh nền trong góc nhìn từ trên xuống"
+msgstr "Hiển thị hình ảnh nền trong góc nhìn từ trên xuống"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'ALL'
 msgid "All Views"
@@ -6514,11 +6514,11 @@ msgstr "Tất Cả các Góc Nhìn"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'ALL'
 msgid "Show background image in all views"
-msgstr "Hiển thị ảnh nền trên tất cả các góc nhìn"
+msgstr "Hiển thị hình ảnh nền trên tất cả các góc nhìn"
 
 #. :src: bpy.types.BackgroundImage.view_axis:'CAMERA'
 msgid "Show background image in camera view"
-msgstr "Hiển thị ảnh nền trong góc nhìn của máy quay phim"
+msgstr "Hiển thị hình ảnh nền trong góc nhìn của máy quay phim"
 
 #. :src: bpy.types.BackgroundImages
 #. :src: bpy.types.VIEW3D_PT_background_image
@@ -7439,12 +7439,12 @@ msgstr "Trạng thái của tầm nhìn"
 #. :src: bpy.types.BezierSplinePoint.radius
 #. :src: bpy.types.SplinePoint.radius
 msgid "Bevel Radius"
-msgstr "Bán Kính Bo Tròn"
+msgstr "Bán Kính Bo Vát"
 
 #. :src: bpy.types.BezierSplinePoint.radius
 #. :src: bpy.types.SplinePoint.radius
 msgid "Radius for beveling"
-msgstr "Bán kính cho sự bo tròn"
+msgstr "Bán kính cho sự bo vát"
 
 #. :src: bpy.types.BezierSplinePoint.select_control_point
 msgid "Control Point selected"
@@ -21477,11 +21477,11 @@ msgstr "Giảm độ dày của đầu bút bằng hệ số này khi nét vẽ 
 
 #. :src: bpy.types.GPencilBrush.curve_jitter
 msgid "Curve Jitter"
-msgstr "Đồ Thị Biến Động"
+msgstr "Đường Cong Ngẫu Động"
 
 #. :src: bpy.types.GPencilBrush.curve_jitter
 msgid "Curve used for the jitter effect"
-msgstr "Đồ thị sử dụng cho hiệu ứng biến động"
+msgstr "Đường cong dùng để điều khiển hiệu ứng ngẫu động"
 
 #. :src: bpy.types.GPencilBrush.curve_sensitivity
 msgid "Curve Sensitivity"
@@ -21509,11 +21509,11 @@ msgstr "Đồ thị dùng cho sức mạnh"
 #. :src: bpy.types.ToolSettings.keyframe_type:'JITTER'
 #. :src: scripts/startup/bl_ui/properties_grease_pencil_common.py:459
 msgid "Jitter"
-msgstr "Biến Động"
+msgstr "Ngẫu Động"
 
 #. :src: bpy.types.GPencilBrush.jitter
 msgid "Jitter factor for new strokes"
-msgstr "Hệ số biến động cho những nét mới"
+msgstr "Hệ số ngẫu động cho các nét vẽ mới"
 
 #. :src: bpy.types.GPencilBrush.line_width
 #. :src: bpy.types.GPencilLayer.line_change
@@ -21554,7 +21554,7 @@ msgstr "Hệ số nhạy cảm với áp lực cho những nét vẽ mới"
 
 #. :src: bpy.types.GPencilBrush.pen_smooth_factor
 msgid "Amount of smoothing to apply to newly created strokes, to reduce jitter/noise"
-msgstr "Lượng làm mịn để áp dụng vào những nét mới vẽ, hòng làm giảm biến động/nhiễu loạn"
+msgstr "Mức làm mịn áp dụng cho các nét vẽ mới để giảm rung lắc/nhiễu"
 
 #. :src: bpy.types.GPencilBrush.pen_smooth_steps
 msgid "Number of times to smooth newly created strokes"
@@ -21591,11 +21591,11 @@ msgstr "Sức đậm của màu cho những nét vẽ mới (tác động hệ s
 
 #. :src: bpy.types.GPencilBrush.use_jitter_pressure
 msgid "Use Pressure Jitter"
-msgstr "Sử Dụng Biến Động Áp Lực"
+msgstr "Sử Dụng Ngẫu Động theo Áp Lực"
 
 #. :src: bpy.types.GPencilBrush.use_jitter_pressure
 msgid "Use tablet pressure for jitter"
-msgstr "Dùng áp lực bảng vẽ làm biến động"
+msgstr "Dùng áp lực của bảng vẽ để điều khiển mức ngẫu động"
 
 #. :src: bpy.types.GPencilBrush.use_pressure
 msgid "Use tablet pressure"
@@ -22575,7 +22575,7 @@ msgstr "Ngẫu Nhiên Hóa"
 
 #. :src: bpy.types.GPencilSculptSettings.tool:'RANDOMIZE'
 msgid "Introduce jitter/randomness into strokes"
-msgstr "Gây biến động/sự ngẫu nhiên trong các nét vẽ"
+msgstr "Tạo độ lệch ngẫu nhiên trong các nét vẽ"
 
 #. :src: bpy.types.GPencilSculptSettings.tool:'CLONE'
 #. :src: bpy.types.Brush.image_tool:'CLONE'
@@ -24459,11 +24459,11 @@ msgstr "Màn Chắn"
 
 #. :src: bpy.types.Brush.jitter
 msgid "Jitter the position of the brush while painting"
-msgstr "Biến động vị trí của đầu bút trong khi sơn"
+msgstr "Dịch lệch ngẫu nhiên vị trí đầu bút trong khi sơn"
 
 #. :src: bpy.types.Brush.jitter_absolute
 msgid "Jitter the position of the brush in pixels while painting"
-msgstr "Biến động vị trí của đầu bút, trong đơn vị điểm ảnh, trong khi sơn"
+msgstr "Dịch lệch ngẫu nhiên vị trí đầu bút theo đơn vị điểm ảnh trong khi sơn"
 
 #. :src: bpy.types.Brush.mask_stencil_dimension
 msgid "Mask Stencil Dimensions"
@@ -24986,11 +24986,11 @@ msgstr "Cho Phép Xén Mặt Phẳng"
 
 #. :src: bpy.types.Brush.use_pressure_jitter
 msgid "Jitter Pressure"
-msgstr "Áp Lực Biến Động"
+msgstr "Ngẫu Động theo Áp Lực"
 
 #. :src: bpy.types.Brush.use_pressure_jitter
 msgid "Enable tablet pressure sensitivity for jitter"
-msgstr "Cho phép cảm ứng áp lực của bàn vẽ để gây biến động"
+msgstr "Bật cảm ứng áp lực của bảng vẽ để điều khiển mức ngẫu động"
 
 #. :src: bpy.types.Brush.use_pressure_masking
 msgid "Mask Pressure Mode"
@@ -25057,11 +25057,11 @@ msgstr "Hiển thị chất liệu trong cổng nhìn"
 
 #. :src: bpy.types.Brush.use_relative_jitter
 msgid "Absolute Jitter"
-msgstr "Biến Động Tuyệt Đối"
+msgstr "Ngẫu Động Tuyệt Đối"
 
 #. :src: bpy.types.Brush.use_relative_jitter
 msgid "Jittering happens in screen space, not relative to brush size"
-msgstr "Biến động xảy ra trong không gian màn hình chứ không tương ứng với kích thước đầu bút"
+msgstr "Ngẫu động diễn ra trong không gian màn hình, không tính tương đối theo kích thước đầu bút"
 
 #. :src: bpy.types.Brush.use_restore_mesh
 msgid "Restore Mesh"
@@ -25316,7 +25316,7 @@ msgstr "Khít với Bộ Cảm Biến"
 
 #. :src: bpy.types.Camera.sensor_fit
 msgid "Method to fit image and field of view angle inside the sensor"
-msgstr "Phương pháp đặt ảnh và góc độ tầm nhìn khít vào bộ cảm biến"
+msgstr "Phương pháp đặt hình ảnh và góc độ tầm nhìn khít vào bộ cảm biến"
 
 #. :src: bpy.types.Camera.sensor_fit:'AUTO'
 msgid "Fit to the sensor width or height depending on image resolution"
@@ -25345,7 +25345,7 @@ msgstr "Chiều Cao Bộ Cảm Biến"
 
 #. :src: bpy.types.Camera.sensor_height
 msgid "Vertical size of the image sensor area in millimeters"
-msgstr "Kích thước chiều cao của diện tích bộ cảm biến ảnh trong milimét"
+msgstr "Kích thước chiều cao của diện tích bộ cảm biến hình ảnh trong milimét"
 
 #. :src: bpy.types.Camera.sensor_width
 msgid "Sensor Width"
@@ -25353,7 +25353,7 @@ msgstr "Chiều Rộng Bộ Cảm Biến"
 
 #. :src: bpy.types.Camera.sensor_width
 msgid "Horizontal size of the image sensor area in millimeters"
-msgstr "Kích thước chiều ngang của diện tích bộ cảm biến ảnh trong milimét"
+msgstr "Kích thước chiều ngang của diện tích bộ cảm biến hình ảnh trong milimét"
 
 #. :src: bpy.types.Camera.shift_x
 msgid "Shift X"
@@ -25490,19 +25490,19 @@ msgstr "Khối dữ liệu lưu trữ các đường cong, đường spline, và
 
 #. :src: bpy.types.Curve.bevel_depth
 msgid "Bevel Depth"
-msgstr "Độ Bo Tròn"
+msgstr "Độ Sâu Bo Vát"
 
 #. :src: bpy.types.Curve.bevel_depth
 msgid "Bevel depth when not using a bevel object"
-msgstr "Độ bo tròn khi không dùng đối tượng bo tròn"
+msgstr "Độ sâu bo vát khi không dùng đối tượng bo vát"
 
 #. :src: bpy.types.Curve.bevel_factor_end
 msgid "End Bevel Factor"
-msgstr "Hệ Số Bo Tròn Kết Thúc"
+msgstr "Hệ Số Bo Vát Kết Thúc"
 
 #. :src: bpy.types.Curve.bevel_factor_end
 msgid "Factor that defines to where beveling of spline happens (0=to the very beginning, 1=to the very end)"
-msgstr "Hệ số xác định địa điểm bo tròn đường cong sẽ xảy ra (0 = từ đầu cùng, 1 = tới cuối cùng)"
+msgstr "Hệ số xác định điểm bo vát đường cong kết thúc ở đâu (0 = tới đầu cùng, 1 = tới cuối cùng)"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_end
 msgid "End Mapping Type"
@@ -25510,12 +25510,12 @@ msgstr "Kiểu Ánh Xạ Kết Thúc"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_end
 msgid "Determines how the end bevel factor is mapped to a spline"
-msgstr "Xác định phương pháp ánh xạ hệ số bo tròn ở điểm kết thúc sang một đường cong"
+msgstr "Xác định phương pháp ánh xạ hệ số bo vát ở điểm kết thúc sang một đường cong"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_end:'RESOLUTION'
 #. :src: bpy.types.Curve.bevel_factor_mapping_start:'RESOLUTION'
 msgid "Map the bevel factor to the number of subdivisions of a spline (U resolution)"
-msgstr "Ánh xạ hệ số bo tròn đến số lượng phân đoạn của đường cong (độ phân giải U)"
+msgstr "Ánh xạ hệ số bo vát đến số lượng phân đoạn của đường cong (độ phân giải U)"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_end:'SEGMENTS'
 #. :src: bpy.types.Curve.bevel_factor_mapping_start:'SEGMENTS'
@@ -25532,7 +25532,7 @@ msgstr "Phân Đoạn"
 #. :src: bpy.types.Curve.bevel_factor_mapping_end:'SEGMENTS'
 #. :src: bpy.types.Curve.bevel_factor_mapping_start:'SEGMENTS'
 msgid "Map the bevel factor to the length of a segment and to the number of subdivisions of a segment"
-msgstr "Ánh xạ hệ số bo tròn đến chiều dài của phân đoạn và số lượng phân hóa của phân đoạn"
+msgstr "Ánh xạ hệ số bo vát đến chiều dài của phân đoạn và số lượng phân hóa của phân đoạn"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_end:'SPLINE'
 #. :src: bpy.types.Curve.bevel_factor_mapping_start:'SPLINE'
@@ -25542,7 +25542,7 @@ msgstr "Đường Cong Spline"
 #. :src: bpy.types.Curve.bevel_factor_mapping_end:'SPLINE'
 #. :src: bpy.types.Curve.bevel_factor_mapping_start:'SPLINE'
 msgid "Map the bevel factor to the length of a spline"
-msgstr "Ánh xạ hệ số bo tròn đến chiều dài của một đường cong spline"
+msgstr "Ánh xạ hệ số bo vát đến chiều dài của một đường cong spline"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_start
 msgid "Start Mapping Type"
@@ -25550,23 +25550,23 @@ msgstr "Kiểu Ánh Xạ Bắt Đầu"
 
 #. :src: bpy.types.Curve.bevel_factor_mapping_start
 msgid "Determines how the start bevel factor is mapped to a spline"
-msgstr "Xác định phương pháp ánh xạ hệ số bo tròn khởi đầu đến đường cong spline"
+msgstr "Xác định phương pháp ánh xạ hệ số bo vát khởi đầu đến đường cong spline"
 
 #. :src: bpy.types.Curve.bevel_factor_start
 msgid "Start Bevel Factor"
-msgstr "Hệ Số Bo Tròn Bắt Đầu"
+msgstr "Hệ Số Bo Vát Bắt Đầu"
 
 #. :src: bpy.types.Curve.bevel_factor_start
 msgid "Factor that defines from where beveling of spline happens (0=from the very beginning, 1=from the very end)"
-msgstr "Hệ số xác định điểm bo tròn đường cong bắt đầu từ đâu (0 = từ đầu cùng, 1 = từ cuối cùng)"
+msgstr "Hệ số xác định điểm bo vát đường cong bắt đầu từ đâu (0 = từ đầu cùng, 1 = từ cuối cùng)"
 
 #. :src: bpy.types.Curve.bevel_object
 msgid "Bevel Object"
-msgstr "Đối Tượng Làm Bo Tròn Cạnh"
+msgstr "Đối Tượng Làm Bo Vát Cạnh"
 
 #. :src: bpy.types.Curve.bevel_object
 msgid "Curve object name that defines the bevel shape"
-msgstr "Tên đối tượng đường cong xác định hình dạng bo tròn cạnh"
+msgstr "Tên đối tượng đường cong xác định hình dạng bo vát cạnh"
 
 #. :src: bpy.types.Curve.bevel_resolution
 msgid "Bevel Resolution"
@@ -25574,7 +25574,7 @@ msgstr "Độ Phân Giải Bo Cạnh"
 
 #. :src: bpy.types.Curve.bevel_resolution
 msgid "Bevel resolution when depth is non-zero and no specific bevel object has been defined"
-msgstr "Độ phân giải bo cạnh khi chiều sâu khác không và chưa chỉ định đối tượng làm bo tròn cạnh"
+msgstr "Độ phân giải bo cạnh khi chiều sâu khác không và chưa chỉ định đối tượng làm bo vát cạnh"
 
 #. :src: bpy.types.Curve.cycles
 #. :src: bpy.types.Mesh.cycles
@@ -25627,7 +25627,7 @@ msgstr "Đẩy Trồi/Nới"
 
 #. :src: bpy.types.Curve.extrude
 msgid "Amount of curve extrusion when not using a bevel object"
-msgstr "Lượng đường cong được kéo ra khi không dùng đối tượng bo tròn"
+msgstr "Lượng đường cong được kéo ra khi không dùng đối tượng bo vát"
 
 #. :src: bpy.types.Curve.fill_mode
 msgid "Fill Mode"
@@ -26952,7 +26952,7 @@ msgstr "Định dạng dùng để tái lưu tập tin này lại"
 #. :src: bpy.types.Image.file_format:'BMP'
 #. :src: bpy.types.ImageFormatSettings.file_format:'BMP'
 msgid "Output image in bitmap format"
-msgstr "Xuất ảnh ra định dạng bitmap"
+msgstr "Xuất hình ảnh ra định dạng bitmap"
 
 #. :src: bpy.types.Image.file_format:'IRIS'
 #. :src: bpy.types.ImageFormatSettings.file_format:'IRIS'
@@ -26963,17 +26963,17 @@ msgstr "Iris/Tròng Mắt"
 #. :src: bpy.types.Image.file_format:'IRIS'
 #. :src: bpy.types.ImageFormatSettings.file_format:'IRIS'
 msgid "Output image in (old!) SGI IRIS format"
-msgstr "Xuất ảnh ra định dạng SGI IRIS (cũ!)"
+msgstr "Xuất hình ảnh ra định dạng SGI IRIS (cũ!)"
 
 #. :src: bpy.types.Image.file_format:'PNG'
 #. :src: bpy.types.ImageFormatSettings.file_format:'PNG'
 msgid "Output image in PNG format"
-msgstr "Xuất ảnh ra định dạng PNG"
+msgstr "Xuất hình ảnh ra định dạng PNG"
 
 #. :src: bpy.types.Image.file_format:'JPEG'
 #. :src: bpy.types.ImageFormatSettings.file_format:'JPEG'
 msgid "Output image in JPEG format"
-msgstr "Xuất ảnh ra định dạng JPEG"
+msgstr "Xuất hình ảnh ra định dạng JPEG"
 
 #. :src: bpy.types.Image.file_format:'JPEG2000'
 #. :src: bpy.types.ImageFormatSettings.file_format:'JPEG2000'
@@ -27013,12 +27013,12 @@ msgstr ""
 #. :src: bpy.types.Image.file_format:'CINEON'
 #. :src: bpy.types.ImageFormatSettings.file_format:'CINEON'
 msgid "Output image in Cineon format"
-msgstr "Xuất ảnh ra định dạng Cineon"
+msgstr "Xuất hình ảnh ra định dạng Cineon"
 
 #. :src: bpy.types.Image.file_format:'DPX'
 #. :src: bpy.types.ImageFormatSettings.file_format:'DPX'
 msgid "Output image in DPX format"
-msgstr "Xuất ảnh ra định dạng DPX"
+msgstr "Xuất hình ảnh ra định dạng DPX"
 
 #. :src: bpy.types.Image.file_format:'OPEN_EXR_MULTILAYER'
 #. :src: bpy.types.ImageFormatSettings.file_format:'OPEN_EXR_MULTILAYER'
@@ -27028,12 +27028,12 @@ msgstr "OpenEXR Đa Tầng"
 #. :src: bpy.types.Image.file_format:'OPEN_EXR_MULTILAYER'
 #. :src: bpy.types.ImageFormatSettings.file_format:'OPEN_EXR_MULTILAYER'
 msgid "Output image in multilayer OpenEXR format"
-msgstr "Xuất ảnh ra định dạng OpenEXR đa tầng"
+msgstr "Xuất hình ảnh ra định dạng OpenEXR đa tầng"
 
 #. :src: bpy.types.Image.file_format:'OPEN_EXR'
 #. :src: bpy.types.ImageFormatSettings.file_format:'OPEN_EXR'
 msgid "Output image in OpenEXR format"
-msgstr "Xuất ảnh ra định dạng OpenEXR"
+msgstr "Xuất hình ảnh ra định dạng OpenEXR"
 
 #. :src: bpy.types.Image.file_format:'HDR'
 #. :src: bpy.types.ImageFormatSettings.file_format:'HDR'
@@ -27043,12 +27043,12 @@ msgstr ""
 #. :src: bpy.types.Image.file_format:'HDR'
 #. :src: bpy.types.ImageFormatSettings.file_format:'HDR'
 msgid "Output image in Radiance HDR format"
-msgstr "Xuất ảnh ra định dạng Radiance HDR (HDR Bức Xạ)"
+msgstr "Xuất hình ảnh ra định dạng Radiance HDR (HDR Bức Xạ)"
 
 #. :src: bpy.types.Image.file_format:'TIFF'
 #. :src: bpy.types.ImageFormatSettings.file_format:'TIFF'
 msgid "Output image in TIFF format"
-msgstr "Xuất ảnh ra định dạng TIFF"
+msgstr "Xuất hình ảnh ra định dạng TIFF"
 
 #. :src: bpy.types.Image.file_format:'AVI_JPEG'
 #. :src: bpy.types.ImageFormatSettings.file_format:'AVI_JPEG'
@@ -27078,7 +27078,7 @@ msgstr "Máy Chủ Khung Hình"
 #. :src: bpy.types.Image.file_format:'FRAMESERVER'
 #. :src: bpy.types.ImageFormatSettings.file_format:'FRAMESERVER'
 msgid "Output image to a frameserver"
-msgstr "Xuất ảnh ra máy chủ khung hình"
+msgstr "Xuất hình ảnh ra máy chủ khung hình"
 
 #. :src: bpy.types.Image.file_format:'FFMPEG'
 #. :src: bpy.types.ImageFormatSettings.file_format:'FFMPEG'
@@ -27200,7 +27200,7 @@ msgstr "Chiều Rộng Sinh Tạo"
 
 #. :src: bpy.types.Image.generated_width
 msgid "Generated image width"
-msgstr "Chiều rộng ảnh do máy tạo"
+msgstr "Chiều rộng hình ảnh do máy tạo"
 
 #. :src: bpy.types.Image.has_data
 msgid "Has Data"
@@ -27256,7 +27256,7 @@ msgstr "Loại ánh xạ sử dụng cho hình ảnh này trong động cơ trò
 
 #. :src: bpy.types.Image.mapping:'UV'
 msgid "Use UV coordinates for mapping the image"
-msgstr "Dùng tọa độ UV cho ánh xạ ảnh"
+msgstr "Dùng tọa độ UV cho ánh xạ hình ảnh"
 
 #. :src: bpy.types.Image.mapping:'REFLECTION'
 #. :src: bpy.types.MaterialVolume.reflection
@@ -27321,7 +27321,7 @@ msgstr "Điểm ảnh X/Y mỗi mét"
 #. :src: bpy.types.Image.size
 #. :src: bpy.types.MovieClip.size
 msgid "Width and height in pixels, zero when image data cant be loaded"
-msgstr "Chiều rộng và chiều cao trong đơn vị điểm ảnh, = 0 khi không thể đọc dữ liệu ảnh"
+msgstr "Chiều rộng và chiều cao trong đơn vị điểm ảnh, = 0 khi không thể đọc dữ liệu hình ảnh"
 
 #. :src: bpy.types.Image.source
 msgid "Where the image comes from"
@@ -27406,7 +27406,7 @@ msgstr "Số lượng nhắc lại theo hướng Y"
 
 #. :src: bpy.types.Image.type
 msgid "How to generate the image"
-msgstr "Phương pháp sinh tạo ảnh"
+msgstr "Phương pháp sinh tạo hình ảnh"
 
 #. :src: bpy.types.Image.type:'MULTILAYER'
 msgid "Multilayer"
@@ -28129,7 +28129,7 @@ msgstr "QMC Cố Định"
 #. :src: bpy.types.AreaLamp.shadow_ray_sample_method:'CONSTANT_JITTERED'
 #. :src: bpy.types.WorldLighting.sample_method:'CONSTANT_JITTERED'
 msgid "Constant Jittered"
-msgstr "Biến Động Đồng Đều"
+msgstr "Ngẫu Động Cố Định"
 
 #. :src: bpy.types.AreaLamp.shadow_ray_samples_x
 msgid "Shadow Ray Samples"
@@ -28261,11 +28261,11 @@ msgstr "Đơn Giản Hóa Hòa Sắc"
 
 #. :src: bpy.types.AreaLamp.use_dither
 msgid "Use 2x2 dithering for sampling  (Constant Jittered sampling)"
-msgstr "Dùng đơn giản hóa hòa sắc 2x2 trong khi lấy mẫu (lấy mẫu Biến Động Đồng Đều)"
+msgstr "Dùng hòa sắc 2x2 khi lấy mẫu (lấy mẫu Ngẫu Động Cố Định)"
 
 #. :src: bpy.types.AreaLamp.use_jitter
 msgid "Use noise for sampling  (Constant Jittered sampling)"
-msgstr "Dùng nhiễu để lấy mẫu (lấy mẫu Biến Động Đồng Đều)"
+msgstr "Dùng nhiễu khi lấy mẫu (lấy mẫu Ngẫu Động Cố Định)"
 
 #. :src: bpy.types.AreaLamp.use_only_shadow
 #. :src: bpy.types.PointLamp.use_only_shadow
@@ -28302,7 +28302,7 @@ msgstr "Tâm Bóng Đen"
 
 #. :src: bpy.types.AreaLamp.use_umbra
 msgid "Emphasize parts that are fully shadowed (Constant Jittered sampling)"
-msgstr "Nhấn mạnh những phần hoàn toàn nằm trong bóng tối (lấy mẫu Biến Động Đồng Đều)"
+msgstr "Làm nổi bật các vùng hoàn toàn nằm trong bóng tối (lấy mẫu Ngẫu Động Cố Định)"
 
 #. :src: bpy.types.HemiLamp
 msgid "Hemi Lamp"
@@ -29739,11 +29739,11 @@ msgstr "Hiển thị khung lưới với ánh sáng chiếu trên một hoặc h
 
 #. :src: bpy.types.Mesh.show_edge_bevel_weight
 msgid "Draw Bevel Weights"
-msgstr "Vẽ Trọng Lượng Bo Tròn/Vát"
+msgstr "Vẽ Trọng Số Bo Vát"
 
 #. :src: bpy.types.Mesh.show_edge_bevel_weight
 msgid "Display weights created for the Bevel modifier"
-msgstr "Hiển thị trọng lượng đã tạo cho bộ điều chỉnh Bo Tròn/Vát"
+msgstr "Hiển thị trọng số đã tạo cho bộ điều chỉnh Bo Vát"
 
 #. :src: bpy.types.Mesh.show_edge_crease
 msgid "Draw Creases"
@@ -29963,7 +29963,7 @@ msgstr "Tự động làm mịn (dựa trên cơ sở các mặt/cạnh mịn/s�
 
 #. :src: bpy.types.Mesh.use_customdata_edge_bevel
 msgid "Store Edge Bevel Weight"
-msgstr "Lưu Trọng Lượng Bo Tròn của Cạnh"
+msgstr "Lưu Trọng Lượng Bo Vát của Cạnh"
 
 #. :src: bpy.types.Mesh.use_customdata_edge_crease
 msgid "Store Edge Crease"
@@ -29971,7 +29971,7 @@ msgstr "Lưu Nếp Gấp của Cạnh"
 
 #. :src: bpy.types.Mesh.use_customdata_vertex_bevel
 msgid "Store Vertex Bevel Weight"
-msgstr "Lưu Trọng Lượng Bo Tròn Điểm Đỉnh"
+msgstr "Lưu Trọng Lượng Bo Vát Điểm Đỉnh"
 
 #. :src: bpy.types.Mesh.use_mirror_topology
 #. :src: bpy.types.OBJECT_OT_shape_key_mirror.use_topology
@@ -31897,7 +31897,7 @@ msgstr "Phương pháp phân bổ các hạt trên yếu tố đã chọn"
 
 #. :src: bpy.types.ParticleSettings.distribution:'JIT'
 msgid "Jittered"
-msgstr "Biến Động"
+msgstr "Ngẫu Động"
 
 #. :src: bpy.types.ParticleSettings.distribution:'GRID'
 #. :src: bpy.types.ThemeDopeSheet.grid
@@ -32141,7 +32141,7 @@ msgstr "Hạt được kiến tạo bởi mô phỏng chất lỏng"
 
 #. :src: bpy.types.ParticleSettings.jitter_factor
 msgid "Amount of jitter applied to the sampling"
-msgstr "Lượng biến động áp dụng khi lấy mẫu"
+msgstr "Mức ngẫu động áp dụng khi lấy mẫu"
 
 #. :src: bpy.types.ParticleSettings.keyed_loops
 msgid "Loop count"
@@ -34324,7 +34324,7 @@ msgstr "Diện Tích"
 
 #. :src: bpy.types.EnvironmentMapTexture.image
 msgid "Source image file to read the environment map from"
-msgstr "Tập tin ảnh nguồn để đọc và làm ánh xạ môi trường"
+msgstr "Tập tin hình ảnh nguồn để đọc và làm ánh xạ môi trường"
 
 #. :src: bpy.types.EnvironmentMapTexture.use_filter_size_min
 #. :src: bpy.types.ImageTexture.use_filter_size_min
@@ -34484,7 +34484,7 @@ msgstr "Tính Alpha"
 
 #. :src: bpy.types.ImageTexture.use_calculate_alpha
 msgid "Calculate an alpha channel based on RGB values in the image"
-msgstr "Dùng giá trị RGB trong ảnh để tính kênh alpha"
+msgstr "Dùng giá trị RGB trong hình ảnh để tính kênh alpha"
 
 #. :src: bpy.types.ImageTexture.use_checker_even
 msgid "Checker Even"
@@ -35718,7 +35718,7 @@ msgstr "Lượt trong hình ảnh đa tầng"
 
 #. :src: bpy.types.ImageUser.multilayer_view
 msgid "View in multilayer image"
-msgstr "Góc nhìn trong ảnh đa tầng"
+msgstr "Góc nhìn trong hình ảnh đa tầng"
 
 #. :src: bpy.types.ImageUser.use_auto_refresh
 msgid "Auto Refresh"
@@ -42774,11 +42774,11 @@ msgstr "Cạnh trong khối dữ liệu của Khung Lưới"
 #. :src: bpy.types.OBJECT_OT_datalayout_transfer.data_type:'BEVEL_WEIGHT_VERT'
 #. :src: bpy.types.OBJECT_OT_datalayout_transfer.data_type:'BEVEL_WEIGHT_EDGE'
 msgid "Bevel Weight"
-msgstr "Trọng Lượng Bo Tròn"
+msgstr "Trọng Lượng Bo Vát"
 
 #. :src: bpy.types.MeshEdge.bevel_weight
 msgid "Weight used by the Bevel modifier"
-msgstr "Trọng lượng bộ điều chỉnh bo tròn sử dụng"
+msgstr "Trọng lượng bộ điều chỉnh bo vát sử dụng"
 
 #. :src: bpy.types.MeshEdge.crease
 msgid "Weight used by the Subdivision Surface modifier for creasing"
@@ -43336,7 +43336,7 @@ msgstr "Điểm đỉnh trong khối dữ liệu của Khung Lưới"
 
 #. :src: bpy.types.MeshVertex.bevel_weight
 msgid "Weight used by the Bevel modifier 'Only Vertices' option"
-msgstr "Trọng lượng sử dụng bởi bộ điều chỉnh Bo Tròn/Vát, tùy chọn 'Duy Điểm Đỉnh'"
+msgstr "Trọng số sử dụng bởi bộ điều chỉnh Bo Vát, tùy chọn 'Duy Điểm Đỉnh'"
 
 #. :src: bpy.types.MeshVertex.groups
 msgid "Weights for the vertex groups this vertex is member of"
@@ -43545,7 +43545,7 @@ msgstr "Mảng"
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'BEVEL'
 #. :src: scripts/startup/bl_ui/space_view3d.py:3476
 msgid "Bevel"
-msgstr "Bo Tròn"
+msgstr "Bo Vát"
 
 #. :src: bpy.types.Modifier.type:'BUILD'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'BUILD'
@@ -43944,15 +43944,15 @@ msgstr "Cộng thêm một dịch chuyển tương đối với khung hộp vi�
 
 #. :src: bpy.types.BevelModifier
 msgid "Bevel Modifier"
-msgstr "Bộ Điều Chỉnh Bo Tròn"
+msgstr "Bộ Điều Chỉnh Bo Vát"
 
 #. :src: bpy.types.BevelModifier
 msgid "Bevel modifier to make edges and vertices more rounded"
-msgstr "Bộ điều chỉnh bo tròn để làm cho các cạnh và các điểm đỉnh được tròn hơn"
+msgstr "Bộ điều chỉnh bo vát để làm cho các cạnh và các điểm đỉnh được tròn hơn"
 
 #. :src: bpy.types.BevelModifier.angle_limit
 msgid "Angle above which to bevel edges"
-msgstr "Bo tròn các cạnh có góc độ cao hơn giá trị góc độ này"
+msgstr "Bo vát các cạnh có góc độ cao hơn giá trị góc độ này"
 
 #. :src: bpy.types.BevelModifier.edge_weight_method
 msgid "Edge Weight Method"
@@ -43976,19 +43976,19 @@ msgstr "Phương Pháp Hạn Chế"
 
 #. :src: bpy.types.BevelModifier.limit_method:'NONE'
 msgid "Bevel the entire mesh by a constant amount"
-msgstr "Bo tròn toàn bộ khung lưới với một lượng cố định"
+msgstr "Bo vát toàn bộ khung lưới với một lượng cố định"
 
 #. :src: bpy.types.BevelModifier.limit_method:'ANGLE'
 msgid "Only bevel edges with sharp enough angles between faces"
-msgstr "Chỉ bo tròn các cạnh với góc gập giữa các bề mặt đủ nhọn mà thôi"
+msgstr "Chỉ bo vát các cạnh với góc gập giữa các bề mặt đủ nhọn mà thôi"
 
 #. :src: bpy.types.BevelModifier.limit_method:'WEIGHT'
 msgid "Use bevel weights to determine how much bevel is applied in edge mode"
-msgstr "Dùng trọng lượng bo tròn để xác định lượng bo tròn được áp dụng trong chế độ cạnh là bao nhiêu"
+msgstr "Dùng trọng lượng bo vát để xác định lượng bo vát được áp dụng trong chế độ cạnh là bao nhiêu"
 
 #. :src: bpy.types.BevelModifier.limit_method:'VGROUP'
 msgid "Use vertex group weights to select whether vertex or edge is beveled"
-msgstr "Dùng trọng lượng nhóm điểm đỉnh để quyết định bo tròn điểm đỉnh hay cạnh"
+msgstr "Sử dụng trọng số nhóm điểm đỉnh để xác định điểm đỉnh hoặc cạnh có được bo vát hay không"
 
 #. :src: bpy.types.BevelModifier.loop_slide
 #. :src: bpy.types.MESH_OT_bevel.loop_slide
@@ -44025,7 +44025,7 @@ msgstr "Lượng cung cấp là chiều rộng của bề mặt mới"
 #. :src: bpy.types.BevelModifier.offset_type:'DEPTH'
 #. :src: bpy.types.MESH_OT_bevel.offset_type:'DEPTH'
 msgid "Amount is perpendicular distance from original edge to bevel face"
-msgstr "Lượng cung cấp là khoảng cách vuông góc từ cạnh gốc đến bề mặt bo tròn"
+msgstr "Lượng cung cấp là khoảng cách vuông góc từ cạnh gốc đến bề mặt bo vát"
 
 #. :src: bpy.types.BevelModifier.offset_type:'PERCENT'
 #. :src: bpy.types.CURVE_OT_select_random.percent
@@ -44072,7 +44072,7 @@ msgstr "Chỉ các Điểm Đỉnh Thôi"
 
 #. :src: bpy.types.BevelModifier.use_only_vertices
 msgid "Bevel verts/corners, not edges"
-msgstr "Bo tròn các điểm đỉnh/góc, mà không bo các cạnh"
+msgstr "Bo vát các điểm đỉnh/góc, mà không bo các cạnh"
 
 #. :src: bpy.types.BevelModifier.vertex_group
 #. :src: bpy.types.CastModifier.vertex_group
@@ -44090,7 +44090,7 @@ msgstr "Tên nhóm điểm đỉnh"
 
 #. :src: bpy.types.BevelModifier.width
 msgid "Bevel value/amount"
-msgstr "Lượng/giá trị bo tròn"
+msgstr "Lượng/giá trị bo vát"
 
 #. :src: bpy.types.BooleanModifier
 msgid "Boolean Modifier"
@@ -44420,7 +44420,7 @@ msgstr "Thuyên chuyển các giá trị của nếp gấp"
 #. :src: bpy.types.OBJECT_OT_datalayout_transfer.data_type:'BEVEL_WEIGHT_VERT'
 #. :src: bpy.types.OBJECT_OT_datalayout_transfer.data_type:'BEVEL_WEIGHT_EDGE'
 msgid "Transfer bevel weights"
-msgstr "Thuyên chuyển trọng lượng bo tròn sang"
+msgstr "Thuyên chuyển trọng số bo vát"
 
 #. :src: bpy.types.DataTransferModifier.data_types_edges:'FREESTYLE_EDGE'
 #. :src: bpy.types.DataTransferModifier.data_types_polys:'FREESTYLE_FACE'
@@ -50685,7 +50685,7 @@ msgstr "Hệ Số Chống Màu Tràn"
 
 #. :src: bpy.types.CompositorNodeKeying.despill_factor
 msgid "Factor of despilling screen color from image"
-msgstr "Hệ số chống màu tràn của màn hình ra ảnh"
+msgstr "Hệ số chống màu tràn của màn hình ra hình ảnh"
 
 #. :src: bpy.types.CompositorNodeKeying.dilate_distance
 msgid "Matte dilate/erode side"
@@ -50748,7 +50748,7 @@ msgstr "Chỉ dành cho hệ số biến dạng dương mà thôi: đổi tỷ l
 
 #. :src: bpy.types.CompositorNodeLensdist.use_jitter
 msgid "Enable/disable jittering (faster, but also noisier)"
-msgstr "Bật/tắt biến động (nhanh hơn nhưng nhiễu hơn)"
+msgstr "Bật/tắt ngẫu động (nhanh hơn, nhưng cũng nhiễu hơn)"
 
 #. :src: bpy.types.CompositorNodeLensdist.use_projector
 msgid "Projector"
@@ -59065,7 +59065,7 @@ msgstr "Đặt Bán Kính Đường Cong"
 
 #. :src: bpy.types.CURVE_OT_radius_set
 msgid "Set per-point radius which is used for bevel tapering"
-msgstr "Đặt bán kính cho mỗi điểm để sử dụng cho quá trình vuốt thon bo tròn"
+msgstr "Đặt bán kính cho mỗi điểm để sử dụng cho quá trình vuốt thon bo vát"
 
 #. :src: bpy.types.CURVE_OT_reveal
 #. :src: bpy.types.MESH_OT_reveal
@@ -63048,7 +63048,7 @@ msgstr "Biên Soạn Ảnh Chụp Cổng Nhìn"
 
 #. :src: bpy.types.IMAGE_OT_project_edit
 msgid "Edit a snapshot of the view-port in an external image editor"
-msgstr "Biên soạn ảnh chụp nhanh cổng nhìn trong một trình biên soạn hình ảnh ở bên ngoài"
+msgstr "Biên soạn hình ảnh chụp nhanh cổng nhìn trong một trình biên soạn hình ảnh ở bên ngoài"
 
 #. :src: bpy.types.IMAGE_OT_read_renderlayers
 #. :src: bpy.types.NODE_OT_read_renderlayers
@@ -64682,16 +64682,16 @@ msgstr "Giới hạn góc"
 #. :src: scripts/startup/bl_ui/space_view3d.py:2389
 msgctxt "Operator"
 msgid "Bevel"
-msgstr "Bo Tròn"
+msgstr "Bo Vát"
 
 #. :src: bpy.types.MESH_OT_bevel
 #. :src: bpy.types.ThemeView3D.edge_bevel
 msgid "Edge Bevel"
-msgstr "Bo Tròn Cạnh"
+msgstr "Bo Vát Cạnh"
 
 #. :src: bpy.types.MESH_OT_bevel.clamp_overlap
 msgid "Do not allow beveled edges/vertices to overlap each other"
-msgstr "Không cho phép các cạnh/điểm đỉnh bo tròn đè gối lên nhau"
+msgstr "Không cho phép các cạnh/điểm đỉnh bo vát đè gối lên nhau"
 
 #. :src: bpy.types.MESH_OT_bevel.loop_slide
 msgid "Prefer slide along edge to even widths"
@@ -64699,7 +64699,7 @@ msgstr "Thích trượt dọc theo cạnh để giữ chiều rộng đều nhau
 
 #. :src: bpy.types.MESH_OT_bevel.material
 msgid "Material for bevel faces (-1 means use adjacent faces)"
-msgstr "Nguyên vật liệu dành cho các bề mặt bo tròn (-1 nghĩa là dùng các bề mặt tiếp giáp)"
+msgstr "Nguyên vật liệu dành cho các bề mặt bo vát (-1 nghĩa là dùng các bề mặt tiếp giáp)"
 
 #. :src: bpy.types.MESH_OT_bevel.offset_type
 msgid "What distance Amount measures"
@@ -64719,7 +64719,7 @@ msgstr "Duy Điểm Đỉnh"
 
 #. :src: bpy.types.MESH_OT_bevel.vertex_only
 msgid "Bevel only vertices"
-msgstr "Chỉ bo tròn các điểm đỉnh mà thôi"
+msgstr "Chỉ bo vát các điểm đỉnh mà thôi"
 
 #. :src: bpy.types.MESH_OT_bisect
 msgctxt "Operator"
@@ -77025,11 +77025,11 @@ msgstr "Xóa định hướng của biến hóa"
 #. :src: bpy.types.TRANSFORM_OT_edge_bevelweight
 msgctxt "Operator"
 msgid "Edge Bevel Weight"
-msgstr "Trọng Lượng Bo Tròn Cạnh"
+msgstr "Trọng Lượng Bo Vát Cạnh"
 
 #. :src: bpy.types.TRANSFORM_OT_edge_bevelweight
 msgid "Change the bevel weight of edges"
-msgstr "Đổi trọng lượng bo tròn của các cạnh"
+msgstr "Đổi trọng lượng bo vát của các cạnh"
 
 #. :src: bpy.types.TRANSFORM_OT_edge_crease
 msgctxt "Operator"
@@ -77899,7 +77899,7 @@ msgstr "Giữ Đúng Tỷ Lệ Tương Quan"
 #. :src: bpy.types.UV_OT_sphere_project.correct_aspect
 #. :src: bpy.types.UV_OT_unwrap.correct_aspect
 msgid "Map UVs taking image aspect ratio into account"
-msgstr "Ánh xạ UV có tính đến tỷ lệ tương quan của ảnh"
+msgstr "Ánh xạ UV có tính đến tỷ lệ tương quan của hình ảnh"
 
 #. :src: bpy.types.UV_OT_cube_project.cube_size
 msgid "Cube Size"
@@ -81183,7 +81183,7 @@ msgstr "Ảnh Nổi Màu Bổ Sung"
 #. :src: bpy.types.Stereo3dDisplay.display_mode:'ANAGLYPH'
 #. :src: bpy.types.Stereo3dFormat.display_mode:'ANAGLYPH'
 msgid "Render views for left and right eyes as two differently filtered colors in a single image (anaglyph glasses are required)"
-msgstr "Kết xuất các góc nhìn cho mắt trái và phải với các màu riêng rẽ, thành một hình ảnh (yêu cầu phải có kính xem ảnh nổi màu bổ sung)"
+msgstr "Kết xuất các góc nhìn cho mắt trái và phải với các màu riêng rẽ, thành một hình ảnh (yêu cầu phải có kính xem hình ảnh nổi màu bổ sung)"
 
 #. :src: bpy.types.WM_OT_set_stereo_3d.display_mode:'INTERLACE'
 #. :src: bpy.types.Stereo3dDisplay.display_mode:'INTERLACE'
@@ -85261,11 +85261,11 @@ msgstr "Dùng kiểu phân bố mẫu vật ngẫu nhiên Sobol"
 
 #. :src: bpy.types.CyclesRenderSettings.sampling_pattern:'CORRELATED_MUTI_JITTER'
 msgid "Correlated Multi-Jitter"
-msgstr "Đa Biến Động Tương Quan"
+msgstr "Đa Ngẫu Động Tương Quan"
 
 #. :src: bpy.types.CyclesRenderSettings.sampling_pattern:'CORRELATED_MUTI_JITTER'
 msgid "Use Correlated Multi-Jitter random sampling pattern"
-msgstr "Sử dụng kiểu phân bố mẫu ngẫu nhiên Đa Biến Động Tương Quan"
+msgstr "Sử dụng kiểu phân bố mẫu ngẫu nhiên Đa Ngẫu Động Tương Quan"
 
 #. :src: bpy.types.CyclesRenderSettings.seed
 msgid "Seed value for integrator to get different noise patterns"
@@ -87178,7 +87178,7 @@ msgstr "Tính toán ánh xạ môi trường trong khi kết xuất"
 
 #. :src: bpy.types.RenderSettings.use_fields
 msgid "Render image to two fields per frame, for interlaced TV output"
-msgstr "Đối với mỗi khung hình, kết xuất hình ảnh với hai trường ảnh, để xuất ảnh cho truyền hình xen kẽ"
+msgstr "Đối với mỗi khung hình, kết xuất hình ảnh với hai trường ảnh, để xuất hình ảnh cho truyền hình xen kẽ"
 
 #. :src: bpy.types.RenderSettings.use_fields_still
 msgid "Fields Still"
@@ -87417,7 +87417,7 @@ msgstr "Đóng Dấu Thấu Kính"
 
 #. :src: bpy.types.RenderSettings.use_stamp_lens
 msgid "Include the active camera's lens in image metadata"
-msgstr "Bao gồm thấu kính của máy quay phim đang hoạt động trong siêu dữ liệu của ảnh"
+msgstr "Bao gồm thấu kính của máy quay phim đang hoạt động trong siêu dữ liệu của hình ảnh"
 
 #. :src: bpy.types.RenderSettings.use_stamp_marker
 msgid "Stamp Marker"
@@ -89218,7 +89218,7 @@ msgstr "Có Chiều Cao"
 
 #. :src: bpy.types.SculptToolCapabilities.has_jitter
 msgid "Has Jitter"
-msgstr "Có Biến Động"
+msgstr "Có Ngẫu Động"
 
 #. :src: bpy.types.SculptToolCapabilities.has_normal_weight
 msgid "Has Crease/Pinch Factor"
@@ -90801,7 +90801,7 @@ msgstr "Dùng Cắt Xén"
 #. :src: bpy.types.MovieSequence.use_crop
 #. :src: bpy.types.SceneSequence.use_crop
 msgid "Crop image before processing"
-msgstr "Cắt xén ảnh trước khi xử lý"
+msgstr "Cắt xén hình ảnh trước khi xử lý"
 
 #. :src: bpy.types.EffectSequence.use_deinterlace
 #. :src: bpy.types.ImageSequence.use_deinterlace
@@ -94526,7 +94526,7 @@ msgstr "Góc nhìn của Bộ Phối Hình (bộ phối hình, duyệt trước 
 
 #. :src: bpy.types.SpaceSequenceEditor.view_type:'SEQUENCER_PREVIEW'
 msgid "Sequencer and Image Preview"
-msgstr "Bộ Phối Hình và Duyệt Trước Ảnh"
+msgstr "Bộ Phối Hình và Duyệt Trước Hình Ảnh"
 
 #. :src: bpy.types.SpaceSequenceEditor.waveform_draw_type
 msgid "Waveform Drawing"
@@ -95221,7 +95221,7 @@ msgstr "Không Gian Trình Biên Soạn UV"
 
 #. :src: bpy.types.SpaceUVEditor
 msgid "UV editor data for the image editor space"
-msgstr "Dữ liệu trình biên soạn UV cho không gian của trình biên soạn ảnh"
+msgstr "Dữ liệu trình biên soạn UV cho không gian của trình biên soạn hình ảnh"
 
 #. :src: bpy.types.SpaceUVEditor.draw_stretch_type
 msgid "Draw Stretch Type"
@@ -95502,7 +95502,7 @@ msgstr "Bắt bề mặt NURBS này gắn vào các điểm kết thúc trên h�
 
 #. :src: bpy.types.Spline.use_smooth
 msgid "Smooth the normals of the surface or beveled curve"
-msgstr "Làm mịn pháp tuyến của bề mặt hoặc đường cong được bo tròn"
+msgstr "Làm mịn pháp tuyến của bề mặt hoặc đường cong được bo vát"
 
 #. :src: bpy.types.SplineBezierPoints
 msgid "Spline Bezier Points"
@@ -96240,7 +96240,7 @@ msgstr "Chất liệu ảnh hưởng giá trị độ trong mờ"
 
 #. :src: bpy.types.MaterialTextureSlot.use_map_warp
 msgid "Let the texture warp texture coordinates of next channels"
-msgstr "Để chất liệu uốn oằn tọa độ chất liệu của các kênh tiếp theo"
+msgstr "Cho phép chất liệu làm biến dạng tọa độ chất liệu của các kênh tiếp theo"
 
 #. :src: bpy.types.MaterialTextureSlot.uv_layer
 #. :src: bpy.types.ParticleSettingsTextureSlot.uv_layer
@@ -96249,7 +96249,7 @@ msgstr "Ánh xạ UV sử dụng để ánh xạ với tọa độ chất liệu
 
 #. :src: bpy.types.MaterialTextureSlot.warp_factor
 msgid "Warp Factor"
-msgstr "Hệ Số Uốn Oằn"
+msgstr "Hệ Số Biến Dạng"
 
 #. :src: bpy.types.MaterialTextureSlot.warp_factor
 msgid "Amount texture affects texture coordinates of next channels"
@@ -96937,19 +96937,19 @@ msgstr "Màu của khung khóa cường điệu được chọn"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_jitter
 msgid "Jitter Keyframe"
-msgstr "Khung Khóa Biến Động"
+msgstr "Khung Khóa Ngẫu Động"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_jitter
 msgid "Color of jitter keyframe"
-msgstr "Màu của khung khóa biến động"
+msgstr "Màu của khung khóa ngẫu động"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_jitter_selected
 msgid "Jitter Keyframe Selected"
-msgstr "Khung Khóa Biến Động được Chọn"
+msgstr "Khung Khóa Ngẫu Động Được Chọn"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_jitter_selected
 msgid "Color of selected jitter keyframe"
-msgstr "Màu của khung khóa biến động được chọn"
+msgstr "Màu của khung khóa ngẫu động được chọn"
 
 #. :src: bpy.types.ThemeDopeSheet.keyframe_scale_factor
 msgid "Keyframe Scale Factor"
@@ -97122,7 +97122,7 @@ msgstr "Điểm chọn sau cùng"
 #. :src: bpy.types.ThemeImageEditor.vertex_bevel
 #. :src: bpy.types.ThemeView3D.vertex_bevel
 msgid "Vertex Bevel"
-msgstr "Bo Tròn Điểm Đỉnh"
+msgstr "Bo Vát Điểm Đỉnh"
 
 #. :src: bpy.types.ThemeGraphEditor.vertex_select
 #. :src: bpy.types.ThemeImageEditor.vertex_select
@@ -97149,11 +97149,11 @@ msgstr "Thanh Trượt Cửa Sổ"
 
 #. :src: bpy.types.ThemeImageEditor
 msgid "Theme Image Editor"
-msgstr "Kiểu Mẫu của Trình Biên Soạn Ảnh"
+msgstr "Kiểu Mẫu của Trình Biên Soạn Hình Ảnh"
 
 #. :src: bpy.types.ThemeImageEditor
 msgid "Theme settings for the Image Editor"
-msgstr "Sắp đặt kiểu mẫu cho Trình Biên Soạn Ảnh"
+msgstr "Sắp đặt kiểu mẫu cho Trình Biên Soạn Hình Ảnh"
 
 #. :src: bpy.types.ThemeImageEditor.edge_select
 #. :src: bpy.types.ThemeView3D.edge_select
@@ -98118,7 +98118,7 @@ msgstr "Nhãn Nếp Gấp"
 
 #. :src: bpy.types.ToolSettings.edge_path_mode:'BEVEL'
 msgid "Tag Bevel"
-msgstr "Nhãn Bo Tròn"
+msgstr "Nhãn Bo Vát"
 
 #. :src: bpy.types.ToolSettings.edge_path_mode:'FREESTYLE'
 msgid "Tag Freestyle Edge Mark"
@@ -100343,7 +100343,7 @@ msgstr "Ánh Xạ MIP"
 
 #. :src: bpy.types.UserPreferencesSystem.use_mipmaps
 msgid "Scale textures for the 3D View (looks nicer but uses more memory and slows image reloading)"
-msgstr "Đổi tỷ lệ của chất liệu cho Khung Nhìn 3D (nhìn đẹp hơn nhưng sử dụng nhiều bộ nhớ và nạp lại ảnh chậm hơn)"
+msgstr "Đổi tỷ lệ của chất liệu cho Khung Nhìn 3D (nhìn đẹp hơn nhưng sử dụng nhiều bộ nhớ và nạp lại hình ảnh chậm hơn)"
 
 #. :src: bpy.types.UserPreferencesSystem.use_preview_images
 msgid "Enable All Codecs"
@@ -101198,7 +101198,7 @@ msgstr "Hệ số pha trộn độ che khuất ánh sáng môi trường"
 
 #. :src: bpy.types.WorldLighting.bias
 msgid "Bias (in radians) to prevent smoothed faces from showing banding (for Raytrace Constant Jittered)"
-msgstr "Mức thiên lệch (trong rad) hòng để chống các bề mặt mịn hiển thị đường vằn (dành cho phương pháp Dò Tia Biến Động Đồng Đều)"
+msgstr "Độ thiên lệch (tính bằng radian) để tránh xuất hiện dải sọc trên các mặt được làm mịn (dành cho Dò Tia Ngẫu Động Cố Định)"
 
 #. :src: bpy.types.WorldLighting.correction
 msgid "Correction"
@@ -103578,7 +103578,7 @@ msgstr "Đường Dẫn/Đường Cong Biến Dạng:"
 
 #. :src: scripts/startup/bl_ui/properties_data_curve.py:188
 msgid "Bevel Factor:"
-msgstr "Hệ Số Bo Tròn:"
+msgstr "Hệ Số Bo Vát:"
 
 #. :src: scripts/startup/bl_ui/properties_data_curve.py:252
 #. :src: scripts/startup/bl_ui/properties_data_curve.py:258
@@ -105495,7 +105495,7 @@ msgstr "Hạt/Bề Mặt"
 
 #. :src: scripts/startup/bl_ui/properties_particle.py:305
 msgid "Jittering Amount"
-msgstr "Lượng Biến Động"
+msgstr "Mức Ngẫu Động"
 
 #. :src: scripts/startup/bl_ui/properties_particle.py:631
 msgid "Fluid properties:"
@@ -108165,7 +108165,7 @@ msgstr "Các Nhánh I18n:"
 
 #. :src: scripts/startup/bl_ui/space_userpref.py:1012
 msgid "Image Editor:"
-msgstr "Trình Biên Soạn Ảnh:"
+msgstr "Trình Biên Soạn Hình Ảnh:"
 
 #. :src: scripts/startup/bl_ui/space_userpref.py:1013
 msgid "Animation Player:"
@@ -110463,7 +110463,7 @@ msgstr "Hình Mẫu"
 
 #. :src: source/blender/blenkernel/intern/customdata.c:1272
 msgid "BevelWeight"
-msgstr "Trọng Lượng Bo Tròn"
+msgstr "Trọng Lượng Bo Vát"
 
 #. :src: source/blender/blenkernel/intern/customdata.c:1274
 msgid "SubSurfCrease"
@@ -113467,11 +113467,11 @@ msgstr "Để sử dụng bộ nướng đa phân giải, bạn nên có chất 
 
 #. :src: source/blender/editors/object/object_bake.c:173
 msgid "Baking should happen to image with image buffer"
-msgstr "Quá trình nướng cần hoạt động với hình ảnh có bộ đệm ảnh"
+msgstr "Quá trình nướng cần hoạt động với hình ảnh có bộ đệm hình ảnh"
 
 #. :src: source/blender/editors/object/object_bake.c:185
 msgid "Baking to unsupported image type"
-msgstr "Thể loại ảnh để nướng thành chưa được hỗ trợ"
+msgstr "Thể loại hình ảnh để nướng thành chưa được hỗ trợ"
 
 #. :src: source/blender/editors/object/object_bake.c:368
 #. :src: source/blender/editors/object/object_bake.c:517
@@ -113576,7 +113576,7 @@ msgstr "Hình ảnh \"%s\" chưa được khởi thủy ở đối tượng \"%s
 #. :src: source/blender/editors/object/object_bake_api.c:416
 #, python-format
 msgid "No active image found in material \"%s\" (%d) for object \"%s\""
-msgstr "Không tìm thấy ảnh đang hoạt động trong nguyên vật liệu \"%s\" (%d) cho đối tượng \"%s\""
+msgstr "Không tìm thấy hình ảnh đang hoạt động trong nguyên vật liệu \"%s\" (%d) cho đối tượng \"%s\""
 
 #. :src: source/blender/editors/object/object_bake_api.c:421
 #, python-format
@@ -113816,7 +113816,7 @@ msgstr "Không thể áp dụng bộ điều chỉnh có tính xây dựng trên
 
 #. :src: source/blender/editors/object/object_modifier.c:637
 msgid "Applied modifier only changed CV points, not tessellated/bevel vertices"
-msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các Điểm Đỉnh của Đường Cong mà thôi, không tác động đến các điểm đỉnh phân hóa/bo tròn/vát"
+msgstr "Bộ điều chỉnh được áp dụng chỉ biến đổi các điểm đỉnh điều khiển của đường cong mà thôi, không tác động đến các điểm đỉnh phân hóa/bo vát"
 
 #. :src: source/blender/editors/object/object_modifier.c:674
 msgid "Modifiers cannot be applied in edit mode"
@@ -115374,7 +115374,7 @@ msgstr "Chưa ghi được, không có Hình Ảnh Đa Tầng Lớp"
 
 #. :src: source/blender/editors/space_image/image_ops.c:1992
 msgid "Did not write, unexpected error when saving stereo image"
-msgstr "Chưa ghi được, có lỗi bất ngờ xảy ra trong khi đang lưu ảnh lập thể"
+msgstr "Chưa ghi được, có lỗi bất ngờ xảy ra trong khi đang lưu hình ảnh lập thể"
 
 #. :src: source/blender/editors/space_image/image_ops.c:2257
 msgid "Can only save sequence on image sequences"
@@ -116306,12 +116306,12 @@ msgstr "Dữ Liệu Điểm Đỉnh:"
 #. :src: source/blender/editors/space_view3d/view3d_buttons.c:450
 #. :src: source/blender/editors/space_view3d/view3d_buttons.c:471
 msgid "Bevel Weight:"
-msgstr "Trọng Lượng Bo Tròn:"
+msgstr "Trọng Lượng Bo Vát:"
 
 #. :src: source/blender/editors/space_view3d/view3d_buttons.c:450
 #. :src: source/blender/editors/space_view3d/view3d_buttons.c:471
 msgid "Mean Bevel Weight:"
-msgstr "Trọng Lượng Bo Tròn Trung Bình:"
+msgstr "Trọng Lượng Bo Vát Trung Bình:"
 
 #. :src: source/blender/editors/space_view3d/view3d_buttons.c:457
 msgid "Radius X:"
@@ -116810,22 +116810,22 @@ msgstr "Đẩn/Kéo: %.4f%s %s"
 #. :src: source/blender/editors/transform/transform.c:5059
 #, python-format
 msgid "Bevel Weight: +%s %s"
-msgstr "Trọng Lượng Bo Tròn: +%s %s"
+msgstr "Trọng Lượng Bo Vát: +%s %s"
 
 #. :src: source/blender/editors/transform/transform.c:5061
 #, python-format
 msgid "Bevel Weight: %s %s"
-msgstr "Trọng Lượng Bo Tròn: %s %s"
+msgstr "Trọng Lượng Bo Vát: %s %s"
 
 #. :src: source/blender/editors/transform/transform.c:5066
 #, python-format
 msgid "Bevel Weight: +%.3f %s"
-msgstr "Trọng Lượng Bo Tròn: +%.3f %s"
+msgstr "Trọng Lượng Bo Vát: +%.3f %s"
 
 #. :src: source/blender/editors/transform/transform.c:5068
 #, python-format
 msgid "Bevel Weight: %.3f %s"
-msgstr "Trọng Lượng Bo Tròn: %.3f %s"
+msgstr "Trọng Lượng Bo Vát: %.3f %s"
 
 #. :src: source/blender/editors/transform/transform.c:5139
 #, python-format
@@ -117506,7 +117506,7 @@ msgstr "Không thể lưu hình ảnh '%s' vào '%s'"
 #. :src: source/blender/makesrna/intern/rna_image_api.c:242
 #, python-format
 msgid "Image '%s' does not have any image data"
-msgstr "Hình ảnh '%s' không có dữ liệu ảnh"
+msgstr "Hình ảnh '%s' không có dữ liệu hình ảnh"
 
 #. :src: source/blender/makesrna/intern/rna_key.c:86
 msgctxt "Key"
