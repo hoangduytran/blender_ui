@@ -1071,7 +1071,7 @@ msgstr "Điều Hướng"
 #. :src: scripts/startup/bl_ui/properties_freestyle.py:210
 #. :src: source/blender/editors/space_logic/logic_window.c:426
 msgid "Visibility"
-msgstr "Ẩn-Hiện/Tầm Nhìn"
+msgstr "Tính Hữu Hình"
 
 #. :src: bpy.types.ActionActuator
 msgid "Action Actuator"
@@ -4764,11 +4764,11 @@ msgstr "Độ lớn của tốc lực"
 
 #. :src: bpy.types.VisibilityActuator
 msgid "Visibility Actuator"
-msgstr "Thao Diễn Tầm Nhìn"
+msgstr "Thao Diễn Tính Hữu Hình"
 
 #. :src: bpy.types.VisibilityActuator
 msgid "Actuator to set visibility and occlusion of the object"
-msgstr "Bộ thao diễn sẽ đặt tầm nhìn và mức che lấp của đối tượng"
+msgstr "Bộ thao diễn sẽ đặt tính hữu hình và mức che lấp của đối tượng"
 
 #. :src: bpy.types.VisibilityActuator.apply_to_children
 #. :src: bpy.types.Bone.children
@@ -4782,7 +4782,7 @@ msgstr "Con Cái"
 
 #. :src: bpy.types.VisibilityActuator.apply_to_children
 msgid "Set all the children of this object to the same visibility/occlusion recursively"
-msgstr "Đặt đệ quy tất cả các con cái của đối tượng này có cùng tầm nhìn thấy/che khuất"
+msgstr "Đặt đệ quy tất cả các con cái của đối tượng này có cùng tính hữu hình/che khuất"
 
 #. :src: bpy.types.VisibilityActuator.use_occlusion
 msgid "Occlusion"
@@ -7434,7 +7434,7 @@ msgstr "Ẩn"
 #. :src: bpy.types.BezierSplinePoint.hide
 #. :src: bpy.types.SplinePoint.hide
 msgid "Visibility status"
-msgstr "Trạng thái của tầm nhìn"
+msgstr "Trạng thái hữu hình"
 
 #. :src: bpy.types.BezierSplinePoint.radius
 #. :src: bpy.types.SplinePoint.radius
@@ -20939,11 +20939,11 @@ msgstr "Chọn cạnh viền hình thể dựa vào ranh giới hình ảnh (dù
 
 #. :src: bpy.types.FreestyleLineSet.select_by_visibility
 msgid "Selection by Visibility"
-msgstr "Chọn theo Tầm Nhìn"
+msgstr "Chọn theo Tính Hữu Hình"
 
 #. :src: bpy.types.FreestyleLineSet.select_by_visibility
 msgid "Select feature edges based on visibility"
-msgstr "Chọn cạnh viền hình thể dựa vào tầm nhìn"
+msgstr "Chọn cạnh viền hình thể dựa vào tính hữu hình"
 
 #. :src: bpy.types.FreestyleLineSet.select_contour
 msgid "Select contours (outer silhouettes of each object)"
@@ -21006,7 +21006,7 @@ msgstr "Bật hoặc tắt bộ đường nét này trong khi kết xuất nét 
 
 #. :src: bpy.types.FreestyleLineSet.visibility
 msgid "Determine how to use visibility for feature edge selection"
-msgstr "Xác định cách sử dụng tầm nhìn trong việc chọn lựa cạnh viền hình thể"
+msgstr "Xác định cách sử dụng tính hữu hình trong việc chọn lựa cạnh viền hình thể"
 
 #. :src: bpy.types.FreestyleLineSet.visibility:'VISIBLE'
 msgid "Select visible feature edges"
@@ -22044,7 +22044,7 @@ msgstr "Số lượng khung hình tối đa hiển thị trước khung hình hi
 
 #. :src: bpy.types.GPencilLayer.hide
 msgid "Set layer Visibility"
-msgstr "Đặt Tầm Nhìn của tầng"
+msgstr "Đặt Tính Hữu Hình của tầng"
 
 #. :src: bpy.types.GPencilLayer.info
 msgid "Layer name"
@@ -22253,7 +22253,7 @@ msgstr "Hiển thị các nét vẽ bằng màu này khi biểu thị các ảo 
 
 #. :src: bpy.types.GPencilPaletteColor.hide
 msgid "Set color Visibility"
-msgstr "Đặt Tầm Nhìn của màu"
+msgstr "Đặt Tính Hữu Hình của màu"
 
 #. :src: bpy.types.GPencilPaletteColor.is_fill_visible
 msgid "Is Fill Visible"
@@ -23944,7 +23944,7 @@ msgstr "Tầng Nhìn Thấy được"
 
 #. :src: bpy.types.Armature.layers
 msgid "Armature layer visibility"
-msgstr "Tầm nhìn của tầng khung rối"
+msgstr "Tính hữu hình của tầng khung rối"
 
 #. :src: bpy.types.Armature.layers_protected
 msgid "Layer Proxy Protection"
@@ -30599,12 +30599,12 @@ msgstr "Sắp đặt đối tượng trong Cycles"
 #. :src: bpy.types.Object.cycles_visibility
 #. :src: bpy.types.World.cycles_visibility
 msgid "Cycles Visibility Settings"
-msgstr "Sắp Đặt Hiển Thị trong Cycles"
+msgstr "Sắp Đặt Tính Hữu Hình trong Cycles"
 
 #. :src: bpy.types.Object.cycles_visibility
 #. :src: bpy.types.World.cycles_visibility
 msgid "Cycles visibility settings"
-msgstr "Sắp đặt hiển thị trong Cycles"
+msgstr "Sắp đặt tính hữu hình trong Cycles"
 
 #. :src: bpy.types.Object.data
 #. :src: bpy.types.MaterialSlot.link:'DATA'
@@ -30864,7 +30864,7 @@ msgstr "Tắt Hiển Thị"
 #. :src: bpy.types.Object.hide
 #. :src: bpy.types.MaskLayer.hide
 msgid "Restrict visibility in the viewport"
-msgstr "Tắt hiển thị trong cổng nhìn"
+msgstr "Tắt tính hữu hình trong cổng nhìn"
 
 #. :src: bpy.types.Object.hide_render
 #. :src: bpy.types.MaskLayer.hide_render
@@ -53455,7 +53455,7 @@ msgstr "Tính Chất"
 #. :src: bpy.types.TEXT_OT_properties
 #. :src: bpy.types.VIEW3D_OT_properties
 msgid "Toggle the properties region visibility"
-msgstr "Bật/tắt hiển thị khu vực về các tính chất"
+msgstr "Hiện/ẩn khu vực về các tính chất"
 
 #. :src: bpy.types.ACTION_OT_push_down
 #. :src: bpy.types.NLA_OT_action_pushdown
@@ -61921,12 +61921,12 @@ msgstr "Bật/Tắt trạng thái tầng lớp đang hoạt động có phải l
 #. :src: bpy.types.GPENCIL_OT_layer_isolate.affect_visibility
 #. :src: bpy.types.GPENCIL_OT_palettecolor_isolate.affect_visibility
 msgid "Affect Visibility"
-msgstr "Tác Động Tầm Nhìn"
+msgstr "Tác Động Tính Hữu Hình"
 
 #. :src: bpy.types.GPENCIL_OT_layer_isolate.affect_visibility
 #. :src: bpy.types.GPENCIL_OT_palettecolor_isolate.affect_visibility
 msgid "In addition to toggling the editability, also affect the visibility"
-msgstr "Vừa lật đảo khả năng biên soạn, vừa tác động đến tầm nhìn (ẩn/hiện) nữa"
+msgstr "Vừa lật đảo khả năng biên soạn, vừa tác động đến tính hữu hình nữa"
 
 #. :src: bpy.types.GPENCIL_OT_layer_merge
 #. :src: scripts/startup/bl_ui/properties_grease_pencil_common.py:834
@@ -72015,7 +72015,7 @@ msgstr "Mở rộng tất cả các mục, sâu một tầng"
 #. :src: bpy.types.OUTLINER_OT_visibility_toggle
 msgctxt "Operator"
 msgid "Toggle Visibility"
-msgstr "Bật/Tắt tính Ẩn/Hiện"
+msgstr "Bật/Tắt Tính Hữu Hình"
 
 #. :src: bpy.types.OUTLINER_OT_visibility_toggle
 msgid "Toggle the visibility of selected items"
@@ -82011,7 +82011,7 @@ msgstr "Lượt về Sương Mù"
 
 #. :src: bpy.types.CyclesWorld_PT_ray_visibility
 msgid "Ray Visibility"
-msgstr "Tầm Nhìn của Tia Xạ"
+msgstr "Tính Hữu Hình với Tia Xạ"
 
 #. :src: bpy.types.Cycles_PT_post_processing
 #. :src: bpy.types.RENDER_PT_post_processing
@@ -85518,27 +85518,27 @@ msgstr "Khoảng cách giữa các mẫu vật tô bóng thể tích khi kết x
 
 #. :src: bpy.types.CyclesVisibilitySettings.camera
 msgid "Object visibility for camera rays"
-msgstr "Tầm nhìn của đối tượng đối với các tia xạ của máy quay phim"
+msgstr "Đối tượng hữu hình đối với các tia xạ của máy quay phim"
 
 #. :src: bpy.types.CyclesVisibilitySettings.diffuse
 msgid "Object visibility for diffuse reflection rays"
-msgstr "Tầm nhìn của đối tượng đối với các tia khuếch tán"
+msgstr "Đối tượng hữu hình đối với các tia khuếch tán"
 
 #. :src: bpy.types.CyclesVisibilitySettings.glossy
 msgid "Object visibility for glossy reflection rays"
-msgstr "Tầm nhìn của đối tượng đối với các tia phản quang ánh bóng bẩy"
+msgstr "Đối tượng hữu hình đối với các tia phản quang ánh bóng bẩy"
 
 #. :src: bpy.types.CyclesVisibilitySettings.scatter
 msgid "Object visibility for volume scatter rays"
-msgstr "Tầm nhìn của đối tượng đối với các tia tán xạ thể tích"
+msgstr "Đối tượng hữu hình đối với các tia tán xạ thể tích"
 
 #. :src: bpy.types.CyclesVisibilitySettings.shadow
 msgid "Object visibility for shadow rays"
-msgstr "Tầm nhìn của đối tượng đối với các tia về bóng tối"
+msgstr "Đối tượng hữu hình đối với các tia về bóng tối"
 
 #. :src: bpy.types.CyclesVisibilitySettings.transmission
 msgid "Object visibility for transmission rays"
-msgstr "Tầm nhìn của đối tượng đối với các tia truyền xạ"
+msgstr "Đối tượng hữu hình đối với các tia truyền xạ"
 
 #. :src: bpy.types.CyclesWorldSettings.homogeneous_volume
 msgid "When using volume rendering, assume volume has the same density everywhere(not using any textures), for faster rendering"
@@ -94874,7 +94874,7 @@ msgstr "Góc Nhìn Địa Phương"
 
 #. :src: bpy.types.SpaceView3D.local_view
 msgid "Display an isolated sub-set of objects, apart from the scene visibility"
-msgstr "Hiển thị một nhóm các đối tượng biệt lập, bất kể tầm nhìn của cảnh"
+msgstr "Hiển thị một nhóm các đối tượng biệt lập, bất kể tính hữu hình của cảnh"
 
 #. :src: bpy.types.SpaceView3D.lock_bone
 msgid "Lock to Bone"
@@ -99016,7 +99016,7 @@ msgstr "Cộng thêm/Thay Thế"
 
 #. :src: bpy.types.UserPreferencesEdit.fcurve_unselected_alpha
 msgid "Unselected F-Curve Visibility"
-msgstr "Tầm Nhìn của Đường Cong-F Không Chọn"
+msgstr "Mức Hữu Hình của Đường Cong-F Không Chọn"
 
 #. :src: bpy.types.UserPreferencesEdit.fcurve_unselected_alpha
 msgid "Amount that unselected F-Curves stand out from the background (Graph Editor)"
@@ -102349,7 +102349,7 @@ msgstr "Biến Dạng"
 
 #. :src: scripts/addons/cycles/ui.py:854
 msgid "Ray Visibility:"
-msgstr "Tầm Nhìn của Tia Xạ:"
+msgstr "Tính Hữu Hình với Tia Xạ:"
 
 #. :src: scripts/addons/cycles/ui.py:869
 msgid "Performance:"
@@ -104438,7 +104438,7 @@ msgstr "Đường Chấm Gạch:"
 
 #. :src: scripts/startup/bl_ui/properties_freestyle.py:217
 msgid "Visibility:"
-msgstr "Tầm Nhìn:"
+msgstr "Tính Hữu Hình:"
 
 #. :src: scripts/startup/bl_ui/properties_freestyle.py:226
 msgid "Edge Types:"
@@ -105297,7 +105297,7 @@ msgstr "Không dành cho Trục-Góc"
 
 #. :src: scripts/startup/bl_ui/properties_object.py:227
 msgid "Dupli Visibility"
-msgstr "Ẩn/Hiện Bản Sao"
+msgstr "Tính Hữu Hình của Bản Sao"
 
 #. :src: scripts/startup/bl_ui/properties_paint_common.py:233
 msgid "Brush Mapping:"
@@ -108013,7 +108013,7 @@ msgstr "Trình Biên Soạn Hoạt Họa:"
 
 #. :src: scripts/startup/bl_ui/space_userpref.py:388
 msgid "F-Curve Visibility"
-msgstr "Tầm Nhìn của Đường Cong-F"
+msgstr "Mức Hữu Hình của Đường Cong-F"
 
 #. :src: scripts/startup/bl_ui/space_userpref.py:394
 msgid "Keyframing:"
@@ -115940,7 +115940,7 @@ msgstr "Ngắt các nút liên kết với đầu vào"
 
 #. :src: source/blender/editors/space_outliner/outliner_draw.c:630
 msgid "Restrict viewport visibility (Ctrl - Recursive)"
-msgstr "Hạn chế tầm nhìn của cổng nhìn (Ctrl - Đệ quy)"
+msgstr "Hạn chế tính hữu hình trong cổng nhìn (Ctrl - Đệ quy)"
 
 #. :src: source/blender/editors/space_outliner/outliner_draw.c:637
 msgid "Restrict viewport selection (Ctrl - Recursive)"
@@ -115956,7 +115956,7 @@ msgstr "Hạn chế kết xuất (Ctrl - Đệ quy)"
 #. :src: source/blender/editors/space_outliner/outliner_draw.c:771
 #. :src: source/blender/editors/space_outliner/outliner_draw.c:792
 msgid "Restrict/Allow visibility in the 3D View"
-msgstr "Hạn Chế/Cho Phép hiển thị trong khung nhìn 3D"
+msgstr "Hạn Chế/Cho Phép tính hữu hình trong khung nhìn 3D"
 
 #. :src: source/blender/editors/space_outliner/outliner_draw.c:671
 #. :src: source/blender/editors/space_outliner/outliner_draw.c:758
@@ -118510,7 +118510,7 @@ msgstr "Vectơ Ánh Sáng"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_lamp.c:40
 msgid "Visibility Factor"
-msgstr "Hệ Số Tầm Nhìn"
+msgstr "Hệ Số Hữu Hình"
 
 #. :src: source/blender/nodes/shader/nodes/node_shader_light_path.c:32
 msgid "Is Camera Ray"

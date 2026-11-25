@@ -7793,7 +7793,7 @@ msgstr "Ẩn Giấu"
 #. :src: bpy.types.BezierSplinePoint.hide
 #. :src: bpy.types.SplinePoint.hide
 msgid "Visibility status"
-msgstr "Trạng thái hiển thị"
+msgstr "Trạng thái hữu hình"
 
 #. :src: bpy.types.BezierSplinePoint.radius
 #. :src: bpy.types.SplinePoint.radius
@@ -10937,7 +10937,7 @@ msgstr "Đúng khi toàn bộ tổ tiên của bộ sưu tập xương này đư
 
 #. :src: bpy.types.BoneCollection.is_visible_effectively
 msgid "Effective Visibility"
-msgstr "Thực Chất Hữu Hình"
+msgstr "Tính Hữu Hình Thực Chất"
 
 #. :src: bpy.types.BoneCollection.is_visible_effectively
 msgid "Whether this bone collection is effectively visible in the viewport. This is True when this bone collection and all of its ancestors are visible, or when it is marked as 'solo'."
@@ -30905,11 +30905,11 @@ msgstr "Chọn cạnh viền hình thể dựa vào ranh giới hình ảnh (dù
 
 #. :src: bpy.types.FreestyleLineSet.select_by_visibility
 msgid "Selection by Visibility"
-msgstr "Lựa Chọn theo Tầm Nhìn"
+msgstr "Lựa Chọn theo Tính Hữu Hình"
 
 #. :src: bpy.types.FreestyleLineSet.select_by_visibility
 msgid "Select feature edges based on visibility"
-msgstr "Chọn cạnh viền hình thể dựa vào tầm nhìn"
+msgstr "Chọn cạnh viền hình thể dựa vào tính hữu hình"
 
 #. :src: bpy.types.FreestyleLineSet.select_contour
 msgid "Select contours (outer silhouettes of each object)"
@@ -30955,11 +30955,11 @@ msgstr "Bật hoặc tắt bộ đường nét này trong khi kết xuất nét 
 #. :src: bpy.types.OBJECT_PT_visibility
 #. :src: bpy.types.VIEWLAYER_PT_freestyle_lineset_visibilty
 msgid "Visibility"
-msgstr "Ẩn-Hiện/Tầm Nhìn"
+msgstr "Tính Hữu Hình"
 
 #. :src: bpy.types.FreestyleLineSet.visibility
 msgid "Determine how to use visibility for feature edge selection"
-msgstr "Xác định cách sử dụng tầm nhìn trong việc lựa chọn cạnh viền hình thể"
+msgstr "Xác định cách sử dụng tính hữu hình trong việc lựa chọn cạnh viền hình thể"
 
 #. :src: bpy.types.FreestyleLineSet.visibility:'VISIBLE'
 msgid "Select visible feature edges"
@@ -31291,7 +31291,7 @@ msgstr "Khung hình đang được hiển thị cho tầng lớp này"
 
 #. :src: bpy.types.GPencilLayer.annotation_hide
 msgid "Set annotation Visibility"
-msgstr "Đặt Tầm Nhìn của chú thích (hiển thị chú thích hay không)"
+msgstr "Đặt Tính Hữu Hình của chú thích (hiển thị chú thích hay không)"
 
 #. :src: bpy.types.GPencilLayer.annotation_onion_after_color
 #. :src: bpy.types.GreasePencilv3.after_color
@@ -32460,7 +32460,7 @@ msgstr "Danh sách các Tầng Lớp Chắn Lọc"
 
 #. :src: bpy.types.GreasePencilLayerMask.hide
 msgid "Set mask Visibility"
-msgstr "Đặt Tầm Nhìn của màn chắn lọc"
+msgstr "Đặt Tính Hữu Hình của màn chắn lọc"
 
 #. :src: bpy.types.GreasePencilLayerMask.invert
 msgid "Invert mask"
@@ -32638,7 +32638,7 @@ msgstr "Màu sắc của kênh trong bảng hành động"
 
 #. :src: bpy.types.GreasePencilTreeNode.hide
 msgid "Set tree node visibility"
-msgstr "Đặt hiển thị nút cây"
+msgstr "Đặt tính hữu hình của nút cây"
 
 #. :src: bpy.types.GreasePencilTreeNode.lock
 msgid "Protect tree node from editing"
@@ -32682,7 +32682,7 @@ msgstr "Sử Dụng Màn Chắn Lọc"
 
 #. :src: bpy.types.GreasePencilTreeNode.use_masks
 msgid "The visibility of drawings in this tree node is affected by the layers in the masks list"
-msgstr "Mức nhìn thấy được của bản vẽ trong nút cây này sẽ bị ảnh hưởng bởi các tầng lớp trong danh sách các màn chắn"
+msgstr "Tính hữu hình của bản vẽ trong nút cây này sẽ bị ảnh hưởng bởi các tầng lớp trong danh sách các màn chắn"
 
 #. :src: bpy.types.GreasePencilTreeNode.use_onion_skinning
 msgid "Display onion skins before and after the current frame"
@@ -40844,7 +40844,7 @@ msgstr "Đảo Nghịch Bộ Sưu Tập"
 
 #. :src: bpy.types.LightProbe.invert_visibility_collection
 msgid "Invert visibility collection (Deprecated)"
-msgstr "Đảo nghịch bật/tắt của bộ sưu tập (Lỗi Thời)"
+msgstr "Đảo nghịch bộ sưu tập tính hữu hình (Lỗi Thời)"
 
 #. :src: bpy.types.LightProbe.show_clip
 msgid "Show the clipping distances in the 3D view"
@@ -40894,7 +40894,7 @@ msgstr "Hiển thị dữ liệu đã lấy mẫu trong cổng nhìn để đi�
 
 #. :src: bpy.types.LightProbe.visibility_bleed_bias
 msgid "Visibility Bleed Bias"
-msgstr "Thiên Lệch về Rò Rỉ trong Tầm Nhìn"
+msgstr "Thiên Lệch Chống Rò Rỉ Ánh Sáng"
 
 #. :src: bpy.types.LightProbe.visibility_bleed_bias
 msgid "Bias for reducing light-bleed on variance shadow maps (Deprecated)"
@@ -40902,15 +40902,15 @@ msgstr "Độ thiên lệch nhằm giảm thiểu ánh sáng rò rỉ trên các
 
 #. :src: bpy.types.LightProbe.visibility_blur
 msgid "Visibility Blur"
-msgstr "Độ Nhòe của Tầm Nhìn"
+msgstr "Độ Nhòe của Mức Hữu Hình"
 
 #. :src: bpy.types.LightProbe.visibility_blur
 msgid "Filter size of the visibility blur (Deprecated)"
-msgstr "Kích thước thanh lọc độ nhòe mờ hiển thị (Lỗi thời)"
+msgstr "Kích thước thanh lọc độ nhòe mờ của tính hữu hình (Lỗi thời)"
 
 #. :src: bpy.types.LightProbe.visibility_buffer_bias
 msgid "Visibility Bias"
-msgstr "Thiên Lệch trong Tầm Nhìn"
+msgstr "Thiên Lệch Mức Hữu Hình"
 
 #. :src: bpy.types.LightProbe.visibility_buffer_bias
 msgid "Bias for reducing self shadowing (Deprecated)"
@@ -40918,7 +40918,7 @@ msgstr "Độ thiên lệch để giảm thiểu hiện tượng tự ngả bón
 
 #. :src: bpy.types.LightProbe.visibility_collection
 msgid "Visibility Collection"
-msgstr "Bộ Sưu Tập trong Tầm Nhìn"
+msgstr "Bộ Sưu Tập Quy Định Tính Hữu Hình"
 
 #. :src: bpy.types.LightProbe.visibility_collection
 msgid "Restrict objects visible for this probe (Deprecated)"
@@ -44126,51 +44126,51 @@ msgstr "Nhóm điểm đỉnh của đối tượng"
 
 #. :src: bpy.types.Object.visible_camera
 msgid "Camera Visibility"
-msgstr "Mức Máy Quay Phim Hữu Hình"
+msgstr "Tính Hữu Hình với Máy Quay Phim"
 
 #. :src: bpy.types.Object.visible_camera
 msgid "Object visibility to camera rays"
-msgstr "Mức hữu hình của đối tượng với các tia xạ của máy quay phim"
+msgstr "Đối tượng hữu hình với các tia xạ của máy quay phim"
 
 #. :src: bpy.types.Object.visible_diffuse
 msgid "Diffuse Visibility"
-msgstr "Mức Khuếch Tán Hữu Hình"
+msgstr "Tính Hữu Hình với Tia Khuếch Tán"
 
 #. :src: bpy.types.Object.visible_diffuse
 msgid "Object visibility to diffuse rays"
-msgstr "Mức hữu hình của đối tượng với các tia khuếch tán"
+msgstr "Đối tượng hữu hình với các tia khuếch tán"
 
 #. :src: bpy.types.Object.visible_glossy
 msgid "Glossy Visibility"
-msgstr "Mức Bóng Bẩy Hữu Hình"
+msgstr "Tính Hữu Hình với Tia Bóng Bẩy"
 
 #. :src: bpy.types.Object.visible_glossy
 msgid "Object visibility to glossy rays"
-msgstr "Mức hữu hình của đối tượng với các tia phản quang ánh bóng bẩy"
+msgstr "Đối tượng hữu hình với các tia phản quang ánh bóng bẩy"
 
 #. :src: bpy.types.Object.visible_shadow
 msgid "Shadow Visibility"
-msgstr "Mức Bóng Tối Hữu Hình"
+msgstr "Tính Hữu Hình với Tia Bóng Tối"
 
 #. :src: bpy.types.Object.visible_shadow
 msgid "Object visibility to shadow rays"
-msgstr "Mức hữu hình của đối tượng với các tia bóng tối"
+msgstr "Đối tượng hữu hình với các tia bóng tối"
 
 #. :src: bpy.types.Object.visible_transmission
 msgid "Transmission Visibility"
-msgstr "Mức Truyền Xạ Hữu Hình"
+msgstr "Tính Hữu Hình với Tia Truyền Xạ"
 
 #. :src: bpy.types.Object.visible_transmission
 msgid "Object visibility to transmission rays"
-msgstr "Mức hữu hình của đối tượng với các tia truyền xạ"
+msgstr "Đối tượng hữu hình với các tia truyền xạ"
 
 #. :src: bpy.types.Object.visible_volume_scatter
 msgid "Volume Scatter Visibility"
-msgstr "Mức Tán Xạ Thể Tích Hữu Hình"
+msgstr "Tính Hữu Hình với Tia Tán Xạ Thể Tích"
 
 #. :src: bpy.types.Object.visible_volume_scatter
 msgid "Object visibility to volume scattering rays"
-msgstr "Mức hữu hình của đối tượng với các tia tán xạ thể tích"
+msgstr "Đối tượng hữu hình với các tia tán xạ thể tích"
 
 #. :src: bpy.types.ParticleSettings
 msgid "Particle Settings"
@@ -46137,7 +46137,7 @@ msgstr "Sắp đặt quản lý màu sắc áp dụng vào hình ảnh trước 
 
 #. :src: bpy.types.Scene.vr_actions_enable
 msgid "Use Controller Actions"
-msgstr "Sử Dụng các Hành Động của Bộ Điều khiển"
+msgstr "Sử Dụng các Hành Động của Bộ Điều Khiển"
 
 #. :src: bpy.types.Scene.vr_actions_enable
 msgid "Enable default VR controller actions, including controller poses and haptics"
@@ -48342,11 +48342,11 @@ msgstr "Sắp đặt thế giới cho Cycles"
 
 #. :src: bpy.types.World.cycles_visibility
 msgid "Cycles Visibility Settings"
-msgstr "Sắp Đặt Hiển Thị trong Cycles"
+msgstr "Sắp Đặt Tính Hữu Hình trong Cycles"
 
 #. :src: bpy.types.World.cycles_visibility
 msgid "Cycles visibility settings"
-msgstr "Sắp đặt hiển thị trong Cycles"
+msgstr "Sắp đặt tính hữu hình trong Cycles"
 
 #. :src: bpy.types.World.light_settings
 #. :src: bpy.types.Panel
@@ -54231,7 +54231,7 @@ msgstr "Tắt Hiển Thị"
 
 #. :src: bpy.types.MaskLayer.hide
 msgid "Restrict visibility in the viewport"
-msgstr "Tắt hiển thị trong cổng nhìn"
+msgstr "Tắt tính hữu hình trong cổng nhìn"
 
 #. :src: bpy.types.MaskLayer.hide_render
 msgid "Restrict Render"
@@ -54665,7 +54665,7 @@ msgstr "Tô kín khu vực với dốc màu tỏa tròn"
 
 #. :src: bpy.types.MaterialGPencilStyle.hide
 msgid "Set color Visibility"
-msgstr "Đặt Tầm Nhìn của màu"
+msgstr "Đặt Tính Hữu Hình của màu"
 
 #. :src: bpy.types.MaterialGPencilStyle.is_fill_visible
 msgid "Is Fill Visible"
@@ -96775,11 +96775,11 @@ msgstr "Làm cho chỉ tầng lớp đang hoạt động là có thể nhìn th�
 #. :src: bpy.types.GREASE_PENCIL_OT_layer_isolate.affect_visibility
 #. :src: bpy.types.GREASE_PENCIL_OT_material_isolate.affect_visibility
 msgid "Affect Visibility"
-msgstr "Tác Động Tầm Nhìn"
+msgstr "Tác Động Tính Hữu Hình"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_layer_isolate.affect_visibility
 msgid "Also affect the visibility"
-msgstr "Đồng thời ảnh hưởng đến tầm nhìn"
+msgstr "Đồng thời ảnh hưởng đến tính hữu hình"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_layer_lock_all
 msgctxt "Operator"
@@ -103452,7 +103452,7 @@ msgstr "Thêm Đoạn Âm Thanh"
 
 #. :src: bpy.types.NLA_OT_soundclip_add
 msgid "Add a strip for controlling when speaker plays its sound clip"
-msgstr "Thêm một dải để điều khiển khi nào loa phát đoạn âm thanh của nó"
+msgstr "Thêm một dải để điều khiển khi nào loa chơi đoạn âm thanh của nó"
 
 #. :src: bpy.types.NLA_OT_split
 #. :src: bpy.types.SEQUENCER_OT_split
@@ -106273,15 +106273,15 @@ msgstr "Duy hiển thị các đối tượng trong bộ sưu tập mà thôi (S
 
 #. :src: bpy.types.OBJECT_OT_hide_collection.collection_index
 msgid "Index of the collection to change visibility"
-msgstr "Chỉ số của bộ sưu tập để đổi tầm nhìn (bật/tắt hiển thị)"
+msgstr "Chỉ số của bộ sưu tập để đổi tính hữu hình"
 
 #. :src: bpy.types.OBJECT_OT_hide_collection.extend
 msgid "Extend visibility"
-msgstr "Nới rộng tầm nhìn"
+msgstr "Nới rộng tính hữu hình"
 
 #. :src: bpy.types.OBJECT_OT_hide_collection.toggle
 msgid "Toggle visibility"
-msgstr "Bật/tắt tính ẩn/hiện"
+msgstr "Bật/tắt tính hữu hình"
 
 #. :src: bpy.types.OBJECT_OT_hide_view_clear
 msgctxt "Operator"
@@ -110183,7 +110183,7 @@ msgstr "Ẩn giấu/hiển thị một số điểm đỉnh"
 #. :src: bpy.types.PAINT_OT_hide_show_masked.action
 #. :src: bpy.types.PAINT_OT_hide_show_polyline_gesture.action
 msgid "Visibility Action"
-msgstr "Hành Động về Tầm Nhìn"
+msgstr "Hành Động về Tính Hữu Hình"
 
 #. :src: bpy.types.PAINT_OT_hide_show.action
 #. :src: bpy.types.PAINT_OT_hide_show_all.action
@@ -110217,7 +110217,7 @@ msgstr "Hiển thị các điểm đỉnh"
 #. :src: bpy.types.PAINT_OT_hide_show_line_gesture.area
 #. :src: bpy.types.PAINT_OT_hide_show_polyline_gesture.area
 msgid "Visibility Area"
-msgstr "Khu Vực Tầm Nhìn"
+msgstr "Khu Vực Ẩn/Hiện"
 
 #. :src: bpy.types.PAINT_OT_hide_show.area
 #. :src: bpy.types.PAINT_OT_hide_show_lasso_gesture.area
@@ -110670,11 +110670,11 @@ msgstr "Số lần một thao tác thanh lọc sẽ được áp dụng"
 #. :src: bpy.types.PAINT_OT_visibility_invert
 msgctxt "Operator"
 msgid "Invert Visibility"
-msgstr "Đảo Ngược Tầm Nhìn"
+msgstr "Đảo Ngược Tính Hữu Hình"
 
 #. :src: bpy.types.PAINT_OT_visibility_invert
 msgid "Invert the visibility of all vertices"
-msgstr "Đảo ngược khả năng nhìn thấy được của toàn bộ các điểm đỉnh"
+msgstr "Đảo ngược tính hữu hình của toàn bộ các điểm đỉnh"
 
 #. :src: bpy.types.PAINT_OT_weight_from_bones
 msgctxt "Operator"
@@ -114070,15 +114070,15 @@ msgstr "Thêm tập hợp mặt trong một hình chữ nhật mà con trỏ xá
 #. :src: bpy.types.SCULPT_OT_face_set_change_visibility
 msgctxt "Operator"
 msgid "Face Sets Visibility"
-msgstr "Tầm Nhìn của các Tập Hợp Mặt"
+msgstr "Tính Hữu Hình của các Tập Hợp Mặt"
 
 #. :src: bpy.types.SCULPT_OT_face_set_change_visibility
 msgid "Change the visibility of the Face Sets of the sculpt"
-msgstr "Đổi tầm nhìn của các Tập Hợp Mặt trong điêu khắc"
+msgstr "Đổi tính hữu hình của các Tập Hợp Mặt trong điêu khắc"
 
 #. :src: bpy.types.SCULPT_OT_face_set_change_visibility.mode:'TOGGLE'
 msgid "Toggle Visibility"
-msgstr "Bật/Tắt Tầm Nhìn"
+msgstr "Bật/Tắt Tính Hữu Hình"
 
 #. :src: bpy.types.SCULPT_OT_face_set_change_visibility.mode:'TOGGLE'
 msgid "Hide all Face Sets except for the active one"
@@ -124100,7 +124100,7 @@ msgstr "Duy Đối Tượng Cơ Bản Nhìn Thấy Được"
 
 #. :src: bpy.types.WM_OT_usd_import.import_visible_only
 msgid "Do not import invisible USD primitives. Only applies to primitives with a non-animated visibility attribute. Primitives with animated visibility will always be imported"
-msgstr "Không nhập khẩu các đối tượng cơ bản của USD vô hình, tức những cái không nhìn thấy được. Chỉ áp dụng vào các đối tượng cơ bản có thuộc tính tầm nhìn (khả năng nhìn thấy được, hay tính hữu hình) chưa được hoạt họa mà thôi. Các đối tượng cơ bản có thuộc tính tầm nhìn đã được hoạt họa rồi thì sẽ luôn luôn được nhập khẩu"
+msgstr "Không nhập khẩu các đối tượng cơ bản của USD vô hình, tức những cái không nhìn thấy được. Chỉ áp dụng vào các đối tượng cơ bản có thuộc tính tính hữu hình (khả năng nhìn thấy được) chưa được hoạt họa mà thôi. Các đối tượng cơ bản có thuộc tính tính hữu hình đã được hoạt họa rồi thì sẽ luôn luôn được nhập khẩu"
 
 #. :src: bpy.types.WM_OT_usd_import.light_intensity_scale
 msgid "Light Intensity Scale"
@@ -125664,7 +125664,7 @@ msgstr "Ước Tính GI Nhanh"
 #: scripts/startup/bl_ui/properties_object.py:406
 #: scripts/startup/bl_ui/properties_object.py:412
 msgid "Ray Visibility"
-msgstr "Tầm Nhìn của Tia Xạ"
+msgstr "Tính Hữu Hình với Tia Xạ"
 
 #. :src: bpy.types.CYCLES_PT_integrator_presets
 msgid "Integrator Presets"
@@ -129091,11 +129091,11 @@ msgstr "Đổi kích thước các trình biên soạn bằng cách kéo rê t�
 
 #. :src: bpy.types.PreferencesApps.show_regions_visibility_toggle
 msgid "Regions Visibility Toggle"
-msgstr "Bật/Tắt khả năng Ẩn/Hiện của Vùng"
+msgstr "Bật/Tắt Tính Hữu Hình của Vùng"
 
 #. :src: bpy.types.PreferencesApps.show_regions_visibility_toggle
 msgid "Header and side bars visibility toggles"
-msgstr "Bật/Tắt tính ẩn/hiện của tiêu đề và thanh bên"
+msgstr "Bật/Tắt tính hữu hình của tiêu đề và thanh bên"
 
 #. :src: bpy.types.PreferencesEdit.auto_keying_mode
 msgid "Auto Keying Mode"
@@ -134023,27 +134023,27 @@ msgstr "Khi sử dụng lấy mẫu vật tùy ứng thì tô sáng các điểm
 
 #. :src: bpy.types.CyclesVisibilitySettings.camera
 msgid "World visibility for camera rays"
-msgstr "Mức hữu hình của thế giới đối với các tia từ máy quay phim"
+msgstr "Thế giới hữu hình đối với các tia từ máy quay phim"
 
 #. :src: bpy.types.CyclesVisibilitySettings.diffuse
 msgid "World visibility for diffuse reflection rays"
-msgstr "Mức hữu hình của Thế Giới đối với tia phản quang khuếch tán"
+msgstr "Thế Giới hữu hình đối với tia phản quang khuếch tán"
 
 #. :src: bpy.types.CyclesVisibilitySettings.glossy
 msgid "World visibility for glossy reflection rays"
-msgstr "Mức hữu hình của Thế Giới đối với các tia phản quang bóng loáng"
+msgstr "Thế Giới hữu hình đối với các tia phản quang bóng loáng"
 
 #. :src: bpy.types.CyclesVisibilitySettings.scatter
 msgid "World visibility for volume scatter rays"
-msgstr "Mức hữu hình của Thế Giới đối với các tia tán xạ khối lượng"
+msgstr "Thế Giới hữu hình đối với các tia tán xạ khối lượng"
 
 #. :src: bpy.types.CyclesVisibilitySettings.shadow
 msgid "World visibility for shadow rays"
-msgstr "Mức hữu hình của Thế Giới đối với các tia bóng tối"
+msgstr "Thế Giới hữu hình đối với các tia bóng tối"
 
 #. :src: bpy.types.CyclesVisibilitySettings.transmission
 msgid "World visibility for transmission rays"
-msgstr "Mức hữu hình của Thế Giới đối với các tia truyền xạ"
+msgstr "Thế Giới hữu hình đối với các tia truyền xạ"
 
 #. :src: bpy.types.CyclesWorldSettings.max_bounces
 msgid "Maximum number of bounces the background light will contribute to the render"
@@ -137718,7 +137718,7 @@ msgstr "1 GB"
 
 #. :src: bpy.types.SceneEEVEE.gi_visibility_resolution
 msgid "Irradiance Visibility Size"
-msgstr "Kích Thước Tầm Nhìn của Bức Xạ"
+msgstr "Kích Thước Bản Đồ Mức Hữu Hình của Bức Xạ"
 
 #. :src: bpy.types.SceneEEVEE.gi_visibility_resolution
 msgid "Size of the shadow map applied to each irradiance sample"
@@ -148649,7 +148649,7 @@ msgstr "Phai Mờ Dần Đối Tượng"
 
 #. :src: bpy.types.View3DOverlay.use_gpencil_fade_objects
 msgid "Fade all viewport objects with a full color layer to improve visibility"
-msgstr "Phai mờ dần toàn bộ các đối tượng trong cổng nhìn bằng một tầng đơn sắc, hòng cải thiện tầm nhìn"
+msgstr "Phai mờ dần toàn bộ các đối tượng trong cổng nhìn bằng một tầng đơn sắc, hòng cải thiện mức hữu hình"
 
 #. :src: bpy.types.View3DOverlay.use_gpencil_grid
 msgid "Use Grid"
@@ -163564,7 +163564,7 @@ msgstr "Khóa"
 #: scripts/startup/bl_ui/space_view3d.py:3651
 msgctxt "Operator"
 msgid "Toggle Visibility"
-msgstr "Bật/Tắt Hữu Hình"
+msgstr "Bật/Tắt Tính Hữu Hình"
 
 #: scripts/startup/bl_ui/space_view3d.py:3654
 msgctxt "Operator"
@@ -163585,12 +163585,12 @@ msgstr "Ẩn Giấu cái đã được Chắn Lọc"
 #: scripts/startup/bl_ui/space_view3d.py:3665
 msgctxt "Operator"
 msgid "Grow Visibility"
-msgstr "Tăng Hữu Hình"
+msgstr "Tăng Tính Hữu Hình"
 
 #: scripts/startup/bl_ui/space_view3d.py:3668
 msgctxt "Operator"
 msgid "Shrink Visibility"
-msgstr "Giảm Hữu Hình"
+msgstr "Giảm Tính Hữu Hình"
 
 #: scripts/startup/bl_ui/space_view3d.py:3676
 msgctxt "Operator"
@@ -167504,7 +167504,7 @@ msgstr "Tầng lớp Bút Chì Dầu hữu hình trong cổng nhìn"
 
 #: source/blender/editors/animation/anim_channels_defines.cc:5780
 msgid "Toggle visibility of Channels in Graph Editor for editing"
-msgstr "Bật/tắt hiển thị của các Kênh trong Trình Biên Soạn Đồ Thị để chỉnh sửa"
+msgstr "Bật/tắt tính hữu hình của các Kênh trong Trình Biên Soạn Đồ Thị để chỉnh sửa"
 
 #: source/blender/editors/animation/anim_channels_defines.cc:5786
 msgid "Display channel regardless of object selection"
@@ -168289,7 +168289,7 @@ msgstr "Duy Trục"
 
 #: source/blender/editors/armature/pose_slide.cc:963
 msgid "Bone Visibility"
-msgstr "Nhìn Thấy Xương"
+msgstr "Tính Hữu Hình của Xương"
 
 #: source/blender/editors/armature/pose_slide.cc:993
 msgid "No keyframes to slide between"
@@ -168453,7 +168453,7 @@ msgstr "Kích hoạt danh mục, làm cho các tài sản được chứa hiển
 
 #: source/blender/editors/asset/intern/asset_shelf_catalog_selector.cc:159
 msgid "Toggle catalog visibility in the asset shelf"
-msgstr "Bật/tắt hiển thị danh mục trong kệ tài sản"
+msgstr "Bật/tắt tính hữu hình của danh mục trong kệ tài sản"
 
 #: source/blender/editors/asset/intern/asset_shelf_catalog_selector.cc:61
 #: source/blender/editors/asset/intern/asset_shelf_popover.cc:129
@@ -175660,9 +175660,7 @@ msgstr "Tắt toàn cầu trong các kết xuất\n • Shift để đặt con c
 msgid ""
 "Restrict visibility in the 3D View\n"
 " • Shift to set children"
-msgstr ""
-"Tắt hiển thị trong Góc Nhìn 3D\n"
-" • Shift để đặt con cái"
+msgstr "Tắt tính hữu hình trong Góc Nhìn 3D\n • Shift để đặt con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1438
 #: source/blender/editors/space_outliner/outliner_draw.cc:1482
