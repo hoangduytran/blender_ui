@@ -3173,7 +3173,7 @@ msgstr "Bảng Tính"
 #. :src: bpy.types.Space.type:'SPREADSHEET'
 #. :src: bpy.types.WorkSpaceTool.space_type:'SPREADSHEET'
 msgid "Explore geometry data in a table"
-msgstr "Tham khảo hình dạng trong một bảng"
+msgstr "Tham khảo hình học trong một bảng"
 
 #. :src: bpy.types.Area.type:'PREFERENCES'
 #. :src: bpy.types.AssetShelf.bl_space_type:'PREFERENCES'
@@ -6911,7 +6911,7 @@ msgstr "Quan Sát Từ"
 
 #. :src: bpy.types.BakeSettings.view_from
 msgid "Source of reflection ray directions"
-msgstr "Nguồn định hướng tia phản xạ"
+msgstr "Nguồn định hướng tia phản quang"
 
 #. :src: bpy.types.BakeSettings.view_from:'ABOVE_SURFACE'
 #. :src: bpy.types.ShrinkwrapConstraint.wrap_mode:'ABOVE_SURFACE'
@@ -9241,7 +9241,7 @@ msgstr "Chậm Rãi Tay Cầm Đầu"
 #. :src: bpy.types.Bone.bbone_handle_use_ease_start
 #. :src: bpy.types.EditBone.bbone_handle_use_ease_start
 msgid "Multiply the B-Bone Ease In channel by the local Y scale value of the start handle. This is done after the Scale Easing option and isn't affected by it"
-msgstr "Nhân kênh Chậm Rãi Vào của Xương-Dẻo bằng giá trị phóng to của Y địa phương của tay cầm đầu. Cái này được làm sau tùy chọn Đổi Tỷ Lệ Chậm Rãi và không bị ảnh hưởng bởi nó"
+msgstr "Nhân kênh Chậm Rãi Vào của Xương-Dẻo bằng giá trị phóng to của Y cục bộ của tay cầm đầu. Cái này được làm sau tùy chọn Đổi Tỷ Lệ Chậm Rãi và không bị ảnh hưởng bởi nó"
 
 #. :src: bpy.types.Bone.bbone_handle_use_scale_end
 #. :src: bpy.types.EditBone.bbone_handle_use_scale_end
@@ -9251,7 +9251,7 @@ msgstr "Tỷ Lệ của Tay Cầm Kết Thúc"
 #. :src: bpy.types.Bone.bbone_handle_use_scale_end
 #. :src: bpy.types.EditBone.bbone_handle_use_scale_end
 msgid "Multiply B-Bone Scale Out channels by the local scale values of the end handle. This is done after the Scale Easing option and isn't affected by it"
-msgstr "Nhân kênh Chậm Rãi Ra của Xương-Dẻo bằng giá trị phóng to địa phương của tay cầm cuối. Cái này được làm sau tùy chọn Đổi Tỷ Lệ Chậm Rãi và không bị ảnh hưởng bởi nó"
+msgstr "Nhân kênh Chậm Rãi Ra của Xương-Dẻo bằng giá trị phóng to cục bộ của tay cầm cuối. Cái này được làm sau tùy chọn Đổi Tỷ Lệ Chậm Rãi và không bị ảnh hưởng bởi nó"
 
 #. :src: bpy.types.Bone.bbone_handle_use_scale_start
 #. :src: bpy.types.EditBone.bbone_handle_use_scale_start
@@ -9261,7 +9261,7 @@ msgstr "Tỷ Lệ của Tay Cầm Khởi Đầu"
 #. :src: bpy.types.Bone.bbone_handle_use_scale_start
 #. :src: bpy.types.EditBone.bbone_handle_use_scale_start
 msgid "Multiply B-Bone Scale In channels by the local scale values of the start handle. This is done after the Scale Easing option and isn't affected by it"
-msgstr "Nhân kênh Chậm Rãi Vào của Xương-Dẻo bằng giá trị phóng to địa phương của tay cầm đầu. Cái này được làm sau tùy chọn Đổi Tỷ Lệ Chậm Rãi và không bị ảnh hưởng bởi nó"
+msgstr "Nhân kênh Chậm Rãi Vào của Xương-Dẻo bằng giá trị phóng to cục bộ của tay cầm đầu. Cái này được làm sau tùy chọn Đổi Tỷ Lệ Chậm Rãi và không bị ảnh hưởng bởi nó"
 
 #. :src: bpy.types.Bone.bbone_mapping_mode
 #. :src: bpy.types.EditBone.bbone_mapping_mode
@@ -16355,7 +16355,7 @@ msgstr "Không Gian Tùy Chỉnh"
 #. :src: bpy.types.Constraint.owner_space:'CUSTOM'
 #. :src: bpy.types.ShrinkwrapConstraint.project_axis_space:'CUSTOM'
 msgid "The constraint is applied in local space of a custom object/bone/vertex group"
-msgstr "Ràng buộc được áp dụng trong không gian địa phương của một đối tượng/xương/nhóm điểm đỉnh tùy chỉnh"
+msgstr "Ràng buộc được áp dụng trong không gian cục bộ của một đối tượng/xương/nhóm điểm đỉnh tùy chỉnh"
 
 #. :src: bpy.types.Constraint.owner_space:'POSE'
 #. :src: bpy.types.Constraint.target_space:'POSE'
@@ -16483,7 +16483,7 @@ msgstr "Không Gian Cục Bộ (Định Hướng của Chủ Nhân)"
 
 #. :src: bpy.types.Constraint.target_space:'LOCAL_OWNER_ORIENT'
 msgid "The transformation of the target bone is evaluated relative to its local coordinate system, followed by a correction for the difference in target and owner rest pose orientations. When applied as local transform to the owner produces the same global motion as the target if the parents are still in rest pose"
-msgstr "Biến hóa của xương mục tiêu được tính toán tương đối với hệ thống tọa độ địa phương của nó, rồi sau đó sự chênh lệch giữa định hướng của tư thế nghỉ mục tiêu và chủ nhân được điều chỉnh lại. Khi áp dụng cho chủ nhân làm biến hóa địa phương của nó, nó sẽ tạo ra chuyển động toàn cầu giống như mục tiêu, nếu các phụ huynh vẫn đang ở trong tư thế nghỉ"
+msgstr "Biến hóa của xương mục tiêu được tính toán tương đối với hệ thống tọa độ cục bộ của nó, rồi sau đó sự chênh lệch giữa định hướng của tư thế nghỉ mục tiêu và chủ nhân được điều chỉnh lại. Khi áp dụng cho chủ nhân làm biến hóa cục bộ của nó, nó sẽ tạo ra chuyển động toàn cầu giống như mục tiêu, nếu các phụ huynh vẫn đang ở trong tư thế nghỉ"
 
 #. :src: bpy.types.Constraint.type:'CAMERA_SOLVER'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'CAMERA_SOLVER'
@@ -16736,7 +16736,7 @@ msgstr "Kéo giãn dọc theo Trục Y để hướng về phía mục tiêu"
 #. :src: bpy.types.POSE_OT_constraint_add_with_targets.type:'TRACK_TO'
 #: source/blender/blenkernel/intern/constraint.cc:1320
 msgid "Track To"
-msgstr "Theo Dõi"
+msgstr "Nhắm Theo"
 
 #. :src: bpy.types.Constraint.type:'TRACK_TO'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'TRACK_TO'
@@ -19835,7 +19835,7 @@ msgstr "Duy trì thể tích trong khi đối tượng bị kéo giãn"
 
 #. :src: bpy.types.TrackToConstraint
 msgid "Track To Constraint"
-msgstr "Ràng Buộc Theo Dõi"
+msgstr "Ràng Buộc Nhắm Theo"
 
 #. :src: bpy.types.TrackToConstraint
 msgid "Aim the constrained object toward the target"
@@ -25883,11 +25883,11 @@ msgstr "Trường bắt nguồn từ trung tâm đối tượng"
 
 #. :src: bpy.types.FieldSettings.shape:'LINE'
 msgid "Field originates from the local Z axis of the object"
-msgstr "Trường bắt nguồn từ trục Z địa phương của đối tượng"
+msgstr "Trường bắt nguồn từ trục Z cục bộ của đối tượng"
 
 #. :src: bpy.types.FieldSettings.shape:'PLANE'
 msgid "Field originates from the local XY plane of the object"
-msgstr "Trường bắt nguồn từ bình diện XY địa phương của đối tượng"
+msgstr "Trường bắt nguồn từ bình diện XY cục bộ của đối tượng"
 
 #. :src: bpy.types.FieldSettings.shape:'SURFACE'
 msgid "Field originates from the surface of the object"
@@ -26115,11 +26115,11 @@ msgstr "Kiến tạo hỗn loạn bằng trường nhiễu"
 
 #. :src: bpy.types.FieldSettings.type:'VORTEX'
 msgid "Spiraling force that twists the force object's local Z axis"
-msgstr "Lực xoáy ốc quanh trục Z địa phương của đối tượng lực"
+msgstr "Lực xoáy ốc quanh trục Z cục bộ của đối tượng lực"
 
 #. :src: bpy.types.FieldSettings.type:'WIND'
 msgid "Constant force along the force object's local Z axis"
-msgstr "Lực bất biến dọc theo trục Z địa phương của đối tượng lực"
+msgstr "Lực bất biến dọc theo trục Z cục bộ của đối tượng lực"
 
 #. :src: bpy.types.FieldSettings.use_2d_force
 msgid "2D"
@@ -26139,7 +26139,7 @@ msgstr "Sử Dụng Tọa Độ Toàn Cầu"
 
 #. :src: bpy.types.FieldSettings.use_global_coords
 msgid "Use effector/global coordinates for turbulence"
-msgstr "Sử dụng tọa độ của bộ tác động/toàn cục cho nhiễu loạn"
+msgstr "Sử dụng tọa độ của bộ tác động/toàn cầu cho nhiễu loạn"
 
 #. :src: bpy.types.FieldSettings.use_gravity_falloff
 msgid "Gravity Falloff"
@@ -34043,7 +34043,7 @@ msgstr "Mức Kết Thúc"
 #. :src: bpy.types.LineartGpencilModifier.level_end
 #. :src: bpy.types.GreasePencilLineartModifier.level_end
 msgid "Maximum number of occlusions for the generated strokes"
-msgstr "Số tầng lớp che khuất tối đa cho các nét sinh tạo ra"
+msgstr "Số tầng che khuất tối đa cho các nét sinh tạo ra"
 
 #. :src: bpy.types.LineartGpencilModifier.level_start
 #. :src: bpy.types.GreasePencilLineartModifier.level_start
@@ -34053,7 +34053,7 @@ msgstr "Mức Khởi Đầu"
 #. :src: bpy.types.LineartGpencilModifier.level_start
 #. :src: bpy.types.GreasePencilLineartModifier.level_start
 msgid "Minimum number of occlusions for the generated strokes"
-msgstr "Số tầng lớp che khuất tối thiểu cho các nét sinh tạo ra"
+msgstr "Số tầng che khuất tối thiểu cho các nét sinh tạo ra"
 
 #. :src: bpy.types.LineartGpencilModifier.light_contour_object
 #. :src: bpy.types.GreasePencilLineartModifier.light_contour_object
@@ -40834,7 +40834,7 @@ msgstr "Đẩy Trồi"
 
 #. :src: bpy.types.Curve.extrude
 msgid "Length of the depth added in the local Z direction along the curve, perpendicular to its normals"
-msgstr "Chiều dài của độ sâu được thêm vào hướng Z địa phương, dọc theo đường cong, vuông góc với pháp tuyến của nó"
+msgstr "Chiều dài của độ sâu được thêm vào hướng Z cục bộ, dọc theo đường cong, vuông góc với pháp tuyến của nó"
 
 #. :src: bpy.types.Curve.fill_mode
 msgid "Fill Mode"
@@ -46430,7 +46430,7 @@ msgstr "Vật Bắt Bóng Tối"
 
 #. :src: bpy.types.Object.is_shadow_catcher
 msgid "Only render shadows and reflections on this object, for compositing renders into real footage. Objects with this setting are considered to already exist in the footage, objects without it are synthetic objects being composited into it"
-msgstr "Chỉ kết xuất bóng tối và ánh phản xạ trên đối tượng này mà thôi, để phục vụ cho việc tổng hợp các bản kết xuất thành một đoạn phim thật. Các đối tượng có cài đặt này sẽ được coi như là đã tồn tại trong đoạn phim rồi. Các đối tượng không có nó là các đối tượng nhân tạo, đang được tổng hợp vào phim"
+msgstr "Chỉ kết xuất bóng tối và ánh phản quang trên đối tượng này mà thôi, để phục vụ cho việc tổng hợp các bản kết xuất thành một đoạn phim thật. Các đối tượng có cài đặt này sẽ được coi như là đã tồn tại trong đoạn phim rồi. Các đối tượng không có nó là các đối tượng nhân tạo, đang được tổng hợp vào phim"
 
 #. :src: bpy.types.Object.light_linking
 msgid "Light linking settings"
@@ -51532,11 +51532,11 @@ msgstr "Sự Khác Biệt"
 #. :src: bpy.types.IDOverrideLibraryPropertyOperation.operation:'DIFF_ADD'
 #. :src: bpy.types.IDOverrideLibraryPropertyOperation.operation:'DIFF_SUB'
 msgid "Stores and apply difference between reference and local value (NOT USED)"
-msgstr "Lưu và áp dụng sự khác biệt giữa nguồn tham chiếu và giá trị địa phương (KHÔNG SỬ DỤNG)"
+msgstr "Lưu và áp dụng sự khác biệt giữa nguồn tham chiếu và giá trị cục bộ (KHÔNG SỬ DỤNG)"
 
 #. :src: bpy.types.IDOverrideLibraryPropertyOperation.operation:'FACT_MULTIPLY'
 msgid "Stores and apply multiplication factor between reference and local value (NOT USED)"
-msgstr "Lưu và áp dụng hệ số nhân giữa nguồn tham chiếu và giá trị địa phương (KHÔNG SỬ DỤNG)"
+msgstr "Lưu và áp dụng hệ số nhân giữa nguồn tham chiếu và giá trị cục bộ (KHÔNG SỬ DỤNG)"
 
 #. :src: bpy.types.IDOverrideLibraryPropertyOperation.operation:'INSERT_AFTER'
 msgid "Insert After"
@@ -56330,12 +56330,12 @@ msgstr "Mức độ kéo giãn nét cột trụ"
 #. :src: bpy.types.LineStyleGeometryModifier_BezierCurve
 #, fuzzy
 msgid "Replace stroke backbone geometry by a Bézier curve approximation of the original backbone geometry"
-msgstr "Thay thế hình dạng các nét khung cốt bằng một đường cong Bezier với hình dạng ước chừng hình thể của khung cốt gốc"
+msgstr "Thay thế hình học các nét khung cốt bằng một đường cong Bezier với hình học ước chừng hình thể của khung cốt gốc"
 
 #. :src: bpy.types.LineStyleGeometryModifier_BezierCurve.error
 #, fuzzy
 msgid "Maximum distance allowed between the new Bézier curve and the original backbone geometry"
-msgstr "Khoảng cách tối đa cho phép giữa đường cong Bezier mới và hình dạng khung cốt gốc"
+msgstr "Khoảng cách tối đa cho phép giữa đường cong Bezier mới và hình học khung cốt gốc"
 
 #. :src: bpy.types.LineStyleGeometryModifier_Blueprint
 msgid "Produce a blueprint using circular, elliptic, and square contour strokes"
@@ -57491,7 +57491,7 @@ msgstr "Mức Ảnh Hưởng"
 
 #. :src: bpy.types.MaterialLineArt.mat_occlusion
 msgid "Faces with this material will behave as if it has set number of layers in occlusion"
-msgstr "Các mặt có nguyên vật liệu này sẽ hoạt động như thể chúng có số lớp che khuất đã được thiết lập"
+msgstr "Các mặt có nguyên vật liệu này sẽ hoạt động như thể chúng có số tầng che khuất đã được thiết lập"
 
 #. :src: bpy.types.MaterialLineArt.use_intersection_priority_override
 msgid "Override object and collection intersection priority value"
@@ -59528,7 +59528,7 @@ msgstr "Đổi tỷ lệ độ cứng thay vì bán kính"
 
 #. :src: bpy.types.Modifier
 msgid "Modifier affecting the geometry data of an object"
-msgstr "Bộ điều chỉnh ảnh hưởng dữ liệu hình dạng của một đối tượng"
+msgstr "Bộ điều chỉnh ảnh hưởng dữ liệu hình học của một đối tượng"
 
 #. :src: bpy.types.Modifier.execution_time
 msgid "Execution Time"
@@ -70048,13 +70048,13 @@ msgstr "Hàm tuần hoàn wrap(A,B) quấn vòng giá trị trong một phạm v
 #. :src: bpy.types.TextureNodeMath.operation:'SNAP'
 msgctxt "NodeTree"
 msgid "Snap"
-msgstr "Bám dính"
+msgstr "Bắt dính"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'SNAP'
 #. :src: bpy.types.ShaderNodeMath.operation:'SNAP'
 #. :src: bpy.types.TextureNodeMath.operation:'SNAP'
 msgid "Snap to increment, snap(A,B)"
-msgstr "Bám dính vào phân khoảng gia tăng, snap(A,B)"
+msgstr "Bắt dính vào phân khoảng gia tăng, snap(A,B)"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'PINGPONG'
 #. :src: bpy.types.ShaderNodeMath.operation:'PINGPONG'
@@ -70918,17 +70918,17 @@ msgstr "Tự động phát hiện trục quay tốt nhất để xoay về phía
 #. :src: bpy.types.FunctionNodeAlignEulerToVector.pivot_axis:'X'
 #. :src: bpy.types.FunctionNodeAlignRotationToVector.pivot_axis:'X'
 msgid "Rotate around the local X axis"
-msgstr "Xoay quanh trục X địa phương"
+msgstr "Xoay quanh trục X cục bộ"
 
 #. :src: bpy.types.FunctionNodeAlignEulerToVector.pivot_axis:'Y'
 #. :src: bpy.types.FunctionNodeAlignRotationToVector.pivot_axis:'Y'
 msgid "Rotate around the local Y axis"
-msgstr "Xoay quanh trục Y địa phương"
+msgstr "Xoay quanh trục Y cục bộ"
 
 #. :src: bpy.types.FunctionNodeAlignEulerToVector.pivot_axis:'Z'
 #. :src: bpy.types.FunctionNodeAlignRotationToVector.pivot_axis:'Z'
 msgid "Rotate around the local Z axis"
-msgstr "Xoay quanh trục Z địa phương"
+msgstr "Xoay quanh trục Z cục bộ"
 
 #. :src: bpy.types.FunctionNodeAlignRotationToVector
 #, fuzzy
@@ -71341,12 +71341,12 @@ msgstr "Định hướng cơ sở cho xoay chiều"
 
 #. :src: bpy.types.FunctionNodeRotateEuler.space:'OBJECT'
 msgid "Rotate the input rotation in the local space of the object"
-msgstr "Thực hiện xoay chiều ở đầu vào trong không gian địa phương của đối tượng"
+msgstr "Thực hiện xoay chiều ở đầu vào trong không gian cục bộ của đối tượng"
 
 #. :src: bpy.types.FunctionNodeRotateEuler.space:'LOCAL'
 #. :src: bpy.types.FunctionNodeRotateRotation.rotation_space:'LOCAL'
 msgid "Rotate the input rotation in its local space"
-msgstr "Thực hiện xoay chiều ở đầu vào trong không gian địa phương của nó"
+msgstr "Thực hiện xoay chiều ở đầu vào trong không gian cục bộ của nó"
 
 #. :src: bpy.types.FunctionNodeRotateRotation
 #, fuzzy
@@ -71361,7 +71361,7 @@ msgstr "Định hướng cơ sở cho xoay chiều"
 #. :src: bpy.types.FunctionNodeRotateRotation.rotation_space:'GLOBAL'
 #, fuzzy
 msgid "Rotate the input rotation in global space"
-msgstr "Thực hiện xoay chiều ở đầu vào trong không gian địa phương của nó"
+msgstr "Thực hiện xoay chiều ở đầu vào trong không gian toàn cầu"
 
 #. :src: bpy.types.FunctionNodeRotateVector
 msgid "Rotate Vector"
@@ -72885,7 +72885,7 @@ msgstr "Truyền các tia từ hình học ngữ cảnh lên hình học mục t
 
 #. :src: bpy.types.GeometryNodeRaycast.mapping
 msgid "Mapping from the target geometry to hit points"
-msgstr "Ánh xạ từ hình dạng mục tiêu đến điểm đánh trúng"
+msgstr "Ánh xạ từ hình học mục tiêu đến điểm đánh trúng"
 
 #. :src: bpy.types.GeometryNodeRaycast.mapping:'INTERPOLATED'
 msgid "Interpolate the attribute from the corners of the hit face"
@@ -73970,7 +73970,7 @@ msgstr "BSDF Bóng Bẩy"
 
 #. :src: bpy.types.ShaderNodeBsdfAnisotropic
 msgid "Reflection with microfacet distribution, used for materials such as metal or mirrors"
-msgstr "Ánh phản xạ với sự phân bổ microfacet, được sử dụng cho các nguyên vật liệu như kim loại hoặc gương"
+msgstr "Ánh phản quang với sự phân bổ microfacet, được sử dụng cho các nguyên vật liệu như kim loại hoặc gương"
 
 #. :src: bpy.types.ShaderNodeBsdfAnisotropic.distribution
 #. :src: bpy.types.ShaderNodeBsdfGlass.distribution
@@ -74014,7 +74014,7 @@ msgstr "BSDF Khuếch Tán"
 
 #. :src: bpy.types.ShaderNodeBsdfDiffuse
 msgid "Lambertian and Oren-Nayar diffuse reflection"
-msgstr "Phản xạ khuếch tán Lambert và Oren-Nayar"
+msgstr "Phản quang khuếch tán Lambert và Oren-Nayar"
 
 #. :src: bpy.types.ShaderNodeBsdfGlass
 msgid "Glass BSDF"
@@ -74022,7 +74022,7 @@ msgstr "BSDF Thủy Tinh"
 
 #. :src: bpy.types.ShaderNodeBsdfGlass
 msgid "Glass-like shader mixing refraction and reflection at grazing angles"
-msgstr "Bộ tô bóng giống thủy tinh hòa trộn giữa ánh khúc xạ và phản xạ ở các góc tới"
+msgstr "Bộ tô bóng giống thủy tinh hòa trộn giữa ánh khúc xạ và phản quang ở các góc tới"
 
 #. :src: bpy.types.ShaderNodeBsdfHair
 msgid "Hair BSDF"
@@ -74030,7 +74030,7 @@ msgstr "BSDF Tóc"
 
 #. :src: bpy.types.ShaderNodeBsdfHair
 msgid "Reflection and transmission shaders optimized for hair rendering"
-msgstr "Các bộ tô bóng phản xạ và truyền xạ được tối ưu hóa để kết xuất tóc"
+msgstr "Các bộ tô bóng phản quang và truyền xạ được tối ưu hóa để kết xuất tóc"
 
 #. :src: bpy.types.ShaderNodeBsdfHair.component
 msgid "Hair BSDF component to use"
@@ -74040,7 +74040,7 @@ msgstr "Thành phần Tóc BSDF để sử dụng"
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_hair_principled.cc:100
 #: source/blender/nodes/shader/nodes/node_shader_tex_coord.cc:21
 msgid "Reflection"
-msgstr "Phản Xạ"
+msgstr "Phản Quang"
 
 #. :src: bpy.types.ShaderNodeBsdfHair.component:'Reflection'
 msgid "The light that bounces off the surface of the hair"
@@ -74188,9 +74188,7 @@ msgstr "Nước Láng Bóng BSDF"
 msgid ""
 "Reflection for materials such as cloth.\n"
 "Typically mixed with other shaders (such as a Diffuse Shader) and is not particularly useful on its own"
-msgstr ""
-"Ánh phản xạ đối với các nguyên vật liệu như vải.\n"
-"Thường được hòa trộn với các bộ tạo bóng khác (chẳng hạn như Bộ Tô Bóng Khuếch Tán). Khi đứng một mình thì nó không có hữu ích gì mấy"
+msgstr "Ánh phản quang đối với các nguyên vật liệu như vải.\nThường được hòa trộn với các bộ tạo bóng khác (chẳng hạn như Bộ Tô Bóng Khuếch Tán). Khi đứng một mình thì nó không có hữu ích gì mấy"
 
 #. :src: bpy.types.ShaderNodeBsdfSheen.distribution
 msgid "Sheen shading model"
@@ -74392,9 +74390,7 @@ msgstr "Fresnel"
 msgid ""
 "Produce a blending factor depending on the angle between the surface normal and the view direction using Fresnel equations.\n"
 "Typically used for mixing reflections at grazing angles"
-msgstr ""
-"Tạo ra hệ số pha trộn tùy thuộc vào góc giữa pháp tuyến bề mặt và chiều hướng góc nhìn bằng phương trình Fresnel.\n"
-"Thường được sử dụng để hòa trộn các ánh phản xạ tại các góc tới"
+msgstr "Tạo ra hệ số pha trộn tùy thuộc vào góc giữa pháp tuyến bề mặt và chiều hướng góc nhìn bằng phương trình Fresnel.\nThường được sử dụng để hòa trộn các ánh phản quang tại các góc tới"
 
 #. :src: bpy.types.ShaderNodeGamma
 msgid "Apply a gamma correction"
@@ -77213,7 +77209,7 @@ msgstr "Bao gồm đối tượng này nhưng không sinh tạo ra các đườn
 
 #. :src: bpy.types.ObjectLineArt.use_crease_override
 msgid "Use this object's crease setting to overwrite scene global"
-msgstr "Dùng cài đặt về nếp gấp của đối tượng này để vượt quyền cài đặt toàn cục của cảnh"
+msgstr "Dùng cài đặt về nếp gấp của đối tượng này để vượt quyền cài đặt toàn cầu của cảnh"
 
 #. :src: bpy.types.ObjectLineArt.use_intersection_priority_override
 msgid "Use this object's intersection priority to override collection setting"
@@ -83020,7 +83016,7 @@ msgstr "Di chuyển tầng lớp"
 
 #. :src: bpy.types.CACHEFILE_OT_layer_move
 msgid "Move layer in the list, layers further down the list will overwrite data from the layers higher up"
-msgstr "Di chuyển tầng lớp trong danh sách, các dữ liệu của các tầng lớp nằm dưới trong danh sách sẽ được sử dụng để viết đè lên dữ liệu từ các lớp cao hơn ở trên"
+msgstr "Di chuyển tầng lớp trong danh sách, các dữ liệu của các tầng lớp nằm dưới trong danh sách sẽ được sử dụng để viết đè lên dữ liệu từ các tầng lớp cao hơn ở trên"
 
 #. :src: bpy.types.CACHEFILE_OT_layer_move.direction
 #. :src: bpy.types.OBJECT_OT_vertex_group_move.direction
@@ -87302,7 +87298,7 @@ msgstr "Bắt phải xuất khẩu ít nhất một khung khóa của hoạt h�
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_anim_use_nla_strips
 msgid "Export each non-muted NLA strip as a separated FBX's AnimStack, if any, instead of global scene animation"
-msgstr "Xuất từng dải NLA không bị vô hiệu hóa (nếu có) thành một AnimStack riêng biệt trong tập tin FBX, thay vì xuất hoạt họa tổng thể của cảnh"
+msgstr "Xuất khẩu từng dải NLA không bị vô hiệu hóa (nếu có) thành một AnimStack riêng biệt trong tập tin FBX, thay vì xuất khẩu hoạt họa tổng thể của cảnh"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_space_transform
 #. :src: bpy.types.IMPORT_SCENE_OT_fbx.bake_space_transform
@@ -88090,7 +88086,7 @@ msgstr "Toàn Bộ Tầng Bậc của Bộ Sưu Tập"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_hierarchy_full_collections
 msgid "Export full hierarchy, including intermediate collections"
-msgstr "Xuất toàn bộ tầng bậc, bao gồm cả các bộ sưu tập trung gian"
+msgstr "Xuất khẩu toàn bộ tầng bậc, bao gồm cả các bộ sưu tập trung gian"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_image_add_webp
 msgid "Create WebP"
@@ -92412,7 +92408,7 @@ msgstr "Sắp Xếp Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_arrange
 msgid "Arrange selected strokes up/down in the display order of the active layer"
-msgstr "Sắp xếp các nét đã chọn lên/xuống, theo thứ tự hiển thị của lớp đang hoạt động"
+msgstr "Sắp xếp các nét đã chọn lên/xuống, theo thứ tự hiển thị của tầng lớp đang hoạt động"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_arrange.direction:'TOP'
 #. :src: bpy.types.GREASE_PENCIL_OT_reorder.direction:'TOP'
@@ -95871,7 +95867,7 @@ msgstr "Đặt các xương theo bố trí có lý. Thử làm cho các xương 
 
 #. :src: bpy.types.IMPORT_SCENE_OT_gltf.bone_heuristic:'BLENDER'
 msgid "Blender (best for import/export round trip)"
-msgstr "Blender (tốt nhất cho chu trình xuất/nhập khẩu khứ hồi)"
+msgstr "Blender (tốt nhất cho chu trình xuất khẩu/nhập khẩu khứ hồi)"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_gltf.bone_heuristic:'BLENDER'
 msgid "Good for re-importing glTFs exported from Blender, and re-exporting glTFs to glTFs after Blender editing. Bone tips are placed on their local +Y axis (in glTF space)"
@@ -95883,7 +95879,7 @@ msgstr "Tiết Chế (trung bình)"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_gltf.bone_heuristic:'TEMPERANCE'
 msgid "Decent all-around strategy. A bone with one child has its tip placed on the local axis closest to its child"
-msgstr "Chiến lược toàn cục khá tốt. Xương chỉ có một con cái thì đỉnh đầu sẽ được đặt trong trục địa phương gần nhất với con cái của nó"
+msgstr "Chiến lược toàn cục khá tốt. Xương chỉ có một con cái thì đỉnh đầu sẽ được đặt trong trục cục bộ gần nhất với con cái của nó"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_gltf.bone_heuristic:'FORTUNE'
 msgid "Fortune (may look better, less accurate)"
@@ -97356,7 +97352,7 @@ msgstr "Đẩy Trồi Từng Cá Nhân các Mặt và Di Chuyển"
 #. :src: bpy.types.MESH_OT_extrude_faces_move
 #. :src: bpy.types.VIEW3D_OT_edit_mesh_extrude_individual_move
 msgid "Extrude each individual face separately along local normals"
-msgstr "Đẩy trồi riêng biệt từng cá nhân mặt dọc theo pháp tuyến địa phương"
+msgstr "Đẩy trồi riêng biệt từng cá nhân mặt dọc theo pháp tuyến cục bộ"
 
 #. :src: bpy.types.MESH_OT_extrude_faces_move.MESH_OT_extrude_faces_indiv
 msgid "Extrude Individual Faces"
@@ -97411,7 +97407,7 @@ msgstr "Đẩy Trồi Vùng và Thu Nhỏ/Phình To"
 #. :src: bpy.types.MESH_OT_extrude_region_shrink_fatten
 #. :src: bpy.types.VIEW3D_OT_edit_mesh_extrude_move_shrink_fatten
 msgid "Extrude region together along local normals"
-msgstr "Đẩy trồi cả vùng cùng một lúc dọc theo pháp tuyến địa phương"
+msgstr "Đẩy trồi cả vùng cùng một lúc dọc theo pháp tuyến cục bộ"
 
 #. :src: bpy.types.MESH_OT_extrude_repeat
 msgctxt "Operator"
@@ -103493,7 +103489,7 @@ msgstr "Hiển Thị Ở Đằng Trước"
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.use_in_front
 #, fuzzy
 msgid "Show Line Art grease pencil in front of everything"
-msgstr "Hiện nghệ thuật bút sáp trước mỗi thứ"
+msgstr "Hiện nghệ thuật bút chì dầu trước mỗi thứ"
 
 #. :src: bpy.types.OBJECT_OT_gpencil_add.use_lights
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.use_lights
@@ -104010,7 +104006,7 @@ msgstr "Nướng Line Art"
 #. :src: bpy.types.OBJECT_OT_lineart_bake_strokes
 #, fuzzy
 msgid "Bake Line Art for current Grease Pencil object"
-msgstr "Nướng Mỹ Thuật Đường Nét của đối tượng Bút Sáp hiện tại"
+msgstr "Nướng Mỹ Thuật Đường Nét của đối tượng Bút Chì Dầu hiện tại"
 
 #. :src: bpy.types.OBJECT_OT_lineart_bake_strokes_all
 msgctxt "Operator"
@@ -105611,7 +105607,7 @@ msgstr "Phản Chiếu Đối Xứng Hình Mẫu"
 
 #. :src: bpy.types.OBJECT_OT_shape_key_mirror
 msgid "Mirror the current shape key along the local X axis"
-msgstr "Phản chiếu hình mẫu hiện tại đối xứng theo trục X địa phương"
+msgstr "Phản chiếu hình mẫu hiện tại đối xứng theo trục X cục bộ"
 
 #. :src: bpy.types.OBJECT_OT_shape_key_move
 msgctxt "Operator"
@@ -106598,7 +106594,7 @@ msgstr "Đặt Duy Gián Tiếp"
 
 #. :src: bpy.types.OUTLINER_OT_collection_indirect_only_set
 msgid "Set collection to only contribute indirectly (through shadows and reflections) in the view layer"
-msgstr "Đặt cho bộ sưu tập chỉ đóng góp gián tiếp (thông qua bóng tối và phản xạ) trong tầng góc nhìn"
+msgstr "Đặt cho bộ sưu tập chỉ đóng góp gián tiếp (thông qua bóng tối và phản quang) trong tầng góc nhìn"
 
 #. :src: bpy.types.OUTLINER_OT_collection_instance
 msgctxt "Operator"
@@ -107584,7 +107580,7 @@ msgstr "Tiết lộ các mặt và các điểm đỉnh ẩn khuất"
 
 #. :src: bpy.types.PAINT_OT_face_vert_reveal.select
 msgid "Specifies whether the newly revealed geometry should be selected"
-msgstr "Xác định xem có nên chọn hình dạng mới được tiết lộ hay không"
+msgstr "Xác định xem có nên chọn hình học mới được tiết lộ hay không"
 
 #. :src: bpy.types.PAINT_OT_grab_clone
 msgctxt "Operator"
@@ -111652,7 +111648,7 @@ msgstr "Định hướng của trục để giới hạn sự thao tác lực tr
 
 #. :src: bpy.types.SCULPT_OT_cloth_filter.orientation:'LOCAL'
 msgid "Use the local axis to limit the force and set the gravity direction"
-msgstr "Sử dụng trục địa phương để giới hạn lực và đặt chiều hướng của trọng lực"
+msgstr "Sử dụng trục cục bộ để giới hạn lực và đặt chiều hướng của trọng lực"
 
 #. :src: bpy.types.SCULPT_OT_cloth_filter.orientation:'WORLD'
 msgid "Use the global axis to limit the force and set the gravity direction"
@@ -112326,7 +112322,7 @@ msgstr "Định hướng của trục nhằm giới hạn sự dời hình của
 
 #. :src: bpy.types.SCULPT_OT_mesh_filter.orientation:'LOCAL'
 msgid "Use the local axis to limit the displacement"
-msgstr "Sử dụng trục địa phương để giới hạn phép dời hình"
+msgstr "Sử dụng trục cục bộ để giới hạn phép dời hình"
 
 #. :src: bpy.types.SCULPT_OT_mesh_filter.orientation:'WORLD'
 msgid "Use the global axis to limit the displacement"
@@ -114404,12 +114400,12 @@ msgstr "Bộ Hóa Giải Mã Miễn Phí Âm Thanh Bảo Toàn Chất Lượng"
 #. :src: bpy.types.SOUND_OT_mixdown.codec:'MP2'
 #. :src: bpy.types.SOUND_OT_mixdown.container:'MP2'
 msgid "MPEG-1 Audio Layer II"
-msgstr "Âm Thanh MPEG-1 Lớp II"
+msgstr "Âm Thanh MPEG-1 Tầng II"
 
 #. :src: bpy.types.SOUND_OT_mixdown.codec:'MP3'
 #. :src: bpy.types.SOUND_OT_mixdown.container:'MP3'
 msgid "MPEG-2 Audio Layer III"
-msgstr "Âm Thanh MPEG-2 Lớp III"
+msgstr "Âm Thanh MPEG-2 Tầng III"
 
 #. :src: bpy.types.SOUND_OT_mixdown.codec:'PCM'
 msgid "Pulse Code Modulation (RAW)"
@@ -115465,7 +115461,7 @@ msgstr "Bắt dính vào điểm gần nhất trên các mặt"
 #: scripts/startup/bl_ui/space_view3d.py:7883
 #, fuzzy
 msgid "Snap Base"
-msgstr "Đặt Cơ Sở Bám Dính"
+msgstr "Đặt Cơ Sở Bắt Dính"
 
 #. :src: bpy.types.TRANSFORM_OT_edge_slide.snap_target
 #. :src: bpy.types.TRANSFORM_OT_resize.snap_target
@@ -116474,7 +116470,7 @@ msgstr "'Không Thao Tác', giá trị giữ chỗ ngăn không cho cơ chế gh
 
 #. :src: bpy.types.UI_OT_override_type_set_button.type:'REPLACE'
 msgid "Completely replace value from linked data by local one"
-msgstr "Hoàn toàn thay thế giá trị từ dữ liệu kết nối bằng cái ở địa phương"
+msgstr "Hoàn toàn thay thế giá trị từ dữ liệu kết nối bằng cái ở cục bộ"
 
 #. :src: bpy.types.UI_OT_override_type_set_button.type:'DIFFERENCE'
 msgid "Store difference to linked data value"
@@ -119894,7 +119890,7 @@ msgstr "Xuất khẩu các nét vẽ với tính năng tô phủ kín được b
 #. :src: bpy.types.WM_OT_gpencil_export_pdf.use_normalized_thickness
 #. :src: bpy.types.WM_OT_gpencil_export_svg.use_normalized_thickness
 msgid "Export strokes with constant thickness"
-msgstr "Xuất các nét có chiều dày đẳng"
+msgstr "Xuất khẩu các nét có chiều dày đẳng"
 
 #. :src: bpy.types.WM_OT_gpencil_export_svg
 msgctxt "Operator"
@@ -119911,7 +119907,7 @@ msgstr "Cắt Xén Máy Quay Phim"
 
 #. :src: bpy.types.WM_OT_gpencil_export_svg.use_clip_camera
 msgid "Clip drawings to camera size when export in camera view"
-msgstr "Cắt xén các nét vẽ theo kích thước khung hình máy quay phim khi xuất từ góc nhìn máy quay phim"
+msgstr "Cắt xén các nét vẽ theo kích thước khung hình máy quay phim khi xuất khẩu từ góc nhìn máy quay phim"
 
 #. :src: bpy.types.WM_OT_gpencil_import_svg
 #, fuzzy
@@ -120484,7 +120480,7 @@ msgstr "Xuất Khẩu Màu Điểm Đỉnh"
 #. :src: bpy.types.WM_OT_ply_export.export_colors:'NONE'
 #. :src: bpy.types.WM_OT_ply_import.import_colors:'NONE'
 msgid "Do not import/export color attributes"
-msgstr "Không nhập/xuất khẩu thuộc tính màu"
+msgstr "Không nhập khẩu/xuất khẩu thuộc tính màu"
 
 #. :src: bpy.types.WM_OT_ply_export.export_colors:'SRGB'
 #. :src: bpy.types.WM_OT_ply_import.import_colors:'SRGB'
@@ -121419,7 +121415,7 @@ msgstr "Xuất Khẩu Hàng Loạt"
 
 #. :src: bpy.types.WM_OT_stl_export.use_batch
 msgid "Export each object to a separate file"
-msgstr "Xuất từng đối tượng sang một tập tin riêng biệt"
+msgstr "Xuất khẩu từng đối tượng sang một tập tin riêng biệt"
 
 #. :src: bpy.types.WM_OT_stl_export.use_scene_unit
 msgid "Apply current scene's unit (as defined by unit scale) to exported data"
@@ -121660,7 +121656,7 @@ msgstr "Bao gồm các pháp tuyến của khung lưới xuất khẩu trong qu�
 
 #. :src: bpy.types.WM_OT_usd_export.export_shapekeys
 msgid "Export shape keys as USD blend shapes"
-msgstr "Xuất các hình mẫu dưới dạng các hình dạng pha trộn USD"
+msgstr "Xuất khẩu các hình mẫu dưới dạng các hình dạng pha trộn USD"
 
 #. :src: bpy.types.WM_OT_usd_export.export_subdivision
 #. :src: bpy.types.CYCLES_RENDER_PT_subdivision
@@ -121742,7 +121738,7 @@ msgstr "Sinh tạo tô bóng đại diện xấp xỉ với Bề Mặt Duyệt T
 
 #. :src: bpy.types.WM_OT_usd_export.only_deform_bones
 msgid "Only export deform bones and their parents"
-msgstr "Chỉ xuất các xương biến dạng và phụ huynh của chúng mà thôi"
+msgstr "Chỉ xuất khẩu các xương biến dạng và phụ huynh của chúng mà thôi"
 
 #. :src: bpy.types.WM_OT_usd_export.overwrite_textures
 msgid "Overwrite Textures"
@@ -124310,7 +124306,7 @@ msgstr "Ánh Sáng Gián Tiếp"
 #. :src: bpy.types.RENDER_PT_eevee_next_denoise
 #: scripts/addons_core/cycles/ui.py:946
 msgid "Denoising"
-msgstr "Lọc Nhiễu"
+msgstr "Khử Nhiễu"
 
 #. :src: bpy.types.RENDER_PT_eevee_next_raytracing
 msgid "Raytracing"
@@ -130478,11 +130474,11 @@ msgstr "Sử dụng quá trình làm nhòe mờ chuyển động cho đối tư�
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_store_passes
 msgid "Store Denoising Passes"
-msgstr "Lưu các Lượt Lọc Nhiễu"
+msgstr "Lưu các Lượt Khử Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_store_passes
 msgid "Store the denoising feature passes and the noisy image. The passes adapt to the denoiser selected for rendering"
-msgstr "Lưu các lượt lọc nhiễu hình thể và hình ảnh bị nhiễu. Các lượt tùy ứng với trình khử nhiễu lựa chọn cho quá trình kết xuất"
+msgstr "Lưu các lượt khử nhiễu hình thể và hình ảnh bị nhiễu. Các lượt tùy ứng với trình khử nhiễu lựa chọn cho quá trình kết xuất"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.pass_debug_sample_count
 msgid "Debug Sample Count"
@@ -130495,12 +130491,12 @@ msgstr "Số lượng mẫu vật/tia máy quay phim cho mỗi điểm ảnh"
 #. :src: bpy.types.CyclesRenderLayerSettings.use_denoising
 #. :src: bpy.types.CyclesRenderSettings.use_denoising
 msgid "Use Denoising"
-msgstr "Sử Dụng Lọc Nhiễu"
+msgstr "Sử Dụng Khử Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.use_denoising
 #. :src: bpy.types.CyclesRenderSettings.use_denoising
 msgid "Denoise the rendered image"
-msgstr "Lọc nhiễu hình ảnh được kết xuất"
+msgstr "Khử nhiễu hình ảnh được kết xuất"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.use_pass_shadow_catcher
 msgid "Pass containing shadows and light which is to be multiplied into backdrop"
@@ -131488,7 +131484,7 @@ msgstr "Số bước tối đa đi xuyên qua thể tích trước khi bỏ cu�
 #. :src: bpy.types.CyclesRenderSettings.volume_preview_step_rate
 #. :src: bpy.types.CyclesRenderSettings.volume_step_rate
 msgid "Globally adjust detail for volume rendering, on top of automatically estimated step size. Higher values reduce render time, lower values render with more detail"
-msgstr "Điều chỉnh chi tiết toàn cục cho kết xuất thể tích, cộng lên trên kích thước bước vốn được ước lượng tự động. Giá trị cao hơn sẽ giảm thời gian kết xuất; giá trị thấp hơn kết xuất với nhiều chi tiết hơn"
+msgstr "Điều chỉnh chi tiết toàn cầu cho kết xuất thể tích, cộng lên trên kích thước bước vốn được ước lượng tự động. Giá trị cao hơn sẽ giảm thời gian kết xuất; giá trị thấp hơn kết xuất với nhiều chi tiết hơn"
 
 #. :src: bpy.types.CyclesView3DShadingSettings.render_pass
 msgid "Render pass to show in the 3D Viewport"
@@ -135395,7 +135391,7 @@ msgstr "Hạn Định Bóng Loáng"
 
 #. :src: bpy.types.SceneEEVEE.gi_glossy_clamp
 msgid "Clamp pixel intensity to reduce noise inside glossy reflections from reflection cubemaps (0 to disable)"
-msgstr "Hạn định cường độ điểm ảnh để giảm nhiễu bên trong các tia phản xạ bóng loáng từ bản đồ lập phương cho tia phản xạ (0 để tắt đi)"
+msgstr "Hạn định cường độ điểm ảnh để giảm nhiễu bên trong các tia phản quang bóng loáng từ bản đồ lập phương cho tia phản quang (0 để tắt đi)"
 
 #. :src: bpy.types.SceneEEVEE.gi_irradiance_display_size
 msgid "Irradiance Display Size"
@@ -135569,7 +135565,7 @@ msgstr "Các Tùy Chọn về Dò Tìm Tia Phản Chiếu"
 
 #. :src: bpy.types.SceneEEVEE.ray_tracing_options
 msgid "EEVEE settings for tracing reflections"
-msgstr "Các cài đặt EEVEE để dò tìm tia phản xạ"
+msgstr "Các cài đặt EEVEE để dò tìm tia phản quang"
 
 #. :src: bpy.types.SceneEEVEE.shadow_cascade_size
 msgid "Directional Shadows Resolution"
@@ -137873,12 +137869,12 @@ msgstr "Dịch Chuyển Cắt"
 
 #. :src: bpy.types.SequencerToolSettings.snap_to_hold_offset
 msgid "Snap to strip hold offsets"
-msgstr "Bám dính vào dịch chuyển cắt"
+msgstr "Bắt dính vào dịch chuyển cắt"
 
 #. :src: bpy.types.SequencerToolSettings.snap_to_markers
 #, fuzzy
 msgid "Snap to markers"
-msgstr "Bám dính vào dấu mốc gần nhất"
+msgstr "Bắt dính vào dấu mốc gần nhất"
 
 #. :src: bpy.types.SequencerToolSettings.use_snap_current_frame_to_strips
 msgid "Snap Current Frame to Strips"
@@ -144556,7 +144552,7 @@ msgstr ""
 #, fuzzy
 msgctxt "Unit"
 msgid "Snap Animation Element"
-msgstr "Bám Dính Phần Tử Hoạt Họa"
+msgstr "Bắt Dính Phần Tử Hoạt Họa"
 
 #. :src: bpy.types.ToolSettings.snap_anim_element
 #. :src: bpy.types.ToolSettings.snap_elements
@@ -144590,7 +144586,7 @@ msgstr "Phần Tử Bắt Dính"
 #. :src: bpy.types.ToolSettings.snap_elements_base
 #, fuzzy
 msgid "Type of element for the \"Snap Base\" to snap to"
-msgstr "Thể loại phần tử ‘Bám Dính Với' để bám dính vào"
+msgstr "Thể loại phần tử ‘Bắt Dính Với' để bắt dính vào"
 
 #. :src: bpy.types.ToolSettings.snap_elements_individual
 msgid "Project Mode"
@@ -144920,7 +144916,7 @@ msgstr "Bắt Dính vào cái Chỉnh Sửa"
 #. :src: bpy.types.ToolSettings.use_snap_edit
 #, fuzzy
 msgid "Snap onto non-active objects in edit mode (edit mode only)"
-msgstr "Bám dính vào các đối tượng không chỉnh sửa được trong Chế Độ Biên Soạn (Duy trong Chế Độ Biên Soạn)"
+msgstr "Bắt dính vào các đối tượng không chỉnh sửa được trong Chế Độ Biên Soạn (Duy trong Chế Độ Biên Soạn)"
 
 #. :src: bpy.types.ToolSettings.use_snap_node
 msgid "Snap Node during transform"
@@ -144933,7 +144929,7 @@ msgstr "Bắt Dính vào cái Không Chỉnh Sửa"
 #. :src: bpy.types.ToolSettings.use_snap_nonedit
 #, fuzzy
 msgid "Snap onto objects not in edit mode (edit mode only)"
-msgstr "Bám dính vào các đối tượng không nằm trong Chế Độ Biên Soạn (Duy trong Chế Độ Biên Soạn)"
+msgstr "Bắt dính vào các đối tượng không nằm trong Chế Độ Biên Soạn (Duy trong Chế Độ Biên Soạn)"
 
 #. :src: bpy.types.ToolSettings.use_snap_peel_object
 msgid "Snap Peel Object"
@@ -144974,11 +144970,11 @@ msgstr "Bắt Dính vào cái đang Hoạt Động"
 #. :src: bpy.types.ToolSettings.use_snap_self
 #, fuzzy
 msgid "Snap onto itself only if enabled (edit mode only)"
-msgstr "Duy bám dính vào chính bản thân mình nếu cho phép (chỉ trong Chế Độ Biên Soạn) mà thôi"
+msgstr "Duy bắt dính vào chính bản thân mình nếu cho phép (chỉ trong Chế Độ Biên Soạn) mà thôi"
 
 #. :src: bpy.types.ToolSettings.use_snap_sequencer
 msgid "Snap to strip edges or current frame"
-msgstr "Bám dính vào các mép dải hoặc vào khung hình hiện tại"
+msgstr "Bắt dính vào các mép dải hoặc vào khung hình hiện tại"
 
 #. :src: bpy.types.ToolSettings.use_snap_time_absolute
 msgid "Absolute Time Snap"
@@ -144995,7 +144991,7 @@ msgstr "Bắt Dính vào cùng một Mục Tiêu"
 #. :src: bpy.types.ToolSettings.use_snap_to_same_target
 #, fuzzy
 msgid "Snap only to target that source was initially near (\"Face Nearest\" only)"
-msgstr "Chỉ bám dính vào mục tiêu lúc đầu nằm gần nguồn (Duy Mặt Gần Nhất) mà thôi"
+msgstr "Chỉ bắt dính vào mục tiêu lúc đầu nằm gần nguồn (Duy Mặt Gần Nhất) mà thôi"
 
 #. :src: bpy.types.ToolSettings.use_snap_translate
 msgid "Use Snap for Translation"
@@ -146463,15 +146459,15 @@ msgstr "Ánh Sáng Thể Tích"
 
 #. :src: bpy.types.View3DShading.render_pass:'CryptoObject'
 msgid "CryptoObject"
-msgstr "Đối Tượng Bí Mật"
+msgstr "CryptoObject"
 
 #. :src: bpy.types.View3DShading.render_pass:'CryptoAsset'
 msgid "CryptoAsset"
-msgstr "Tài Sản Bí Mật"
+msgstr "CryptoAsset"
 
 #. :src: bpy.types.View3DShading.render_pass:'CryptoMaterial'
 msgid "CryptoMaterial"
-msgstr "Nguyên Vật Liệu Bí Mật"
+msgstr "CryptoMaterial"
 
 #. :src: bpy.types.View3DShading.render_pass:'AOV'
 #: source/blender/blenkernel/intern/layer.cc:2500
@@ -149631,7 +149627,7 @@ msgstr "Suy Giảm Dần Hình Cầu"
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'SNAP_TOGGLE'
 msgctxt "WindowManager"
 msgid "Snap expand to Face Sets"
-msgstr "Hút dính mở rộng đến Tập Hợp Mặt"
+msgstr "Bắt dính mở rộng đến Tập Hợp Mặt"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'LOOP_COUNT_INCREASE'
 msgctxt "WindowManager"
@@ -150662,7 +150658,7 @@ msgstr "Di Chuyển"
 #. :src: KM_HIERARCHY.EMPTY:'SNAP'
 msgctxt "WindowManager"
 msgid "Snap"
-msgstr "Bám Dính"
+msgstr "Bắt Dính"
 
 #. :src: KM_HIERARCHY.EMPTY:'FLIP'
 msgctxt "WindowManager"
@@ -153320,7 +153316,7 @@ msgstr "Tái Dựng Tập Tin MO"
 
 #: scripts/addons_core/ui_translate/edit_translation.py:402
 msgid "Erase Local MO files"
-msgstr "Xóa các tập tin MO Địa Phương"
+msgstr "Xóa các tập tin MO Cục Bộ"
 
 #: scripts/addons_core/ui_translate/edit_translation.py:240
 msgid "invoke() needs to be called before execute()"
@@ -159524,11 +159520,7 @@ msgid ""
 "• {:s} toggles snap while dragging.\n"
 "• {:s} toggles dragging from the center.\n"
 "• {:s} toggles fixed aspect"
-msgstr ""
-"%s\n"
-"• %s bật/tắt bám dính trong khi kéo rê.\n"
-"• %s bật/tắt kéo rê từ trung tâm.\n"
-"• %s bật/tắt tỷ lệ tương quan cố định"
+msgstr "%s\n• %s bật/tắt bắt dính trong khi kéo rê.\n• %s bật/tắt kéo rê từ trung tâm.\n• %s bật/tắt tỷ lệ tương quan cố định"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:919
 #: source/blender/editors/mesh/editmesh_bevel.cc:937
@@ -159545,7 +159537,7 @@ msgstr "Giao Cắt"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1133
 msgid "Angle Snapping Increment"
-msgstr "Gia Lượng Bám Dính vào Góc Độ"
+msgstr "Gia Lượng Bắt Dính vào Góc Độ"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:137
 #, fuzzy, python-brace-format
@@ -159556,13 +159548,7 @@ msgid ""
 "• {:s} to remove the active ruler.\n"
 "• Ctrl while dragging to snap.\n"
 "• Shift while dragging to measure surface thickness"
-msgstr ""
-"Đo lường khoảng cách và các góc.\n"
-"• %s bất cứ chỗ nào/ở đâu cũng dành cho/đối với/để Tạo Mới Đo Lường.\n"
-"• Lực Cản/Kéo Rê Thước Đo Phân Đoạn Để/Đến/Tới Đo Lường một Góc Độ.\n"
-"• %s Để/Đến/Tới xóa/loại bỏ ¶ đang/Hoạt Động Thước Đo.\n"
-"• Ctrl Trong khi Kéo Rê Để/Đến/Tới Bám Dính.\n"
-"• Shift/Xê Dịch Trong khi Kéo Rê Để/Đến/Tới Đo Lường bề mặt Độ Dày"
+msgstr "Đo lường khoảng cách và các góc.\n• %s bất cứ chỗ nào/ở đâu cũng dành cho/đối với/để Tạo Mới Đo Lường.\n• Lực Cản/Kéo Rê Thước Đo Phân Đoạn Để/Đến/Tới Đo Lường một Góc Độ.\n• %s Để/Đến/Tới xóa/loại bỏ ¶ đang/Hoạt Động Thước Đo.\n• Ctrl Trong khi Kéo Rê Để/Đến/Tới Bắt Dính.\n• Shift/Xê Dịch Trong khi Kéo Rê Để/Đến/Tới Đo Lường bề mặt Độ Dày"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:175
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:195
@@ -161665,7 +161651,7 @@ msgstr "Không Trọng Số"
 #: scripts/startup/bl_ui/space_view3d.py:7890
 #, fuzzy
 msgid "Snap Target for Individual Elements"
-msgstr "Bám Dính các Cá Nhân Phần Tử Vào"
+msgstr "Bắt Dính các Cá Nhân Phần Tử Vào"
 
 #: scripts/startup/bl_ui/space_view3d.py:8149
 msgid "Fade Inactive Layers"
@@ -163448,12 +163434,12 @@ msgstr "GP_Layer"
 #: source/blender/blenkernel/intern/gpencil_legacy.cc:274
 #, fuzzy
 msgid "grease_pencils"
-msgstr "Các Bút Sáp"
+msgstr "Các Bút Chì Dầu"
 
 #: source/blender/blenkernel/intern/grease_pencil.cc:229
 #, fuzzy
 msgid "grease_pencils_v3"
-msgstr "Các Bút Sáp"
+msgstr "Các Bút Chì Dầu"
 
 #: source/blender/blenkernel/intern/grease_pencil_convert_legacy.cc:1352
 #, fuzzy
@@ -163568,7 +163554,7 @@ msgstr "Dữ liệu hư hoại: khối dữ liệu '%s' đang sử dụng bản 
 #: source/blender/blenkernel/intern/lib_override.cc:4300
 #, python-format
 msgid "Data corruption: data-block '%s' is using another local data-block ('%s') as library override reference, removing all override data"
-msgstr "Dữ liệu hư hoại: khối dữ liệu '%s' đang sử dụng một khối dữ liệu địa phương khác ('%s') làm tham chiếu vượt quyền thư viện, xóa toàn bộ các dữ liệu vượt quyền"
+msgstr "Dữ liệu hư hoại: khối dữ liệu '%s' đang sử dụng một khối dữ liệu cục bộ khác ('%s') làm tham chiếu vượt quyền thư viện, xóa toàn bộ các dữ liệu vượt quyền"
 
 #: source/blender/blenkernel/intern/library.cc:86
 #, fuzzy
@@ -163618,7 +163604,7 @@ msgstr "MaskLayer"
 #: source/blender/blenkernel/intern/mask.cc:187
 #, fuzzy
 msgid "masks"
-msgstr "Mặt Nạ"
+msgstr "Màn Chắn Lọc"
 
 #: source/blender/blenkernel/intern/material.cc:244
 #, fuzzy
@@ -163691,7 +163677,7 @@ msgstr "[Hành Động Cất Giữ]"
 #: source/blender/blenkernel/intern/node.cc:1354
 #, fuzzy
 msgid "node_groups"
-msgstr "Nhóm Giao Điểm"
+msgstr "Nhóm Nút"
 
 #: source/blender/blenkernel/intern/node_tree_update.cc:1134
 msgid "Use node groups to reuse the same menu multiple times"
@@ -164388,7 +164374,7 @@ msgstr "Cơ sở dữ liệu thư viện với con trỏ khối dữ liệu thư
 #: source/blender/blenloader/intern/blend_validate.cc:61
 #, python-format
 msgid "ID %s is in local database while being linked from library %s!"
-msgstr "ID %s nằm trong cơ sở dữ liệu địa phương trong khi được kết nối từ thư viện %s!"
+msgstr "ID %s nằm trong cơ sở dữ liệu cục bộ trong khi được kết nối từ thư viện %s!"
 
 #: source/blender/blenloader/intern/blend_validate.cc:83
 #, python-format
@@ -168169,7 +168155,7 @@ msgstr "Trung Điểm"
 #: source/blender/editors/mesh/editmesh_knife.cc:1115
 #, fuzzy
 msgid "Ignore Snap"
-msgstr "Bật Bỏ Qua Bám Dính"
+msgstr "Bật Bỏ Qua Bắt Dính"
 
 #: source/blender/editors/mesh/editmesh_knife.cc:1122
 #, fuzzy
@@ -171294,9 +171280,7 @@ msgstr "Đường dẫn đến thư viện tài sản không tồn tại:"
 msgid ""
 "Asset Libraries are local directories that can contain .blend files with assets inside.\n"
 "Manage Asset Libraries from the File Paths section in Preferences"
-msgstr ""
-"Thư Viện Tài Sản là thư mục địa phương, có thể chứa các tập tin .blend có tài sản bên trong chúng.\n"
-"Chúng ta có thể quản lý các Thư Viện Tài Sản ở phần Đường Dẫn Tập Tin trong Cài Đặt Sở Thích của phần mềm"
+msgstr "Thư Viện Tài Sản là thư mục cục bộ, có thể chứa các tập tin .blend có tài sản bên trong chúng.\nChúng ta có thể quản lý các Thư Viện Tài Sản ở phần Đường Dẫn Tập Tin trong Cài Đặt Sở Thích của phần mềm"
 
 #: source/blender/editors/space_file/file_draw.cc:1500
 msgid "Unreadable Blender library file:"
@@ -172795,17 +172779,13 @@ msgstr ""
 msgid ""
 "Globally disable in viewports\n"
 "* Shift to set children"
-msgstr ""
-"Tắt toàn cục trong các cổng nhìn\n"
-"* Shift để đặt cả cho các con cái"
+msgstr "Tắt toàn cầu trong các cổng nhìn\n* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1265
 msgid ""
 "Globally disable in renders\n"
 "* Shift to set children"
-msgstr ""
-"Tắt toàn cục khi kết xuất\n"
-"* Shift để đặt cả cho các con cái"
+msgstr "Tắt toàn cầu khi kết xuất\n* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1369
 #: source/blender/editors/space_outliner/outliner_draw.cc:1413
@@ -172868,20 +172848,14 @@ msgid ""
 "Globally disable in viewports\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr ""
-"Tắt toàn cục trong các cổng nhìn\n"
-"* Ctrl để cô lập bộ sưu tập\n"
-"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
+msgstr "Tắt toàn cầu trong các cổng nhìn\n* Ctrl để cô lập bộ sưu tập\n* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1685
 msgid ""
 "Globally disable in renders\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr ""
-"Tắt toàn cục khi kết xuất\n"
-"* Ctrl để cô lập bộ sưu tập\n"
-"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
+msgstr "Tắt toàn cầu khi kết xuất\n* Ctrl để cô lập bộ sưu tập\n* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1718
 msgid ""
@@ -174130,7 +174104,7 @@ msgstr "khóa trục Z %s"
 
 #: source/blender/editors/transform/transform.cc:1278
 msgid "along local Z"
-msgstr "theo trục Z địa phương"
+msgstr "theo trục Z cục bộ"
 
 #: source/blender/editors/transform/transform.cc:1556
 msgid "Auto Keying On"
@@ -174352,12 +174326,12 @@ msgstr "Đẩy Trượt Trình Tự Hình Ảnh: %s%s"
 #: source/blender/editors/transform/transform_mode_edge_slide.cc:815
 #, fuzzy
 msgid "Snap Invert"
-msgstr "Đảo Nghịch Bám Dính"
+msgstr "Đảo Nghịch Bắt Dính"
 
 #: source/blender/editors/transform/transform_mode_edge_slide.cc:816
 #, fuzzy
 msgid "Set Snap Base"
-msgstr "Đặt Cơ Sở Bám Dính"
+msgstr "Đặt Cơ Sở Bắt Dính"
 
 #: source/blender/editors/transform/transform_mode_edge_slide.cc:820
 #, fuzzy
@@ -174546,7 +174520,7 @@ msgstr "pháp tuyến"
 
 #: source/blender/editors/transform/transform_orientations.cc:790
 msgid "local"
-msgstr "địa phương"
+msgstr "cục bộ"
 
 #: source/blender/editors/transform/transform_orientations.cc:792
 msgid "view"
@@ -175282,7 +175256,7 @@ msgstr "%s: Đường dẫn thư mục nhập khẩu chất liệu trống rỗn
 #: source/blender/io/usd/intern/usd_asset_utils.cc:292
 #, python-format
 msgid "%s: import directory is relative but the blend file path is empty. Please save the blend file before importing the USD or provide an absolute import directory path. Can't import %s"
-msgstr "%s: thư mục nhập khẩu là tương đối, song đường dẫn tập tin blend lại trống rỗng. Xin vui lòng lưu tập tin blend lại trước khi nhập khẩu USD nhé, hoặc cung cấp đường dẫn thư mục nhập tuyệt đối. Không thể nhập khẩu %s được"
+msgstr "%s: thư mục nhập khẩu là tương đối, song đường dẫn tập tin blend lại trống rỗng. Xin vui lòng lưu tập tin blend lại trước khi nhập khẩu USD nhé, hoặc cung cấp đường dẫn thư mục nhập khẩu tuyệt đối. Không thể nhập khẩu %s được"
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:312
 #, python-format
@@ -175372,12 +175346,12 @@ msgstr "%s: Không thể tạo SH_NODE_MAPPING cho đầu vào nút %s được"
 #: source/blender/io/usd/intern/usd_reader_mesh.cc:338
 #, python-format
 msgid "USD Import: UV attribute value '%s' count inconsistent with interpolation type"
-msgstr "Nhập USD: số lượng giá trị thuộc tính UV '%s' không nhất quán với kiểu nội suy"
+msgstr "Nhập khẩu USD: số lượng giá trị thuộc tính UV '%s' không nhất quán với kiểu nội suy"
 
 #: source/blender/io/usd/intern/usd_reader_mesh.cc:350
 #, python-format
 msgid "USD Import: couldn't add UV attribute '%s'"
-msgstr "Nhập USD: không thể cho thêm thuộc tính UV '%s' vào được"
+msgstr "Nhập khẩu USD: không thể cho thêm thuộc tính UV '%s' vào được"
 
 #: source/blender/io/usd/intern/usd_reader_mesh.cc:624
 #: source/blender/io/usd/intern/usd_reader_shape.cc:195
@@ -175524,11 +175498,11 @@ msgstr "Kích thước chiều rộng đường cong chưa được hỗ trợ c
 
 #: source/blender/io/usd/intern/usd_writer_curves.cc:510
 msgid "Cannot export mixed curve types in the same Curves object"
-msgstr "Không thể xuất nhiều kiểu đường cong hỗn hợp trong cùng một đối tượng Đường Cong được"
+msgstr "Không thể xuất khẩu nhiều kiểu đường cong hỗn hợp trong cùng một đối tượng Đường Cong được"
 
 #: source/blender/io/usd/intern/usd_writer_curves.cc:516
 msgid "Cannot export mixed cyclic and non-cyclic curves in the same Curves object"
-msgstr "Không thể xuất các đường cong tuần hoàn và không tuần hoàn hỗn hợp với nhau trong cùng một đối tượng Đường Cong được"
+msgstr "Không thể xuất khẩu các đường cong tuần hoàn và không tuần hoàn hỗn hợp với nhau trong cùng một đối tượng Đường Cong được"
 
 #: source/blender/io/usd/intern/usd_writer_curves.cc:392
 #, python-format
@@ -175558,12 +175532,12 @@ msgstr "Xuất Khẩu USD: không thể xuất khẩu chất liệu trong bộ n
 #: source/blender/io/usd/intern/usd_writer_material.cc:994
 #, python-format
 msgid "USD export: could not copy texture tile from %s to %s"
-msgstr "Xuất USD: không thể sao chép ô chất liệu từ %s sang %s được"
+msgstr "Xuất khẩu USD: không thể sao chép ô chất liệu từ %s sang %s được"
 
 #: source/blender/io/usd/intern/usd_writer_material.cc:1032
 #, python-format
 msgid "USD export: could not copy texture from %s to %s"
-msgstr "Xuất USD: không thể sao chép chất liệu từ %s sang %s"
+msgstr "Xuất khẩu USD: không thể sao chép chất liệu từ %s sang %s"
 
 #: source/blender/io/usd/intern/usd_writer_mesh.cc:247
 #, python-format
@@ -181294,11 +181268,11 @@ msgstr ""
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:136
 #, fuzzy
 msgid "Adjustment to the Index of Refraction (IOR) to increase or decrease specular intensity (0.5 means no adjustment, 0 removes all reflections, 1 doubles them at normal incidence)"
-msgstr "Điều chỉnh chỉ số khúc xạ để tăng hoặc giảm cường độ của ánh lóng lánh (0.5 nghĩa là không điều chỉnh, 0 loại bỏ toàn bộ các phản xạ, 1 nhân đôi chúng tại pháp tuyến điểm rơi vào)"
+msgstr "Điều chỉnh chỉ số khúc xạ để tăng hoặc giảm cường độ của ánh lóng lánh (0.5 nghĩa là không điều chỉnh, 0 loại bỏ toàn bộ các phản quang, 1 nhân đôi chúng tại pháp tuyến điểm rơi vào)"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:144
 msgid "Tint dielectric reflection at normal incidence for artistic control, and metallic reflection at near-grazing incidence to simulate complex index of refraction"
-msgstr "Nhuốm màu phản xạ điện môi tại góc tới vuông góc để điều khiển theo con mắt nghệ thuật, và phản xạ kim loại ở góc tới gần tiếp tuyến để mô phỏng chỉ số khúc xạ phức"
+msgstr "Nhuốm màu phản quang điện môi tại góc tới vuông góc để điều khiển theo con mắt nghệ thuật, và phản quang kim loại ở góc tới gần tiếp tuyến để mô phỏng chỉ số khúc xạ phức"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:154
 msgid "Amount of anisotropy for specular reflection. Higher values give elongated highlights along the tangent direction; negative values give highlights shaped perpendicular to the tangent direction"
@@ -181534,7 +181508,7 @@ msgstr "Là Tia Suy Biến"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:15
 msgid "Is Reflection Ray"
-msgstr "Là Tia Phản Xạ"
+msgstr "Là Tia Phản Quang"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_path.cc:16
 msgid "Is Transmission Ray"
@@ -183127,7 +183101,7 @@ msgstr "Định dạng Nắm Bắt Chuyển Động (BVH) của BioVision"
 
 #. :src: Add-on BioVision Motion Capture (BVH) format info: description
 msgid "Import-Export BVH from armature objects"
-msgstr "Nhập-Xuất Khẩu BVH từ các đối tượng khung rối"
+msgstr "Nhập Khẩu-Xuất Khẩu BVH từ các đối tượng khung rối"
 
 #. :src: Add-on Blender Extensions info: name
 #, fuzzy
@@ -183168,7 +183142,7 @@ msgstr "Định Dạng glTF 2.0"
 
 #. :src: Add-on glTF 2.0 format info: description
 msgid "Import-Export as glTF 2.0"
-msgstr "Xuất-Nhập Khẩu dưới dạng glTF 2.0"
+msgstr "Xuất Khẩu-Nhập Khẩu dưới dạng glTF 2.0"
 
 #. :src: Add-on Hydra Storm render engine info: name
 msgid "Hydra Storm render engine"
@@ -183232,7 +183206,7 @@ msgstr "Toàn Bộ các Trình Bổ Sung do người dùng cài đặt"
 
 #. :src: Add-ons' categories
 msgid "Import-Export"
-msgstr "Nhập-Xuất Khẩu"
+msgstr "Nhập Khẩu-Xuất Khẩu"
 
 #. :src: Add-on extension tag
 #, fuzzy
@@ -183309,7 +183283,7 @@ msgstr "Bút Chì Dầu"
 #, fuzzy
 msgctxt "Preferences"
 msgid "Import-Export"
-msgstr "Nhập-Xuất Khẩu"
+msgstr "Nhập Khẩu-Xuất Khẩu"
 
 #. :src: Add-on extension tag
 #, fuzzy

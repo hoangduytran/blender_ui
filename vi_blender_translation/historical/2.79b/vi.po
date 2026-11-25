@@ -1443,7 +1443,7 @@ msgstr "Sử dụng tính chất này để định nghĩa vị trí của Hành
 
 #. :src: bpy.types.ActionActuator.use_additive
 msgid "Action is added to the current loc/rot/scale in global or local coordinate according to Local flag"
-msgstr "Hành động được cộng thêm vào vị trí/xoay chiều/tỷ lệ hiện tại, dùng tọa độ toàn cầu hay địa phương, tùy theo dấu cờ Địa Phương"
+msgstr "Hành động được cộng thêm vào vị trí/xoay chiều/tỷ lệ hiện tại, dùng tọa độ toàn cầu hay cục bộ, tùy theo dấu cờ Cục Bộ"
 
 #. :src: bpy.types.ActionActuator.use_continue_last_frame
 #. :src: bpy.types.UserPreferencesInput.view_zoom_method:'CONTINUE'
@@ -1468,7 +1468,7 @@ msgstr "Lực"
 
 #. :src: bpy.types.ActionActuator.use_force
 msgid "Apply Action as a global or local force depending on the local option (dynamic objects only)"
-msgstr "Áp Dụng Hành Động như lực toàn cầu hay địa phương, tùy theo lựa chọn địa phương (chỉ với các đối tượng năng động mà thôi)"
+msgstr "Áp Dụng Hành Động như lực toàn cầu hay cục bộ, tùy theo lựa chọn cục bộ (chỉ với các đối tượng năng động mà thôi)"
 
 #. :src: bpy.types.ActionActuator.use_local
 #. :src: bpy.types.ConstraintActuator.use_local
@@ -1486,7 +1486,7 @@ msgstr "L"
 
 #. :src: bpy.types.ActionActuator.use_local
 msgid "Let the Action act in local coordinates, used in Force and Add mode"
-msgstr "Để Hành Động thi hành trong tọa độ địa phương, sử dụng trong chế độ Lực và Cộng thêm"
+msgstr "Để Hành Động thi hành trong tọa độ cục bộ, sử dụng trong chế độ Lực và Cộng thêm"
 
 #. :src: bpy.types.ArmatureActuator
 msgid "Armature Actuator"
@@ -2551,7 +2551,7 @@ msgstr "Phát hiện nguyên vật liệu thay vì tính chất"
 
 #. :src: bpy.types.ConstraintActuator.use_normal
 msgid "Set object axis along (local axis) or parallel (global axis) to the normal at hit position"
-msgstr "Đặt trục của đối tượng dọc theo (trục địa phương) hay song song (trục toàn cầu) với pháp tuyến tại điểm va đập"
+msgstr "Đặt trục của đối tượng dọc theo (trục cục bộ) hay song song (trục toàn cầu) với pháp tuyến tại điểm va đập"
 
 #. :src: bpy.types.ConstraintActuator.use_persistent
 msgid "PER"
@@ -2822,11 +2822,11 @@ msgstr "Cho phép dõi theo 3D"
 
 #. :src: bpy.types.EditObjectActuator.use_local_angular_velocity
 msgid "Apply the rotation locally"
-msgstr "Áp dụng xoay chiều địa phương"
+msgstr "Áp dụng xoay chiều cục bộ"
 
 #. :src: bpy.types.EditObjectActuator.use_local_linear_velocity
 msgid "Apply the transformation locally"
-msgstr "Áp dụng biến hóa địa phương"
+msgstr "Áp dụng biến hóa cục bộ"
 
 #. :src: bpy.types.EditObjectActuator.use_replace_display_mesh
 msgid "Gfx"
@@ -3275,7 +3275,7 @@ msgstr "Cục Bộ"
 #. :src: bpy.types.MouseActuator.local_x
 #. :src: bpy.types.MouseActuator.local_y
 msgid "Apply rotation locally"
-msgstr "Áp dụng xoay chiều địa phương"
+msgstr "Áp dụng xoay chiều cục bộ"
 
 #. :src: bpy.types.MouseActuator.max_x
 msgid "Maximum positive rotation allowed by X mouse movement (0 for infinite)"
@@ -3363,7 +3363,7 @@ msgstr "Trục của Đối Tượng"
 
 #. :src: bpy.types.MouseActuator.object_axis_x
 msgid "Local object axis mouse movement in the X direction will apply to"
-msgstr "Trục địa phương mà di chuyển của chuột trong hướng X sẽ được áp dụng"
+msgstr "Trục cục bộ mà di chuyển của chuột trong hướng X sẽ được áp dụng"
 
 #. :src: bpy.types.MouseActuator.object_axis_x:'OBJECT_AXIS_X'
 #. :src: bpy.types.MouseActuator.object_axis_y:'OBJECT_AXIS_X'
@@ -3411,7 +3411,7 @@ msgstr "Trục Z"
 
 #. :src: bpy.types.MouseActuator.object_axis_y
 msgid "Local object axis mouse movement in the Y direction will apply to"
-msgstr "Trục địa phương mà di chuyển của chuột trong hướng Y sẽ được áp dụng"
+msgstr "Trục cục bộ mà di chuyển của chuột trong hướng Y sẽ được áp dụng"
 
 #. :src: bpy.types.MouseActuator.reset_x
 #. :src: bpy.types.MouseActuator.reset_y
@@ -3837,27 +3837,27 @@ msgstr "Dùng sắp đặt trong các tính chất vật lý để làm nhân v�
 
 #. :src: bpy.types.ObjectActuator.use_local_angular_velocity
 msgid "Angular velocity is defined in local coordinates"
-msgstr "Vận tốc góc (xoay chiều) được xác định trong tọa độ địa phương"
+msgstr "Vận tốc góc (xoay chiều) được xác định trong tọa độ cục bộ"
 
 #. :src: bpy.types.ObjectActuator.use_local_force
 msgid "Force is defined in local coordinates"
-msgstr "Lực được xác định trong tọa độ địa phương"
+msgstr "Lực được xác định trong tọa độ cục bộ"
 
 #. :src: bpy.types.ObjectActuator.use_local_linear_velocity
 msgid "Velocity is defined in local coordinates"
-msgstr "Vận tốc được xác định trong tọa độ địa phương"
+msgstr "Vận tốc được xác định trong tọa độ cục bộ"
 
 #. :src: bpy.types.ObjectActuator.use_local_location
 msgid "Location is defined in local coordinates"
-msgstr "Vị trí được xác định trong tọa độ địa phương"
+msgstr "Vị trí được xác định trong tọa độ cục bộ"
 
 #. :src: bpy.types.ObjectActuator.use_local_rotation
 msgid "Rotation is defined in local coordinates"
-msgstr "Xoay chiều được xác định trong tọa độ địa phương"
+msgstr "Xoay chiều được xác định trong tọa độ cục bộ"
 
 #. :src: bpy.types.ObjectActuator.use_local_torque
 msgid "Torque is defined in local coordinates"
-msgstr "Lực xoay được xác định trong tọa độ địa phương"
+msgstr "Lực xoay được xác định trong tọa độ cục bộ"
 
 #. :src: bpy.types.ObjectActuator.use_servo_limit_x
 #. :src: bpy.types.ClampToConstraint.main_axis:'CLAMPTO_X'
@@ -11279,7 +11279,7 @@ msgstr "Cục Bộ Với Phụ Huynh"
 #. :src: bpy.types.Constraint.owner_space:'LOCAL_WITH_PARENT'
 #. :src: bpy.types.ShrinkwrapConstraint.project_axis_space:'LOCAL_WITH_PARENT'
 msgid "The constraint is applied relative to the local coordinate system of the object, with the parent transformation added"
-msgstr "Áp dụng ràng buộc tương đối với hệ thống tọa độ địa phương của đối tượng, đồng thời kèm theo biến hóa của phụ huynh nữa"
+msgstr "Áp dụng ràng buộc tương đối với hệ thống tọa độ cục bộ của đối tượng, đồng thời kèm theo biến hóa của phụ huynh nữa"
 
 #. :src: bpy.types.Constraint.owner_space:'LOCAL'
 #. :src: bpy.types.Constraint.target_space:'LOCAL'
@@ -11315,7 +11315,7 @@ msgstr "Biến hóa của mục tiêu chỉ được đánh giá trong Không Gi
 
 #. :src: bpy.types.Constraint.target_space:'LOCAL_WITH_PARENT'
 msgid "The transformation of the target bone is evaluated relative its local coordinate system, with the parent transformation added"
-msgstr "Biến hóa của xương mục tiêu được tính toán tương đối với hệ tọa độ địa phương, cùng với biến hóa của phụ huynh được cộng thêm vào"
+msgstr "Biến hóa của xương mục tiêu được tính toán tương đối với hệ tọa độ cục bộ, cùng với biến hóa của phụ huynh được cộng thêm vào"
 
 #. :src: bpy.types.Constraint.target_space:'LOCAL'
 msgid "The transformation of the target is evaluated relative to its local coordinate system"
@@ -11628,7 +11628,7 @@ msgstr "Kéo giãn dọc theo Trục Y để hướng về phía mục tiêu"
 #. :src: bpy.types.POSE_OT_constraint_add.type:'TRACK_TO'
 #. :src: bpy.types.POSE_OT_constraint_add_with_targets.type:'TRACK_TO'
 msgid "Track To"
-msgstr "Theo Dõi"
+msgstr "Nhắm Theo"
 
 #. :src: bpy.types.Constraint.type:'TRACK_TO'
 #. :src: bpy.types.OBJECT_OT_constraint_add.type:'TRACK_TO'
@@ -13550,7 +13550,7 @@ msgstr "XZ"
 #. :src: bpy.types.TrackToConstraint
 #. :src: bpy.types.OBJECT_OT_track_set.type:'TRACKTO'
 msgid "Track To Constraint"
-msgstr "Ràng Buộc Theo Dõi"
+msgstr "Ràng Buộc Nhắm Theo"
 
 #. :src: bpy.types.TrackToConstraint
 msgid "Aim the constrained object toward the target"
@@ -18634,11 +18634,11 @@ msgstr "Trường tỏa tròn về phía trung tâm của đối tượng"
 
 #. :src: bpy.types.FieldSettings.type:'WIND'
 msgid "Constant force along the force object's local Z axis"
-msgstr "Lực bất biến dọc theo trục Z địa phương của đối tượng lực"
+msgstr "Lực bất biến dọc theo trục Z cục bộ của đối tượng lực"
 
 #. :src: bpy.types.FieldSettings.type:'VORTEX'
 msgid "Spiraling force that twists the force object's local Z axis"
-msgstr "Lực xoáy ốc quanh trục Z địa phương của đối tượng lực"
+msgstr "Lực xoáy ốc quanh trục Z cục bộ của đối tượng lực"
 
 #. :src: bpy.types.FieldSettings.type:'MAGNET'
 msgid "Forcefield depends on the speed of the particles"
@@ -18694,7 +18694,7 @@ msgstr "Sử Dụng Tọa Độ Toàn Cầu"
 
 #. :src: bpy.types.FieldSettings.use_global_coords
 msgid "Use effector/global coordinates for turbulence"
-msgstr "Sử dụng tọa độ của bộ tác động/toàn cục cho nhiễu loạn"
+msgstr "Sử dụng tọa độ của bộ tác động/toàn cầu cho nhiễu loạn"
 
 #. :src: bpy.types.FieldSettings.use_gravity_falloff
 msgid "Gravity Falloff"
@@ -20229,7 +20229,7 @@ msgstr "Cách hiển thị khung lưới cho kết xuất"
 #. :src: bpy.types.DomainFluidSettings.render_display_mode:'GEOMETRY'
 #. :src: bpy.types.DomainFluidSettings.viewport_display_mode:'GEOMETRY'
 msgid "Display geometry"
-msgstr "Hiển thị hình dạng"
+msgstr "Hiển thị hình học"
 
 #. :src: bpy.types.DomainFluidSettings.render_display_mode:'PREVIEW'
 #. :src: bpy.types.DomainFluidSettings.viewport_display_mode:'PREVIEW'
@@ -20495,11 +20495,11 @@ msgstr "Vận Tốc Luồng Chảy Vào"
 #. :src: bpy.types.InflowFluidSettings.use_local_coords
 #. :src: scripts/startup/bl_ui/properties_render.py:295
 msgid "Local Coordinates"
-msgstr "Tọa Độ Địa Phương"
+msgstr "Tọa Độ Cục Bộ"
 
 #. :src: bpy.types.InflowFluidSettings.use_local_coords
 msgid "Use local coordinates for inflow (e.g. for rotating objects)"
-msgstr "Sử dụng tọa độ địa phương cho luồng chảy vào (ví dụ dành cho những đối tượng xoay chiều)"
+msgstr "Sử dụng tọa độ cục bộ cho luồng chảy vào (ví dụ dành cho những đối tượng xoay chiều)"
 
 #. :src: bpy.types.ObstacleFluidSettings
 msgid "Obstacle Fluid Simulation Settings"
@@ -21253,7 +21253,7 @@ msgstr "Bộ Nhớ Đệm Ánh Xạ Khung Nhìn"
 
 #. :src: bpy.types.FreestyleSettings.use_view_map_cache
 msgid "Keep the computed view map and avoid re-calculating it if mesh geometry is unchanged"
-msgstr "Lưu ánh xạ khung nhìn đã tính toán để tránh phải tính lại nếu hình dạng khung lưới chưa thay đổi"
+msgstr "Lưu ánh xạ khung nhìn đã tính toán để tránh phải tính lại nếu hình học khung lưới chưa thay đổi"
 
 #. :src: bpy.types.GPUDOFSettings
 msgid "GPU DOF"
@@ -27267,7 +27267,7 @@ msgstr "Sử dụng tọa độ UV cho ánh xạ hình ảnh"
 #. :src: source/blender/editors/space_outliner/outliner_tree.c:394
 #. :src: source/blender/nodes/shader/nodes/node_shader_tex_coord.c:40
 msgid "Reflection"
-msgstr "Phản Xạ"
+msgstr "Phản Quang"
 
 #. :src: bpy.types.Image.mapping:'REFLECTION'
 msgid "Use reflection mapping for mapping the image"
@@ -29506,11 +29506,11 @@ msgstr "Nguyên vật liệu chỉ sử dụng nhóm nguồn sáng mà thôi - c
 
 #. :src: bpy.types.Material.use_light_group_local
 msgid "Light Group Local"
-msgstr "Nhóm Ánh Sáng Địa Phương"
+msgstr "Nhóm Ánh Sáng Cục Bộ"
 
 #. :src: bpy.types.Material.use_light_group_local
 msgid "When linked in, material uses local light group with the same name"
-msgstr "Khi được kết nối, nguyên vật liệu sẽ sử dụng nhóm ánh sáng địa phương có cùng tên"
+msgstr "Khi được kết nối, nguyên vật liệu sẽ sử dụng nhóm ánh sáng cục bộ có cùng tên"
 
 #. :src: bpy.types.Material.use_mist
 #. :src: bpy.types.WorldMistSettings.use_mist
@@ -30894,11 +30894,11 @@ msgstr "Các tầng mà đối tượng nằm tại đó"
 #. :src: bpy.types.ObjectBase.layers_local_view
 #. :src: bpy.types.SpaceView3D.layers_local_view
 msgid "Local View Layers"
-msgstr "Tầng Góc Nhìn Địa Phương"
+msgstr "Tầng Góc Nhìn Cục Bộ"
 
 #. :src: bpy.types.Object.layers_local_view
 msgid "3D local view layers the object is on"
-msgstr "Những tầng góc nhìn 3D địa phương mà đối tượng nằm trong đó"
+msgstr "Những tầng góc nhìn 3D cục bộ mà đối tượng nằm trong đó"
 
 #. :src: bpy.types.Object.location
 msgid "Location of the object"
@@ -43458,7 +43458,7 @@ msgstr "Đặt siêu cầu làm âm hình"
 
 #. :src: bpy.types.Modifier
 msgid "Modifier affecting the geometry data of an object"
-msgstr "Bộ điều chỉnh ảnh hưởng dữ liệu hình dạng của một đối tượng"
+msgstr "Bộ điều chỉnh ảnh hưởng dữ liệu hình học của một đối tượng"
 
 #. :src: bpy.types.Modifier.name
 #. :src: source/blender/editors/interface/interface_templates.c:852
@@ -52874,7 +52874,7 @@ msgstr "Các tầng lớp mà cơ sở đối tượng nằm ở đó"
 
 #. :src: bpy.types.ObjectBase.layers_local_view
 msgid "3D local view layers the object base is on"
-msgstr "Các tầng lớp góc nhìn địa phương 3D mà cơ sở đối tượng nằm ở đó"
+msgstr "Các tầng lớp góc nhìn cục bộ 3D mà cơ sở đối tượng nằm ở đó"
 
 #. :src: bpy.types.ObjectBase.object
 msgid "Object this base links to"
@@ -59975,11 +59975,11 @@ msgstr "Chỉ xuất khẩu các đối tượng đã chọn mà thôi"
 #. :src: bpy.types.EXPORT_SCENE_OT_autodesk_3ds
 msgctxt "Operator"
 msgid "Export 3DS"
-msgstr "Xuất 3DS"
+msgstr "Xuất Khẩu 3DS"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_autodesk_3ds
 msgid "Export to 3DS file format (.3ds)"
-msgstr "Xuất ra định dạng tập tin 3DS (.3ds)"
+msgstr "Xuất khẩu ra định dạng tập tin 3DS (.3ds)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx
 msgctxt "Operator"
@@ -60126,7 +60126,7 @@ msgstr "Bắt phải xuất khẩu ít nhất một khung khóa của hoạt h�
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_anim_use_nla_strips
 msgid "Export each non-muted NLA strip as a separated FBX's AnimStack, if any, instead of global scene animation"
-msgstr "Xuất từng dải NLA không bị vô hiệu hóa (nếu có) thành một AnimStack riêng biệt trong tập tin FBX, thay vì xuất hoạt họa tổng thể của cảnh"
+msgstr "Xuất khẩu từng dải NLA không bị vô hiệu hóa (nếu có) thành một AnimStack riêng biệt trong tập tin FBX, thay vì xuất khẩu hoạt họa tổng thể của cảnh"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.bake_space_transform
 #. :src: bpy.types.IMPORT_SCENE_OT_fbx.bake_space_transform
@@ -60316,7 +60316,7 @@ msgstr "Trục Xương Phụ"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.ui_tab
 msgid "Export options categories"
-msgstr "Phân Hạng Tùy Chọn về Xuất"
+msgstr "Phân Hạng Tùy Chọn về Xuất Khẩu"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.ui_tab:'MAIN'
 #. :src: bpy.types.IMPORT_SCENE_OT_fbx.ui_tab:'MAIN'
@@ -60347,7 +60347,7 @@ msgstr "Những sắp đặt về hoạt họa"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_anim
 msgid "Export keyframe animation"
-msgstr "Xuất hoạt họa khung khóa"
+msgstr "Xuất khẩu hoạt họa khung khóa"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.use_anim_action_all
 msgid "Export all actions for armatures or just the currently selected action"
@@ -60453,7 +60453,7 @@ msgstr "Thêm vectơ phó pháp tuyến và tiếp tuyến vào và cùng với 
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.version
 msgid "Choose which version of the exporter to use"
-msgstr "Chọn phiên bản máy xuất để sử dụng"
+msgstr "Chọn phiên bản máy xuất khẩu để sử dụng"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_fbx.version:'BIN7400'
 msgid "FBX 7.4 binary"
@@ -60576,7 +60576,7 @@ msgstr "Nhóm Đa Giác"
 #. :src: bpy.types.EXPORT_SCENE_OT_vrml2
 msgctxt "Operator"
 msgid "Export VRML2"
-msgstr "Xuất VRML2"
+msgstr "Xuất Khẩu VRML2"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_vrml2
 msgid "Export mesh objects as a VRML2, colors and texture coordinates"
@@ -60592,7 +60592,7 @@ msgstr "Chất Liệu/UV"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_vrml2.use_uv
 msgid "Export the active texture and UV coords"
-msgstr "Xuất chất liệu và các tọa độ UV đang hoạt động"
+msgstr "Xuất khẩu chất liệu và các tọa độ UV đang hoạt động"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_x3d
 msgctxt "Operator"
@@ -63392,11 +63392,11 @@ msgstr "Áp dụng đơn vị của cảnh hiện tại (như được xác đ�
 #. :src: bpy.types.IMPORT_SCENE_OT_autodesk_3ds
 msgctxt "Operator"
 msgid "Import 3DS"
-msgstr "Nhập 3DS"
+msgstr "Nhập Khẩu 3DS"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_autodesk_3ds
 msgid "Import from 3DS file format (.3ds)"
-msgstr "Nhập từ tập tin định dạng 3DS (.3ds)"
+msgstr "Nhập khẩu từ tập tin định dạng 3DS (.3ds)"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_autodesk_3ds.constrain_size
 msgid "Size Constraint"
@@ -63540,11 +63540,11 @@ msgstr "Sử dụng xoay chiều (tiền/hậu) kỳ từ biến hóa của FBX 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt
 msgctxt "Operator"
 msgid "Import DEM hgt"
-msgstr "Nhập DEM của hgt"
+msgstr "Nhập Khẩu DEM của hgt"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt
 msgid "Import digital elevation data from .hgt file(s), as a piece of displaced sphere mesh and/or image"
-msgstr "Nhập dữ liệu số về độ cao từ (các) tập tin .hgt (Height:Độ Cao), như một miếng khung lưới hình cầu dịch hình và/hoặc hình ảnh"
+msgstr "Nhập khẩu dữ liệu số về độ cao từ (các) tập tin .hgt (Height:Độ Cao), như một miếng khung lưới hình cầu dịch hình và/hoặc hình ảnh"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.definition_img
 msgid "Image Definition"
@@ -63608,19 +63608,19 @@ msgstr "Sử dụng độ phân giải tùy biến"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.import_types
 msgid "Import Types"
-msgstr "Thể Loại Nhập"
+msgstr "Thể Loại Nhập Khẩu"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.import_types
 msgid "How to import DEM data"
-msgstr "Phương pháp để nhập dữ liệu DEM"
+msgstr "Phương pháp để nhập khẩu dữ liệu DEM"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.import_types:'MESH'
 msgid "Import as a piece of displaced sphere mesh"
-msgstr "Nhập thành một mảnh khung lưới nhấp nhô (đã dịch hình) của địa cầu"
+msgstr "Nhập khẩu thành một mảnh khung lưới nhấp nhô (đã dịch hình) của địa cầu"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.import_types:'IMAGE'
 msgid "Import as an image"
-msgstr "Nhập thành một hình ảnh"
+msgstr "Nhập khẩu thành một hình ảnh"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.import_types:'MODIFIER'
 #. :src: bpy.types.OBJECT_OT_correctivesmooth_bind.modifier
@@ -63653,7 +63653,7 @@ msgstr "Bộ Điều Chỉnh"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.import_types:'MODIFIER'
 msgid "Import as an image and use it in a Displace modifier"
-msgstr "Nhập như một hình ảnh và sử dụng nó trong bộ điều chỉnh Dời Hình"
+msgstr "Nhập khẩu như một hình ảnh và sử dụng nó trong bộ điều chỉnh Dời Hình"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.p_east_lon
 msgid "East Longitude"
@@ -63661,7 +63661,7 @@ msgstr "Kinh Độ Đông"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.p_east_lon
 msgid "Eastern longitude of the imported area"
-msgstr "Kinh độ Đông của khu vực nhập"
+msgstr "Kinh độ Đông của khu vực nhập khẩu"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.p_north_lat
 msgid "North Latitude"
@@ -63669,7 +63669,7 @@ msgstr "Vĩ Độ Bắc"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.p_north_lat
 msgid "Northern latitude of the imported area"
-msgstr "Vĩ độ Bắc của khu vực nhập"
+msgstr "Vĩ độ Bắc của khu vực nhập khẩu"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.p_south_lat
 msgid "South Latitude"
@@ -63677,7 +63677,7 @@ msgstr "Vĩ Độ Nam"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.p_south_lat
 msgid "Southern latitude of the imported area"
-msgstr "Vĩ độ Nam của khu vực nhập"
+msgstr "Vĩ độ Nam của khu vực nhập khẩu"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.p_west_lon
 msgid "West Longitude"
@@ -63685,7 +63685,7 @@ msgstr "Kinh Độ Tây"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.p_west_lon
 msgid "Western longitude of the imported area"
-msgstr "Kinh độ Tây của khu vực nhập"
+msgstr "Kinh độ Tây của khu vực nhập khẩu"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_hgt.use_current_mesh
 msgid "Use Current Mesh"
@@ -66376,7 +66376,7 @@ msgstr "Số lượng cạnh trong lỗ đòi hỏi phải lấp đầy"
 #. :src: bpy.types.MESH_OT_print3d_export
 msgctxt "Operator"
 msgid "Print3D Export"
-msgstr "In Ấn 3D - Xuất"
+msgstr "In Ấn 3D - Xuất Khẩu"
 
 #. :src: bpy.types.MESH_OT_print3d_export
 msgid "Export active object using print3d settings"
@@ -70319,7 +70319,7 @@ msgstr "Tạo Bản Đại Diện"
 
 #. :src: bpy.types.OBJECT_OT_proxy_make
 msgid "Add empty object to become local replacement data of a library-linked object"
-msgstr "Thêm đối tượng rỗng để nó trở thành dữ liệu địa phương, thay thế cho đối tượng được kết nối qua thư viện"
+msgstr "Thêm đối tượng rỗng để nó trở thành dữ liệu cục bộ, thay thế cho đối tượng được kết nối qua thư viện"
 
 #. :src: bpy.types.OBJECT_OT_proxy_make.object
 msgid "Proxy Object"
@@ -70742,7 +70742,7 @@ msgstr "Phản Chiếu Đối Xứng Hình Mẫu"
 
 #. :src: bpy.types.OBJECT_OT_shape_key_mirror
 msgid "Mirror the current shape key along the local X axis"
-msgstr "Phản chiếu hình mẫu hiện tại đối xứng theo trục X địa phương"
+msgstr "Phản chiếu hình mẫu hiện tại đối xứng theo trục X cục bộ"
 
 #. :src: bpy.types.OBJECT_OT_shape_key_move
 msgctxt "Operator"
@@ -71609,7 +71609,7 @@ msgstr "Ngắt Kết Nối Nhóm"
 
 #. :src: bpy.types.OUTLINER_OT_group_operation.type:'LOCAL'
 msgid "Make Local Group"
-msgstr "Địa Phương Hóa Nhóm"
+msgstr "Cục Bộ Hóa Nhóm"
 
 #. :src: bpy.types.OUTLINER_OT_group_operation.type:'LINK'
 msgid "Link Group Objects to Scene"
@@ -76146,12 +76146,12 @@ msgstr "Bộ Hóa Giải Mã Miễn Phí Âm Thanh Bảo Toàn Chất Lượng"
 #. :src: bpy.types.SOUND_OT_mixdown.codec:'MP2'
 #. :src: bpy.types.SOUND_OT_mixdown.container:'MP2'
 msgid "MPEG-1 Audio Layer II"
-msgstr "Âm Thanh MPEG-1 Lớp II"
+msgstr "Âm Thanh MPEG-1 Tầng II"
 
 #. :src: bpy.types.SOUND_OT_mixdown.codec:'MP3'
 #. :src: bpy.types.SOUND_OT_mixdown.container:'MP3'
 msgid "MPEG-2 Audio Layer III"
-msgstr "Âm Thanh MPEG-2 Lớp III"
+msgstr "Âm Thanh MPEG-2 Tầng III"
 
 #. :src: bpy.types.SOUND_OT_mixdown.codec:'PCM'
 msgid "Pulse Code Modulation (RAW)"
@@ -77420,7 +77420,7 @@ msgstr "Các cờ hiệu về lời chú giải của nút bấm"
 #. :src: bpy.types.UI_OT_edittranslation.clean_mo
 #. :src: bpy.types.UI_OT_i18n_edittranslation_update_mo.clean_mo
 msgid "Clean up (remove) all local translation files, to be able to use all system's ones again"
-msgstr "Xóa toàn bộ các tập tin phiên dịch địa phương, để có thể tái sử dụng tất cả các tập tin của hệ thống"
+msgstr "Xóa toàn bộ các tập tin phiên dịch cục bộ, để có thể tái sử dụng tất cả các tập tin của hệ thống"
 
 #. :src: bpy.types.UI_OT_edittranslation.enum_label
 msgid "Label of the enum item of the control, if any"
@@ -78059,7 +78059,7 @@ msgstr "UV Tam Giác Hóa"
 
 #. :src: bpy.types.UV_OT_export_layout.tessellated
 msgid "Export tessellated UVs instead of polygons ones"
-msgstr "Xuất các UV được tam giác hóa thay vì các hình đa giác"
+msgstr "Xuất khẩu các UV được tam giác hóa thay vì các hình đa giác"
 
 #. :src: bpy.types.UV_OT_follow_active_quads
 msgctxt "Operator"
@@ -79519,7 +79519,7 @@ msgstr "Thi hành tựa như Công Việc Ngầm ở Nền Đằng Sau"
 
 #. :src: bpy.types.WM_OT_alembic_export.as_background_job
 msgid "Enable this to run the import in the background, disable to block Blender while importing"
-msgstr "Bật cái này để thi hành việc nhập liệu ngầm ở đằng sau, tắt đi để tạm thời ngưng hoạt động của Blender trong khi đang nhập"
+msgstr "Bật cái này để thi hành việc nhập liệu ngầm ở đằng sau, tắt đi để tạm thời ngưng hoạt động của Blender trong khi đang nhập khẩu"
 
 #. :src: bpy.types.WM_OT_alembic_export.compression_type:'OGAWA'
 msgid "Ogawa"
@@ -79670,7 +79670,7 @@ msgstr "Nạp kho Alembic"
 
 #. :src: bpy.types.WM_OT_alembic_import.as_background_job
 msgid "Enable this to run the export in the background, disable to block Blender while exporting"
-msgstr "Bật cái này lên để thi hành quá trình xuất dữ liệu ngầm ở đằng sau, tắt đi để tạm thời ngưng hoạt động của Blender trong khi đang xuất"
+msgstr "Bật cái này lên để thi hành quá trình xuất khẩu dữ liệu ngầm ở đằng sau, tắt đi để tạm thời ngưng hoạt động của Blender trong khi đang xuất khẩu"
 
 #. :src: bpy.types.WM_OT_alembic_import.is_sequence
 msgid "Is Sequence"
@@ -81978,7 +81978,7 @@ msgstr "Sắp Đặt của Cycles"
 #. :src: bpy.types.CyclesRender_PT_denoising
 #. :src: scripts/addons/cycles/ui.py:537
 msgid "Denoising"
-msgstr "Lọc Nhiễu"
+msgstr "Khử Nhiễu"
 
 #. :src: bpy.types.CyclesRender_PT_film
 msgid "Film"
@@ -84484,7 +84484,7 @@ msgstr "Tỷ Lệ Phân Chia"
 
 #. :src: bpy.types.CyclesObjectSettings.dicing_rate
 msgid "Multiplier for scene dicing rate (located in the Geometry Panel)"
-msgstr "Hệ số nhân dùng cho tần số phân hóa của cảnh (nằm trong bảng Hình Dạng)"
+msgstr "Hệ số nhân dùng cho tần số phân hóa của cảnh (nằm trong bảng Hình Học)"
 
 #. :src: bpy.types.CyclesObjectSettings.is_shadow_catcher
 msgid "Shadow Catcher"
@@ -84552,7 +84552,7 @@ msgstr "Khuếch Tán Trực Tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_diffuse_direct
 msgid "Denoise the direct diffuse lighting"
-msgstr "Lọc nhiễu khuếch tán trực tiếp"
+msgstr "Khử nhiễu khuếch tán trực tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_diffuse_indirect
 #. :src: bpy.types.RenderLayer.use_pass_diffuse_indirect
@@ -84562,11 +84562,11 @@ msgstr "Khuếch Tán Gián Tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_diffuse_indirect
 msgid "Denoise the indirect diffuse lighting"
-msgstr "Lọc nhiễu khuếch tán gián tiếp"
+msgstr "Khử nhiễu khuếch tán gián tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_feature_strength
 msgid "Denoising Feature Strength"
-msgstr "Cường Độ Lọc Nhiễu Hình Thể"
+msgstr "Cường Độ Khử Nhiễu Hình Thể"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_feature_strength
 msgid "Controls removal of noisy image feature passes (lower values preserve more detail, but aren't as smooth)"
@@ -84580,7 +84580,7 @@ msgstr "Ánh Bóng Bẩy Trực Tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_glossy_direct
 msgid "Denoise the direct glossy lighting"
-msgstr "Lọc nhiễu ánh bóng bẩy trực tiếp"
+msgstr "Khử nhiễu ánh bóng bẩy trực tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_glossy_indirect
 #. :src: bpy.types.RenderLayer.use_pass_glossy_indirect
@@ -84590,15 +84590,15 @@ msgstr "Ánh Bóng Bẩy Gián Tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_glossy_indirect
 msgid "Denoise the indirect glossy lighting"
-msgstr "Lọc nhiễu ánh bóng bẩy gián tiếp"
+msgstr "Khử nhiễu ánh bóng bẩy gián tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_radius
 msgid "Denoising Radius"
-msgstr "Bán Kính Lọc Nhiễu"
+msgstr "Bán Kính Khử Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_radius
 msgid "Size of the image area that's used to denoise a pixel (higher values are smoother, but might lose detail and are slower)"
-msgstr "Kích thước của vùng hình ảnh dùng để lọc nhiễu một điểm ảnh (giá trị cao hơn thì mềm mại hơn, song có thể gây mất chi tiết và chậm hơn)"
+msgstr "Kích thước của vùng hình ảnh dùng để khử nhiễu một điểm ảnh (giá trị cao hơn thì mềm mại hơn, song có thể gây mất chi tiết và chậm hơn)"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_relative_pca
 msgid "Relative filter"
@@ -84610,19 +84610,19 @@ msgstr "Khi xóa các điểm ảnh không chứa thông tin, sử dụng giới
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_store_passes
 msgid "Store denoising passes"
-msgstr "Lưu các lượt lọc nhiễu"
+msgstr "Lưu các lượt khử nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_store_passes
 msgid "Store the denoising feature passes and the noisy image"
-msgstr "Lưu các lượt lọc nhiễu hình thể và hình ảnh bị nhiễu"
+msgstr "Lưu các lượt khử nhiễu hình thể và hình ảnh bị nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_strength
 msgid "Denoising Strength"
-msgstr "Cường Độ Lọc Nhiễu"
+msgstr "Cường Độ Khử Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_strength
 msgid "Controls neighbor pixel weighting for the denoising filter (lower values preserve more detail, but aren't as smooth)"
-msgstr "Khống chế trọng số của các điểm ảnh kề cạnh cho bộ lọc nhiễu (giá trị thấp hơn sẽ duy trì được nhiều chi tiết hơn, song không được mịn màng)"
+msgstr "Khống chế trọng số của các điểm ảnh kề cạnh cho bộ khử nhiễu (giá trị thấp hơn sẽ duy trì được nhiều chi tiết hơn, song không được mịn màng)"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_subsurface_direct
 #. :src: bpy.types.RenderLayer.use_pass_subsurface_direct
@@ -84632,7 +84632,7 @@ msgstr "Dưới Bề Mặt Trực Tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_subsurface_direct
 msgid "Denoise the direct subsurface lighting"
-msgstr "Lọc nhiễu ánh sáng dưới bề mặt trực tiếp"
+msgstr "Khử nhiễu ánh sáng dưới bề mặt trực tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_subsurface_indirect
 #. :src: bpy.types.RenderLayer.use_pass_subsurface_indirect
@@ -84642,7 +84642,7 @@ msgstr "Dưới Bề Mặt Gián Tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_subsurface_indirect
 msgid "Denoise the indirect subsurface lighting"
-msgstr "Lọc nhiễu ánh sáng dưới bề mặt gián tiếp"
+msgstr "Khử nhiễu ánh sáng dưới bề mặt gián tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_transmission_direct
 #. :src: bpy.types.RenderLayer.use_pass_transmission_direct
@@ -84652,7 +84652,7 @@ msgstr "Truyền Xạ Trực Tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_transmission_direct
 msgid "Denoise the direct transmission lighting"
-msgstr "Lọc nhiễu ánh sáng truyền xạ trực tiếp"
+msgstr "Khử nhiễu ánh sáng truyền xạ trực tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_transmission_indirect
 #. :src: bpy.types.RenderLayer.use_pass_transmission_indirect
@@ -84662,7 +84662,7 @@ msgstr "Truyền Xạ Gián Tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.denoising_transmission_indirect
 msgid "Denoise the indirect transmission lighting"
-msgstr "Lọc nhiễu ánh sáng truyền xạ gián tiếp"
+msgstr "Khử nhiễu ánh sáng truyền xạ gián tiếp"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.pass_debug_bvh_intersections
 msgid "Debug BVH Intersections"
@@ -84698,11 +84698,11 @@ msgstr "Lưu lượt Thông Tin Điều Tra về các Bật Nẩy của Tia Xạ
 
 #. :src: bpy.types.CyclesRenderLayerSettings.use_denoising
 msgid "Use Denoising"
-msgstr "Sử Dụng Lọc Nhiễu"
+msgstr "Sử Dụng Khử Nhiễu"
 
 #. :src: bpy.types.CyclesRenderLayerSettings.use_denoising
 msgid "Denoise the rendered image"
-msgstr "Lọc nhiễu hình ảnh được kết xuất"
+msgstr "Khử nhiễu hình ảnh được kết xuất"
 
 #. :src: bpy.types.CyclesRenderSettings.aa_samples
 #. :src: bpy.types.CyclesRenderSettings.preview_aa_samples
@@ -86958,7 +86958,7 @@ msgstr "Phương pháp vẽ trong khung nhìn của trình phối hình"
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview:'BOUNDBOX'
 #. :src: bpy.types.SpaceView3D.viewport_shade:'BOUNDBOX'
 msgid "Display the object's local bounding boxes only"
-msgstr "Duy hiển thị khung hộp viền địa phương của đối tượng mà thôi"
+msgstr "Duy hiển thị khung hộp viền cục bộ của đối tượng mà thôi"
 
 #. :src: bpy.types.RenderSettings.sequencer_gl_preview:'WIREFRAME'
 #. :src: bpy.types.SpaceView3D.viewport_shade:'WIREFRAME'
@@ -87236,11 +87236,11 @@ msgstr "Hỗ trợ thực thể (đối chiếu thực thể) dẫn đến tối
 
 #. :src: bpy.types.RenderSettings.use_local_coords
 msgid "Use Local Coords"
-msgstr "Sử Dụng Tọa Độ Địa Phương"
+msgstr "Sử Dụng Tọa Độ Cục Bộ"
 
 #. :src: bpy.types.RenderSettings.use_local_coords
 msgid "Vertex coordinates are stored locally on each primitive (increases memory usage, but may have impact on speed)"
-msgstr "Các tọa độ điểm đỉnh được lưu giữ địa phương trong mỗi hình học cơ bản (dùng bộ nhớ nhiều hơn nhưng có thể tác động đến tốc độ)"
+msgstr "Các tọa độ điểm đỉnh được lưu giữ cục bộ trong mỗi hình học cơ bản (dùng bộ nhớ nhiều hơn nhưng có thể tác động đến tốc độ)"
 
 #. :src: bpy.types.RenderSettings.use_lock_interface
 msgid "Lock Interface"
@@ -94806,7 +94806,7 @@ msgstr "Vị Trí Con Trỏ 3D"
 
 #. :src: bpy.types.SpaceView3D.cursor_location
 msgid "3D cursor location for this view (dependent on local view setting)"
-msgstr "Vị trí con trỏ 3D cho khung nhìn này (tùy thuộc vào sắp đặt của góc nhìn địa phương)"
+msgstr "Vị trí con trỏ 3D cho khung nhìn này (tùy thuộc vào sắp đặt của góc nhìn cục bộ)"
 
 #. :src: bpy.types.SpaceView3D.fx_settings
 msgid "FX Options"
@@ -94854,7 +94854,7 @@ msgstr "Tầng nhìn thấy được trong Khung Nhìn 3d"
 
 #. :src: bpy.types.SpaceView3D.layers_local_view
 msgid "Local view layers visible in this 3D View"
-msgstr "Những tầng góc nhìn địa phương nhìn thấy được trong Khung Nhìn 3d này"
+msgstr "Những tầng góc nhìn cục bộ nhìn thấy được trong Khung Nhìn 3d này"
 
 #. :src: bpy.types.SpaceView3D.layers_used
 msgid "Used Layers"
@@ -94898,7 +94898,7 @@ msgstr "Khóa Máy Quay Phim và các Tầng"
 
 #. :src: bpy.types.SpaceView3D.lock_camera_and_layers
 msgid "Use the scene's active camera and layers in this view, rather than local layers"
-msgstr "Sử dụng máy quay phim của cảnh và các tầng đang hoạt động trong góc nhìn này, thay vì các tầng địa phương"
+msgstr "Sử dụng máy quay phim của cảnh và các tầng đang hoạt động trong góc nhìn này, thay vì các tầng cục bộ"
 
 #. :src: bpy.types.SpaceView3D.lock_cursor
 #. :src: scripts/startup/bl_ui/space_view3d.py:3195
@@ -100026,7 +100026,7 @@ msgstr "Tác Giả"
 
 #. :src: bpy.types.UserPreferencesSystem.author
 msgid "Name that will be used in exported files when format supports such feature"
-msgstr "Tên sẽ được sử dụng trong các tập tin xuất khi định dạng hỗ trợ tính năng ấy"
+msgstr "Tên sẽ được sử dụng trong các tập tin xuất khẩu khi định dạng hỗ trợ tính năng ấy"
 
 #. :src: bpy.types.UserPreferencesSystem.color_picker_type
 msgid "Color Picker Type"
@@ -101601,7 +101601,7 @@ msgstr "Xuất Khẩu Hình Dạng:"
 #. :src: Generated operator category
 msgctxt "Operator"
 msgid "Export_blend:"
-msgstr "Xuất_blend:"
+msgstr "Xuất khẩu_blend:"
 
 #. :src: Generated operator category
 msgctxt "Operator"
@@ -102762,7 +102762,7 @@ msgstr "Ranh Giới"
 
 #. :src: scripts/addons/object_print3d_utils/ui.py:123
 msgid "Export Path:"
-msgstr "Đường Dẫn để Xuất Ra:"
+msgstr "Đường Dẫn để Xuất Khẩu Ra:"
 
 #. :src: scripts/addons/object_print3d_utils/ui.py:131
 msgctxt "Operator"
@@ -102799,7 +102799,7 @@ msgstr "Tái Dựng Tập Tin MO"
 
 #. :src: scripts/addons/ui_translate/edit_translation.py:310
 msgid "Erase Local MO files"
-msgstr "Xóa các tập tin MO Địa Phương"
+msgstr "Xóa các tập tin MO Cục Bộ"
 
 #. :src: scripts/addons/ui_translate/edit_translation.py:146
 msgid "Looks like you did not invoke this operator first!"
@@ -108551,7 +108551,7 @@ msgstr "Khoanh Vùng Thu-Phóng..."
 #. :src: scripts/startup/bl_ui/space_view3d.py:477
 msgctxt "Operator"
 msgid "View Global/Local"
-msgstr "Hiển Thị Toàn Cầu/Địa Phương"
+msgstr "Hiển Thị Toàn Cầu/Cục Bộ"
 
 #. :src: scripts/startup/bl_ui/space_view3d.py:483
 msgctxt "Operator"
@@ -109107,7 +109107,7 @@ msgstr "Cắt Xén:"
 
 #. :src: scripts/startup/bl_ui/space_view3d.py:3207
 msgid "Local Camera:"
-msgstr "Máy Quay Địa Phương:"
+msgstr "Máy Quay Cục Bộ:"
 
 #. :src: scripts/startup/bl_ui/space_view3d.py:3288
 msgid "Grid Floor"
@@ -109202,17 +109202,17 @@ msgstr "Gốc Tọa Độ về Tâm Khối Lượng"
 #. :src: scripts/startup/bl_ui/space_view3d.py:352
 msgctxt "Operator"
 msgid "X Local"
-msgstr "X Địa Phương"
+msgstr "X Cục Bộ"
 
 #. :src: scripts/startup/bl_ui/space_view3d.py:355
 msgctxt "Operator"
 msgid "Y Local"
-msgstr "Y Địa Phương"
+msgstr "Y Cục Bộ"
 
 #. :src: scripts/startup/bl_ui/space_view3d.py:358
 msgctxt "Operator"
 msgid "Z Local"
-msgstr "Z Địa Phương"
+msgstr "Z Cục Bộ"
 
 #. :src: scripts/startup/bl_ui/space_view3d.py:408
 msgctxt "Operator"
@@ -109274,7 +109274,7 @@ msgstr "Thực Thể Nhóm"
 #. :src: scripts/startup/bl_ui/space_view3d.py:1332
 msgctxt "Operator"
 msgid "Move out of Local View"
-msgstr "Di Chuyển ra khỏi Góc Nhìn Địa Phương"
+msgstr "Di Chuyển ra khỏi Góc Nhìn Cục Bộ"
 
 #. :src: scripts/startup/bl_ui/space_view3d.py:1335
 msgctxt "Operator"
@@ -113237,7 +113237,7 @@ msgstr "Không phải là đối tượng hay khung lưới"
 
 #. :src: source/blender/editors/mesh/mesh_data.c:1167
 msgid "Cannot add geometry in edit mode"
-msgstr "Không thể thêm hình dạng trong Chế Độ Biên Soạn"
+msgstr "Không thể thêm hình học trong Chế Độ Biên Soạn"
 
 #. :src: source/blender/editors/mesh/mesh_data.c:1183
 msgid "Cannot add tessfaces in edit mode"
@@ -114080,7 +114080,7 @@ msgstr "Không có đối tượng nào làm nguồn cung cấp chất lỏng tr
 
 #. :src: source/blender/editors/physics/physics_fluid.c:878
 msgid "No frames to export (check your animation range settings)"
-msgstr "Không có khung hình nào để xuất cả (xin kiểm tra các sắp đặt về phạm vi hoạt họa của bạn)"
+msgstr "Không có khung hình nào để xuất khẩu cả (xin kiểm tra các sắp đặt về phạm vi hoạt họa của bạn)"
 
 #. :src: source/blender/editors/physics/physics_fluid.c:956
 msgid "Invalid object matrix"
@@ -116499,7 +116499,7 @@ msgstr "Phối Cảnh của Người Dùng"
 #. :src: source/blender/editors/space_view3d/view3d_draw.c:847
 #, python-format
 msgid "%s (Local)"
-msgstr "%s (Địa Phương)"
+msgstr "%s (Cục Bộ)"
 
 #. :src: source/blender/editors/space_view3d/view3d_draw.c:3550
 #, python-format
@@ -116578,7 +116578,7 @@ msgstr "Không có máy quay phim đang hoạt động"
 
 #. :src: source/blender/editors/space_view3d/view3d_view.c:1313
 msgid "No more than 8 local views"
-msgstr "Không thể hơn 8 khung nhìn địa phương"
+msgstr "Không thể hơn 8 khung nhìn cục bộ"
 
 #. :src: source/blender/editors/space_view3d/view3d_view.c:1775
 msgid "Game engine is disabled in this build"
@@ -116648,7 +116648,7 @@ msgstr "khóa trục Z %s"
 
 #. :src: source/blender/editors/transform/transform.c:1303
 msgid "along local Z"
-msgstr "theo trục Z địa phương"
+msgstr "theo trục Z cục bộ"
 
 #. :src: source/blender/editors/transform/transform.c:1838
 msgid "Auto Keying On"
@@ -116978,7 +116978,7 @@ msgstr "toàn cầu"
 #. :src: source/blender/editors/transform/transform_constraints.c:665
 #. :src: source/blender/editors/transform/transform_orientations.c:466
 msgid "local"
-msgstr "địa phương"
+msgstr "cục bộ"
 
 #. :src: source/blender/editors/transform/transform_constraints.c:669
 #. :src: source/blender/editors/transform/transform_orientations.c:460
@@ -119260,7 +119260,7 @@ msgstr "Động Cơ Trò Chơi"
 
 #. :src: Add-ons' categories
 msgid "Import-Export"
-msgstr "Nhập-Xuất Khẩu"
+msgstr "Nhập Khẩu-Xuất Khẩu"
 
 #. :src: Add-ons' categories
 msgid "MakeHuman"
