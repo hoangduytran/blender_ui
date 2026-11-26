@@ -77688,7 +77688,7 @@ msgstr "Tối Ưu Hóa Kích Thước Hoạt Họa"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.optimize_animation_size
 msgid "Reduce exported file-size by removing duplicate keyframes(can cause problems with stepped animation)"
-msgstr "Giảm cỡ thước tệp tin xuất khẩu bằng xóa các số khung khóa sao chép (có thể tạo vấn đề với hoạt hình từng bước)"
+msgstr "Giảm dung lượng tập tin xuất khẩu bằng cách loại bỏ các khung khóa trùng lặp (có thể gây ra vấn đề với hoạt họa theo bậc)"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.ui_tab
 msgid "Export setting categories"
@@ -79248,7 +79248,7 @@ msgstr "Nướng Biến Hóa của Đối Tượng thành Bút Chì Dầu"
 
 #. :src: bpy.types.GPENCIL_OT_bake_grease_pencil_animation
 msgid "Bake grease pencil object transform to grease pencil keyframes"
-msgstr "Nướng biến hóa đối tượng bút chì dầu đến khung khóa bút chì dầu"
+msgstr "Nướng biến hóa của đối tượng bút chì dầu thành các khung khóa bút chì dầu"
 
 #. :src: bpy.types.GPENCIL_OT_bake_grease_pencil_animation.frame_end
 #. :src: bpy.types.GPENCIL_OT_bake_mesh_animation.frame_end
@@ -81909,11 +81909,11 @@ msgstr "Chiều Dài Tay Cầm"
 
 #. :src: bpy.types.GRAPH_OT_equalize_handles.handle_length
 msgid "Length to make selected keyframes' bezier handles"
-msgstr "Độ dài cho tay cầm Bezier của các khung khóa được chọn"
+msgstr "Độ dài để đặt cho các tay cầm Bezier của các khung khóa được chọn"
 
 #. :src: bpy.types.GRAPH_OT_equalize_handles.side
 msgid "Side of the keyframes' bezier handles to affect"
-msgstr "Cạnh của tay cầm Bezier của các khung khóa để ảnh hưởng"
+msgstr "Bên của các tay cầm Bezier của khung khóa để tác động"
 
 #. :src: bpy.types.GRAPH_OT_equalize_handles.side:'LEFT'
 msgid "Equalize selected keyframes' left handles"
@@ -82084,7 +82084,7 @@ msgstr "Lựa Chọn Đường Cong"
 
 #. :src: bpy.types.GRAPH_OT_select_box.use_curve_selection
 msgid "Allow selecting all the keyframes of a curve by selecting the calculated fcurve"
-msgstr "Cho chọn hết khung khóa của một đường cong bằng chọn cong-f được tính toán"
+msgstr "Cho phép chọn toàn bộ các khung khóa của một đường cong bằng cách chọn Đường Cong-F đã được tính toán"
 
 #. :src: bpy.types.GRAPH_OT_select_circle.use_curve_selection
 #. :src: bpy.types.GRAPH_OT_select_lasso.use_curve_selection
@@ -83287,7 +83287,7 @@ msgstr "Blender (tốt nhất để nhập khẩu lại)"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_gltf.bone_heuristic:'BLENDER'
 msgid "Good for re-importing glTFs exported from Blender. Bone tips are placed on their local +Y axis (in glTF space)"
-msgstr "Tốt cho nhập khẩu lại tệp glTF được xuất khẩu từ Blender. Đỉnh xương được đặt trên trục +Y cục bộ (trong không gian glTF)"
+msgstr "Tốt cho việc nhập khẩu lại các tập tin glTF được xuất khẩu từ Blender. Đỉnh chóp xương được đặt trên trục +Y cục bộ của chúng (trong không gian glTF)"
 
 #. :src: bpy.types.IMPORT_SCENE_OT_gltf.bone_heuristic:'TEMPERANCE'
 msgid "Temperance (average)"
@@ -106738,7 +106738,7 @@ msgstr "Duy Đối Tượng Cơ Bản Nhìn Thấy Được"
 
 #. :src: bpy.types.WM_OT_usd_import.import_visible_only
 msgid "Do not import invisible USD primitives. Only applies to primitives with a non-animated visibility attribute. Primitives with animated visibility will always be imported"
-msgstr "Không nhập khẩu các đối tượng cơ bản của USD vô hình, tức những cái không nhìn thấy được. Chỉ áp dụng vào các đối tượng cơ bản có thuộc tính tính hữu hình (khả năng nhìn thấy được) chưa được hoạt họa mà thôi. Các đối tượng cơ bản có thuộc tính tính hữu hình đã được hoạt họa rồi thì sẽ luôn luôn được nhập khẩu"
+msgstr "Không nhập khẩu các phần tử cơ bản USD vô hình. Chỉ áp dụng đối với các phần tử cơ bản có thuộc tính về tính hữu hình không được hoạt họa. Các phần tử cơ bản có tính hữu hình được hoạt họa sẽ luôn luôn được nhập khẩu"
 
 #. :src: bpy.types.WM_OT_usd_import.light_intensity_scale
 msgid "Light Intensity Scale"
@@ -108222,7 +108222,7 @@ msgstr "Tiện Ích Mở Rộng của Trình Xuất Khẩu"
 
 #. :src: bpy.types.GLTF_PT_import_user_extensions
 msgid "Importer Extensions"
-msgstr "Các Phần Mở Rộng của Trình Nhập Khẩu"
+msgstr "Tiện Ích Mở Rộng của Trình Nhập Khẩu"
 
 #. :src: bpy.types.IMAGE_PT_active_tool
 #. :src: bpy.types.NODE_PT_active_tool
@@ -126896,7 +126896,7 @@ msgstr "Chỉ bắt dính đến một mình nếu được bật (Chỉ trong C
 
 #. :src: bpy.types.ToolSettings.use_snap_sequencer
 msgid "Snap to strip edges or current frame"
-msgstr "Hút dính đến cạnh đoạn hay khung hình hiện tại"
+msgstr "Bắt dính đến cạnh đoạn hay khung hình hiện tại"
 
 #. :src: bpy.types.ToolSettings.use_snap_to_same_target
 msgid "Snap only to target that source was initially near (Face Nearest Only)"
