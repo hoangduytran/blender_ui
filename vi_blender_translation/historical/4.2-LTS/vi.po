@@ -74188,7 +74188,9 @@ msgstr "Nước Láng Bóng BSDF"
 msgid ""
 "Reflection for materials such as cloth.\n"
 "Typically mixed with other shaders (such as a Diffuse Shader) and is not particularly useful on its own"
-msgstr "Ánh phản quang đối với các nguyên vật liệu như vải.\nThường được hòa trộn với các bộ tạo bóng khác (chẳng hạn như Bộ Tô Bóng Khuếch Tán). Khi đứng một mình thì nó không có hữu ích gì mấy"
+msgstr ""
+"Ánh phản quang đối với các nguyên vật liệu như vải.\n"
+"Thường được hòa trộn với các bộ tạo bóng khác (chẳng hạn như Bộ Tô Bóng Khuếch Tán). Khi đứng một mình thì nó không có hữu ích gì mấy"
 
 #. :src: bpy.types.ShaderNodeBsdfSheen.distribution
 msgid "Sheen shading model"
@@ -74390,7 +74392,9 @@ msgstr "Fresnel"
 msgid ""
 "Produce a blending factor depending on the angle between the surface normal and the view direction using Fresnel equations.\n"
 "Typically used for mixing reflections at grazing angles"
-msgstr "Tạo ra hệ số pha trộn tùy thuộc vào góc giữa pháp tuyến bề mặt và chiều hướng góc nhìn bằng phương trình Fresnel.\nThường được sử dụng để hòa trộn các ánh phản quang tại các góc tới"
+msgstr ""
+"Tạo ra hệ số pha trộn tùy thuộc vào góc giữa pháp tuyến bề mặt và chiều hướng góc nhìn bằng phương trình Fresnel.\n"
+"Thường được sử dụng để hòa trộn các ánh phản quang tại các góc tới"
 
 #. :src: bpy.types.ShaderNodeGamma
 msgid "Apply a gamma correction"
@@ -140731,7 +140735,7 @@ msgstr "Tìm kiếm trong toàn bộ các khối dữ liệu văn bản thay vì
 
 #. :src: bpy.types.SpaceTextEditor.use_find_wrap
 msgid "Find Wrap"
-msgstr "Tìm Kiếm Tuần Hoàn"
+msgstr "Tìm Kiếm Quay Vòng"
 
 #. :src: bpy.types.SpaceTextEditor.use_find_wrap
 msgid "Search again from the start of the file when reaching the end"
@@ -159283,7 +159287,7 @@ msgstr "Chỉ danh id không hợp lệ"
 #: scripts/startup/bl_ui/space_text.py:176
 msgctxt "Text"
 msgid "Wrap"
-msgstr "Đảo Chiều"
+msgstr "Quay Vòng"
 
 #: scripts/startup/bl_ui/space_text.py:252
 #: source/blender/editors/interface/templates/interface_templates.cc:1235
@@ -159520,7 +159524,11 @@ msgid ""
 "• {:s} toggles snap while dragging.\n"
 "• {:s} toggles dragging from the center.\n"
 "• {:s} toggles fixed aspect"
-msgstr "%s\n• %s bật/tắt bắt dính trong khi kéo rê.\n• %s bật/tắt kéo rê từ trung tâm.\n• %s bật/tắt tỷ lệ tương quan cố định"
+msgstr ""
+"%s\n"
+"• %s bật/tắt bắt dính trong khi kéo rê.\n"
+"• %s bật/tắt kéo rê từ trung tâm.\n"
+"• %s bật/tắt tỷ lệ tương quan cố định"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:919
 #: source/blender/editors/mesh/editmesh_bevel.cc:937
@@ -159548,7 +159556,13 @@ msgid ""
 "• {:s} to remove the active ruler.\n"
 "• Ctrl while dragging to snap.\n"
 "• Shift while dragging to measure surface thickness"
-msgstr "Đo lường khoảng cách và các góc.\n• %s bất cứ chỗ nào/ở đâu cũng dành cho/đối với/để Tạo Mới Đo Lường.\n• Lực Cản/Kéo Rê Thước Đo Phân Đoạn Để/Đến/Tới Đo Lường một Góc Độ.\n• %s Để/Đến/Tới xóa/loại bỏ ¶ đang/Hoạt Động Thước Đo.\n• Ctrl Trong khi Kéo Rê Để/Đến/Tới Bắt Dính.\n• Shift/Xê Dịch Trong khi Kéo Rê Để/Đến/Tới Đo Lường bề mặt Độ Dày"
+msgstr ""
+"Đo lường khoảng cách và các góc.\n"
+"• %s bất cứ chỗ nào/ở đâu cũng dành cho/đối với/để Tạo Mới Đo Lường.\n"
+"• Lực Cản/Kéo Rê Thước Đo Phân Đoạn Để/Đến/Tới Đo Lường một Góc Độ.\n"
+"• %s Để/Đến/Tới xóa/loại bỏ ¶ đang/Hoạt Động Thước Đo.\n"
+"• Ctrl Trong khi Kéo Rê Để/Đến/Tới Bắt Dính.\n"
+"• Shift/Xê Dịch Trong khi Kéo Rê Để/Đến/Tới Đo Lường bề mặt Độ Dày"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:175
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:195
@@ -171280,7 +171294,9 @@ msgstr "Đường dẫn đến thư viện tài sản không tồn tại:"
 msgid ""
 "Asset Libraries are local directories that can contain .blend files with assets inside.\n"
 "Manage Asset Libraries from the File Paths section in Preferences"
-msgstr "Thư Viện Tài Sản là thư mục cục bộ, có thể chứa các tập tin .blend có tài sản bên trong chúng.\nChúng ta có thể quản lý các Thư Viện Tài Sản ở phần Đường Dẫn Tập Tin trong Cài Đặt Sở Thích của phần mềm"
+msgstr ""
+"Thư Viện Tài Sản là thư mục cục bộ, có thể chứa các tập tin .blend có tài sản bên trong chúng.\n"
+"Chúng ta có thể quản lý các Thư Viện Tài Sản ở phần Đường Dẫn Tập Tin trong Cài Đặt Sở Thích của phần mềm"
 
 #: source/blender/editors/space_file/file_draw.cc:1500
 msgid "Unreadable Blender library file:"
@@ -172779,20 +172795,26 @@ msgstr ""
 msgid ""
 "Globally disable in viewports\n"
 "* Shift to set children"
-msgstr "Tắt toàn cầu trong các cổng nhìn\n* Shift để đặt cả cho các con cái"
+msgstr ""
+"Tắt toàn cầu trong các cổng nhìn\n"
+"* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1265
 msgid ""
 "Globally disable in renders\n"
 "* Shift to set children"
-msgstr "Tắt toàn cầu khi kết xuất\n* Shift để đặt cả cho các con cái"
+msgstr ""
+"Tắt toàn cầu khi kết xuất\n"
+"* Shift để đặt cả cho các con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1369
 #: source/blender/editors/space_outliner/outliner_draw.cc:1413
 msgid ""
 "Restrict visibility in the 3D View\n"
 "* Shift to set children"
-msgstr "Hạn chế tính hữu hình trong Góc Nhìn 3D\n* Shift để đặt con cái"
+msgstr ""
+"Hạn chế tính hữu hình trong Góc Nhìn 3D\n"
+"* Shift để đặt con cái"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1389
 #: source/blender/editors/space_outliner/outliner_draw.cc:1433
@@ -172846,14 +172868,20 @@ msgid ""
 "Globally disable in viewports\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt toàn cầu trong các cổng nhìn\n* Ctrl để cô lập bộ sưu tập\n* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
+msgstr ""
+"Tắt toàn cầu trong các cổng nhìn\n"
+"* Ctrl để cô lập bộ sưu tập\n"
+"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1685
 msgid ""
 "Globally disable in renders\n"
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections and objects"
-msgstr "Tắt toàn cầu khi kết xuất\n* Ctrl để cô lập bộ sưu tập\n* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
+msgstr ""
+"Tắt toàn cầu khi kết xuất\n"
+"* Ctrl để cô lập bộ sưu tập\n"
+"* Shift để đặt cả cho các bộ sưu tập và đối tượng bên trong"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1718
 msgid ""
