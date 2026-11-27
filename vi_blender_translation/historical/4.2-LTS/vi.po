@@ -6930,9 +6930,8 @@ msgstr "Điểm Đường Cong Bézier"
 
 #. :src: bpy.types.BezierSplinePoint
 #. :src: bpy.types.GPencilEditCurvePoint
-#, fuzzy
 msgid "Bézier curve point with two handles"
-msgstr "Điểm của đường cong Bezier với 2 tay cầm"
+msgstr "Điểm đường cong Bézier với 2 tay cầm"
 
 #. :src: bpy.types.BezierSplinePoint.co
 #. :src: bpy.types.GPencilEditCurvePoint.co
@@ -41649,7 +41648,7 @@ msgstr "Khoảng Trống 1"
 
 #. :src: bpy.types.FreestyleLineStyle.gap1
 msgid "Length of the 1st gap for dashed lines"
-msgstr "Chiều dài khoảng trống thứ nhất của đường gạch ngang"
+msgstr "Chiều dài khoảng trống thứ 1 của đường gạch ngang"
 
 #. :src: bpy.types.FreestyleLineStyle.gap2
 msgid "Gap 2"
@@ -45327,7 +45326,7 @@ msgstr "Dữ liệu bút chì dầu cho đoạn phim này"
 
 #. :src: bpy.types.MovieClip.size
 msgid "Width and height in pixels, zero when image data can't be loaded"
-msgstr "Chiều rộng và chiều cao trong đơn vị điểm ảnh, bằng 0 khi không thể nạp dữ liệu hình ảnh được"
+msgstr "Chiều rộng và chiều cao tính bằng điểm ảnh, bằng 0 khi không thể nạp dữ liệu hình ảnh"
 
 #. :src: bpy.types.MovieClip.source
 msgid "Where the clip comes from"
@@ -71003,7 +71002,7 @@ msgstr "Làm tròn số thực lên số nguyên lớn hơn gần nhất"
 
 #. :src: bpy.types.FunctionNodeFloatToInt.rounding_mode:'TRUNCATE'
 msgid "Round the float to the closest integer in the direction of zero (floor if positive; ceiling if negative)"
-msgstr "Làm tròn số thực đến số nguyên gần nhất về hướng 0 (floor (xuống) nếu dương; ceiling (lên) nếu âm)"
+msgstr "Làm tròn số thực đến số nguyên gần nhất về hướng 0 (làm tròn xuống nếu dương; làm tròn lên nếu âm)"
 
 #. :src: bpy.types.FunctionNodeInputBool.boolean
 #. :src: bpy.types.FunctionNodeInputInt.integer
@@ -88425,7 +88424,7 @@ msgstr "Lỗi Thời Hóa bản đã Đánh Dấu"
 
 #. :src: bpy.types.EXTENSIONS_OT_package_obsolete_marked
 msgid "Zeroes package versions, useful for development - to test upgrading"
-msgstr ""
+msgstr "Biến phiên bản của gói thành 0, hữu ích trong quá trình phát triển - để kiểm thử nâng cấp"
 
 #. :src: bpy.types.EXTENSIONS_OT_package_show_clear
 msgctxt "Operator"
@@ -92620,7 +92619,7 @@ msgstr "Can Khung Hình"
 
 #. :src: bpy.types.GPENCIL_OT_trace_image.frame_number
 msgid "Used to trace only one frame of the image sequence, set to zero to trace all"
-msgstr "Sử dụng để chỉ can một khung hình của trình tự hình ảnh mà thôi, đặt thành 0 để can toàn bộ"
+msgstr "Dùng để chỉ can một khung hình của trình tự hình ảnh mà thôi, đặt bằng 0 để can toàn bộ"
 
 #. :src: bpy.types.GPENCIL_OT_trace_image.mode
 msgid "Determines if trace simple image or full sequence"
@@ -92640,7 +92639,7 @@ msgstr "Độ phân giải của các đường cong sinh tạo"
 
 #. :src: bpy.types.GPENCIL_OT_trace_image.sample
 msgid "Distance to sample points, zero to disable"
-msgstr "Khoảng cách đến các điểm lấy mẫu, 0 để tắt đi"
+msgstr "Khoảng cách đến điểm lấy mẫu, đặt bằng 0 để tắt đi"
 
 #. :src: bpy.types.GPENCIL_OT_trace_image.scale
 msgid "Scale of the final stroke"
@@ -97242,7 +97241,7 @@ msgstr "Số Cạnh"
 
 #. :src: bpy.types.MESH_OT_fill_holes.sides
 msgid "Number of sides in hole required to fill (zero fills all holes)"
-msgstr "Số cạnh của lỗ đòi hỏi phải lấp kín (zê-rô nghĩa là lấp kín toàn bộ các lỗ)"
+msgstr "Số cạnh của lỗ đòi hỏi phải lấp kín (bằng 0 nghĩa là lấp kín toàn bộ các lỗ)"
 
 #. :src: bpy.types.MESH_OT_flip_normals
 msgctxt "Operator"
@@ -104294,7 +104293,7 @@ msgstr "Dán ma trận từ bảng nhớ tạm vào xương tư thế hoặc đ�
 
 #. :src: bpy.types.OBJECT_OT_paste_transform.bake_step
 msgid "Only used for baking. Step=1 creates a key on every frame, step=2 bakes on 2s, etc"
-msgstr "Chỉ sử dụng để nướng mà thôi. Bước = 1 kiến tạo khóa trên mỗi khung hình, bước = 2 nướng trên 2s, vân vân"
+msgstr "Chỉ sử dụng để nướng mà thôi. Bước=1 tạo một khóa trên mỗi khung hình, bước=2 nướng cách 2 khung hình một lần, v.v."
 
 #. :src: bpy.types.OBJECT_OT_paste_transform.method
 msgid "Paste Method"
@@ -107369,7 +107368,7 @@ msgstr "Đảo nghịch màn chắn lọc"
 #. :src: bpy.types.PAINT_OT_mask_line_gesture.value
 #. :src: bpy.types.PAINT_OT_mask_polyline_gesture.value
 msgid "Mask level to use when mode is 'Value'; zero means no masking and one is fully masked"
-msgstr "Mức độ Màn Chắn Lọc sử dụng khi chế độ là 'Giá Trị'; 0.0 nghĩa là không chắn lọc và 1.0 là chắn lọc ở mức độ cao nhất"
+msgstr "Mức độ màn chắn lọc sử dụng khi chế độ là 'Giá Trị'; số 0 nghĩa là không chắn lọc và 1 là chắn lọc hoàn toàn"
 
 #. :src: bpy.types.PAINT_OT_mask_flood_fill
 msgctxt "Operator"
@@ -129928,7 +129927,7 @@ msgstr "Lượng Mẫu Vật Tùy Ứng Tối Thiểu"
 
 #. :src: bpy.types.CyclesRenderSettings.adaptive_min_samples
 msgid "Minimum AA samples for adaptive sampling, to discover noisy features before stopping sampling. Zero for automatic setting based on noise threshold"
-msgstr "Lượng mẫu vật chống răng cưa (AA: Anti-Aliasing) tối thiểu trong quá trình lấy mẫu vật tùy ứng, hòng phát hiện những nét đặc trưng hình thể bị nhiễu nặng nề, trước khi ngừng lấy mẫu vật. Đặt bằng 0 để tự động sắp đặt dựa trên giới hạn nhiễu"
+msgstr "Lượng mẫu vật chống răng cưa (AA) tối thiểu trong quá trình lấy mẫu vật tùy ứng, hòng phát hiện những nét đặc trưng bị nhiễu trước khi ngừng lấy mẫu vật. Đặt bằng 0 để tự động sắp đặt dựa trên ngưỡng nhiễu"
 
 #. :src: bpy.types.CyclesRenderSettings.adaptive_threshold
 #. :src: bpy.types.CyclesRenderSettings.preview_adaptive_threshold
@@ -130492,7 +130491,7 @@ msgstr "Bộ lọc Blackman-Harris"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_adaptive_min_samples
 msgid "Minimum AA samples for adaptive sampling, to discover noisy features before stopping sampling. Zero for automatic setting based on noise threshold, for viewport renders"
-msgstr "Lượng mẫu vật khử răng cưa (AA: Anti-Aliasing) tối thiểu cho quá trình lấy mẫu vật tùy ứng, nhằm phát hiện những nét đặc trưng của hình thể bị nhiễu tạp, trước khi ngừng lấy mẫu vật. Đặt bằng 0 để tự động sắp đặt dựa trên giới hạn nhiễu. Dành cho các kết xuất cổng nhìn"
+msgstr "Lượng mẫu vật khử răng cưa (AA: Anti-Aliasing) tối thiểu cho quá trình lấy mẫu vật tùy ứng, nhằm phát hiện những nét đặc trưng của hình thể bị nhiễu tạp, trước khi ngừng lấy mẫu vật. Đặt bằng 0 để tự động sắp đặt dựa trên ngưỡng nhiễu. Dành cho các kết xuất cổng nhìn"
 
 #. :src: bpy.types.CyclesRenderSettings.preview_adaptive_threshold
 msgid "Noise level step to stop sampling at, lower values reduce noise at the cost of render time. Zero for automatic setting based on number of AA samples, for viewport renders"
@@ -131936,9 +131935,8 @@ msgid "Middle Control Position"
 msgstr "Vị Trí của Điều Khiển Giữa"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_pivot_pos
-#, fuzzy
 msgid "Position of the middle control, disabled if zero"
-msgstr "Vị trí của điểm điều khiển giữa"
+msgstr "Vị trí của điều khiển ở giữa, bị tắt đi nếu bằng 0"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_priority
 msgid "Chain Priority"
@@ -134086,7 +134084,7 @@ msgstr "Lề Va Đập"
 
 #. :src: bpy.types.RigidBodyObject.collision_margin
 msgid "Threshold of distance near surface where collisions are still considered (best results when non-zero)"
-msgstr "Khoảng cách giới hạn từ bề mặt của đối tượng nơi sự va đập được phép xảy ra (kết quả tốt nhất khi khác 0)"
+msgstr "Ngưỡng khoảng cách gần bề mặt mà ở đó va đập vẫn được xét đến (kết quả tốt nhất khi khác 0)"
 
 #. :src: bpy.types.RigidBodyObject.collision_shape
 msgid "Collision Shape"
@@ -134581,7 +134579,7 @@ msgstr "Thiên lệch hóa pháp tuyến tô bóng để giảm thiểu giả t�
 
 #. :src: bpy.types.SceneEEVEE.fast_gi_distance
 msgid "If non-zero, the maximum distance at which other surfaces will contribute to the fast GI approximation"
-msgstr ""
+msgstr "Nếu khác 0 thì là khoảng cách tối đa mà các bề mặt khác sẽ đóng góp vào phép tính xấp xỉ GI nhanh"
 
 #. :src: bpy.types.SceneEEVEE.fast_gi_method:'AMBIENT_OCCLUSION_ONLY'
 msgid "Use ambient occlusion instead of full global illumination"
@@ -136089,7 +136087,7 @@ msgstr "Chiều Rộng Xuống Dòng"
 
 #. :src: bpy.types.TextSequence.wrap_width
 msgid "Word wrap width as factor, zero disables"
-msgstr "Dùng chiều rộng của trang, trước khi xuống dòng, làm hệ số, đặt = 0 để tắt"
+msgstr "Chiều rộng xuống dòng tính theo hệ số, đặt = 0 để tắt đi"
 
 #. :src: bpy.types.TransformSequence
 msgid "Transform Sequence"
@@ -144471,7 +144469,7 @@ msgstr "Số vị trí mà ô này bao trùm"
 
 #. :src: bpy.types.UDIMTile.size
 msgid "Width and height of the tile buffer in pixels, zero when image data can't be loaded"
-msgstr "Chiều rộng và chiều cao của bộ đệm của ô, trong số điểm ảnh. Đặt bằng 0 khi không thể tải dữ liệu hình ảnh được"
+msgstr "Chiều rộng và chiều cao của bộ đệm ô (đơn vị điểm ảnh), bằng 0 khi không thể nạp dữ liệu hình ảnh"
 
 #. :src: bpy.types.UDIMTiles
 msgid "Collection of UDIM tiles"
@@ -146391,7 +146389,7 @@ msgstr "Xác định kích thước phân bước và độ dày đặc của th
 
 #. :src: bpy.types.VolumeRender.step_size
 msgid "Distance between volume samples. Lower values render more detail at the cost of performance. If set to zero, the step size is automatically determined based on voxel size"
-msgstr "Khoảng cách giữa các mẫu vật về thể tích. Giá trị thấp hơn sẽ kết xuất nhiều chi tiết hơn, song sẽ thi hành chậm hơn. Nếu đặt là 0 thì cỡ bước sẽ được tự động quyết định, dựa trên kích thước của thể tích tử"
+msgstr "Khoảng cách giữa mẫu thể tích. Giá trị thấp hơn được kết xuất chi tiết nhiều hơn nhưng giảm hiệu suất. Nếu đặt = 0, Blender sẽ tự động tính kích thước của bước tùy kích thước của thể tích tử"
 
 #. :src: bpy.types.WalkNavigation
 msgid "Walk navigation settings"
@@ -161931,7 +161929,7 @@ msgstr "Tên của Nguyên Vật Liệu"
 
 #: source/blender/animrig/intern/animdata.cc:57
 msgid "%sAction"
-msgstr ""
+msgstr "Hành Động %s"
 
 #: source/blender/animrig/intern/keyframing.cc:96
 #, python-brace-format
@@ -167696,7 +167694,7 @@ msgstr "Dữ liệu này không hỗ trợ thao tác hội nhập trong chế đ
 
 #: source/blender/editors/object/object_add.cc:4565
 msgid "Active object final transform has one or more zero scaled axes"
-msgstr "Biến hóa sau cùng của đối tượng đang hoạt động gây ra một hoặc nhiều trục tỷ lệ hóa thành 0"
+msgstr "Biến hóa sau cùng của đối tượng đang hoạt động gây ra một hoặc nhiều trục đổi tỷ lệ  thành 0"
 
 #: source/blender/editors/object/object_add.cc:2456
 #: source/blender/editors/space_outliner/outliner_tools.cc:947
@@ -173553,7 +173551,7 @@ msgstr "Không Gian"
 
 #: source/blender/editors/transform/transform_orientations.cc:158
 msgid "Cannot use zero-length bone"
-msgstr "Không thể dùng xương có chiều dài = 0"
+msgstr "Không thể sử dụng xương có chiều dài = 0"
 
 #: source/blender/editors/transform/transform_orientations.cc:180
 msgid "Cannot use zero-length curve"
@@ -176259,12 +176257,12 @@ msgstr "Nút4"
 #: source/blender/makesrna/intern/rna_wm.cc:42
 msgctxt "UI_Events_KeyMaps"
 msgid "Button5"
-msgstr ""
+msgstr "Nút 5"
 
 #: source/blender/makesrna/intern/rna_wm.cc:43
 msgctxt "UI_Events_KeyMaps"
 msgid "Button6"
-msgstr ""
+msgstr "Nút 6"
 
 #: source/blender/makesrna/intern/rna_wm.cc:44
 msgctxt "UI_Events_KeyMaps"
@@ -180173,7 +180171,7 @@ msgstr "Chỉ Số Khúc Xạ (IOR) được sử dụng cho các tia xạ đi v
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:116
 msgid "Directionality of volume scattering within the subsurface medium. Zero scatters uniformly in all directions, with higher values scattering more strongly forward. For example, skin has been measured to have an anisotropy of 0.8"
-msgstr ""
+msgstr "Tính định hướng của tán xạ thể tích trong môi trường dưới bề mặt. 0 sẽ tán xạ đồng đều theo mọi hướng, với giá trị cao hơn thì tán xạ mạnh hơn về phía trước. Ví dụ, da được đo có độ dị hướng là 0.8"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:136
 msgid "Adjustment to the Index of Refraction (IOR) to increase or decrease specular intensity (0.5 means no adjustment, 0 removes all reflections, 1 doubles them at normal incidence)"
@@ -180517,7 +180515,7 @@ msgstr "Màu2"
 
 #: source/blender/nodes/shader/nodes/node_shader_mix_shader.cc:15
 msgid "Blend weight to use for mixing two shaders. At zero it uses the first shader entirely and at one the second shader"
-msgstr ""
+msgstr "Trọng lượng pha trộn sử dụng để hòa trộn hai bộ tô bóng với nhau. Ở mức 0, nó dùng hoàn toàn bộ tô bóng đầu tiên, và ở mức 1, sử dụng bộ tô bóng thứ hai"
 
 #: source/blender/nodes/shader/nodes/node_shader_normal.cc:19
 msgid ""
@@ -180590,7 +180588,7 @@ msgstr "Số quãng tám của nhiễu. Giá trị cao hơn mang lại độ nhi
 
 #: source/blender/nodes/shader/nodes/node_shader_tex_noise.cc:40
 msgid "Blend factor between an octave and its previous one. A value of zero corresponds to zero detail"
-msgstr ""
+msgstr "Hệ số pha trộn giữa một quãng tám và quãng tám trước đó. Giá trị bằng 0 tương ứng với lượng chi tiết bằng 0"
 
 #: source/blender/nodes/shader/nodes/node_shader_tex_noise.cc:47
 msgid "The difference between the scale of each two consecutive octaves. Larger values corresponds to larger scale for higher octaves"
