@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Release Candidate (b'3ae996c293ea')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-11-26 16:18+0000\n"
+"PO-Revision-Date: 2026-11-26 18:41+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -60222,7 +60222,7 @@ msgstr "Kích Thước Biến Thiên"
 #. :src: bpy.types.CompositorNodeBlur.use_variable_size
 #. :src: bpy.types.CompositorNodeBokehBlur.use_variable_size
 msgid "Support variable blur per pixel when using an image for size input"
-msgstr "Hỗ trợ mờ hóa không đều từng điểm ảnh khi dùng một hình ảnh cho ngõ vào kích cỡ"
+msgstr "Hỗ trợ nhòe mờ không đều từng điểm ảnh khi dùng một hình ảnh cho ngõ vào kích cỡ"
 
 #. :src: bpy.types.CompositorNodeBokehBlur
 msgid "Bokeh Blur"
@@ -146208,7 +146208,7 @@ msgstr "Phông chỉ có thể áp dụng tỷ lệ: \"%s\""
 #: source/blender/editors/object/object_transform.cc:770
 #, python-format
 msgid "Can't apply to a GP data-block where all layers are parented: Object \"%s\", %s \"%s\", aborting"
-msgstr "Không thể áp dụng với một khối dữ liệu GP khi toàn bộ các tầng lớp đều có phụ huynh: Đối tượng \"%s\", %s \"%s\", đang hủy bỏ"
+msgstr "Không thể áp dụng phép biến hóa cho khối dữ liệu Bút Chì Dầu khi tất cả các tầng lớp đều đã được phụ huynh hóa: Đối Tượng \"%s\", %s \"%s\", hủy bỏ thao tác"
 
 #: source/blender/editors/object/object_transform.cc:797
 #, python-format
@@ -146232,7 +146232,7 @@ msgstr "|%i đối tượng khung rối đa người dùng"
 
 #: source/blender/editors/object/object_vgroup.c:3410
 msgid "Toggle locks of"
-msgstr "Mở/khóa ổ khóa của"
+msgstr "Bật tắt khóa của"
 
 #: source/blender/editors/object/object_vgroup.c:3413
 msgid "Invert locks of"
@@ -146240,7 +146240,7 @@ msgstr "Đảo nghịch khóa của"
 
 #: source/blender/editors/object/object_vgroup.c:3421
 msgid "all"
-msgstr "hết"
+msgstr "toàn bộ"
 
 #: source/blender/editors/object/object_vgroup.c:3424
 #: source/blender/editors/object/object_vgroup.c:3432
@@ -146261,12 +146261,12 @@ msgstr "được chọn và khóa chưa chọn"
 
 #: source/blender/editors/object/object_vgroup.c:3441
 msgid "all and invert unselected"
-msgstr "hết và đảo nghich được chưa chọn"
+msgstr "toàn bộ và đảo nghịch những nhóm chưa chọn"
 
 #: source/blender/editors/object/object_vgroup.c:3448
 #, python-format
 msgid "%s %s vertex groups of the active object"
-msgstr "%s %s nhóm điểm của đối tượng hoạt động"
+msgstr "%s %s nhóm điểm đỉnh của đối tượng đang hoạt động"
 
 #: source/blender/editors/object/object_vgroup.c:1615
 msgid "No vertex groups to operate on"
@@ -146278,11 +146278,11 @@ msgstr "Toàn bộ các nhóm đều bị khóa"
 
 #: source/blender/editors/object/object_vgroup.c:3314
 msgid "This operator does not support an active mirror modifier"
-msgstr "Thao tác này không hỗ trợ Bộ Điều Chỉnh Đối Xứng đang hoạt động"
+msgstr "Thao tác này không hỗ trợ bộ điều chỉnh phản chiếu đối xứng đang hoạt động"
 
 #: source/blender/editors/object/object_vgroup.c:4034
 msgid "Editmode lattice is not supported yet"
-msgstr "Chưa hỗ trợ lưới rào trong Chế Độ Biên Soạn"
+msgstr "Chưa hỗ trợ lưới rào trong chế độ biên soạn"
 
 #: source/blender/editors/object/object_vgroup.c:4335
 msgid "Invalid vertex group index"
@@ -146300,7 +146300,7 @@ msgstr "Đã loại bỏ %d trọng số điểm đỉnh để đáp ứng giớ
 #: source/blender/editors/object/object_vgroup.c:3865
 #, python-format
 msgid "Copy vertex groups to selected: %d done, %d failed (object data must support vertex groups and have matching indices)"
-msgstr "Sao chép các nhóm điểm đỉnh sang các được chọn: %d làm xong, %d thất bại (dữ liệu đối tượng nhất định phải hỗ trợ các nhóm điểm đỉnh và phải có chỉ số xứng khớp mới được)"
+msgstr "Sao chép các nhóm điểm đỉnh sang các đối tượng được chọn: %d làm xong, %d thất bại (dữ liệu đối tượng nhất định phải hỗ trợ các nhóm điểm đỉnh và phải có chỉ số xứng khớp mới được)"
 
 #: source/blender/editors/object/object_vgroup.c:2646
 msgid "No active editable object"
@@ -146321,11 +146321,11 @@ msgstr "Đối tượng không có nhóm điểm đỉnh"
 
 #: source/blender/editors/object/object_vgroup.c:2699
 msgid "Only mesh objects are supported"
-msgstr "Chỉ đối tượng mạng lưới được hỗ trợ"
+msgstr "Chỉ hỗ trợ đối tượng khung lưới mà thôi"
 
 #: source/blender/editors/object/object_vgroup.c:2715
 msgid "The active mesh object has no vertex group data"
-msgstr "Đối tượng mạng lưới hoạt động không có dữ liệu nhóm đỉnh"
+msgstr "Đối tượng khung lưới đang hoạt động không có dữ liệu nhóm điểm đỉnh"
 
 #: source/blender/editors/object/object_vgroup.c:2756
 msgid "Vertex select needs to be enabled in weight paint mode"
@@ -146379,12 +146379,12 @@ msgstr "Nướng bị thất bại: phạm vi không hợp lệ"
 #: source/blender/editors/physics/physics_fluid.c:609
 #: source/blender/editors/physics/physics_fluid.c:672
 msgid "Bake free failed: no Fluid modifier found"
-msgstr "Phóng thích nướng bị thất bại: không thấy có bộ điều chỉnh về Chất Lỏng (Fluid modifier)"
+msgstr "Phóng thích nướng bị thất bại: không thấy có bộ điều chỉnh về Chất Lỏng"
 
 #: source/blender/editors/physics/physics_fluid.c:614
 #: source/blender/editors/physics/physics_fluid.c:677
 msgid "Bake free failed: invalid domain"
-msgstr "Phóng thích nướng bị thất bại: phạm vi định nghĩa (domain) không hợp lệ"
+msgstr "Phóng thích nướng bị thất bại: phạm vi không hợp lệ"
 
 #: source/blender/editors/physics/physics_fluid.c:621
 msgid "Bake free failed: pending bake jobs found"
@@ -146432,7 +146432,7 @@ msgstr "Đối tượng '%s' đã có Ràng Buộc Thân Cứng rồi"
 
 #: source/blender/editors/physics/rigidbody_object.c:367
 msgid "Acrylic"
-msgstr "Acrilic"
+msgstr "Acrylic"
 
 #: source/blender/editors/physics/rigidbody_object.c:368
 msgid "Asphalt (Crushed)"
@@ -146648,7 +146648,7 @@ msgstr "Khung Hình:%d "
 #: source/blender/editors/render/render_internal.cc:420
 #, python-format
 msgid "| Last:%s "
-msgstr "| Trước đây:%s "
+msgstr "| Lần Trước:%s "
 
 #: source/blender/editors/render/render_internal.cc:433
 #, python-format
@@ -146679,7 +146679,7 @@ msgstr "Kết xuất cổng nhìn cho phạm vi hoạt họa của cảnh này"
 
 #: source/blender/editors/render/render_opengl.cc:724
 msgid "Cannot use OpenGL render in background mode (no opengl context)"
-msgstr "Không thể sử dụng kết xuất OpenGL trong chế độ chạy ngầm (không có ngữ cảnh OpenGL)"
+msgstr "Không thể sử dụng kết xuất OpenGL trong chế độ nền sau (không có ngữ cảnh OpenGL)"
 
 #: source/blender/editors/render/render_opengl.cc:745
 msgid "Scene has no camera"
@@ -146708,7 +146708,7 @@ msgstr "Bỏ qua khung hình đã tồn tại \"%s\""
 #: source/blender/editors/render/render_shading.cc:220
 #: source/blender/editors/render/render_shading.cc:668
 msgid "Unable to remove material slot in edit mode"
-msgstr "Không thể xóa khe nguyên vật liệu trong Chế Độ Biên Soạn"
+msgstr "Không thể xóa khe nguyên vật liệu trong chế độ biên soạn"
 
 #: source/blender/editors/render/render_shading.cc:1363
 msgid "Lightcache cannot allocate resources"
@@ -146793,7 +146793,7 @@ msgstr "Tối Đa Hóa Khu Vực"
 
 #: source/blender/editors/screen/screen_ops.c:4242
 msgid "Full Screen Area"
-msgstr "Khu Vực Toàn Màn"
+msgstr "Khu Vực Toàn Màn Hình"
 
 #: source/blender/editors/screen/screen_ops.c:4262
 #: source/blender/editors/screen/screen_ops.c:4301
@@ -146859,11 +146859,11 @@ msgstr "Không còn dấu mốc nào để nhảy tới theo hướng này"
 
 #: source/blender/editors/screen/screen_ops.c:3913
 msgid "Only window region can be 4-split"
-msgstr "Chỉ có thể chia vùng cửa sổ chính thành bốn ô khung nhìn"
+msgstr "Chỉ có thể chia vùng cửa sổ thành 4 ô khung nhìn"
 
 #: source/blender/editors/screen/screen_ops.c:3963
 msgid "Only last region can be 4-split"
-msgstr "Chỉ có thể chia vùng giao diện cuối cùng thành bốn ô khung nhìn"
+msgstr "Chỉ có thể chia vùng giao diện cuối cùng thành 4 ô khung nhìn"
 
 #: source/blender/editors/screen/screen_ops.c:5007
 msgid "No fullscreen areas were found"
@@ -146916,7 +146916,7 @@ msgstr "dự kiến phải có một vùng khung nhìn 3D và đường cong bi�
 
 #: source/blender/editors/screen/screen_ops.c:4068
 msgid "Toggling regions in the Top-bar is not allowed"
-msgstr "Không được phép bật/tắt các vùng trong thanh đỉnh (Top-bar)"
+msgstr "Không được phép bật/tắt các vùng trong Thanh Đỉnh"
 
 #: source/blender/editors/screen/screen_ops.c:4136
 msgid "Flipping regions in the Top-bar is not allowed"
@@ -146935,7 +146935,7 @@ msgstr "Thiếu: %s.%s"
 
 #: source/blender/editors/screen/screen_user_menu.c:300
 msgid "No menu items found"
-msgstr "Không tìm thấy trình mục"
+msgstr "Không tìm thấy mục trình đơn nào"
 
 #: source/blender/editors/screen/screen_user_menu.c:301
 msgid "Right click on buttons to add them to this menu"
@@ -147149,7 +147149,7 @@ msgstr "dữ liệu cạnh"
 
 #: source/blender/editors/sculpt_paint/sculpt_ops.c:378
 msgid "face data"
-msgstr "dữ liệu bề mặt"
+msgstr "dữ liệu mặt"
 
 #: source/blender/editors/sculpt_paint/sculpt_ops.c:381
 msgid "constructive modifier"
@@ -147212,7 +147212,7 @@ msgstr "Lỗi Nội Bộ: Không tìm thấy Dữ Liệu Hoạt Họa/Ngăn Xế
 #: source/blender/editors/space_action/action_data.c:561
 #, python-format
 msgid "Action '%s' will not be saved, create Fake User or Stash in NLA Stack to retain"
-msgstr "Hành động '%s' sẽ không được lưu. Duy trì nó bằng cách kiến tạo Người Dùng Giả hoặc Cất Giấu (stash) nó trong ngăn xếp NLA"
+msgstr "Hành động '%s' sẽ không được lưu. Duy trì nó bằng cách kiến tạo Người Dùng Giả hoặc Cất Giấu nó trong ngăn xếp NLA"
 
 #: source/blender/editors/space_action/action_edit.c:559
 #: source/blender/editors/space_action/action_edit.c:574
@@ -147285,7 +147285,7 @@ msgstr "Đường Dẫn Tập Tin:"
 
 #: source/blender/editors/space_clip/clip_buttons.c:459
 msgid "Track is locked"
-msgstr "Giám sát bị khóa"
+msgstr "Dấu giám sát bị khóa"
 
 #: source/blender/editors/space_clip/clip_buttons.c:547
 #: source/blender/editors/space_clip/clip_buttons.c:594
@@ -147379,15 +147379,15 @@ msgstr "%d x %d"
 #: source/blender/editors/space_clip/clip_buttons.c:801
 #, python-format
 msgid ", %d float channel(s)"
-msgstr ", %d (các) kênh float (số thực)"
+msgstr ", %d kênh số thực"
 
 #: source/blender/editors/space_clip/clip_buttons.c:804
 msgid ", RGBA float"
-msgstr ", RGBA float (số thực)"
+msgstr ", RGBA số thực"
 
 #: source/blender/editors/space_clip/clip_buttons.c:807
 msgid ", RGB float"
-msgstr ", RGB float (số thực)"
+msgstr ", RGB số thực"
 
 #: source/blender/editors/space_clip/clip_buttons.c:812
 msgid ", RGBA byte"
@@ -147422,7 +147422,7 @@ msgstr "định dạng của đoạn phim chưa được hỗ trợ"
 
 #: source/blender/editors/space_clip/clip_ops.c:206
 msgid "No files selected to be opened"
-msgstr "Chưa có tập tin nào được chọn để mở hết"
+msgstr "Chưa có tập tin nào được chọn để mở cả"
 
 #: source/blender/editors/space_clip/clip_ops.c:222
 #: source/blender/editors/space_image/image_ops.c:1271
@@ -147448,7 +147448,7 @@ msgstr "Không thể xóa đối tượng dùng để giám sát máy quay phim"
 
 #: source/blender/editors/space_clip/tracking_ops_detect.c:62
 msgid "Feature detection requires valid clip frame"
-msgstr "Thao tác phát hiện điểm đặc trưng đòi hỏi đoạn phim phải có khung hình hợp lệ, khả truy xuất"
+msgstr "Thao tác phát hiện điểm đặc trưng đòi hỏi đoạn phim phải có khung hình hợp lệ"
 
 #: source/blender/editors/space_clip/tracking_ops_orient.c:167
 msgid "At least one track with bundle should be selected to define origin position"
@@ -147504,7 +147504,7 @@ msgstr "Giám sát các dấu mốc đã chọn về phía trước một khung 
 
 #: source/blender/editors/space_file/asset_catalog_tree_view.cc:229
 msgid "Unassigned"
-msgstr "Chưa được Ấn Định"
+msgstr "Chưa Ấn Định"
 
 #: source/blender/editors/space_file/asset_catalog_tree_view.cc:393
 #: source/blender/editors/space_file/asset_catalog_tree_view.cc:596
@@ -147525,7 +147525,7 @@ msgstr "Di chuyển tài sản vào danh mục"
 
 #: source/blender/editors/space_file/asset_catalog_tree_view.cc:508
 msgid "Only assets from this current file can be moved between catalogs"
-msgstr "Chỉ có thể di chuyển các nội dung từ tập tin hiện tại này giữa các danh mục mà thôi"
+msgstr "Chỉ có thể di chuyển các tài sản từ tập tin hiện tại này giữa các danh mục mà thôi"
 
 #: source/blender/editors/space_file/asset_catalog_tree_view.cc:597
 msgid "to the top level of the tree"
@@ -147533,11 +147533,11 @@ msgstr "đến tầng cao nhất của cây"
 
 #: source/blender/editors/space_file/asset_catalog_tree_view.cc:640
 msgid "Move assets out of any catalog"
-msgstr "Di chuyển tài sản ra khỏi danh mục nào đó"
+msgstr "Di chuyển tài sản ra khỏi mọi danh mục"
 
 #: source/blender/editors/space_file/asset_catalog_tree_view.cc:641
 msgid "Move asset out of any catalog"
-msgstr "Di chuyển tài sản ra khỏi danh mục nào đó"
+msgstr "Di chuyển tài sản ra khỏi mọi danh mục"
 
 #: source/blender/editors/space_file/file_draw.c:92
 msgid "File path"
@@ -147670,7 +147670,7 @@ msgstr "Nội Suy:"
 
 #: source/blender/editors/space_graph/graph_buttons.c:392
 msgid "None for Enum/Boolean"
-msgstr "Không đối với Enum/Boolean"
+msgstr "Không Có đối với Enum/Boolean"
 
 #: source/blender/editors/space_graph/graph_buttons.c:425
 msgid "Key Frame"
@@ -147710,7 +147710,7 @@ msgstr "Cài Đặt Điều Vận:"
 
 #: source/blender/editors/space_graph/graph_buttons.c:1323
 msgid "Show in Drivers Editor"
-msgstr "Hiển Thị Trình Biên Soạn Điều Vận"
+msgstr "Hiển Thị trong Trình Biên Soạn Điều Vận"
 
 #: source/blender/editors/space_graph/graph_buttons.c:1378
 #: source/blender/editors/space_nla/nla_buttons.c:592
@@ -147803,7 +147803,7 @@ msgstr "Các Bộ Điều Chỉnh-F cũng có thể sinh tạo các đường co
 
 #: source/blender/editors/space_graph/graph_buttons.c:1065
 msgid "Add a Driver Variable to keep track of an input used by the driver"
-msgstr "Thêm một Biến Điều Vận (Driver Variable) để theo dõi đầu vào mà điều vận sử dụng"
+msgstr "Thêm một Biến Điều Vận để theo dõi đầu vào mà điều vận sử dụng"
 
 #: source/blender/editors/space_graph/graph_buttons.c:1137
 msgid "Invalid variable name, click here for details"
@@ -147852,7 +147852,7 @@ msgstr "Không thể thêm khung khóa vào Đường Cong-F đã lấy mẫu v�
 
 #: source/blender/editors/space_graph/graph_edit.c:355
 msgid "Active F-Curve is not editable"
-msgstr "Không thể biên soạn Đường Cong-F đang Hoạt Động"
+msgstr "Không thể biên soạn Đường Cong-F đang hoạt động"
 
 #: source/blender/editors/space_graph/graph_edit.c:358
 msgid "Remove F-Modifiers from F-Curve to add keyframes"
@@ -147911,12 +147911,12 @@ msgstr "Thiếu (các) thành phần %s%s%s trong xoay chiều Euler đối vớ
 #: source/blender/editors/space_graph/graph_edit.c:1815
 #, python-format
 msgid "XYZ rotations not equally keyed for ID='%s' and RNA-Path='%s'"
-msgstr "Các xoay chiều XYZ không được khóa hóa một cách tương đồng đối với Chỉ Danh ID='%s' và RNA-Path='%s'"
+msgstr "Các xoay chiều XYZ không được đặt khóa đồng đều đối với ID='%s' và Đường dẫn RNA='%s'"
 
 #: source/blender/editors/space_graph/graph_edit.c:2000
 #, python-format
 msgid "%d of %d rotation channels were filtered (see the Info window for details)"
-msgstr "%d của %d các kênh xoay chiều đã được thanh lọc (xin xem Cửa sổ thông tin để biết thêm chi tiết)"
+msgstr "%d trên %d kênh xoay chiều đã được thanh lọc (xin xem cửa sổ Thông Tin để biết thêm chi tiết)"
 
 #: source/blender/editors/space_graph/graph_edit.c:2010
 #, python-format
@@ -147933,7 +147933,7 @@ msgstr "Tiêu hao Đường Cong-F bằng cách chỉ định lượng đi lệc
 
 #: source/blender/editors/space_graph/graph_slider_ops.c:841
 msgid "Blend to Default Value"
-msgstr "Pha Trộn đến Giá Trí Mặc Định"
+msgstr "Pha Trộn về Giá Trị Mặc Định"
 
 #: source/blender/editors/space_graph/graph_utils.c:190
 msgid "There is no animation data to operate on"
@@ -148071,7 +148071,7 @@ msgstr "sẽ lưu %d hình ảnh vào %s"
 #: source/blender/editors/space_image/image_ops.c:2255
 #, python-format
 msgid "Saved %s"
-msgstr "Đã Lưu %s"
+msgstr "Đã lưu %s"
 
 #: source/blender/editors/space_image/image_ops.c:2342
 #, python-format
@@ -148138,7 +148138,7 @@ msgstr "Điểm Đỉnh:%s/%s | Cạnh:%s/%s | Mặt:%s/%s | Tam Giác:%s"
 #: source/blender/editors/space_info/info_stats.cc:573
 #, python-format
 msgid "Joints:%s/%s | Bones:%s/%s"
-msgstr "KhNối:%s/%s | Xương:%s/%s"
+msgstr "Khớp Nối:%s/%s | Xương:%s/%s"
 
 #: source/blender/editors/space_info/info_stats.cc:581
 #, python-format
@@ -148153,27 +148153,27 @@ msgstr "Xương:%s/%s"
 #: source/blender/editors/space_info/info_stats.cc:591
 #, python-format
 msgid "Layers:%s | Frames:%s | Strokes:%s | Points:%s"
-msgstr "TLớp:%s | KhHình:%s | Nét Vẽ:%s | Điểm:%s"
+msgstr "Tầng Lớp:%s | Khung Hình:%s | Nét Vẽ:%s | Điểm:%s"
 
 #: source/blender/editors/space_info/info_stats.cc:601
 #, python-format
 msgid "Verts:%s | Tris:%s"
-msgstr "Đỉnh:%s | TGiác:%s"
+msgstr "Điểm Đỉnh:%s | Tam Giác:%s"
 
 #: source/blender/editors/space_info/info_stats.cc:608
 #, python-format
 msgid "Verts:%s/%s | Faces:%s/%s"
-msgstr "Đỉnh:%s/%s | Mặt:%s/%s"
+msgstr "Điểm Đỉnh:%s/%s | Mặt:%s/%s"
 
 #: source/blender/editors/space_info/info_stats.cc:618
 #, python-format
 msgid "Verts:%s | Faces:%s | Tris:%s"
-msgstr "Điểm đỉnh:%s | Các Mặt:%s | Tam giác:%s"
+msgstr "Điểm Đỉnh:%s | Mặt:%s | Tam Giác:%s"
 
 #: source/blender/editors/space_info/info_stats.cc:625
 #, python-format
 msgid " | Objects:%s/%s"
-msgstr " | Đối tượng:%s/%s"
+msgstr " | Đối Tượng:%s/%s"
 
 #: source/blender/editors/space_info/info_stats.cc:655
 #, python-format
@@ -148208,11 +148208,11 @@ msgstr "Tên Dải đang Hoạt Động"
 
 #: source/blender/editors/space_nla/nla_channels.c:379
 msgid "No active AnimData block to use (select a data-block expander first or set the appropriate flags on an AnimData block)"
-msgstr "Không có khối Dữ Liệu Hoạt Họa nào đang hoạt động để sử dụng (chọn một trình mở rộng khối dữ liệu trước đã, hoặc sắp đặt các dấu cờ (flags) thích đáng cho một khối Dữ Liệu Hoạt Họa)"
+msgstr "Không có khối Dữ Liệu Hoạt Họa nào đang hoạt động để sử dụng (chọn một trình mở rộng khối dữ liệu trước đã, hoặc sắp đặt các dấu cờ thích đáng cho một khối Dữ Liệu Hoạt Họa)"
 
 #: source/blender/editors/space_nla/nla_channels.c:427
 msgid "Internal Error - AnimData block is not valid"
-msgstr "Lỗi nội bộ xảy ra - khối Dữ Liệu Hoạt Họa (AnimData) không hợp lệ"
+msgstr "Lỗi nội bộ xảy ra - khối Dữ Liệu Hoạt Họa không hợp lệ"
 
 #: source/blender/editors/space_nla/nla_channels.c:431
 msgid "Cannot push down actions while tweaking a strip's action, exit tweak mode first"
@@ -148269,7 +148269,7 @@ msgstr "Không thể tráo đổi các dải đã chọn vì chúng không khít
 #: source/blender/editors/space_outliner/outliner_tools.cc:2933
 #, python-format
 msgid "Action '%s' does not specify what data-blocks it can be used on (try setting the 'ID Root Type' setting from the data-blocks editor for this action to avoid future problems)"
-msgstr "Hành động '%s' không xác định nó có thể được sử dụng cho những khối dữ liệu nào (thử đặt 'ID Root Type' (Loại Gốc ID) trong trình biên soạn khối dữ liệu cho hành động này để tránh những vấn đề trong tương lai)"
+msgstr "Hành động '%s' không xác định nó có thể được sử dụng cho những khối dữ liệu nào (thử đặt 'Thể Loại Gốc ID' trong trình biên soạn khối dữ liệu cho hành động này để tránh những vấn đề trong tương lai)"
 
 #: source/blender/editors/space_nla/nla_edit.c:684
 #, python-format
@@ -148311,15 +148311,15 @@ msgstr "Đối Tượng Lớp Vẽ Lồng:"
 
 #: source/blender/editors/space_node/drawnode.cc:752
 msgid "Add Crypto Layer"
-msgstr "Thêm Tầng Bí Mật"
+msgstr "Thêm Tầng Cryptomatte"
 
 #: source/blender/editors/space_node/drawnode.cc:753
 msgid "Remove Crypto Layer"
-msgstr "Xóa Tầng Bí Mật"
+msgstr "Xóa Tầng Cryptomatte"
 
 #: source/blender/editors/space_node/drawnode.cc:800
 msgid "Matte ID:"
-msgstr "ID của Lớp Vẽ Lồng (Matte):"
+msgstr "ID của Lớp Vẽ Lồng:"
 
 #: source/blender/editors/space_node/drawnode.cc:884
 #: source/blender/nodes/shader/nodes/node_shader_tex_brick.cc:60
@@ -148333,7 +148333,7 @@ msgstr "Thể Loại Ổ Cắm chưa Xác Định"
 
 #: source/blender/editors/space_node/link_drag_search.cc:150
 msgid "Group Input "
-msgstr "Ngõ Vào Nhóm"
+msgstr "Đầu Vào Nhóm "
 
 #: source/blender/editors/space_node/node_add.cc:824
 msgid "NodeTree"
@@ -148392,7 +148392,7 @@ msgstr "Thể loại cây nút %s là thể loại chưa xác định"
 
 #: source/blender/editors/space_node/node_add.cc:389
 msgid "This node editor displays a custom (Python defined) node tree. Dropping node groups isn't supported for this"
-msgstr "Trình biên soạn này hiển thị một cây nút (định nghĩa bằng Python). Không hỗ trợ thả nhóm nút cho cái này."
+msgstr "Trình biên soạn nút này hiển thị một cây nút tùy chỉnh (được định nghĩa bằng Python). Không hỗ trợ thả nhóm nút vào cây này"
 
 #: source/blender/editors/space_node/node_draw.cc:807
 msgid " (Integer)"
@@ -148400,7 +148400,7 @@ msgstr " (Số Nguyên)"
 
 #: source/blender/editors/space_node/node_draw.cc:810
 msgid " (Float)"
-msgstr " (Số Thật)"
+msgstr " (Số Thực)"
 
 #: source/blender/editors/space_node/node_draw.cc:813
 msgid " (Vector)"
@@ -148448,7 +148448,7 @@ msgstr " (Bool)"
 
 #: source/blender/editors/space_node/node_draw.cc:819
 msgid " (String)"
-msgstr " (Xâu)"
+msgstr " (Chuỗi)"
 
 #: source/blender/editors/space_node/node_draw.cc:845
 msgid "Integer field"
@@ -148456,7 +148456,7 @@ msgstr "Trường số nguyên"
 
 #: source/blender/editors/space_node/node_draw.cc:848
 msgid "Float field"
-msgstr "Trường số thật"
+msgstr "Trường số thực"
 
 #: source/blender/editors/space_node/node_draw.cc:851
 msgid "Vector field"
@@ -148468,7 +148468,7 @@ msgstr "Trường Bool"
 
 #: source/blender/editors/space_node/node_draw.cc:857
 msgid "String field"
-msgstr "Trường xâu"
+msgstr "Trường chuỗi"
 
 #: source/blender/editors/space_node/node_draw.cc:860
 msgid "Color field"
@@ -148476,7 +148476,7 @@ msgstr "Trường màu"
 
 #: source/blender/editors/space_node/node_draw.cc:862
 msgid " based on:"
-msgstr " cơ sở:"
+msgstr " dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:880
 msgid "Empty Geometry"
@@ -148499,7 +148499,7 @@ msgstr "• Đám Mây Điểm: %s điểm"
 #: source/blender/editors/space_node/node_draw.cc:922
 #, python-format
 msgid "• Curve: %s splines"
-msgstr "• Đường Cong: %s mẫu cong"
+msgstr "• Đường Cong: %s chốt trục"
 
 #: source/blender/editors/space_node/node_draw.cc:932
 #, python-format
@@ -148513,7 +148513,7 @@ msgstr "• Thể Tích"
 #: source/blender/editors/space_node/node_draw.cc:947
 #, python-format
 msgid "• Edit Curves: %s, %s"
-msgstr "• Biên Tập Đường Cong: %s, %s"
+msgstr "• Biên Soạn Đường Cong: %s, %s"
 
 #: source/blender/editors/space_node/node_draw.cc:948
 msgid "positions"
@@ -148533,7 +148533,7 @@ msgstr "không có ma trận"
 
 #: source/blender/editors/space_node/node_draw.cc:965
 msgid "Supported: All Types"
-msgstr "Được Hỗ Trợ: Hết Loại"
+msgstr "Được Hỗ Trợ: Toàn Bộ các Kiểu"
 
 #: source/blender/editors/space_node/node_draw.cc:969
 msgid "Supported: "
@@ -148553,7 +148553,7 @@ msgstr "đọc"
 
 #: source/blender/editors/space_node/node_draw.cc:1792
 msgid "write"
-msgstr "viết"
+msgstr "ghi"
 
 #: source/blender/editors/space_node/node_draw.cc:1795
 msgid "remove"
@@ -148565,7 +148565,7 @@ msgstr "Các thuộc tính được đặt tên này được sử dụng nội 
 
 #: source/blender/editors/space_node/node_draw.cc:1904
 msgid "The execution time from the node tree's latest evaluation. For frame and group nodes, the time for all sub-nodes"
-msgstr "Thời gian thực hiện từ lần đánh giá gần đây nhất của cây nút. Đối với các nút khung hình và nút nhóm là thời gian cho toàn bộ các nút thứ"
+msgstr "Thời gian thực hiện từ lần tính toán gần đây nhất của cây nút. Đối với các nút đóng khung và nút nhóm là thời gian cho toàn bộ các nút con"
 
 #: source/blender/editors/space_node/node_edit.cc:2306
 msgid "Clipboard is empty"
@@ -148630,7 +148630,7 @@ msgstr "NCT: kéo đường kết nối nút, NCP: hủy"
 
 #: source/blender/editors/space_node/node_templates.cc:689
 msgid "Disconnect"
-msgstr "Ngắt mạch"
+msgstr "Ngắt Kết Nối"
 
 #: source/blender/editors/space_node/node_templates.cc:837
 msgid "Dependency Loop"
@@ -148662,7 +148662,7 @@ msgstr "Không có bộ sưu tập đang hoạt động"
 
 #: source/blender/editors/space_outliner/outliner_collections.cc:612
 msgid "Can't duplicate the master collection"
-msgstr "Không thể sao chép bộ sưu tập chủ (master)"
+msgstr "Không thể nhân đôi bộ sưu tập chủ"
 
 #: source/blender/editors/space_outliner/outliner_collections.cc:617
 msgid "Could not find a valid parent collection for the new duplicate, it won't be linked to any view layer"
@@ -148679,7 +148679,7 @@ msgstr "Không thể thêm nhãn màu vào bộ sưu tập liên kết"
 #: source/blender/editors/space_outliner/outliner_collections.cc:381
 #, python-format
 msgid "Cannot delete collection '%s', it is either a linked one used by other linked scenes/collections, or a library override one"
-msgstr "Không thể xóa bộ sưu tập '%s' được vì nó hoặc là một vật kết nối sử dụng bởi các cảnh / bộ sưu tập liên kết khác, hoặc là một thư viện vượt quyền"
+msgstr "Không thể xóa bộ sưu tập '%s' được vì nó hoặc là một bộ sưu tập kết nối được sử dụng bởi các cảnh/bộ sưu tập kết nối khác, hoặc là một bộ sưu tập vượt quyền thư viện"
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.cc:892
 msgid "Reorder"
@@ -148739,11 +148739,11 @@ msgstr "Di chuyển vào trong bộ sưu tập (Ctrl để kết nối)"
 
 #: source/blender/editors/space_outliner/outliner_dragdrop.cc:391
 msgid "Can't edit library linked or non-editable override object(s)"
-msgstr "Không thể biện tập đối tượng được thư viện liên kết hay vượt quyền không thể biên tập"
+msgstr "Không thể biên soạn (các) đối tượng kết nối thư viện hoặc vượt quyền không thể biên soạn"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1134
 msgid "Use view layer for rendering"
-msgstr "Sử dụng Tầng Góc Nhìn để kết xuất"
+msgstr "Sử dụng tầng góc nhìn để kết xuất"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1170
 msgid ""
@@ -148829,7 +148829,7 @@ msgid ""
 "* Ctrl to isolate collection\n"
 "* Shift to set inside collections"
 msgstr ""
-"Các đối tượng trong bộ sưu tập chỉ đóng góp gián tiếp (thông qua bóng đổ và phản chiếu) trong tầng góc nhìn\n"
+"Các đối tượng trong bộ sưu tập chỉ đóng góp gián tiếp (thông qua bóng đổ và phản quang) trong tầng góc nhìn\n"
 "* Giữ Ctrl để cô lập bộ sưu tập\n"
 "* Giữ Shift để đặt cho các bộ sưu tập bên trong"
 
@@ -148893,7 +148893,7 @@ msgstr ""
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:2206
 msgid "Can't edit library or non-editable override data"
-msgstr "Không thể biên tập dữ liệu thư viện hoặc đồ vượt quyền không thể biên tập"
+msgstr "Không thể biên soạn dữ liệu thư viện hoặc dữ liệu vượt quyền không thể biên soạn"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:822
 #: source/blender/io/collada/AnimationImporter.cpp:233
@@ -148930,7 +148930,7 @@ msgstr "Không thể biên soạn tên của một khối dữ liệu vượt qu
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:328
 msgid "Cannot edit name of master collection"
-msgstr "Không thể biên soạn tên của bộ sưu tập chủ (master)"
+msgstr "Không thể biên soạn tên của bộ sưu tập chủ"
 
 #: source/blender/editors/space_outliner/outliner_edit.cc:336
 msgid "Cannot edit the path of an indirectly linked library"
@@ -149043,7 +149043,7 @@ msgstr "Lựa chọn lẫn lộn"
 #: source/blender/editors/space_outliner/outliner_tools.cc:247
 #, python-format
 msgid "Cannot unlink material '%s'. It's not clear which object or object-data it should be unlinked from, there's no object or object-data as parent in the Outliner tree"
-msgstr "Không thể ngắt kết nối nguyên vật liệu '%s' được. Không rõ đối tượng hoặc dữ liệu đối tượng nào là cái nên được ngắt liên kết cả, vì không có đối tượng hoặc dữ liệu đối tượng nào là phụ huynh trong cây Mục Lục (Outliner) cả"
+msgstr "Không thể ngắt kết nối nguyên vật liệu '%s' được. Không rõ đối tượng hoặc dữ liệu đối tượng nào là cái nên được ngắt liên kết cả, vì không có đối tượng hoặc dữ liệu đối tượng nào là phụ huynh trong cây Mục Lục"
 
 #: source/blender/editors/space_outliner/outliner_tools.cc:1053
 #, python-format
@@ -149067,7 +149067,7 @@ msgstr "Không thể kiến tạo trường hợp vượt quyền thư viện t�
 #: source/blender/editors/space_outliner/outliner_tools.cc:1305
 #, python-format
 msgid "Cannot clear embedded library override id '%s', only overrides of real data-blocks can be directly deleted"
-msgstr "Không thể xóa đồ vượt quyền thư viện được nhét có id '%s', chỉ đồ vượt quyền của khối dữ liệu thật được xóa trực tiếp"
+msgstr "Không thể xóa vượt quyền thư viện nhúng có id '%s', chỉ những vượt quyền của các khối dữ liệu thực mới có thể bị xóa trực tiếp"
 
 #: source/blender/editors/space_outliner/tree/tree_display_libraries.cc:141
 #: source/blender/editors/space_outliner/tree/tree_display_override_library_hierarchies.cc:42
@@ -149088,7 +149088,7 @@ msgstr "Thiếu thư viện"
 
 #: source/blender/editors/space_outliner/tree/tree_element_overrides.cc:73
 msgid "This override data-block is not needed anymore, but was detected as user-edited"
-msgstr "Khối dữ liệu vượt quyền này không còn cần đến nữa, song nó đã được phát hiện do người dùng chỉnh sửa"
+msgstr "Khối dữ liệu vượt quyền này không còn cần đến nữa, song nó được phát hiện là đã bị người dùng chỉnh sửa"
 
 #: source/blender/editors/space_outliner/tree/tree_element_overrides.cc:77
 msgid "This override data-block is unused"
@@ -149116,47 +149116,47 @@ msgstr "Không thể tái nạp với các thao tác mô thái đang hoạt đ�
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1484
 msgid "Add a crossfade transition to the sequencer"
-msgstr "Thêm một truyền phai vào trình phối hình"
+msgstr "Thêm một chuyển tiếp hòa mờ vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1486
 msgid "Add an add effect strip to the sequencer"
-msgstr "Thêm một đoạn hiệu ứng cộng vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng cộng vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1488
 msgid "Add a subtract effect strip to the sequencer"
-msgstr "Thêm một đoạn hiệu ứng trừ vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng trừ vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1490
 msgid "Add an alpha over effect strip to the sequencer"
-msgstr "Thêm một đoạn hiệu ứng độ đục trên vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng độ đục trên vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1492
 msgid "Add an alpha under effect strip to the sequencer"
-msgstr "Thêm một đoạn hiệu ứng độ đục dưới vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng độ đục dưới vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1494
 msgid "Add a gamma cross transition to the sequencer"
-msgstr "Thêm một truyền phai gama vào trình phối hình"
+msgstr "Thêm một chuyển tiếp hòa mờ gamma vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1496
 msgid "Add a multiply effect strip to the sequencer"
-msgstr "Thêm một đoạn hiệu ứng nhân vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng nhân vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1498
 msgid "Add an alpha over drop effect strip to the sequencer"
-msgstr "Thêm một đoạn hiệu ứng thả xuồng độ đục trên vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng thả độ đục trên vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1500
 msgid "Add a wipe transition to the sequencer"
-msgstr "Thêm một truyền lau trình phối hình"
+msgstr "Thêm một chuyển tiếp gạt vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1502
 msgid "Add a glow effect strip to the sequencer"
-msgstr "Thêm một hiệu ứng hào quang vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng hào quang vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1504
 msgid "Add a transform effect strip to the sequencer"
-msgstr "Thêm một hiệu ứng biến hóa vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng biến hóa vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1506
 msgid "Add a color strip to the sequencer"
@@ -149164,11 +149164,11 @@ msgstr "Thêm một dải màu sắc vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1508
 msgid "Add a speed effect strip to the sequencer"
-msgstr "Thêm một hiệu ứng tốc độ vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng tốc độ vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1510
 msgid "Add a multicam selector effect strip to the sequencer"
-msgstr "Thêm một dải hiệu ứng Trình Chọn Đa Máy Quay vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng trình chọn đa máy quay vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1512
 msgid "Add an adjustment layer effect strip to the sequencer"
@@ -149176,7 +149176,7 @@ msgstr "Thêm một dải hiệu ứng tầng lớp điều chỉnh vào trình 
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1514
 msgid "Add a gaussian blur effect strip to the sequencer"
-msgstr "Thêm một đoạn hiệu ứng mờ hóa Gauss vào trình phối hình"
+msgstr "Thêm một dải hiệu ứng nhòe mờ Gauss vào trình phối hình"
 
 #: source/blender/editors/space_sequencer/sequencer_add.c:1516
 msgid "Add a text strip to the sequencer"
@@ -150330,7 +150330,7 @@ msgstr "Đang kiểm tra sự hợp lệ của tập tin .blend hiện tại *SA
 
 #: source/blender/editors/undo/ed_undo.c:555
 msgid "Undo disabled at startup in background-mode (call `ed.undo_push()` to explicitly initialize the undo-system)"
-msgstr "Tắt tính năng hủy bước khi khởi động trong chế độ nền (gọi `ed.undo_push()` để trực tiếp khởi động hệ thống hủy bước)"
+msgstr "Tắt tính năng hoàn tác khi khởi động trong chế độ nền sau (gọi `ed.undo_push()` [ed.đưa vào danh sách hoàn tác] để khởi tạo hệ thống hoàn tác một cách tường minh)"
 
 #: source/blender/editors/util/ed_draw.c:434
 msgid "[E] - Disable overshoot"
@@ -150342,7 +150342,7 @@ msgstr "[E] - Bật cường điệu hóa"
 
 #: source/blender/editors/util/ed_draw.c:441
 msgid "Overshoot disabled"
-msgstr "Cường điệu hóa bị tắt mất rồi"
+msgstr "Cường điệu hóa đã bị tắt"
 
 #: source/blender/editors/util/ed_draw.c:445
 msgid "[Shift] - Precision active"
@@ -150350,15 +150350,15 @@ msgstr "[Shift] - Độ chính xác hoạt động"
 
 #: source/blender/editors/util/ed_draw.c:448
 msgid "Shift - Hold for precision"
-msgstr "Shift - Bấm cho độ chính xác"
+msgstr "Shift - Giữ để có độ chính xác"
 
 #: source/blender/editors/util/ed_draw.c:452
 msgid "[Ctrl] - Increments active"
-msgstr "[Ctrl] - Các bươc hoạt động"
+msgstr "[Ctrl] - Gia lượng đang hoạt động"
 
 #: source/blender/editors/util/ed_draw.c:455
 msgid "Ctrl - Hold for 10% increments"
-msgstr "Ctrl - Bấm cho bước 10%"
+msgstr "Ctrl - Giữ để có gia lượng 10%"
 
 #: source/blender/editors/util/ed_util.c:367
 msgid "Unpack File"
@@ -150390,7 +150390,7 @@ msgstr "Viết Đè Lên %s"
 
 #: source/blender/editors/util/ed_util_ops.cc:56
 msgid "Can't edit previews of overridden library data"
-msgstr "Không thể biên tập duyệt trước của dữ liệu thư viện được vượt quyền"
+msgstr "Không thể biên soạn duyệt trước của dữ liệu thư viện bị vượt quyền"
 
 #: source/blender/editors/util/ed_util_ops.cc:60
 msgid "Data-block does not support previews"
@@ -150398,12 +150398,12 @@ msgstr "Khối dữ liệu không hỗ trợ tính năng duyệt trước"
 
 #: source/blender/editors/util/ed_util_ops.cc:120
 msgid "Can't generate automatic preview for node group"
-msgstr "Không thể chế tạo một duyệt trước tự động cho nhóm nút"
+msgstr "Không thể tạo duyệt trước tự động cho nhóm nút"
 
 #: source/blender/editors/util/ed_util_ops.cc:223
 #: source/blender/editors/util/ed_util_ops.cc:272
 msgid "Incorrect context for running data-block fake user toggling"
-msgstr "Ngữ cảnh bật/tắt người dùng giả cho khối dữ liệu đang thi hành là ngữ cảnh không đúng"
+msgstr "Ngữ cảnh không đúng để thi hành bật tắt người dùng giả cho khối dữ liệu"
 
 #: source/blender/editors/util/ed_util_ops.cc:232
 msgid "Data-block type does not support fake user"
@@ -150419,7 +150419,7 @@ msgstr "Điểm Đỉnh UV"
 
 #: source/blender/editors/uvedit/uvedit_select.c:3133
 msgid "Cannot split selection when sync selection is enabled"
-msgstr "Không thể phân tách lựa chọn trong khi 'đồng bộ hóa lựa chọn' (sync selection) được bật"
+msgstr "Không thể phân tách lựa chọn trong khi 'đồng bộ hóa lựa chọn' được bật"
 
 #: source/blender/editors/uvedit/uvedit_select.c:4183
 msgid "Pinned vertices can be selected in Vertex Mode only"
@@ -150453,12 +150453,12 @@ msgstr "Bộ điều chỉnh Bề Mặt Phân Hóa phải ở vị trí đầu t
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.c:2034
 msgid "Unwrap could not solve any island(s), edge seams may need to be added"
-msgstr "Gỡ gói không thể giải nghiệm với bất cứ hải đảo nào, có thể cần phải cho thêm các cạnh đường khâu vào"
+msgstr "Mở gói không thể giải nghiệm với bất cứ hải đảo nào, có thể cần phải cho thêm các cạnh đường khâu vào"
 
 #: source/blender/editors/uvedit/uvedit_unwrap_ops.c:2039
 #, python-format
 msgid "Unwrap failed to solve %d of %d island(s), edge seams may need to be added"
-msgstr "Gỡ gói bị thất bại khi giải nghiệm %d trong số %d hải đảo, có thể cần phải cho thêm các cạnh đường khâu vào"
+msgstr "Mở gói bị thất bại khi giải nghiệm %d trong số %d hải đảo, có thể cần phải cho thêm các cạnh đường khâu vào"
 
 #: source/blender/freestyle/intern/blender_interface/FRS_freestyle.cpp:277
 msgid "Freestyle: Mesh loading"
@@ -150495,15 +150495,15 @@ msgstr "Phong Bao của Xương"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencilbuild.c:836
 msgid "Weight Output"
-msgstr "Trọng Lượng Đầu Ra"
+msgstr "Đầu Ra Trọng Số"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillength.c:279
 msgid "Random Offset Start"
-msgstr "Bắt Đầu Nới Ngẫu Nhiên"
+msgstr "Bắt Đầu Dịch Chuyển Ngẫu Nhiên"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillength.c:280
 msgid "Random Offset End"
-msgstr "Kết Thúc Nới Ngẫu Nhiên"
+msgstr "Kết Thúc Dịch Chuyển Ngẫu Nhiên"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillength.c:321
 msgid "Curvature"
@@ -150511,7 +150511,7 @@ msgstr "Độ Cong"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillength.c:348
 msgid "Random Offsets"
-msgstr "Dịch Ngẫu Nhiên"
+msgstr "Dịch Chuyển Ngẫu Nhiên"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillineart.c:358
 msgid "Illumination Filtering"
@@ -150607,7 +150607,7 @@ msgstr "Hướng Tới Máy Quay Phim Tùy Chỉnh"
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillineart.c:657
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillineart.c:695
 msgid "Cached from the first line art modifier"
-msgstr "Được chứa lại từ bộ điều chỉnh nghệ thuật đường đầu tiên"
+msgstr "Được lưu đệm từ bộ điều chỉnh mỹ thuật đường nét đầu tiên"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillineart.c:498
 msgid "Object is not in front"
@@ -150619,7 +150619,7 @@ msgstr "Bộ điều chỉnh có dữ liệu đã được nướng"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillineart.c:758
 msgid "Object is shown in front"
-msgstr "Các đối tượng sẽ được hiển thị ở đằng trước"
+msgstr "Đối tượng được hiển thị ở phía trước"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillineart.c:774
 msgid "Edge Types"
@@ -150643,7 +150643,7 @@ msgstr "Giao Cắt"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillineart.c:798
 msgid "Vertex Weight Transfer"
-msgstr "Thuyên Chuyển Trọng Lượng Điểm Đỉnh"
+msgstr "Thuyên Chuyển Trọng Số Điểm Đỉnh"
 
 #: source/blender/gpencil_modifiers/intern/MOD_gpencillineart.c:800
 msgid "Composition"
@@ -150667,7 +150667,7 @@ msgstr "DịchThờiGian"
 
 #: source/blender/gpencil_modifiers/intern/lineart/lineart_ops.c:427
 msgid "All line art objects are now cleared"
-msgstr "Đã xóa hết đối tượng đường nét"
+msgstr "Toàn bộ các đối tượng mỹ thuật đường nét đã được xóa"
 
 #: source/blender/imbuf/intern/thumbs_font.c:21
 msgid "AaBbCc"
@@ -150715,7 +150715,7 @@ msgstr "Không có thao tác vượt quyền mới nào được kiến tạo c�
 
 #: source/blender/makesrna/intern/rna_ID.c:898
 msgid "Override operation cannot be removed"
-msgstr "Không thể xóa thao tác Vượt Quyền được"
+msgstr "Không thể xóa thao tác vượt quyền được"
 
 #: source/blender/makesrna/intern/rna_ID.c:1053
 msgid "Index out of range"
@@ -150749,23 +150749,23 @@ msgstr "%s không tương thích với tùy chọn %s 'refresh'"
 
 #: source/blender/makesrna/intern/rna_access.c:1924
 msgid "This property is for internal use only and can't be edited"
-msgstr "Tính chất này chỉ dành cho sử dụng nội bộ và không thể biên tập"
+msgstr "Tính chất này chỉ dành cho sử dụng nội bộ và không thể biên soạn"
 
 #: source/blender/makesrna/intern/rna_access.c:1949
 msgid "Can't edit this property from an override data-block"
-msgstr "Không thể biên tập tính chất này từ một khối dữ liệu vượt quyền"
+msgstr "Không thể biên soạn tính chất này từ một khối dữ liệu vượt quyền"
 
 #: source/blender/makesrna/intern/rna_access.c:1955
 msgid "Can't edit this property from a system override data-block"
-msgstr "Không thể biên tập đặc tính này từ một khối dữ liệu đồ vượt quyền hệ thống"
+msgstr "Không thể biên soạn tính chất này từ một khối dữ liệu vượt quyền hệ thống"
 
 #: source/blender/makesrna/intern/rna_access.c:4387
 msgid "Only boolean, int float and enum properties supported"
-msgstr "Chỉ hỗ trợ các tính chất kiểu boolean, số nguyên, số thực và liệt kê"
+msgstr "Chỉ hỗ trợ các tính chất kiểu bool, số nguyên, số thực và liệt kê"
 
 #: source/blender/makesrna/intern/rna_access.c:4473
 msgid "Only boolean, int and float properties supported"
-msgstr "Chỉ hỗ trợ các tính chất kiểu bool, int, float mà thôi"
+msgstr "Chỉ hỗ trợ các tính chất kiểu bool, số nguyên và số thực mà thôi"
 
 #: source/blender/makesrna/intern/rna_access.c:963
 #, python-format
@@ -150842,7 +150842,7 @@ msgstr "Không tìm thấy dấu mốc lịch trình thời gian '%s' trong hàn
 
 #: source/blender/makesrna/intern/rna_action_api.c:30
 msgid "Only armature objects are supported"
-msgstr "Duy các đối tượng khung rối là được hỗ trợ mà thôi"
+msgstr "Chỉ hỗ trợ các đối tượng khung rối mà thôi"
 
 #: source/blender/makesrna/intern/rna_animation.c:523
 msgid "Keying set path could not be added"
@@ -150890,17 +150890,17 @@ msgstr "Bộ khóa gắn sẵn không đầy đủ, hình như thiếu thông ti
 #: source/blender/makesrna/intern/rna_armature.c:104
 #, python-format
 msgid "Armature '%s' not in edit mode, cannot add an editbone"
-msgstr "Khung Rối '%s' không ở trong Chế Độ Biên Soạn, không thể thêm một xương biên soạn"
+msgstr "Khung rối '%s' không ở trong chế độ biên soạn, không thể thêm một xương biên soạn"
 
 #: source/blender/makesrna/intern/rna_armature.c:119
 #, python-format
 msgid "Armature '%s' not in edit mode, cannot remove an editbone"
-msgstr "Khung Rối '%s' không ở trong Chế Độ Biên Soạn, không thể xóa một xương biên soạn"
+msgstr "Khung rối '%s' không ở trong chế độ biên soạn, không thể xóa một xương biên soạn"
 
 #: source/blender/makesrna/intern/rna_armature.c:127
 #, python-format
 msgid "Armature '%s' does not contain bone '%s'"
-msgstr "Khung Rối '%s' không có chứa xương '%s'"
+msgstr "Khung rối '%s' không có chứa xương '%s'"
 
 #: source/blender/makesrna/intern/rna_asset.c:87
 #, python-format
@@ -150924,11 +150924,11 @@ msgstr "Không tìm thấy tầng lớp '%s' trong đối tượng '%s'"
 #: source/blender/makesrna/intern/rna_cachefile.c:132
 #, python-format
 msgid "Cannot add a layer to CacheFile '%s'"
-msgstr "Không thể cho thêm một tầng lớp vào Tập Tin Bộ Nhớ Đệm (CacheFile) '%s' được"
+msgstr "Không thể cho thêm một tầng lớp vào Tập Tin Bộ Nhớ Đệm '%s' được"
 
 #: source/blender/makesrna/intern/rna_camera.c:97
 msgid "Background image cannot be removed"
-msgstr "Hình ảnh nền không thể xóa được"
+msgstr "Không thể xóa hình ảnh nền sau được"
 
 #: source/blender/makesrna/intern/rna_collection.c:87
 #: source/blender/makesrna/intern/rna_collection.c:92
@@ -150941,12 +150941,12 @@ msgstr "Bộ sưu tập '%s' không phải là một ID gốc"
 #: source/blender/makesrna/intern/rna_collection.c:97
 #, python-format
 msgid "Could not (un)link the object '%s' because the collection '%s' is overridden"
-msgstr "Không thể (gỡ) liên kết cho đối tượng '%s' vì sưu tập '%s' được vượt quyền."
+msgstr "Không thể (gỡ) liên kết cho đối tượng '%s' vì bộ sưu tập '%s' bị vượt quyền"
 
 #: source/blender/makesrna/intern/rna_collection.c:105
 #, python-format
 msgid "Could not (un)link the object '%s' because the collection '%s' is linked"
-msgstr "Không thể (gỡ) liên kết cho đối tượng '%s' vì sưu tập '%s' được liên kết."
+msgstr "Không thể (gỡ) liên kết cho đối tượng '%s' vì bộ sưu tập '%s' được liên kết"
 
 #: source/blender/makesrna/intern/rna_collection.c:124
 #, python-format
@@ -150961,12 +150961,12 @@ msgstr "Đối tượng '%s' không tồn tại trong bộ sưu tập '%s'"
 #: source/blender/makesrna/intern/rna_collection.c:244
 #, python-format
 msgid "Could not (un)link the collection '%s' because the collection '%s' is overridden"
-msgstr "Không thể (gỡ) liên kết cho sưu tập '%s' vì sưu tập '%s' bị vượt quyền."
+msgstr "Không thể (gỡ) liên kết cho bộ sưu tập '%s' vì bộ sưu tập '%s' bị vượt quyền"
 
 #: source/blender/makesrna/intern/rna_collection.c:252
 #, python-format
 msgid "Could not (un)link the collection '%s' because the collection '%s' is linked"
-msgstr "Không thể (gỡ) liên kết cho sưu tập '%s' vì sưu tập '%s' được liên kết."
+msgstr "Không thể (gỡ) liên kết cho bộ sưu tập '%s' vì bộ sưu tập '%s' được liên kết"
 
 #: source/blender/makesrna/intern/rna_collection.c:271
 #, python-format
@@ -151011,7 +151011,7 @@ msgstr "Gia Giảm Tốc (theo cường độ)"
 #: source/blender/makesrna/intern/rna_curve.c:107
 msgctxt "Action"
 msgid "Dynamic Effects"
-msgstr "Các Hiệu Ứng Năng Động"
+msgstr "Các Hiệu Ứng Động"
 
 #: source/blender/makesrna/intern/rna_curve.c:647
 msgid "Bezier spline cannot have points added"
@@ -151019,7 +151019,7 @@ msgstr "Không thể cộng thêm điểm vào chốt trục Bézier"
 
 #: source/blender/makesrna/intern/rna_curve.c:666
 msgid "Only Bezier splines can be added"
-msgstr "Chỉ có thể thêm các spline Bézier"
+msgstr "Chỉ có thể thêm các chốt trục Bézier"
 
 #: source/blender/makesrna/intern/rna_curve.c:716
 #, python-format
@@ -151032,7 +151032,7 @@ msgstr "Không thể loại bỏ điểm của đường dẫn"
 
 #: source/blender/makesrna/intern/rna_curveprofile.c:101
 msgid "CurveProfile table not initialized, call initialize()"
-msgstr "Bảng CurveProfile [tiết diện đường cong] chưa được khởi tạo. Hãy gọi initialize() [kích hoạt]"
+msgstr "Bảng CurveProfile [Tiết Diện Đường Cong] chưa được khởi tạo. Hãy gọi initialize() [khởi động]"
 
 #: source/blender/makesrna/intern/rna_depsgraph.c:280
 #: source/blender/makesrna/intern/rna_layer.c:211
@@ -151081,11 +151081,11 @@ msgstr "Đường Cong-F không có các điểm lấy mẫu"
 #: source/blender/makesrna/intern/rna_fcurve_api.c:53
 #, python-format
 msgid "Invalid frame range (%d - %d)"
-msgstr "Phạm vi khung hình không hợp lệ: (%d-%d)"
+msgstr "Phạm vi khung hình không hợp lệ (%d - %d)"
 
 #: source/blender/makesrna/intern/rna_gpencil.c:774
 msgid "GPencilStrokePoints.pop: index out of range"
-msgstr "GPencilStrokePoints.pop [xóa điểm của nét Bút Chì Dầu]: chỉ số nằm ngoài phạm vi"
+msgstr "GPencilStrokePoints.pop: chỉ số nằm ngoài phạm vi"
 
 #: source/blender/makesrna/intern/rna_gpencil.c:840
 #: source/blender/makesrna/intern/rna_gpencil.c:866
@@ -151095,12 +151095,12 @@ msgstr "Các Nhóm: Không có nhóm nào cho nét này"
 #: source/blender/makesrna/intern/rna_gpencil.c:845
 #: source/blender/makesrna/intern/rna_gpencil.c:871
 msgid "GPencilStrokePoints: index out of range"
-msgstr "GPencilStrokePoints: [Điểm Nét Vẽ Bút Chì Dầu] chỉ số nằm ngoài phạm vi"
+msgstr "GPencilStrokePoints: chỉ số nằm ngoài phạm vi"
 
 #: source/blender/makesrna/intern/rna_gpencil.c:899
 #: source/blender/makesrna/intern/rna_gpencil.c:919
 msgid "Stroke not found in grease pencil frame"
-msgstr "Không tìm thấy nét vẽ trong khung hình Bút Chì Dầu"
+msgstr "Không tìm thấy nét vẽ trong khung hình bút chì dầu"
 
 #: source/blender/makesrna/intern/rna_gpencil.c:1008
 msgid "Frame not found in grease pencil layer"
@@ -151109,7 +151109,7 @@ msgstr "Không tìm thấy khung hình trong tầng lớp bút chì dầu"
 #: source/blender/makesrna/intern/rna_gpencil.c:1046
 #: source/blender/makesrna/intern/rna_gpencil.c:1063
 msgid "Layer not found in grease pencil data"
-msgstr "Không tìm thấy tầng lớp trong dữ liệu Bút Chì Dầu"
+msgstr "Không tìm thấy tầng lớp trong dữ liệu bút chì dầu"
 
 #: source/blender/makesrna/intern/rna_gpencil.c:1093
 msgid "Mask not found in mask list"
@@ -151166,7 +151166,7 @@ msgstr "Khóa"
 #: source/blender/makesrna/intern/rna_layer.c:88
 #, python-format
 msgid "ViewLayer '%s' does not contain object '%s'"
-msgstr "Tầng góc nhìn '%s' không có chứa đối tượng '%s' (đối tượng không nằm trong tầng góc nhìn)"
+msgstr "Tầng Góc Nhìn '%s' không có chứa đối tượng '%s'"
 
 #: source/blender/makesrna/intern/rna_linestyle.c:380
 msgid "Failed to add the color modifier"
@@ -151233,12 +151233,12 @@ msgstr "%s '%s' đang ở ngoài cơ sở dữ liệu chính và không thể x�
 #: source/blender/makesrna/intern/rna_main_api.c:142
 #, python-format
 msgid "%s '%s' must have zero users to be removed, found %d (try with do_unlink=True parameter)"
-msgstr "%s '%s' nhất định phải không có người dùng nào mới có thể xóa được, song tìm thấy %d (thử đặt tham số do_unlink=True (Đúng) nhé)"
+msgstr "%s '%s' nhất định phải không có người dùng nào mới có thể xóa được, song tìm thấy %d (thử với tham số do_unlink=True)"
 
 #: source/blender/makesrna/intern/rna_main_api.c:203
 #, python-format
 msgid "Scene '%s' is the last local one, cannot be removed"
-msgstr "Cảnh '%s' là cảnh nội tại cuối cùng, không thể xóa được"
+msgstr "Cảnh '%s' là cảnh cục bộ cuối cùng, không thể xóa được"
 
 #: source/blender/makesrna/intern/rna_main_api.c:233
 #, python-format
@@ -151247,21 +151247,21 @@ msgstr "Loại ID '%s' là loại không hợp lệ cho một đối tượng"
 
 #: source/blender/makesrna/intern/rna_mask.c:547
 msgid "Mask layer not found for given spline"
-msgstr "Không tìm thấy tầng Màn Chắn Lọc cho chốt trục đã cho"
+msgstr "Không tìm thấy tầng màn chắn lọc cho chốt trục đã cho"
 
 #: source/blender/makesrna/intern/rna_mask.c:552
 msgid "Point is not found in given spline"
-msgstr "Không tìm thấy điểm (point) trên chốt trục đã cho"
+msgstr "Không tìm thấy điểm trên chốt trục đã cho"
 
 #: source/blender/makesrna/intern/rna_mask.c:400
 #, python-format
 msgid "Mask layer '%s' not found in mask '%s'"
-msgstr "Không tìm thấy tầng Màn Chắn Lọc '%s' trong màn chắn lọc '%s'"
+msgstr "Không tìm thấy tầng màn chắn lọc '%s' trong màn chắn lọc '%s'"
 
 #: source/blender/makesrna/intern/rna_mask.c:442
 #, python-format
 msgid "Mask layer '%s' does not contain spline given"
-msgstr "Tầng Màn Chắn Lọc '%s' không chứa chốt trục đã cho"
+msgstr "Tầng màn chắn lọc '%s' không chứa chốt trục đã cho"
 
 #: source/blender/makesrna/intern/rna_material.c:255
 msgid "Mtex not found for this type"
@@ -151280,15 +151280,15 @@ msgstr "Chỉ số %d không hợp lệ"
 
 #: source/blender/makesrna/intern/rna_mesh.c:1092
 msgid "Currently only single face map layers are supported"
-msgstr "Hiện tại chỉ hỗ trợ tầng lớp bản đồ mặt đơn"
+msgstr "Hiện tại chỉ hỗ trợ các tầng lớp ánh xạ mặt đơn lẻ mà thôi"
 
 #: source/blender/makesrna/intern/rna_mesh.c:1120
 msgid "Face map not in mesh"
-msgstr "Bản đồ mặt không ở trong mạng lưới"
+msgstr "Ánh xạ mặt không nằm trong khung lưới"
 
 #: source/blender/makesrna/intern/rna_mesh.c:1127
 msgid "Error removing face map"
-msgstr "Sai lầm xóa bản đồ mặt"
+msgstr "Lỗi khi xóa ánh xạ mặt"
 
 #: source/blender/makesrna/intern/rna_mesh.c:1611
 #, python-format
@@ -151298,7 +151298,7 @@ msgstr "Không tìm thấy màu điểm đỉnh '%s'"
 #: source/blender/makesrna/intern/rna_mesh.c:1639
 #, python-format
 msgid "Sculpt vertex color '%s' not found"
-msgstr "Không tìm được màu đỉnh khắc '%s'"
+msgstr "Không tìm thấy màu điểm đỉnh điêu khắc '%s'"
 
 #: source/blender/makesrna/intern/rna_mesh.c:1697
 #, python-format
@@ -151423,7 +151423,7 @@ msgstr "Lớp nút đang đăng ký: '%s' quá dài, chiều dài tối đa là 
 #: source/blender/makesrna/intern/rna_nodetree.c:2721
 #, python-format
 msgid "Registering node socket class: '%s' is too long, maximum length is %d"
-msgstr "Lớp ổ cắm của nút (node socket) đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
+msgstr "Lớp ổ cắm của nút đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_object.c:534
 msgid "Can only assign evaluated data to evaluated object, or original data to original object"
@@ -151431,7 +151431,7 @@ msgstr "Chỉ có thể ấn định dữ liệu đã tính toán vào đối t�
 
 #: source/blender/makesrna/intern/rna_object.c:784
 msgid "Only empty objects support collection instances"
-msgstr "Chỉ các đối tượng rỗng mới hỗ trợ tạo thực thể bộ sưu tập"
+msgstr "Chỉ các đối tượng trống rỗng mới hỗ trợ thực thể bộ sưu tập"
 
 #: source/blender/makesrna/intern/rna_object.c:788
 msgid "Cannot set instance-collection as object belongs in group being instanced, thus causing a cycle"
@@ -151439,11 +151439,11 @@ msgstr "Không thể đặt bộ sưu tập thực thể vì đối tượng tr�
 
 #: source/blender/makesrna/intern/rna_object.c:2087
 msgid "VertexGroup.add(): cannot be called while object is in edit mode"
-msgstr "VertexGroup.add(): (Nhóm Điểm Đỉnh.thêm) không thể thi hành trong khi đối tượng đang ở trong Chế Độ Biên Soạn"
+msgstr "VertexGroup.add(): không thể thi hành trong khi đối tượng đang ở trong chế độ biên soạn"
 
 #: source/blender/makesrna/intern/rna_object.c:2107
 msgid "VertexGroup.remove(): cannot be called while object is in edit mode"
-msgstr "VertexGroup.remove(): (Nhóm Điểm Đỉnh.xóa) không thể thi hành trong khi đối tượng đang ở trong Chế Độ Biên Soạn"
+msgstr "VertexGroup.remove(): không thể thi hành trong khi đối tượng đang ở trong chế độ biên soạn"
 
 #: source/blender/makesrna/intern/rna_object.c:2125
 msgid "Vertex not in group"
@@ -151483,7 +151483,7 @@ msgstr "%s không được hỗ trợ đối với các đối tượng '%s'"
 #: source/blender/makesrna/intern/rna_object.c:2049
 #, python-format
 msgid "DeformGroup '%s' not in object '%s'"
-msgstr "Nhóm Biến Dạng (DeformGroup) '%s' không nằm trong đối tượng '%s'"
+msgstr "DeformGroup '%s' không nằm trong đối tượng '%s'"
 
 #: source/blender/makesrna/intern/rna_object.c:2143
 #, python-format
@@ -151493,7 +151493,7 @@ msgstr "Ánh xạ mặt '%s' không nằm trong đối tượng '%s'"
 #: source/blender/makesrna/intern/rna_object_api.c:220
 #: source/blender/makesrna/intern/rna_object_api.c:243
 msgid "Viewport not in local view"
-msgstr "Cổng nhìn không nằm trong Góc Nhìn Cục Bộ"
+msgstr "Cổng nhìn không nằm trong góc nhìn cục bộ"
 
 #: source/blender/makesrna/intern/rna_object_api.c:433
 msgid "Object is not a curve or a text"
@@ -151540,7 +151540,7 @@ msgstr "Không thể giấu đối tượng '%s' vì nó không ở trong Tầng
 #: source/blender/makesrna/intern/rna_object_api.c:231
 #, python-format
 msgid "Object %s not in view layer %s"
-msgstr "Đối tượng %s không nằm trong Tầng Góc Nhìn %s"
+msgstr "Đối tượng %s không nằm trong tầng góc nhìn %s"
 
 #: source/blender/makesrna/intern/rna_object_api.c:298
 #, python-format
@@ -151699,11 +151699,11 @@ msgstr "Không tìm thấy bộ điều chỉnh trong ngăn xếp"
 
 #: source/blender/makesrna/intern/rna_sequencer.c:1343
 msgid "Recursion detected, can not use this strip"
-msgstr "Đã phát hiện đệ quy, không thể dùng đoạn này"
+msgstr "Đã phát hiện đệ quy, không thể dùng dải này được"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.c:361
 msgid "Sequences.new_sound: unable to open sound file"
-msgstr "Sequences.new_sound [tạo dải âm thanh mới]: không thể mở tập tin âm thanh"
+msgstr "Sequences.new_sound: không thể mở tập tin âm thanh"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.c:381
 msgid "Blender compiled without Audaspace support"
@@ -151727,16 +151727,16 @@ msgstr "Sequences.new_effect: hiệu ứng cần được cung cấp 3 trình t�
 
 #: source/blender/makesrna/intern/rna_sequencer_api.c:590
 msgid "SequenceElements.pop: cannot pop the last element"
-msgstr "SequenceElements.pop [loại phần tử khỏi chuỗi]: không thể loại bỏ phần tử cuối cùng"
+msgstr "SequenceElements.pop: không thể loại bỏ phần tử cuối cùng"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.c:600
 msgid "SequenceElements.pop: index out of range"
-msgstr "SequenceElements.pop [loại phần tử khỏi chuỗi]: chỉ số nằm ngoài phạm vi"
+msgstr "SequenceElements.pop: chỉ số nằm ngoài phạm vi"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.c:480
 #, python-format
 msgid "Sequences.new_effect: effect expects more than 3 inputs (%d, should never happen!)"
-msgstr "Sequences.new_effect [tạo dải hiệu ứng mới]: hiệu ứng yêu cầu nhiều hơn 3 đầu vào (%d, điều này đáng lẽ không bao giờ xảy ra!)"
+msgstr "Sequences.new_effect: hiệu ứng yêu cầu nhiều hơn 3 đầu vào (%d, điều này đáng lẽ không bao giờ xảy ra!)"
 
 #: source/blender/makesrna/intern/rna_sequencer_api.c:542
 #, python-format
@@ -151754,7 +151754,7 @@ msgstr "Viết Tập Lệnh"
 #: source/blender/makesrna/intern/rna_space.c:873
 #, python-format
 msgid "'show_locked_time' is not supported for the '%s' editor"
-msgstr "Chức năng 'show_locked_time' (hiển thị thời gian khóa) không được hỗ trợ cho trình biên soạn '%s'"
+msgstr "Chức năng 'show_locked_time' [hiển thị thời gian đã khóa] không được hỗ trợ cho trình biên soạn '%s'"
 
 #: source/blender/makesrna/intern/rna_tracking.c:665
 #, python-format
@@ -151768,7 +151768,7 @@ msgstr "Không tìm thấy vùng trong thể loại không gian"
 #: source/blender/makesrna/intern/rna_ui.c:268
 #, python-format
 msgid "Registering panel class: '%s' is too long, maximum length is %d"
-msgstr "Lớp bảng (panel) đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
+msgstr "Lớp bảng đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_ui.c:289
 #, python-format
@@ -151783,17 +151783,17 @@ msgstr "Đang đăng ký lớp bảng: không tìm được phụ huynh '%s' cho
 #: source/blender/makesrna/intern/rna_ui.c:690
 #, python-format
 msgid "Registering uilist class: '%s' is too long, maximum length is %d"
-msgstr "Lớp danh sách giao diện (UI list) đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
+msgstr "Lớp danh sách giao diện đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_ui.c:805
 #, python-format
 msgid "Registering header class: '%s' is too long, maximum length is %d"
-msgstr "Lớp tiêu đề (header) đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
+msgstr "Lớp tiêu đề đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_ui.c:952
 #, python-format
 msgid "Registering menu class: '%s' is too long, maximum length is %d"
-msgstr "Lớp trình đơn (menu) đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
+msgstr "Lớp trình đơn đang đăng ký: '%s' quá dài, chiều dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_userdef.c:641
 msgid "Add-on is no longer valid"
@@ -151806,7 +151806,7 @@ msgstr "Đường dẫn loại trừ không còn hợp lệ nữa"
 #: source/blender/makesrna/intern/rna_userdef.c:818
 #, python-format
 msgid "Registering add-on preferences class: '%s' is too long, maximum length is %d"
-msgstr "Đang đăng ký lớp cài đặt sở thích của trình bổ sung (add-on): '%s' quá dài, chiều dài tối đa là %d"
+msgstr "Đang đăng ký lớp cài đặt sở thích của trình bổ sung: '%s' quá dài, chiều dài tối đa là %d"
 
 #: source/blender/makesrna/intern/rna_vfont_api.c:27
 msgid "Font not packed"
@@ -151824,39 +151824,39 @@ msgstr "Lớp thao tác đang đăng ký: '%s' quá dài, chiều dài tối đa
 
 #: source/blender/makesrna/intern/rna_wm_api.c:267
 msgid "Not a non-modal keymap"
-msgstr "Không phải là ấn định phím phi mô thái (non-modal)"
+msgstr "Không phải là ấn định phím phi mô thái"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:312
 msgid "Can not mix modal/non-modal items"
-msgstr "Không thể trộn lẫn các phần tử mô thái/phi mô thái (modal/non-modal)"
+msgstr "Không thể trộn lẫn các phần tử mô thái/phi mô thái"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:341
 msgid "Not a modal keymap"
-msgstr "Không phải là một ấn định phím mô thái (modal)"
+msgstr "Không phải là một ấn định phím mô thái"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:363
 msgid "Property value not in enumeration"
-msgstr "Giá trị tính chất không nằm trong bảng liệt kê (enumeration)"
+msgstr "Giá trị tính chất không nằm trong bảng liệt kê"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:613
 msgid "Not running with '--enable-event-simulate' enabled"
-msgstr "Không được thi hành với '--enable-event-simulate' (cho phép mô phỏng sự kiện) hoạt động"
+msgstr "Không được thi hành với '--enable-event-simulate' [bật chức năng mô phỏng sự kiện] hoạt động"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:618
 msgid "Value: only 'PRESS/RELEASE/NOTHING' are supported"
-msgstr "Giá trị: chỉ hỗ trợ 'BẤM/THẢ/KHÔNG' [PRESS/RELEASE/NOTHING] mà thôi"
+msgstr "Giá trị: chỉ hỗ trợ 'PRESS/RELEASE/NOTHING' [bấm/thả/không có] mà thôi"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:623
 msgid "Value: must be 'PRESS/RELEASE' for keyboard/buttons"
-msgstr "Giá trị: phải là 'PRESS/RELEASE' [BẤM/THẢ] đối với bàn phím hoặc nút bấm"
+msgstr "Giá trị: phải là 'PRESS/RELEASE' [bấm/thả] đối với bàn phím hoặc nút bấm"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:629
 msgid "Value: must be 'NOTHING' for motion"
-msgstr "Giá Trị: phải là 'NOTHING' [Không Có Gì] đối với sự kiện di chuyển chuột"
+msgstr "Giá Trị: phải là 'NOTHING' [không có] đối với sự kiện di chuyển chuột"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:635
 msgid "Value: must be 'PRESS' when unicode is set"
-msgstr "Giá trị: phải là 'PRESS' [BẤM] khi tham số unicode được đặt"
+msgstr "Giá trị: phải là 'PRESS' [bấm] khi tham số unicode được đặt"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:644
 msgid "Only a single character supported"
@@ -151870,7 +151870,7 @@ msgstr "Không tìm thấy thể loại nhóm Gizmo '%s'!"
 #: source/blender/makesrna/intern/rna_wm_api.c:136
 #, python-format
 msgid "Gizmo group '%s' has 'PERSISTENT' option set!"
-msgstr "Nhóm Gizmo '%s' có tùy chọn 'ỔN ĐỊNH' (PERSISTENT) được bật lên!"
+msgstr "Nhóm Gizmo '%s' có tùy chọn PERSISTENT [thường trực] được bật lên!"
 
 #: source/blender/makesrna/intern/rna_wm_api.c:380
 #, python-format
@@ -151904,7 +151904,7 @@ msgstr "Không nhận ra thể loại Gizmo '%s'"
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:586
 #, python-format
 msgid "GizmoType '%s' is for a 3D gizmo-group. The 'draw_select' callback is set where only 'test_select' will be used"
-msgstr "GizmoType [Kiểu Gizmo] '%s'dành cho một nhóm Gizmo 3D. Hàm gọi lại 'draw_select' [vẽ để chọn] đã được thiết lập, trong khi chỉ có 'test_select' [kiểm tra lựa chọn] được sử dụng"
+msgstr "GizmoType [Kiểu Bộ Điều Khiển] '%s' dành cho nhóm bộ điều khiển 3D. Hàm gọi lại 'draw_select' [vẽ để lựa chọn] đã được thiết lập ở nơi chỉ sử dụng 'test_select' [kiểm tra lựa chọn]"
 
 #: source/blender/makesrna/intern/rna_wm_gizmo.c:824
 #, python-format
@@ -151950,7 +151950,7 @@ msgstr "%s '%s'"
 #: source/blender/makesrna/intern/rna_workspace.c:78
 #, python-format
 msgid "wmOwnerID '%s' not in workspace '%s'"
-msgstr "wmOwnerID (Định danh của chủ sở hữu WM) '%s' không nằm trong không gian làm việc '%s'"
+msgstr "wmOwnerID '%s' không nằm trong không gian làm việc '%s'"
 
 #: source/blender/makesrna/intern/rna_workspace_api.c:79
 #, python-format
@@ -152011,7 +152011,7 @@ msgstr "Không thể thực thi, sự giao cắt chỉ cho phép khi sử dụng
 
 #: source/blender/modifiers/intern/MOD_boolean.cc:206
 msgid "Cannot execute, fast solver and empty collection"
-msgstr "Không thể thực hành, trình giải nghiệm nhanh và sưu tập trống rỗng"
+msgstr "Không thể thực thi, trình giải nghiệm nhanh và bộ sưu tập trống rỗng"
 
 #: source/blender/modifiers/intern/MOD_boolean.cc:214
 msgid "Cannot execute, the selected collection contains non mesh objects"
@@ -152109,7 +152109,7 @@ msgstr "Ánh Xạ Cấu Trúc Liên Kết"
 #: source/blender/modifiers/intern/MOD_decimate.c:227
 #, python-format
 msgid "Face Count: %d"
-msgstr "Dân Số Mặt: %d"
+msgstr "Số Lượng Mặt: %d"
 
 #: source/blender/modifiers/intern/MOD_decimate.c:131
 msgid "Modifier requires more than 3 input faces"
@@ -152164,7 +152164,7 @@ msgstr "Biên dịch không có OpenVDB"
 
 #: source/blender/modifiers/intern/MOD_meshcache.c:418
 msgid "MeshCache"
-msgstr "ĐệmChứaMạngLưới"
+msgstr "MeshCache"
 
 #: source/blender/modifiers/intern/MOD_meshcache.c:169
 msgid "'Integrate' only valid for Mesh objects"
@@ -152269,7 +152269,7 @@ msgstr "Không có thuộc tính được đặt tên nào được sử dụng"
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1670
 msgid "No group output attributes connected"
-msgstr "Không có đặc điểm ngõ ra nhóm được két nối"
+msgstr "Không có thuộc tính đầu ra nhóm nào được kết nối"
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1723
 msgid "Read"
@@ -152277,7 +152277,7 @@ msgstr "Đọc"
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1726
 msgid "Write"
-msgstr "Viết"
+msgstr "Ghi"
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1753
 msgid "Output Attributes"
@@ -152285,25 +152285,25 @@ msgstr "Thuộc Tính Xuất ở Đầu Ra"
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1759
 msgid "Internal Dependencies"
-msgstr "Đồ Nhờ Nội Dung"
+msgstr "Phụ Thuộc Nội Bộ"
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1202
 #, python-format
 msgid "Missing property for input socket \"%s\""
-msgstr "Thiếu đặt tính cho ổ cằm ngõ vào \"%s\""
+msgstr "Thiếu tính chất cho ổ cắm đầu vào \"%s\""
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1208
 #, python-format
 msgid "Property type does not match input socket \"(%s)\""
-msgstr "Loại đặt tính không giống đổ cắm ngõ vào \"(%s)\""
+msgstr "Kiểu tính chất không xứng khớp với ổ cắm đầu vào \"(%s)\""
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1216
 msgid "Node group's geometry input must be the first"
-msgstr "Ngõ vào cho hình học của nhóm nút phải là thứ nhất"
+msgstr "Đầu vào hình học của nhóm nút phải là đầu vào thứ nhất"
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1220
 msgid "Node group can only have one geometry input"
-msgstr "Nhóm nút chỉ được có một ngõ vào hình học"
+msgstr "Nhóm nút chỉ được có một đầu vào hình học"
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1239
 msgid "Node group has cycles"
@@ -152311,7 +152311,7 @@ msgstr "Nhóm nút có chu trình"
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1248
 msgid "Node group must have a single output node"
-msgstr "Nhóm nút phải có một nút ngõ ra riêng"
+msgstr "Nhóm nút phải có một nút đầu ra duy nhất"
 
 #: source/blender/modifiers/intern/MOD_nodes.cc:1256
 msgid "Node group must have an output socket"
@@ -152323,7 +152323,7 @@ msgstr "Đầu ra đầu tiên của nhóm nút phải là một hình học"
 
 #: source/blender/modifiers/intern/MOD_normal_edit.c:758
 msgid "NormalEdit"
-msgstr "BiênTậpPhápTuyến"
+msgstr "NormalEdit"
 
 #: source/blender/modifiers/intern/MOD_normal_edit.c:475
 msgid "Invalid target settings"
@@ -152720,7 +152720,7 @@ msgstr "Dưới Phải"
 #: source/blender/nodes/composite/nodes/node_composite_cryptomatte.cc:292
 #: source/blender/nodes/composite/nodes/node_composite_image.cc:515
 msgid "The node tree must be the compositing node tree of any scene in the file"
-msgstr "Cây nút phải là cây nút ghép của bất cứ cảnh nào trong tập tin"
+msgstr "Cây nút phải là cây nút tổng hợp của một cảnh bất kỳ trong tập tin"
 
 #: source/blender/nodes/composite/nodes/node_composite_cryptomatte.cc:231
 msgid "Pick"
@@ -152732,7 +152732,7 @@ msgstr "Loại Nhòe Bokeh:"
 
 #: source/blender/nodes/composite/nodes/node_composite_denoise.cc:39
 msgid "Disabled, built without OpenImageDenoise"
-msgstr "Bị tắt đi, bản xây dựng này không có kèm OpenImageDenoise (Khử Nhiễu Hình Ảnh Mở)"
+msgstr "Bị tắt đi, bản xây dựng này không có kèm OpenImageDenoise"
 
 #: source/blender/nodes/composite/nodes/node_composite_denoise.cc:44
 msgid "Disabled, CPU with SSE4.1 is required"
@@ -152891,7 +152891,7 @@ msgstr "Ngắt Dòng"
 
 #: source/blender/nodes/function/nodes/node_fn_replace_string.cc:11
 msgid "The string to find in the input string"
-msgstr "Chuỗi văn bản cung cấp ở đầu vào cần tìm"
+msgstr "Chuỗi cần tìm trong chuỗi đầu vào"
 
 #: source/blender/nodes/function/nodes/node_fn_replace_string.cc:13
 msgid "The string to replace each match with"
@@ -152929,7 +152929,7 @@ msgstr "Một chỉ số sử dụng để nhóm các giá trị lại với nha
 
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_capture.cc:161
 msgid "The attribute output can not be used without the geometry output"
-msgstr "Ngõ ra đặc điểm không thể dùng thiếu ngõ ra hình học"
+msgstr "Đầu ra thuộc tính không thể được sử dụng khi thiếu đầu ra hình học"
 
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_statistic.cc:25
 #: source/blender/nodes/geometry/nodes/node_geo_attribute_statistic.cc:34
@@ -152965,23 +152965,23 @@ msgstr "Các Cạnh Giao Cắt"
 
 #: source/blender/nodes/geometry/nodes/node_geo_collection_info.cc:22
 msgid "Separate Children"
-msgstr "Tách Phân Con Em"
+msgstr "Tách Phân Con Cái"
 
 #: source/blender/nodes/geometry/nodes/node_geo_collection_info.cc:24
 msgid "Output each child of the collection as a separate instance, sorted alphabetically"
-msgstr "Xuất ra mỗi con em của bộ sưu tập dưới dạng một thực thể riêng biệt, sắp xếp theo thứ tự bảng chữ cái"
+msgstr "Xuất ra mỗi con cái của bộ sưu tập dưới dạng một thực thể riêng biệt, sắp xếp theo thứ tự bảng chữ cái"
 
 #: source/blender/nodes/geometry/nodes/node_geo_collection_info.cc:25
 msgid "Reset Children"
-msgstr "Hoàn Lại Con Em"
+msgstr "Hoàn Lại Con Cái"
 
 #: source/blender/nodes/geometry/nodes/node_geo_collection_info.cc:27
 msgid "Reset the transforms of every child instance in the output. Only used when Separate Children is enabled"
-msgstr "Hoàn lại sự biến hóa của mọi thực thể con em trong đầu ra. Chỉ được sử dụng khi Tách Phân Con Em được kích hoạt (bật lên) mà thôi"
+msgstr "Hoàn lại sự biến hóa của mọi thực thể con cái trong đầu ra. Chỉ được sử dụng khi Tách Phân Con Cái được kích hoạt mà thôi"
 
 #: source/blender/nodes/geometry/nodes/node_geo_convex_hull.cc:232
 msgid "Disabled, Blender was compiled without Bullet"
-msgstr "Vô hiệu hóa (Tắt), bản Blender này vốn được biên dịch không có Đạn Bắn (Bullet)"
+msgstr "Vô hiệu hóa, bản Blender này vốn được biên dịch không có Bullet [Đạn Bắn]"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_endpoint_selection.cc:13
 msgid "Start Size"
@@ -153264,7 +153264,7 @@ msgstr "Một trường thuộc tính với lựa chọn các điểm bên ngoà
 #: source/blender/nodes/geometry/nodes/node_geo_curve_set_handle_type.cc:113
 #: source/blender/nodes/geometry/nodes/node_geo_set_curve_handles.cc:162
 msgid "Input curves do not have Bezier type"
-msgstr "Đường cong ngõ vào không phải kiểu Bezier"
+msgstr "Đường cong đầu vào không phải kiểu Bezier"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_spline_parameter.cc:15
 msgid "For points, the portion of the spline's total length at the control point. For Splines, the factor of that spline within the entire curve"
@@ -153296,19 +153296,19 @@ msgstr "Nếu chốt trục tiết diện là tuần hoàn (khép kín) thì ph�
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_trim.cc:100
 msgid "Start (Factor)"
-msgstr "Khởi đầu (Hệ số)"
+msgstr "Khởi Đầu (Hệ Số)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_trim.cc:102
 msgid "End (Factor)"
-msgstr "Kết thúc (Hệ số)"
+msgstr "Kết Thúc (Hệ Số)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_trim.cc:103
 msgid "Start (Length)"
-msgstr "Khởi đầu (Độ dài)"
+msgstr "Khởi Đầu (Độ Dài)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_trim.cc:105
 msgid "End (Length)"
-msgstr "Kết thúc (Độ dài)"
+msgstr "Kết Thúc (Độ Dài)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_deform_curves_on_surface.cc:224
 msgid "Node only works for curves objects"
@@ -153320,7 +153320,7 @@ msgstr "Ánh xạ UV của bề mặt chưa được xác định"
 
 #: source/blender/nodes/geometry/nodes/node_geo_deform_curves_on_surface.cc:244
 msgid "Curves not attached to a surface"
-msgstr "Đường cong không gắn mình với một bề mặt"
+msgstr "Đường cong không được gắn với một bề mặt"
 
 #: source/blender/nodes/geometry/nodes/node_geo_deform_curves_on_surface.cc:260
 msgid "Surface has no mesh"
@@ -153329,16 +153329,16 @@ msgstr "Bề mặt không có khung lưới"
 #: source/blender/nodes/geometry/nodes/node_geo_deform_curves_on_surface.cc:274
 #, python-format
 msgid "Evaluated surface missing UV map: \"%s\""
-msgstr "Bề mặt được tính toán thiếu bản đồ UV: \"%s\""
+msgstr "Bề mặt được tính toán thiếu ánh xạ UV: \"%s\""
 
 #: source/blender/nodes/geometry/nodes/node_geo_deform_curves_on_surface.cc:282
 #, python-format
 msgid "Original surface missing UV map: \"%s\""
-msgstr "Bề mặt ban đầu thiếu bản đồ UV: \"%s\""
+msgstr "Bề mặt ban đầu thiếu ánh xạ UV: \"%s\""
 
 #: source/blender/nodes/geometry/nodes/node_geo_deform_curves_on_surface.cc:291
 msgid "Evaluated surface missing attribute: \"rest_position\""
-msgstr "Bề mặt tính toán thiếu thuộc tính: rest_position (vị trí nghỉ)"
+msgstr "Bề mặt tính toán thiếu thuộc tính: \"rest_position\" [vị trí nghỉ]"
 
 #: source/blender/nodes/geometry/nodes/node_geo_deform_curves_on_surface.cc:297
 msgid "Curves are not attached to any UV map"
@@ -153398,7 +153398,7 @@ msgstr "Các giá trị từ thuộc tính \"id\" trên điểm, hoặc chỉ s�
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_edge_angle.cc:13
 msgid "Unsigned Angle"
-msgstr "Góc Số Dương"
+msgstr "Góc Không Dấu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_edge_angle.cc:19
 msgid "Signed Angle"
@@ -153426,7 +153426,7 @@ msgstr "Chỉ số của điểm đỉnh thứ hai trong cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_edge_vertices.cc:19
 msgid "Position 1"
-msgstr "Vị trí 1"
+msgstr "Vị Trí 1"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_edge_vertices.cc:21
 msgid "The position of the first vertex in the edge"
@@ -153434,7 +153434,7 @@ msgstr "Vị trí của đỉnh đầu tiên trong cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_edge_vertices.cc:22
 msgid "Position 2"
-msgstr "Vị trí 2"
+msgstr "Vị Trí 2"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_edge_vertices.cc:24
 msgid "The position of the second vertex in the edge"
@@ -153446,7 +153446,7 @@ msgstr "Diện tích bề mặt của mỗi mặt của khung lưới"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_face_is_planar.cc:18
 msgid "The distance a point can be from the surface before the face is no longer considered planar"
-msgstr "Khoảng cách mà một điểm có thể nằm tại, từ mặt, trước khi mặt không còn được cân nhắc là phẳng nữa"
+msgstr "Khoảng cách mà một điểm có thể cách xa mặt trước khi mặt không còn được coi là phẳng nữa"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_face_neighbors.cc:13
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_vertex_neighbors.cc:13
@@ -153479,7 +153479,7 @@ msgstr "Tổng số hải đảo khung lưới"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_vertex_neighbors.cc:15
 msgid "The number of vertices connected to this vertex with an edge, equal to the number of connected edges"
-msgstr "Số điểm đỉnh kết nối điểm đỉnh này với một cạnh, tương đương với số cạnh liên thông"
+msgstr "Số điểm đỉnh được nối với điểm đỉnh này bằng một cạnh, bằng với số cạnh được kết nối"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_vertex_neighbors.cc:19
 msgid "Number of faces that contain the vertex"
@@ -153499,7 +153499,7 @@ msgstr "Tổng Chi Phí"
 
 #: source/blender/nodes/geometry/nodes/node_geo_instance_on_points.cc:154
 msgid "Realized geometry is not used when pick instances is true"
-msgstr "Hình học hiện thực hóa sẽ không được sử dụng khi tùy chọn Chọn Thực Thể được bật lên (Đúng)"
+msgstr "Hình học hiện thực hóa sẽ không được sử dụng khi tùy chọn chọn thực thể được bật"
 
 #: source/blender/nodes/geometry/nodes/node_geo_instance_on_points.cc:18
 msgid "Points to instance on"
@@ -153734,7 +153734,7 @@ msgstr "Vô hiệu hóa (tắt), bản Blender này vốn được biên dịch 
 
 #: source/blender/nodes/geometry/nodes/node_geo_object_info.cc:63
 msgid "Geometry cannot be retrieved from the modifier object"
-msgstr "Không thể trích xuất hình học được từ đối tượng bộ điều chỉnh được"
+msgstr "Không thể trích xuất hình học từ đối tượng bộ điều chỉnh được"
 
 #: source/blender/nodes/geometry/nodes/node_geo_object_info.cc:18
 msgid "As Instance"
@@ -153760,7 +153760,7 @@ msgstr "Bán kính của các điểm mới"
 #: source/blender/nodes/geometry/nodes/node_geo_raycast.cc:33
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attribute.cc:42
 msgid "Source Position"
-msgstr "Vị trí Nguồn"
+msgstr "Vị Trí Nguồn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_raycast.cc:402
 msgid "The target mesh must have faces"
@@ -153784,15 +153784,15 @@ msgstr "Khoảng Cách Điểm Bắn Trúng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_realize_instances.cc:29
 msgid "This node uses legacy behavior with regards to attributes on instances. The behavior can be changed in the node properties in the side bar. In most cases the new behavior is the same for files created in Blender 3.0"
-msgstr "Nút này dùng hành vi lỗi thời cho các đặc điểm của thực thể. Hành vi có thể đổi trong thanh hong của đặc tính nút. Đa số trường hợp hành vi mới giống hệt cho tập tin được chế tạo trong Blender 3.0"
+msgstr "Nút này sử dụng hành vi cũ đối với các thuộc tính trên thực thể. Có thể thay đổi hành vi này trong tính chất của nút ở thanh bên. Trong hầu hết các trường hợp, hành vi mới giống với hành vi của các tập tin được tạo trong Blender 3.0"
 
 #: source/blender/nodes/geometry/nodes/node_geo_remove_attribute.cc:62
 msgid "Attribute does not exist: \""
-msgstr "Đăc điểm không tồn tại: \""
+msgstr "Thuộc tính không tồn tại: \""
 
 #: source/blender/nodes/geometry/nodes/node_geo_remove_attribute.cc:66
 msgid "Cannot delete built-in attribute with name \""
-msgstr "Không thể xóa đặc điểm đặt sẵn có tên \""
+msgstr "Không thể xóa thuộc tính tích hợp sẵn có tên \""
 
 #: source/blender/nodes/geometry/nodes/node_geo_scale_elements.cc:28
 msgid "Origin of the scaling for each element. If multiple elements are connected, their center is averaged"
@@ -153816,15 +153816,15 @@ msgstr "Các phần của hình học không nằm trong lựa chọn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_material.cc:106
 msgid "Volumes only support a single material; selection input can not be a field"
-msgstr "Thể tích chỉ hỗ trợ một vật liệu; sự lựa chọn ngõ vào không thể là trường"
+msgstr "Thể tích chỉ hỗ trợ một nguyên vật liệu; đầu vào lựa chọn không thể là một trường"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_material.cc:111
 msgid "Point clouds only support a single material; selection input can not be a field"
-msgstr "Mây điểm chỉ hỗ trợ một vật liệu; sự lựa chọn ngõ vào không thể là trường"
+msgstr "Đám mây điểm chỉ hỗ trợ một nguyên vật liệu; đầu vào lựa chọn không thể là một trường"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_material.cc:116
 msgid "Curves only support a single material; selection input can not be a field"
-msgstr "Đường cong chỉ hỗ trợ một vật liệu; sự lựa chọn ngõ vào không thể là trường"
+msgstr "Đường cong chỉ hỗ trợ một nguyên vật liệu; đầu vào lựa chọn không thể là một trường"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_shade_smooth.cc:10
 msgid "Shade Smooth"
@@ -153833,7 +153833,7 @@ msgstr "Tô Bóng Mịn Màng"
 #: source/blender/nodes/geometry/nodes/node_geo_store_named_attribute.cc:212
 #, python-format
 msgid "Failed to write to attribute \"%s\" with domain \"%s\" and type \"%s\""
-msgstr "Ghi vào đặc điểm \"%s\" có phạm vi \"%s\" và loại \"%s\" bị thất bại"
+msgstr "Ghi vào thuộc tính \"%s\" có phạm vi \"%s\" và kiểu \"%s\" bị thất bại"
 
 #: source/blender/nodes/geometry/nodes/node_geo_string_join.cc:8
 msgid "Delimiter"
@@ -153865,7 +153865,7 @@ msgstr "Phần Còn Lại"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attribute.cc:758
 msgid "The source geometry must contain a mesh"
-msgstr "Hình học nguồn gốc phải chứa một mạng lưới"
+msgstr "Hình học nguồn phải chứa một khung lưới"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attribute.cc:766
 msgid "The source mesh must have faces"
@@ -153882,15 +153882,15 @@ msgstr "Tỷ lệ thể tích thấp hơn mức OpenVDB cho phép"
 
 #: source/blender/nodes/geometry/nodes/node_geo_uv_pack_islands.cc:18
 msgid "Faces to consider when packing islands"
-msgstr "Các Mặt cần cân nhắc khi đóng gói các hải đảo"
+msgstr "Các mặt cần cân nhắc khi đóng gói các hải đảo"
 
 #: source/blender/nodes/geometry/nodes/node_geo_uv_unwrap.cc:22
 msgid "Faces to participate in the unwrap operation"
-msgstr "Các Mặt tham gia vào thủ tục mở gói"
+msgstr "Các mặt tham gia vào thủ tục mở gói"
 
 #: source/blender/nodes/geometry/nodes/node_geo_uv_unwrap.cc:26
 msgid "Edges to mark where the mesh is \"cut\" for the purposes of unwrapping"
-msgstr "Các cạnh để đánh dấu vị trí lưới được \"cắt\" nhằm mục đích mở gói"
+msgstr "Các cạnh để đánh dấu vị trí khung lưới được \"cắt\" nhằm mục đích mở gói"
 
 #: source/blender/nodes/geometry/nodes/node_geo_uv_unwrap.cc:34
 msgid "Virtually fill holes in mesh before unwrapping, to better avoid overlaps and preserve symmetry"
@@ -153978,7 +153978,7 @@ msgstr "Không phải là cây nút tô bóng hoặc hình học"
 
 #: source/blender/nodes/shader/nodes/node_shader_ambient_occlusion.cc:16
 msgid "AO"
-msgstr "Độ Che Khuất Ánh Sáng Môi Trường"
+msgstr "AO"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_anisotropic.cc:18
 #: source/blender/nodes/shader/nodes/node_shader_subsurface_scattering.cc:21
@@ -154171,7 +154171,7 @@ msgstr "Điểm Giao Cắt"
 
 #: source/blender/nodes/shader/nodes/node_shader_hair_info.cc:13
 msgid "Tangent Normal"
-msgstr "Pháp Tiếp Tuyến"
+msgstr "Pháp Tuyến của Tiếp Tuyến"
 
 #: source/blender/nodes/shader/nodes/node_shader_layer_weight.cc:12
 msgid "Facing"
@@ -154386,7 +154386,7 @@ msgid ""
 "Location: %s:%d"
 msgstr ""
 "%s: %.*s\n"
-"Địa điểm: %s:%d"
+"Vị trí: %s:%d"
 
 #: source/blender/python/intern/bpy_capi_utils.c:104
 #, python-format
@@ -154415,7 +154415,7 @@ msgstr "Khung Hình:%d Bộ Nhớ:%.2fM (Đỉnh %.2fM) "
 #: source/blender/render/intern/pipeline.c:215
 #, python-format
 msgid "| Time:%s | "
-msgstr "| ThờiGian:%s | "
+msgstr "| Thời Gian:%s | "
 
 #: source/blender/render/intern/pipeline.c:769
 msgid "Image too small"
@@ -154575,11 +154575,11 @@ msgstr "BiếnDạngSóng"
 
 #: source/blender/windowmanager/intern/wm_event_system.cc:1857
 msgid "Input pending "
-msgstr "Ngõ vào đang xử lý "
+msgstr "Đầu vào đang chờ "
 
 #: source/blender/windowmanager/intern/wm_event_system.cc:2516
 msgid "Blender File View"
-msgstr "Duyệt Tập Tin"
+msgstr "Duyệt Tập Tin Blender"
 
 #: source/blender/windowmanager/intern/wm_event_system.cc:1535
 msgid "Missing 'window' in context"
@@ -154662,22 +154662,22 @@ msgstr "Không có động cơ kết xuất '%s' để dùng cho cảnh '%s' (c�
 #: source/blender/windowmanager/intern/wm_files.c:839
 #, python-format
 msgid "Library %s needs overrides resync"
-msgstr "Thư viện %s cần đồng bộ hóa những đồ vượt quyền"
+msgstr "Thư viện %s cần đồng bộ hóa lại các vượt quyền"
 
 #: source/blender/windowmanager/intern/wm_files.c:845
 #, python-format
 msgid "%d libraries and %d linked data-blocks are missing (including %d ObjectData and %d Proxies), please check the Info and Outliner editors for details"
-msgstr "Thiếu %d thư viện và %d khối dữ liệu được liên kết (gồm %d Dữ Liệu Đối Tượng và %d Bản Đại Diện), xin kiểm tra trình biên soạn Thông Tin và Mục Lục cho xem chi tiết"
+msgstr "Thiếu %d thư viện và %d khối dữ liệu được kết nối (gồm %d Dữ Liệu Đối Tượng và %d Bản Đại Diện), xin kiểm tra trình biên soạn Thông Tin và Mục Lục để xem chi tiết"
 
 #: source/blender/windowmanager/intern/wm_files.c:865
 #, python-format
 msgid "%d libraries have overrides needing resync (auto resynced in %.0fm%.2fs),  please check the Info editor for details"
-msgstr "%d thư viện có đồ vượt quyền cần đồng bộ hóa (tự động đồng bộ hóa trong %.0fphút%.2fgiây), làm ơn kiểm tra trình biên soạn Thông Tin và Mục Lục cho chi tiết"
+msgstr "%d thư viện có các vượt quyền cần đồng bộ hóa lại (đã tự động đồng bộ hóa trong %.0fm%.2fs), xin kiểm tra trình biên soạn Thông Tin để xem chi tiết"
 
 #: source/blender/windowmanager/intern/wm_files.c:876
 #, python-format
 msgid "Proxies have been removed from Blender (%d proxies were automatically converted to library overrides, %d proxies could not be converted and were cleared). Please also consider re-saving any library .blend file with the newest Blender version"
-msgstr "Bản đại diện đã bị bỏ khỏi Blender (%d bản đại diện đã biến hóa tự động sang đồ vượt quyền thư viện, %d bản đại diện không thể biến đổi đã bị xóa). Làm ơn lưu lại bất cứ tập tin .blend thư viện nào bằng phiên bản Blender mới nhất"
+msgstr "Bản đại diện đã bị loại bỏ khỏi Blender (%d bản đại diện đã được tự động chuyển đổi thành vượt quyền thư viện, %d bản đại diện không thể chuyển đổi và đã bị xóa). Ngoài ra, xin cân nhắc lưu lại mọi tập tin .blend thư viện bằng phiên bản Blender mới nhất"
 
 #: source/blender/windowmanager/intern/wm_files.c:887
 #, python-format
@@ -154727,7 +154727,7 @@ msgstr "Không thể viết đè lên thư viện đang sử dụng '%.240s'"
 #: source/blender/windowmanager/intern/wm_files.c:1867
 #, python-format
 msgid "Saved \"%s\""
-msgstr "Đã Lưu \"%s\""
+msgstr "Đã lưu \"%s\""
 
 #: source/blender/windowmanager/intern/wm_files.c:2365
 #, python-format
@@ -154737,7 +154737,7 @@ msgstr "Không thể đọc tập tin khởi động thay thế: '%s'"
 #: source/blender/windowmanager/intern/wm_files.c:3105
 #, python-format
 msgid "The \"filepath\" property was not an absolute path: \"%s\""
-msgstr "Đặc tính \"filepath\" phải là đường dẫn tuyệt đối: \"%s\""
+msgstr "Tính chất \"filepath\" [đường dẫn tập tin] không phải là đường dẫn tuyệt đối: \"%s\""
 
 #: source/blender/windowmanager/intern/wm_files_link.c:681
 msgid "Not a library"
@@ -154745,7 +154745,7 @@ msgstr "Không phải là một thư viện"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:729
 msgid "Nothing indicated"
-msgstr "Không thấy có gì biểu thị cả (sau khi thử tái định vị thư viện)"
+msgstr "Chưa chỉ định gì cả"
 
 #: source/blender/windowmanager/intern/wm_files_link.c:178
 #, python-format
@@ -154797,7 +154797,7 @@ msgstr "Đang thử nạp lại hoặc tái định vị thư viện '%s' tới 
 #: source/blender/windowmanager/intern/wm_files_link.c:697
 #, python-format
 msgid "Cannot relocate library '%s' to current blend file '%s'"
-msgstr "Không thể định vị thư viện '%s' cho tập tin blend hiện tại '%s'"
+msgstr "Không thể tái định vị thư viện '%s' cho tập tin blend hiện tại '%s'"
 
 #: source/blender/windowmanager/intern/wm_keymap.c:1094
 msgid "Win"
@@ -154932,7 +154932,7 @@ msgstr "Tính chất từ đường dẫn '%s' có độ dài %d thay vì %d"
 #: source/blender/windowmanager/intern/wm_operators.c:3339
 #, python-format
 msgid "%d x %s: %.4f ms, average: %.8f ms"
-msgstr "%d X %s: %.4f ms, trung bình: %.8f ms"
+msgstr "%d x %s: %.4f ms, trung bình: %.8f ms"
 
 #: source/blender/windowmanager/intern/wm_platform_support.c:128
 msgctxt "WindowManager"
@@ -154942,13 +154942,13 @@ msgstr "Hỗ Trợ Nền Tảng có Giới Hạn"
 #: source/blender/windowmanager/intern/wm_platform_support.c:133
 msgctxt "WindowManager"
 msgid "Your graphics card or driver has limited support. It may work, but with issues."
-msgstr "Thẻ đồ họa hoặc trình điều vận của bạn chỉ được hỗ trợ có giới hạn. Nó có thể hoạt động, song sẽ có vấn đề."
+msgstr "Thẻ đồ họa hoặc trình điều khiển của bạn chỉ được hỗ trợ có giới hạn. Nó có thể hoạt động, song sẽ có vấn đề."
 
 #: source/blender/windowmanager/intern/wm_platform_support.c:143
 #: source/blender/windowmanager/intern/wm_platform_support.c:168
 msgctxt "WindowManager"
 msgid "Newer graphics drivers may be available to improve Blender support."
-msgstr "Có thể đã có các trình điều vận đồ họa mới hơn giúp Blender được hỗ trợ tốt hơn."
+msgstr "Có thể đã có các trình điều khiển đồ họa mới hơn giúp Blender được hỗ trợ tốt hơn."
 
 #: source/blender/windowmanager/intern/wm_platform_support.c:146
 #: source/blender/windowmanager/intern/wm_platform_support.c:172
@@ -154964,7 +154964,7 @@ msgstr "Nền Tảng không được Hỗ Trợ"
 #: source/blender/windowmanager/intern/wm_platform_support.c:161
 msgctxt "WindowManager"
 msgid "Your graphics card or driver is not supported."
-msgstr "Thẻ đồ họa hoặc trình điều vận của bạn không được hỗ trợ."
+msgstr "Thẻ đồ họa hoặc trình điều khiển của bạn không được hỗ trợ."
 
 #: source/blender/windowmanager/intern/wm_platform_support.c:178
 msgctxt "WindowManager"
@@ -155008,27 +155008,27 @@ msgstr "1 inch"
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "1/1.8 inch"
-msgstr "1/1,8 inch"
+msgstr "1/1.8 inch"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "1/2.3 inch"
-msgstr "1/2,3 inch"
+msgstr "1/2.3 inch"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "1/2.5 inch"
-msgstr "1/2,5 inch"
+msgstr "1/2.5 inch"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "1/2.7 inch"
-msgstr "1/2,7 inch"
+msgstr "1/2.7 inch"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "1/3.2 inch"
-msgstr "1/3,2 inch"
+msgstr "1/3.2 inch"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
@@ -155128,7 +155128,7 @@ msgstr "Toàn Khung"
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "MFT"
-msgstr "Hệ Thống Micro 4/3: Micro Four Thirds"
+msgstr "MFT"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
@@ -155261,11 +155261,11 @@ msgstr "dữ liệu tương thích công nghiệp"
 
 #. :src: Preset from operator/wm.collada_export
 msgid "sl+open sim rigged"
-msgstr "sl+mở môPhỏng cóCốt"
+msgstr "sl+open sim có khung rối"
 
 #. :src: Preset from operator/wm.collada_export
 msgid "sl+open sim static"
-msgstr "sl+mở sim tĩnh"
+msgstr "sl+open sim tĩnh"
 
 #. :src: Preset from render
 msgid "4K DCI 2160p"
@@ -155361,7 +155361,7 @@ msgstr "khoai tây"
 
 #. :src: Preset from sss
 msgid "skim milk"
-msgstr "sữa bất kem"
+msgstr "sữa tách béo"
 
 #. :src: Preset from sss
 msgid "skin1"
@@ -155397,7 +155397,7 @@ msgstr "Toàn Bộ các Trình Bổ Sung"
 
 #. :src: Add-ons' categories
 msgid "All Add-ons Installed by User"
-msgstr "Toàn Bộ các Trình Bổ Sung do người dùng cài đặt"
+msgstr "Toàn Bộ các Trình Bổ Sung Do Người Dùng Cài Đặt"
 
 #. :src: Add-ons' categories
 msgid "Add Curve"
@@ -155417,7 +155417,7 @@ msgstr "Dàn Dựng"
 
 #. :src: Add-ons' categories
 msgid "Video Tools"
-msgstr "Dụng Cụ Video"
+msgstr "Công Cụ Video"
 
 #. :src: Languages’ labels from bl_i18n_utils/settings.py
 msgid "English (English)"
