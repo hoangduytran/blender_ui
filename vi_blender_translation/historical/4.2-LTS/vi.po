@@ -1546,11 +1546,11 @@ msgstr "Tạo thêm không gian cho các cảnh lớn khít vừa vặn bằng c
 
 #. :src: bpy.types.CyclesPreferences.use_hiprt
 msgid "HIP RT (Experimental)"
-msgstr "HIP RT (Thử nghiệm)"
+msgstr "HIP RT (Thử Nghiệm)"
 
 #. :src: bpy.types.CyclesPreferences.use_hiprt
 msgid "HIP RT enables AMD hardware ray tracing on RDNA2 and above, with shader fallback on older cards. This feature is experimental and some scenes may render incorrectly"
-msgstr "HIP RT cho phép dò tia phần cứng AMD trên RDNA2 và từ đó trở lên, với tính năng tô bóng dự phòng trên các thẻ cũ hơn. Tính năng này đang được thử nghiệm và một số cảnh có thể sẽ hiển thị không chính xác"
+msgstr "HIP RT bật dò tia bằng phần cứng AMD trên RDNA2 trở lên, với phương án dự phòng bằng bộ tô bóng trên các card đồ họa cũ hơn. Tính năng này đang thử nghiệm và một số cảnh có thể kết xuất không chính xác"
 
 #. :src: bpy.types.CyclesPreferences.use_oneapirt
 msgid "Embree on GPU"
@@ -2247,7 +2247,7 @@ msgstr "Chế Độ Tinh Chỉnh: Kho Lưu Trữ Hành Động"
 
 #. :src: bpy.types.AnimData.action_tweak_storage
 msgid "Slot to temporarily hold the main action while in tweak mode"
-msgstr "Khe để tạm thời giữ hành động chính trong khi ở chế độ tinh chỉnh"
+msgstr "Khe để tạm thời giữ hành động chính trong khi ở chế độ hiệu chỉnh"
 
 #. :src: bpy.types.AnimData.drivers
 #. :src: bpy.types.AnimDataDrivers
@@ -3385,7 +3385,7 @@ msgstr "Bản Quyền"
 
 #. :src: bpy.types.AssetMetaData.copyright
 msgid "Copyright notice for this asset. An empty copyright notice does not necessarily indicate that this is copyright-free. Contact the author if any clarification is needed"
-msgstr "Thông báo bản quyền cho nội dung này. Thông báo bản quyền trống không nhất thiết chỉ ra rằng cái này không có bản quyền. Liên hệ với tác giả nếu cần làm rõ vấn đề"
+msgstr "Thông báo bản quyền cho tài sản này. Một thông báo bản quyền trống rỗng không nhất thiết chỉ ra rằng đây là tài sản phi bản quyền. Xin liên hệ với tác giả nếu cần phải làm rõ"
 
 #. :src: bpy.types.AssetMetaData.description
 #. :src: bpy.types.EnumPropertyItem.description
@@ -3413,7 +3413,7 @@ msgstr "Giấy Phép"
 
 #. :src: bpy.types.AssetMetaData.license
 msgid "The type of license this asset is distributed under. An empty license name does not necessarily indicate that this is free of licensing terms. Contact the author if any clarification is needed"
-msgstr "Thể loại giấy phép mà tài sản này được phân phối theo. Tên giấy phép trống không nhất thiết chỉ ra rằng cái này không có điều khoản cấp phép. Liên hệ với tác giả nếu cần làm rõ vấn đề"
+msgstr "Thể loại giấy phép mà tài sản này được phân phối theo. Tên giấy phép trống rỗng không nhất thiết có nghĩa là tài sản này không bị ràng buộc bởi các điều khoản giấy phép. Hãy liên hệ với tác giả nếu cần làm rõ"
 
 #. :src: bpy.types.AssetMetaData.tags
 #. :src: bpy.types.ASSETBROWSER_PT_metadata_tags
@@ -11271,7 +11271,7 @@ msgstr "Sử dụng các đường biên soạn làm giới hạn khoanh vùng t
 
 #. :src: bpy.types.BrushGpencilSettings.fill_extend_mode
 msgid "Closure Mode"
-msgstr "Chế Độ Khép Kín"
+msgstr "Chế Độ Lấp Khe"
 
 #. :src: bpy.types.BrushGpencilSettings.fill_extend_mode
 msgid "Types of stroke extensions used for closing gaps"
@@ -12283,7 +12283,7 @@ msgstr "Đường Viền"
 #. :src: bpy.types.OBJECT_OT_gpencil_modifier_add.type:'GP_OUTLINE'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'GREASE_PENCIL_OUTLINE'
 msgid "Convert stroke to perimeter"
-msgstr "Chuyển đổi nét vẽ thành đường viền chu vi"
+msgstr "Chuyển đổi nét vẽ thành chu vi"
 
 #. :src: bpy.types.BrushGpencilSettings.use_settings_postprocess
 msgid "Use Post-Process Settings"
@@ -31358,11 +31358,11 @@ msgstr "Kiểu nắp ở đầu nét vẽ"
 
 #. :src: bpy.types.GPencilStroke.time_start
 msgid "Init Time"
-msgstr "Thời Điểm Bắt Đầu"
+msgstr "Thời Gian Khởi Đầu"
 
 #. :src: bpy.types.GPencilStroke.time_start
 msgid "Initial time of the stroke"
-msgstr "Thời điểm bắt đầu của nét vẽ"
+msgstr "Thời gian khởi đầu của nét vẽ"
 
 #. :src: bpy.types.GPencilStroke.triangles
 #. :src: bpy.types.GeometryNodeFillCurve.mode:'TRIANGLES'
@@ -31447,7 +31447,7 @@ msgstr "Cường độ của màu (hệ số alpha)"
 
 #. :src: bpy.types.GPencilStrokePoint.time
 msgid "Time relative to stroke start"
-msgstr "Thời gian tương đối với điểm khởi đầu của nét vẽ"
+msgstr "Thời gian tương đối với đầu nét vẽ"
 
 #. :src: bpy.types.GPencilStrokePoint.uv_fill
 msgid "UV Fill"
@@ -34111,7 +34111,7 @@ msgstr "Kích Thước Máy Quay Phim Bóng Tối"
 #. :src: bpy.types.LineartGpencilModifier.shadow_camera_size
 #. :src: bpy.types.GreasePencilLineartModifier.shadow_camera_size
 msgid "Represents the \"Orthographic Scale\" of an orthographic camera. If the camera is positioned at the light's location with this scale, it will represent the coverage of the shadow \"camera\""
-msgstr "Đại diện cho \"Tỷ Lệ Trực Giao\" của máy quay phim trực giao. Nếu máy quay phim được đặt ở vị trí của nguồn sáng với tỷ lệ này thì nó sẽ đại diện cho phạm vi bao trùm của \"máy quay phim\" bóng tối"
+msgstr "Biểu thị \"Tỷ Lệ Phép Chiếu Trực Giao\" của một máy quay phim trực giao. Nếu máy quay phim được đặt tại vị trí của nguồn sáng với tỷ lệ này thì nó sẽ biểu thị phạm vi bao phủ của \"máy quay phim\" bóng tối"
 
 #. :src: bpy.types.LineartGpencilModifier.shadow_region_filtering
 #. :src: bpy.types.GreasePencilLineartModifier.shadow_region_filtering
@@ -39327,7 +39327,7 @@ msgstr "Che Khuất"
 #. :src: bpy.types.Brush.use_automasking_view_occlusion
 #. :src: bpy.types.Sculpt.use_automasking_view_occlusion
 msgid "Only affect vertices that are not occluded by other faces. (Slower performance)"
-msgstr "Duy tác động các điểm đỉnh không bị che khuất bởi các mặt khác. (Hiệu suất hoạt động chậm hơn)"
+msgstr "Duy ảnh hưởng đến các điểm đỉnh không bị che khuất bởi các mặt khác mà thôi. (Hiệu suất hoạt động chậm hơn)"
 
 #. :src: bpy.types.Brush.use_cloth_collision
 msgid "Collide with objects during the simulation"
@@ -39349,7 +39349,7 @@ msgstr "Dời Hình Véctơ"
 
 #. :src: bpy.types.Brush.use_color_as_displacement
 msgid "Handles each pixel color as individual vector for displacement. Works only with area plane mapping"
-msgstr "Xử lý từng màu điểm ảnh như đơn vectơ riêng lẻ cho quá trình dời hình. Chỉ hoạt động với ánh xạ Khu Vực Bề Diện"
+msgstr "Xử lý màu của mỗi điểm ảnh như một véctơ riêng lẻ cho sự dời hình. Chỉ hoạt động với ánh xạ bình diện khu vực mà thôi"
 
 #. :src: bpy.types.Brush.use_connected_only
 #. :src: bpy.types.ToolSettings.use_proportional_connected
@@ -41115,7 +41115,7 @@ msgstr "Căn Chỉnh Chiều Ngang"
 #. :src: bpy.types.TextCurve.align_x
 #. :src: bpy.types.GeometryNodeStringToCurves.align_x
 msgid "Text horizontal alignment from the object center"
-msgstr "Căn chỉnh chiều ngang văn bản từ trung tâm của đối tượng"
+msgstr "Căn chỉnh chiều ngang văn bản từ tâm đối tượng"
 
 #. :src: bpy.types.TextCurve.align_x:'LEFT'
 #. :src: bpy.types.GeometryNodeStringToCurves.align_x:'LEFT'
@@ -43077,7 +43077,7 @@ msgstr "Mép Lề Đường Khâu"
 
 #. :src: bpy.types.Image.seam_margin
 msgid "Margin to take into account when fixing UV seams during painting. Higher number would improve seam-fixes for mipmaps, but decreases performance"
-msgstr "Mép lề cần tính đến khi sửa chữa các đường khâu UV trong quá trình sơn. Số cao hơn sẽ cải thiện các sửa lỗi đường khâu cho mipmap, song sẽ giảm hiệu suất hoạt động"
+msgstr "Mép lề cần cân nhắc đến khi chỉnh sửa đường khâu UV trong quá trình sơn. Số cao hơn sẽ cải thiện khả năng sửa đường khâu trong các ánh xạ MIP, song sẽ làm giảm hiệu suất hoạt động"
 
 #. :src: bpy.types.Image.size
 msgid "Width and height of the image buffer in pixels, zero when image data can't be loaded"
@@ -44983,7 +44983,7 @@ msgstr "Pháp Tuyến Góc"
 
 #. :src: bpy.types.Mesh.corner_normals
 msgid "The \"slit\" normal direction of each face corner, influenced by vertex normals, sharp faces, sharp edges, and custom normals. May be empty"
-msgstr "Chiều hướng pháp tuyến “tách phân” của mỗi góc mặt, chịu ảnh hưởng của các pháp tuyến điểm đỉnh, các mặt sắc nhọn, các cạnh sắc nét và các pháp tuyến tùy chỉnh. Có thể là trống rỗng"
+msgstr "Hướng pháp tuyến \"tách phân\" của mỗi góc mặt, chịu ảnh hưởng bởi các pháp tuyến của điểm đỉnh, các mặt sắc cạnh, các cạnh sắc và pháp tuyến tùy chỉnh. Có thể trống rỗng"
 
 #. :src: bpy.types.Mesh.edges
 #. :src: bpy.types.BevelModifier.affect:'EDGES'
@@ -59365,7 +59365,7 @@ msgstr "Lựa Chọn Cạnh UV"
 
 #. :src: bpy.types.MeshUVLoopLayer.edge_selection
 msgid "Selection state of the edge in the UV editor"
-msgstr "Trạng thái lựa chọn của cạnh trong trình biên soạn UV"
+msgstr "Trạng thái lựa chọn của cạnh trong Trình Biên Soạn UV"
 
 #. :src: bpy.types.MeshUVLoopLayer.name
 #. :src: bpy.types.TexPaintSlot.uv_layer
@@ -59390,7 +59390,7 @@ msgstr "Lựa Chọn Điểm Đỉnh UV"
 
 #. :src: bpy.types.MeshUVLoopLayer.vertex_selection
 msgid "Selection state of the face corner the UV editor"
-msgstr "Trạng thái lựa chọn của góc mặt trình biên soạn UV"
+msgstr "Trạng thái lựa chọn của góc mặt trong trình biên soạn UV"
 
 #. :src: bpy.types.MeshVertex
 msgid "Mesh Vertex"
@@ -59536,7 +59536,7 @@ msgstr "Thời Gian Thi Hành"
 
 #. :src: bpy.types.Modifier.execution_time
 msgid "Time in seconds that the modifier took to evaluate. This is only set on evaluated objects. If multiple modifiers run in parallel, execution time is not a reliable metric"
-msgstr "Thời gian tính bằng giây mà bộ điều chỉnh sử dụng để tính toán. Cái này chỉ được đặt trên các đối tượng được tính toán mà thôi. Nếu nhiều bộ điều chỉnh cùng chạy song song một lúc thì thời gian thi hành không phải là thước đo đáng tin cậy"
+msgstr "Thời gian, trong số giây, mà bộ điều chỉnh sử dụng để tính toán. Cái này chỉ được đặt trên các đối tượng được tính toán mà thôi. Nếu nhiều bộ điều chỉnh cùng chạy song song một lúc, thì thời gian thi hành không phải là một thước đo đáng tin cậy"
 
 #. :src: bpy.types.Modifier.is_active
 #. :src: bpy.types.ObjectModifiers.active
@@ -60757,7 +60757,7 @@ msgstr "Dựa Trên Chỉ Số"
 
 #. :src: bpy.types.BooleanModifier.material_mode:'INDEX'
 msgid "Set the material on new faces based on the order of the material slot lists. If a material doesn't exist on the modifier object, the face will use the same material slot or the first if the object doesn't have enough slots"
-msgstr "Đặt nguyên vật liệu trên các mặt mới, dựa trên thứ tự danh sách khe nguyên vật liệu. Nếu một nguyên vật liệu không tồn tại trên đối tượng bộ điều chỉnh thì mặt sẽ sử dụng cùng một khe nguyên vật liệu, hoặc khe đầu tiên nếu đối tượng không có đủ số khe"
+msgstr "Đặt nguyên vật liệu trên các mặt mới dựa trên thứ tự của các danh sách khe nguyên vật liệu. Nếu một nguyên vật liệu không tồn tại trên đối tượng bộ điều chỉnh thì mặt sẽ sử dụng cùng một khe nguyên vật liệu, hoặc cái đầu tiên nếu đối tượng không có đủ số khe"
 
 #. :src: bpy.types.BooleanModifier.material_mode:'TRANSFER'
 msgid "Transfer"
@@ -60765,7 +60765,7 @@ msgstr "Thuyên Chuyển"
 
 #. :src: bpy.types.BooleanModifier.material_mode:'TRANSFER'
 msgid "Transfer materials from non-empty slots to the result mesh, adding new materials as necessary. For empty slots, fall back to using the same material index as the operand mesh"
-msgstr "Thuyên chuyển nguyên vật liệu từ các khe không trống sang khung lưới kết quả, cho thêm nguyên vật liệu mới vào nếu cần. Đối với các khe trống rỗng thì quay trở lại sử dụng cùng một chỉ số nguyên vật liệu như khung lưới cung cấp trong toán hạng"
+msgstr "Thuyên chuyển nguyên vật liệu từ các khe không trống rỗng sang khung lưới kết quả, thêm nguyên vật liệu mới khi cần thiết. Đối với các khe trống rỗng, dự phòng bằng cách sử dụng cùng chỉ số nguyên vật liệu như khung lưới toán hạng"
 
 #. :src: bpy.types.BooleanModifier.object
 msgid "Mesh object to use for Boolean operation"
@@ -73071,7 +73071,6 @@ msgid "Node socket data type"
 msgstr ""
 
 #. :src: bpy.types.GeometryNodeSampleGrid.interpolation_mode
-#, fuzzy
 msgid "Interpolation Mode"
 msgstr "Chế Độ Nội Suy"
 
@@ -73245,7 +73244,7 @@ msgstr "Z Lên Trên"
 
 #. :src: bpy.types.GeometryNodeSetCurveNormal.mode:'Z_UP'
 msgid "Calculate normals perpendicular to the Z axis and the curve tangent. If a series of points is vertical, the X axis is used"
-msgstr "Tính toán các pháp tuyến vuông góc với trục Z và tiếp tuyến của đường cong. Nếu một loạt các điểm đều là thẳng đứng thì trục X được sử dụng"
+msgstr "Tính toán các pháp tuyến vuông góc với trục Z, và tiếp tuyến của đường cong. Nếu một loạt các điểm là thẳng đứng, thì trục X sẽ được sử dụng"
 
 #. :src: bpy.types.GeometryNodeSetCurveNormal.mode:'FREE'
 msgid "Use the stored custom normal attribute as the final normals"
@@ -82808,11 +82807,11 @@ msgstr "Hệ số để đổi tỷ lệ kích thước đầu bút theo"
 #. :src: bpy.types.BRUSH_OT_sculpt_curves_falloff_preset
 msgctxt "Operator"
 msgid "Curve Falloff Preset"
-msgstr "Sắp Đặt Sẵn Suy Giảm Dần của Đường Cong"
+msgstr "Sắp Đặt Sẵn về Suy Giảm Dần của Đường Cong"
 
 #. :src: bpy.types.BRUSH_OT_sculpt_curves_falloff_preset
 msgid "Set Curve Falloff Preset"
-msgstr "Sắp Đặt Sẵn Suy Giảm Dần của Đường Cong"
+msgstr "Đặt Mẫu Thiết Lập Sẵn về Độ Suy Giảm Ảnh Hưởng Dọc Đường Cong"
 
 #. :src: bpy.types.BRUSH_OT_stencil_control
 msgctxt "Operator"
@@ -88253,7 +88252,7 @@ msgstr "Xuất khẩu các pháp tuyến điểm đỉnh với các hình mẫu 
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_morph_reset_sk_data
 msgid "Reset shape keys between actions"
-msgstr "Hoàn lại các hình mẫu giữa các hành động"
+msgstr "Hoàn lại hình mẫu giữa các hành động"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_morph_reset_sk_data
 msgid "Reset shape keys between each action exported. This is needed when some SK channels are not keyed on some animations"
@@ -88310,7 +88309,7 @@ msgstr "Xuất khẩu các pháp tuyến điểm đỉnh với những khung lư
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_optimize_animation_keep_anim_armature
 msgid "Force keeping channels for bones"
-msgstr "Ép buộc duy trì các kênh cho xương"
+msgstr "Ép giữ các kênh cho xương"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_optimize_animation_keep_anim_armature
 msgid "If all keyframes are identical in a rig, force keeping the minimal animation. When off, all possible channels for the bones will be exported, even if empty (minimal animation, 2 keyframes)"
@@ -88318,7 +88317,7 @@ msgstr "Nếu toàn bộ các khung khóa đều giống hệt nhau trong một 
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_optimize_animation_keep_anim_object
 msgid "Force keeping channel for objects"
-msgstr "Bắt buộc duy trì kênh cho đối tượng"
+msgstr "Ép giữ kênh cho các đối tượng"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_optimize_animation_keep_anim_object
 msgid "If all keyframes are identical for object transformations, force keeping the minimal animation"
@@ -88358,7 +88357,7 @@ msgstr ""
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_reset_pose_bones
 msgid "Reset pose bones between actions"
-msgstr "Hoàn lại các xương tư thế giữa các hành động"
+msgstr "Hoàn lại xương tư thế giữa các hành động"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_reset_pose_bones
 msgid "Reset pose bones between each action exported. This is needed when some bones are not keyed on some animations"
@@ -90996,7 +90995,7 @@ msgstr "Đưa nét vẽ về phía sau"
 #. :src: bpy.types.GPENCIL_OT_frame_clean_duplicate
 msgctxt "Operator"
 msgid "Clean Duplicate Frames"
-msgstr "Xóa Khung Hình Trùng Lặp"
+msgstr "Dọn Dẹp Khung Hình Trùng Lặp"
 
 #. :src: bpy.types.GPENCIL_OT_frame_clean_duplicate
 msgid "Remove duplicate keyframes"
@@ -91480,7 +91479,7 @@ msgstr "Tạo bản sao của tầng Bút Chì Dầu đang hoạt động sang �
 #. :src: bpy.types.GPENCIL_OT_materials_copy_to_object.only_active
 msgctxt "GPencil"
 msgid "Only Active"
-msgstr "Duy cái đang Hoạt Động"
+msgstr "Duy Đang Hoạt Động"
 
 #. :src: bpy.types.GPENCIL_OT_layer_duplicate_object.only_active
 msgid "Copy only active Layer, uncheck to append all layers"
@@ -92521,7 +92520,7 @@ msgstr "Đặt kiểu tay cầm"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_editcurve_set_handle_type
 msgid "Set the type of an edit curve handle"
-msgstr "Đặt kiểu tay cầm của một đường cong biên soạn"
+msgstr "Đặt kiểu tay cầm của đường cong đang biên soạn"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_enter_editcurve_mode
 msgctxt "Operator"
@@ -92688,15 +92687,15 @@ msgstr "Chuyển Đổi Nét Vẽ thành Đường Viền"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_outline.keep
 msgid "Try to keep global shape when the stroke thickness change"
-msgstr "Cố gắng duy trì hình dạng toàn cầu khi độ dày nét vẽ thay đổi"
+msgstr "Cố gắng duy trì hình dạng tổng thể khi độ dày của nét vẽ thay đổi"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_outline.material_mode:'KEEP'
 msgid "Keep Material"
-msgstr "Duy Trì Nguyên Vật Liệu"
+msgstr "Giữ Nguyên Vật Liệu"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_outline.material_mode:'KEEP'
 msgid "Keep current stroke material"
-msgstr "Duy trì nguyên vật liệu hiện tại của đầu bút"
+msgstr "Giữ nguyên vật liệu hiện tại của nét vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_outline.material_mode:'NEW'
 msgid "New Material"
@@ -92704,7 +92703,7 @@ msgstr "Nguyên Vật Liệu Mới"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_outline.thickness
 msgid "Thickness of the stroke perimeter"
-msgstr "Độ dày đường chu vi của nét vẽ"
+msgstr "Độ dày của chu vi nét vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_outline.view_mode
 #. :src: bpy.types.GPENCIL_OT_stroke_outline.view_mode:'VIEW'
@@ -92819,7 +92818,7 @@ msgstr "Đơn Giản Hóa Nét Vẽ theo phương pháp Cố Định"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_simplify_fixed
 msgid "Simplify selected strokes, reducing number of points using fixed algorithm"
-msgstr "Đơn giản hóa các nét đã chọn, giảm số điểm bằng thuật toán cố định"
+msgstr "Đơn giản hóa các nét đã chọn bằng cách giảm số lượng điểm, sử dụng thuật toán cố định"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_simplify_fixed.step
 msgid "Number of simplify steps"
@@ -92861,7 +92860,7 @@ msgstr "Đặt Điểm Bắt Đầu"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_start_set
 msgid "Set start point for cyclic strokes"
-msgstr "Đặt điểm bắt đầu cho các nét tuần hoàn"
+msgstr "Đặt điểm bắt đầu cho các nét vẽ tuần hoàn"
 
 #. :src: bpy.types.GPENCIL_OT_stroke_subdivide
 #. :src: bpy.types.GREASE_PENCIL_OT_stroke_subdivide
@@ -93217,7 +93216,7 @@ msgstr "Sơn Trọng Số Nét Vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_weight_paint
 msgid "Draw weight on stroke points"
-msgstr "Vẽ trọng lượng trên các điểm của nét vẽ"
+msgstr "Vẽ trọng số trên các điểm của nét vẽ"
 
 #. :src: bpy.types.GPENCIL_OT_weight_sample
 #. :src: bpy.types.GREASE_PENCIL_OT_weight_sample
@@ -106961,8 +106960,8 @@ msgid ""
 "Delete this library and all its items.\n"
 "Warning: No undo"
 msgstr ""
-"Xóa thư viện này và toàn bộ các phần tử của nó.\n"
-"Cảnh báo: Không thể hoàn tác (hủy bước) được"
+"Xóa thư viện này và toàn bộ các mục của nó.\n"
+"Cảnh báo: Không thể hoàn tác"
 
 #. :src: bpy.types.OUTLINER_OT_lib_operation.type:'RELOCATE'
 msgid "Relocate"
@@ -113774,7 +113773,7 @@ msgstr "Thêm Dải về Cảnh"
 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add
 msgid "Add a strip to the sequencer using a Blender scene as a source"
-msgstr "Thêm một dải cho trình phối hình dùng một cảnh của Blender làm nguồn"
+msgstr "Thêm một dải vào trình phối hình dùng cảnh của Blender làm nguồn"
 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add_new
 msgctxt "Operator"
@@ -113783,7 +113782,7 @@ msgstr "Thêm Dải với một Cảnh mới"
 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add_new
 msgid "Create a new Strip and assign a new Scene as source"
-msgstr "Kiến Tạo một Dải mới và ấn định một Cảnh mới làm nguồn"
+msgstr "Tạo một Dải mới và chỉ định một Cảnh mới làm nguồn"
 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add_new.type:'NEW'
 msgid "Add new Strip with a new empty Scene with default settings"
@@ -119154,7 +119153,7 @@ msgstr "Xoay toàn bộ các đối tượng gốc cho khớp với các cài đ
 
 #. :src: bpy.types.WM_OT_collada_export.apply_modifiers
 msgid "Apply modifiers to exported mesh (non destructive)"
-msgstr "Áp dụng các bộ điều chỉnh vào khung lưới được xuất khẩu (không hủy hoại (an toàn))"
+msgstr "Áp dụng các bộ điều chỉnh vào khung lưới khi xuất khẩu (phi hoại, không ảnh hưởng dữ liệu gốc)"
 
 #. :src: bpy.types.WM_OT_collada_export.deform_bones_only
 msgid "Deform Bones Only"
@@ -124899,7 +124898,7 @@ msgstr ""
 
 #. :src: bpy.types.VIEW3D_PT_copy_global_transform_mirror
 msgid "Mirror Options"
-msgstr "Các Tùy Chọn Phản Chiếu Đối Xứng"
+msgstr "Các Tùy Chọn Đối Xứng"
 
 #. :src: bpy.types.VIEW3D_PT_curves_sculpt_add_shape
 msgid "Curves Sculpt Add Curve Options"
@@ -124935,7 +124934,7 @@ msgstr "Phương Pháp Đặt Nét Vẽ"
 #. :src: bpy.types.VIEW3D_PT_gpencil_sculpt_automasking
 #: scripts/startup/bl_ui/space_view3d.py:8720
 msgid "Auto-masking"
-msgstr "Tự động chắn lọc"
+msgstr "Tự Động Chắn Lọc"
 
 #. :src: bpy.types.VIEW3D_PT_mask
 msgid "Masking"
@@ -125545,7 +125544,7 @@ msgstr "Biến Hóa Tô Phủ Kín"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'SCULPT_CURVES', 'builtin_brush.Paint Selection'
 msgctxt "Operator"
 msgid "Paint Selection"
-msgstr "Lựa Chọn Sơn"
+msgstr "Sơn Lựa Chọn"
 
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'SCULPT_CURVES', 'builtin_brush.Density'
 msgctxt "Operator"
@@ -127589,7 +127588,7 @@ msgstr "Các Nút Thể Tích Mới"
 
 #. :src: bpy.types.PreferencesExperimental.use_new_volume_nodes
 msgid "Enables visibility of the new Volume nodes in the UI"
-msgstr "Cho phép hiển thị các nút Thể Tích mới trong Giao Diện Người Dùng"
+msgstr "Bật tính hữu hình của các nút Thể Tích mới trong UI"
 
 #. :src: bpy.types.PreferencesExperimental.use_recompute_usercount_on_save_debug
 msgid "Recompute ID Usercount On Save"
@@ -129780,7 +129779,7 @@ msgstr "Không Bao Giờ Không Có"
 
 #. :src: bpy.types.Property.is_never_none
 msgid "True when this value can't be set to None"
-msgstr "Đúng khi không thể đặt giá trị này thành Không Có (None) được"
+msgstr "Đúng khi giá trị này không thể đặt thành None [Không Có]"
 
 #. :src: bpy.types.Property.is_output
 msgid "Return"
@@ -129895,7 +129894,7 @@ msgstr "Một chuỗi ký tự được hiển thị trong dạng ẩn khuất (
 
 #. :src: bpy.types.Property.subtype:'UNSIGNED'
 msgid "Unsigned"
-msgstr "Số Dương Không Dấu"
+msgstr "Không Dấu"
 
 #. :src: bpy.types.Property.subtype:'TIME'
 #. :src: bpy.types.Property.unit:'TIME'
@@ -129937,7 +129936,7 @@ msgstr "Góc Euler"
 #. :src: bpy.types.Property.subtype:'AXISANGLE'
 #: scripts/startup/bl_operators/wm.py:1419
 msgid "Axis-Angle"
-msgstr "Góc-Trục"
+msgstr "Trục-Góc"
 
 #. :src: bpy.types.Property.subtype:'XYZ'
 #: scripts/startup/bl_operators/wm.py:1420
@@ -133447,7 +133446,7 @@ msgstr "Thiên Lệch"
 
 #. :src: bpy.types.RenderSettings.bake_bias
 msgid "Bias towards faces further away from the object (in Blender units)"
-msgstr "Thiên lệch về phía các mặt nằm xa hơn đối tượng (trong đơn vị Blender)"
+msgstr "Thiên lệch về phía các bề mặt nằm xa hơn đối tượng (trong đơn vị Blender)"
 
 #. :src: bpy.types.RenderSettings.bake_margin_type
 msgid "Algorithm to generate the margin"
@@ -140125,7 +140124,7 @@ msgstr "Hiển Thị Bút Chì Dầu"
 #. :src: bpy.types.SpaceView3D.show_object_viewport_grease_pencil
 #. :src: bpy.types.XrSessionSettings.show_object_viewport_grease_pencil
 msgid "Show grease pencil objects"
-msgstr "Hiển thị các đối tượng bút chì dầu"
+msgstr "Hiển thị các đối tượng Bút Chì Dầu"
 
 #. :src: bpy.types.SpaceOutliner.use_filter_object_light
 msgid "Show Lights"
@@ -141439,7 +141438,7 @@ msgstr "Hiển Thị UV Sơn Chất Liệu"
 
 #. :src: bpy.types.SpaceUVEditor.show_texpaint
 msgid "Display overlay of texture paint UV layer"
-msgstr "Hiển thị lớp vẽ lồng của tầng UV sơn chất liệu"
+msgstr "Hiển thị lớp vẽ lồng của tầng lớp UV sơn chất liệu"
 
 #. :src: bpy.types.SpaceUVEditor.stretch_opacity
 msgid "Stretch Opacity"
@@ -141513,7 +141512,7 @@ msgstr "Bậc Chiều U"
 
 #. :src: bpy.types.Spline.order_u
 msgid "NURBS order in the U direction. Higher values make each point influence a greater area, but have worse performance"
-msgstr "Bậc của NURBS theo hướng U. Giá trị cao hơn làm cho mỗi điểm ảnh hưởng đến một khu vực lớn hơn, song có hiệu suất hoạt động kém hơn"
+msgstr "Bậc NURBS theo chiều hướng U. Giá trị càng cao thì sức ảnh hưởng của mỗi điểm đến một diện tích càng lớn, song hiệu suất hoạt động sẽ kém hơn"
 
 #. :src: bpy.types.Spline.order_v
 msgid "Order V"
@@ -141521,7 +141520,7 @@ msgstr "Bậc Chiều V"
 
 #. :src: bpy.types.Spline.order_v
 msgid "NURBS order in the V direction. Higher values make each point influence a greater area, but have worse performance"
-msgstr "Bậc của NURBS theo hướng V. Giá trị cao hơn làm cho mỗi điểm ảnh hưởng đến một khu vực lớn hơn, song có hiệu suất hoạt động kém hơn"
+msgstr "Bậc NURBS theo chiều hướng V. Giá trị càng cao thì sức ảnh hưởng của mỗi điểm đến một diện tích càng lớn, song hiệu suất hoạt động sẽ kém hơn"
 
 #. :src: bpy.types.Spline.point_count_u
 msgid "Points U"
@@ -144064,7 +144063,7 @@ msgstr "Bo Vát Cạnh"
 #. :src: bpy.types.ThemeView3D.edge_crease
 msgctxt "WindowManager"
 msgid "Edge Crease"
-msgstr "Miết Nếp Gấp"
+msgstr "Nếp Gấp Cạnh"
 
 #. :src: bpy.types.ThemeView3D.edge_facesel
 msgid "Edge UV Face Select"
@@ -146327,7 +146326,7 @@ msgstr "Sử dụng màu thế giới làm màu nền"
 #. :src: bpy.types.View3DShading.background_type:'VIEWPORT'
 msgctxt "View3D"
 msgid "Viewport"
-msgstr "Khung Nhìn"
+msgstr "Cổng Nhìn"
 
 #. :src: bpy.types.View3DShading.background_type:'VIEWPORT'
 msgid "Use a custom color limited to this viewport only"
@@ -146994,7 +146993,7 @@ msgstr "Không phải là dữ liệu, màn chắn lọc bool của thể tích 
 #. :src: bpy.types.VolumeGrid.data_type:'VECTOR_FLOAT'
 msgctxt "Volume"
 msgid "Float Vector"
-msgstr "Vectơ Số Thực"
+msgstr "Véctơ Số Thực Dấu Phẩy Động"
 
 #. :src: bpy.types.VolumeGrid.data_type:'VECTOR_FLOAT'
 msgid "3D float vector"
@@ -150541,17 +150540,17 @@ msgstr "Trọng Số Nét Bút Chì Dầu (Vẽ)"
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Weight (Blur)"
-msgstr "Trọng Lượng Nét Vẽ Bút Chì Dầu (Làm Nhòe Mờ)"
+msgstr "Trọng Số Nét Bút Chì Dầu (Làm Nhòe Mờ)"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Weight (Average)"
-msgstr "Trọng Lượng Nét Vẽ Bút Chì Dầu (Tính Trung Bình)"
+msgstr "Trọng Số Nét Bút Chì Dầu (Lấy Trung Bình)"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Weight (Smear)"
-msgstr "Trọng Lượng Nét Vẽ Bút Chì Dầu (Bôi Bẩn)"
+msgstr "Trọng Số Nét Bút Chì Dầu (Bôi Nhòe)"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
@@ -150832,7 +150831,7 @@ msgstr "Trượt Điểm Đỉnh/Cạnh"
 #. :src: KM_HIERARCHY.EMPTY:'TRACKBALL'
 msgctxt "WindowManager"
 msgid "TrackBall"
-msgstr "Trackball (Chuột Bi Lăn)"
+msgstr "TrackBall [Chuột Bi Lăn]"
 
 #. :src: KM_HIERARCHY.EMPTY:'RESIZE'
 msgctxt "WindowManager"
@@ -151613,7 +151612,7 @@ msgstr "Yêu cầu GPU AMD với kiến trúc Vega hoặc RDNA"
 #: scripts/addons_core/cycles/properties.py:1749
 #, python-format
 msgid "and AMD Radeon Pro %s driver or newer"
-msgstr "và trình điều khiển AMD Radeon Pro %s hoặc mới hơn"
+msgstr "và trình điều khiển AMD Radeon Pro %s hay mới hơn"
 
 #: scripts/addons_core/cycles/properties.py:1763
 msgid "Requires Intel GPU with Xe-HPG architecture"
@@ -151622,7 +151621,7 @@ msgstr "Yêu cầu GPU Intel với kiến trúc Xe-HPG"
 #: scripts/addons_core/cycles/properties.py:1757
 #, python-format
 msgid "and AMD driver version %s or newer"
-msgstr "và phiên bản trình điều khiển AMD %s hoặc mới hơn"
+msgstr "và trình điều khiển AMD phiên bản %s hay mới hơn"
 
 #: scripts/addons_core/cycles/properties.py:1764
 #, python-format
@@ -151649,7 +151648,7 @@ msgstr "Đòi hỏi Apple Silicon với macOS %s trở lên"
 #: scripts/addons_core/cycles/properties.py:1783
 #, python-format
 msgid "or AMD with macOS %s or newer"
-msgstr "hoặc AMD với macOS %s hoặc mới hơn"
+msgstr "hoặc AMD với hệ điều hành macOS %s trở lên"
 
 #: scripts/addons_core/cycles/properties.py:1776
 #, python-format
@@ -152678,7 +152677,7 @@ msgstr "Đối tượng đang hoạt động không có chứa bộ sưu tập n
 #: scripts/addons_core/pose_library/operators.py:431
 #, python-format
 msgid "Action %r is not a legacy pose library"
-msgstr "Hành động %r không phải là một thư viện tư thế lỗi thời"
+msgstr "Hành động %r không phải là một thư viện tư thế cũ"
 
 #: scripts/addons_core/pose_library/operators.py:408
 #: scripts/addons_core/pose_library/operators.py:442
@@ -154874,7 +154873,7 @@ msgstr "Phạm Vi Xoay Chiều"
 
 #: scripts/startup/bl_ui/properties_constraint.py:838
 msgid "Blender 2.6 doesn't support Python constraints yet"
-msgstr "Blender 2.6 chưa hỗ trợ các ràng buộc Python nhé"
+msgstr "Blender 2.6 chưa hỗ trợ ràng buộc Python"
 
 #: scripts/startup/bl_ui/properties_constraint.py:853
 msgctxt "Operator"
@@ -159282,7 +159281,7 @@ msgstr "Không có nút quan sát (viewer node) nào đang hoạt động cả"
 
 #: scripts/startup/bl_ui/space_spreadsheet.py:87
 msgid "Invalid id"
-msgstr "Chỉ danh id không hợp lệ"
+msgstr "ID không hợp lệ"
 
 #: scripts/startup/bl_ui/space_text.py:176
 msgctxt "Text"
@@ -162603,7 +162602,7 @@ msgstr "Điều Chỉnh Kích Thước Đèn Rọi"
 #: scripts/startup/bl_ui/space_view3d.py:3164
 #, python-format
 msgid "Spot Size: %.2f"
-msgstr "Kích Thước Điểm: %.2f"
+msgstr "Kích Thước Pha: %.2f"
 
 #: scripts/startup/bl_ui/space_view3d.py:3166
 msgctxt "Operator"
@@ -162949,7 +162948,7 @@ msgstr "Thư Viện Người Dùng"
 
 #: source/blender/blenkernel/intern/anim_data.cc:176
 msgid "No AnimData to set tmpact on"
-msgstr "Không có dữ liệu hoạt họa (AnimData) nào để đặt hành động tạm thời (tmpact) được"
+msgstr "Không có AnimData [Dữ Liệu Hoạt Họa] để đặt tmpact [Hành Động Tạm Thời] vào"
 
 #: source/blender/blenkernel/intern/anim_data.cc:189
 msgid "No AnimData to set action on"
@@ -165349,11 +165348,11 @@ msgstr "Không thể sử dụng dữ liệu thư viện để thao tác tư th�
 
 #: source/blender/editors/armature/pose_lib_2.cc:507
 msgid "[Tab] - Show original pose"
-msgstr "[Tab] - Hiển thị tư thế ban đầu"
+msgstr "[Tab] - Hiển thị tư thế gốc"
 
 #: source/blender/editors/armature/pose_lib_2.cc:510
 msgid "[Tab] - Show blended pose"
-msgstr "[Tab] - Hiển thị tư thế kết hợp"
+msgstr "[Tab] - Hiển thị tư thế pha trộn"
 
 #: source/blender/editors/armature/pose_lib_2.cc:513
 #, python-format
@@ -166128,7 +166127,7 @@ msgstr "Không có khung hình nào đang hoạt động để xóa cả"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.cc:3931
 msgid "Curve Edit mode not supported"
-msgstr "Chế độ Biên Soạn Đường Cong chưa được hỗ trợ"
+msgstr "Chế Độ Biên Soạn Đường Cong chưa được hỗ trợ"
 
 #: source/blender/editors/gpencil_legacy/gpencil_edit.cc:5146
 msgid "Cannot separate an object with one layer only"
@@ -166165,7 +166164,7 @@ msgstr "Quá nhiều nét vẽ được chọn, chỉ chắp nối %d nét vẽ 
 #: source/blender/editors/sculpt_paint/grease_pencil_draw_ops.cc:521
 #, python-format
 msgid "Fill: ESC/RMB cancel, LMB Fill, Shift Draw on Back, MMB Adjust Extend, S: Switch Mode, D: Stroke Collision | %s %s (%.3f)"
-msgstr "Tô Phủ Kín: ESC/NCP Hủy, NCT Tô phủ kín, Shift Vẽ trên Mặt Sau, NCG Điều Chỉnh Khoảng, S: Đổi Chế độ, D: Nét Vẽ Va Đập Nhau | %s %s (%.3f)"
+msgstr "Tô Phủ Kín: ESC/NCP hủy, NCT Tô Phủ Kín, Shift Vẽ ở Đằng Sau, NCG Điều Chỉnh Kéo Dài, S: Chuyển Đổi Chế Độ, D: Va Đập Nét Vẽ | %s %s (%.3f)"
 
 #: source/blender/editors/gpencil_legacy/gpencil_fill.cc:2304
 #: source/blender/editors/sculpt_paint/grease_pencil_draw_ops.cc:525
@@ -166435,15 +166434,15 @@ msgstr "Sơn Trọng Số Bút Chì Dầu: NCT để sơn | NCP/Escape để tho
 
 #: source/blender/editors/gpencil_legacy/gpencil_weight_paint.cc:721
 msgid "GPencil Weight Blur: LMB to blur | RMB/Escape to Exit"
-msgstr "Bút Chì Dầu: NCT để sơn | NCP/Escape để Thoát"
+msgstr "Làm Nhòe Mờ Trọng Số Bút Chì Dầu: NCT để làm nhòe mờ | NCP/Escape để thoát"
 
 #: source/blender/editors/gpencil_legacy/gpencil_weight_paint.cc:725
 msgid "GPencil Weight Average: LMB to set average | RMB/Escape to Exit"
-msgstr "Bút Chì Dầu: Trọng Lượng Trung Bình - NCT để đặt mức trung bình | NCP/Escape để Thoát"
+msgstr "Trung Bình Hóa Trọng Số Bút Chì Dầu: NCT để đặt trung bình | NCP/Escape để thoát"
 
 #: source/blender/editors/gpencil_legacy/gpencil_weight_paint.cc:729
 msgid "GPencil Weight Smear: LMB to smear | RMB/Escape to Exit"
-msgstr "Bút Chì Dầu: Bôi Nhòe Trọng Lượng - NCT để bôi nhòe | NCP/Escape để Thoát"
+msgstr "Bôi Nhòe Trọng Số Bút Chì Dầu: NCT để bôi nhòe | NCP/Escape để Thoát"
 
 #: source/blender/editors/grease_pencil/intern/grease_pencil_add.cc:98
 msgid "Skin_light"
@@ -166868,7 +166867,7 @@ msgstr "Nội dung dán phải là 3 con số, định dạng: '[n, n, n]'"
 
 #: source/blender/editors/interface/interface_handlers.cc:2641
 msgid "Paste expected 4 numbers, formatted: '[n, n, n, n]'"
-msgstr "Đã dán 4 số kỳ vọng, định dạng là: ‘[n, n, n]’"
+msgstr "Nội dung dán phải là 4 con số, định dạng: '[n, n, n, n]'"
 
 #: source/blender/editors/interface/interface_handlers.cc:4631
 msgid "Unsupported key: Unknown"
@@ -166955,7 +166954,7 @@ msgstr "Độ Đục"
 
 #: source/blender/editors/interface/regions/interface_region_color_picker.cc:770
 msgid "Hex:"
-msgstr "Hệ(16):"
+msgstr "Thập Lục Phân:"
 
 #: source/blender/editors/interface/regions/interface_region_color_picker.cc:785
 msgid "(Gamma corrected)"
@@ -169989,19 +169988,19 @@ msgstr "Chất Lỏng: Không thể sử dụng thư mục bộ nhớ đệm m�
 #: source/blender/editors/physics/physics_fluid.cc:447
 #, python-format
 msgid "Fluid: %s complete! (%.2f)"
-msgstr "Chất lỏng: %s hoàn tất! (%.2f)"
+msgstr "Chất Lỏng: %s hoàn tất! (%.2f)"
 
 #: source/blender/editors/physics/physics_fluid.cc:344
 #: source/blender/editors/physics/physics_fluid.cc:452
 #, python-format
 msgid "Fluid: %s failed: %s"
-msgstr "Chất lỏng: %s thất bại: %s"
+msgstr "Chất Lỏng: %s đã gặp lỗi: %s"
 
 #: source/blender/editors/physics/physics_fluid.cc:347
 #: source/blender/editors/physics/physics_fluid.cc:455
 #, python-format
 msgid "Fluid: %s canceled!"
-msgstr "Chất lỏng: %s hủy bỏ!"
+msgstr "Chất Lỏng: %s đã bị hủy!"
 
 #: source/blender/editors/physics/physics_pointcache.cc:50
 msgid "Library override data-blocks only support Disk Cache storage"
@@ -170768,11 +170767,11 @@ msgstr "Cảnh Báo!"
 
 #: source/blender/editors/sculpt_paint/sculpt_dyntopo.cc:262
 msgid "Attribute Data Detected"
-msgstr "Phát Hiện thấy Dữ Liệu Thuộc Tính"
+msgstr "Phát Hiện Thấy Dữ Liệu Thuộc Tính"
 
 #: source/blender/editors/sculpt_paint/sculpt_dyntopo.cc:263
 msgid "Dyntopo will not preserve colors, UVs, or other attributes"
-msgstr "Liên Kết Cấu Trúc Động sẽ không bảo tồn màu sắc, UV, hay các thuộc tính khác đâu"
+msgstr "Cấu Trúc Động sẽ không bảo tồn màu sắc, UV hoặc các thuộc tính khác"
 
 #: source/blender/editors/sculpt_paint/sculpt_dyntopo.cc:270
 msgid "Generative Modifiers Detected!"
@@ -172243,7 +172242,7 @@ msgstr ""
 
 #: source/blender/editors/space_node/clipboard.cc:352
 msgid "The internal clipboard is empty"
-msgstr "Bộ nhớ tạm nội bộ trống rỗng"
+msgstr "Bảng nhớ tạm nội bộ hiện đang trống"
 
 #: source/blender/editors/space_node/clipboard.cc:357
 #, fuzzy
@@ -172399,7 +172398,7 @@ msgstr "{} (Số Thực Dấu Phẩy Động)"
 #: source/blender/editors/space_node/node_draw.cc:1397
 #, python-brace-format
 msgid "({}, {}, {}) (Vector)"
-msgstr ""
+msgstr "({}, {}, {}) (Véctơ)"
 
 #: source/blender/editors/space_node/node_draw.cc:1402
 #, python-brace-format
@@ -172435,7 +172434,7 @@ msgstr "Ma Trận"
 
 #: source/blender/editors/space_node/node_draw.cc:1443
 msgid "Value has not been logged"
-msgstr "Giá trị chưa được ghi nhật ký"
+msgstr "Giá trị chưa được ghi nhận"
 
 #: source/blender/editors/space_node/node_draw.cc:1447
 msgid "Integer field based on:"
@@ -172443,7 +172442,7 @@ msgstr "Trường số nguyên dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:1450
 msgid "Float field based on:"
-msgstr "Trường số thực dấu phẩy động dựa trên:"
+msgstr "Trường số thực dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:1453
 msgid "Vector field based on:"
@@ -172455,11 +172454,11 @@ msgstr "Trường Boolean dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:1459
 msgid "String field based on:"
-msgstr "Trường chuỗi ký tự dựa trên:"
+msgstr "Trường chuỗi dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:1462
 msgid "Color field based on:"
-msgstr "Trường màu sắc dựa trên:"
+msgstr "Trường màu dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:1465
 msgid "Rotation field based on:"
@@ -172568,7 +172567,7 @@ msgstr ""
 
 #: source/blender/editors/space_node/node_draw.cc:1938
 msgid "Unknown socket value. Either the socket was not used or its value was not logged during the last evaluation"
-msgstr "Giá trị ổ cắm chưa biết đến. Hoặc là ổ cắm không được sử dụng, hoặc giá trị của nó không được ghi lại, trong lần tính toán sau cùng"
+msgstr "Giá trị ổ cắm chưa biết. Hoặc là ổ cắm không được sử dụng, hoặc là giá trị của nó chưa được ghi nhận trong lần tính toán sau cùng"
 
 #: source/blender/editors/space_node/node_draw.cc:2883
 msgid "Accessed named attributes:"
@@ -174632,7 +174631,7 @@ msgstr " | [Ctrl] - Tăng tiến hoạt động"
 
 #: source/blender/editors/util/ed_draw.cc:537
 msgid " | Ctrl - Hold for 10% increments"
-msgstr " | [Ctrl] - Giữ để tăng tiến 10%"
+msgstr " | Ctrl - Giữ để có gia lượng 10%"
 
 #: source/blender/editors/util/ed_util.cc:375
 msgid "Unpack File"
@@ -174694,12 +174693,12 @@ msgstr "Ước tính giá trị số cung cấp ở đầu vào"
 #: source/blender/editors/util/select_utils.cc:168
 msgctxt "Operator"
 msgid "Select (Extend)"
-msgstr "Chọn (Mở rộng)"
+msgstr "Chọn (Mở Rộng)"
 
 #: source/blender/editors/util/select_utils.cc:170
 msgctxt "Operator"
 msgid "Select (Deselect)"
-msgstr "Chọn (Hủy Chọn)"
+msgstr "Lựa Chọn (Hủy Chọn)"
 
 #: source/blender/editors/util/select_utils.cc:172
 msgctxt "Operator"
@@ -175227,7 +175226,7 @@ msgstr "%s: Sẽ không viết đè nội dung hiện có %s"
 #: source/blender/io/usd/intern/usd_asset_utils.cc:171
 #, python-format
 msgid "%s: Can't resolve path %s"
-msgstr "%s: Không thể lý giải được đường dẫn %s được"
+msgstr "%s: Không thể lý giải đường dẫn %s"
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:178
 #, python-format
@@ -175262,7 +175261,7 @@ msgstr "%s: Bộ đệm rỗng (Null: bất khả định) cho tài sản nguồ
 #: source/blender/io/usd/intern/usd_asset_utils.cc:237
 #, python-format
 msgid "%s: Can't open destination asset %s for writing"
-msgstr "%s: Không thể mở nội dung đích %s để viết được"
+msgstr "%s: Không thể mở tài sản đích %s để viết được"
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:248
 #, python-format
@@ -175346,12 +175345,12 @@ msgstr "Lỗi ngoại lệ đã xảy ra khi gọi móc USD hook ‘%s’"
 #: source/blender/io/usd/intern/usd_mesh_utils.cc:43
 #, python-format
 msgid "USD Import: color attribute value '%s' count inconsistent with interpolation type"
-msgstr "Nhập Khẩu USD: giá trị thuộc tính màu '%s' tính bất đồng với thể loại nội suy"
+msgstr "Nhập USD: số lượng giá trị thuộc tính màu '%s' không nhất quán với kiểu nội suy"
 
 #: source/blender/io/usd/intern/usd_mesh_utils.cc:68
 #, python-format
 msgid "USD Import: couldn't add color attribute '%s'"
-msgstr "Nhập Khẩu USD: không thể cộng thêm thuộc tính màu '%s' được"
+msgstr "Nhập Khẩu USD: không thể cho thêm thuộc tính màu '%s' vào được"
 
 #: source/blender/io/usd/intern/usd_reader_curve.cc:309
 #: source/blender/io/usd/intern/usd_reader_mesh.cc:401
@@ -175516,7 +175515,7 @@ msgstr "%s: Không thể tìm thấy tổ tiên Xform chung cho hình cơ bản 
 #: source/blender/io/usd/intern/usd_writer_abstract.cc:407
 #, python-format
 msgid "USD Export: no bounds could be computed for %s"
-msgstr "Xuất Khẩu USD: không thể tính ranh giới cho %s"
+msgstr "Xuất Khẩu USD: không thể tính toán khung viền cho %s"
 
 #: source/blender/io/usd/intern/usd_writer_curves.cc:115
 msgid "Curve width size not supported for USD interpolation"
@@ -176349,7 +176348,7 @@ msgstr "Nhỏ"
 
 #: source/blender/makesrna/intern/rna_fluid.cc:849
 msgid "Mini float (Use 8 bit where possible, otherwise use 16 bit)"
-msgstr "Số thực nhỏ (Sử dụng 8 bit nếu có thể, nếu không thì sử dụng 16 bit)"
+msgstr "Số thực dấu phẩy động nhỏ (Dùng 8 bit khi có thể, nếu không thì dùng 16 bit)"
 
 #: source/blender/makesrna/intern/rna_fluid.cc:1197
 msgid "Emit fluid from mesh surface or volume"
@@ -176675,7 +176674,7 @@ msgstr "Không thể sao chép mục được"
 
 #: source/blender/makesrna/intern/rna_nodetree.cc:755
 msgid "CustomGroup"
-msgstr "Nhóm Tùy Chỉnh"
+msgstr "CustomGroup [Nhóm Tùy Chỉnh]"
 
 #: source/blender/makesrna/intern/rna_nodetree.cc:756
 msgid "Custom Group Node"
@@ -176683,7 +176682,7 @@ msgstr "Nút Nhóm Tùy Chỉnh"
 
 #: source/blender/makesrna/intern/rna_nodetree.cc:762
 msgid "UNDEFINED"
-msgstr "KHÔNG XÁC ĐỊNH"
+msgstr "CHƯA XÁC ĐỊNH RÕ RÀNG"
 
 #: source/blender/makesrna/intern/rna_nodetree.cc:150
 msgctxt "NodeTree"
@@ -178640,7 +178639,7 @@ msgstr "Giá trị ID"
 
 #: source/blender/nodes/composite/nodes/node_composite_image.cc:800
 msgid "Render passes not supported in the Viewport compositor"
-msgstr "Các lượt kết xuất vẫn chưa được hỗ trợ trong tổng hợp Cổng Chiếu"
+msgstr "Các lượt kết xuất chưa được hỗ trợ trong trình tổng hợp Cổng Nhìn"
 
 #: source/blender/nodes/composite/nodes/node_composite_image.cc:743
 msgid "Viewport compositor setup not fully supported"
@@ -179539,7 +179538,7 @@ msgstr "Các giá trị sử dụng để sắp xếp các điểm của đườ
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_topology_points_of_curve.cc:23
 msgid "Which of the sorted points to output"
-msgstr "Điểm đã sắp xếp nào sẽ xuất ra"
+msgstr "Điểm nào trong số các điểm đã sắp xếp trật tự sẽ được xuất ra"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_topology_points_of_curve.cc:26
 msgid "A point of the curve, chosen by the sort index"
@@ -180308,7 +180307,7 @@ msgstr "Các giá trị sắp xếp thứ tự các góc gắn vào cạnh"
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_corners_of_face.cc:23
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_corners_of_vertex.cc:22
 msgid "Which of the sorted corners to output"
-msgstr "Xuất góc nào vốn được sắp xếp thứ tự đây"
+msgstr "Góc nào trong số các góc đã sắp xếp trật tự sẽ được xuất ra"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_corners_of_edge.cc:26
 msgid "A corner of the input edge in its face's winding order, chosen by the sort index"
@@ -180414,7 +180413,7 @@ msgstr "Các giá trị sử dụng để sắp xếp các cạnh kết nối v�
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_edges_of_vertex.cc:23
 msgid "Which of the sorted edges to output"
-msgstr "Xuất những cạnh nào đã được sắp xếp theo thứ tự đây"
+msgstr "Cạnh nào trong số các cạnh đã sắp xếp trật tự sẽ được xuất ra"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_edges_of_vertex.cc:26
 msgid "An edge connected to the face, chosen by the sort index"
@@ -182377,7 +182376,7 @@ msgstr "Đã Lưu \"%s\""
 #: source/blender/windowmanager/intern/wm_files.cc:2663
 #, python-format
 msgid "Can't read alternative start-up file: \"%s\""
-msgstr "Không đọc được tập tin khởi động thay thế: '%s'"
+msgstr "Không thể đọc tập tin khởi động thay thế: \"%s\""
 
 #: source/blender/windowmanager/intern/wm_files_link.cc:706
 msgid "Not a library"
@@ -182660,15 +182659,15 @@ msgstr "Tập lệnh Python sử dụng OpenGL để vẽ"
 
 #: source/blender/windowmanager/intern/wm_window.cc:1993
 msgid "One of the add-ons or scripts is using OpenGL and will not work correct on Metal"
-msgstr "Một trong những tiện ích bổ sung hoặc tập lệnh hiện đang sử dụng OpenGL và sẽ không hoạt động bình thường trên Metal"
+msgstr "Một trong các trình bổ sung hoặc tập lệnh đang sử dụng OpenGL và sẽ không hoạt động chính xác trên Metal"
 
 #: source/blender/windowmanager/intern/wm_window.cc:1996
 msgid "Please contact the developer of the add-on to migrate to use 'gpu' module"
-msgstr "Xin vui lòng liên hệ với nhà phát triển tiện ích bổ sung để chuyển sang sử dụng mô-đun 'gpu'"
+msgstr "Xin vui lòng liên hệ với người phát triển trình bổ sung để chuyển sang sử dụng mô-đun 'gpu'"
 
 #: source/blender/windowmanager/intern/wm_window.cc:2004
 msgid "See system tab in preferences to switch to OpenGL backend"
-msgstr "Xin xem thẻ hệ thống trong cài đặt sở thích để chuyển sang nền phụ trợ OpenGL"
+msgstr "Xem thẻ hệ thống trong cài đặt sở thích để chuyển đổi sang nền phụ trợ OpenGL"
 
 #: source/blender/windowmanager/intern/wm_window.cc:1134
 #: source/blender/windowmanager/intern/wm_window.cc:1146
@@ -182677,7 +182676,7 @@ msgstr "Đã thất bại trong việc kiến tạo cửa sổ"
 
 #: source/blender/windowmanager/intern/wm_window.cc:2031
 msgid "One of the add-ons or scripts is using OpenGL and will not work correct on Metal. Please contact the developer of the add-on to migrate to use 'gpu' module"
-msgstr "Một trong những tiện ích bổ sung hoặc tập lệnh hiện đang sử dụng OpenGL và sẽ không hoạt động chính xác trên Metal. Xin vui lòng liên hệ với nhà phát triển tiện ích bổ sung để chuyển sang sử dụng mô-đun 'gpu' nhé"
+msgstr "Một trong các trình bổ sung hoặc tập lệnh đang sử dụng OpenGL và sẽ không hoạt động chính xác trên Metal. Xin vui lòng liên hệ với người phát triển của trình bổ sung để chuyển sang sử dụng mô-đun 'gpu' [đơn vị xử lý đồ họa]"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
@@ -183656,9 +183655,8 @@ msgid "Hausa (Hausa)"
 msgstr "Tiếng Hausa (Hausa)"
 
 #. :src: Languages’ labels from bl_i18n_utils/settings.py
-#, fuzzy
 msgid "Kazakh (Қазақша)"
-msgstr "Tiếng Kazakhstan (қазақша)"
+msgstr "Tiếng Kazakh (Қазақша)"
 
 #. :src: Languages’ labels from bl_i18n_utils/settings.py
 msgid "Abkhaz (Аԥсуа бызшәа)"

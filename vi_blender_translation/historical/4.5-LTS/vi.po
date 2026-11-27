@@ -3277,7 +3277,7 @@ msgstr "Chế Độ Tinh Chỉnh: Kho Lưu Trữ Hành Động"
 
 #. :src: bpy.types.AnimData.action_tweak_storage
 msgid "Slot to temporarily hold the main action while in tweak mode"
-msgstr "Khe để tạm thời giữ hành động chính trong khi ở chế độ tinh chỉnh"
+msgstr "Khe để tạm thời giữ hành động chính trong khi ở chế độ hiệu chỉnh"
 
 #. :src: bpy.types.AnimData.drivers
 #. :src: bpy.types.AnimDataDrivers
@@ -57073,7 +57073,7 @@ msgstr "Lựa Chọn Cạnh UV"
 
 #. :src: bpy.types.MeshUVLoopLayer.edge_selection
 msgid "Selection state of the edge in the UV editor"
-msgstr "Trạng thái lựa chọn của cạnh trong trình biên soạn UV"
+msgstr "Trạng thái lựa chọn của cạnh trong Trình Biên Soạn UV"
 
 #. :src: bpy.types.MeshUVLoopLayer.name
 #. :src: bpy.types.TexPaintSlot.uv_layer
@@ -57098,7 +57098,7 @@ msgstr "Lựa Chọn Điểm Đỉnh UV"
 
 #. :src: bpy.types.MeshUVLoopLayer.vertex_selection
 msgid "Selection state of the face corner the UV editor"
-msgstr "Trạng thái lựa chọn của góc mặt trình biên soạn UV"
+msgstr "Trạng thái lựa chọn của góc mặt trong trình biên soạn UV"
 
 #. :src: bpy.types.MeshVertex
 msgid "Mesh Vertex"
@@ -87886,11 +87886,11 @@ msgstr "Hệ số để đổi tỷ lệ kích thước đầu bút theo"
 #. :src: bpy.types.BRUSH_OT_sculpt_curves_falloff_preset
 msgctxt "Operator"
 msgid "Curve Falloff Preset"
-msgstr "Sắp Đặt Sẵn Suy Giảm Dần của Đường Cong"
+msgstr "Sắp Đặt Sẵn về Suy Giảm Dần của Đường Cong"
 
 #. :src: bpy.types.BRUSH_OT_sculpt_curves_falloff_preset
 msgid "Set Curve Falloff Preset"
-msgstr "Sắp Đặt Sẵn Suy Giảm Dần của Đường Cong"
+msgstr "Đặt Mẫu Thiết Lập Sẵn về Độ Suy Giảm Ảnh Hưởng Dọc Đường Cong"
 
 #. :src: bpy.types.BRUSH_OT_stencil_control
 msgctxt "Operator"
@@ -116015,7 +116015,7 @@ msgstr "Thêm Dải về Cảnh"
 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add
 msgid "Add a strip to the sequencer using a Blender scene as a source"
-msgstr "Thêm một dải cho trình phối hình dùng một cảnh của Blender làm nguồn"
+msgstr "Thêm một dải vào trình phối hình dùng cảnh của Blender làm nguồn"
 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add_new
 msgctxt "Operator"
@@ -116024,7 +116024,7 @@ msgstr "Thêm Dải với một Cảnh mới"
 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add_new
 msgid "Create a new Strip and assign a new Scene as source"
-msgstr "Kiến Tạo một Dải mới và ấn định một Cảnh mới làm nguồn"
+msgstr "Tạo một Dải mới và chỉ định một Cảnh mới làm nguồn"
 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add_new.type:'NEW'
 msgid "Add new Strip with a new empty Scene with default settings"
@@ -121468,7 +121468,7 @@ msgstr "Xoay toàn bộ các đối tượng gốc cho khớp với các cài đ
 
 #. :src: bpy.types.WM_OT_collada_export.apply_modifiers
 msgid "Apply modifiers to exported mesh (non destructive)"
-msgstr "Áp dụng các bộ điều chỉnh vào khung lưới được xuất khẩu (không hủy hoại (an toàn))"
+msgstr "Áp dụng các bộ điều chỉnh vào khung lưới khi xuất khẩu (phi hoại, không ảnh hưởng dữ liệu gốc)"
 
 #. :src: bpy.types.WM_OT_collada_export.deform_bones_only
 msgid "Deform Bones Only"
@@ -127250,7 +127250,7 @@ msgstr "Cố Định vào Máy Quay Phim"
 
 #. :src: bpy.types.VIEW3D_PT_copy_global_transform_mirror
 msgid "Mirror Options"
-msgstr "Các Tùy Chọn Phản Chiếu Đối Xứng"
+msgstr "Các Tùy Chọn Đối Xứng"
 
 #. :src: bpy.types.VIEW3D_PT_gpencil_brush_presets
 msgid "Brush Presets"
@@ -129655,7 +129655,7 @@ msgstr "Các Nút Thể Tích Mới"
 
 #. :src: bpy.types.PreferencesExperimental.use_new_volume_nodes
 msgid "Enables visibility of the new Volume nodes in the UI"
-msgstr "Cho phép hiển thị các nút Thể Tích mới trong Giao Diện Người Dùng"
+msgstr "Bật tính hữu hình của các nút Thể Tích mới trong UI"
 
 #. :src: bpy.types.PreferencesExperimental.use_recompute_usercount_on_save_debug
 msgid "Recompute ID Usercount On Save"
@@ -131879,7 +131879,7 @@ msgstr "Không Bao Giờ Không Có"
 
 #. :src: bpy.types.Property.is_never_none
 msgid "True when this value can't be set to None"
-msgstr "Đúng khi không thể đặt giá trị này thành Không Có (None) được"
+msgstr "Đúng khi giá trị này không thể đặt thành None [Không Có]"
 
 #. :src: bpy.types.Property.is_output
 msgid "Return"
@@ -135757,7 +135757,7 @@ msgstr "Thiên Lệch"
 
 #. :src: bpy.types.RenderSettings.bake_bias
 msgid "Bias towards faces further away from the object (in Blender units)"
-msgstr "Thiên lệch về phía các mặt nằm xa hơn đối tượng (trong đơn vị Blender)"
+msgstr "Thiên lệch về phía các bề mặt nằm xa hơn đối tượng (trong đơn vị Blender)"
 
 #. :src: bpy.types.RenderSettings.bake_margin_type
 msgid "Algorithm to generate the margin"
@@ -146384,7 +146384,7 @@ msgstr "Bo Vát Cạnh"
 #. :src: bpy.types.ThemeView3D.edge_crease
 msgctxt "WindowManager"
 msgid "Edge Crease"
-msgstr "Miết Nếp Gấp"
+msgstr "Nếp Gấp Cạnh"
 
 #. :src: bpy.types.ThemeView3D.edge_facesel
 msgid "Edge UV Face Select"
@@ -149568,7 +149568,7 @@ msgstr "Màn Chắn Lọc"
 #. :src: bpy.types.VolumeGrid.data_type:'VECTOR_FLOAT'
 msgctxt "Volume"
 msgid "Float Vector"
-msgstr "Vectơ Số Thực"
+msgstr "Véctơ Số Thực Dấu Phẩy Động"
 
 #. :src: bpy.types.VolumeGrid.data_type:'VECTOR_DOUBLE'
 msgctxt "Volume"
@@ -154294,7 +154294,7 @@ msgstr "Yêu cầu GPU Intel với kiến trúc Xe-HPG"
 #: scripts/addons_core/cycles/properties.py:1828
 #, python-format
 msgid "and AMD driver version %s or newer"
-msgstr "và phiên bản trình điều khiển AMD %s hoặc mới hơn"
+msgstr "và trình điều khiển AMD phiên bản %s hay mới hơn"
 
 #: scripts/addons_core/cycles/properties.py:1835
 #, python-format
@@ -165219,7 +165219,7 @@ msgstr "Điều Chỉnh Kích Thước Đèn Rọi"
 #: scripts/startup/bl_ui/space_view3d.py:3050
 #, python-format
 msgid "Spot Size: %.2f"
-msgstr "Kích Thước Điểm: %.2f"
+msgstr "Kích Thước Pha: %.2f"
 
 #: scripts/startup/bl_ui/space_view3d.py:3052
 msgctxt "Operator"
@@ -165594,7 +165594,7 @@ msgstr "Thư Viện Người Dùng"
 
 #: source/blender/blenkernel/intern/anim_data.cc:179
 msgid "No AnimData to set tmpact on"
-msgstr "Không có dữ liệu hoạt họa (AnimData) nào để đặt hành động tạm thời (tmpact) được"
+msgstr "Không có AnimData [Dữ Liệu Hoạt Họa] để đặt tmpact [Hành Động Tạm Thời] vào"
 
 #: source/blender/blenkernel/intern/anim_data.cc:201
 msgid "Attempt to set action on non-animatable ID"
@@ -173530,11 +173530,11 @@ msgstr "Cảnh Báo!"
 
 #: source/blender/editors/sculpt_paint/sculpt_dyntopo.cc:221
 msgid "Attribute Data Detected"
-msgstr "Phát Hiện thấy Dữ Liệu Thuộc Tính"
+msgstr "Phát Hiện Thấy Dữ Liệu Thuộc Tính"
 
 #: source/blender/editors/sculpt_paint/sculpt_dyntopo.cc:222
 msgid "Dyntopo will not preserve colors, UVs, or other attributes"
-msgstr "Liên Kết Cấu Trúc Động sẽ không bảo tồn màu sắc, UV, hay các thuộc tính khác đâu"
+msgstr "Cấu Trúc Động sẽ không bảo tồn màu sắc, UV hoặc các thuộc tính khác"
 
 #: source/blender/editors/sculpt_paint/sculpt_dyntopo.cc:229
 msgid "Generative Modifiers Detected!"
@@ -175022,7 +175022,7 @@ msgstr ""
 
 #: source/blender/editors/space_node/clipboard.cc:356
 msgid "The internal clipboard is empty"
-msgstr "Bộ nhớ tạm nội bộ trống rỗng"
+msgstr "Bảng nhớ tạm nội bộ hiện đang trống"
 
 #: source/blender/editors/space_node/clipboard.cc:361
 msgid "Some nodes references to other IDs could not be restored, will be left empty"
@@ -175199,7 +175199,7 @@ msgstr "{} (Số Thực Dấu Phẩy Động)"
 #: source/blender/editors/space_node/node_draw.cc:1599
 #, python-brace-format
 msgid "({}, {}, {}) (Vector)"
-msgstr ""
+msgstr "({}, {}, {}) (Véctơ)"
 
 #: source/blender/editors/space_node/node_draw.cc:1607
 #, python-brace-format
@@ -175233,7 +175233,7 @@ msgstr "(Ma Trận)"
 
 #: source/blender/editors/space_node/node_draw.cc:1652
 msgid "Value has not been logged"
-msgstr "Giá trị chưa được ghi nhật ký"
+msgstr "Giá trị chưa được ghi nhận"
 
 #: source/blender/editors/space_node/node_draw.cc:1656
 msgid "Integer field based on:"
@@ -175241,7 +175241,7 @@ msgstr "Trường số nguyên dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:1659
 msgid "Float field based on:"
-msgstr "Trường số thực dấu phẩy động dựa trên:"
+msgstr "Trường số thực dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:1662
 msgid "Vector field based on:"
@@ -175253,11 +175253,11 @@ msgstr "Trường Boolean dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:1668
 msgid "String field based on:"
-msgstr "Trường chuỗi ký tự dựa trên:"
+msgstr "Trường chuỗi dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:1671
 msgid "Color field based on:"
-msgstr "Trường màu sắc dựa trên:"
+msgstr "Trường màu dựa trên:"
 
 #: source/blender/editors/space_node/node_draw.cc:1674
 msgid "Rotation field based on:"
@@ -175414,7 +175414,7 @@ msgstr "Kết nối một liên kết để tạo một ổ cắm mới"
 
 #: source/blender/editors/space_node/node_draw.cc:2222
 msgid "Unknown socket value. Either the socket was not used or its value was not logged during the last evaluation"
-msgstr "Giá trị ổ cắm chưa biết đến. Hoặc là ổ cắm không được sử dụng, hoặc giá trị của nó không được ghi lại, trong lần tính toán sau cùng"
+msgstr "Giá trị ổ cắm chưa biết. Hoặc là ổ cắm không được sử dụng, hoặc là giá trị của nó chưa được ghi nhận trong lần tính toán sau cùng"
 
 #: source/blender/editors/space_node/node_draw.cc:2976
 msgid "Accessed named attributes:"
@@ -178055,7 +178055,7 @@ msgstr "%s: Sẽ không viết đè nội dung hiện có %s"
 #: source/blender/io/usd/intern/usd_asset_utils.cc:177
 #, python-format
 msgid "%s: Can't resolve path %s"
-msgstr "%s: Không thể lý giải được đường dẫn %s được"
+msgstr "%s: Không thể lý giải đường dẫn %s"
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:184
 #, python-format
@@ -178090,7 +178090,7 @@ msgstr "%s: Bộ đệm rỗng (Null: bất khả định) cho tài sản nguồ
 #: source/blender/io/usd/intern/usd_asset_utils.cc:243
 #, python-format
 msgid "%s: Can't open destination asset %s for writing"
-msgstr "%s: Không thể mở nội dung đích %s để viết được"
+msgstr "%s: Không thể mở tài sản đích %s để viết được"
 
 #: source/blender/io/usd/intern/usd_asset_utils.cc:254
 #, python-format
@@ -183462,7 +183462,7 @@ msgstr "Các giá trị sử dụng để sắp xếp các điểm của đườ
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_topology_points_of_curve.cc:22
 msgid "Which of the sorted points to output"
-msgstr "Điểm đã sắp xếp nào sẽ xuất ra"
+msgstr "Điểm nào trong số các điểm đã sắp xếp trật tự sẽ được xuất ra"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_topology_points_of_curve.cc:25
 msgid "A point of the curve, chosen by the sort index"
@@ -184474,7 +184474,7 @@ msgstr "Các giá trị sắp xếp thứ tự các góc gắn vào cạnh"
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_corners_of_face.cc:22
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_corners_of_vertex.cc:22
 msgid "Which of the sorted corners to output"
-msgstr "Xuất góc nào vốn được sắp xếp thứ tự đây"
+msgstr "Góc nào trong số các góc đã sắp xếp trật tự sẽ được xuất ra"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_corners_of_edge.cc:27
 msgid "A corner of the input edge in its face's winding order, chosen by the sort index"
@@ -184580,7 +184580,7 @@ msgstr "Các giá trị sử dụng để sắp xếp các cạnh kết nối v�
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_edges_of_vertex.cc:24
 msgid "Which of the sorted edges to output"
-msgstr "Xuất những cạnh nào đã được sắp xếp theo thứ tự đây"
+msgstr "Cạnh nào trong số các cạnh đã sắp xếp trật tự sẽ được xuất ra"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_edges_of_vertex.cc:27
 msgid "An edge connected to the face, chosen by the sort index"
@@ -186898,7 +186898,7 @@ msgstr "Không thể lưu tập tin blend được, đường dẫn \"%s\" là m
 #: source/blender/windowmanager/intern/wm_files.cc:2864
 #, python-format
 msgid "Can't read alternative start-up file: \"%s\""
-msgstr "Không đọc được tập tin khởi động thay thế: '%s'"
+msgstr "Không thể đọc tập tin khởi động thay thế: \"%s\""
 
 #: source/blender/windowmanager/intern/wm_files.cc:3772
 #, python-format
@@ -187245,15 +187245,15 @@ msgstr "Tập lệnh Python sử dụng OpenGL để vẽ"
 
 #: source/blender/windowmanager/intern/wm_window.cc:2112
 msgid "One of the add-ons or scripts is using OpenGL and will not work correct on Metal"
-msgstr "Một trong những tiện ích bổ sung hoặc tập lệnh hiện đang sử dụng OpenGL và sẽ không hoạt động bình thường trên Metal"
+msgstr "Một trong các trình bổ sung hoặc tập lệnh đang sử dụng OpenGL và sẽ không hoạt động chính xác trên Metal"
 
 #: source/blender/windowmanager/intern/wm_window.cc:2114
 msgid "Please contact the developer of the add-on to migrate to use 'gpu' module"
-msgstr "Xin vui lòng liên hệ với nhà phát triển tiện ích bổ sung để chuyển sang sử dụng mô-đun 'gpu'"
+msgstr "Xin vui lòng liên hệ với người phát triển trình bổ sung để chuyển sang sử dụng mô-đun 'gpu'"
 
 #: source/blender/windowmanager/intern/wm_window.cc:2116
 msgid "See system tab in preferences to switch to OpenGL backend"
-msgstr "Xin xem thẻ hệ thống trong cài đặt sở thích để chuyển sang nền phụ trợ OpenGL"
+msgstr "Xem thẻ hệ thống trong cài đặt sở thích để chuyển đổi sang nền phụ trợ OpenGL"
 
 #: source/blender/windowmanager/intern/wm_window.cc:2217
 msgid "Failed to load using Vulkan, using OpenGL instead."
@@ -187274,7 +187274,7 @@ msgstr "Đã thất bại trong việc kiến tạo cửa sổ"
 
 #: source/blender/windowmanager/intern/wm_window.cc:2184
 msgid "One of the add-ons or scripts is using OpenGL and will not work correct on Metal. Please contact the developer of the add-on to migrate to use 'gpu' module"
-msgstr "Một trong những tiện ích bổ sung hoặc tập lệnh hiện đang sử dụng OpenGL và sẽ không hoạt động chính xác trên Metal. Xin vui lòng liên hệ với nhà phát triển tiện ích bổ sung để chuyển sang sử dụng mô-đun 'gpu' nhé"
+msgstr "Một trong các trình bổ sung hoặc tập lệnh đang sử dụng OpenGL và sẽ không hoạt động chính xác trên Metal. Xin vui lòng liên hệ với người phát triển của trình bổ sung để chuyển sang sử dụng mô-đun 'gpu' [đơn vị xử lý đồ họa]"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
