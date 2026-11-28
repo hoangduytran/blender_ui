@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.2.0 LTS Release Candidate (b'3d8c46ac31f4')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-13 07:34+0000\n"
-"PO-Revision-Date: 2026-11-12 18:50+0000\n"
+"PO-Revision-Date: 2026-11-28 12:31+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -5055,7 +5055,6 @@ msgid "Assets and catalogs in this library can be edited from the current Blende
 msgstr "Các tài sản và danh mục trong thư viện này có thể được chỉnh sửa từ phiên bản Blender hiện tại"
 
 #. :src: bpy.types.AssetLibrary.type
-#, fuzzy
 msgid "Library Type"
 msgstr "Loại Thư Viện"
 
@@ -5161,7 +5160,6 @@ msgstr "Thiết Yếu"
 #. :src: bpy.types.POSELIB_OT_blend_pose_asset.asset_library_type:'ESSENTIALS'
 #. :src: bpy.types.SEQUENCER_OT_add_scene_strip_from_scene_asset.asset_library_type:'ESSENTIALS'
 #. :src: bpy.types.SEQUENCER_OT_strip_modifier_add_node_group.asset_library_type:'ESSENTIALS'
-#, fuzzy
 msgid "Show basic building blocks and utilities coming with Blender"
 msgstr "Hiển thị các khối xây dựng cơ bản và tiện ích đi kèm với Blender"
 
@@ -5180,7 +5178,6 @@ msgstr "Hiển thị các khối xây dựng cơ bản và tiện ích đi kèm 
 #. :src: bpy.types.SEQUENCER_OT_add_scene_strip_from_scene_asset.asset_library_type:'ONLINE_ESSENTIALS'
 #. :src: bpy.types.SEQUENCER_OT_strip_modifier_add_node_group.asset_library_type:'ONLINE_ESSENTIALS'
 #. :src: bpy.types.PreferencesAssetLibraries.use_online_essentials
-#, fuzzy
 msgid "Online Essentials"
 msgstr "Các Tài Sản Thiết Yếu Trực Tuyến"
 
@@ -5495,7 +5492,6 @@ msgid "Additional information about the asset"
 msgstr "Thông tin bổ sung về tài sản"
 
 #. :src: bpy.types.AssetRepresentation.owner_asset_library
-#, fuzzy
 msgid "Owner Asset Library"
 msgstr "Thư Viện Tài Sản Sở Hữu"
 
@@ -14201,7 +14197,6 @@ msgid "The sensitivity of the gap detection. Higher values results in more gaps 
 msgstr "Độ nhạy của tính năng phát hiện khe hở. Các giá trị cao hơn sẽ phát hiện được nhiều khe hở hơn và do đó có thể tạo ra các vùng tô màu nhỏ hơn"
 
 #. :src: bpy.types.BrushGpencilSettings.fill_internal_gaps
-#, fuzzy
 msgid "Internal Gaps"
 msgstr "Khoảng trống bên trong"
 
@@ -14282,7 +14277,6 @@ msgid "Fill Solver"
 msgstr "Bộ Giải Nghiệm Phủ Kín"
 
 #. :src: bpy.types.BrushGpencilSettings.fill_solver
-#, fuzzy
 msgid "Method used for when filling"
 msgstr "Phương pháp được sử dụng khi tô màu"
 
@@ -17892,7 +17886,7 @@ msgstr "Biến đổi khung hình theo phong cách điện ảnh cho sRGB. Có t
 #. :src: bpy.types.CompositorNodeConvertColorSpace.to_color_space:'Gamma 1.8 Encoded Rec.709'
 #. :src: Colorspace name from OCIO config
 msgid "Gamma 1.8 Encoded Rec.709"
-msgstr ""
+msgstr "Rec.709 được mã hóa với Gamma 1.8"
 
 #. :src: bpy.types.ColorManagedInputColorspaceSettings.name:'Gamma 1.8 Encoded Rec.709'
 #. :src: bpy.types.ColorManagedSequencerColorspaceSettings.name:'Gamma 1.8 Encoded Rec.709'
@@ -17922,7 +17916,7 @@ msgstr "AP1 được mã hóa theo gamma 2.2 với điểm trắng ACES. Sử d�
 #. :src: bpy.types.CompositorNodeConvertColorSpace.to_color_space:'Gamma 2.2 Encoded AdobeRGB'
 #. :src: Colorspace name from OCIO config
 msgid "Gamma 2.2 Encoded AdobeRGB"
-msgstr ""
+msgstr "AdobeRGB mã hóa Gamma 2.2"
 
 #. :src: bpy.types.ColorManagedInputColorspaceSettings.name:'Gamma 2.2 Encoded AdobeRGB'
 #. :src: bpy.types.ColorManagedSequencerColorspaceSettings.name:'Gamma 2.2 Encoded AdobeRGB'
@@ -17937,7 +17931,7 @@ msgstr "Adobe RGB được mã hóa theo gamma 2.2 (1998) với điểm trắng 
 #. :src: bpy.types.CompositorNodeConvertColorSpace.to_color_space:'Gamma 2.2 Encoded Rec.709'
 #. :src: Colorspace name from OCIO config
 msgid "Gamma 2.2 Encoded Rec.709"
-msgstr ""
+msgstr "Rec.709 mã hóa Gamma 2.2"
 
 #. :src: bpy.types.ColorManagedInputColorspaceSettings.name:'Gamma 2.2 Encoded Rec.709'
 #. :src: bpy.types.ColorManagedSequencerColorspaceSettings.name:'Gamma 2.2 Encoded Rec.709'
@@ -17952,7 +17946,7 @@ msgstr "Rec.709 được mã hóa gamma 2.2 với điểm trắng D65. Sử dụ
 #. :src: bpy.types.CompositorNodeConvertColorSpace.to_color_space:'Gamma 2.4 Encoded Rec.709'
 #. :src: Colorspace name from OCIO config
 msgid "Gamma 2.4 Encoded Rec.709"
-msgstr ""
+msgstr "Rec.709 được mã hóa theo Gamma 2.4"
 
 #. :src: bpy.types.ColorManagedInputColorspaceSettings.name:'Gamma 2.4 Encoded Rec.709'
 #. :src: bpy.types.ColorManagedSequencerColorspaceSettings.name:'Gamma 2.4 Encoded Rec.709'
@@ -25504,7 +25498,6 @@ msgid "Display Light Probe"
 msgstr "Hiển Thị Đầu Dò Ánh Sáng"
 
 #. :src: bpy.types.DopeSheet.show_lightprobes
-#, fuzzy
 msgid "Include visualization of light probe related animation data"
 msgstr "Bao gồm hiển thị dữ liệu hoạt họa liên quan đến đầu dò ánh sáng"
 
@@ -28900,7 +28893,6 @@ msgid "sin(x) / x"
 msgstr ""
 
 #. :src: bpy.types.FModifierFunctionGenerator.phase_multiplier
-#, fuzzy
 msgid "Phase Multiplier"
 msgstr "Hệ Số Nhân Pha"
 
@@ -31007,7 +30999,6 @@ msgstr "Hiển thị các tài sản vừa được lưu trữ trực tuyến (c
 
 #. :src: bpy.types.FileAssetSelectParams.asset_access:'ONLY_ONLINE'
 #. :src: bpy.types.PreferencesView.asset_access:'ONLY_ONLINE'
-#, fuzzy
 msgid "Online Only"
 msgstr "Chỉ trực tuyến"
 
@@ -31027,7 +31018,6 @@ msgid "Show only assets that are available on disk already (no internet access n
 msgstr "Chỉ hiển thị các tài sản đã có sẵn trên đĩa (không cần kết nối internet)"
 
 #. :src: bpy.types.FileAssetSelectParams.asset_catalog_visibility
-#, fuzzy
 msgid "Catalog Visibility"
 msgstr "Tính Hữu Hình của Danh Mục"
 
@@ -31084,7 +31074,6 @@ msgid "Determine how the asset will be imported"
 msgstr "Xác định phương pháp nhập khẩu tài sản"
 
 #. :src: bpy.types.FileAssetSelectParams.import_method:'FOLLOW_PREFS'
-#, fuzzy
 msgid "Follow Asset or Preferences"
 msgstr "Tuân Theo Tài Sản hoặc Cài Đặt Sở Thích"
 
@@ -35419,7 +35408,6 @@ msgid "Use curve to define primitive stroke thickness"
 msgstr "Dùng đường cong để xác định độ dày nét vẽ hình cơ bản"
 
 #. :src: bpy.types.GeometryNodeClosureToListItem
-#, fuzzy
 msgid "Closure to List Item"
 msgstr "Mục của Hàm Bao thành Danh Sách"
 
@@ -35628,7 +35616,6 @@ msgid "Items"
 msgstr "Mục/Phần Tử"
 
 #. :src: bpy.types.GeometryNodeClosureToListItems
-#, fuzzy
 msgid "Collection of closure to list items"
 msgstr "Tập hợp các mục của Hàm Bao thành Danh Sách"
 
@@ -45977,12 +45964,10 @@ msgstr "Tập Tin Phim"
 #. :src: bpy.types.MetaStrip.use_proxy
 #. :src: bpy.types.MovieStrip.use_proxy
 #. :src: bpy.types.SceneStrip.use_proxy
-#, fuzzy
 msgid "Use Proxy"
 msgstr "Sử Dụng Proxy"
 
 #. :src: bpy.types.MovieClip.use_proxy
-#, fuzzy
 msgid "Use a preview proxy for this clip"
 msgstr "Sử dụng proxy duyệt trước cho clip này"
 
@@ -46236,7 +46221,6 @@ msgid "Strip Modifier"
 msgstr "Bộ Điều Chỉnh Dải"
 
 #. :src: bpy.types.CompositorNodeTree.is_strip_modifier
-#, fuzzy
 msgid "The node group is used as a sequencer strip modifier"
 msgstr "Nhóm nút này được sử dụng làm bộ điều chỉnh dải thời gian trong trình tự"
 
@@ -47946,7 +47930,6 @@ msgid "Object visibility to glossy rays"
 msgstr "Đối tượng hữu hình với các tia phản quang ánh bóng bẩy"
 
 #. :src: bpy.types.Object.visible_raycast
-#, fuzzy
 msgid "Raycast Visibility"
 msgstr "Tính Hữu Hình với Tia Quét"
 
@@ -49694,7 +49677,6 @@ msgid "Infinite"
 msgstr "Không Ngừng"
 
 #. :src: bpy.types.Scene.playback_loop_mode:'INFINITE'
-#, fuzzy
 msgid "After the last frame, jump back to the first and keep playing, infinitely"
 msgstr "Sau khung hình cuối cùng, quay lại khung hình đầu tiên và tiếp tục chơi lại, vô hạn"
 
@@ -49972,7 +49954,6 @@ msgid "Location Scouting Captures"
 msgstr "Các bản ghi khảo sát địa điểm"
 
 #. :src: bpy.types.Scene.vr_captures_selected
-#, fuzzy
 msgid "Selected Capture"
 msgstr "Bản chụp đã chọn"
 
@@ -52365,7 +52346,6 @@ msgid "RNA collections of IDs only, the reference to the item also uses the ID p
 msgstr "Duy các bộ sưu tập RNA của ID, tham chiếu đến mục này, cũng sử dụng chính bản thân con trỏ ID, chứ không chỉ tên của nó, mà thôi"
 
 #. :src: bpy.types.IDOverrideLibraryPropertyOperation.label
-#, fuzzy
 msgid "UI Label"
 msgstr "Nhãn giao diện người dùng"
 
@@ -52476,7 +52456,6 @@ msgid "Subitem Reference Name"
 msgstr "Tên Tham Chiếu của Mục Con"
 
 #. :src: bpy.types.IDOverrideLibraryPropertyOperation.tooltip
-#, fuzzy
 msgid "UI Tooltip"
 msgstr "Chú thích công cụ giao diện người dùng"
 
@@ -58745,7 +58724,6 @@ msgid "Do not follow drawing path or object rotation and keeps aligned with view
 msgstr "Không đi theo đường vẽ hoặc xoay chiều của đối tượng, song giữ căn chỉnh với cổng nhìn"
 
 #. :src: bpy.types.MaterialGPencilStyle.alignment_rotation
-#, fuzzy
 msgid "Additional rotation applied to dots and square texture of strokes"
 msgstr "Góc xoay bổ sung được áp dụng cho các chấm và họa tiết hình vuông trên nét vẽ"
 
@@ -74243,7 +74221,6 @@ msgid "Divide Floor"
 msgstr "Chia Làm Tròn Xuống"
 
 #. :src: bpy.types.FunctionNodeIntegerMath.operation:'DIVIDE_FLOOR'
-#, fuzzy
 msgid "Divide and floor to the largest integer smaller than or equal to the result"
 msgstr "Chia và làm tròn xuống số nguyên lớn nhất nhỏ hơn hoặc bằng kết quả"
 
@@ -74253,7 +74230,6 @@ msgid "Divide Ceiling"
 msgstr "Chia Làm Tròn Lên"
 
 #. :src: bpy.types.FunctionNodeIntegerMath.operation:'DIVIDE_CEIL'
-#, fuzzy
 msgid "Divide and ceil to the smallest integer greater than or equal to the result"
 msgstr "Chia và làm tròn lên số nguyên nhỏ nhất lớn hơn hoặc bằng kết quả"
 
@@ -74381,7 +74357,6 @@ msgid "Replace a given string segment with another"
 msgstr "Thay thế một phân đoạn chuỗi đã cho bằng một phân đoạn khác"
 
 #. :src: bpy.types.FunctionNodeReverseString
-#, fuzzy
 msgid "Reverse String"
 msgstr "Đảo ngược chuỗi"
 
@@ -74775,7 +74750,6 @@ msgstr "Nhóm các đỉnh lưới được nối với nhau bằng các cạnh 
 
 #. :src: bpy.types.GeometryNodeClusterByDistance
 #: source/blender/nodes/geometry/nodes/node_geo_cluster_by_distance.cc:59
-#, fuzzy
 msgid "Cluster by Distance"
 msgstr "Nhóm theo khoảng cách"
 
@@ -75418,7 +75392,6 @@ msgid "Round corners by generating circular arcs on each control point"
 msgstr "Làm tròn các góc bằng cách tạo các cung tròn trên mỗi điểm điều khiển"
 
 #. :src: bpy.types.GeometryNodeFilterList
-#, fuzzy
 msgid "Filter List"
 msgstr "Lọc Danh Sách"
 
@@ -75483,7 +75456,6 @@ msgid "Convert each input geometry into an instance, which can be much faster th
 msgstr "Chuyển đổi mỗi hình học đầu vào thành một thực thể, có thể nhanh hơn nhiều so với nút Hội Nhập Hình Học khi đầu vào có cỡ lớn"
 
 #. :src: bpy.types.GeometryNodeGetAttributeNames
-#, fuzzy
 msgid "Get Attribute Names"
 msgstr "Lấy tên thuộc tính"
 
@@ -75500,7 +75472,6 @@ msgid "Get the bundle of a geometry"
 msgstr "Truy xuất một gói dữ liệu hình học"
 
 #. :src: bpy.types.GeometryNodeGetGeometryComponent
-#, fuzzy
 msgid "Get Geometry Component"
 msgstr "Lấy thành phần hình học"
 
@@ -76278,7 +76249,6 @@ msgid "Provide a custom group ID for each layer and all layers with the same ID 
 msgstr "Cung cấp một ID của nhóm tùy chỉnh cho mỗi tầng lớp và toàn bộ các tầng lớp có cùng ID sẽ được hợp nhất thành một"
 
 #. :src: bpy.types.GeometryNodeMergePoints
-#, fuzzy
 msgid "Merge Points"
 msgstr "Hội Nhập Điểm"
 
@@ -76291,7 +76261,6 @@ msgid "Mesh Bevel"
 msgstr "Bo Vát Khung Lưới"
 
 #. :src: bpy.types.GeometryNodeMeshBevel
-#, fuzzy
 msgid "Bevel selected edges or vertices"
 msgstr "Làm tròn các cạnh hoặc đỉnh đã chọn"
 
@@ -77131,7 +77100,6 @@ msgid "Rearrange geometry elements, changing their indices"
 msgstr "Sắp xếp lại các phần tử hình học, thay đổi chỉ số của chúng"
 
 #. :src: bpy.types.GeometryNodeSortList
-#, fuzzy
 msgid "Sort List"
 msgstr "Sắp Xếp Danh Sách"
 
@@ -77308,7 +77276,6 @@ msgstr "Chuyển đổi giữa hai đầu vào"
 
 #. :src: bpy.types.GeometryNodeTagFilter
 #: source/blender/nodes/geometry/nodes/node_geo_tag_filter.cc:13
-#, fuzzy
 msgid "Tag Filter"
 msgstr "Bộ lọc thẻ"
 
@@ -77474,7 +77441,6 @@ msgid "Store floating point selection values. For mesh geometry, stored inverted
 msgstr "Lưu trữ các giá trị lựa chọn dấu phẩy động. Đối với hình học khung lưới thì lưu trữ đảo ngược dưới dạng màn chắn lọc chế độ điêu khắc"
 
 #. :src: bpy.types.GeometryNodeTransferAttributes
-#, fuzzy
 msgid "Transfer Attributes"
 msgstr "Thuyên Chuyển Thuộc Tính"
 
@@ -77607,7 +77573,6 @@ msgid "Warning Type"
 msgstr "Thể Loại Cảnh Báo"
 
 #. :src: bpy.types.GeometryNodeXPBDSolver
-#, fuzzy
 msgid "XPBD Solver"
 msgstr "Bộ giải XPBD"
 
@@ -81710,7 +81675,6 @@ msgstr "Tay cầm điểm điều khiển Bezier bên phải từ ngữ cảnh"
 
 #. :src: bpy.types.NodeTreeInterfaceSocket.default_input:'SCENE_FRAME'
 #: source/blender/editors/space_node/node_socket_tooltip.cc:937
-#, fuzzy
 msgid "Scene Frame"
 msgstr "Khung Hình Cảnh"
 
@@ -81720,7 +81684,6 @@ msgstr "Khung hình hiện tại trong cảnh"
 
 #. :src: bpy.types.NodeTreeInterfaceSocket.default_input:'UNIFORM_IMAGE_COORDINATES'
 #: source/blender/editors/space_node/node_socket_tooltip.cc:940
-#, fuzzy
 msgid "Uniform Image Coordinates"
 msgstr "Tọa độ hình ảnh đồng nhất"
 
@@ -81729,7 +81692,6 @@ msgid "The uniform image coordinates of the compositing space"
 msgstr "Tọa độ hình ảnh đồng nhất của không gian tổng hợp"
 
 #. :src: bpy.types.NodeTreeInterfaceSocket.default_input:'SELF_OBJECT'
-#, fuzzy
 msgid "The object that contains the geometry nodes modifier currently being executed"
 msgstr "Đối tượng chứa bộ điều chỉnh nút hình học hiện đang được thực thi"
 
@@ -82884,7 +82846,6 @@ msgid "Assign Action"
 msgstr "Ấn Định Hành Động"
 
 #. :src: bpy.types.ASSET_OT_browse_containing_blend_file
-#, fuzzy
 msgid "Open the system's file browser with the blend file that contains the active asset"
 msgstr "Mở trình duyệt tập tin của hệ thống với tập tin blend chứa tài sản đang hoạt động"
 
@@ -83933,7 +83894,6 @@ msgid "Swap Node"
 msgstr "Hoán Đổi Nút"
 
 #. :src: bpy.types.NODE_OT_swap_typed_bundle
-#, fuzzy
 msgctxt "Operator"
 msgid "Swap Typed Bundle"
 msgstr "Hoán Đổi Gói có Kiểu"
@@ -88319,7 +88279,6 @@ msgid "Old Action's session uid to replace"
 msgstr "UID phiên của Hành Động cũ cần thay thế"
 
 #. :src: bpy.types.ANIM_OT_replace_action_new
-#, fuzzy
 msgctxt "Operator"
 msgid "Replace with New Action"
 msgstr "Thay thế bằng hành động mới"
@@ -88535,7 +88494,6 @@ msgid "Align new bone to match the axes of the 3D viewport"
 msgstr "Căn chỉnh xương mới sao cho trùng khớp với các trục của cổng nhìn 3D"
 
 #. :src: bpy.types.ARMATURE_OT_bone_primitive_add.length
-#, fuzzy
 msgid "Length of the new bone"
 msgstr "Chiều dài của xương mới"
 
@@ -88556,7 +88514,6 @@ msgid "The newly created bone will use World Space co-ordinate system"
 msgstr "Xương vừa được tạo sẽ sử dụng hệ tọa độ không gian thế giới"
 
 #. :src: bpy.types.ARMATURE_OT_bone_primitive_add.use_deform
-#, fuzzy
 msgid "Enable bone to deform geometry"
 msgstr "Cho phép xương biến dạng hình học"
 
@@ -88901,13 +88858,11 @@ msgid "Move selected items"
 msgstr "Di chuyển phần tử được chọn"
 
 #. :src: bpy.types.ARMATURE_OT_duplicate_rename
-#, fuzzy
 msgctxt "Operator"
 msgid "Duplicate and Rename"
 msgstr "Sao chép và đổi tên"
 
 #. :src: bpy.types.ARMATURE_OT_duplicate_rename
-#, fuzzy
 msgid "Make copies of the selected bones within the same armature and replace a part of their name"
 msgstr "Tạo bản sao của các xương đã chọn trong cùng một bộ xương và thay đổi một phần tên của chúng"
 
@@ -89570,7 +89525,6 @@ msgid "+X to -X"
 msgstr "+X đến -X"
 
 #. :src: bpy.types.ASSET_OT_asset_download
-#, fuzzy
 msgctxt "Operator"
 msgid "Download Asset"
 msgstr "Tải Xuống Tài Sản"
@@ -92434,13 +92388,11 @@ msgstr "Nạp sẵn các khung hình từ đĩa để chơi/giám sát được 
 
 #. :src: bpy.types.CLIP_OT_rebuild_proxy
 #. :src: bpy.types.SEQUENCER_OT_rebuild_proxy
-#, fuzzy
 msgctxt "Operator"
 msgid "Rebuild Proxy"
 msgstr "Tái Tạo Đại Diện"
 
 #. :src: bpy.types.CLIP_OT_rebuild_proxy
-#, fuzzy
 msgid "Rebuild all selected proxies in the background"
 msgstr "Tái tạo toàn bộ các bản đại diện đã chọn ở chế độ nền"
 
@@ -96882,17 +96834,14 @@ msgstr "Không Hợp Nhất Hoạt Họa"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_meshopt_compression_enable
 #: scripts/addons_core/io_scene_gltf2/__init__.py:1690
-#, fuzzy
 msgid "Meshopt Compression"
 msgstr "Nén Meshopt"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_meshopt_compression_enable
-#, fuzzy
 msgid "Compress mesh using Meshopt"
 msgstr "Nén lưới bằng Meshopt"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_meshopt_extension
-#, fuzzy
 msgid "Meshopt Extension"
 msgstr "Tiện ích mở rộng Meshopt"
 
@@ -99139,7 +99088,6 @@ msgstr "Sao chép các Bộ Điều Chỉnh-F của Đường Cong-F đang hoạ
 #. :src: bpy.types.GRAPH_OT_fmodifier_delete
 #: scripts/startup/bl_ui/space_dopesheet.py:912
 #: scripts/startup/bl_ui/space_graph.py:357
-#, fuzzy
 msgctxt "Operator"
 msgid "Delete F-Curve Modifiers"
 msgstr "Xóa các bộ điều chỉnh đường cong F"
@@ -99153,7 +99101,6 @@ msgid "Decide what the operator will remove"
 msgstr "Xác định đối tượng mà thao tác sẽ loại bỏ"
 
 #. :src: bpy.types.GRAPH_OT_fmodifier_delete.mode:'ALL'
-#, fuzzy
 msgid "Remove All"
 msgstr "Xoá tất cả"
 
@@ -99162,7 +99109,6 @@ msgid "Remove all modifiers from the selected F-Curves"
 msgstr "Xóa toàn bộ các bộ điều chỉnh khỏi các Đường Cong-F đã chọn"
 
 #. :src: bpy.types.GRAPH_OT_fmodifier_delete.mode:'FIRST'
-#, fuzzy
 msgid "Remove First"
 msgstr "Xóa phần tử đầu tiên"
 
@@ -99318,12 +99264,10 @@ msgid "Local View"
 msgstr "Góc Nhìn Cục Bộ"
 
 #. :src: bpy.types.GRAPH_OT_local_view
-#, fuzzy
 msgid "Isolate selected F-Curves in Graph Editor view"
 msgstr "Tách các đường cong F đã chọn trong chế độ xem Trình chỉnh sửa đồ thị"
 
 #. :src: bpy.types.GRAPH_OT_local_view.frame_selected
-#, fuzzy
 msgid "Frame selected"
 msgstr "Đóng Khung cái được Chọn"
 
@@ -102484,12 +102428,10 @@ msgid "Detect selected UDIM files and load all matching tiles"
 msgstr "Phát hiện các tập tin UDIM lựa chọn và nạp toàn bộ các ô xứng khớp"
 
 #. :src: bpy.types.IMAGE_OT_open_images.use_sequence_detection
-#, fuzzy
 msgid "Detect Sequence"
 msgstr "Phát hiện chuỗi"
 
 #. :src: bpy.types.IMAGE_OT_open_images.use_udim_detection
-#, fuzzy
 msgid "Detect UDIM"
 msgstr "Phát hiện UDIM"
 
@@ -104978,7 +104920,6 @@ msgid "Flatten vertices on a best-fitting plane"
 msgstr "Làm phẳng các đỉnh trên một mặt phẳng phù hợp nhất"
 
 #. :src: bpy.types.MESH_OT_flatten.factor
-#, fuzzy
 msgid "Flattening factor"
 msgstr "Hệ số làm phẳng"
 
@@ -107140,7 +107081,6 @@ msgid "Spacing effect factor"
 msgstr "Hệ số hiệu ứng khoảng cách"
 
 #. :src: bpy.types.MESH_OT_space_edge_loops_evenly.interpolation
-#, fuzzy
 msgid "Algorithm used for interpolation"
 msgstr "Thuật toán được sử dụng cho phép nội suy"
 
@@ -108371,7 +108311,6 @@ msgstr "Thêm mục bên dưới mục đang hoạt động"
 #. :src: bpy.types.NODE_OT_sample_attribute_items_item_add.init_from_active
 #. :src: bpy.types.NODE_OT_separate_bundle_item_add.init_from_active
 #. :src: bpy.types.NODE_OT_simulation_zone_item_add.init_from_active
-#, fuzzy
 msgid "Init from Active"
 msgstr "Khởi Tạo từ Mục đang Hoạt Động"
 
@@ -108421,7 +108360,6 @@ msgstr "Thay vì sử dụng tên hoặc kiểu được cung cấp, hãy sao ch
 #. :src: bpy.types.NODE_OT_sample_attribute_items_item_add.item_name
 #. :src: bpy.types.NODE_OT_separate_bundle_item_add.item_name
 #. :src: bpy.types.NODE_OT_simulation_zone_item_add.item_name
-#, fuzzy
 msgid "Item Name"
 msgstr "Tên Mục"
 
@@ -108446,7 +108384,6 @@ msgstr "Tên Mục"
 #. :src: bpy.types.NODE_OT_sample_attribute_items_item_add.item_name
 #. :src: bpy.types.NODE_OT_separate_bundle_item_add.item_name
 #. :src: bpy.types.NODE_OT_simulation_zone_item_add.item_name
-#, fuzzy
 msgid "Name of the new socket item"
 msgstr "Tên của mục ổ cắm mới"
 
@@ -108608,7 +108545,6 @@ msgstr "Mã định danh tùy chọn của nút sẽ thao tác trên đó"
 #. :src: bpy.types.NODE_OT_sample_attribute_items_item_add.show_dialog
 #. :src: bpy.types.NODE_OT_separate_bundle_item_add.show_dialog
 #. :src: bpy.types.NODE_OT_simulation_zone_item_add.show_dialog
-#, fuzzy
 msgid "Show Dialog"
 msgstr "Hiển thị hộp thoại"
 
@@ -114598,7 +114534,6 @@ msgid "Reset"
 msgstr "Hoàn Lại"
 
 #. :src: bpy.types.OUTLINER_OT_liboverride_property_remove
-#, fuzzy
 msgctxt "Operator"
 msgid "Outliner Library Override Property Remove"
 msgstr "Xóa Tính Chất Vượt Quyền Thư Viện trong Mục Lục"
@@ -117348,7 +117283,6 @@ msgid "Delete current cache"
 msgstr "Xóa bộ nhớ đệm hiện tại"
 
 #. :src: bpy.types.RENDER_OT_clear_texture_cache
-#, fuzzy
 msgctxt "Operator"
 msgid "Clear Texture Cache"
 msgstr "Xóa bộ nhớ đệm kết cấu"
@@ -117367,7 +117301,6 @@ msgid "Generate Cycles texture cache files for all images used in shader nodes"
 msgstr "Sinh tạo các tập tin bộ nhớ đệm chất liệu Cycles cho toàn bộ các hình ảnh sử dụng trong các nút tô bóng"
 
 #. :src: bpy.types.RENDER_OT_generate_texture_cache.generate_sequences
-#, fuzzy
 msgid "Image Sequences"
 msgstr "Chuỗi hình ảnh"
 
@@ -118246,7 +118179,6 @@ msgid "Restore the frame when animation was initialized"
 msgstr "Quay trở lại khung hình tại thời điểm hoạt họa được khởi động"
 
 #. :src: bpy.types.SCREEN_OT_animation_pause
-#, fuzzy
 msgctxt "Operator"
 msgid "Pause Animation"
 msgstr "Tạm dừng hoạt ảnh"
@@ -120330,7 +120262,6 @@ msgstr "Bỏ chọn các dải đã chọn trước đó sau khi thao tác thêm
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add.skip_locked_or_muted_channels
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add_new.skip_locked_or_muted_channels
 #. :src: bpy.types.SEQUENCER_OT_sound_strip_add.skip_locked_or_muted_channels
-#, fuzzy
 msgid "Skip Locked/Muted Channels"
 msgstr "Bỏ qua các kênh bị khóa/bị tắt tiếng"
 
@@ -120812,27 +120743,22 @@ msgid "Enable selected proxies on all selected Movie and Image strips"
 msgstr "Cho phép đại diện đã chọn hoạt động trên toàn bộ các dải Phim, Hình Ảnh được chọn"
 
 #. :src: bpy.types.SEQUENCER_OT_enable_proxies.overwrite
-#, fuzzy
 msgid "Overwrite existing proxy files"
 msgstr "Ghi đè các tập tin đại diện hiện có"
 
 #. :src: bpy.types.SEQUENCER_OT_enable_proxies.proxy_100
-#, fuzzy
 msgid "Build proxy at 100% resolution"
 msgstr "Tạo đại diện ở độ phân giải 100%"
 
 #. :src: bpy.types.SEQUENCER_OT_enable_proxies.proxy_25
-#, fuzzy
 msgid "Build proxy at 25% resolution"
 msgstr "Tạo đại diện ở độ phân giải 25%"
 
 #. :src: bpy.types.SEQUENCER_OT_enable_proxies.proxy_50
-#, fuzzy
 msgid "Build proxy at 50% resolution"
 msgstr "Tạo đại diện ở độ phân giải 50%"
 
 #. :src: bpy.types.SEQUENCER_OT_enable_proxies.proxy_75
-#, fuzzy
 msgid "Build proxy at 75% resolution"
 msgstr "Tạo đại diện ở độ phân giải 75%"
 
@@ -121395,7 +121321,6 @@ msgid "Add a strip using a new scene as the source"
 msgstr "Thêm một dải, dùng một cảnh mới làm nguồn"
 
 #. :src: bpy.types.SEQUENCER_OT_scene_strip_add_new.type
-#, fuzzy
 msgid "Method for creating the new scene"
 msgstr "Phương thức để tạo cảnh mới"
 
@@ -121693,7 +121618,6 @@ msgid "Snap Strips to the Current Frame"
 msgstr "Bắt Dính các Dải vào Khung Hình Hiện Tại"
 
 #. :src: bpy.types.SEQUENCER_OT_snap
-#, fuzzy
 msgid "Snap strips to the current frame, using the active (or closest) strip as the anchor, and the mouse cursor relative to the playhead to determine the side of the playhead to snap to"
 msgstr "Gắn các dải vào khung hình hiện tại, sử dụng dải đang hoạt động (hoặc dải gần nhất) làm điểm neo, và vị trí con trỏ chuột so với đầu chơi để xác định phía nào của đầu chơi sẽ được gắn vào"
 
@@ -124224,7 +124148,6 @@ msgid "Delete selected list item"
 msgstr "Xóa mục danh sách đã chọn"
 
 #. :src: bpy.types.UI_OT_view_item_focus
-#, fuzzy
 msgctxt "Operator"
 msgid "Focus Active Item"
 msgstr "Tập trung vào mục đang hoạt động"
@@ -124234,7 +124157,6 @@ msgid "Bring active item into focus by scrolling the view"
 msgstr "Đưa mục đang hoạt động vào trạng thái tập trung bằng cách cuộn khung nhìn"
 
 #. :src: bpy.types.UI_OT_view_item_navigate
-#, fuzzy
 msgctxt "Operator"
 msgid "View Navigate"
 msgstr "Điều hướng chế độ xem"
@@ -124244,7 +124166,6 @@ msgid "Walk and select view items in given direction"
 msgstr "Di chuyển và chọn các mục xem theo hướng đã cho"
 
 #. :src: bpy.types.UI_OT_view_item_navigate.direction
-#, fuzzy
 msgid "Navigation Direction"
 msgstr "Hướng điều hướng"
 
@@ -125692,7 +125613,6 @@ msgid "Prevent flipping UV's, flipping may lower distortion depending on the pos
 msgstr "Ngăn chặn việc đảo lật UV, việc đảo lật có thể làm giảm độ bóp méo tùy thuộc vào vị trí của các chân cắm chốt"
 
 #. :src: bpy.types.UV_OT_unwrap.use_original_bounds
-#, fuzzy
 msgid "Original Bounds"
 msgstr "Giới hạn ban đầu"
 
@@ -126725,7 +126645,6 @@ msgid "Set the active Scene Camera settings from the selected VR Capture"
 msgstr "Thiết lập Máy Quay Phim của Cảnh đang hoạt động theo Bản Chụp VR đã chọn"
 
 #. :src: bpy.types.VIEW3D_OT_vr_location_scouting_add_camera_from_capture
-#, fuzzy
 msgid "Create a new Camera Object from the selected VR Capture"
 msgstr "Tạo một Đối Tượng Máy Quay Phim mới từ Bản Chụp VR đã chọn"
 
@@ -126771,7 +126690,6 @@ msgid "Cycle the currently active Viewfinder action left or right"
 msgstr "Luân chuyển Hành Động Khung Ngắm hiện đang hoạt động sang trái hoặc phải"
 
 #. :src: bpy.types.VIEW3D_OT_vr_location_scouting_viewfinder_cycle_action.cycle_left
-#, fuzzy
 msgid "Cycle Left"
 msgstr "Chuyển Sang Trái"
 
@@ -129375,7 +129293,6 @@ msgid "Generate an approximate USD Preview Surface shader representation of a Pr
 msgstr "Sinh tạo một biểu diễn bộ tô bóng Bề Mặt Duyệt Trước USD xấp xỉ của mạng nút BSDF Nguyên Tắc"
 
 #. :src: bpy.types.WM_OT_usd_export.incremental_frames
-#, fuzzy
 msgid "Incremental Save"
 msgstr "Lưu theo từng khung hình"
 
@@ -132787,12 +132704,10 @@ msgid "Image/UV Editor"
 msgstr "Trình Biên Soạn Hình Ảnh/UV"
 
 #. :src: bpy.types.USERPREF_PT_theme_interface_gizmos
-#, fuzzy
 msgid "Axes & Gizmos"
 msgstr "Trục và Gizmos"
 
 #. :src: bpy.types.USERPREF_PT_theme_interface_icons
-#, fuzzy
 msgid "Icons"
 msgstr "Biểu tượng"
 
@@ -132886,7 +132801,6 @@ msgid "Toolbar / Sidebar"
 msgstr "Thanh Công Cụ / Thanh Bên"
 
 #. :src: bpy.types.USERPREF_PT_theme_strip_colors
-#, fuzzy
 msgid "Sequencer Strip Color Tags"
 msgstr "Thẻ màu dải trình tự"
 
@@ -132984,7 +132898,6 @@ msgid "Roll"
 msgstr "Lăn"
 
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_ARMATURE', 'builtin.bone_size'
-#, fuzzy
 msgctxt "Operator"
 msgid "B-Bone Size"
 msgstr "Kích thước B-Bone"
@@ -137182,7 +137095,6 @@ msgid "Catalan - Català"
 msgstr "Tiếng Catalunya (Català)"
 
 #. :src: bpy.types.PreferencesView.language:'ca_AD'
-#, fuzzy
 msgid "Locale code: ca_AD. Translation progress: 100%"
 msgstr "Mã ngôn ngữ: ca_AD. Tiến độ dịch thuật: 100%"
 
@@ -137192,7 +137104,6 @@ msgid "Chinese (Simplified) - 简体中文"
 msgstr "Tiếng Trung (Giản thể) - 简体中文"
 
 #. :src: bpy.types.PreferencesView.language:'zh_HANS'
-#, fuzzy
 msgid "Locale code: zh_HANS. Translation progress: 100%"
 msgstr "Mã bản địa hóa: zh_HANS. Tiến độ dịch thuật: 100%"
 
@@ -137202,9 +137113,8 @@ msgid "Chinese (Traditional) - 繁體中文"
 msgstr "Tiếng Trung (Phồn thể) - 繁體中文"
 
 #. :src: bpy.types.PreferencesView.language:'zh_HANT'
-#, fuzzy
 msgid "Locale code: zh_HANT. Translation progress: 60%"
-msgstr "Mã ngôn ngữ: zh_HANT. Tiến độ dịch thuật: 62%"
+msgstr "Mã ngôn ngữ: zh_HANT. Tiến độ dịch thuật: 60%"
 
 #. :src: bpy.types.PreferencesView.language:'hr'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -137221,7 +137131,6 @@ msgid "Czech - Čeština"
 msgstr "Tiếng Séc (Čeština)"
 
 #. :src: bpy.types.PreferencesView.language:'cs_CZ'
-#, fuzzy
 msgid "Locale code: cs_CZ. Translation progress: 26%"
 msgstr "Mã ngôn ngữ: cs_CZ. Tiến độ dịch: 26%"
 
@@ -137240,7 +137149,6 @@ msgid "Dutch - Nederlands"
 msgstr "Tiếng Hà Lan (Nederlands)"
 
 #. :src: bpy.types.PreferencesView.language:'nl_NL'
-#, fuzzy
 msgid "Locale code: nl_NL. Translation progress: 7%"
 msgstr "Mã vùng: nl_NL. Tiến độ dịch: 7%"
 
@@ -137250,9 +137158,8 @@ msgid "English (UK)"
 msgstr "Tiếng Anh (UK)"
 
 #. :src: bpy.types.PreferencesView.language:'en_GB'
-#, fuzzy
 msgid "Locale code: en_GB. Translation progress: 95%"
-msgstr "Mã ngôn ngữ: en_GB. Tiến độ dịch thuật: 98%"
+msgstr "Mã ngôn ngữ: en_GB. Tiến độ dịch thuật: 95%"
 
 #. :src: bpy.types.PreferencesView.language:'en_US'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -137287,7 +137194,6 @@ msgid "French - Français"
 msgstr "Tiếng Pháp (Français)"
 
 #. :src: bpy.types.PreferencesView.language:'fr_FR'
-#, fuzzy
 msgid "Locale code: fr_FR. Translation progress: 100%"
 msgstr "Mã ngôn ngữ: ru_RU. Tiến độ dịch thuật: 100%"
 
@@ -137297,7 +137203,6 @@ msgid "Georgian - ქართული"
 msgstr "Tiếng Gruzia (ქართული)"
 
 #. :src: bpy.types.PreferencesView.language:'ka'
-#, fuzzy
 msgid "Locale code: ka. Translation progress: 100%"
 msgstr "Mã ngôn ngữ: ka. Tiến độ dịch thuật: 100%"
 
@@ -137307,7 +137212,6 @@ msgid "German - Deutsch"
 msgstr "Tiếng Đức (Deutsch)"
 
 #. :src: bpy.types.PreferencesView.language:'de_DE'
-#, fuzzy
 msgid "Locale code: de_DE. Translation progress: 35%"
 msgstr "Mã ngôn ngữ: de_DE. Tiến độ dịch: 35%"
 
@@ -137344,7 +137248,6 @@ msgid "Hungarian - Magyar"
 msgstr "Tiếng Hungary (Magyar)"
 
 #. :src: bpy.types.PreferencesView.language:'hu_HU'
-#, fuzzy
 msgid "Locale code: hu_HU. Translation progress: 10%"
 msgstr "Mã ngôn ngữ: hu_HU. Tiến độ dịch: 10%"
 
@@ -137372,9 +137275,8 @@ msgid "Japanese - 日本語"
 msgstr "Tiếng Nhật (日本語)"
 
 #. :src: bpy.types.PreferencesView.language:'ja_JP'
-#, fuzzy
 msgid "Locale code: ja_JP. Translation progress: 100%"
-msgstr "Mã ngôn ngữ: ja_JP. Tiến độ dịch thuật: 99%"
+msgstr "Mã ngôn ngữ: ja_JP. Tiến độ dịch thuật: 100%"
 
 #. :src: bpy.types.PreferencesView.language:'ko_KR'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -137382,9 +137284,8 @@ msgid "Korean - 한국어"
 msgstr "Tiếng Hàn Quốc (한국어)"
 
 #. :src: bpy.types.PreferencesView.language:'ko_KR'
-#, fuzzy
 msgid "Locale code: ko_KR. Translation progress: 94%"
-msgstr "Mã ngôn ngữ: không_KR. Tiến độ dịch thuật: 96%"
+msgstr "Mã ngôn ngữ: ko_KR.. Tiến độ dịch thuật: 94%"
 
 #. :src: bpy.types.PreferencesView.language:'ky_KG'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -137437,7 +137338,6 @@ msgid "Polish - Polski"
 msgstr "Tiếng Ba Lan (Polski)"
 
 #. :src: bpy.types.PreferencesView.language:'pl_PL'
-#, fuzzy
 msgid "Locale code: pl_PL. Translation progress: 100%"
 msgstr "Mã ngôn ngữ: pl_PL. Tiến độ dịch: 100%"
 
@@ -137447,7 +137347,6 @@ msgid "Portuguese (Brazil) - Português brasileiro"
 msgstr "Tiếng Bồ Đào Nha (Brazil) - Português brasileiro"
 
 #. :src: bpy.types.PreferencesView.language:'pt_BR'
-#, fuzzy
 msgid "Locale code: pt_BR. Translation progress: 41%"
 msgstr "Mã ngôn ngữ: pt_BR. Tiến độ dịch: 41%"
 
@@ -137457,9 +137356,8 @@ msgid "Portuguese (Portugal) - Português europeu"
 msgstr "Tiếng Bồ Đào Nha (Bồ Đào Nha) - Português europeu"
 
 #. :src: bpy.types.PreferencesView.language:'pt_PT'
-#, fuzzy
 msgid "Locale code: pt_PT. Translation progress: 78%"
-msgstr "Mã ngôn ngữ: pt_PT. Tiến độ dịch thuật: 79%"
+msgstr "Mã ngôn ngữ: pt_PT. Tiến độ dịch thuật: 78%"
 
 #. :src: bpy.types.PreferencesView.language:'ro_RO'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -137476,7 +137374,6 @@ msgid "Russian - Русский"
 msgstr "Tiếng Nga (Русский)"
 
 #. :src: bpy.types.PreferencesView.language:'ru_RU'
-#, fuzzy
 msgid "Locale code: ru_RU. Translation progress: 100%"
 msgstr "Mã ngôn ngữ: ru_RU. Tiến độ dịch: 100%"
 
@@ -137486,7 +137383,6 @@ msgid "Serbian (Cyrillic) - Српски"
 msgstr "Tiếng Serbia (Chữ Kirin) - Српски"
 
 #. :src: bpy.types.PreferencesView.language:'sr_RS'
-#, fuzzy
 msgid "Locale code: sr_RS. Translation progress: 15%"
 msgstr "Mã vùng: sr_RS. Tiến độ dịch: 15%"
 
@@ -137496,7 +137392,6 @@ msgid "Serbian (Latin) - Srpski latinica"
 msgstr "Tiếng Serbia Latin (Srpski latinica)"
 
 #. :src: bpy.types.PreferencesView.language:'sr_RS@latin'
-#, fuzzy
 msgid "Locale code: sr_RS@latin. Translation progress: 15%"
 msgstr "Mã vùng: sr_RS@latin. Tiến độ dịch: 15%"
 
@@ -137506,7 +137401,6 @@ msgid "Slovak - Slovenčina"
 msgstr "Tiếng Xlô-vak (Slovenčina)"
 
 #. :src: bpy.types.PreferencesView.language:'sk_SK'
-#, fuzzy
 msgid "Locale code: sk_SK. Translation progress: 100%"
 msgstr "Mã ngôn ngữ: sk_SK. Tiến độ dịch: 100%"
 
@@ -137525,7 +137419,6 @@ msgid "Spanish - Español"
 msgstr "Tiếng Tây Ban Nha (Español)"
 
 #. :src: bpy.types.PreferencesView.language:'es'
-#, fuzzy
 msgid "Locale code: es. Translation progress: 100%"
 msgstr "Mã vùng: es. Tiến độ dịch: 100%"
 
@@ -137535,9 +137428,8 @@ msgid "Swahili - Kiswahili"
 msgstr "Tiếng Swahili (Kiswahili)"
 
 #. :src: bpy.types.PreferencesView.language:'sw'
-#, fuzzy
 msgid "Locale code: sw. Translation progress: 69%"
-msgstr "Mã ngôn ngữ: sw. Tiến độ dịch thuật: 71%"
+msgstr "Mã ngôn ngữ: sw. Tiến độ dịch thuật: 69%"
 
 #. :src: bpy.types.PreferencesView.language:'sv_SE'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -137545,9 +137437,8 @@ msgid "Swedish - Svenska"
 msgstr "Tiếng Thụy Điển (Svenska)"
 
 #. :src: bpy.types.PreferencesView.language:'sv_SE'
-#, fuzzy
 msgid "Locale code: sv_SE. Translation progress: 96%"
-msgstr "Mã ngôn ngữ: sv_SE. Tiến độ dịch thuật: 99%"
+msgstr "Mã ngôn ngữ: sv_SE. Tiến độ dịch thuật: 96%"
 
 #. :src: bpy.types.PreferencesView.language:'ta'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -137555,7 +137446,6 @@ msgid "Tamil - தமிழ்"
 msgstr "Tiếng Tamil (தமிழ்)"
 
 #. :src: bpy.types.PreferencesView.language:'ta'
-#, fuzzy
 msgid "Locale code: ta. Translation progress: 96%"
 msgstr "Mã ngôn ngữ: ta. Tiến độ dịch thuật: 99%"
 
@@ -137574,7 +137464,6 @@ msgid "Turkish - Türkçe"
 msgstr "Tiếng Thổ Nhĩ Kỳ (Türkçe)"
 
 #. :src: bpy.types.PreferencesView.language:'tr_TR'
-#, fuzzy
 msgid "Locale code: tr_TR. Translation progress: 75%"
 msgstr "Mã ngôn ngữ: tr_TR. Tiến độ dịch thuật 77%"
 
@@ -137584,7 +137473,6 @@ msgid "Ukrainian - Українська"
 msgstr "Tiếng Ukraina (Українська)"
 
 #. :src: bpy.types.PreferencesView.language:'uk_UA'
-#, fuzzy
 msgid "Locale code: uk_UA. Translation progress: 55%"
 msgstr "Mã ngôn ngữ: uk_UA. Tiến độ dịch thuật 56%"
 
@@ -137594,9 +137482,8 @@ msgid "Urdu - وُدرُا"
 msgstr "Tiếng Urdu (وُدرُا)"
 
 #. :src: bpy.types.PreferencesView.language:'ur'
-#, fuzzy
 msgid "Locale code: ur. Translation progress: 83%"
-msgstr "Mã ngôn ngữ: ur. Tiến độ dịch thuật 85%"
+msgstr "Mã ngôn ngữ: ur. Tiến độ dịch thuật: 83%"
 
 #. :src: bpy.types.PreferencesView.language:'vi_VN'
 #. :src: Languages’ labels from _bl_i18n_utils/settings.py
@@ -137604,9 +137491,8 @@ msgid "Vietnamese - Tiếng Việt"
 msgstr "Tiếng Việt"
 
 #. :src: bpy.types.PreferencesView.language:'vi_VN'
-#, fuzzy
 msgid "Locale code: vi_VN. Translation progress: 96%"
-msgstr "Mã ngôn ngữ: hi_IN. Tiến độ dịch thuật: 4%"
+msgstr "Mã ngôn ngữ: vi_VN. Tiến độ dịch thuật: 96%"
 
 #. :src: bpy.types.PreferencesView.lookdev_sphere_size
 msgid "Reference Sphere Size"
@@ -141636,7 +141522,6 @@ msgid "Include this selection set when copying to the clipboard. If none are spe
 msgstr "Bao gồm bộ lựa chọn này khi sao chép vào bảng nhớ tạm. Nếu không chỉ định thì toàn bộ các bộ sẽ được sao chép."
 
 #. :src: bpy.types.VRCapture.dof_distance
-#, fuzzy
 msgid "Capture DoF Focus Distance"
 msgstr "Khoảng Cách Lấy Nét DoF của Bản Chụp"
 
@@ -141649,22 +141534,18 @@ msgid "Capture DoF Aperture F-Stop"
 msgstr "Khẩu Độ F-Stop DoF của Bản Chụp"
 
 #. :src: bpy.types.VRCapture.lens_focal
-#, fuzzy
 msgid "Capture Focal Length"
 msgstr "Tiêu Cự của Bản Chụp"
 
 #. :src: bpy.types.VRCapture.location
-#, fuzzy
 msgid "Capture Location"
 msgstr "Vị Trí của Bản Chụp"
 
 #. :src: bpy.types.VRCapture.name
-#, fuzzy
 msgid "VR Capture"
 msgstr "Bản Chụp VR"
 
 #. :src: bpy.types.VRCapture.orientation
-#, fuzzy
 msgid "Capture Orientation"
 msgstr "Chiều Hướng của Bản Chụp"
 
@@ -144935,42 +144816,34 @@ msgid "Display center composition guide"
 msgstr "Hiển thị hướng dẫn bố cục trung tâm"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_composition_center_diagonal
-#, fuzzy
 msgid "Display diagonal center composition guide"
 msgstr "Hiển thị hướng dẫn bố cục đường chéo trung tâm"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_composition_golden
-#, fuzzy
 msgid "Display golden ratio composition guide"
 msgstr "Hiển thị hướng dẫn bố cục theo tỷ lệ vàng"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_composition_golden_tria_a
-#, fuzzy
 msgid "Display golden triangle A composition guide"
 msgstr "Hiển thị hướng dẫn bố cục tam giác vàng A"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_composition_golden_tria_b
-#, fuzzy
 msgid "Display golden triangle B composition guide"
 msgstr "Hiển thị hướng dẫn bố cục tam giác vàng B"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_composition_guides
-#, fuzzy
 msgid "Display composition guides over the preview"
 msgstr "Hiển thị các đường hướng dẫn bố cục trên khung duyệt trước"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_composition_harmony_tri_a
-#, fuzzy
 msgid "Display harmony A composition guide"
 msgstr "Hiển thị hướng dẫn bố cục Tam Giác Hài Hòa A"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_composition_harmony_tri_b
-#, fuzzy
 msgid "Display harmony B composition guide"
 msgstr "Hiển thị hướng dẫn bố cục Tam Giác Hài Hòa B"
 
 #. :src: bpy.types.SequencerPreviewOverlay.show_composition_thirds
-#, fuzzy
 msgid "Display rule of thirds composition guide"
 msgstr "Hiển thị hướng dẫn bố cục theo quy tắc một phần ba"
 
@@ -150180,7 +150053,6 @@ msgid "Absolute Line Spacing"
 msgstr "Khoảng cách dòng tuyệt đối"
 
 #. :src: bpy.types.TextStrip.abs_space_line
-#, fuzzy
 msgid "Distance between lines of text in pixels"
 msgstr "Khoảng cách giữa các dòng văn bản tính bằng pixel"
 
@@ -153446,7 +153318,6 @@ msgid "Grease Pencil wireframe color when in edit mode"
 msgstr "Màu khung dây của Bút Chì Dầu khi ở chế độ biên soạn"
 
 #. :src: bpy.types.ThemeView3D.grid_axis_brightness
-#, fuzzy
 msgid "Grid Axis Brightness"
 msgstr "Độ sáng trục lưới"
 
@@ -157667,7 +157538,6 @@ msgid "Border size of the Viewfinder Passepartout overlay"
 msgstr "Kích thước viền của lớp phủ Khung Ngắm Passepartout"
 
 #. :src: bpy.types.XrSessionSettings.viewfinder_scale
-#, fuzzy
 msgid "Viewfinder Scale"
 msgstr "Tỷ lệ khung ngắm"
 
@@ -157736,7 +157606,6 @@ msgid "Viewer XR scale factor, computed from the navigation scale, view scale se
 msgstr "Hệ số tỷ lệ của Kính Quan Sát XR, được tính toán dựa trên tỷ lệ điều hướng, tỷ lệ góc nhìn vốn cài đặt của phiên làm việc, và tỷ lệ đơn vị của cảnh đang hoạt động"
 
 #. :src: bpy.types.XrSessionState.viewfinder
-#, fuzzy
 msgid "Viewfinder"
 msgstr "Khung Ngắm"
 
@@ -157837,22 +157706,18 @@ msgid "Active viewfinder live action"
 msgstr "Hành động trực tiếp của khung ngắm đang hoạt động"
 
 #. :src: bpy.types.XrViewfinderState.active_action_live:'LENS'
-#, fuzzy
 msgid "Focal Length Control"
 msgstr "Điều khiển tiêu cự"
 
 #. :src: bpy.types.XrViewfinderState.active_action_live:'DOF'
-#, fuzzy
 msgid "Toggle Depth of Field"
 msgstr "Bật/Tắt Độ Sâu Trường Ảnh"
 
 #. :src: bpy.types.XrViewfinderState.active_action_live:'FOCUS'
-#, fuzzy
 msgid "Set Focus Point"
 msgstr "Đặt điểm lấy nét"
 
 #. :src: bpy.types.XrViewfinderState.active_action_live:'APERTURE'
-#, fuzzy
 msgid "Aperture Control"
 msgstr "Điều khiển khẩu độ"
 
@@ -157866,19 +157731,17 @@ msgstr "Hành động chơi lại đang hoạt động của khung ngắm"
 
 #. :src: bpy.types.XrViewfinderState.active_action_playback:'BROWSE'
 msgid "Browse captured shots"
-msgstr ""
+msgstr "Duyệt các cảnh đã quay"
 
 #. :src: bpy.types.XrViewfinderState.active_action_playback:'PREVIEW'
 msgid "Preview selected shot in space"
-msgstr ""
+msgstr "Xem trước cảnh quay được chọn trong không gian"
 
 #. :src: bpy.types.XrViewfinderState.active_action_playback:'DELETE'
-#, fuzzy
 msgid "Delete selected shot"
-msgstr "Xóa các dải được chọn"
+msgstr "Xóa cảnh quay được chọn"
 
 #. :src: bpy.types.XrViewfinderState.active_mode
-#, fuzzy
 msgid "Viewfinder Mode"
 msgstr "Chế độ khung ngắm"
 
@@ -157887,7 +157750,6 @@ msgid "Active viewfinder mode, live or playback"
 msgstr "Chế độ khung ngắm đang hoạt động, chế độ trực tiếp hoặc chơi lại"
 
 #. :src: bpy.types.XrViewfinderState.active_mode:'LIVE'
-#, fuzzy
 msgid "Live Mode"
 msgstr "Chế độ Trực tiếp"
 
@@ -157896,7 +157758,6 @@ msgid "Capture a shot using the viewfinder"
 msgstr "Chụp ảnh bằng khung ngắm"
 
 #. :src: bpy.types.XrViewfinderState.active_mode:'PLAYBACK'
-#, fuzzy
 msgid "Playback Mode"
 msgstr "Chế độ chơi lại"
 
@@ -157905,7 +157766,6 @@ msgid "Preview and playback captured shots in the viewfinder"
 msgstr "Duyệt trước và chơi lại các khung hình đã quay trong khung ngắm"
 
 #. :src: bpy.types.XrViewfinderState.active_mode:'CONFIRM'
-#, fuzzy
 msgid "Confirmation Mode"
 msgstr "Chế độ xác nhận"
 
@@ -157918,7 +157778,6 @@ msgid "Viewfinder Capture Focus Distance"
 msgstr "Khoảng cách lấy nét khi chụp qua khung ngắm"
 
 #. :src: bpy.types.XrViewfinderState.capture_dof_distance
-#, fuzzy
 msgid "Viewfinder capture distance to the focus point for depth of field"
 msgstr "Khoảng cách chụp của khung ngắm đến điểm lấy nét để xác định độ sâu trường ảnh"
 
@@ -157947,7 +157806,6 @@ msgid "Viewfinder capture focal length value in millimeters"
 msgstr "Giá trị tiêu cự chụp của khung ngắm, tính bằng milimét"
 
 #. :src: bpy.types.XrViewfinderState.location
-#, fuzzy
 msgid "Viewfinder Location"
 msgstr "Vị trí khung ngắm"
 
@@ -157956,7 +157814,6 @@ msgid "Last known location of the viewfinder in world space"
 msgstr "Vị trí cuối cùng được biết của khung ngắm trong không gian thế giới"
 
 #. :src: bpy.types.XrViewfinderState.orientation
-#, fuzzy
 msgid "Viewfinder Rotation"
 msgstr "Xoay khung ngắm"
 
@@ -157966,7 +157823,7 @@ msgstr "Hướng cuối cùng được biết của khung ngắm trong không gi
 
 #. :src: bpy.types.XrViewfinderState.playback_show_active_capture_in_space_enabled
 msgid "Viewfinder Playback Show active capture in space enabled"
-msgstr ""
+msgstr "Chế độ xem lại trong Khung Ngắm: Hiển thị vùng chụp đang hoạt động trong không gian đã được bật"
 
 #. :src: bpy.types.XrViewfinderState.playback_show_active_capture_in_space_enabled
 msgid "Display active capture in space when in Viewfinder Playback mode"
@@ -158464,37 +158321,31 @@ msgid "3D View Tool: Object, Add Primitive (fallback)"
 msgstr "Công Cụ Góc Nhìn 3D: Đối Tượng, Thêm Hình Học Cơ Bản (dự bị)"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
-#, fuzzy
 msgctxt "WindowManager"
 msgid "3D View Tool: Breakdowner"
 msgstr "Công cụ xem 3D: Breakdowner"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
-#, fuzzy
 msgctxt "WindowManager"
 msgid "3D View Tool: Breakdowner (fallback)"
 msgstr "Công cụ xem 3D: Breakdowner (phương án dự phòng)"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
-#, fuzzy
 msgctxt "WindowManager"
 msgid "3D View Tool: Push"
 msgstr "Công cụ xem 3D: Đẩy"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
-#, fuzzy
 msgctxt "WindowManager"
 msgid "3D View Tool: Push (fallback)"
 msgstr "Công cụ xem 3D: Đẩy (phương án dự phòng)"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
-#, fuzzy
 msgctxt "WindowManager"
 msgid "3D View Tool: Relax"
 msgstr "Công cụ xem 3D: Relax"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
-#, fuzzy
 msgctxt "WindowManager"
 msgid "3D View Tool: Relax (fallback)"
 msgstr "Công cụ xem 3D: Relax (phương án dự phòng)"
@@ -158830,13 +158681,11 @@ msgid "3D View Tool: Edit Armature, Roll (fallback)"
 msgstr "Công Cụ Góc Nhìn 3D: Biên Soạn Khung Rối, Lăn (dự bị)"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
-#, fuzzy
 msgctxt "WindowManager"
 msgid "3D View Tool: Edit Armature, B-Bone Size"
 msgstr "Công cụ Chế độ xem 3D: Chỉnh sửa khung xương, Kích thước xương B"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
-#, fuzzy
 msgctxt "WindowManager"
 msgid "3D View Tool: Edit Armature, B-Bone Size (fallback)"
 msgstr "Công cụ Xem 3D: Chỉnh sửa Khung xương, Kích thước B-Bone (phương án dự phòng)"
@@ -160097,13 +159946,11 @@ msgid "View3D VR Location Scouting Capture Review Modal"
 msgstr "Mô Thái Xem Lại Ảnh Chụp Khảo Sát Địa Điểm VR của Khung Nhìn 3D"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'EXIT'
-#, fuzzy
 msgctxt "WindowManager"
 msgid "Exit"
 msgstr "Thoát"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'PREVIOUS'
-#, fuzzy
 msgctxt "WindowManager"
 msgid "Previous Capture"
 msgstr "Ảnh chụp trước đó"
@@ -160122,7 +159969,6 @@ msgid "Switch to next capture"
 msgstr "Chuyển sang hình chụp tiếp theo"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'ADD_CAMERA'
-#, fuzzy
 msgctxt "WindowManager"
 msgid "Add Camera"
 msgstr "Thêm máy ảnh"
@@ -160132,7 +159978,6 @@ msgid "Add Camera from current capture"
 msgstr "Thêm máy ảnh từ khung hình hiện tại"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'ADD_MARKER'
-#, fuzzy
 msgctxt "WindowManager"
 msgid "Add Marker"
 msgstr "Thêm đánh dấu"
@@ -161938,7 +161783,7 @@ msgid "Requires Intel(R) Arc(TM) GPUs or newer Intel(R) Graphics"
 msgstr "Yêu cầu card đồ họa Intel(R) Arc(TM) hoặc card đồ họa Intel(R) thế hệ mới hơn"
 
 #: scripts/addons_core/cycles/properties.py:1921
-#, fuzzy, python-format
+#, python-format
 msgid "with Windows driver version %s or newer"
 msgstr "với trình điều khiển Windows phiên bản %s hoặc mới hơn"
 
@@ -162020,7 +161865,6 @@ msgid "Auto Generate"
 msgstr "Tự Động Sinh Tạo"
 
 #: scripts/addons_core/cycles/ui.py:911
-#, fuzzy
 msgctxt "Operator"
 msgid "Generate"
 msgstr "Tạo"
@@ -162117,7 +161961,6 @@ msgstr "Độ Phân Giải Chất Liệu"
 
 #: scripts/addons_core/cycles/ui.py:2363
 #: scripts/addons_core/cycles/ui.py:2391
-#, fuzzy
 msgid "Texture Size Limit"
 msgstr "Giới hạn kích thước kết cấu"
 
@@ -162394,7 +162237,6 @@ msgid "Scene Graph"
 msgstr "Đồ Thị Cảnh"
 
 #: scripts/addons_core/io_scene_gltf2/__init__.py:1670
-#, fuzzy
 msgid "Draco Compression"
 msgstr "Nén Draco"
 
@@ -164043,7 +163885,6 @@ msgid "End"
 msgstr "Kết Thúc"
 
 #: scripts/addons_core/viewport_vr_preview/gui.py:188
-#, fuzzy
 msgid "Hand"
 msgstr "Tay"
 
@@ -164694,7 +164535,6 @@ msgid "Liquid Domain"
 msgstr "Phạm Vi Chất Lỏng"
 
 #: scripts/startup/bl_operators/object_quick_effects.py:98
-#, fuzzy
 msgid "No active mesh object."
 msgstr "Không có đối tượng lưới nào đang hoạt động."
 
@@ -165477,7 +165317,6 @@ msgstr "Xoay Chiều"
 
 #: scripts/startup/bl_ui/asset_shelf.py:49
 #: scripts/startup/bl_ui/space_filebrowser.py:652
-#, fuzzy
 msgid "Access"
 msgstr "Truy cập"
 
@@ -165533,7 +165372,6 @@ msgid "For Each Element"
 msgstr "Đối Với Mỗi Phần Tử"
 
 #: scripts/startup/bl_ui/node_add_menu_geometry.py:835
-#, fuzzy
 msgid "Typed Bundle"
 msgstr "Bó có Kiểu"
 
@@ -166444,7 +166282,7 @@ msgid "Stroke Color"
 msgstr "Màu Nét Vẽ"
 
 #: scripts/startup/bl_ui/properties_grease_pencil_common.py:217
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Add New Layer to {:s}"
 msgstr "Thêm lớp mới vào {:s}"
 
@@ -167625,7 +167463,6 @@ msgid "Max Depth"
 msgstr "Độ Sâu Tối Đa"
 
 #: scripts/startup/bl_ui/properties_render.py:449
-#, fuzzy
 msgid "Backface"
 msgstr "Mặt sau"
 
@@ -167811,7 +167648,7 @@ msgid "Unpack"
 msgstr "Mở Gói"
 
 #: scripts/startup/bl_ui/properties_strip.py:158
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Node group must have at least {:d} Color input(s)."
 msgstr "Nhóm nút phải có ít nhất {:d} đầu vào màu."
 
@@ -168657,7 +168494,6 @@ msgstr "Chi Tiết Tài Sản"
 
 #: scripts/startup/bl_ui/space_filebrowser.py:718
 #: scripts/startup/bl_ui/space_filebrowser.py:927
-#, fuzzy
 msgctxt "Operator"
 msgid "Refresh Remote Listing"
 msgstr "Làm Mới Danh Sách Từ Xa"
@@ -170417,7 +170253,6 @@ msgid "Taper Start"
 msgstr "Vuốt Thon Khởi Đầu"
 
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:238
-#, fuzzy
 msgctxt "Curve"
 msgid "End"
 msgstr "Kết thúc"
@@ -170830,7 +170665,6 @@ msgid "New Data"
 msgstr "Dữ Liệu Mới"
 
 #: scripts/startup/bl_ui/space_userpref.py:293
-#, fuzzy
 msgctxt "Preferences"
 msgid "Time"
 msgstr "Thời gian"
@@ -171040,7 +170874,6 @@ msgid "Sub-Panel"
 msgstr "Bảng Phụ"
 
 #: scripts/startup/bl_ui/space_userpref.py:1251
-#, fuzzy
 msgid "Panel/Menu Shadow"
 msgstr "Bóng của bảng/menu"
 
@@ -173811,7 +173644,6 @@ msgid "Ignore Transparent"
 msgstr "Bỏ Qua Tính Trong Suốt"
 
 #: scripts/startup/bl_ui/space_view3d_toolbar.py:2338
-#, fuzzy
 msgid "Detection Factor"
 msgstr "Hệ số phát hiện"
 
@@ -173934,7 +173766,6 @@ msgid "Inserting key has been skipped because the ID cannot be edited."
 msgstr "Việc chèn khóa đã bị bỏ qua vì không thể chỉnh sửa ID."
 
 #: source/blender/animrig/intern/keyframing.cc:76
-#, fuzzy
 msgid "Inserting key has been skipped because the ID cannot be keyed."
 msgstr "Việc chèn khóa đã bị bỏ qua vì không thể gán khóa cho ID này."
 
@@ -174072,7 +173903,6 @@ msgid "User Library"
 msgstr "Thư Viện Người Dùng"
 
 #: source/blender/blenkernel/intern/action.cc:746
-#, fuzzy
 msgid "actions"
 msgstr "hành động"
 
@@ -174664,7 +174494,6 @@ msgid "Slot %d"
 msgstr "Khe %d"
 
 #: source/blender/blenkernel/intern/image.cc:528
-#, fuzzy
 msgid "images"
 msgstr "Hình Ảnh"
 
@@ -175155,7 +174984,6 @@ msgid "RenderView"
 msgstr "Góc Nhìn Kết Xuất"
 
 #: source/blender/blenkernel/intern/scene.cc:1617
-#, fuzzy
 msgid "scenes"
 msgstr "cảnh"
 
@@ -175764,7 +175592,6 @@ msgstr "Ẩn Giấu %d"
 
 #: source/blender/blenloader/intern/versioning_280.cc:3116
 #: source/blender/blenloader/intern/versioning_280.cc:3126
-#, fuzzy
 msgid "EEVEE material conversion problem. Error in console"
 msgstr "Vấn đề khi chuyển đổi nguyên vật liệu EEVEE. Chi tiết lỗi trong bảng điều khiển dòng lệnh"
 
@@ -177031,7 +176858,6 @@ msgid "Sliding-Tool"
 msgstr "Công Cụ Trượt Đẩy"
 
 #: source/blender/editors/armature/pose_slide.cc:790
-#, fuzzy
 msgid "All Axes"
 msgstr "Tất cả các trục"
 
@@ -177214,7 +177040,7 @@ msgid "Error reading asset listing file entry, skipping. Reason: found a file ({
 msgstr "Lỗi khi đọc mục trong tập tin danh sách tài sản, bỏ qua. Lý do: phát hiện tập tin ({:s}) không có trường 'hash' (mã băm)"
 
 #: source/blender/editors/asset/intern/asset_indexer_remote_listing_v1.cc:250
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Error reading asset listing file entry, skipping. Reason: found a file ({:s}) without 'size_in_bytes' field"
 msgstr "Lỗi khi đọc mục trong tập tin danh sách tài sản, đang bỏ qua. Lý do: phát hiện một tập tin ({:s}) không có trường 'size_in_bytes'"
 
@@ -177363,7 +177189,7 @@ msgid "Asset could not be found (relative identifier: '%s')"
 msgstr "Không tìm thấy tài sản (mã định danh tương đối: '%s')"
 
 #: source/blender/editors/asset/intern/asset_ops.cc:1808
-#, fuzzy, python-format
+#, python-format
 msgid "Asset '%s' doesn't need downloading"
 msgstr "Tài sản '%s' không cần tải xuống"
 
@@ -177928,7 +177754,6 @@ msgid "Couldn't find matching layer, pasting into active layer"
 msgstr "Không tìm thấy tầng lớp nào xứng khớp cả. Dán vào tầng lớp đang hoạt động vậy"
 
 #: source/blender/editors/grease_pencil/intern/grease_pencil_edit.cc:4635
-#, fuzzy
 msgid "No camera in the scene"
 msgstr "Không có máy quay trong cảnh này"
 
@@ -178060,7 +177885,7 @@ msgid "Data-block renamed to '%s', try again to force renaming it to '%s'"
 msgstr "Khối dữ liệu được đổi tên thành '%s', hãy thử lại để buộc đổi tên nó thành '%s'"
 
 #: source/blender/editors/id_management/ed_id_management.cc:63
-#, fuzzy, python-format
+#, python-format
 msgid "Name in use. The other data-block was renamed to '%s'"
 msgstr "Tên đã được sử dụng. Khối dữ liệu còn lại đã được đổi tên thành '%s'"
 
@@ -178189,7 +178014,6 @@ msgid "Shift Left Mouse"
 msgstr "Shift Chuột Trái"
 
 #: source/blender/editors/interface/interface_context_menu.cc:1389
-#, fuzzy
 msgid "Compact Tabs"
 msgstr "Các tab nhỏ gọn"
 
@@ -179276,7 +179100,6 @@ msgid "Browse Workspace to be linked"
 msgstr "Duyệt Không Gian Làm Việc sẽ được kết nối"
 
 #: source/blender/editors/interface/templates/interface_template_id.cc:905
-#, fuzzy
 msgid "Browse Light Probe to be linked"
 msgstr "Duyệt Bộ Thăm Dò Ánh Sáng sẽ được kết nối"
 
@@ -179602,7 +179425,6 @@ msgid "Anim Player"
 msgstr "Trình Chơi Hoạt Họa"
 
 #: source/blender/editors/interface/templates/interface_template_running_jobs.cc:340
-#, fuzzy
 msgid "Downloading Assets"
 msgstr "Đang Tải Xuống Tài Sản"
 
@@ -180656,17 +180478,17 @@ msgid "Object '%s' has no evaluated Curve or Grease Pencil data"
 msgstr "Đối tượng '%s' không có dữ liệu Đường Cong hoặc Bút Chì Dầu nào đã được tính toán cả"
 
 #: source/blender/editors/object/object_add.cc:3381
-#, fuzzy, python-format
+#, python-format
 msgid "Object '%s' has no evaluated Point Cloud data"
 msgstr "Đối tượng '%s' không có dữ liệu Mây Điểm Chấm nào đã được tính toán cả"
 
 #: source/blender/editors/object/object_add.cc:3422
-#, fuzzy, python-format
+#, python-format
 msgid "Object '%s' has no evaluated Mesh data"
 msgstr "Đối tượng '%s' không có dữ liệu Khung Lưới nào đã được tính toán cả"
 
 #: source/blender/editors/object/object_add.cc:3463
-#, fuzzy, python-format
+#, python-format
 msgid "Object '%s' has no evaluated Grease Pencil data"
 msgstr "Đối tượng '%s' không có dữ liệu Bút Chì Dầu đã tính toán nào cả"
 
@@ -181501,7 +181323,6 @@ msgid "This modifier operation is not allowed from Edit mode"
 msgstr "Thao tác của bộ điều chỉnh này không được phép thi hành trong Chế Độ Biên Soạn"
 
 #: source/blender/editors/object/object_modifier.cc:1970
-#, fuzzy
 msgid "Modifiers cannot be applied on empty object type"
 msgstr "Không thể áp dụng các bộ điều chỉnh cho kiểu đối tượng trống rỗng"
 
@@ -181986,7 +181807,6 @@ msgid "All groups are locked"
 msgstr "Toàn bộ các nhóm đều bị khóa"
 
 #: source/blender/editors/object/object_vgroup.cc:2789
-#, fuzzy
 msgid "No active vertex group to operate on"
 msgstr "Không có nhóm đỉnh hoạt động nào để thực hiện thao tác"
 
@@ -182106,7 +181926,6 @@ msgid "Object must be in object mode"
 msgstr "Đối tượng phải ở chế độ đối tượng"
 
 #: source/blender/editors/physics/physics_fluid.cc:142
-#, fuzzy
 msgid "No Fluid modifier found"
 msgstr "Không tìm thấy bộ điều chỉnh Chất Lỏng nào cả"
 
@@ -182532,7 +182351,6 @@ msgid "Brushes do not support automatic previews"
 msgstr "Đầu bút không hỗ trợ tính năng duyệt trước tự động"
 
 #: source/blender/editors/render/render_preview.cc:2186
-#, fuzzy
 msgid "Screens do not support automatic previews"
 msgstr "Màn hình không hỗ trợ tính năng duyệt trước tự động"
 
@@ -182655,7 +182473,6 @@ msgid "{} tx files to be generated"
 msgstr "{} Các tập tin tx sẽ được tạo ra"
 
 #: source/blender/editors/render/render_texture_cache.cc:335
-#, fuzzy
 msgid "Generate Texture Cache?"
 msgstr "Tạo bộ nhớ đệm kết cấu?"
 
@@ -182670,12 +182487,10 @@ msgid "{} tx files to be deleted"
 msgstr "{} Các tập tin tx cần xóa"
 
 #: source/blender/editors/render/render_texture_cache.cc:463
-#, fuzzy
 msgid "Clear Texture Cache?"
 msgstr "Xóa bộ nhớ đệm kết cấu?"
 
 #: source/blender/editors/render/render_texture_cache.cc:465
-#, fuzzy
 msgid "Clear Cache"
 msgstr "Xóa bộ nhớ đệm"
 
@@ -182948,7 +182763,6 @@ msgid "Expected a timeline/animation area to be active"
 msgstr "Kỳ vọng khu vực lịch trình thời gian/hoạt họa ở trạng thái đang hoạt động"
 
 #: source/blender/editors/screen/screen_ops.cc:339
-#, fuzzy
 msgid "Expected a timeline/animation region"
 msgstr "Kỳ vọng một vùng lịch trình thời gian/hoạt họa"
 
@@ -182961,12 +182775,10 @@ msgid "Expected an Outliner region"
 msgstr "Vốn kỳ vọng một khu vực Mục Lục"
 
 #: source/blender/editors/screen/screen_ops.cc:385
-#, fuzzy
 msgid "Expected an active File Browser"
 msgstr "Dự kiến sẽ có Trình duyệt tập tin hoạt động"
 
 #: source/blender/editors/screen/screen_ops.cc:390
-#, fuzzy
 msgid "Expected a File Browser region"
 msgstr "Dự kiến có vùng Trình duyệt tập tin"
 
@@ -182991,7 +182803,6 @@ msgid "Expected an active Nonlinear Animation editor"
 msgstr "Kỳ vọng một trình biên soạn Hoạt Họa Phi Tuyến Tính đang hoạt động"
 
 #: source/blender/editors/screen/screen_ops.cc:515
-#, fuzzy
 msgid "Expected a Nonlinear Animation region"
 msgstr "Dự kiến có vùng hoạt hình phi tuyến tính"
 
@@ -183000,7 +182811,6 @@ msgid "Expected an active Info editor"
 msgstr "Dự kiến sẽ có trình chỉnh sửa thông tin hoạt động"
 
 #: source/blender/editors/screen/screen_ops.cc:534
-#, fuzzy
 msgid "Expected an Info region"
 msgstr "Dự kiến có vùng Thông tin"
 
@@ -184009,7 +183819,6 @@ msgid "Internet access disabled, only showing assets that are available offline.
 msgstr "Tính năng truy cập Internet đã bị vô hiệu hóa, chỉ hiển thị các tài nguyên có sẵn ở chế độ ngoại tuyến."
 
 #: source/blender/editors/space_file/file_banner_remote_assets.cc:59
-#, fuzzy
 msgid "Continue Offline"
 msgstr "Tiếp Tục Ngoại Tuyến"
 
@@ -184464,7 +184273,6 @@ msgid "Modifier could not be added (see console for details)"
 msgstr "Không thể thêm bộ điều chỉnh (xem thông tin ở bàn giao tiếp để biết chi tiết)"
 
 #: source/blender/editors/space_graph/graph_edit.cc:3026
-#, fuzzy
 msgid "No F-Modifiers found to delete"
 msgstr "Không tìm thấy Bộ Điều Chỉnh-F nào để xóa"
 
@@ -184863,7 +184671,7 @@ msgid " | Objects:%s/%s"
 msgstr " | Đối Tượng:%s/%s"
 
 #: source/blender/editors/space_info/info_stats.cc:784
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Duration: {} (Frame {}/{})"
 msgstr "Thời lượng: {} (Khung hình {}/{})"
 
@@ -185181,7 +184989,6 @@ msgid "No selected input sockets or panels"
 msgstr "Chưa chọn ổ cắm hoặc bảng điều khiển đầu vào nào"
 
 #: source/blender/editors/space_node/node_bundle_type_search.cc:123
-#, fuzzy
 msgctxt "Operator"
 msgid "Assign Bundle Type"
 msgstr "Chỉ định loại gói"
@@ -185321,13 +185128,11 @@ msgid "Empty Grid"
 msgstr "Khung Lưới Đồ Thị Trống Rỗng"
 
 #: source/blender/editors/space_node/node_socket_tooltip.cc:375
-#, fuzzy
 msgid " (Self Object)"
 msgstr " (Đối tượng bản thân)"
 
 #: source/blender/editors/space_node/node_socket_tooltip.cc:428
 #: source/blender/editors/space_node/node_socket_tooltip.cc:446
-#, fuzzy
 msgid " (Scene Frame)"
 msgstr " (Khung Hình của Cảnh)"
 
@@ -185503,27 +185308,22 @@ msgid "Display/Data Window:"
 msgstr "Cửa sổ hiển thị/dữ liệu:"
 
 #: source/blender/editors/space_node/node_socket_tooltip.cc:819
-#, fuzzy
 msgid "Data Size"
 msgstr "Dung lượng dữ liệu"
 
 #: source/blender/editors/space_node/node_socket_tooltip.cc:825
-#, fuzzy
 msgid "Data Offset"
 msgstr "Độ lệch dữ liệu"
 
 #: source/blender/editors/space_node/node_socket_tooltip.cc:845
-#, fuzzy
 msgid "Transformation:"
 msgstr "Chuyển đổi:"
 
 #: source/blender/editors/space_node/node_socket_tooltip.cc:860
-#, fuzzy
 msgid "Transformation: Identity"
 msgstr "Biến Hóa: Đồng Nhất (không đổi)"
 
 #: source/blender/editors/space_node/node_socket_tooltip.cc:865
-#, fuzzy
 msgid "Sampling:"
 msgstr "Lấy mẫu:"
 
@@ -185556,7 +185356,6 @@ msgid "Implicit Value: Uniform Image Coordinates"
 msgstr "Giá trị ngầm định: Tọa độ hình ảnh đồng nhất"
 
 #: source/blender/editors/space_node/node_socket_tooltip.cc:890
-#, fuzzy
 msgid "Type: Image"
 msgstr "Loại: Hình ảnh"
 
@@ -185589,12 +185388,10 @@ msgid "Right Handle Field"
 msgstr "Trường Tay Cầm Phải"
 
 #: source/blender/editors/space_node/node_socket_tooltip.cc:941
-#, fuzzy
 msgid "2D Float Vector"
 msgstr "Vectơ Số Thực Dấu Phẩy Động 2D"
 
 #: source/blender/editors/space_node/node_socket_tooltip.cc:988
-#, fuzzy
 msgid "Bundle Types:"
 msgstr "Các loại gói:"
 
@@ -185969,7 +185766,6 @@ msgid "Rename Action Slot"
 msgstr "Khe Hành Động"
 
 #: source/blender/editors/space_outliner/outliner_draw.cc:1009
-#, fuzzy
 msgctxt "Operator"
 msgid "Rename Shape Key"
 msgstr "Đổi Tên Hình Mẫu"
@@ -186197,7 +185993,7 @@ msgid "Cannot unlink collection '%s' parented to another linked collection '%s'"
 msgstr "Không thể hủy liên kết bộ sưu tập '%s' cái đã được phụ huynh hóa với bộ sưu tập liên kết khác '%s'"
 
 #: source/blender/editors/space_outliner/outliner_tools.cc:442
-#, fuzzy, python-format
+#, python-format
 msgid "Cannot unlink object '%s'. It's not clear which collection or scene it should be unlinked from, there's no collection or scene as parent in the Outliner tree"
 msgstr "Không thể hủy liên kết đối tượng '%s'. Không rõ nên hủy liên kết đối tượng này khỏi bộ sưu tập hay cảnh nào, vì không có bộ sưu tập hay cảnh nào được chỉ định làm đối tượng cha trong cây Outliner."
 
@@ -186471,12 +186267,10 @@ msgid "Multiplicative override"
 msgstr "Vượt Quyền Nhân Bội"
 
 #: source/blender/editors/space_outliner/tree/tree_element_overrides.cc:261
-#, fuzzy
 msgid "Custom override"
 msgstr "Vượt quyền tùy chỉnh"
 
 #: source/blender/editors/space_outliner/tree/tree_element_overrides.cc:263
-#, fuzzy
 msgid "Unknown override"
 msgstr "Vượt quyền chưa xác định"
 
@@ -186633,7 +186427,6 @@ msgstr ""
 "Danh mục có thể được ấn định trong Trình Duyệt Tài Sản"
 
 #: source/blender/editors/space_sequencer/sequencer_add_modifier_assets.cc:233
-#, fuzzy
 msgid "Asset is not a compositor node group"
 msgstr "Tài sản không phải là một nhóm nút tổng hợp"
 
@@ -187046,12 +186839,10 @@ msgid "Undo History"
 msgstr "Lịch Sử Hoàn Tác"
 
 #: source/blender/editors/space_userpref/userpref_asset_libraries_list.cc:118
-#, fuzzy
 msgid "Built-In"
 msgstr "Tích hợp sẵn"
 
 #: source/blender/editors/space_userpref/userpref_asset_libraries_list.cc:197
-#, fuzzy
 msgid "Include Online Essentials"
 msgstr "Bao Gồm Tài Sản Cốt Yếu Trực Tuyến"
 
@@ -187634,7 +187425,6 @@ msgid "No object selected"
 msgstr "Không có đối tượng nào đã được chọn cả"
 
 #: source/blender/editors/space_view3d/view3d_vr_location_scouting.cc:127
-#, fuzzy
 msgid "Add Camera"
 msgstr "Thêm camera"
 
@@ -188533,7 +188323,6 @@ msgid "Object type mismatch, Alembic object path points to Curves."
 msgstr "Thể loại đối tượng không xứng khớp, đường dẫn đối tượng Alembic trỏ vào Đường Cong."
 
 #: source/blender/io/alembic/intern/abc_reader_mesh.cc:546
-#, fuzzy
 msgid "Mesh too large; more detail on the console"
 msgstr "Lưới quá lớn; xem thêm chi tiết trên bảng điều khiển"
 
@@ -189160,7 +188949,7 @@ msgid "OBJ Import: Cannot open file '%s'"
 msgstr "Nhập Khẩu OBJ: Không thể mở tập tin '%s' được"
 
 #: source/blender/io/wavefront_obj/importer/obj_import_file_reader.cc:457
-#, fuzzy, python-format
+#, python-format
 msgid "OBJ Import: Cannot mmap file '%s'"
 msgstr "Nhập OBJ: Không thể mmap tập tin '%s'"
 
@@ -190575,7 +190364,6 @@ msgid "Only empty objects support collection instances"
 msgstr "Chỉ các đối tượng trống rỗng mới hỗ trợ thực thể bộ sưu tập"
 
 #: source/blender/makesrna/intern/rna_object.cc:848
-#, fuzzy
 msgid "Cannot set instance-collection as object belongs (directly or indirectly) in collection being instanced, thus causing a dependency cycle"
 msgstr "Không thể thiết lập bộ sưu tập thực thể (instance-collection) vì đối tượng đó thuộc về bộ sưu tập đang được thực thể hóa (trực tiếp hoặc gián tiếp), dẫn đến vòng lặp phụ thuộc"
 
@@ -191593,7 +191381,7 @@ msgid "Topology Mapping"
 msgstr "Ánh Xạ Cấu Trúc Liên Kết"
 
 #: source/blender/modifiers/intern/MOD_decimate.cc:229
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Face Count: {}"
 msgstr "Số Mặt: {}"
 
@@ -192566,7 +192354,6 @@ msgid "YCbCr (Y - luma, Cb - blue-difference chroma, Cr - red-difference chroma)
 msgstr "Sử dụng xử lý màu YCbCr (Y - độ sáng, Cb - chênh lệch lam, Cr - chênh lệch đỏ)"
 
 #: source/blender/nodes/composite/nodes/node_composite_channel_key.cc:100
-#, fuzzy
 msgid "Limit by single channel"
 msgstr "Giới hạn theo một kênh đơn lẻ"
 
@@ -193783,7 +193570,6 @@ msgstr "Đảo ngược kết quả ổn định hóa để đưa chuyển độ
 
 #: source/blender/nodes/composite/nodes/node_composite_string_to_image.cc:28
 #: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:64
-#, fuzzy
 msgid "Align text to the center"
 msgstr "Căn chỉnh văn bản về trung tâm"
 
@@ -194043,7 +193829,6 @@ msgid "B"
 msgstr ""
 
 #: source/blender/nodes/function/nodes/node_fn_find_in_string.cc:19
-#, fuzzy
 msgid "From Start"
 msgstr "Từ đầu"
 
@@ -194052,7 +193837,6 @@ msgid "Find the first occurrence of the string"
 msgstr "Tìm lần xuất hiện đầu tiên của chuỗi"
 
 #: source/blender/nodes/function/nodes/node_fn_find_in_string.cc:24
-#, fuzzy
 msgid "From End"
 msgstr "Từ cuối"
 
@@ -194249,7 +194033,6 @@ msgid "Rotate By"
 msgstr "Độ Xoay Chiều"
 
 #: source/blender/nodes/function/nodes/node_fn_set_string_case.cc:25
-#, fuzzy
 msgid "Uppercase"
 msgstr "Viết hoa"
 
@@ -194258,7 +194041,6 @@ msgid "Convert all characters to uppercase"
 msgstr "Chuyển đổi tất cả các ký tự sang chữ in hoa"
 
 #: source/blender/nodes/function/nodes/node_fn_set_string_case.cc:30
-#, fuzzy
 msgid "Lowercase"
 msgstr "Chữ thường"
 
@@ -194304,7 +194086,6 @@ msgid "Decimals"
 msgstr "Số Thập Phân"
 
 #: source/blender/nodes/function/nodes/node_fn_value_to_string.cc:39
-#, fuzzy
 msgid "Padding"
 msgstr "Phần Đệm"
 
@@ -194520,7 +194301,7 @@ msgid "Cannot access object's transforms because it's not evaluated yet. This ca
 msgstr "Không thể truy cập các biến hóa của đối tượng vì nó chưa được tính toán. Điều này có thể xảy ra khi có một phụ thuộc tuần hoàn (lặp vòng)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:145
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Bone \"{}\" not found"
 msgstr "Không tìm thấy xương “{}”"
 
@@ -195664,7 +195445,6 @@ msgstr "Mỗi hình học đầu vào được chuyển thành một thực th�
 
 #: source/blender/nodes/geometry/nodes/node_geo_get_attribute_names.cc:26
 #: source/blender/nodes/geometry/nodes/node_geo_get_attribute_names.cc:27
-#, fuzzy
 msgid "Filter Data Type"
 msgstr "Lọc theo loại dữ liệu"
 
@@ -196478,7 +196258,6 @@ msgid "Grease Pencil data to merge layers of"
 msgstr "Dữ liệu Bút Chì Dầu để hợp nhất các tầng lớp lại"
 
 #: source/blender/nodes/geometry/nodes/node_geo_merge_points.cc:29
-#, fuzzy
 msgid "Merge ID"
 msgstr "ID hợp nhất"
 
@@ -196499,22 +196278,18 @@ msgid "Affect Kind"
 msgstr "Loại Tác Động"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:47
-#, fuzzy
 msgid "Start Left Offset"
 msgstr "Độ Lệch Trái Đầu Cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:54
-#, fuzzy
 msgid "Start Right Offset"
 msgstr "Độ Lệch Phải Đầu Cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:61
-#, fuzzy
 msgid "End Left Offset"
 msgstr "Độ lệch sang trái cuối cùng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:68
-#, fuzzy
 msgid "End Right Offset"
 msgstr "Độ lệch phải cuối cùng"
 
@@ -196523,12 +196298,10 @@ msgid "Miter"
 msgstr "Góc Vát"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:115
-#, fuzzy
 msgid "Vertex Face"
 msgstr "Mặt Điểm Đỉnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:119
-#, fuzzy
 msgid "Edge Face"
 msgstr "Mặt cạnh"
 
@@ -196537,7 +196310,6 @@ msgid "Outer Edge"
 msgstr "Mép ngoài"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:127
-#, fuzzy
 msgid "Mid Edge"
 msgstr "Mép giữa"
 
@@ -196602,7 +196374,6 @@ msgid "Identifies output edges that are in the middle of new mesh parts of edges
 msgstr "Xác định các cạnh đầu ra nằm ở giữa các phần lưới mới của các cạnh và được nối tiếp qua các đỉnh (làm tròn xuống nếu số đoạn là số lẻ)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:113
-#, fuzzy
 msgid "Selections"
 msgstr "Các lựa chọn"
 
@@ -197379,7 +197150,6 @@ msgid "Splits the faces of the input mesh into groups which can be sampled indiv
 msgstr "Tách phân các mặt của khung lưới đầu vào thành nhiều nhóm, tức những cái có thể lấy mẫu riêng từng cá nhân một được"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sample_sound_frequencies.cc:51
-#, fuzzy
 msgid "Rectangular"
 msgstr "Hình Chữ Nhật"
 
@@ -197776,7 +197546,6 @@ msgid "Let the text use more space than the specified height"
 msgstr "Cho phép văn bản sử dụng nhiều không gian hơn là chiều cao xác định"
 
 #: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:43
-#, fuzzy
 msgid "Scale To Fit"
 msgstr "Điều Chỉnh Kích Thước cho Phù Hợp"
 
@@ -197789,12 +197558,10 @@ msgid "Only output curves that fit within the width and height. Output the remai
 msgstr "Duy xuất ra các đường cong khít vừa với chiều rộng và chiều cao mà thôi. Xuất phần còn lại vào đầu ra \"Phần Còn Lại\"."
 
 #: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:74
-#, fuzzy
 msgid "Align text to the left and the right"
 msgstr "Căn chỉnh văn bản về bên trái và phải"
 
 #: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:79
-#, fuzzy
 msgid "Align text to the left and the right, with equal character spacing"
 msgstr "Căn chỉnh văn bản sang trái và phải, với khoảng cách ký tự bằng nhau"
 
@@ -197803,7 +197570,6 @@ msgid "Set the pivot point for each character at its midpoint"
 msgstr "Đặt điểm trục quay của mỗi ký tự tại điểm giữa của nó"
 
 #: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:121
-#, fuzzy
 msgid "Top Left"
 msgstr "Trên Cùng Bên Trái"
 
@@ -197812,7 +197578,6 @@ msgid "Set the pivot point for each character at its top left"
 msgstr "Đặt điểm xoay của mỗi ký tự tại góc trên bên trái của ký tự đó"
 
 #: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:126
-#, fuzzy
 msgid "Top Center"
 msgstr "Trên Cùng Chính Giữa"
 
@@ -197839,7 +197604,6 @@ msgid "Set the pivot point for each character at its bottom left"
 msgstr "Đặt điểm xoay của mỗi ký tự tại góc dưới bên trái của ký tự đó"
 
 #: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:141
-#, fuzzy
 msgid "Bottom Center"
 msgstr "Dưới Cùng Chính Giữa"
 
@@ -197848,7 +197612,6 @@ msgid "Set the pivot point for each character at its bottom center"
 msgstr "Đặt điểm xoay của mỗi ký tự tại tâm dưới cùng của ký tự đó"
 
 #: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:146
-#, fuzzy
 msgid "Bottom Right"
 msgstr "Dưới Cùng Bên Phải"
 
@@ -197954,7 +197717,6 @@ msgid "Target Edge ID"
 msgstr "ID cạnh đích"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:35
-#, fuzzy
 msgid "Target Face ID"
 msgstr "ID Mặt Đích"
 
@@ -197963,7 +197725,6 @@ msgid "Target Corner ID"
 msgstr "Mã định danh góc mục tiêu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:37
-#, fuzzy
 msgid "Target Curve ID"
 msgstr "Mã đường cong mục tiêu"
 
@@ -197984,12 +197745,10 @@ msgid "Source Face ID"
 msgstr "ID Mặt Nguồn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:52
-#, fuzzy
 msgid "Source Corner ID"
 msgstr "ID Góc Nguồn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:53
-#, fuzzy
 msgid "Source Curve ID"
 msgstr "Mã định danh đường cong nguồn"
 
@@ -197998,12 +197757,10 @@ msgid "Source Instance ID"
 msgstr "ID bản sao nguồn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:66
-#, fuzzy
 msgid "Attribute Names"
 msgstr "Tên thuộc tính"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:71
-#, fuzzy
 msgid "Exclude Names"
 msgstr "Loại trừ các tên"
 
@@ -198024,12 +197781,10 @@ msgid "Transfer all attributes except the ones matching any of the names"
 msgstr "Thuyên chuyển toàn bộ các thuộc tính, trừ những thuộc tính trùng khớp với bất kỳ tên nào trong số các tên sau"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:31
-#, fuzzy
 msgid "Target IDs"
 msgstr "Mã định danh mục tiêu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:47
-#, fuzzy
 msgid "Source IDs"
 msgstr "Các ID Nguồn"
 
@@ -198154,7 +197909,6 @@ msgid "UV Unwrap Field"
 msgstr "Trường Mở Gói UV"
 
 #: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:86
-#, fuzzy
 msgid "(None)"
 msgstr "(Không có)"
 
@@ -198236,7 +197990,6 @@ msgstr "Trình giải XPBD (Thử nghiệm)"
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
 #: source/blender/nodes/geometry/nodes/node_geo_xpbd_solver.cc:130
-#, fuzzy
 msgid "Simulation to World"
 msgstr "Mô phỏng sang không gian thế giới"
 
@@ -198248,17 +198001,14 @@ msgid "Substeps"
 msgstr "Số Phân Bước"
 
 #: source/blender/nodes/geometry/nodes/node_geo_xpbd_solver.cc:135
-#, fuzzy
 msgid "Constraint Iterations"
 msgstr "Các lần lặp với ràng buộc"
 
 #: source/blender/nodes/geometry/nodes/node_geo_xpbd_solver.cc:136
-#, fuzzy
 msgid "Solver Path"
 msgstr "Đường dẫn giải"
 
 #: source/blender/nodes/geometry/nodes/node_geo_xpbd_solver.cc:142
-#, fuzzy
 msgid "Begin"
 msgstr "Bắt đầu"
 
@@ -198279,7 +198029,6 @@ msgid "Optional output path in the world bundle for solver data"
 msgstr "Đường dẫn xuất ra tùy chọn trong gói thế giới dành cho dữ liệu bộ giải"
 
 #: source/blender/nodes/geometry/nodes/node_geo_xpbd_solver.cc:141
-#, fuzzy
 msgid "Interpolation Range"
 msgstr "Phạm vi nội suy"
 
@@ -198449,7 +198198,7 @@ msgid "Undefined Node Tree Type"
 msgstr "Thể Loại Cây Nút Chưa Xác Định"
 
 #: source/blender/nodes/intern/node_socket.cc:1188
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Type for {}"
 msgstr "Kiểu cho {}"
 
@@ -198458,12 +198207,12 @@ msgid "Type for"
 msgstr "Kiểu cho"
 
 #: source/blender/nodes/intern/node_socket.cc:1254
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Attribute for {}"
 msgstr "Thuộc tính của {}"
 
 #: source/blender/nodes/intern/node_socket.cc:1332
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Layer for {}"
 msgstr "Lớp cho {}"
 
@@ -198498,7 +198247,6 @@ msgid "Only one * is supported in the pattern"
 msgstr "Duy một dấu ngôi sao * là được hỗ trợ trong mẫu mà thôi"
 
 #: source/blender/nodes/intern/string_pattern.cc:48
-#, fuzzy
 msgid "Invalid pattern"
 msgstr "Mẫu không hợp lệ"
 
@@ -200193,7 +199941,7 @@ msgstr "Hình ảnh không được lưu tự động cùng với tập tin"
 
 #: source/blender/windowmanager/intern/wm_files.cc:3788
 #: source/blender/windowmanager/intern/wm_files.cc:5080
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Save {} modified image(s)"
 msgstr "Lưu {} hình ảnh đã chỉnh sửa"
 
@@ -201377,7 +201125,6 @@ msgid "Import-Export as glTF 2.0"
 msgstr "Nhập Khẩu-Xuất Khẩu dưới dạng glTF 2.0"
 
 #. :src: Add-on Hydra Cycles render engine info: name
-#, fuzzy
 msgid "Hydra Cycles render engine"
 msgstr "Công cụ kết xuất Hydra Cycles"
 
@@ -202015,7 +201762,6 @@ msgstr ""
 "Có thể được sử dụng để chuyển đổi các hình nền hoặc tranh phông nền sang không gian làm việc."
 
 #. :src: Colorspace family from OCIO config
-#, fuzzy
 msgid "View Inverse"
 msgstr "Đảo Ngược"
 
@@ -202060,7 +201806,6 @@ msgstr ""
 "Sử dụng cho các kết cấu tham chiếu cảnh."
 
 #. :src: Colorspace family from OCIO config
-#, fuzzy
 msgid "Apple"
 msgstr "Áp Dụng"
 
@@ -202207,7 +201952,6 @@ msgstr "Nghệ Thuật Điểm Ảnh"
 
 #. :src: Asset name from file compositing_nodes_essentials.blend
 #. :src: Asset name from file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "3D to Screen Space"
 msgstr "3D sang không gian màn hình"
 
@@ -202218,7 +201962,6 @@ msgstr "Chuyển đổi tọa độ đầu vào sang không gian máy ảnh chu�
 
 #. :src: Socket name from node group 3D to Screen Space, file compositing_nodes_essentials.blend
 #. :src: Socket name from node group 3D to Screen Space, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Clamp Depth"
 msgstr "Giới hạn độ sâu"
 
@@ -202255,7 +201998,6 @@ msgid "Direction of the aberration effect"
 msgstr "Hướng của hiệu ứng quang sai"
 
 #. :src: Socket description from node group Chromatic Aberration, file compositing_nodes_essentials.blend
-#, fuzzy
 msgid "The position the transformations pivot around, in normalized coordinates. 0 means the lower left corner and 1 means the upper right corner of the image."
 msgstr "Vị trí mà các phép biến đổi xoay quanh, trong hệ tọa độ chuẩn hóa. Giá trị 0 tương ứng với góc dưới bên trái và giá trị 1 tương ứng với góc trên bên phải của hình ảnh."
 
@@ -202268,7 +202010,6 @@ msgid "Scale the image such that it fits entirely in the frame, leaving no empty
 msgstr "Thay đổi kích thước hình ảnh sao cho nó khít trọn vẹn trong khung hình, không để lại khoảng trống ở các góc"
 
 #. :src: Socket description from node group Chromatic Aberration, file compositing_nodes_essentials.blend
-#, fuzzy
 msgid "The number of samples used to compute the blur. The more samples the smoother the result, at the expense of more compute time. The actual number of samples is two to the power of this input, so it increases exponentially."
 msgstr "Số lượng mẫu được sử dụng để tính toán hiệu ứng làm mờ. Càng nhiều mẫu, kết quả càng mịn màng, nhưng sẽ tốn nhiều thời gian tính toán hơn. Số lượng mẫu thực tế là 2 mũ giá trị của tham số đầu vào này, do đó nó tăng theo cấp số nhân."
 
@@ -202410,7 +202151,6 @@ msgid "Should the noise change frame to frame"
 msgstr "Nhiễu có nên thay đổi theo từng khung hình không"
 
 #. :src: Socket name from node group Film Grain, file compositing_nodes_essentials.blend
-#, fuzzy
 msgid "Coarseness"
 msgstr "Độ thô"
 
@@ -202419,7 +202159,6 @@ msgid "Emulsion roughness, also adds grain clamping"
 msgstr "Độ thô ráp của lớp nhũ tương, đồng thời bổ sung giới hạn hạt"
 
 #. :src: Socket name from node group Film Grain, file compositing_nodes_essentials.blend
-#, fuzzy
 msgid "Custom Controls"
 msgstr "Các điều khiển tùy chỉnh"
 
@@ -202456,7 +202195,6 @@ msgid "Halation-style softening: edges \"bleed\" and become smoother, adds bloom
 msgstr "Làm mềm theo phong cách Halation: các cạnh \"tràn ra\" và trở nên mịn màng hơn, thêm hiệu ứng lóa và nhiễu có tính đến mô hình nhất định"
 
 #. :src: Socket name from node group Film Grain, file compositing_nodes_essentials.blend
-#, fuzzy
 msgid "Texture Scale"
 msgstr "Tỷ lệ kết cấu"
 
@@ -202505,7 +202243,6 @@ msgid "Very fine, clean grain. For UHD or IMAX"
 msgstr "Hạt phim rất mịn và rõ nét. Dành cho UHD hoặc IMAX"
 
 #. :src: Menu item name from node group Film Grain, file compositing_nodes_essentials.blend
-#, fuzzy
 msgid "8 mm"
 msgstr "mm"
 
@@ -202538,7 +202275,6 @@ msgid "User-defined settings. Be careful."
 msgstr "Cài đặt do người dùng định nghĩa. Hãy cẩn thận."
 
 #. :src: Menu item name from node group Film Grain, file compositing_nodes_essentials.blend
-#, fuzzy
 msgid "Custom Style"
 msgstr "Tùy chỉnh mẫu"
 
@@ -202609,7 +202345,6 @@ msgid "Restart from start frame when Cycle Length is reached"
 msgstr "Khởi động lại từ khung hình đầu tiên khi đạt đến Độ Dài Chu Kỳ (số khung hình)"
 
 #. :src: Socket description from node group Retime, file compositing_nodes_essentials.blend
-#, fuzzy
 msgid "Offset to add to the current scene frame. Can also be negative."
 msgstr "Độ lệch cần thêm vào khung hình hiện tại của cảnh. Giá trị này cũng có thể là số âm."
 
@@ -202623,7 +202358,6 @@ msgstr "Bắt dính khung hình cảnh theo mức tịnh tiến"
 
 #. :src: Asset name from file compositing_nodes_essentials.blend
 #. :src: Asset name from file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Screen to 3D Space"
 msgstr "Từ màn hình sang không gian 3D"
 
@@ -202684,7 +202418,6 @@ msgstr "Tách Tọa Độ Trụ"
 #. :src: Asset description from file compositing_nodes_essentials.blend
 #. :src: Asset description from file geometry_nodes_essentials.blend
 #. :src: Asset description from file shading_nodes_essentials.blend
-#, fuzzy
 msgid "Decompose a vector into its cylindrical components."
 msgstr "Phân tích một vectơ thành các thành phần hình trụ của nó."
 
@@ -202697,7 +202430,6 @@ msgstr "Tách Tọa Độ Cầu"
 #. :src: Asset description from file compositing_nodes_essentials.blend
 #. :src: Asset description from file geometry_nodes_essentials.blend
 #. :src: Asset description from file shading_nodes_essentials.blend
-#, fuzzy
 msgid "Decompose a vector into its spherical components."
 msgstr "Phân tích một vectơ thành các thành phần hình cầu của nó."
 
@@ -202731,7 +202463,6 @@ msgstr "Điều chỉnh sự chuyển tiếp giữa điểm nhấn và vùng t�
 
 #. :src: Asset name from file compositing_nodes_essentials.blend
 #. :src: Asset name from file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Transform and Project"
 msgstr "Biến đổi và chiếu"
 
@@ -202809,7 +202540,6 @@ msgid "Darkens edges."
 msgstr "Làm tối các cạnh."
 
 #. :src: Socket description from node group Vignette, file compositing_nodes_essentials.blend
-#, fuzzy
 msgid "Rotation of the area to be darkened"
 msgstr "Xoay vùng cần làm tối"
 
@@ -202847,7 +202577,6 @@ msgstr "Mô phỏng hành vi động của vải trên hình học lưới"
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Bendiness"
 msgstr "Độ uốn cong"
 
@@ -202856,7 +202585,6 @@ msgid "Higher values increase how much the cloth bends."
 msgstr "Giá trị càng cao thì độ uốn cong của vải càng lớn."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Cloth Tags"
 msgstr "Thẻ vải"
 
@@ -202866,7 +202594,6 @@ msgid "Comma-separated list of tags which can be used to apply only a subset of 
 msgstr "Danh sách các thẻ phân tách bằng dấu phẩy, dùng để chỉ cho phép một số bộ tác động lựa chọn ảnh hưởng lên tấm vải này."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Collision Radius"
 msgstr "Bán kính va chạm"
 
@@ -202876,7 +202603,6 @@ msgstr "Bán kính va chạm cho mỗi đỉnh."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Constraint Steps"
 msgstr "Các bước ràng buộc"
 
@@ -202927,7 +202653,6 @@ msgid "Friction coefficient for each vertex."
 msgstr "Hệ số ma sát cho từng đỉnh."
 
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Add gravity to the simulation."
 msgstr "Thêm lực hấp dẫn vào mô phỏng."
 
@@ -202941,7 +202666,6 @@ msgid "Optional gravity force."
 msgstr "Lực hấp dẫn tùy chọn."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Invert Pin Group"
 msgstr "Đảo Ngược Nhóm Ghim"
 
@@ -202986,7 +202710,6 @@ msgid "Stretchiness"
 msgstr "Độ co giãn"
 
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Higher values make the cloth more elastic."
 msgstr "Giá trị càng cao thì vải càng đàn hồi."
 
@@ -203020,7 +202743,6 @@ msgid "Selection of edges which are allowed to tear."
 msgstr "Lựa chọn các cạnh được phép bị rách."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Tearing Mode"
 msgstr "Chế độ xé rách"
 
@@ -203029,7 +202751,6 @@ msgid "How to choose which edges are allowed to tear."
 msgstr "Cách chọn các cạnh được phép rách."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Tearing Threshold"
 msgstr "Ngưỡng rách"
 
@@ -203047,7 +202768,6 @@ msgstr "Tỷ lệ của các mảng Voronoi có ranh giới có thể bị rách
 
 #. :src: Asset name from file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Collider, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Collider"
 msgstr "Vật va chạm"
 
@@ -203073,7 +202793,6 @@ msgstr "Hình học của collider có đang thay đổi hay không."
 
 #. :src: Socket name from node group Collider, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Edge Contacts"
 msgstr "Tiếp xúc cạnh"
 
@@ -203082,7 +202801,6 @@ msgid "Increased collision accuracy (only for collisions with curves/hair curren
 msgstr "Tăng độ chính xác va chạm (hiện tại chỉ áp dụng cho va chạm với đường cong/tóc)."
 
 #. :src: Socket name from node group Collider, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Error Threshold"
 msgstr "Ngưỡng Sai Số"
 
@@ -203097,7 +202815,6 @@ msgstr "Danh sách các thẻ được phân tách bằng dấu phẩy mà bộ 
 #. :src: Socket description from node group Collider, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Custom Force, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Filter settings."
 msgstr "Cài đặt bộ lọc."
 
@@ -203135,7 +202852,6 @@ msgstr "ID của mỗi đường cong"
 
 #. :src: Socket description from node group Curve Info, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Curve Info, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Index of each curve"
 msgstr "Chỉ số của từng đường cong"
 
@@ -203231,7 +202947,6 @@ msgstr "Chỉ Số Hàng Xóm"
 
 #. :src: Socket description from node group Curve Segment, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Curve Segment, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Index of the previous neighboring point on the segment"
 msgstr "Chỉ số của điểm lân cận trước đó trên đoạn đường cong"
 
@@ -203242,7 +202957,6 @@ msgstr "Chiều Hướng Phân Đoạn"
 
 #. :src: Socket description from node group Curve Segment, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Curve Segment, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Direction from the previous neighboring point on the segment"
 msgstr "Hướng từ điểm lân cận trước đó trên đoạn đường cong"
 
@@ -203253,7 +202967,6 @@ msgstr "Chiều Dài Phân Đoạn"
 
 #. :src: Socket description from node group Curve Segment, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Curve Segment, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Distance to the previous point on the curve"
 msgstr "Khoảng cách đến điểm trước đó trên đường cong"
 
@@ -203333,7 +203046,6 @@ msgid "Closure effecting one geometry at a time."
 msgstr "Hàm bao tác động lên từng hình học một."
 
 #. :src: Socket name from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Stage"
 msgstr "Giai đoạn"
 
@@ -203378,7 +203090,6 @@ msgid "Evaluate the effector after the solver ran."
 msgstr "Đánh giá bộ tác động sau khi bộ giải nghiệm chạy xong."
 
 #. :src: Menu item name from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Pre-Simulation"
 msgstr "Trước khi mô phỏng"
 
@@ -203399,7 +203110,6 @@ msgid "A world effector evaluates a closure on world bundle."
 msgstr "Bộ tác động thế giới thực thi một hàm đóng để xử lý gói dữ liệu thế giới mô phỏng."
 
 #. :src: Asset name from file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Custom Force"
 msgstr "Lực tùy chỉnh"
 
@@ -203420,7 +203130,6 @@ msgid "The actual force vector."
 msgstr "Vectơ lực thực tế."
 
 #. :src: Socket name from node group Custom Force, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Force Space"
 msgstr "Không gian lực"
 
@@ -203490,7 +203199,6 @@ msgid "Higher values allow the hair to bend more."
 msgstr "Giá trị càng cao thì tóc càng uốn cong nhiều hơn."
 
 #. :src: Socket description from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Damping settings."
 msgstr "Cài đặt giảm chấn."
 
@@ -203503,12 +203211,10 @@ msgid "Take edge contacts into account for more accurate collision avoidance."
 msgstr "Cân nhắc các điểm tiếp xúc cạnh để tránh va chạm chính xác hơn."
 
 #. :src: Socket description from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Gravity settings"
 msgstr "Cài đặt trọng lực"
 
 #. :src: Socket description from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Use gravity in the simulation."
 msgstr "Sử dụng lực hấp dẫn trong mô phỏng."
 
@@ -203581,7 +203287,6 @@ msgid "Solver settings affecting speed and quality."
 msgstr "Các thiết lập của bộ giải ảnh hưởng đến tốc độ và chất lượng."
 
 #. :src: Socket description from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Higher values make the hair more stretchy."
 msgstr "Giá trị càng cao thì tóc càng co giãn tốt hơn."
 
@@ -203590,7 +203295,6 @@ msgid "Settings for structural constraints."
 msgstr "Cài đặt cho các ràng buộc cấu trúc."
 
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Surface Collision"
 msgstr "Va chạm bề mặt"
 
@@ -203603,7 +203307,6 @@ msgid "Settings for collisions with the surface mesh."
 msgstr "Cài đặt va chạm với lưới bề mặt."
 
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
-#, fuzzy
 msgid "Surface Friction"
 msgstr "Ma sát bề mặt"
 
@@ -203726,7 +203429,6 @@ msgid "Local rotation of the instances to tune the rotation alignment"
 msgstr "Xoay cục bộ các bản sao để điều chỉnh sự căn chỉnh xoay"
 
 #. :src: Socket description from node group Array, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Merge overlapping points by their distance. (Realize Instances must be enabled)."
 msgstr "Hợp nhất các điểm chồng gối lên nhau dựa trên khoảng cách giữa chúng. (Phải bật Hiện Thực Hóa các Thực Thể)."
 
@@ -204024,7 +203726,6 @@ msgid "Profile Resolution"
 msgstr "Độ Phân Giải của Tiết Diện"
 
 #. :src: Socket description from node group Curve to Tube, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Number of points on the profile circle. Also defines the round cap resolution."
 msgstr "Số điểm trên đường tròn định hình. Đồng thời xác định độ phân giải của đầu tròn."
 
@@ -204093,7 +203794,6 @@ msgid "UV Map Parameter U"
 msgstr "Tham số U của ánh xạ UV"
 
 #. :src: Socket description from node group Curve to Tube, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Method to generate the map's X coordinate along the main curve"
 msgstr "Phương pháp tạo tọa độ X của bản đồ dọc theo đường cong chính"
 
@@ -204102,7 +203802,6 @@ msgid "UV Map Parameter V"
 msgstr "Tham Số V của Ánh Xạ UV"
 
 #. :src: Socket description from node group Curve to Tube, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Method to generate the map's Y coordinate along the profile curve"
 msgstr "Phương pháp tạo tọa độ Y của ánh xạ dọc theo đường cong tiết diện"
 
@@ -204147,7 +203846,6 @@ msgid "Distance of the displacement offset in normal direction"
 msgstr "Khoảng cách độ lệch dịch chuyển theo hướng pháp tuyến"
 
 #. :src: Socket description from node group Displace Geometry, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Input method for how to generate the displacement vector"
 msgstr "Phương pháp đầu vào để tạo vectơ dịch chuyển"
 
@@ -204214,7 +203912,6 @@ msgid "Take reference geometry as input"
 msgstr "Lấy hình học tham chiếu làm đầu vào"
 
 #. :src: Socket description from node group Geometry Input, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Input the geometry as an instance. (Further processing might require non-instance geometry)."
 msgstr "Nhập hình học dưới dạng bản sao. (Các bước xử lý tiếp theo có thể yêu cầu hình học không phải bản sao)."
 
@@ -204235,7 +203932,6 @@ msgid "Transform the input relative to the main geometry"
 msgstr "Biến hóa đối tượng đầu vào tương đối với hình học chính"
 
 #. :src: Socket description from node group Geometry Input, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Replace the original input geometry with the selected input geometry"
 msgstr "Thay thế hình học đầu vào ban đầu bằng hình học đầu vào đã chọn"
 
@@ -204248,7 +203944,6 @@ msgid "Create copies of referenced geometry on geometry elements"
 msgstr "Tạo bản sao của hình học tham chiếu trên các phần tử hình học"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Rotate instances based on the shape of the input geometry"
 msgstr "Xoay các bản sao dựa trên hình dạng của hình học đầu vào"
 
@@ -204285,7 +203980,6 @@ msgid "Corner Offset Method"
 msgstr "Phương Pháp Dịch Chuyển Góc"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Method to define the direction of the offset along the corner"
 msgstr "Phương pháp xác định hướng dịch chuyển dọc theo góc"
 
@@ -204333,12 +204027,10 @@ msgid "Keep Surface"
 msgstr "Duy Trì Bề Mặt"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Keep the original input geometry and join it with the instance geometry"
 msgstr "Giữ nguyên hình học đầu vào ban đầu và ghép nó với hình học của bản sao"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Specify which elements to use for instancing. (Floating point values result in a random selection.)"
 msgstr "Chỉ định các phần tử cần sử dụng để tạo bản sao. (Các giá trị số thập phân sẽ dẫn đến việc chọn ngẫu nhiên.)"
 
@@ -204348,7 +204040,6 @@ msgstr "Đối tượng hình học thực thể"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Choose child instances for each element instead of instancing the entire geometry"
 msgstr "Chọn các bản sao con cho từng phần tử thay vì tạo bản sao cho toàn bộ hình học"
 
@@ -204371,7 +204062,6 @@ msgid "Scale by Face Area"
 msgstr "Tỷ Lệ Hóa theo Kích Thước Mặt"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Scale the instances based on the face area of the input geometry"
 msgstr "Thay đổi tỷ lệ các bản sao dựa trên diện tích mặt của hình học đầu vào"
 
@@ -204384,7 +204074,6 @@ msgid "Multiply the instance scale with a factor to calibrate the considered fac
 msgstr "Nhân tỷ lệ thực thể với một hệ số, để hiệu chỉnh diện tích bề mặt cân nhắc"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Distance to offset each instance along the normal of the input geometry"
 msgstr "Khoảng cách để dịch chuyển từng thực thể dọc theo hướng pháp tuyến của hình học đầu vào"
 
@@ -204394,7 +204083,6 @@ msgstr "Cấu hình liên quan đến việc biến hóa của mỗi thực th�
 
 #. :src: Warning from node group Instance on Elements, file geometry_nodes_essentials.blend
 #. :src: Warning from node group Scatter on Surface, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Pick Instance is on, but there are no instances to pick from. Falling back to using input as instance."
 msgstr "Tính năng \"Chọn Thực Thể\" đang được bật, nhưng không có thực thể nào để chọn cả. Sẽ sử dụng đầu vào làm thực thể thay thế."
 
@@ -204447,7 +204135,6 @@ msgid "Is UV Split"
 msgstr "Là Đường Tách Phân UV"
 
 #. :src: Asset description from file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Returns a selection of edges that make up a seam in the provided UV data. A seam is defined as a discontinuity of the data between connected face corners."
 msgstr "Trả về một tập hợp các cạnh tạo thành một đường nối trong dữ liệu UV được cung cấp. Một đường nối được định nghĩa là sự gián đoạn của dữ liệu giữa các góc mặt liền kề."
 
@@ -204456,7 +204143,6 @@ msgid "Selection of edges that signify a discontinuity of the input vectors"
 msgstr "Lựa chọn các cạnh biểu thị sự gián đoạn của các vectơ đầu vào"
 
 #. :src: Socket description from node group Is UV Split, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Vectors to compare between connected face corners of an edge for differences. (Supports 3D vectors.)"
 msgstr "Các vectơ để so sánh giữa các góc mặt liền kề của một cạnh nhằm xác định sự khác biệt. (Hỗ trợ vectơ 3D.)"
 
@@ -204473,7 +204159,6 @@ msgid "Target direction to compare the normal to"
 msgstr "Hướng mục tiêu dùng để so sánh với pháp tuyến"
 
 #. :src: Socket description from node group Normal Selection, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Selection of elements with normals matching a target direction. (The normal is evaluated on the same domain as this selection output.)"
 msgstr "Chọn các phần tử có vectơ pháp tuyến trùng khớp với một hướng mục tiêu. (Vectơ pháp tuyến được đánh giá trên cùng phạm vi với đầu ra của lựa chọn này.)"
 
@@ -204625,7 +204310,6 @@ msgid "Configuration of the scattered instances"
 msgstr "Cấu hình các thực thể phân tán rải rác"
 
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Keep the original input geometry and join it with the scattered geometry"
 msgstr "Giữ nguyên hình học đầu vào ban đầu và kết hợp nó với hình học phân tán"
 
@@ -204670,7 +204354,6 @@ msgid "Scatter on Instances"
 msgstr "Phân Tán Rải Rác trên Thực Thể"
 
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
-#, fuzzy
 msgid "Use instances contained in the input geometry as base for scattering"
 msgstr "Sử dụng các bản thực thể có trong hình học đầu vào làm cơ sở cho quá trình phân tán"
 
@@ -204743,7 +204426,6 @@ msgid "Selection of elements within a sphere"
 msgstr "Lựa chọn các phần tử trong một hình cầu"
 
 #. :src: Asset name from file principal_components.blend
-#, fuzzy
 msgid "Geometry Principal Components"
 msgstr "Các Thành Phần Chính của Hình Học"
 
@@ -204753,7 +204435,6 @@ msgstr "Phân Tích Thành Phần Chính (PCA: Principal Component Analysis) the
 
 #. :src: Socket name from node group Geometry Principal Components, file principal_components.blend
 #. :src: Socket name from node group Principal Components, file principal_components.blend
-#, fuzzy
 msgid "Group Center"
 msgstr "Trung Tâm Nhóm"
 
@@ -204779,7 +204460,6 @@ msgstr "Trục theo hướng có phương sai lớn nhất"
 
 #. :src: Socket name from node group Geometry Principal Components, file principal_components.blend
 #. :src: Socket name from node group Principal Components, file principal_components.blend
-#, fuzzy
 msgid "Principal Axes"
 msgstr "Các Trục Chính"
 
@@ -204801,7 +204481,6 @@ msgstr "Góc xoay xác định hệ cơ sở của các thành phần chính"
 
 #. :src: Socket name from node group Geometry Principal Components, file principal_components.blend
 #. :src: Socket name from node group Principal Components, file principal_components.blend
-#, fuzzy
 msgid "Shortest Axis"
 msgstr "Trục Ngắn Nhất"
 
@@ -204841,7 +204520,6 @@ msgstr "Pha trộn biến dạng dọc theo từng đường cong một từ g�
 #. :src: Socket name from node group Attach Hair Curves to Surface, file procedural_hair_node_assets.blend
 #. :src: Socket name from node group Generate Hair Curves, file procedural_hair_node_assets.blend
 #. :src: Socket name from node group Interpolate Hair Curves, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Resting Surface"
 msgstr "Bề Mặt ở Vị Trí Nghỉ"
 
@@ -204885,7 +204563,6 @@ msgid "Surface normal at the attachment point"
 msgstr "Pháp tuyến Bề mặt tại điểm đính kèm"
 
 #. :src: Socket name from node group Attach Hair Curves to Surface, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Surface Object"
 msgstr "Đối Tượng Bề Mặt"
 
@@ -204895,12 +204572,10 @@ msgstr "Đối Tượng Bề Mặt cần gắn vào"
 
 #. :src: Socket name from node group Attach Hair Curves to Surface, file procedural_hair_node_assets.blend
 #. :src: Socket name from node group Generate Hair Curves, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Surface Source"
 msgstr "Nguồn của Bề Mặt"
 
 #. :src: Socket description from node group Attach Hair Curves to Surface, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Select the input source for the surface geometry."
 msgstr "Chọn nguồn đầu vào cho hình học bề mặt."
 
@@ -204918,7 +204593,6 @@ msgid "Surface UV map used for attachment"
 msgstr "Ánh xạ UV bề mặt sử dụng cho vật đính kèm"
 
 #. :src: Socket name from node group Attach Hair Curves to Surface, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Use Existing Attachment"
 msgstr "Sử Dụng Gắn Kết Hiện Có"
 
@@ -204947,7 +204621,6 @@ msgid "Use a specific object"
 msgstr "Sử dụng một đối tượng cụ thể"
 
 #. :src: Asset name from file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Attachment Info"
 msgstr "Thông Tin Gắn Kết"
 
@@ -204956,7 +204629,6 @@ msgid "Reads attachment information regarding a surface mesh"
 msgstr "Đọc thông tin của vật đính kèm liên quan đến khung lưới bề mặt"
 
 #. :src: Socket name from node group Attachment Info, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Attachment Is Valid"
 msgstr "Gắn Kết là Hợp Lệ"
 
@@ -204977,7 +204649,6 @@ msgid "Surface geometry of the curve attachment"
 msgstr "Hình học bề mặt của phần đính kèm đường cong"
 
 #. :src: Socket name from node group Attachment Info, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Surface Exists"
 msgstr "Bề Mặt Tồn Tại"
 
@@ -205151,7 +204822,6 @@ msgstr "Bản đồ chỉ số hướng dẫn vốn được sử dụng cho tha
 #. :src: Socket description from node group Braid Hair Curves, file procedural_hair_node_assets.blend
 #. :src: Socket description from node group Clump Hair Curves, file procedural_hair_node_assets.blend
 #. :src: Socket description from node group Curl Hair Curves, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Guide index map to use. This input has priority."
 msgstr "Ánh xạ chỉ số hướng dẫn cần sử dụng. Đầu vào này được ưu tiên."
 
@@ -205298,7 +204968,6 @@ msgstr "Mầm ngẫu nhiên cho thao tác"
 #. :src: Socket description from node group Frizz Hair Curves, file procedural_hair_node_assets.blend
 #. :src: Socket description from node group Smooth Hair Curves, file procedural_hair_node_assets.blend
 #. :src: Socket description from node group Straighten Hair Curves, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Shape of the influence along curves (0 = constant, 0.5 = linear)"
 msgstr "Hình dạng của ảnh hưởng dọc theo các đường cong (0 = không đổi, 0.5 = tuyến tính)"
 
@@ -205498,7 +205167,6 @@ msgid "Generates new hair curves on a surface mesh"
 msgstr "Sinh tạo các đường cong tóc mới trên khung lưới bề mặt"
 
 #. :src: Socket name from node group Generate Hair Curves, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Attach to Surface"
 msgstr "Gắn vào Bề Mặt"
 
@@ -205542,7 +205210,6 @@ msgid "Material of the generated hair curves"
 msgstr "Nguyên vật liệu của các đường cong tóc được sinh tạo ra"
 
 #. :src: Socket name from node group Generate Hair Curves, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Hair Surface"
 msgstr "Bề Mặt Tóc"
 
@@ -205601,7 +205268,6 @@ msgid "Seed value for randomization"
 msgstr "Giá trị mầm ngẫu nhiên"
 
 #. :src: Socket description from node group Hair Curves Noise, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Shape of amount along each curve (0 = constant, 0.5 = linear)"
 msgstr "Hình dạng của mức độ hiệu ứng dọc theo mỗi đường cong (0 = không đổi, 0.5 = tuyến tính)"
 
@@ -205700,7 +205366,6 @@ msgid "Rolls up hair curves starting from their tips"
 msgstr "Cuộn các đường cong tóc lên bắt đầu từ đỉnh của chúng"
 
 #. :src: Socket description from node group Roll Hair Curves, file procedural_hair_node_assets.blend
-#, fuzzy
 msgid "Factor to blend the overall effect"
 msgstr "Hệ số để điều chỉnh hiệu ứng tổng thể"
 
