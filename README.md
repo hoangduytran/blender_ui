@@ -1,126 +1,100 @@
-# blender_ui - Giao Diện Người Dùng của Blender trong Tiếng Việt
-Đây là đề án phiên dịch giao diện phần mềm nguồn mở 
-[Blender](https://www.blender.org/download/) sang tiếng Việt. 
+# Giao diện tiếng Việt cho Blender
 
-Bấm vào đường dẫn để lấy bản tương ứng với phiên bản 'blender.mo' mình cần
-- 2.79b [blender.mo](https://github.com/hoangduytran/blender_ui/blob/main/2.79b/blender.mo)
-- 2.83.9 [blender.mo](https://github.com/hoangduytran/blender_ui/blob/main/2.83/blender.mo)
-- 3.x [blender.mo](https://github.com/hoangduytran/blender_ui/blob/main/3.3/blender.mo)
-- 4.x [blender.mo](https://github.com/hoangduytran/blender_ui/blob/main/4.0/blender.mo) hiện nay đang tiếp tục dịch.
+## Giới thiệu
 
-Sau khi đã tải các bản 'blender.mo' trên về máy và nạp vào thư mục tương ứng (xem dưới đây) để có thể đổi giao diện phần mềm sang tiếng Việt và sử dụng nó trong ngôn ngữ mẹ đẻ của mình. 
+Kho này cung cấp bản dịch giao diện tiếng Việt cho nhiều phiên bản Blender. Nếu bạn chỉ muốn cài bản dịch, hãy tải **`blender.mo`**. Tệp `vi.po` là bản nguồn dùng để đọc và chỉnh sửa bản dịch.
 
-Sau khi lấy xuống máy thì đưa vào thư mục của phần mềm trên máy bằng cách mở một cửa sổ dòng lệnh và đánh dòng lệnh ví dụ sau đây, tùy theo hệ điều hành mà bạn sử dụng.
+## Tải bản dịch theo phiên bản Blender
 
-Tôi sử dụng phiên bản 2.93 trong các ví dụ dưới đây. Nếu bạn sử dụng 2.79b, 3.0 hoặc 3.1 chẳng hạn, thì thay giá trị 2.93 bằng 3.0 hoặc 3.1 nhé. Đường dẫn cơ bản là từ thư mục 
-```pwsh
-datafiles 
-```
-Các bạn phải có thư mục này, rồi dưới nó có 
-```pwsh
-locale 
-```
-(Địa Phương, ám chỉ quốc gia của người dùng) dưới nó sẽ có rất nhiều thư mục con chỉ quốc gia, với 2 ký tự, ví dụ, Việt Nam sẽ có thư mục là 
-```pwsh
-vi 
-```
-rồi dưới nó là thư mục 
-```pwsh
-LC_MESSAGES
-```
-Nếu thư mục 
-```pwsh
-datafiles 
-```
-của bạn không có thư mục 
-```pwsh
-locale 
-```
-(Địa phương) và các thư mục con ở bên dưới thì các bạn phải tìm một bản cũ, có các thư mục con cho các quốc gia, và sao chép toàn bộ 
-```pwsh
-locale 
-```
-ở bản cũ sang thư mục 
-```pwsh
-datafiles 
-```
-của bạn, rồi sao bản **blender.mo** lấy xuống, viết đè lên bản cũ ở thư mục
-```pwsh
-vi/LC_MESSAGES
-```
-Bạn Trần Ngọc Triều có phát hiện là các phiên bản thử nghiệm không cho các thư mục tiêu chuẩn như tôi nói ở đây. Các bạn phải để ý. Nhớ dùng dòng lệnh để kiểm tra xem bản mình cài nằm ở đâu và dưới nó, thư mục 'datafiles' nằm ở đâu để tìm.
+Xem số phiên bản trong **Help → About Blender** hoặc trên màn hình chào của Blender. Chọn đúng dòng bên dưới và lưu tệp với tên `blender.mo`.
 
-Nếu các bạn sử dụng thấy có vấn đề gì, hoặc nghi hoặc, không hiểu một chữ, từ nào, muốn hỏi cho cặn kẽ, thì xin liên lạc với tôi, e-mail của tôi là [hoangduytran1960@googlemail.com](mailto:hoangduytran1960@googlemail.com), hoặc liên lạc trực tiếp bằng cách gửi thông điệp cho tôi qua tài khoản FaceBook của tôi tại [Hoang Duy Tran](https://www.facebook.com/hoangduy.tran). Cảm ơn rất nhiều. Xin đừng ngại ngùng gì, cứ liên lạc nhé.
+| Phiên bản Blender | Thư mục người dùng thông thường | Tải bản dịch |
+| --- | --- | --- |
+| 2.79b | `2.79` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/2.79b/blender.mo) |
+| 2.80 | `2.80` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/2.80/blender.mo) |
+| 2.83 LTS | `2.83` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/2.83-LTS/blender.mo) |
+| 2.93 LTS | `2.93` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/2.93-LTS/blender.mo) |
+| 3.3 LTS | `3.3` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/3.3-LTS/blender.mo) |
+| 3.6 LTS | `3.6` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/3.6-LTS/blender.mo) |
+| 4.2 LTS | `4.2` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/4.2-LTS/blender.mo) |
+| 4.5 LTS | `4.5` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/4.5-LTS/blender.mo) |
+| 5.2 | `5.2` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/5.2/blender.mo) |
+| 5.3 | `5.3` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/5.3/blender.mo) |
 
-- MacOS : 
-```pwsh 
-cp -f "$HOME/Downloads/blender.mo" "/Library/Application Support/Blender/2.93/datafiles/locale/vi/LC_MESSAGES/blender.mo"
+Dùng tên thư mục phiên bản mà chính Blender đang chạy trả về. Ví dụ, 3.6.9 dùng `3.6` và 2.79b dùng `2.79`. Với bản thử nghiệm hoặc khi dùng cấu hình lưu động, mở **Python Console** trong Blender bằng **Shift+F4** rồi chạy:
+
+```python
+import bpy; print(bpy.utils.resource_path('USER'))
 ```
 
-- Linux:
-```pwsh 
-sudo cp -f $HOME/Downloads/blender.mo" "/usr/share/blender/2.93/datafiles/locale/vi/LC_MESSAGES/blender.mo
+## Chuẩn bị thư mục ngôn ngữ
+
+Blender tìm thư mục `datafiles/locale` của người dùng trước thư mục đi kèm ứng dụng. Thư mục được chọn cũng cung cấp tệp `languages`, tức danh sách ngôn ngữ trong Preferences. Nếu bạn chỉ tạo thư mục chứa MO mà thiếu `languages`, danh sách có thể bị trống.
+
+1. Thoát Blender. Trong thư mục **cài đặt** của đúng phiên bản, tìm `datafiles/locale` chứa tệp `languages`.
+2. Nếu thư mục `locale` của người dùng chưa có, **sao chép** toàn bộ thư mục `locale` đi kèm vào `datafiles` của người dùng. Việc này giữ danh sách và các ngôn ngữ có sẵn. Nếu đã có thư mục người dùng, giữ các tùy chỉnh hiện tại và bổ sung tệp `languages` cùng phiên bản nếu thiếu.
+3. Trong **thư mục người dùng**, tạo `vi/LC_MESSAGES` bên dưới `locale` nếu chưa có. Sao lưu `blender.mo` cũ tại đó nếu có, rồi chép tệp vừa tải vào. Tên ngôn ngữ trong Blender là `vi_VN`, còn tên thư mục của tệp MO là `vi`.
+4. Mở lại Blender và chọn tiếng Việt theo phần hướng dẫn bên dưới. Các bước chỉ ghi vào thư mục của bạn và không cần quyền quản trị.
+
+## Cài đặt trên Windows
+
+1. Mở **File Explorer**, dán `%APPDATA%\Blender Foundation\Blender\3.6` vào thanh địa chỉ rồi nhấn **Enter**. Thay `3.6` bằng thư mục phiên bản của bạn. Nếu thư mục chưa tồn tại, mở thư mục cha rồi tạo các thư mục còn thiếu.
+2. Thư mục `locale` đi kèm thường nằm tại `C:\Program Files\Blender Foundation\Blender 3.6\3.6\datafiles\locale`. Nếu dùng bản ZIP, tìm `3.6\datafiles\locale` bên cạnh `blender.exe`. Sao chép theo phần chuẩn bị ở trên.
+3. Đặt tệp đã tải vào:
+
+```text
+%APPDATA%\Blender Foundation\Blender\3.6\datafiles\locale\vi\LC_MESSAGES\blender.mo
 ```
 
-- Windows: (Cảm ơn bạn Trần Ngọc Triều trên FaceBook đã giúp tôi phần này)
-```pwsh 
-xcopy "%UserProfile%\Downloads\blender.mo" "C:\Program Files\Blender Foundation\Blender 2.93\2.93\datafiles\locale\vi\LC_MESSAGES\blender.mo"
+## Cài đặt trên Linux
+
+Nếu có `XDG_CONFIG_HOME`, Blender dùng `$XDG_CONFIG_HOME/blender/<phiên_bản>/`. Nếu không, Blender thường dùng `~/.config/blender/<phiên_bản>/`. Tìm bản `locale` đi kèm trong `3.6/datafiles/locale` của bản giải nén hoặc dưới `/usr/share/blender` với bản do hệ điều hành cung cấp.
+
+Ví dụ cho Blender 3.6, sau khi sao chép `locale` theo phần chuẩn bị và sao lưu MO cũ:
+
+```sh
+locale_dir="${XDG_CONFIG_HOME:-$HOME/.config}/blender/3.6/datafiles/locale"
+mkdir -p "$locale_dir/vi/LC_MESSAGES"
+cp "$HOME/Downloads/blender.mo" "$locale_dir/vi/LC_MESSAGES/blender.mo"
 ```
 
-## Một điều nhắc nhỏ:
+Thay đường dẫn `Downloads` nếu trình duyệt lưu tệp ở nơi khác.
 
-Như nói đến trong phần này của bản [Hướng Dẫn Sử Dụng](https://docs.blender.org/manual/en/3.1/advanced/blender_directory_layout.html), Blender để các cấu hình của mình ở hai nơi, thư mục cài bản nhị phân thi hành (blender.exe, hoặc blender), hay SYSTEM (Hệ Thống), và tại địa chỉ thư mục NHÀ ($HOME, %USERPROFILE%). Thư mục $HOME, nếu tồn tại, thì sẽ được cập nhật và sử dụng trước (có quyền ưu tiên hơn cả).
+## Cài đặt trên macOS
 
-Nếu các bạn đưa bản 'blender.mo' vào thư mục NHÀ một cách miễn cưỡng, và khi bật lên, không thấy mục ngôn ngữ trong cấu hình giao diện không có gì thì có nghĩa là nó thiếu các văn bản và thư mục cần có về ngôn ngữ. Nếu thế, thì các bạn lần vào thư mục cài đặt bản nhị phân thi hành (executable binary), tức là bản (blender.exe, hoặc blender) và tìm thư mục 
+1. Trong **Finder**, chọn **Go → Go to Folder** (**Shift+Command+G**) rồi nhập `~/Library/Application Support/Blender/3.6/`. Nếu thư mục chưa có, mở thư mục cha và tạo các thư mục còn thiếu.
+2. Để lấy bản `locale` đi kèm, bấm phải vào **Blender.app**, chọn **Show Package Contents**, rồi tìm `Contents/Resources/3.6/datafiles/locale`. Chỉ sao chép thư mục này ra thư mục người dùng.
+3. Đặt tệp tải về tại:
 
-```pwsh
-locale
+```text
+~/Library/Application Support/Blender/3.6/datafiles/locale/vi/LC_MESSAGES/blender.mo
 ```
 
-ở dưới
+## Kích hoạt tiếng Việt trong Blender
 
-```pwsh
-datafiles
+- **Blender 2.80 trở lên:** Mở **Edit → Preferences → Interface**. Trong **Translation**, chọn **Vietnamese (Tiếng Việt)** ở **Language**, rồi bật **Interface** và, nếu muốn, **Tooltips**. Tên và vị trí tùy chọn có thể hơi khác giữa các phiên bản.
+- **Blender 2.79b:** Mở **File → User Preferences → System**. Bật **International Fonts**, chọn **Vietnamese (tiếng Việt)** rồi bật **Interface** và **Tooltips** theo nhu cầu. Dùng **Save User Settings** nếu muốn giữ lựa chọn sau khi thoát.
+
+## Gỡ bỏ hoặc khôi phục bản dịch mặc định
+
+Thoát Blender trước khi đổi tệp. Xóa hoặc đổi tên đúng tệp `vi/LC_MESSAGES/blender.mo` tùy chỉnh mà bạn đã chép vào thư mục người dùng. Khôi phục bản sao lưu nếu trước đó đã có tệp ở vị trí này. Nếu đã sao chép cả bộ `locale`, bạn cũng có thể chép lại riêng `blender.mo` tiếng Việt từ bộ cài cùng phiên bản. Mở lại Blender. Giữ nguyên các tệp ngôn ngữ khác.
+
+## Dành cho người đóng góp
+
+Cài **GNU gettext** để có lệnh `msgfmt` trong `PATH`. Ví dụ, dùng `brew install gettext` trên macOS, gói `gettext` trên Debian/Ubuntu hoặc gói gettext của MSYS2 trên Windows.
+
+```sh
+python3 scripts/compile_translations.py
+python3 scripts/compile_translations.py --check
+python3 -m unittest discover -s tests
 ```
 
-và sao chép toàn bộ thư mục 
+Script tìm các thư mục phiên bản ở cấp gốc tính từ vị trí của chính nó. Bản dựng dùng `msgfmt --check --statistics` và chỉ thay thế tệp MO sau khi kiểm tra thành công. `--check` biên dịch vào thư mục tạm rồi so sánh từng byte với tệp MO hiện có.
 
-```pwsh
-locale
-```
+Các tư liệu đối chiếu riêng cho 3.3 LTS nằm trong [thư mục bổ sung](supplemental/3.3-LTS/addendum).
 
-về thư mục tại ($HOME, %USERPROFILE%) của mình.
+## Nguồn tham khảo
 
-Chẳng hạn, đối với phiên bản 2.83.9, trên máy MacBook Pro (hệ điều hành OSX) thì tôi phải sao từ
-
-```pwsh
-/Applications/Blender 2.83.9.app/Contents/Resources/2.83/datafiles/locale
-```
-
-sang
-
-```pwsh
-/Users/hoangduytran/Library/Application Support/Blender/2.83/datafiles
-```
-
-Dòng lệnh tôi sẽ phải sử dụng trên cửa sổ bàn giao tiếp đánh dòng lệnh là:
-
-- tạo thư mục ở địa chỉ NHÀ
-- sao chép toàn bộ thư mục 'locale' ở nơi cài đặt Blender, sang địa chỉ NHÀ
-
-```pwsh
-mkdir -p "/Users/hoangduytran/Library/Application Support/Blender/2.83/datafiles"
-cp -a "/Applications/Blender 2.83.9.app/Contents/Resources/2.83/datafiles/locale" "/Users/hoangduytran/Library/Application Support/Blender/2.83/datafiles"
-```
-
-Sau khi làm xong việc trên thì mình có thể đưa bản [blender.mo](https://github.com/hoangduytran/blender_ui/blob/main/2.83/blender.mo) tải về máy vào thư mục nhà của tôi tức thư mục:
-
-```pwsh
-"/Users/hoangduytran/Library/Application Support/Blender/2.83/datafiles/locale/vi/LC_MESSAGES"
-```
-
-và từ giờ trở đi, Blender sẽ vào thư mục nhà trên của tôi để lấy các bản ngôn ngữ ở đó, bỏ qua hẳn thư mục cài đặt:
-
-```pwsh
-"/Applications/Blender 2.83.9.app/Contents/Resources/2.83/datafiles/locale"
-```
+- [Cấu trúc thư mục Blender](https://docs.blender.org/manual/en/latest/advanced/blender_directory_layout.html)
+- [Tùy chọn giao diện và dịch thuật](https://docs.blender.org/manual/en/latest/editors/preferences/interface.html)
+- [Mã nguồn chọn thư mục dữ liệu](https://projects.blender.org/blender/blender/src/branch/main/source/blender/blenkernel/intern/appdir.cc) và [mã nguồn nạp ngôn ngữ](https://projects.blender.org/blender/blender/src/branch/main/source/blender/blentranslation/intern/blt_lang.cc)
