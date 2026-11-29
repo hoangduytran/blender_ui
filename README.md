@@ -27,19 +27,19 @@ Dùng tên thư mục phiên bản mà chính Blender đang chạy trả về. V
 import bpy; print(bpy.utils.resource_path('USER'))
 ```
 
-## Chuẩn bị thư mục ngôn ngữ
+## Cách cài nhanh nhất
 
 Blender tìm thư mục `datafiles/locale` của người dùng trước thư mục đi kèm ứng dụng. Thư mục được chọn cũng cung cấp tệp `languages`, tức danh sách ngôn ngữ trong Preferences. Nếu bạn chỉ tạo thư mục chứa MO mà thiếu `languages`, danh sách có thể bị trống.
 
-1. Thoát Blender. Trong thư mục **cài đặt** của đúng phiên bản, tìm `datafiles/locale` chứa tệp `languages`.
-2. Nếu thư mục `locale` của người dùng chưa có, **sao chép** toàn bộ thư mục `locale` đi kèm vào `datafiles` của người dùng. Việc này giữ danh sách và các ngôn ngữ có sẵn. Nếu đã có thư mục người dùng, giữ các tùy chỉnh hiện tại và bổ sung tệp `languages` cùng phiên bản nếu thiếu.
-3. Trong **thư mục người dùng**, tạo `vi/LC_MESSAGES` bên dưới `locale` nếu chưa có. Sao lưu `blender.mo` cũ tại đó nếu có, rồi chép tệp vừa tải vào. Tên ngôn ngữ trong Blender là `vi_VN`, còn tên thư mục của tệp MO là `vi`.
-4. Mở lại Blender và chọn tiếng Việt theo phần hướng dẫn bên dưới. Các bước chỉ ghi vào thư mục của bạn và không cần quyền quản trị.
+1. Chạy Blender một lần, chấp nhận cấu hình mặc định, vào cảnh mặc định trong không gian làm việc **Layout**, rồi thoát Blender. Với Blender 2.79b, vào thẳng cảnh mặc định. Lần chạy đầu thường tạo thư mục người dùng theo phiên bản. Trên macOS, thư mục này nằm tại `~/Library/Application Support/Blender/<phiên_bản>/`. Xem đường dẫn Windows và Linux ở các mục bên dưới. Nếu `config` hoặc `scripts` chưa xuất hiện, bạn vẫn có thể tiếp tục.
+2. Trong thư mục **cài đặt** của đúng phiên bản Blender, tìm và sao chép **toàn bộ thư mục `datafiles`**, bao gồm các thư mục ngôn ngữ khác và tệp `locale/languages`. Dán `datafiles` vào thư mục phiên bản của người dùng, ngang hàng với `config` và `scripts`. Nếu đã có `datafiles` của riêng bạn, sao lưu trước khi gộp để giữ các tùy chỉnh.
+3. Trong bản sao của người dùng, mở `datafiles/locale/vi/LC_MESSAGES`. Tạo thư mục con nếu thiếu, sao lưu `blender.mo` cũ nếu có, rồi thay bằng `blender.mo` tải từ bảng trên. Mở lại Blender và làm theo mục [Kích hoạt tiếng Việt trong Blender](#kích-hoạt-tiếng-việt-trong-blender). Tên ngôn ngữ trong Blender là `vi_VN`, còn tên thư mục chứa MO là `vi`.
+4. **Tùy chọn:** Tải [tiện ích chuyển đổi tiếng Anh ↔ tiếng Việt](https://github.com/hoangduytran/blender-language-switcher/blob/main/dist/switch_language-1.0.3-support_legacy.zip) và cài tệp ZIP từ mục **Add-ons** trong Preferences. Tiện ích giúp chuyển nhanh giữa hai ngôn ngữ.
 
 ## Cài đặt trên Windows
 
 1. Mở **File Explorer**, dán `%APPDATA%\Blender Foundation\Blender\3.6` vào thanh địa chỉ rồi nhấn **Enter**. Thay `3.6` bằng thư mục phiên bản của bạn. Nếu thư mục chưa tồn tại, mở thư mục cha rồi tạo các thư mục còn thiếu.
-2. Thư mục `locale` đi kèm thường nằm tại `C:\Program Files\Blender Foundation\Blender 3.6\3.6\datafiles\locale`. Nếu dùng bản ZIP, tìm `3.6\datafiles\locale` bên cạnh `blender.exe`. Sao chép theo phần chuẩn bị ở trên.
+2. Thư mục `datafiles` đi kèm thường nằm tại `C:\Program Files\Blender Foundation\Blender 3.6\3.6\datafiles`. Nếu dùng bản ZIP, tìm `3.6\datafiles` bên cạnh `blender.exe`. Sao chép theo mục cài nhanh ở trên.
 3. Đặt tệp đã tải vào:
 
 ```text
@@ -48,9 +48,9 @@ Blender tìm thư mục `datafiles/locale` của người dùng trước thư m�
 
 ## Cài đặt trên Linux
 
-Nếu có `XDG_CONFIG_HOME`, Blender dùng `$XDG_CONFIG_HOME/blender/<phiên_bản>/`. Nếu không, Blender thường dùng `~/.config/blender/<phiên_bản>/`. Tìm bản `locale` đi kèm trong `3.6/datafiles/locale` của bản giải nén hoặc dưới `/usr/share/blender` với bản do hệ điều hành cung cấp.
+Nếu có `XDG_CONFIG_HOME`, Blender dùng `$XDG_CONFIG_HOME/blender/<phiên_bản>/`. Nếu không, Blender thường dùng `~/.config/blender/<phiên_bản>/`. Tìm thư mục `3.6/datafiles` trong bản giải nén hoặc dưới `/usr/share/blender` với bản do hệ điều hành cung cấp.
 
-Ví dụ cho Blender 3.6, sau khi sao chép `locale` theo phần chuẩn bị và sao lưu MO cũ:
+Ví dụ cho Blender 3.6, sau khi sao chép `datafiles` theo mục cài nhanh và sao lưu MO cũ:
 
 ```sh
 locale_dir="${XDG_CONFIG_HOME:-$HOME/.config}/blender/3.6/datafiles/locale"
@@ -63,7 +63,7 @@ Thay đường dẫn `Downloads` nếu trình duyệt lưu tệp ở nơi khác.
 ## Cài đặt trên macOS
 
 1. Trong **Finder**, chọn **Go → Go to Folder** (**Shift+Command+G**) rồi nhập `~/Library/Application Support/Blender/3.6/`. Nếu thư mục chưa có, mở thư mục cha và tạo các thư mục còn thiếu.
-2. Để lấy bản `locale` đi kèm, bấm phải vào **Blender.app**, chọn **Show Package Contents**, rồi tìm `Contents/Resources/3.6/datafiles/locale`. Chỉ sao chép thư mục này ra thư mục người dùng.
+2. Bấm phải vào **Blender.app**, chọn **Show Package Contents**, rồi tìm `Contents/Resources/3.6/datafiles`. Sao chép toàn bộ `datafiles` ra thư mục người dùng đã mở ở bước 1.
 3. Đặt tệp tải về tại:
 
 ```text
