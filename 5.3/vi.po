@@ -16373,7 +16373,7 @@ msgstr "Tỷ Số"
 
 #. :src: bpy.types.CameraDOFSettings.aperture_ratio
 msgid "Distortion to simulate anamorphic lens bokeh"
-msgstr "Độ biến dạng để mô phỏng hiệu ứng nhòe (bokeh) của thấu kính tiệm biến"
+msgstr "Độ biến dạng để mô phỏng hiệu ứng nhòe (bokeh) của ống kính biến hình bất đẳng tỷ (anamorphic)"
 
 #. :src: bpy.types.CameraDOFSettings.aperture_rotation
 msgid "Rotation of blades in aperture"
@@ -144265,7 +144265,7 @@ msgstr "Tỷ Lệ Điểm Ảnh Chiều X"
 
 #. :src: bpy.types.RenderSettings.pixel_aspect_x
 msgid "Horizontal aspect ratio - for anamorphic or non-square pixel output"
-msgstr "Tỷ lệ tương quan chiều ngang - dành cho đầu ra có điểm ảnh tiệm biến (biến dạng) hoặc không vuông"
+msgstr "Tỷ lệ tương quan chiều ngang - dành cho đầu ra có điểm ảnh biến hình bất đẳng tỷ (anamorphic) hoặc không vuông"
 
 #. :src: bpy.types.RenderSettings.pixel_aspect_y
 msgid "Pixel Aspect Y"
@@ -144273,7 +144273,7 @@ msgstr "Tỷ Lệ Điểm Ảnh Chiều Y"
 
 #. :src: bpy.types.RenderSettings.pixel_aspect_y
 msgid "Vertical aspect ratio - for anamorphic or non-square pixel output"
-msgstr "Tỷ lệ tương quan chiều dọc - dành cho đầu ra có điểm ảnh tiệm biến (biến dạng) hoặc không vuông"
+msgstr "Tỷ lệ tương quan chiều dọc - dành cho đầu ra có điểm ảnh biến hình bất đẳng tỷ (anamorphic) hoặc không vuông"
 
 #. :src: bpy.types.RenderSettings.ppm_base
 msgid "PPM Base"
@@ -209031,3 +209031,7 @@ msgstr "Bộ lọc \"Duy Ngoại Tuyến\" đang được bật."
 #: source/blender/editors/sculpt_paint/mesh/paint_image_ops_paint.cc:561
 msgid "Canvas image has more tiles than the stencil mask image. Canvas tiles without a corresponding mask tile will ignore the stencil mask."
 msgstr "Hình ảnh nền vẽ có nhiều ô hơn hình ảnh khuôn in chắn lọc. Các ô của nền vẽ không có ô chắn lọc tương ứng sẽ bỏ qua khuôn in chắn lọc."
+
+#: source/blender/nodes/composite/nodes/node_composite_image_info.cc:30
+msgid "The size of the pixel relative to its original size in case the image is a proxy or an anamorphic image. For instance, a 50% proxy image would have a pixel size of 0.5, while an anamorphic image could have a pixel size of (0.5,1)"
+msgstr "Kích thước của điểm ảnh so với kích thước ban đầu của nó trong trường hợp hình ảnh là bản đại diện hoặc hình ảnh biến hình bất đẳng tỷ (anamorphic). Chẳng hạn, hình ảnh bản đại diện 50% sẽ có kích thước điểm ảnh là 0.5, trong khi hình ảnh biến hình bất đẳng tỷ (anamorphic) có thể có kích thước điểm ảnh là (0.5,1)"
