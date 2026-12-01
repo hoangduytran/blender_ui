@@ -32048,7 +32048,7 @@ msgstr "Mỹ Thuật Đường Nét"
 #. :src: bpy.types.GreasePencilLineartModifier
 #. :src: bpy.types.OBJECT_OT_gpencil_modifier_add.type:'GP_LINEART'
 msgid "Generate Line Art strokes from selected source"
-msgstr "Sinh tạo các nét Line Art từ nguồn đã chọn"
+msgstr "Sinh tạo các nét Mỹ Thuật Đường Nét từ nguồn đã chọn"
 
 #. :src: bpy.types.GpencilModifier.type:'GP_MIRROR'
 #. :src: bpy.types.IMAGE_MT_uvs_mirror
@@ -33932,7 +33932,7 @@ msgstr "Ngưỡng Nếp Gấp"
 #. :src: bpy.types.LineartGpencilModifier.crease_threshold
 #. :src: bpy.types.GreasePencilLineartModifier.crease_threshold
 msgid "Angles smaller than this will be treated as creases. Crease angle priority: object Line Art crease override > mesh auto smooth angle > Line Art default crease"
-msgstr "Các góc nhỏ hơn góc này sẽ được coi là nếp gấp. Mức ưu tiên của góc độ nếp gấp: vượt quyền nếp gấp mỹ thuật đường nét của đối tượng > góc độ tự động làm mịn của khung lưới > nếp gấp mặc định của mỹ thuật đường nét"
+msgstr "Các góc nhỏ hơn góc này sẽ được coi là nếp gấp. Mức ưu tiên của góc độ nếp gấp: vượt quyền nếp gấp Mỹ Thuật Đường Nét của đối tượng > góc độ tự động làm mịn của khung lưới > nếp gấp mặc định của Mỹ Thuật Đường Nét"
 
 #. :src: bpy.types.LineartGpencilModifier.invert_source_vertex_group
 #. :src: bpy.types.GreasePencilArmatureModifier.invert_vertex_group
@@ -34146,7 +34146,7 @@ msgstr "Đối Tượng Máy Quay Phim"
 #. :src: bpy.types.LineartGpencilModifier.source_camera
 #. :src: bpy.types.GreasePencilLineartModifier.source_camera
 msgid "Use specified camera object for generating Line Art strokes"
-msgstr "Sử dụng đối tượng máy quay phim chỉ định để sinh tạo các nét Line Art"
+msgstr "Sử dụng đối tượng máy quay phim chỉ định để sinh tạo các nét Mỹ Thuật Đường Nét"
 
 #. :src: bpy.types.LineartGpencilModifier.source_collection
 #. :src: bpy.types.GreasePencilLineartModifier.source_collection
@@ -34166,7 +34166,7 @@ msgstr "Thể Loại Nguồn"
 #. :src: bpy.types.LineartGpencilModifier.source_type
 #. :src: bpy.types.GreasePencilLineartModifier.source_type
 msgid "Line Art stroke source type"
-msgstr "Thể loại nguồn của nét Line Art"
+msgstr "Thể loại nguồn của nét Mỹ Thuật Đường Nét"
 
 #. :src: bpy.types.LineartGpencilModifier.source_vertex_group
 #. :src: bpy.types.GreasePencilLineartModifier.source_vertex_group
@@ -34226,7 +34226,7 @@ msgstr "Loại bỏ toàn bộ các mặt sau để tăng tốc độ tính toá
 #. :src: bpy.types.LineartGpencilModifier.use_cache
 #. :src: bpy.types.GreasePencilLineartModifier.use_cache
 msgid "Use cached scene data from the first Line Art modifier in the stack. Certain settings will be unavailable"
-msgstr "Sử dụng dữ liệu cảnh lưu trong bộ nhớ đệm từ bộ điều chỉnh mỹ thuật đường nét đầu tiên trong ngăn xếp. Một số sắp đặt sẽ không khả dụng"
+msgstr "Sử dụng dữ liệu cảnh lưu trong bộ nhớ đệm từ bộ điều chỉnh Mỹ Thuật Đường Nét đầu tiên trong ngăn xếp. Một số sắp đặt sẽ không khả dụng"
 
 #. :src: bpy.types.LineartGpencilModifier.use_clip_plane_boundaries
 #. :src: bpy.types.GreasePencilLineartModifier.use_clip_plane_boundaries
@@ -40504,7 +40504,7 @@ msgstr "Cách Dùng"
 
 #. :src: bpy.types.Collection.lineart_usage
 msgid "How to use this collection in Line Art calculation"
-msgstr "Phương pháp sử dụng bộ sưu tập này trong tính toán Line Art"
+msgstr "Phương pháp sử dụng bộ sưu tập này trong tính toán Mỹ Thuật Đường Nét"
 
 #. :src: bpy.types.Collection.lineart_usage:'INCLUDE'
 msgid "Generate feature lines for this collection"
@@ -40521,7 +40521,7 @@ msgstr "Chỉ sử dụng bộ sưu tập để tạo ra sự che khuất mà th
 
 #. :src: bpy.types.Collection.lineart_usage:'EXCLUDE'
 msgid "Don't use this collection in Line Art"
-msgstr "Không sử dụng bộ sưu tập này trong Line Art"
+msgstr "Không sử dụng bộ sưu tập này trong Mỹ Thuật Đường Nét"
 
 #. :src: bpy.types.Collection.lineart_usage:'INTERSECTION_ONLY'
 #. :src: bpy.types.ObjectLineArt.usage:'INTERSECTION_ONLY'
@@ -44395,11 +44395,11 @@ msgstr "Màu của nét được ưu tiên cao hơn sẽ được sử dụng t�
 
 #. :src: bpy.types.Material.lineart
 msgid "Line Art Settings"
-msgstr "Cài Đặt về Mỹ Thuật Đường Nét"
+msgstr "Các Sắp Đặt Mỹ Thuật Đường Nét"
 
 #. :src: bpy.types.Material.lineart
 msgid "Line Art settings for material"
-msgstr "Những cài đặt về Line Art cho nguyên vật liệu"
+msgstr "Những cài đặt về Mỹ Thuật Đường Nét cho nguyên vật liệu"
 
 #. :src: bpy.types.Material.max_vertex_displacement
 msgid "Max Vertex Displacement"
@@ -46325,7 +46325,7 @@ msgstr "Nhóm ánh sáng mà đối tượng trực thuộc"
 
 #. :src: bpy.types.Object.lineart
 msgid "Line Art settings for the object"
-msgstr "Những cài đặt về Line Art cho đối tượng"
+msgstr "Những cài đặt về Mỹ Thuật Đường Nét cho đối tượng"
 
 #. :src: bpy.types.Object.location
 msgid "Location of the object"
@@ -59731,7 +59731,7 @@ msgstr "Bộ điều chỉnh chiều dài Bút Chì Dầu"
 #. :src: bpy.types.Modifier.type:'LINEART'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'LINEART'
 msgid "Generate Line Art from scene geometries"
-msgstr "Tạo Line Art từ các hình học của cảnh"
+msgstr "Tạo Mỹ Thuật Đường Nét từ các hình học của cảnh"
 
 #. :src: bpy.types.Modifier.type:'GREASE_PENCIL_MIRROR'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'GREASE_PENCIL_MIRROR'
@@ -76870,7 +76870,7 @@ msgstr "Mỹ Thuật Đường Nét của Đối Tượng"
 
 #. :src: bpy.types.ObjectLineArt
 msgid "Object Line Art settings"
-msgstr "Cài đặt của Line Art Đối Tượng"
+msgstr "Cài đặt của Mỹ Thuật Đường Nét Đối Tượng"
 
 #. :src: bpy.types.ObjectLineArt.crease_threshold
 msgid "Angles smaller than this will be treated as creases"
@@ -76878,7 +76878,7 @@ msgstr "Những góc nhỏ hơn giá trị này sẽ được coi là các nếp
 
 #. :src: bpy.types.ObjectLineArt.usage
 msgid "How to use this object in Line Art calculation"
-msgstr "Phương pháp sử dụng đối tượng này trong tính toán Line Art"
+msgstr "Phương pháp sử dụng đối tượng này trong tính toán Mỹ Thuật Đường Nét"
 
 #. :src: bpy.types.ObjectLineArt.usage:'INHERIT'
 msgid "Inherit"
@@ -102834,7 +102834,7 @@ msgstr "Thêm một đối tượng Bút Chì Dầu vào cảnh"
 #. :src: bpy.types.OBJECT_OT_gpencil_add.stroke_depth_offset
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.stroke_depth_offset
 msgid "Stroke offset for the Line Art modifier"
-msgstr "Dịch chuyển nét vẽ cho bộ điều chỉnh Line Art"
+msgstr "Dịch chuyển nét vẽ cho bộ điều chỉnh Mỹ Thuật Đường Nét"
 
 #. :src: bpy.types.OBJECT_OT_gpencil_add.type
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.type
@@ -102882,36 +102882,36 @@ msgstr "Tạo một đối tượng Bút Chì Dầu Suzanne"
 #: scripts/startup/bl_ui/space_view3d.py:2738
 msgctxt "Operator"
 msgid "Scene Line Art"
-msgstr "Line Art Hóa Cảnh"
+msgstr "Mỹ Thuật Đường Nét cho Cảnh"
 
 #. :src: bpy.types.OBJECT_OT_gpencil_add.type:'LINEART_SCENE'
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.type:'LINEART_SCENE'
 msgid "Quickly set up Line Art for the entire scene"
-msgstr "Thiết lập nhanh Line Art cho toàn bộ cảnh"
+msgstr "Thiết lập nhanh Mỹ Thuật Đường Nét cho toàn bộ cảnh"
 
 #. :src: bpy.types.OBJECT_OT_gpencil_add.type:'LINEART_COLLECTION'
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.type:'LINEART_COLLECTION'
 #: scripts/startup/bl_ui/space_view3d.py:2741
 msgctxt "Operator"
 msgid "Collection Line Art"
-msgstr "Line Art Hóa Tập Hợp"
+msgstr "Mỹ Thuật Đường Nét cho Bộ Sưu Tập"
 
 #. :src: bpy.types.OBJECT_OT_gpencil_add.type:'LINEART_COLLECTION'
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.type:'LINEART_COLLECTION'
 msgid "Quickly set up Line Art for the active collection"
-msgstr "Thiết lập nhanh Line Art cho bộ sưu tập đang hoạt động"
+msgstr "Thiết lập nhanh Mỹ Thuật Đường Nét cho bộ sưu tập đang hoạt động"
 
 #. :src: bpy.types.OBJECT_OT_gpencil_add.type:'LINEART_OBJECT'
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.type:'LINEART_OBJECT'
 #: scripts/startup/bl_ui/space_view3d.py:2743
 msgctxt "Operator"
 msgid "Object Line Art"
-msgstr "Line Art Hóa Đối Tượng"
+msgstr "Mỹ Thuật Đường Nét cho Đối Tượng"
 
 #. :src: bpy.types.OBJECT_OT_gpencil_add.type:'LINEART_OBJECT'
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.type:'LINEART_OBJECT'
 msgid "Quickly set up Line Art for the active object"
-msgstr "Thiết lập nhanh Line Art cho đối tượng đang hoạt động"
+msgstr "Thiết lập nhanh Mỹ Thuật Đường Nét cho đối tượng đang hoạt động"
 
 #. :src: bpy.types.OBJECT_OT_gpencil_add.use_in_front
 #. :src: bpy.types.OBJECT_OT_grease_pencil_add.use_in_front
@@ -173718,7 +173718,7 @@ msgstr "Hướng Tới Máy Quay Phim Tùy Chỉnh"
 
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_lineart.cc:440
 msgid "Cached from the first Line Art modifier."
-msgstr "Được lưu trong bộ nhớ đệm từ bộ điều chỉnh Line Art đầu tiên."
+msgstr "Được lưu trong bộ nhớ đệm từ bộ điều chỉnh Mỹ Thuật Đường Nét đầu tiên."
 
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_lineart.cc:472
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_lineart.cc:652
@@ -173729,7 +173729,7 @@ msgstr "Được lưu trong bộ nhớ đệm từ bộ điều chỉnh Line Art
 #: source/blender/modifiers/intern/MOD_lineart.cc:617
 #: source/blender/modifiers/intern/MOD_lineart.cc:657
 msgid "Cached from the first Line Art modifier"
-msgstr "Trong bộ đệm nhớ từ bộ điều chỉnh Line Art đầu tiên"
+msgstr "Trong bộ đệm nhớ từ bộ điều chỉnh Mỹ Thuật Đường Nét đầu tiên"
 
 #: source/blender/gpencil_modifiers_legacy/intern/MOD_gpencil_legacy_lineart.cc:518
 #: source/blender/modifiers/intern/MOD_lineart.cc:455
