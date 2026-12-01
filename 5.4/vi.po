@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'6c6f527b5ffb')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 08:41+0000\n"
-"PO-Revision-Date: 2026-12-01 19:52+0000\n"
+"PO-Revision-Date: 2026-12-01 21:21+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language-Team: London, UK\n"
 "Language: vi\n"
@@ -199947,7 +199947,7 @@ msgstr "Không phải là cây nút hình học hoặc trình tổng hợp"
 
 #: source/blender/nodes/function/nodes/node_fn_align_euler_to_vector.cc:273
 msgid "Use the \"Align Rotation to Vector\" node instead"
-msgstr "Xin hãy sử dụng nút “Căn Chỉnh Xoay Chiều theo Véctơ” thay vì"
+msgstr "Xin hãy sử dụng nút “Căn Chỉnh Xoay Chiều theo Véctơ” thay vì nút này"
 
 #: source/blender/nodes/function/nodes/node_fn_axes_to_rotation.cc:190
 msgid "The primary and secondary axis have to be different"
@@ -200275,7 +200275,7 @@ msgstr "Ma trận cần phân tích, chỉ sử dụng phần 3x3 mà thôi"
 
 #: source/blender/nodes/function/nodes/node_fn_matrix_svd.cc:16
 msgid "Left singular vectors"
-msgstr "Hệ vector suy biến trái"
+msgstr "Hệ véctơ suy biến trái"
 
 #: source/blender/nodes/function/nodes/node_fn_matrix_svd.cc:17
 msgid "Singular values"
@@ -200283,7 +200283,7 @@ msgstr "Giá trị suy biến"
 
 #: source/blender/nodes/function/nodes/node_fn_matrix_svd.cc:18
 msgid "Right singular vectors"
-msgstr "Hệ vector suy biến phải"
+msgstr "Hệ véctơ suy biến phải"
 
 #: source/blender/nodes/function/nodes/node_fn_replace_string.cc:19
 msgid "The string to replace each match with"
@@ -200291,7 +200291,7 @@ msgstr "Chuỗi văn bản để thay thế những phần xứng khớp"
 
 #: source/blender/nodes/function/nodes/node_fn_rotate_euler.cc:133
 msgid "Use the \"Rotate Rotation\" node instead"
-msgstr "Xin hãy sử dụng nút “Quay Góc Xoay Chiều” thay vì"
+msgstr "Xin hãy sử dụng nút “Quay Góc Xoay Chiều” thay vì nút này"
 
 #: source/blender/nodes/function/nodes/node_fn_rotate_euler.cc:27
 #: source/blender/nodes/function/nodes/node_fn_rotate_rotation.cc:27
@@ -200300,7 +200300,7 @@ msgstr "Độ Xoay Chiều"
 
 #: source/blender/nodes/function/nodes/node_fn_set_string_case.cc:26
 msgid "Uppercase"
-msgstr "Viết hoa"
+msgstr "Viết Hoa"
 
 #: source/blender/nodes/function/nodes/node_fn_set_string_case.cc:27
 msgid "Convert all characters to uppercase"
@@ -200556,7 +200556,7 @@ msgstr "Tư Thế Nghỉ"
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:47
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:103
 msgid "Radius Tail"
-msgstr "Tỷ Lệ Bán Kính"
+msgstr "Bán Kính của Đuôi"
 
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:182
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:251
@@ -200606,15 +200606,15 @@ msgstr "Xương đó có tồn tại trong bộ khung hay không"
 
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:44
 msgid "Original envelope distance to the bone"
-msgstr ""
+msgstr "Khoảng cách phong bao ban đầu tới xương"
 
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:46
 msgid "Original radius of the head of the bone"
-msgstr ""
+msgstr "Bán kính ban đầu của đầu xương"
 
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:48
 msgid "Original radius of the tail of the bone"
-msgstr ""
+msgstr "Bán kính ban đầu của đuôi xương"
 
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:53
 msgid "Armature object to retrieve the bone information from"
@@ -200635,7 +200635,7 @@ msgstr "Một đầu vào là không đa tạp"
 
 #: source/blender/nodes/geometry/nodes/node_geo_boolean.cc:235
 msgid "Unknown Boolean error"
-msgstr "Lỗi Bool không xác định được"
+msgstr "Lỗi Boolean không xác định được"
 
 #: source/blender/nodes/geometry/nodes/node_geo_boolean.cc:29
 msgid "Mesh 1"
@@ -200779,15 +200779,15 @@ msgstr "Danh sách có một phần tử cho mỗi mục"
 
 #: source/blender/nodes/geometry/nodes/node_geo_construct_curves.cc:25
 msgid "Positions"
-msgstr "Vị Trí"
+msgstr "Các Vị Trí"
 
 #: source/blender/nodes/geometry/nodes/node_geo_construct_curves.cc:28
 msgid "A list of the point positions in all curves"
-msgstr ""
+msgstr "Danh sách các vị trí điểm trong toàn bộ các đường cong"
 
 #: source/blender/nodes/geometry/nodes/node_geo_construct_curves.cc:32
 msgid "A list with a size one larger than the number of curves storing the first point index of each curve and a final value for the total number of points. This is a prefix sum of the curve sizes"
-msgstr ""
+msgstr "Một danh sách có kích thước lớn hơn số lượng đường cong một đơn vị, lưu trữ chỉ số điểm đầu tiên của mỗi đường cong và một giá trị cuối cùng cho tổng số điểm. Đây là tổng tiền tố của các kích thước đường cong"
 
 #: source/blender/nodes/geometry/nodes/node_geo_convex_hull.cc:279
 msgid "Disabled, Blender was compiled without Bullet"
@@ -200904,7 +200904,7 @@ msgstr "Các đường cong cần phủ kín. Toàn bộ các đường cong đ�
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_fill.cc:55
 msgid "An index used to group curves together. Filling is done separately for each group"
-msgstr "Một chỉ số dùng để nhóm các đường cong lại với nhau. Việc phủ kín được thực hiện cho riêng cho từng nhóm nhé"
+msgstr "Một chỉ số dùng để nhóm các đường cong lại với nhau. Việc phủ kín được thực hiện riêng cho từng nhóm"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_fill.cc:65
 msgid "Rule used to determine which regions are inside or outside"
@@ -201306,7 +201306,7 @@ msgstr "Nếu chốt trục tiết diện là tuần hoàn (khép kín) thì ph�
 #. :src: Socket description from node group Curve to Tube, file geometry_nodes_essentials.blend
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:44
 msgid "Scale the profile along the axis of the corner's turn to maintain a constant visual width"
-msgstr "Thay đổi tỷ lệ đường viền dọc theo trục uốn cong của góc để duy trì độ rộng trực quan không đổi"
+msgstr "Thay đổi tỷ lệ tiết diện dọc theo trục uốn cong của góc để duy trì độ rộng trực quan không đổi"
 
 #. :src: Socket description from node group Curve to Tube, file geometry_nodes_essentials.blend
 #: source/blender/nodes/geometry/nodes/node_geo_curve_to_mesh.cc:52
@@ -201358,7 +201358,7 @@ msgstr "Các giá trị sử dụng để sắp xếp các điểm của đườ
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_topology_points_of_curve.cc:24
 msgid "Which of the sorted points to output. Negative indexing is supported"
-msgstr "Hiển thị điểm nào trong số các điểm đã được sắp xếp. Hỗ trợ cả chỉ số âm nữa"
+msgstr "Xuất ra điểm nào trong số các điểm đã được sắp xếp. Hỗ trợ cả chỉ số âm nữa"
 
 #: source/blender/nodes/geometry/nodes/node_geo_curve_topology_points_of_curve.cc:28
 msgid "A point of the curve, chosen by the sort index"
@@ -201465,35 +201465,35 @@ msgstr "Những đường cong cần biến dạng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_delaunay_triangulation.cc:47
 msgid "All triangles. The outer boundary is the convex hull of input points"
-msgstr ""
+msgstr "Toàn bộ các tam giác. Ranh giới bên ngoài là bao lồi của các điểm đầu vào"
 
 #: source/blender/nodes/geometry/nodes/node_geo_delaunay_triangulation.cc:52
 msgid "All triangles fully enclosed by constraint edges or faces"
-msgstr ""
+msgstr "Toàn bộ các tam giác được bao kín hoàn toàn bởi các cạnh hoặc mặt ràng buộc"
 
 #: source/blender/nodes/geometry/nodes/node_geo_delaunay_triangulation.cc:56
 msgid "Inside With Holes"
-msgstr ""
+msgstr "Bên Trong có Lỗ Hổng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_delaunay_triangulation.cc:57
 msgid "Triangles fully enclosed by constraint edges or faces excluding triangles inside detected holes"
-msgstr ""
+msgstr "Các tam giác được bao kín hoàn toàn bởi các cạnh hoặc mặt ràng buộc, ngoại trừ các tam giác nằm trong các lỗ hổng đã phát hiện"
 
 #: source/blender/nodes/geometry/nodes/node_geo_delaunay_triangulation.cc:119
 msgid "Intersection Points"
-msgstr "Duy giao cắt"
+msgstr "Các Điểm Giao Cắt"
 
 #: source/blender/nodes/geometry/nodes/node_geo_delaunay_triangulation.cc:89
 msgid "The geometries that are used to constrain the triangulation using the points, edges, and faces"
-msgstr ""
+msgstr "Các hình học được sử dụng để ràng buộc phép tam giác hóa bằng các điểm, cạnh và mặt"
 
 #: source/blender/nodes/geometry/nodes/node_geo_delaunay_triangulation.cc:95
 msgid "An ID used to group points together. Triangulation is done separately for each group"
-msgstr "Một chỉ số dùng để nhóm các đường cong lại với nhau. Việc phủ kín được thực hiện cho riêng cho từng nhóm nhé"
+msgstr "Một ID dùng để nhóm các điểm lại với nhau. Việc tam giác hóa được thực hiện riêng cho từng nhóm"
 
 #: source/blender/nodes/geometry/nodes/node_geo_delaunay_triangulation.cc:121
 msgid "A selection of newly created intersection points"
-msgstr ""
+msgstr "Một lựa chọn các điểm giao cắt mới được kiến tạo"
 
 #: source/blender/nodes/geometry/nodes/node_geo_delete_geometry.cc:25
 msgid "Geometry to delete elements from"
@@ -201608,7 +201608,7 @@ msgstr "Chỉ số của nhóm mặt nội bên trong mỗi vùng cạnh biên g
 
 #: source/blender/nodes/geometry/nodes/node_geo_enable_output.cc:183
 msgid "This node should be linked to the group output node, optionally through switch nodes."
-msgstr "Nút này cần được kết nối với nút đầu ra của nhóm"
+msgstr "Nút này cần được kết nối với nút đầu ra của nhóm, có thể thông qua các nút chuyển đổi."
 
 #: source/blender/nodes/geometry/nodes/node_geo_enable_output.cc:182
 msgid "Invalid Output Link"
@@ -201828,7 +201828,7 @@ msgstr "Mỗi hình học đầu vào được chuyển thành một thực th�
 #: source/blender/nodes/geometry/nodes/node_geo_get_attribute_names.cc:26
 #: source/blender/nodes/geometry/nodes/node_geo_get_attribute_names.cc:27
 msgid "Filter Data Type"
-msgstr "Lọc theo Loại Dữ Liệu"
+msgstr "Lọc theo Kiểu Dữ Liệu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_get_attribute_names.cc:35
 #: source/blender/nodes/geometry/nodes/node_geo_get_attribute_names.cc:36
@@ -201858,11 +201858,11 @@ msgstr "Liệu hình học có chứa thành phần thuộc loại đó hay khô
 
 #: source/blender/nodes/geometry/nodes/node_geo_get_grid_names.cc:15
 msgid "Volume to list the grid names of"
-msgstr ""
+msgstr "Khối thể tích để liệt kê tên các khung lưới đồ thị"
 
 #: source/blender/nodes/geometry/nodes/node_geo_get_grid_names.cc:18
 msgid "Names of all grids stored in the volume"
-msgstr ""
+msgstr "Tên của toàn bộ các khung lưới đồ thị được lưu trữ trong khối thể tích"
 
 #: source/blender/nodes/geometry/nodes/node_geo_get_named_grid.cc:22
 msgid "Volume to take a named grid out of"
@@ -201911,27 +201911,27 @@ msgstr "ID Tô Phủ Kín"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_material_info.cc:44
 msgid "Material is not a Grease Pencil material"
-msgstr ""
+msgstr "Nguyên vật liệu không phải là nguyên vật liệu Bút Chì Dầu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_material_info.cc:17
 msgid "Stroke Base Color"
-msgstr "Màu Nét Vẽ"
+msgstr "Màu Cơ Sở của Nét Vẽ"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_material_info.cc:18
 msgid "Stroke Holdout"
-msgstr "Đặt Giữ Chỗ"
+msgstr "Giữ Chỗ của Nét Vẽ"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_material_info.cc:19
 msgid "Stroke Self Overlap"
-msgstr "Tự Đè Gối Bản Thân"
+msgstr "Tự Đè Gối Bản Thân của Nét Vẽ"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_material_info.cc:24
 msgid "Fill Base Color"
-msgstr "Màu Cơ Sở"
+msgstr "Màu Cơ Sở của Tô Phủ Kín"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_material_info.cc:25
 msgid "Fill Holdout"
-msgstr ""
+msgstr "Giữ Chỗ của Tô Phủ Kín"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grease_pencil_to_curves.cc:26
 msgid "Layers as Instances"
@@ -202073,7 +202073,7 @@ msgstr "Chỉ số Z tối đa của khung hộp viền cắt"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_deactivate_voxels.cc:51
 msgid "Set Background Value"
-msgstr "Giá Trị Nền"
+msgstr "Đặt Giá Trị Nền"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_dilate_erode.cc:53
 msgid "6-connectivity: affect voxels connected by faces only"
@@ -202155,19 +202155,19 @@ msgstr "Thay thế các ô không hoạt động bằng các nút không hoạt 
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:31
 msgid "Threshold relative to the maximum absolute value of the input grid (infinity norm)"
-msgstr ""
+msgstr "Ngưỡng tương đối với giá trị tuyệt đối lớn nhất của khung lưới đồ thị đầu vào (chuẩn vô cực)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:36
 msgid "Threshold based on the maximum absolute value of the solution (infinity norm)"
-msgstr ""
+msgstr "Ngưỡng dựa trên giá trị tuyệt đối lớn nhất của lời giải (chuẩn vô cực)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:54
 msgid "Dirichlet boundary condition, specify the solution value for all exterior boundary voxels"
-msgstr ""
+msgstr "Điều kiện ranh giới Dirichlet, chỉ định giá trị lời giải cho toàn bộ các thể tích tử ranh giới bên ngoài"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:60
 msgid "Neumann boundary condition, specify gradient for all exterior boundary voxels"
-msgstr ""
+msgstr "Điều kiện ranh giới Neumann, chỉ định độ dốc cho toàn bộ các thể tích tử ranh giới bên ngoài"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:64
 msgid "Mixed"
@@ -202175,11 +202175,11 @@ msgstr "Hỗn Hợp"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:65
 msgid "Select between fixed and normal boundary condition"
-msgstr ""
+msgstr "Chọn giữa điều kiện ranh giới cố định và pháp tuyến"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:88
 msgid "Max Iterations"
-msgstr "Số Lần Nhắc Lại Tối Đa"
+msgstr "Số Lần Lặp Lại Tối Đa"
 
 #. :src: Socket name from node group Collider, file geometry_nodes_dynamics_assets.blend
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:93
@@ -202188,19 +202188,19 @@ msgstr "Ngưỡng Sai Số"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:97
 msgid "Threshold Mode"
-msgstr "Ngưỡng"
+msgstr "Chế Độ Ngưỡng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:108
 msgid "Boundary Value"
-msgstr "Hình Dạng Ranh Giới"
+msgstr "Giá Trị Ranh Giới"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:112
 msgid "Boundary Gradient"
-msgstr "Dốc Màu Tuyến Tính"
+msgstr "Độ Dốc Ranh Giới"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:116
 msgid "Boundary Factor"
-msgstr "Ranh Giới Tập Hợp Mặt"
+msgstr "Hệ Số Ranh Giới"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:74
 msgid "Solution"
@@ -202208,47 +202208,47 @@ msgstr "Giải Nghiệm"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:79
 msgid "Absolute Error"
-msgstr ""
+msgstr "Sai Số Tuyệt Đối"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:81
 msgid "Relative Error"
-msgstr "Phản Chiếu Đối Xứng Tương Đối"
+msgstr "Sai Số Tương Đối"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:125
 msgid "Debug Boundary Value"
-msgstr ""
+msgstr "Điều Tra Lỗi Giá Trị Ranh Giới"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:128
 msgid "Debug Boundary Gradient"
-msgstr ""
+msgstr "Điều Tra Lỗi Độ Dốc Ranh Giới"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:131
 msgid "Debug Boundary Factor"
-msgstr ""
+msgstr "Điều Tra Lỗi Hệ Số Ranh Giới"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:76
 msgid "Solution to the Poisson equation"
-msgstr ""
+msgstr "Lời giải của phương trình Poisson"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:77
 msgid "If the solver converged successfully"
-msgstr ""
+msgstr "Trình giải nghiệm có hội tụ thành công hay không"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:78
 msgid "Number of iterations performed"
-msgstr ""
+msgstr "Số lần lặp lại đã thực hiện"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:80
 msgid "Final absolute error of the solution"
-msgstr ""
+msgstr "Sai số tuyệt đối sau cùng của lời giải"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:82
 msgid "Final relative error of the solution"
-msgstr ""
+msgstr "Sai số tương đối sau cùng của lời giải"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:87
 msgid "Right-hand side of the Poisson equation"
-msgstr ""
+msgstr "Vế phải của phương trình Poisson"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:92
 msgid "Maximum number of solver iterations"
@@ -202256,19 +202256,19 @@ msgstr "Số lần tối đa lặp lại quá trình giải nghiệm"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:96
 msgid "Error threshold below which a solution is considered valid"
-msgstr ""
+msgstr "Ngưỡng sai số mà dưới mức đó thì lời giải được coi là hợp lệ"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:102
 msgid "Mode that defines how the error threshold is interpreted"
-msgstr ""
+msgstr "Chế độ xác định cách diễn giải ngưỡng sai số"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:107
 msgid "Boundary conditions for the solution between active and inactive voxels"
-msgstr ""
+msgstr "Các điều kiện ranh giới cho lời giải giữa các thể tích tử đang hoạt động và không hoạt động"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_solve_poisson.cc:122
 msgid "Mix factor between boundary conditions (0=value, 1=gradient)"
-msgstr ""
+msgstr "Hệ số hòa trộn giữa các điều kiện ranh giới (0=giá trị, 1=độ dốc)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_to_mesh.cc:21
 #: source/blender/nodes/geometry/nodes/node_geo_volume_to_mesh.cc:66
@@ -202312,19 +202312,19 @@ msgstr "Kích thước của ô hoặc thể tích tử. Đối với các thể
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_topology_boolean.cc:149
 msgid "Mismatched grid operand transforms"
-msgstr "Các phép biến đổi toán hạng lưới không khớp nhau"
+msgstr "Các phép biến hóa của các toán hạng khung lưới đồ thị không xứng khớp nhau"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_topology_boolean.cc:36
 msgid "Keep voxels and tiles that are active in all grids"
-msgstr ""
+msgstr "Giữ lại các thể tích tử và ô đang hoạt động trong toàn bộ các khung lưới đồ thị"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_topology_boolean.cc:41
 msgid "Add voxels or tiles that are active in any grid"
-msgstr ""
+msgstr "Thêm các thể tích tử hoặc ô đang hoạt động trong bất kỳ khung lưới đồ thị nào"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_topology_boolean.cc:46
 msgid "Keep active voxels and tiles of the primary grid that are not active in secondary grids"
-msgstr ""
+msgstr "Giữ lại các thể tích tử và ô đang hoạt động của khung lưới đồ thị chính mà không hoạt động trong các khung lưới đồ thị phụ"
 
 #: source/blender/nodes/geometry/nodes/node_geo_grid_topology_boolean.cc:69
 #: source/blender/nodes/geometry/nodes/node_geo_sdf_grid_boolean.cc:33
@@ -202395,11 +202395,11 @@ msgstr "Đường dẫn đến tập tin PLY"
 
 #: source/blender/nodes/geometry/nodes/node_geo_import_spz.cc:79
 msgid "Disabled, Blender was compiled without SPZ I/O"
-msgstr "Tắt, Blender được biên dịch mà không có STL I/O"
+msgstr "Tắt, Blender được biên dịch mà không có SPZ I/O"
 
 #: source/blender/nodes/geometry/nodes/node_geo_import_spz.cc:23
 msgid "Path to a SPZ file"
-msgstr "Đường dẫn đến tập tin STL"
+msgstr "Đường dẫn đến tập tin SPZ"
 
 #: source/blender/nodes/geometry/nodes/node_geo_import_stl.cc:84
 msgid "Disabled, Blender was compiled without STL I/O"
@@ -202680,7 +202680,7 @@ msgstr "Số lượng thể tích tử theo hướng Z của ô, hoặc 1 nếu 
 #: source/blender/nodes/geometry/nodes/node_geo_input_voxel_index.cc:27
 msgctxt "Volume"
 msgid "Tile"
-msgstr "Bố Trí Ô Cờ"
+msgstr "Ô"
 
 #: source/blender/nodes/geometry/nodes/node_geo_instance_on_points.cc:152
 msgid "Realized geometry is not used when pick instances is true"
@@ -202769,7 +202769,7 @@ msgstr "Vectơ hướng lên trên bổ sung, thường là pháp tuyến của 
 
 #: source/blender/nodes/geometry/nodes/node_geo_interpolate_curves.cc:33
 msgid "Splits guides into separate groups. New curves interpolate existing curves from a single group"
-msgstr "Tách các hướng dẫn thành các nhóm riêng biệt. Các đường cong mới nội suy các đường cong hiện có từ một đơn nhóm"
+msgstr "Chia các đường cong dẫn hướng thành các nhóm riêng biệt. Các đường cong mới được nội suy từ các đường cong hiện có trong cùng một nhóm"
 
 #: source/blender/nodes/geometry/nodes/node_geo_interpolate_curves.cc:37
 msgid "First control point positions for new interpolated curves"
@@ -202781,15 +202781,15 @@ msgstr "Nhóm đường cong để nội suy trong đó"
 
 #: source/blender/nodes/geometry/nodes/node_geo_interpolate_curves.cc:49
 msgid "Maximum amount of close guide curves that are taken into account for interpolation"
-msgstr "Số đường cong hướng dẫn nằm gần tối đa được tính đến cho nội suy"
+msgstr "Số lượng tối đa các đường cong dẫn hướng lân cận được tính đến khi nội suy"
 
 #: source/blender/nodes/geometry/nodes/node_geo_interpolate_curves.cc:54
 msgid "Index of the closest guide curve for each generated curve"
-msgstr "Chỉ số của đường cong hướng dẫn nằm gần nhất cho mỗi đường cong được sinh tạo ra"
+msgstr "Chỉ số của đường cong dẫn hướng nằm gần nhất cho mỗi đường cong được sinh tạo ra"
 
 #: source/blender/nodes/geometry/nodes/node_geo_interpolate_curves.cc:57
 msgid "Weight of the closest guide curve for each generated curve"
-msgstr "Trọng lượng của đường cong hướng dẫn gần nhất cho mỗi đường cong được sinh tạo ra"
+msgstr "Trọng số của đường cong dẫn hướng gần nhất cho mỗi đường cong được sinh tạo ra"
 
 #: source/blender/nodes/geometry/nodes/node_geo_join_bundle.cc:67
 msgid "Duplicate keys"
@@ -202855,11 +202855,11 @@ msgstr "ID của nhóm các điểm cần hợp nhất"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:27
 msgid "Bevel affects vertices"
-msgstr "Độ vát ảnh hưởng đến các đỉnh"
+msgstr "Bo vát ảnh hưởng đến các điểm đỉnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:28
 msgid "Bevel affects edges"
-msgstr "Độ vát ảnh hưởng đến các cạnh"
+msgstr "Bo vát ảnh hưởng đến các cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:43
 msgid "Affect Kind"
@@ -202875,11 +202875,11 @@ msgstr "Độ Lệch Phải Đầu Cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:61
 msgid "End Left Offset"
-msgstr "Độ Lệch sang Trái Cuối Cùng"
+msgstr "Độ Lệch Trái Cuối Cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:68
 msgid "End Right Offset"
-msgstr "Độ Lệch Phải Cuối Cùng"
+msgstr "Độ Lệch Phải Cuối Cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:82
 msgid "Miter"
@@ -202931,7 +202931,7 @@ msgstr "Sử dụng góc vát cho góc"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:91
 msgid "Per corner specification of 'spread' for arc miters"
-msgstr "Theo thông số kỹ thuật về “độ mở” cho các góc vát hình cung"
+msgstr "Thông số 'lan tỏa' cho từng góc đối với các góc vát hình cung"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:96
 msgid "How many pieces is an edge beveled into, or, for vertex bevels, how many segments on the arcs between the edges."
@@ -202939,11 +202939,11 @@ msgstr "Một cạnh được vát thành bao nhiêu phần, hoặc, đối vớ
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:104
 msgid "Superellipse shape parameter, used when there is no Profile, and also used for Arc and Patch miters"
-msgstr "Tham số hình dạng siêu elip, được sử dụng khi không có Profile, và cũng được dùng cho các góc vát Arc và Patch"
+msgstr "Tham số hình dạng siêu elip, được sử dụng khi không có Tiết Diện, và cũng được dùng cho các góc vát Đường Cung và Chắp Vá"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:109
 msgid "If present, the first curve will be sampled to give a custom profile on edges. The curve should be in the XY plane, going from (0,1,0) to (1,0,0)"
-msgstr "Nếu có, đường cong đầu tiên sẽ được lấy mẫu để tạo ra một đường cong tùy chỉnh dọc theo các cạnh. Đường cong này phải nằm trong mặt phẳng XY, chạy từ (0,1,0) đến (1,0,0)"
+msgstr "Nếu có, đường cong đầu tiên sẽ được lấy mẫu để tạo ra một tiết diện tùy chỉnh trên các cạnh. Đường cong này phải nằm trong mặt phẳng XY, chạy từ (0,1,0) đến (1,0,0)"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:118
 msgid "Identifies output faces that are in the new mesh parts for vertices"
@@ -203183,7 +203183,7 @@ msgstr "Khung lưới để phân chia"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_to_curve.cc:27
 msgid "Mesh to convert to curves"
-msgstr "Chuyển đổi khung lưới thành đường cong"
+msgstr "Khung lưới cần chuyển đổi thành đường cong"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_to_density_grid.cc:27
 msgid "Gradient Width"
@@ -203199,7 +203199,7 @@ msgstr "Khung lưới có các phần tử được chuyển đổi thành các 
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_to_sdf_grid.cc:24
 msgid "Band Width"
-msgstr "Chiều Rộng Băng Tần"
+msgstr "Chiều Rộng Dải"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_to_sdf_grid.cc:29
 #: source/blender/nodes/geometry/nodes/node_geo_points_to_sdf_grid.cc:26
@@ -203347,7 +203347,7 @@ msgstr "Góc để trích xuất dữ liệu từ đó ra. Mặc định là s�
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_edges_of_corner.cc:19
 msgid "The edge after the corner in the face, in the direction of increasing indices"
-msgstr "Các cạnh đứng sau góc trong mặt, theo hướng chỉ số tăng lên"
+msgstr "Cạnh đứng sau góc trong mặt, theo hướng chỉ số tăng lên"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_topology_edges_of_corner.cc:24
 msgid "The edge before the corner in the face, in the direction of decreasing indices"
@@ -203598,7 +203598,7 @@ msgstr "B-Spline bậc hai"
 
 #: source/blender/nodes/geometry/nodes/node_geo_rasterize_points.cc:72
 msgid "Quadratic b-spline kernel over 1.5 voxels"
-msgstr "Hạt nhân b-spline bậc hai trên 1,5 thể tích tử"
+msgstr "Hạt nhân b-spline bậc hai trên 1.5 thể tích tử"
 
 #: source/blender/nodes/geometry/nodes/node_geo_rasterize_points.cc:77
 msgid "Cube b-spline kernel over 2 voxels"
@@ -203695,7 +203695,7 @@ msgstr "Số lượng cấp độ thực thể lồng nhau cần hiện thực h
 
 #: source/blender/nodes/geometry/nodes/node_geo_realize_instances.cc:44
 msgid "Preserve the apparent face orientation of mirrored mesh instances"
-msgstr "Giữ nguyên hướng hiển thị của các bản sao lưới được phản chiếu"
+msgstr "Giữ nguyên hướng hiển thị của mặt ở các thực thể khung lưới được phản chiếu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_remove_attribute.cc:164
 #, python-brace-format
@@ -203763,7 +203763,7 @@ msgstr "Tam Bậc Hai"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sample_grid.cc:35
 msgid "Tricubic"
-msgstr "Nội Suy Tam Bậc Ba"
+msgstr "Tam Bậc Ba"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sample_grid.cc:55
 msgid "How to interpolate the values between neighboring voxels"
@@ -203832,7 +203832,7 @@ msgstr "Trộn tất cả các kênh trước khi lấy mẫu âm thanh (ví d�
 
 #: source/blender/nodes/geometry/nodes/node_geo_sample_sound_frequencies.cc:94
 msgid "The channel to sample unless 'All Channels' is checked"
-msgstr "Kênh cần lấy mẫu, trừ khi tùy chọn 'Tất Cả các Kênh' đã được chọn"
+msgstr "Kênh cần lấy mẫu, trừ khi tùy chọn 'Toàn Bộ các Kênh' đã được chọn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sample_sound_frequencies.cc:100
 msgid "Lower bound of the sampled frequency range"
@@ -203904,11 +203904,11 @@ msgstr "Chiều hướng để đổi tỷ lệ phần tử"
 
 #: source/blender/nodes/geometry/nodes/node_geo_scale_instances.cc:21
 msgid "Instances to scale individually"
-msgstr "Thực thể đổi tỷ lệ một cách cá nhân"
+msgstr "Các thực thể cần đổi tỷ lệ một cách cá nhân"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sdf_grid_boolean.cc:164
 msgid "OpenVDB error"
-msgstr "Lỗi OpenVDB: {}"
+msgstr "Lỗi OpenVDB"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sdf_grid_offset.cc:23
 msgid "Object-space distance to offset the SDF surface"
@@ -203964,7 +203964,7 @@ msgstr "Chế độ tính toán pháp tuyến đường cong"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_curve_radius.cc:19
 msgid "Curves to set the radius on"
-msgstr "Đường cong để thiết lập bán kính"
+msgstr "Các đường cong để thiết lập bán kính"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_curve_tilt.cc:19
 msgid "Curves to set tilt on"
@@ -204008,7 +204008,7 @@ msgstr "Biến hóa mới là hợp lệ và đã được áp dụng thành cô
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_grid_transform.cc:43
 msgid "The new transform from grid index space to object space."
-msgstr "Biến hóa từ không gian chỉ mục khung lưới đồ thị sang không gian đối tượng."
+msgstr "Biến hóa mới từ không gian chỉ mục khung lưới đồ thị sang không gian đối tượng."
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_id.cc:13
 msgid "Geometry to update the ID attribute on"
@@ -204061,7 +204061,7 @@ msgstr "Đường cong đầu vào không thuộc loại NURBS"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_nurbs_order.cc:22
 msgid "Curves to change the order of"
-msgstr "Đường cong để thay đổi bậc"
+msgstr "Các đường cong để thay đổi bậc"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_nurbs_weight.cc:19
 msgid "Curves to set the weight on"
@@ -204073,7 +204073,7 @@ msgstr "Các điểm để thiết lập bán kính"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_points_type.cc:27
 msgid "Point cloud to change the type of"
-msgstr "Những đường cong để thay đổi thể loại"
+msgstr "Đám mây điểm để thay đổi thể loại"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_position.cc:23
 msgid "Points to modify the positions of"
@@ -204290,7 +204290,7 @@ msgstr "Từ"
 
 #: source/blender/nodes/geometry/nodes/node_geo_string_to_curves.cc:183
 msgid "Point around which to rotate each character instance"
-msgstr "Điểm làm trục xoay cho từng đối tượng ký tự"
+msgstr "Điểm làm trục xoay cho từng thực thể ký tự"
 
 #: source/blender/nodes/geometry/nodes/node_geo_subdivision_surface.cc:212
 msgid "Subdivision result mesh is too large for uniform subdivision"
@@ -204354,7 +204354,7 @@ msgstr "Không tìm thấy thuộc tính nào phù hợp"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:39
 msgid "Target Point ID"
-msgstr "Mã Điểm Đích"
+msgstr "ID Điểm Đích"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:40
 msgid "Target Edge ID"
@@ -204366,7 +204366,7 @@ msgstr "ID Mặt Đích"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:42
 msgid "Target Corner ID"
-msgstr "Mã Định Danh Góc Mục Tiêu"
+msgstr "ID Góc Đích"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:43
 msgid "Target Curve ID"
@@ -204378,7 +204378,7 @@ msgstr "ID Thực Thể Đích"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:55
 msgid "Source Point ID"
-msgstr "Mã Định Danh Điểm Nguồn"
+msgstr "ID Điểm Nguồn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:56
 msgid "Source Edge ID"
@@ -204398,7 +204398,7 @@ msgstr "ID Đường Cong Nguồn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:60
 msgid "Source Instance ID"
-msgstr "ID Bản Sao Nguồn"
+msgstr "ID Thực Thể Nguồn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:72
 msgid "Attribute Names"
@@ -204426,7 +204426,7 @@ msgstr "Thuyên chuyển toàn bộ các thuộc tính, trừ những thuộc t�
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:37
 msgid "Target IDs"
-msgstr "Mã Định Danh Mục Tiêu"
+msgstr "Các ID Đích"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:53
 msgid "Source IDs"
@@ -204522,7 +204522,7 @@ msgstr "Phương pháp này cung cấp một đại diện 2D cho khung lưới 
 
 #: source/blender/nodes/geometry/nodes/node_geo_uv_unwrap.cc:25
 msgid "Uses LSCM (Least Squares Conformal Mapping). This usually gives a less accurate UV mapping than Angle Based, but works better for simpler objects"
-msgstr "Sử dụng LSCM (Least Squares Conformal Mapping: Ánh Xạ Bảo Giác Bình Phương Tối Thiểu). Phương pháp này thường cung cấp ánh xạ UV kém chính xác hơn Cơ Sở Góc (Angle Based), song hoạt động tốt hơn cho các đối tượng đơn giản hơn"
+msgstr "Sử dụng LSCM (Least Squares Conformal Mapping: Ánh Xạ Bảo Giác Bình Phương Tối Thiểu). Phương pháp này thường cung cấp ánh xạ UV kém chính xác hơn Dựa Trên Góc, song hoạt động tốt hơn cho các đối tượng đơn giản hơn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_uv_unwrap.cc:31
 msgid "Uses SLIM (Scalable Locally Injective Mapping). Minimizes distortion in areas and angles."
@@ -204578,7 +204578,7 @@ msgstr "Không vẽ lồng màu sắc"
 
 #: source/blender/nodes/geometry/nodes/node_geo_viewer.cc:477
 msgid "Rotation values can only be displayed with the text overlay in the 3D view"
-msgstr "Giá trị xoay chiều chỉ có thể được hiển thị nếu lồng ghép văn bản trong Góc Nhìn 3D"
+msgstr "Giá trị xoay chiều chỉ có thể được hiển thị với vẽ lồng văn bản trong Góc Nhìn 3D"
 
 #: source/blender/nodes/geometry/nodes/node_geo_viewport_transform.cc:11
 msgid "Transforms points in view space to region space (\"clip space\" or \"normalized device coordinates\")"
@@ -204684,7 +204684,7 @@ msgstr "Phạm Vi Nội Suy"
 #: source/blender/sequencer/intern/modifiers/MOD_tonemap.cc:351
 #: source/blender/sequencer/intern/modifiers/MOD_white_balance.cc:92
 msgid "Mask Input"
-msgstr "Thể Loại Màn Chắn Lọc Cung Cấp"
+msgstr "Đầu Vào Màn Chắn Lọc"
 
 #: source/blender/nodes/intern/compositor_nodes_caller_ui.cc:276
 msgid "The first node group input must have the Color type"
@@ -204818,7 +204818,7 @@ msgstr "Thuộc Tính của {}"
 #: source/blender/nodes/intern/node_socket.cc:1041
 #, python-brace-format
 msgid "Layer for {}"
-msgstr "Lớp cho {}"
+msgstr "Tầng Lớp cho {}"
 
 #: source/blender/nodes/intern/node_util.cc:137
 #: source/blender/nodes/shader/nodes/node_shader_mix.cc:140
@@ -204855,11 +204855,11 @@ msgstr "Giá trị của Switch phải là một hằng số đối với kiểu
 #: source/blender/nodes/intern/shader_nodes_inline.cc:1566
 #: source/blender/nodes/intern/shader_nodes_inline.cc:1588
 msgid "Warnings only work when inputs are constant values"
-msgstr ""
+msgstr "Cảnh báo chỉ có tác dụng khi các đầu vào là giá trị hằng số"
 
 #: source/blender/nodes/intern/shader_nodes_inline.cc:1622
 msgid "Enable input must be a constant value for this data type"
-msgstr "Chỉ số phải là một giá trị hằng số đối với kiểu dữ liệu này"
+msgstr "Đầu vào Kích Hoạt phải là một giá trị hằng đối với thể loại dữ liệu này"
 
 #: source/blender/nodes/intern/shader_nodes_inline.cc:1702
 msgid "Node requires constant input values"
@@ -204911,7 +204911,7 @@ msgstr "Sắp Xếp Lại Đầu Vào"
 
 #: source/blender/nodes/intern/sync_sockets.cc:663
 msgid "Add Outputs"
-msgstr "Đầu Ra của Nút"
+msgstr "Thêm Đầu Ra"
 
 #: source/blender/nodes/intern/sync_sockets.cc:667
 msgid "Remove Outputs"
@@ -205321,7 +205321,7 @@ msgstr "Màu sắc của nguyên vật liệu được sử dụng cho khuếch 
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:49
 msgid "Blends between a dielectric and metallic material model. At 0.0 the material consists of a diffuse or transmissive base layer, with a specular reflection layer on top. A value of 1.0 gives a fully specular reflection tinted with the base color, without diffuse reflection or transmission"
-msgstr "Pha trộn giữa mô hình vật liệu điện môi và kim loại. Ở mức 0.0, nguyên vật liệu có chứa một tầng khuếch tán hoặc một tầng truyền xạ cơ sở, với một lớp phản xạ chuẩn ở trên cùng. Giá trị 1.0 mang lại phản xạ chuẩn hoàn hảo có nhuốm màu nền, mà không có phản quang khuếch tán hoặc truyền xạ"
+msgstr "Pha trộn giữa mô hình vật liệu điện môi và kim loại. Ở mức 0.0, nguyên vật liệu có chứa một tầng khuếch tán hoặc một tầng truyền xạ cơ sở, với một tầng lớp phản xạ chuẩn ở trên cùng. Giá trị 1.0 mang lại phản xạ chuẩn hoàn hảo có nhuốm màu cơ sở, mà không có phản quang khuếch tán hoặc truyền xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:60
 msgid "Specifies microfacet roughness of the surface for specular reflection and transmission (0.0 is a perfect mirror reflection, 1.0 is completely rough)"
@@ -205364,7 +205364,7 @@ msgstr "Chỉ Số Khúc Xạ (IOR) được sử dụng cho các tia xạ đi v
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:157
 #: source/blender/nodes/shader/nodes/node_shader_subsurface_scattering.cc:52
 msgid "Directionality of volume scattering within the subsurface medium. Zero scatters uniformly in all directions, positive values scatter more in the forward direction, and negative values scatter more backwards. For example, skin has been measured to have an anisotropy of 0.8"
-msgstr "Đặc tính định hướng của sự tán xạ thể tích trong môi trường dưới bề mặt. Giá trị bằng 0 cho thấy sự tán xạ đồng đều theo mọi hướng, các giá trị dương cho thấy sự tán xạ nhiều hơn theo hướng về phía trước, còn các giá trị âm cho thấy sự tán xạ nhiều hơn theo hướng ngược lại. Ví dụ, các phép đo cho thấy da có độ dị hướng là 0,8"
+msgstr "Đặc tính định hướng của sự tán xạ thể tích trong môi trường dưới bề mặt. Giá trị bằng 0 cho thấy sự tán xạ đồng đều theo mọi hướng, các giá trị dương cho thấy sự tán xạ nhiều hơn theo hướng về phía trước, còn các giá trị âm cho thấy sự tán xạ nhiều hơn theo hướng ngược lại. Ví dụ, các phép đo cho thấy da có độ dị hướng là 0.8"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:181
 msgid "Adjustment to the Index of Refraction (IOR) to increase or decrease specular intensity (0.5 means no adjustment, 0 removes all reflections, 1 doubles them at normal incidence)"
@@ -205642,7 +205642,7 @@ msgid ""
 "Sun lights: Sun direction * -1.0"
 msgstr ""
 "Ánh sáng cục bộ: Hướng chuẩn hóa từ vị trí đánh giá đến vị trí nguồn sáng.\n"
-"Ánh sáng mặt trời: Hướng mặt trời * -1,0"
+"Ánh sáng mặt trời: Hướng mặt trời * -1.0"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_evaluation.cc:49
 msgid ""
@@ -205650,7 +205650,7 @@ msgid ""
 "Sun lights: 1.0"
 msgstr ""
 "Ánh sáng cục bộ: Khoảng cách từ vị trí đánh giá đến vị trí nguồn sáng.\n"
-"Ánh sáng mặt trời: 1,0"
+"Ánh sáng mặt trời: 1.0"
 
 #: source/blender/nodes/shader/nodes/node_shader_light_falloff.cc:20
 msgid "Light strength before applying falloff modification"
@@ -205884,7 +205884,7 @@ msgstr "Tọa độ phân đoạn cho ánh xạ chất liệu trong mỗi phân 
 
 #: source/blender/nodes/shader/nodes/node_shader_radial_tiling.cc:35
 msgid "Unique ID for every angular segment starting at 0 and increasing counterclockwise by 1"
-msgstr "ID duy nhất cho mỗi phân đoạn góc, bắt đầu từ 0 và tăng dần theo chiều ngược kim đồng hồ"
+msgstr "ID duy nhất cho mỗi phân đoạn góc, bắt đầu từ 0 và tăng dần thêm 1 theo chiều ngược kim đồng hồ"
 
 #: source/blender/nodes/shader/nodes/node_shader_radial_tiling.cc:40
 msgid "Relative width of each angular segment. May be used to scale textures to fit into each segment"
@@ -206279,7 +206279,7 @@ msgstr "Văn Bản '%s'"
 
 #: source/blender/python/intern/bpy_rna_anim.cc:444
 msgid "Cannot keyframe non-original data"
-msgstr ""
+msgstr "Không thể tạo khung khóa cho dữ liệu không phải là bản gốc"
 
 #: source/blender/python/intern/bpy_rna_anim.cc:438
 #: source/blender/python/intern/bpy_rna_anim.cc:599
@@ -206626,7 +206626,7 @@ msgstr "Xóa Danh Sách các Tập Tin Gần Đây"
 
 #: source/blender/windowmanager/intern/wm_files.cc:4510
 msgid "Clear Recent Projects List"
-msgstr "Xóa Danh Sách các Tập Tin Gần Đây"
+msgstr "Xóa Danh Sách các Dự Án Gần Đây"
 
 #: source/blender/windowmanager/intern/wm_files.cc:4631
 #: source/blender/windowmanager/intern/wm_files.cc:4645
@@ -206635,7 +206635,7 @@ msgstr "Cho Phép Thi Hành"
 
 #: source/blender/windowmanager/intern/wm_files.cc:4661
 msgid "Continue Safely"
-msgstr ""
+msgstr "Tiếp Tục một cách An Toàn"
 
 #: source/blender/windowmanager/intern/wm_files.cc:4906
 #: source/blender/windowmanager/intern/wm_files.cc:5147
@@ -206664,7 +206664,7 @@ msgstr "Tái nạp tập tin với sự cho phép thi hành các tập lệnh Py
 
 #: source/blender/windowmanager/intern/wm_files.cc:4651
 msgid "Run potentially unsafe scripts in this blend file"
-msgstr ""
+msgstr "Chạy các tập lệnh có khả năng không an toàn trong tập tin blend này"
 
 #: source/blender/windowmanager/intern/wm_files.cc:4667
 msgid "Continue using file without Python scripts"
@@ -206690,7 +206690,7 @@ msgstr "Vì những nguyên nhân bảo an, sự thi hành tự động của c�
 
 #: source/blender/windowmanager/intern/wm_files.cc:4592
 msgid "This may lead to unexpected behavior. Allow at your own risk."
-msgstr ""
+msgstr "Điều này có thể dẫn đến hành vi không mong muốn. Nếu cho phép nó hoạt động thì tự bạn phải gách lấy các rủi ro."
 
 #: source/blender/windowmanager/intern/wm_files.cc:4771
 msgid "Unable to Load File"
@@ -206720,7 +206720,7 @@ msgstr "lưu dưới dạng một tập tin mới, thông thường, mà thôi."
 
 #: source/blender/windowmanager/intern/wm_files.cc:4836
 msgid "OpenColorIO configuration failed to load."
-msgstr ""
+msgstr "Không nạp được cấu hình OpenColorIO."
 
 #: source/blender/windowmanager/intern/wm_files.cc:4837
 msgid "Displays, views or color spaces in this file were missing and have been changed."
@@ -206835,7 +206835,7 @@ msgstr "Lỗi không ngờ đã xảy ra trong khi nạp '%s'"
 #: source/blender/windowmanager/intern/wm_files.cc:1182
 #, python-format
 msgid "Could not find a project within the specified path: %s"
-msgstr ""
+msgstr "Không tìm thấy dự án nào trong đường dẫn đã chỉ định: %s"
 
 #: source/blender/windowmanager/intern/wm_files.cc:1418
 #, python-format
@@ -206888,8 +206888,7 @@ msgid ""
 "\n"
 "Some node graphs cannot be converted accurately and may need manual fix-ups."
 msgstr ""
-"Để đảm bảo các bản kết xuất trùng khớp nhất có thể với không gian làm việc trước đó,\n"
-"thì màu sắc trong toàn bộ các nguyên vật liệu, nguồn sáng và hình học phải được chuyển đổi.\n"
+"Để đảm bảo các bản kết xuất trùng khớp nhất có thể với không gian làm việc trước đó, thì màu sắc trong toàn bộ các nguyên vật liệu, nguồn sáng và hình học phải được chuyển đổi.\n"
 "\n"
 "Một số sơ đồ nút không thể chuyển đổi một cách chính xác và có thể cần phải chỉnh sửa thủ công."
 
@@ -207253,27 +207252,27 @@ msgstr "1 inch"
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "1/1.8 inch"
-msgstr "1/1,8 inch"
+msgstr "1/1.8 inch"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "1/2.3 inch"
-msgstr "1/2,3 inch"
+msgstr "1/2.3 inch"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "1/2.5 inch"
-msgstr "1/2,5 inch"
+msgstr "1/2.5 inch"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "1/2.7 inch"
-msgstr "1/2,7 inch"
+msgstr "1/2.7 inch"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
 msgid "1/3.2 inch"
-msgstr "1/3,2 inch"
+msgstr "1/3.2 inch"
 
 #. :src: Preset from camera
 #. :src: Preset from tracking_camera
@@ -207886,7 +207885,7 @@ msgstr "Nhập Khẩu-Xuất Khẩu dưới dạng glTF 2.0"
 
 #. :src: Add-on Hydra Cycles render engine info: name
 msgid "Hydra Cycles render engine"
-msgstr "Công cụ kết xuất Hydra Cycles"
+msgstr "Động cơ kết xuất Hydra Cycles"
 
 #. :src: Add-on Hydra Cycles render engine info: description
 msgid "Cycles path tracing renderer using the Hydra render delegate"
@@ -208211,7 +208210,7 @@ msgstr "ACES 2.0"
 #. :src: View name from OCIO display sRGB
 msgctxt "Color Management"
 msgid "Khronos PBR Neutral"
-msgstr "Khronos PBR sRGB Trung Tính"
+msgstr "Khronos PBR Trung Tính"
 
 #. :src: View name from OCIO display sRGB
 #. :src: View name from OCIO display Display P3
@@ -208224,7 +208223,7 @@ msgstr "AgX"
 #. :src: View name from OCIO display sRGB
 msgctxt "Color Management"
 msgid "Filmic"
-msgstr "Phim"
+msgstr "Filmic"
 
 #. :src: View name from OCIO display sRGB
 #. :src: View name from OCIO display Display P3
@@ -208309,7 +208308,7 @@ msgstr "AgX - SDR"
 
 #. :src: View transform description from OCIO config
 msgid "Apply only the display's standard transform without additional mappings"
-msgstr "Chỉ áp dụng phép biến đổi tiêu chuẩn của màn hình mà không có các phép ánh xạ bổ sung"
+msgstr "Chỉ áp dụng phép biến hóa tiêu chuẩn của màn hình mà không có các phép ánh xạ bổ sung"
 
 #. :src: View transform description from OCIO config
 msgid "sRGB display space with Filmic view transform"
@@ -208349,7 +208348,7 @@ msgstr "AgX Rec.2100-HLG - HDR 1000 nits (P3 D65)"
 
 #. :src: View transform description from OCIO config
 msgid "AgX 1000 nits peak Image Encoding for BT.2100-HLG P3 limited Display. Reference white is 100nits"
-msgstr "AgX 1000 nits đỉnh Mã Hóa Hình Ảnh cho Màn Hình BT.2100-HLG P3 giới hạn. Màu trắng tham chiếu là 100 nits"
+msgstr "Mã Hóa Hình Ảnh AgX đỉnh 1000 nits cho Màn Hình BẬT.2100-HLG P3 giới hạn. Màu trắng tham chiếu là 100 nits"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
@@ -208371,7 +208370,7 @@ msgstr "ACES 1.3 Display P3"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 1.1 Output Transform for SDR D65 video, with P3 gamut"
-msgstr "Biến Đổi Đầu Ra ACES 1.1 cho video SDR D65, với dải màu P3"
+msgstr "Biến Hóa Đầu Ra ACES 1.1 cho video SDR D65, với dải màu P3"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
@@ -208380,7 +208379,7 @@ msgstr "ACES 1.3 Rec.1886"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 1.0 Output Transform for SDR D65 video, with Rec.709 gamut"
-msgstr "Biến Đổi Đầu Ra ACES 1.0 cho video SDR D65, với dải màu Rec.709"
+msgstr "Biến Hóa Đầu Ra ACES 1.0 cho video SDR D65, với dải màu Rec.709"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
@@ -208389,7 +208388,7 @@ msgstr "ACES 1.1 Rec.2100-PQ - HDR 1000 nits"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 1.1 Output Transform for 1000 nit HDR D65 video, with Rec.2020 gamut"
-msgstr "Biến Đổi Đầu Ra ACES 1.1 cho video HDR D65 1000 nit, với dải màu Rec.2020"
+msgstr "Biến Hóa Đầu Ra ACES 1.1 cho video HDR D65 1000 nit, với dải màu Rec.2020"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
@@ -208398,7 +208397,7 @@ msgstr "ACES 1.1 Rec.2100-PQ - HDR 2000 nits"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 1.1 Output Transform for 2000 nit HDR D65 video, with Rec.2020 gamut"
-msgstr "Biến Đổi Đầu Ra ACES 1.1 cho video HDR 2000 nit theo tiêu chuẩn D65, với dải màu Rec.2020"
+msgstr "Biến Hóa Đầu Ra ACES 1.1 cho video HDR 2000 nit theo tiêu chuẩn D65, với dải màu Rec.2020"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
@@ -208407,16 +208406,16 @@ msgstr "ACES 1.1 Rec.2100-PQ - HDR 4000 nits"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 1.1 Output Transform for 4000 nit HDR D65 video, with Rec.2020 gamut"
-msgstr "Biến Đổi Đầu Ra ACES 1.1 cho video HDR 4000 nit theo tiêu chuẩn D65, với không gian màu Rec.2020"
+msgstr "Biến Hóa Đầu Ra ACES 1.1 cho video HDR 4000 nit theo tiêu chuẩn D65, với dải màu Rec.2020"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
 msgid "ACES 2.0 Display P3"
-msgstr "ACES 2.0, Display P3"
+msgstr "ACES 2.0 Display P3"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 2 Output Transform for Apple Display P3"
-msgstr "Biến Đổi Đầu Ra ACES 2 cho Apple Display P3"
+msgstr "Biến Hóa Đầu Ra ACES 2 cho Apple Display P3"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
@@ -208425,7 +208424,7 @@ msgstr "ACES 2.0 Rec.1886"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 2 Output Transform for 100 nit SDR, with Rec709 gamut"
-msgstr "Biến Đổi Đầu Ra ACES 2 cho SDR 100 nit, với dải màu Rec709"
+msgstr "Biến Hóa Đầu Ra ACES 2 cho SDR 100 nit, với dải màu Rec709"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
@@ -208434,7 +208433,7 @@ msgstr "ACES 2.0 Rec.2100-PQ - HDR 500 nits"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 2 Output Transform for 500 nit HDR, with Rec.2020 gamut"
-msgstr "Biến Đổi Đầu Ra ACES 2 cho HDR 500 nit, với dải màu Rec.2020"
+msgstr "Biến Hóa Đầu Ra ACES 2 cho HDR 500 nit, với dải màu Rec.2020"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
@@ -208443,7 +208442,7 @@ msgstr "ACES 2.0 Rec.2100-PQ - HDR 1000 nits"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 2 Output Transform for 1000 nit HDR, with Rec.2020 gamut"
-msgstr "Biến Đổi Đầu Ra ACES 2 cho HDR 1000 nit, với dải màu Rec.2020"
+msgstr "Biến Hóa Đầu Ra ACES 2 cho HDR 1000 nit, với dải màu Rec.2020"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
@@ -208452,7 +208451,7 @@ msgstr "ACES 2.0 Rec.2100-PQ - HDR 2000 nits"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 2 Output Transform for 2000 nit HDR, with Rec.2020 gamut"
-msgstr "Biến Đổi Đầu Ra ACES 2 cho HDR 2000 nit, với dải màu Rec.2020"
+msgstr "Biến Hóa Đầu Ra ACES 2 cho HDR 2000 nit, với dải màu Rec.2020"
 
 #. :src: View transform name from OCIO config
 msgctxt "Color Management"
@@ -208461,7 +208460,7 @@ msgstr "ACES 2.0 Rec.2100-PQ - HDR 4000 nits"
 
 #. :src: View transform description from OCIO config
 msgid "ACES 2 Output Transform for 4000 nit HDR, with Rec.2020 gamut"
-msgstr "Biến Đổi Đầu Ra ACES 2 cho HDR 4000 nit, với dải màu Rec.2020"
+msgstr "Biến Hóa Đầu Ra ACES 2 cho HDR 4000 nit, với dải màu Rec.2020"
 
 #. :src: Look name from OCIO config
 #. :src: Look name from OCIO view AgX
@@ -208540,7 +208539,7 @@ msgstr "Phong Cách Tương Phản Rất Mạnh"
 #. :src: Look description from OCIO view AgX
 #. :src: Look description from OCIO view False Color
 msgid "A High Contrast Look"
-msgstr "Độ Tương Phản Cao"
+msgstr "Phong Cách Tương Phản Cao"
 
 #. :src: Look description from OCIO view AgX
 #. :src: Look description from OCIO view False Color
@@ -208594,8 +208593,8 @@ msgid ""
 "Filmic view transform for sRGB.\n"
 "May be used to convert backplates or matte paintings to the working space."
 msgstr ""
-"Biến đổi góc nhìn theo phong cách điện ảnh cho sRGB.\n"
-"Có thể được sử dụng để chuyển đổi các hình nền hoặc tranh phông nền sang không gian làm việc."
+"Biến hóa góc nhìn Filmic cho sRGB.\n"
+"Có thể được sử dụng để chuyển đổi các hình nền hoặc tranh nền sang không gian làm việc."
 
 #. :src: Colorspace family from OCIO config
 msgctxt "Color Management"
@@ -208607,7 +208606,7 @@ msgid ""
 "AgX view transform for sRGB.\n"
 "May be used to convert backplates or matte paintings to the working space."
 msgstr ""
-"Biến đổi hiển thị AgX cho sRGB.\n"
+"Biến hóa góc nhìn AgX cho sRGB.\n"
 "Có thể được sử dụng để chuyển đổi các hình nền hoặc tranh phông nền sang không gian làm việc."
 
 #. :src: Colorspace description from OCIO config
@@ -208615,7 +208614,7 @@ msgid ""
 "ACES 1.3 view transform for sRGB.\n"
 "May be used to convert backplates or matte paintings to the working space."
 msgstr ""
-"Biến đổi hiển thị ACES 1.3 cho sRGB.\n"
+"Biến hóa góc nhìn ACES 1.3 cho sRGB.\n"
 "Có thể được sử dụng để chuyển đổi hình nền hoặc tranh nền sang không gian làm việc."
 
 #. :src: Colorspace description from OCIO config
@@ -208623,7 +208622,7 @@ msgid ""
 "ACES 2.0 view transform for sRGB.\n"
 "May be used to convert backplates or matte paintings to the working space."
 msgstr ""
-"Biến đổi hiển thị ACES 2.0 cho sRGB.\n"
+"Biến hóa góc nhìn ACES 2.0 cho sRGB.\n"
 "Có thể được sử dụng để chuyển đổi các hình nền hoặc tranh phông nền sang không gian làm việc."
 
 #. :src: Colorspace description from OCIO config
@@ -208631,7 +208630,7 @@ msgid ""
 "Khronos PBR Neutral view transform for sRGB.\n"
 "May be used to convert backplates or matte paintings to the working space."
 msgstr ""
-"Biến đổi góc nhìn trung tính PBR của Khronos cho sRGB.\n"
+"Biến hóa góc nhìn trung tính PBR của Khronos cho sRGB.\n"
 "Có thể được sử dụng để chuyển đổi các hình nền hoặc tranh nền sang không gian làm việc."
 
 #. :src: Colorspace description from OCIO config
@@ -208640,7 +208639,7 @@ msgid ""
 "For use with scene-referred textures."
 msgstr ""
 "Adobe RGB Tuyến Tính (1998) với điểm trắng D65.\n"
-"Sử dụng cho các kết cấu tham chiếu cảnh."
+"Sử dụng cho các chất liệu quy chiếu theo cảnh."
 
 #. :src: Colorspace family from OCIO config
 msgctxt "Color Management"
@@ -208702,8 +208701,8 @@ msgid ""
 "1.8 gamma-encoded Rec.709 with illuminant D65 white point.\n"
 "For use with scene-referred textures."
 msgstr ""
-"1.8 Rec.709 được mã hóa theo hàm gamma với điểm trắng D65.\n"
-"Sử dụng cho các kết cấu tham chiếu cảnh."
+"Rec.709 được mã hóa theo hàm gamma 1.8 với điểm trắng D65.\n"
+"Sử dụng cho các chất liệu quy chiếu theo cảnh."
 
 #. :src: Colorspace family from OCIO config
 msgctxt "Color Management"
@@ -208715,15 +208714,15 @@ msgid ""
 "2.2 gamma-encoded Rec.709 with illuminant D65 white point.\n"
 "For use with scene-referred textures."
 msgstr ""
-"2.2 Rec.709 được mã hóa gamma với điểm trắng D65.\n"
-"Sử dụng cho các kết cấu tham chiếu theo cảnh."
+"Rec.709 được mã hóa gamma 2.2 với điểm trắng D65.\n"
+"Sử dụng cho các chất liệu quy chiếu theo cảnh."
 
 #. :src: Colorspace description from OCIO config
 msgid ""
 "2.4 gamma-encoded Rec.709 with illuminant D65 white point.\n"
 "For use with scene-referred textures."
 msgstr ""
-"2.4 Rec.709 mã hóa gamma với điểm trắng D65.\n"
+"Rec.709 mã hóa gamma 2.4 với điểm trắng D65.\n"
 "Sử dụng cho các chất liệu quy chiếu theo cảnh."
 
 #. :src: Colorspace name from OCIO config
@@ -208744,8 +208743,8 @@ msgid ""
 "2.2 gamma-encoded Adobe RGB (1998) with illuminant D65 white point.\n"
 "For use with scene-referred textures."
 msgstr ""
-"2.2 Adobe RGB (1998) được mã hóa gamma với điểm trắng D65.\n"
-"Sử dụng cho các kết cấu tham chiếu cảnh."
+"Adobe RGB (1998) được mã hóa gamma 2.2 với điểm trắng D65.\n"
+"Sử dụng cho các chất liệu quy chiếu theo cảnh."
 
 #. :src: Colorspace name from OCIO config
 msgctxt "Color Management"
@@ -208765,7 +208764,7 @@ msgid ""
 "2.2 gamma-encoded AP1 with ACES white point.\n"
 "For use with scene-referred textures."
 msgstr ""
-"2.2 AP1 được mã hóa gamma với điểm trắng ACES.\n"
+"AP1 được mã hóa gamma 2.2 với điểm trắng ACES.\n"
 "Sử dụng cho các chất liệu quy chiếu theo cảnh."
 
 #. :src: Colorspace name from OCIO config
@@ -208841,7 +208840,7 @@ msgstr "Giới hạn độ sâu trong phạm vi cắt của máy quay phim"
 #. :src: Socket description from node group 3D to Screen Space, file compositing_nodes_essentials.blend
 #. :src: Socket description from node group 3D to Screen Space, file geometry_nodes_essentials.blend
 msgid "Depth in scene units. Same as depth pass"
-msgstr "Độ sâu tính bằng đơn vị cảnh. Tương tự như lớp độ sâu"
+msgstr "Độ sâu tính bằng đơn vị cảnh. Tương tự như lượt độ sâu"
 
 #. :src: Socket description from node group 3D to Screen Space, file compositing_nodes_essentials.blend
 #. :src: Socket description from node group 3D to Screen Space, file geometry_nodes_essentials.blend
@@ -208851,7 +208850,7 @@ msgstr "Tọa độ 2D trong khoảng [0, 1] trong không gian màn hình"
 #. :src: Socket description from node group 3D to Screen Space, file compositing_nodes_essentials.blend
 #. :src: Socket description from node group 3D to Screen Space, file geometry_nodes_essentials.blend
 msgid "Input 3D coordinates in world space"
-msgstr "Nhập tọa độ 3D trong không gian thế giới"
+msgstr "Tọa độ 3D đầu vào trong không gian thế giới"
 
 #. :src: Asset name from file compositing_nodes_essentials.blend
 msgid "Chromatic Aberration"
@@ -208867,7 +208866,7 @@ msgstr "Hướng của hiệu ứng quang sai"
 
 #. :src: Socket description from node group Chromatic Aberration, file compositing_nodes_essentials.blend
 msgid "The position the transformations pivot around, in normalized coordinates. 0 means the lower left corner and 1 means the upper right corner of the image."
-msgstr "Vị trí mà các phép biến đổi xoay quanh, trong hệ tọa độ chuẩn hóa. Giá trị 0 tương ứng với góc dưới bên trái và giá trị 1 tương ứng với góc trên bên phải của hình ảnh."
+msgstr "Vị trí mà các phép biến hóa xoay quanh, trong hệ tọa độ chuẩn hóa. Giá trị 0 tương ứng với góc dưới bên trái và giá trị 1 tương ứng với góc trên bên phải của hình ảnh."
 
 #. :src: Socket description from node group Chromatic Aberration, file compositing_nodes_essentials.blend
 msgid "The intensity of the aberration effect"
@@ -209060,7 +209059,7 @@ msgstr "Độ phong phú màu sắc của nhiễu"
 
 #. :src: Socket description from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "Halation-style softening: edges \"bleed\" and become smoother, adds bloom and noise that is somewhat pattern-aware"
-msgstr "Làm mềm theo phong cách Halation: các cạnh \"tràn ra\" và trở nên mịn màng hơn, thêm hiệu ứng lóa và nhiễu có tính đến mô hình nhất định"
+msgstr "Làm mềm theo kiểu quầng sáng phim: các đường biên bị \"rò rỉ\" và trở nên mềm mại hơn, bổ sung hiệu ứng ánh sáng tỏa lan và nhiễu có xét đến cấu trúc mẫu ở một mức độ nhất định"
 
 #. :src: Socket name from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "Texture Scale"
@@ -209076,7 +209075,7 @@ msgstr "Phát Sóng 16 mm"
 
 #. :src: Menu item description from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "Very average film, slightly harsh but good contrast"
-msgstr "Một bộ phim khá bình thường, hơi gắt nhưng độ tương phản tốt"
+msgstr "Một loại phim khá bình thường, hơi gắt nhưng độ tương phản tốt"
 
 #. :src: Menu item name from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "16 mm Indie Cinema"
@@ -209144,7 +209143,7 @@ msgstr "Cài đặt do người dùng định nghĩa. Hãy cẩn thận."
 
 #. :src: Menu item name from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "Custom Style"
-msgstr "Tùy Chỉnh Mẫu"
+msgstr "Kiểu Tùy Chỉnh"
 
 #. :src: Menu item name from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "Home Movie"
@@ -209156,7 +209155,7 @@ msgstr "Nhiếp Ảnh Chuyên Nghiệp"
 
 #. :src: Menu item name from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "Studio Broadcast"
-msgstr "Studio Broadcast"
+msgstr "Truyền Hình Trường Quay"
 
 #. :src: Menu item name from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "Super 35 mm"
@@ -209237,7 +209236,7 @@ msgstr "Chuyển đổi tọa độ từ màn hình sang không gian 3D"
 #. :src: Socket description from node group Screen to 3D Space, file compositing_nodes_essentials.blend
 #. :src: Socket description from node group Screen to 3D Space, file geometry_nodes_essentials.blend
 msgid "Depth from camera in scene units. Same as depth pass"
-msgstr "Độ sâu tính từ máy quay phim theo đơn vị cảnh. Tương tự như lớp độ sâu"
+msgstr "Độ sâu tính từ máy quay phim theo đơn vị cảnh. Tương tự như lượt độ sâu"
 
 #. :src: Socket description from node group Screen to 3D Space, file compositing_nodes_essentials.blend
 #. :src: Socket description from node group Screen to 3D Space, file geometry_nodes_essentials.blend
@@ -209332,7 +209331,7 @@ msgstr "Điều chỉnh sự chuyển tiếp giữa điểm nhấn và vùng t�
 #. :src: Asset name from file compositing_nodes_essentials.blend
 #. :src: Asset name from file geometry_nodes_essentials.blend
 msgid "Transform and Project"
-msgstr "Biến Đổi và Chiếu"
+msgstr "Biến Hóa và Phóng Chiếu"
 
 #. :src: Asset description from file compositing_nodes_essentials.blend
 #. :src: Asset description from file geometry_nodes_essentials.blend
@@ -209441,7 +209440,7 @@ msgstr "Động Lực Học Vải (Thử Nghiệm)"
 
 #. :src: Asset description from file geometry_nodes_dynamics_assets.blend
 msgid "Simulate dynamic cloth behavior on mesh geometry"
-msgstr "Mô phỏng hành vi động của vải trên hình học lưới"
+msgstr "Mô phỏng hành vi động của vải trên hình học khung lưới"
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
@@ -209505,7 +209504,7 @@ msgstr "Bộ Sưu Tập các Bộ Tác Động"
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
 msgid "A collection containing effectors for the simulation. This includes e.g. forces, colliders and custom effectors."
-msgstr "Một tập hợp chứa các bộ tác động cho mô phỏng, bao gồm ví dụ như lực, vật va chạm và các bộ tác động tùy chỉnh."
+msgstr "Một bộ sưu tập chứa các bộ tác động cho mô phỏng, bao gồm ví dụ như lực, vật va chạm và các bộ tác động tùy chỉnh."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 msgid "Extra Sim Attributes"
@@ -209641,7 +209640,7 @@ msgstr "Vật Va Chạm"
 
 #. :src: Asset description from file geometry_nodes_dynamics_assets.blend
 msgid "Set up a mesh as an external colliider"
-msgstr "Thiết lập lưới làm bộ va chạm bên ngoài"
+msgstr "Thiết lập khung lưới làm bộ va chạm bên ngoài"
 
 #. :src: Socket description from node group Collider, file geometry_nodes_dynamics_assets.blend
 msgid "If true, the simulated geometry should stay within the mesh instead of it being pushed out of it."
@@ -209657,7 +209656,7 @@ msgstr "Cài đặt gỡ lỗi."
 
 #. :src: Socket description from node group Collider, file geometry_nodes_dynamics_assets.blend
 msgid "Whether the collider geometry is changing."
-msgstr "Hình học của collider có đang thay đổi hay không."
+msgstr "Hình học của vật va chạm có đang thay đổi hay không."
 
 #. :src: Socket name from node group Collider, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
@@ -209688,7 +209687,7 @@ msgstr "Hệ số ma sát cho bộ va chạm này."
 
 #. :src: Socket description from node group Collider, file geometry_nodes_dynamics_assets.blend
 msgid "Additional margin around the collider to prevent penetration."
-msgstr "Thêm khoảng trống xung quanh collider để ngăn chặn hiện tượng xuyên qua."
+msgstr "Khoảng đệm bổ sung chung quanh vật va chạm để ngăn chặn sự đâm xuyên."
 
 #. :src: Socket description from node group Collider, file geometry_nodes_dynamics_assets.blend
 msgid "Increasing softness allows some penetration."
@@ -209895,7 +209894,7 @@ msgstr "Tạo hiệu ứng tùy chỉnh trên hình học trong quá trình mô 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Custom Force, file geometry_nodes_dynamics_assets.blend
 msgid "A bundle containing all information about this effector."
-msgstr "Một gói chứa toàn bộ thông tin về bộ tác động này."
+msgstr "Một gói dữ liệu chứa toàn bộ thông tin về bộ tác động này."
 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Comma-separated list of tags this effector should apply to."
@@ -209939,7 +209938,7 @@ msgstr "Thực thi bộ tác động tại một giai đoạn tùy chỉnh đư�
 
 #. :src: Menu item description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Evaluate the effector at the default stage."
-msgstr "Đánh giá bộ tác động ở giai đoạn mặc định."
+msgstr "Thực thi bộ tác động ở giai đoạn mặc định."
 
 #. :src: Menu item description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "A geometry effector evaluates a closure on each geometry individually, while taking some filter into account."
@@ -209951,7 +209950,7 @@ msgstr "Sau Khi Giải"
 
 #. :src: Menu item description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Evaluate the effector after the solver ran."
-msgstr "Đánh giá bộ tác động sau khi bộ giải nghiệm chạy xong."
+msgstr "Tính toán bộ tác động sau khi bộ giải nghiệm đã hoàn tất thao tác."
 
 #. :src: Menu item name from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Pre-Simulation"
@@ -210019,7 +210018,7 @@ msgstr "Cài đặt không gian hình học."
 
 #. :src: Socket description from node group Custom Force, file geometry_nodes_dynamics_assets.blend
 msgid "The space the geometry is transformed to before the field is evaluated."
-msgstr "Không gian mà hình học được biến đổi đến trước khi trường được đánh giá."
+msgstr "Không gian mà hình học được biến hóa đến trước khi trường được đánh giá."
 
 #. :src: Socket description from node group Custom Force, file geometry_nodes_dynamics_assets.blend
 msgid "How the force field is defined."
@@ -210208,7 +210207,7 @@ msgstr "Gói dữ liệu chứa một hoặc nhiều bộ tác động."
 
 #. :src: Socket description from node group Set Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Name of the effector in the geometry bundle."
-msgstr "Tên của bộ tác động trong gói hình học."
+msgstr "Tên của bộ tác động trong gói dữ liệu hình học."
 
 #. :src: Asset description from file geometry_nodes_essentials.blend
 msgid "Create copies of the geometry with different methods of cumulative offset"
@@ -210290,7 +210289,7 @@ msgstr "Xoay Chiều Cục Bộ"
 
 #. :src: Socket description from node group Array, file geometry_nodes_essentials.blend
 msgid "Local rotation of the instances to tune the rotation alignment"
-msgstr "Xoay cục bộ các bản sao để điều chỉnh sự căn chỉnh xoay"
+msgstr "Xoay chiều cục bộ các thực thể để điều chỉnh sự căn chỉnh về xoay chiều"
 
 #. :src: Socket description from node group Array, file geometry_nodes_essentials.blend
 msgid "Merge overlapping points by their distance. (Realize Instances must be enabled)."
@@ -210362,7 +210361,7 @@ msgstr "Thay đổi tỷ lệ các bản sao một cách ngẫu nhiên theo từ
 #. :src: Socket name from node group Array, file geometry_nodes_essentials.blend
 #. :src: Socket name from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Randomize Scale Axes"
-msgstr "Các Trục Ngẫu Nhiên Hóa Tỷ Lệ"
+msgstr "Ngẫu Nhiên Hóa Tỷ Lệ theo Trục"
 
 #. :src: Socket description from node group Array, file geometry_nodes_essentials.blend
 #. :src: Socket description from node group Randomize Transforms, file geometry_nodes_essentials.blend
@@ -210591,7 +210590,7 @@ msgstr "Độ Phân Giải của Tiết Diện"
 
 #. :src: Socket description from node group Curve to Tube, file geometry_nodes_essentials.blend
 msgid "Number of points on the profile circle. Also defines the round cap resolution."
-msgstr "Số điểm trên đường tròn định hình. Đồng thời xác định độ phân giải của đầu tròn."
+msgstr "Số điểm trên đường tròn tiết diện. Đồng thời xác định độ phân giải của nắp tròn."
 
 #. :src: Socket name from node group Curve to Tube, file geometry_nodes_essentials.blend
 msgid "Resample"
@@ -210659,7 +210658,7 @@ msgstr "Tham Số U của Ánh Xạ UV"
 
 #. :src: Socket description from node group Curve to Tube, file geometry_nodes_essentials.blend
 msgid "Method to generate the map's X coordinate along the main curve"
-msgstr "Phương pháp tạo tọa độ X của bản đồ dọc theo đường cong chính"
+msgstr "Phương pháp tạo tọa độ X của ánh xạ dọc theo đường cong chính"
 
 #. :src: Socket name from node group Curve to Tube, file geometry_nodes_essentials.blend
 msgid "UV Map Parameter V"
@@ -210765,7 +210764,7 @@ msgstr "Véc-tơ chỉ hướng dọc phân giác góc giữa cạnh trước v�
 
 #. :src: Socket description from node group Face Corner Angle, file geometry_nodes_essentials.blend
 msgid "Angle between the next and previous edge of a face corner within the face"
-msgstr "Góc giữa cạnh tiếp theo và cạnh trước đó của một góc mặt trong mặt phẳng"
+msgstr "Góc giữa cạnh kế tiếp và cạnh trước đó tại một góc mặt, tính về phía bên trong mặt"
 
 #. :src: Asset name from file geometry_nodes_essentials.blend
 msgid "Geometry Input"
@@ -210777,7 +210776,7 @@ msgstr "Lấy hình học tham chiếu làm đầu vào"
 
 #. :src: Socket description from node group Geometry Input, file geometry_nodes_essentials.blend
 msgid "Input the geometry as an instance. (Further processing might require non-instance geometry)."
-msgstr "Nhập hình học dưới dạng bản sao. (Các bước xử lý tiếp theo có thể yêu cầu hình học không phải bản sao)."
+msgstr "Nhập hình học dưới dạng thực thể. (Các bước xử lý tiếp theo có thể yêu cầu hình học phi thực thể)."
 
 #. :src: Socket description from node group Geometry Input, file geometry_nodes_essentials.blend
 msgid "Collection to use as the input geometry"
@@ -210809,11 +210808,11 @@ msgstr "Tạo bản sao của hình học tham chiếu trên các phần tử h�
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Rotate instances based on the shape of the input geometry"
-msgstr "Xoay các bản sao dựa trên hình dạng của hình học đầu vào"
+msgstr "Xoay các thực thể dựa trên hình dạng của hình học đầu vào"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Instance geometry collection"
-msgstr "Tập hợp cung cấp hình học thực thể"
+msgstr "Bộ sưu tập cung cấp hình học thực thể"
 
 #. :src: Socket name from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Corner Offset"
@@ -210821,19 +210820,19 @@ msgstr "Dịch Chuyển Góc"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Offset the instances on face corners into their respective face"
-msgstr "Di chuyển các đối tượng nằm ở các góc mặt vào các mặt tương ứng"
+msgstr "Di chuyển các thực thể nằm ở các góc mặt vào các mặt tương ứng"
 
 #. :src: Socket name from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Corner Offset Distance"
-msgstr "Khoảng Cách Dịch Chuyển"
+msgstr "Khoảng Cách Dịch Chuyển Góc"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Distance to offset the instances from the face corner"
-msgstr "Khoảng cách để dịch chuyển các đối tượng ra khỏi góc mặt"
+msgstr "Khoảng cách để dịch chuyển các thực thể ra khỏi góc mặt"
 
 #. :src: Socket name from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Corner Offset Factor"
-msgstr "Hệ Số Dịch Chuyển"
+msgstr "Hệ Số Dịch Chuyển Góc"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Move the instances towards the face center"
@@ -210892,11 +210891,11 @@ msgstr "Duy Trì Bề Mặt"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Keep the original input geometry and join it with the instance geometry"
-msgstr "Giữ nguyên hình học đầu vào ban đầu và ghép nó với hình học của bản sao"
+msgstr "Giữ nguyên hình học đầu vào ban đầu và ghép nó với hình học của thực thể"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Specify which elements to use for instancing. (Floating point values result in a random selection.)"
-msgstr "Chỉ định các phần tử cần sử dụng để tạo bản sao. (Các giá trị số thập phân sẽ dẫn đến việc chọn ngẫu nhiên.)"
+msgstr "Chỉ định các phần tử cần sử dụng để thực thể hóa. (Các giá trị số thập phân sẽ dẫn đến việc lựa chọn ngẫu nhiên.)"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Instance geometry object"
@@ -210905,7 +210904,7 @@ msgstr "Đối tượng hình học thực thể"
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Choose child instances for each element instead of instancing the entire geometry"
-msgstr "Chọn các bản sao con cho từng phần tử thay vì tạo bản sao cho toàn bộ hình học"
+msgstr "Chọn các thực thể con cho từng phần tử thay vì thực thể hóa toàn bộ hình học"
 
 #. :src: Socket name from node group Instance on Elements, file geometry_nodes_essentials.blend
 #. :src: Socket name from node group Scatter on Surface, file geometry_nodes_essentials.blend
@@ -210927,7 +210926,7 @@ msgstr "Tỷ Lệ Hóa theo Kích Thước Mặt"
 
 #. :src: Socket description from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Scale the instances based on the face area of the input geometry"
-msgstr "Thay đổi tỷ lệ các bản sao dựa trên diện tích mặt của hình học đầu vào"
+msgstr "Thay đổi tỷ lệ các thực thể dựa trên diện tích mặt của hình học đầu vào"
 
 #. :src: Socket name from node group Instance on Elements, file geometry_nodes_essentials.blend
 msgid "Scale by Face Area Multiplier"
@@ -211073,11 +211072,11 @@ msgstr "Đảo Lật"
 #. :src: Socket description from node group Randomize Transforms, file geometry_nodes_essentials.blend
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Flip a fraction of instances along individual axes"
-msgstr "Lật một phần các bản sao dọc theo từng trục"
+msgstr "Lật một phần các thực thể dọc theo từng trục"
 
 #. :src: Socket description from node group Randomize Transforms, file geometry_nodes_essentials.blend
 msgid "Randomize instance transforms in their individual local space"
-msgstr "Xáo trộn các phép biến đổi của các bản sao trong không gian cục bộ riêng của từng bản sao"
+msgstr "Xáo trộn các phép biến hóa của các thực thể trong không gian cục bộ riêng của từng thực thể"
 
 #. :src: Socket description from node group Randomize Transforms, file geometry_nodes_essentials.blend
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
@@ -211087,7 +211086,7 @@ msgstr "Dịch chuyển các thực thể một cách ngẫu nhiên"
 #. :src: Socket description from node group Randomize Transforms, file geometry_nodes_essentials.blend
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Rotate the instances randomly"
-msgstr "Xoay các bản sao một cách ngẫu nhiên"
+msgstr "Xoay các thực thể một cách ngẫu nhiên"
 
 #. :src: Socket description from node group Randomize Transforms, file geometry_nodes_essentials.blend
 msgid "Scale the instances randomly"
@@ -211127,7 +211126,7 @@ msgstr "Số lượng thực thể phân tán rải rác chính xác trước kh
 
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Collection providing the instance geometry used for scattering"
-msgstr "Tập hợp cung cấp hình học thực thể sử dụng cho quá trình phân tán rải rác"
+msgstr "Bộ sưu tập cung cấp hình học thực thể sử dụng cho quá trình phân tán rải rác"
 
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Amount of scattered instances per unit squared"
@@ -211143,7 +211142,7 @@ msgstr "Phương pháp xác định số lượng các thực thể phân tán r
 
 #. :src: Socket name from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Distribution Mask"
-msgstr "Màn Chắn Phân Bổ"
+msgstr "Màn Chắn Lọc Phân Bổ"
 
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Mask to multiply the density by"
@@ -211151,7 +211150,7 @@ msgstr "Màn chắn để nhân mật độ lên"
 
 #. :src: Socket name from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Image Mask"
-msgstr "Màn Chắn Hình Ảnh"
+msgstr "Màn Chắn Lọc Hình Ảnh"
 
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Grayscale image texture used to remove scattered instances"
@@ -211179,7 +211178,7 @@ msgstr "Giữ nguyên hình học đầu vào ban đầu và kết hợp nó v�
 
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Additional masking applied after the initial scattering of instances"
-msgstr "Áp dụng thêm chắn lọc sau khi phân tán các thực thể khởi đầu"
+msgstr "Áp dụng thêm chắn lọc sau lần phân tán các thực thể ban đầu"
 
 #. :src: Socket description from node group Scatter on Surface, file geometry_nodes_essentials.blend
 msgid "Mesh on whose faces to scatter on"
@@ -211255,7 +211254,7 @@ msgstr "Làm mịn các phần kết nối của một hình học"
 
 #. :src: Socket description from node group Smooth Geometry, file geometry_nodes_essentials.blend
 msgid "How many times to repeat the smoothing step"
-msgstr "Số lần lặp lại bộ lọc là bao nhiêu"
+msgstr "Số lần lặp lại bước làm mịn"
 
 #. :src: Asset name from file geometry_nodes_essentials.blend
 msgid "Smooth by Angle"
@@ -211363,7 +211362,7 @@ msgstr "Đính Đường Cong Tóc lên Bề Mặt"
 
 #. :src: Asset description from file procedural_hair_node_assets.blend
 msgid "Attaches hair curves to a surface mesh"
-msgstr "Đính đường cong tóc lên một bề mặt"
+msgstr "Đính đường cong tóc lên một khung lưới bề mặt"
 
 #. :src: Socket name from node group Attach Hair Curves to Surface, file procedural_hair_node_assets.blend
 msgid "Align to Surface Normal"
@@ -211600,7 +211599,7 @@ msgstr "Tỷ lệ phần trăm dọc theo mỗi đường cong để pha trộn 
 #. :src: Socket name from node group Clump Hair Curves, file procedural_hair_node_assets.blend
 #. :src: Socket name from node group Curl Hair Curves, file procedural_hair_node_assets.blend
 msgid "Existing Guide Map"
-msgstr "Bản Đồ Hướng Dẫn Hiện Có"
+msgstr "Ánh Xạ Dẫn Hướng Hiện Có"
 
 #. :src: Socket description from node group Braid Hair Curves, file procedural_hair_node_assets.blend
 #. :src: Socket description from node group Clump Hair Curves, file procedural_hair_node_assets.blend
@@ -211707,7 +211706,7 @@ msgstr "Chắn Lọc Hướng Dẫn"
 #. :src: Socket description from node group Create Guide Index Map, file procedural_hair_node_assets.blend
 #. :src: Socket description from node group Curl Hair Curves, file procedural_hair_node_assets.blend
 msgid "Mask for which curves are eligible to be selected as guides"
-msgstr "Màn chắn làm cho các đường cong có đủ điều kiện để được lựa chọn làm hướng dẫn"
+msgstr "Màn chắn lọc xác định những đường cong nào đủ điều kiện để được lựa chọn làm dẫn hướng"
 
 #. :src: Socket name from node group Braid Hair Curves, file procedural_hair_node_assets.blend
 msgid "Hair Tie"
@@ -211754,7 +211753,7 @@ msgstr "Hình dạng bán kính bím tóc dọc theo mỗi đường cong"
 
 #. :src: Socket name from node group Braid Hair Curves, file procedural_hair_node_assets.blend
 msgid "Shape Asymmetry"
-msgstr "Hình Dạng Phi Đối Xứng"
+msgstr "Mức Phi Đối Xứng của Hình Dạng"
 
 #. :src: Socket description from node group Braid Hair Curves, file procedural_hair_node_assets.blend
 msgid "Asymmetry of the shape adjustment of the strand thickness"
@@ -211924,7 +211923,7 @@ msgstr "Véctơ Dời Hình"
 
 #. :src: Socket description from node group Displace Hair Curves, file procedural_hair_node_assets.blend
 msgid "Vector for displacement"
-msgstr "Vector cho sự dời hình"
+msgstr "Véctơ cho sự dời hình"
 
 #. :src: Socket description from node group Displace Hair Curves, file procedural_hair_node_assets.blend
 msgid "Factor to scale overall displacement"
@@ -212027,7 +212026,7 @@ msgstr "Hệ số khoảng cách tổng thể cho sự biến dạng"
 
 #. :src: Socket description from node group Frizz Hair Curves, file procedural_hair_node_assets.blend
 msgid "Vector by which each point was offset during deformation"
-msgstr "Vector mà mỗi điểm được dịch chuyển đi trong quá trình biến dạng"
+msgstr "Véctơ mà mỗi điểm được dịch chuyển đi trong quá trình biến dạng"
 
 #. :src: Asset name from file procedural_hair_node_assets.blend
 msgid "Generate Hair Curves"
@@ -212258,7 +212257,7 @@ msgstr "Chiều Sâu Cuộn"
 
 #. :src: Socket description from node group Roll Hair Curves, file procedural_hair_node_assets.blend
 msgid "Depth offset of the roll"
-msgstr "Độ sâu của cuộn"
+msgstr "Độ dịch chuyển theo chiều sâu của vòng cuộn"
 
 #. :src: Socket name from node group Roll Hair Curves, file procedural_hair_node_assets.blend
 msgid "Roll Direction"
@@ -212362,7 +212361,7 @@ msgstr "Co-Bọc Đường Cong Tóc"
 
 #. :src: Asset description from file procedural_hair_node_assets.blend
 msgid "Shrinkwraps hair curves to a mesh surface from below and optionally from above"
-msgstr "Co-bọc các đường cong tóc thành bề mặt khung lưới từ bên dưới và từ bên trên nếu muốn"
+msgstr "Co-bọc các đường cong tóc lên bề mặt khung lưới từ bên dưới và từ bên trên nếu muốn"
 
 #. :src: Socket description from node group Shrinkwrap Hair Curves, file procedural_hair_node_assets.blend
 msgid "Blend shrinkwrap for points above the surface"
