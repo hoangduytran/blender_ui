@@ -121651,7 +121651,7 @@ msgstr "Trong chế độ dao cắt hình hộp, lấp kín các khoảng trốn
 #. :src: bpy.types.SEQUENCER_OT_box_blade.type
 #. :src: bpy.types.SEQUENCER_OT_split.type
 msgid "The type of split operation to perform on strips"
-msgstr "Loại thao tác tách phân sẽ thi hành trên các dải"
+msgstr "Kiểu cắt dải cần thực hiện: cắt hờ hoặc cắt thẳng"
 
 #. :src: bpy.types.SEQUENCER_OT_change_effect_type
 msgctxt "Operator"
@@ -123045,7 +123045,7 @@ msgstr "Hợp nhất toàn bộ các kênh âm thanh thành một kênh"
 
 #. :src: bpy.types.SEQUENCER_OT_split
 msgid "Split the selected strips in two"
-msgstr "Tách phân các dải được chọn ra thành hai"
+msgstr "Cắt các dải đã chọn thành hai phần"
 
 #. :src: bpy.types.SEQUENCER_OT_split.channel
 msgid "Channel in which strip will be cut"
@@ -123061,7 +123061,7 @@ msgstr "Thực hiện cắt ngay cả khi dải không được chọn, duy trì
 
 #. :src: bpy.types.SEQUENCER_OT_split.side
 msgid "The side that remains selected after splitting"
-msgstr "Bên sẽ được giữ lại ở trạng thái được chọn sau khi tách phân ra"
+msgstr "Phía vẫn được chọn sau khi cắt"
 
 #. :src: bpy.types.SEQUENCER_OT_split.use_cursor_position
 msgid "Split at position of the cursor instead of current frame"
@@ -172580,12 +172580,12 @@ msgstr "Xóa Khoảng Cách Trống (Toàn Bộ)"
 #: scripts/startup/bl_ui/space_sequencer.py:1351
 msgctxt "Sequence"
 msgid "Split"
-msgstr "Tách Phân"
+msgstr "Cắt Hờ"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1168
 msgctxt "Sequence"
 msgid "Hold Split"
-msgstr "Tách Phân có Duy Trì"
+msgstr "Cắt Thẳng"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1230
 #: scripts/startup/bl_ui/space_sequencer.py:1424
@@ -209014,3 +209014,8 @@ msgstr "Đổi tỷ lệ đồng đều mỗi đường cong để đạt đư�
 msgid "Distance from the ground plane"
 msgstr "Khoảng cách từ mặt phẳng nền"
 
+
+#: scripts/startup/bl_ui/space_sequencer.py:1173
+msgctxt "Sequence"
+msgid "Hard Split"
+msgstr "Cắt Thẳng"

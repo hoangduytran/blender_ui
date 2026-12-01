@@ -102947,7 +102947,7 @@ msgstr "Hợp nhất toàn bộ các kênh âm thanh thành một kênh"
 
 #. :src: bpy.types.SEQUENCER_OT_split
 msgid "Split the selected strips in two"
-msgstr "Tách phân các dải được chọn ra thành hai"
+msgstr "Cắt các dải đã chọn thành hai phần"
 
 #. :src: bpy.types.SEQUENCER_OT_split.channel
 msgid "Channel in which strip will be cut"
@@ -102967,11 +102967,11 @@ msgstr "Thực hiện cắt kể cả khi dải chưa được chọn, giữ ngu
 
 #. :src: bpy.types.SEQUENCER_OT_split.side
 msgid "The side that remains selected after splitting"
-msgstr "Bên sẽ được giữ lại ở trạng thái được chọn sau khi tách phân ra"
+msgstr "Phía vẫn được chọn sau khi cắt"
 
 #. :src: bpy.types.SEQUENCER_OT_split.type
 msgid "The type of split operation to perform on strips"
-msgstr "Loại thao tác tách phân sẽ thi hành trên các dải"
+msgstr "Kiểu cắt dải cần thực hiện: cắt hờ hoặc cắt thẳng"
 
 #. :src: bpy.types.SEQUENCER_OT_split.use_cursor_position
 msgid "Use Cursor Position"
@@ -142926,7 +142926,7 @@ msgstr "Kích Hoạt các Dải Chưa Chọn"
 #: scripts/startup/bl_ui/space_sequencer.py:936
 msgctxt "Operator"
 msgid "Hold Split"
-msgstr "Cắt Cứng"
+msgstr "Cắt Thẳng"
 
 #: scripts/startup/bl_ui/space_sequencer.py:1036
 msgctxt "Operator"
