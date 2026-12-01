@@ -20,6 +20,7 @@ Xem số phiên bản trong **Help → About Blender** hoặc trên màn hình c
 | 4.5 LTS | `4.5` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/4.5-LTS/blender.mo) |
 | 5.2 | `5.2` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/5.2/blender.mo) |
 | 5.3 | `5.3` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/5.3/blender.mo) |
+| 5.4 Alpha | `5.4` | [Tải blender.mo](https://raw.githubusercontent.com/hoangduytran/blender_ui/main/5.4/blender.mo) |
 
 Dùng tên thư mục phiên bản mà chính Blender đang chạy trả về. Ví dụ, 3.6.9 dùng `3.6` và 2.79b dùng `2.79`. Với bản thử nghiệm hoặc khi dùng cấu hình lưu động, mở **Python Console** trong Blender bằng **Shift+F4** rồi chạy:
 
