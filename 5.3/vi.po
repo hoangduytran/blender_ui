@@ -134381,7 +134381,7 @@ msgstr "Rigify Công Cụ Hoạt Họa"
 
 #. :src: bpy.types.VIEW3D_PT_stencil_projectpaint
 msgid "Stencil Mask"
-msgstr "Màn Chắn Lọc Khuôn In"
+msgstr "Khuôn In Chắn Lọc"
 
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'OBJECT', 'builtin.scale_cage'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'POSE', 'builtin.scale_cage'
@@ -157524,7 +157524,7 @@ msgstr "Hiển thị lớp vẽ lồng lựa chọn xương"
 #. :src: bpy.types.View3DOverlay.texture_paint_mode_opacity
 #. :src: bpy.types.View3DOverlay.vertex_paint_mode_opacity
 msgid "Stencil Mask Opacity"
-msgstr "Độ Đục của Khuôn-In Chắn Lọc"
+msgstr "Độ Đục của Khuôn In Chắn Lọc"
 
 #. :src: bpy.types.View3DOverlay.texture_paint_mode_opacity
 #. :src: bpy.types.View3DOverlay.vertex_paint_mode_opacity
@@ -186063,7 +186063,7 @@ msgstr " Chất Liệu (hoặc liên kết),"
 
 #: source/blender/editors/sculpt_paint/mesh/paint_image_proj.cc:6654
 msgid " Stencil,"
-msgstr " Khuôn Tô,"
+msgstr " Khuôn In,"
 
 #: source/blender/editors/sculpt_paint/mesh/paint_image_proj.cc:6397
 msgid "Image could not be found"
@@ -209027,3 +209027,7 @@ msgstr "Bộ lọc \"Duy Trực Tuyến\" đang được bật."
 #: source/blender/editors/asset/intern/asset_shelf_asset_view.cc:480
 msgid "\"Offline Only\" filter is enabled."
 msgstr "Bộ lọc \"Duy Ngoại Tuyến\" đang được bật."
+
+#: source/blender/editors/sculpt_paint/mesh/paint_image_ops_paint.cc:561
+msgid "Canvas image has more tiles than the stencil mask image. Canvas tiles without a corresponding mask tile will ignore the stencil mask."
+msgstr "Hình ảnh nền vẽ có nhiều ô hơn hình ảnh khuôn in chắn lọc. Các ô của nền vẽ không có ô chắn lọc tương ứng sẽ bỏ qua khuôn in chắn lọc."
