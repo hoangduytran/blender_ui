@@ -1142,7 +1142,7 @@ msgstr "Khe"
 
 #. :src: bpy.types.ActionChannelbag.slot
 msgid "The Slot that the Channelbag's animation data is for"
-msgstr "Khe Cắm nơi chứa dữ liệu hoạt họa của Túi Kênh (Channelbag)"
+msgstr "Khe mà dữ liệu hoạt họa của Túi Kênh (Channelbag) này dành cho"
 
 #. :src: bpy.types.ActionChannelbagFCurves
 msgid "Collection of F-Curves for a specific action slot, on a specific strip"
@@ -3367,11 +3367,11 @@ msgstr "Một con số nhằm xác định tập hợp con nào của Hành Đ�
 
 #. :src: bpy.types.AnimData.action_slot_handle_tweak_storage
 msgid "Tweak Mode Action Slot Storage"
-msgstr "Chế Độ Tinh Chỉnh: Kho Lưu Trữ Khe Hành Động"
+msgstr "Chế Độ Hiệu Chỉnh: Kho Lưu Trữ Khe Hành Động"
 
 #. :src: bpy.types.AnimData.action_slot_handle_tweak_storage
 msgid "Storage to temporarily hold the main action slot while in tweak mode"
-msgstr "Kho lưu trữ để tạm thời giữ khe hành động chính trong khi ở chế độ tinh chỉnh"
+msgstr "Kho lưu trữ để tạm thời giữ khe hành động chính trong khi ở chế độ hiệu chỉnh"
 
 #. :src: bpy.types.AnimData.action_suitable_slots
 #. :src: bpy.types.Action.slots
@@ -3384,11 +3384,11 @@ msgstr "Danh sách các khe trong khối dữ liệu hoạt họa này"
 
 #. :src: bpy.types.AnimData.action_tweak_storage
 msgid "Tweak Mode Action Storage"
-msgstr "Chế Độ Tinh Chỉnh: Kho Lưu Trữ Hành Động"
+msgstr "Chế Độ Hiệu Chỉnh: Kho Lưu Trữ Hành Động"
 
 #. :src: bpy.types.AnimData.action_tweak_storage
 msgid "Storage to temporarily hold the main action while in tweak mode"
-msgstr "Kho lưu trữ để tạm thời giữ hành động chính trong khi ở chế độ tinh chỉnh"
+msgstr "Kho lưu trữ để tạm thời giữ hành động chính trong khi ở chế độ hiệu chỉnh"
 
 #. :src: bpy.types.AnimData.drivers
 #. :src: bpy.types.AnimDataDrivers
@@ -3726,7 +3726,7 @@ msgstr "Hiển thị số khung hình của các Khung Khóa trên Đường Chu
 
 #. :src: bpy.types.AnimVizMotionPaths.type
 msgid "Paths Type"
-msgstr "Loại Đường Chuyển Động"
+msgstr "Thể Loại Đường Chuyển Động"
 
 #. :src: bpy.types.AnimVizMotionPaths.type
 msgid "Type of range to show for Motion Paths"
@@ -4458,7 +4458,7 @@ msgstr "Những không gian nằm trong khu vực này, cái đầu tiên là kh
 #. :src: bpy.types.Area.type
 #. :src: bpy.types.Area.ui_type
 msgid "Editor Type"
-msgstr "Loại Trình Biên Soạn"
+msgstr "Thể Loại Trình Biên Soạn"
 
 #. :src: bpy.types.Area.type
 #. :src: bpy.types.Area.ui_type
@@ -7000,7 +7000,7 @@ msgstr "Số nguyên 32-bit"
 #: source/blender/nodes/function/nodes/node_fn_input_bool.cc:20
 #: source/blender/nodes/geometry/nodes/node_geo_tool_selection.cc:12
 msgid "Boolean"
-msgstr "Bool"
+msgstr "Boolean"
 
 #. :src: bpy.types.Attribute.data_type:'BOOLEAN'
 #. :src: bpy.types.FunctionNodeRandomValue.data_type:'BOOLEAN'
@@ -9663,7 +9663,7 @@ msgstr "Nướng vào thuộc tính màu đang hoạt động trên các khung l
 #. :src: bpy.types.BakeSettings.type
 #. :src: bpy.types.CyclesRenderSettings.bake_type
 msgid "Bake Type"
-msgstr "Thể Loại Nướng"
+msgstr "Kiểu Nướng"
 
 #. :src: bpy.types.BakeSettings.type
 msgid "Choose shading information to bake into the image"
@@ -12363,7 +12363,7 @@ msgstr "Hiển thị xương như các đường 2D đơn giản với các dấ
 #. :src: bpy.types.Armature.display_type:'BBONE'
 #. :src: bpy.types.NLA_OT_bake.channel_types:'BBONE'
 msgid "B-Bone"
-msgstr "Xương Dẻo"
+msgstr "Xương-Dẻo"
 
 #. :src: bpy.types.Bone.display_type:'BBONE'
 #. :src: bpy.types.EditBone.display_type:'BBONE'
@@ -17236,7 +17236,7 @@ msgstr "Nhóm Điểm Đỉnh về Áp Suất"
 
 #. :src: bpy.types.ClothSettings.vertex_group_pressure
 msgid "Vertex Group for where to apply pressure. Zero weight means no pressure while a weight of one means full pressure. Faces with a vertex that has zero weight will be excluded from the volume calculation."
-msgstr "Nhóm Điểm Đỉnh cho nơi áp dụng áp lực. Trọng lượng 0 có nghĩa là không có áp lực, và trọng lượng 1 có nghĩa là lượng áp lực toàn phần. Các mặt với một điểm đỉnh có trọng lượng bằng 0 sẽ bị loại trừ ra khỏi phép toán tính thể tích."
+msgstr "Nhóm Điểm Đỉnh cho nơi áp dụng áp lực. Trọng số 0 có nghĩa là không có áp lực, và trọng số 1 có nghĩa là lượng áp lực toàn phần. Các mặt với một điểm đỉnh có trọng số bằng 0 sẽ bị loại trừ ra khỏi phép toán tính thể tích."
 
 #. :src: bpy.types.ClothSettings.vertex_group_shear_stiffness
 msgid "Shear Stiffness Vertex Group"
@@ -20652,7 +20652,7 @@ msgstr "Trước Bản Gốc (Thẳng Hàng)"
 
 #. :src: bpy.types.ActionConstraint.mix_mode:'BEFORE'
 msgid "Apply the action channels before the original transformation, as if applied to an imaginary parent in Aligned Inherit Scale mode. This effectively uses Full for location and Split Channels for rotation and scale."
-msgstr "Áp dụng các kênh hành động trước khi thực hiện biến hóa gốc, như thể áp dụng cho một phụ huynh tưởng tượng trong chế độ Thừa Kế Tỷ Lệ Căn Chỉnh. Việc làm này hệ quả như sử dụng chế độ Hoàn Toàn cho vị trí và Tách Phân Kênh đối với xoay chiều và đổi tỉ lệ."
+msgstr "Áp dụng các kênh hành động trước khi thực hiện biến hóa gốc, như thể áp dụng cho một phụ huynh tưởng tượng trong chế độ Thừa Kế Tỷ Lệ Thẳng Hàng. Việc làm này hệ quả như sử dụng chế độ Toàn Phần cho vị trí và Tách Phân Kênh đối với xoay chiều và đổi tỉ lệ."
 
 #. :src: bpy.types.ActionConstraint.mix_mode:'BEFORE_SPLIT'
 #. :src: bpy.types.CopyTransformsConstraint.mix_mode:'BEFORE_SPLIT'
@@ -20681,7 +20681,7 @@ msgstr "Sau Bản Gốc (Thẳng Hàng)"
 
 #. :src: bpy.types.ActionConstraint.mix_mode:'AFTER'
 msgid "Apply the action channels after the original transformation, as if applied to an imaginary child in Aligned Inherit Scale mode. This effectively uses Full for location and Split Channels for rotation and scale."
-msgstr "Áp dụng các kênh của hành động sau phép biến đổi ban đầu, như thể được áp dụng cho một con cái giả định trong chế độ Kế Thừa Tỷ Lệ Căn Chỉnh. Thực chất ra, chế độ này sử dụng Toàn Phần cho vị trí và Tách Phân Kênh cho xoay chiều và đổi tỷ lệ."
+msgstr "Áp dụng các kênh của hành động sau biến hóa ban đầu, như thể được áp dụng cho một con cái giả định trong chế độ Thừa Kế Tỷ Lệ Thẳng Hàng. Thực chất ra, chế độ này sử dụng Toàn Phần cho vị trí và Tách Phân Kênh cho xoay chiều và đổi tỷ lệ."
 
 #. :src: bpy.types.ActionConstraint.mix_mode:'AFTER_SPLIT'
 #. :src: bpy.types.CopyTransformsConstraint.mix_mode:'AFTER_SPLIT'
@@ -20819,7 +20819,7 @@ msgstr "Sử Dụng Phong Bao"
 
 #. :src: bpy.types.ArmatureConstraint.use_bone_envelopes
 msgid "Multiply weights by envelope for all bones, instead of acting like Vertex Group based blending. The specified weights are still used, and only the listed bones are considered."
-msgstr "Nhân trọng lượng bằng phong bao cho toàn bộ các xương, thay vì hành xử như sự pha trộn dựa trên Nhóm Điểm Đỉnh. Các trọng lượng chỉ định vẫn được sử dụng và chỉ các xương liệt kê mới được xem xét đến."
+msgstr "Nhân trọng số bằng phong bao cho toàn bộ các xương, thay vì hành xử như sự pha trộn dựa trên Nhóm Điểm Đỉnh. Các trọng số chỉ định vẫn được sử dụng và chỉ các xương liệt kê mới được xem xét đến."
 
 #. :src: bpy.types.ArmatureConstraint.use_current_location
 msgid "Use Current Location"
@@ -21565,7 +21565,7 @@ msgstr "Đảo nghịch vị trí Z"
 #. :src: bpy.types.StretchToConstraint.use_bbone_shape
 #. :src: bpy.types.TrackToConstraint.use_bbone_shape
 msgid "Follow B-Bone"
-msgstr "Đi Theo Xương Dẻo"
+msgstr "Đi Theo Xương-Dẻo"
 
 #. :src: bpy.types.CopyLocationConstraint.use_bbone_shape
 #. :src: bpy.types.CopyTransformsConstraint.use_bbone_shape
@@ -27140,7 +27140,7 @@ msgstr "Ước chừng trong bao nhiêu khung hình hiệu ứng sơn bị khô 
 
 #. :src: bpy.types.DynamicPaintSurface.effect_ui
 msgid "Effect Type"
-msgstr "Loại Hiệu Ứng"
+msgstr "Thể Loại Hiệu Ứng"
 
 #. :src: bpy.types.DynamicPaintSurface.effect_ui:'SPREAD'
 #. :src: bpy.types.AreaLight.spread
@@ -27513,7 +27513,7 @@ msgstr "Trình Tự Hình Ảnh"
 
 #. :src: bpy.types.DynamicPaintSurface.surface_type
 msgid "Surface Type"
-msgstr "Loại Bề Mặt"
+msgstr "Thể Loại Bề Mặt"
 
 #. :src: bpy.types.DynamicPaintSurface.surface_type:'PAINT'
 #. :src: bpy.types.GeometryNodeTree.is_mode_paint
@@ -27852,7 +27852,7 @@ msgstr "Trọng số của bộ tác động lực điện tích"
 #. :src: bpy.types.EffectorWeights.collection
 #. :src: bpy.types.FluidDomainSettings.effector_group
 msgid "Effector Collection"
-msgstr "Sưu Tập Bộ Tác Động"
+msgstr "Bộ Sưu Tập Bộ Tác Động"
 
 #. :src: bpy.types.EffectorWeights.collection
 #. :src: bpy.types.FluidDomainSettings.effector_group
@@ -35819,7 +35819,7 @@ msgstr "Sử Dụng Đường Cong"
 
 #. :src: bpy.types.GPencilSculptSettings.use_thickness_curve
 msgid "Use curve to define primitive stroke thickness"
-msgstr "Dùng đường cong để xác định độ dày nét vẽ hình cơ bản"
+msgstr "Sử dụng đường cong để xác định độ dày nét vẽ hình cơ bản"
 
 #. :src: bpy.types.GeometryNodeClosureToListItem
 msgid "Closure to List Item"
@@ -39365,19 +39365,19 @@ msgstr "Thay thế màu của các điểm nét vẽ đã được áp dụng m�
 
 #. :src: bpy.types.Brush.gpencil_weight_brush_type:'WEIGHT'
 msgid "Paint weight in active vertex group"
-msgstr "Sơn trọng lượng trong nhóm điểm đỉnh đang hoạt động"
+msgstr "Sơn trọng số trong nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.Brush.gpencil_weight_brush_type:'BLUR'
 msgid "Blur weight in active vertex group"
-msgstr "Làm nhòe mờ trọng lượng trong nhóm điểm đỉnh đang hoạt động"
+msgstr "Làm nhòe mờ trọng số trong nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.Brush.gpencil_weight_brush_type:'AVERAGE'
 msgid "Average weight in active vertex group"
-msgstr "Tính trung bình trọng lượng trong nhóm điểm đỉnh đang hoạt động"
+msgstr "Tính trung bình trọng số trong nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.Brush.gpencil_weight_brush_type:'SMEAR'
 msgid "Smear weight in active vertex group"
-msgstr "Bôi nhòe trọng lượng trong nhóm điểm đỉnh đang hoạt động"
+msgstr "Bôi nhòe trọng số trong nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.Brush.grad_spacing
 msgid "Gradient Spacing"
@@ -45866,11 +45866,11 @@ msgstr "Sử dụng phương pháp loại trừ mặt trái để giấu các m�
 
 #. :src: bpy.types.Material.use_backface_culling_lightprobe_volume
 msgid "Light Probe Volume Backface Culling"
-msgstr "Đầu Dò Ánh Sáng Thể Tích Loại Bỏ Mặt Sau"
+msgstr "Loại Bỏ Mặt Sau cho Đầu Dò Ánh Sáng Thể Tích"
 
 #. :src: bpy.types.Material.use_backface_culling_lightprobe_volume
 msgid "Consider material single sided for light probe volume capture. Additionally helps rejecting probes inside the object to avoid light leaks."
-msgstr "Xem xét nguyên vật liệu đơn mặt dành cho nắm bắt đầu dò ánh sáng thể tích. Ngoài ra, còn giúp loại trừ các dò lùng bên trong vật thể để tránh rò rỉ ánh sáng."
+msgstr "Xem xét nguyên vật liệu đơn mặt dành cho nắm bắt đầu dò ánh sáng thể tích. Ngoài ra, còn giúp loại trừ các đầu dò bên trong vật thể để tránh rò rỉ ánh sáng."
 
 #. :src: bpy.types.Material.use_backface_culling_shadow
 msgid "Shadow Backface Culling"
@@ -59038,7 +59038,7 @@ msgstr "Tính toán các điểm tự giao cắt và vùng chồng chéo trướ
 #. :src: bpy.types.CLIP_PT_mask_layers
 #. :src: bpy.types.IMAGE_PT_mask_layers
 msgid "Mask Layers"
-msgstr "Tầng Màn Chắn Lọc"
+msgstr "Các Tầng Lớp Màn Chắn Lọc"
 
 #. :src: bpy.types.MaskLayers
 msgid "Collection of layers used by mask"
@@ -59067,7 +59067,7 @@ msgstr "Khối-ID mà yếu tố chắn lọc sẽ phụ huynh hóa với hoặc
 #. :src: bpy.types.MaskParent.id_type
 #. :src: bpy.types.FILE_OT_unpack_item.id_type
 msgid "ID Type"
-msgstr "Loại ID"
+msgstr "Thể Loại ID"
 
 #. :src: bpy.types.MaskParent.parent
 msgid "Name of parent object in specified data-block to which parenting happens"
@@ -62275,7 +62275,7 @@ msgstr "Trọng Số Điểm Đỉnh theo Mức Cận Độ"
 #. :src: bpy.types.Modifier.type:'GREASE_PENCIL_VERTEX_WEIGHT_PROXIMITY'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'GREASE_PENCIL_VERTEX_WEIGHT_PROXIMITY'
 msgid "Generate vertex weights based on distance to object"
-msgstr "Sinh tạo trọng lượng điểm đỉnh dựa trên khoảng cách tới đối tượng"
+msgstr "Sinh tạo trọng số điểm đỉnh dựa trên khoảng cách tới đối tượng"
 
 #. :src: bpy.types.Modifier.type:'DATA_TRANSFER'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'DATA_TRANSFER'
@@ -62401,7 +62401,7 @@ msgstr "Trọng Số Điểm Đỉnh theo Góc Độ"
 #. :src: bpy.types.Modifier.type:'GREASE_PENCIL_VERTEX_WEIGHT_ANGLE'
 #. :src: bpy.types.OBJECT_OT_modifier_add.type:'GREASE_PENCIL_VERTEX_WEIGHT_ANGLE'
 msgid "Generate vertex weights based on stroke angle"
-msgstr "Sinh tạo trọng lượng điểm đỉnh dựa trên góc độ của nét vẽ"
+msgstr "Sinh tạo trọng số điểm đỉnh dựa trên góc độ của nét vẽ"
 
 #. :src: bpy.types.Modifier.type:'GREASE_PENCIL_TIME'
 #. :src: bpy.types.WaveModifier.time_offset
@@ -63329,11 +63329,11 @@ msgstr "Đường dẫn cho tiết diện tùy chỉnh"
 
 #. :src: bpy.types.BevelModifier.edge_weight
 msgid "Edge Weight"
-msgstr "Trọng Lượng Cạnh"
+msgstr "Trọng Số Cạnh"
 
 #. :src: bpy.types.BevelModifier.edge_weight
 msgid "Attribute name for edge weight"
-msgstr "Tên thuộc tính cho trọng lượng cạnh"
+msgstr "Tên thuộc tính cho trọng số cạnh"
 
 #. :src: bpy.types.BevelModifier.face_strength_mode
 #. :src: bpy.types.MESH_OT_mod_weighted_strength.face_strength
@@ -63623,7 +63623,7 @@ msgstr "Trọng Số Điểm Đỉnh"
 
 #. :src: bpy.types.BevelModifier.vertex_weight
 msgid "Attribute name for vertex weight"
-msgstr "Tên thuộc tính cho trọng lượng điểm đỉnh"
+msgstr "Tên thuộc tính cho trọng số điểm đỉnh"
 
 #. :src: bpy.types.BevelModifier.vmesh_method
 #. :src: bpy.types.MESH_OT_bevel.vmesh_method
@@ -63665,15 +63665,15 @@ msgstr "Lượng bo vát dành cho phương pháp phần trăm"
 
 #. :src: bpy.types.BooleanModifier
 msgid "Boolean Modifier"
-msgstr "Bộ Điều Chỉnh Bool"
+msgstr "Bộ Điều Chỉnh Boolean"
 
 #. :src: bpy.types.BooleanModifier
 msgid "Boolean operations modifier"
-msgstr "Bộ điều chỉnh các thao tác của Bool"
+msgstr "Bộ điều chỉnh các thao tác của Boolean"
 
 #. :src: bpy.types.BooleanModifier.collection
 msgid "Use mesh objects in this collection for Boolean operation"
-msgstr "Sử dụng các đối tượng trong bộ sưu tập này cho phép toán Bool"
+msgstr "Sử dụng các đối tượng khung lưới trong bộ sưu tập này cho phép toán Boolean"
 
 #. :src: bpy.types.BooleanModifier.debug_options
 #. :src: bpy.types.CYCLES_RENDER_PT_debug
@@ -63734,7 +63734,7 @@ msgstr "Thuyên chuyển nguyên vật liệu từ các khe không trống sang 
 
 #. :src: bpy.types.BooleanModifier.object
 msgid "Mesh object to use for Boolean operation"
-msgstr "Đối tượng khung lưới sử dụng trong phép toán Bool"
+msgstr "Đối tượng khung lưới sử dụng trong phép toán Boolean"
 
 #. :src: bpy.types.BooleanModifier.operand_type
 msgid "Operand Type"
@@ -63742,11 +63742,11 @@ msgstr "Thể Loại Toán Hạng"
 
 #. :src: bpy.types.BooleanModifier.operand_type:'OBJECT'
 msgid "Use a mesh object as the operand for the Boolean operation"
-msgstr "Sử dụng một đối tượng khung lưới làm toán hạng cho phép toán Bool"
+msgstr "Sử dụng một đối tượng khung lưới làm toán hạng cho phép toán Boolean"
 
 #. :src: bpy.types.BooleanModifier.operand_type:'COLLECTION'
 msgid "Use a collection of mesh objects as the operand for the Boolean operation"
-msgstr "Sử dụng một bộ sưu tập các đối tượng khung lưới làm toán hạng cho phép toán Bool"
+msgstr "Sử dụng một bộ sưu tập các đối tượng khung lưới làm toán hạng cho phép toán Boolean"
 
 #. :src: bpy.types.BooleanModifier.operation:'INTERSECT'
 #. :src: bpy.types.GeometryNodeMeshBoolean.operation:'INTERSECT'
@@ -63776,7 +63776,7 @@ msgstr "Kết hợp các khung lưới theo phương pháp trừ khấu đi"
 
 #. :src: bpy.types.BooleanModifier.solver
 msgid "Method for calculating booleans"
-msgstr "Phương pháp tính toán các phép toán bool"
+msgstr "Phương pháp tính toán các phép toán boolean"
 
 #. :src: bpy.types.BooleanModifier.solver:'FLOAT'
 #. :src: bpy.types.GeometryNodeMeshBoolean.solver:'FLOAT'
@@ -65314,7 +65314,7 @@ msgstr "Đảo Nghịch Nhóm Điểm Đỉnh"
 #. :src: bpy.types.GreasePencilWeightAngleModifier.invert_vertex_group
 #. :src: bpy.types.GreasePencilWeightProximityModifier.invert_vertex_group
 msgid "Invert vertex group weights"
-msgstr "Đảo nghịch trọng lượng nhóm điểm đỉnh"
+msgstr "Đảo nghịch trọng số nhóm điểm đỉnh"
 
 #. :src: bpy.types.GreasePencilArmatureModifier.vertex_group_name
 #. :src: bpy.types.GreasePencilEnvelopeModifier.vertex_group_name
@@ -67237,12 +67237,12 @@ msgstr "Thay thế độ đục của nét vẽ, thay vì điều chỉnh từng
 #. :src: bpy.types.GreasePencilOpacityModifier.use_weight_as_factor
 #. :src: bpy.types.GreasePencilTintModifier.use_weight_as_factor
 msgid "Use Weight as Factor"
-msgstr "Sử Dụng Trọng Lượng làm Hệ Số"
+msgstr "Sử Dụng Trọng Số làm Hệ Số"
 
 #. :src: bpy.types.GreasePencilOpacityModifier.use_weight_as_factor
 #. :src: bpy.types.GreasePencilTintModifier.use_weight_as_factor
 msgid "Use vertex group weight as factor instead of influence"
-msgstr "Sử dụng trọng lượng nhóm điểm đỉnh làm hệ số, thay vì mức ảnh hưởng"
+msgstr "Sử dụng trọng số nhóm điểm đỉnh làm hệ số, thay vì mức ảnh hưởng"
 
 #. :src: bpy.types.GreasePencilOutlineModifier
 msgid "Outline Modifier"
@@ -69678,7 +69678,7 @@ msgstr "Các Mặt Phẳng Bẹt"
 
 #. :src: bpy.types.SolidifyModifier.use_flat_faces
 msgid "Make faces use the minimal vertex weight assigned to their vertices (ensures new faces remain parallel to their original ones, slow, disable when not needed)"
-msgstr "Tạo các mặt sử dụng trọng lượng điểm đỉnh tối thiểu đã ấn định cho các điểm đỉnh của chúng (đảm bảo các mặt mới vẫn song song với các mặt ban đầu, chậm, nên tắt đi khi không cần thiết)"
+msgstr "Tạo các mặt sử dụng trọng số điểm đỉnh tối thiểu đã ấn định cho các điểm đỉnh của chúng (đảm bảo các mặt mới vẫn song song với các mặt ban đầu, chậm, nên tắt đi khi không cần thiết)"
 
 #. :src: bpy.types.SolidifyModifier.use_flip_normals
 #. :src: bpy.types.MESH_OT_extrude_context.use_normal_flip
@@ -70353,7 +70353,7 @@ msgstr "Ngưỡng Loại Bỏ"
 
 #. :src: bpy.types.VertexWeightEditModifier.remove_threshold
 msgid "Upper (inclusive) bound for a vertex's weight to be removed from the vgroup"
-msgstr "Giới hạn trên (bao gồm cả) để loại bỏ trọng lượng của điểm đỉnh khỏi vgroup (nhóm điểm đỉnh)"
+msgstr "Giới hạn trên (bao gồm cả) để loại bỏ trọng số của điểm đỉnh khỏi vgroup (nhóm điểm đỉnh)"
 
 #. :src: bpy.types.VertexWeightEditModifier.use_add
 #: source/blender/modifiers/intern/MOD_weightvgedit.cc:300
@@ -75678,15 +75678,15 @@ msgstr "Tạo ra một chốt trục đa giác theo hình xoắn ốc"
 
 #. :src: bpy.types.GeometryNodeCurveSplineType
 msgid "Set Spline Type"
-msgstr "Đặt Kiểu Chốt Trục"
+msgstr "Đặt Thể Loại Chốt Trục"
 
 #. :src: bpy.types.GeometryNodeCurveSplineType
 msgid "Change the type of curves"
-msgstr "Đổi kiểu đường cong"
+msgstr "Đổi thể loại đường cong"
 
 #. :src: bpy.types.GeometryNodeCurveSplineType.spline_type
 msgid "The curve type to change the selected curves to"
-msgstr "Kiểu đường cong để đổi các đường cong đã chọn thành nó"
+msgstr "Thể loại đường cong đích cho các đường cong đã chọn"
 
 #. :src: bpy.types.GeometryNodeCurveSplineType.spline_type:'CATMULL_ROM'
 #. :src: bpy.types.CURVES_OT_curve_type_set.type:'CATMULL_ROM'
@@ -77223,7 +77223,7 @@ msgstr "Điểm thành Đường Cong"
 
 #. :src: bpy.types.GeometryNodePointsToCurves
 msgid "Split all points to curve by its group ID and reorder by weight"
-msgstr "Tách phân toàn bộ các điểm thành đường cong theo ID nhóm của nó và sắp xếp lại theo trọng lượng"
+msgstr "Tách phân toàn bộ các điểm thành đường cong theo ID của nhóm tương ứng và sắp xếp lại theo trọng số"
 
 #. :src: bpy.types.GeometryNodePointsToSDFGrid
 msgid "Points to SDF Grid"
@@ -95229,7 +95229,7 @@ msgstr "Giới hạn khoảng cách sai số (đơn vị đối tượng)"
 #. :src: bpy.types.CURVES_OT_draw.is_curve_2d
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:1310
 msgid "Curve 2D"
-msgstr "Đường cong 2D"
+msgstr "Đường Cong 2D"
 
 #. :src: bpy.types.CURVES_OT_duplicate
 #. :src: bpy.types.CURVES_OT_duplicate_move.CURVES_OT_duplicate
@@ -96278,7 +96278,7 @@ msgstr "Tâm điểm trong không gian khung nhìn toàn cầu"
 #. :src: bpy.types.CURVE_OT_spline_type_set
 msgctxt "Operator"
 msgid "Set Spline Type"
-msgstr "Đặt Kiểu Chốt Trục"
+msgstr "Đặt Thể Loại Chốt Trục"
 
 #. :src: bpy.types.CURVE_OT_spline_type_set
 msgid "Set type of active spline"
@@ -97420,7 +97420,7 @@ msgstr "Xuất khẩu các máy quay phim"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_convert_animation_pointer
 msgid "Convert TRS/Weights to Animation Pointer"
-msgstr "Chuyển Đổi DXT/Trọng Lượng thành Con Trỏ Hoạt Họa"
+msgstr "Chuyển Đổi DXT/Trọng Số thành Con Trỏ Hoạt Họa"
 
 #. :src: bpy.types.EXPORT_SCENE_OT_gltf.export_convert_animation_pointer
 msgid "Export TRS and weights as Animation Pointer. Using KHR_animation_pointer extension"
@@ -102812,7 +102812,7 @@ msgstr "Chuẩn Hóa Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_vertex_group_normalize
 msgid "Normalize weights of the active vertex group"
-msgstr "Bình thường hóa trọng lượng của nhóm điểm đỉnh đang hoạt động"
+msgstr "Bình thường hóa trọng số của nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_vertex_group_normalize_all
 #. :src: bpy.types.OBJECT_OT_vertex_group_normalize_all
@@ -102822,7 +102822,7 @@ msgstr "Bình Thường Hóa Toàn Bộ các Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_vertex_group_normalize_all
 msgid "Normalize the weights of all vertex groups, so that for each vertex, the sum of all weights is 1.0"
-msgstr "Bình thường hóa trọng lượng của toàn bộ các nhóm điểm đỉnh, sao cho đối với mỗi điểm đỉnh, tổng của tất cả các trọng lượng là 1.0"
+msgstr "Bình thường hóa trọng số của toàn bộ các nhóm điểm đỉnh, sao cho đối với mỗi điểm đỉnh, tổng của tất cả các trọng số là 1.0"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_vertex_group_normalize_all.lock_active
 #. :src: bpy.types.OBJECT_OT_vertex_group_normalize_all.lock_active
@@ -102841,7 +102841,7 @@ msgstr "Làm Mịn Nhóm Điểm Đỉnh"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_vertex_group_smooth
 msgid "Smooth the weights of the active vertex group"
-msgstr "Làm mịn trọng lượng của nhóm điểm đỉnh đang hoạt động"
+msgstr "Làm mịn trọng số của nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_vertexmode_toggle
 msgctxt "Operator"
@@ -102855,20 +102855,20 @@ msgstr "Bước vào/thoát khỏi chế độ sơn điểm đỉnh đối với
 #. :src: bpy.types.GREASE_PENCIL_OT_weight_brush_stroke
 msgctxt "Operator"
 msgid "Grease Pencil Paint Weight"
-msgstr "Sơn Trọng Lượng Bút Chì Dầu"
+msgstr "Sơn Trọng Số Bút Chì Dầu"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_weight_brush_stroke
 msgid "Draw weight on stroke points in the active Grease Pencil object"
-msgstr "Vẽ trọng lượng trên các điểm của nét vẽ trong đối tượng Bút Chì Dầu đang hoạt động"
+msgstr "Vẽ trọng số trên các điểm của nét vẽ trong đối tượng Bút Chì Dầu đang hoạt động"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_weight_invert
 msgctxt "Operator"
 msgid "Invert Weight"
-msgstr "Đảo Ngược Trọng Lượng"
+msgstr "Đảo Ngược Trọng Số"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_weight_invert
 msgid "Invert the weight of active vertex group"
-msgstr "Đảo ngược trọng lượng của nhóm điểm đỉnh đang hoạt động"
+msgstr "Đảo ngược trọng số của nhóm điểm đỉnh đang hoạt động"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_weight_sample
 #. :src: bpy.types.PAINT_OT_weight_sample
@@ -102878,16 +102878,16 @@ msgstr "Lấy Mẫu Trọng Số của Sơn Trọng Số"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_weight_sample
 msgid "Set the weight of the Draw tool to the weight of the vertex under the mouse cursor"
-msgstr "Đặt trọng lượng của công cụ Vẽ theo trọng lượng của điểm đỉnh bên dưới con trỏ chuột"
+msgstr "Đặt trọng số của công cụ Vẽ theo trọng số của điểm đỉnh bên dưới con trỏ chuột"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_weight_toggle_direction
 msgctxt "Operator"
 msgid "Weight Paint Toggle Direction"
-msgstr "Đảo Lật Chiều Hướng Sơn Trọng Lượng"
+msgstr "Đảo Lật Chiều Hướng Sơn Trọng Số"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_weight_toggle_direction
 msgid "Toggle Add/Subtract for the weight paint draw tool"
-msgstr "Đảo lật giữa Cộng Thêm/Khấu Trừ cho công cụ vẽ sơn trọng lượng"
+msgstr "Đảo lật giữa Cộng Thêm/Khấu Trừ cho công cụ vẽ sơn trọng số"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_weightmode_toggle
 msgctxt "Operator"
@@ -106129,7 +106129,7 @@ msgstr "Trình giải nghiệm Giao Cắt nào để sử dụng"
 #. :src: bpy.types.MESH_OT_intersect_boolean
 msgctxt "Operator"
 msgid "Intersect (Boolean)"
-msgstr "Giao Cắt (Bool)"
+msgstr "Giao Cắt (Boolean)"
 
 #. :src: bpy.types.MESH_OT_intersect_boolean
 msgid "Cut solid geometry from selected to unselected"
@@ -106137,15 +106137,15 @@ msgstr "Cắt hình học lập thể từ cái được chọn vào cái chưa 
 
 #. :src: bpy.types.MESH_OT_intersect_boolean.operation
 msgid "Boolean Operation"
-msgstr "Thao Tác Bool"
+msgstr "Thao Tác Boolean"
 
 #. :src: bpy.types.MESH_OT_intersect_boolean.operation
 msgid "Which boolean operation to apply"
-msgstr "Phép toán bool nào sẽ được áp dụng"
+msgstr "Phép toán boolean nào sẽ được áp dụng"
 
 #. :src: bpy.types.MESH_OT_intersect_boolean.solver
 msgid "Which Boolean solver to use"
-msgstr "Trình giải nghiệm phép toán Bool nào sẽ được sử dụng"
+msgstr "Trình giải nghiệm phép toán Boolean nào sẽ được sử dụng"
 
 #. :src: bpy.types.MESH_OT_intersect_boolean.solver:'FLOAT'
 msgid "Faster solver, some limitations"
@@ -106165,7 +106165,7 @@ msgstr "Tráo Đổi"
 
 #. :src: bpy.types.MESH_OT_intersect_boolean.use_swap
 msgid "Use with difference intersection to swap which side is kept"
-msgstr "Sử dụng với phương pháp giao cắt (bool) lấy hiệu, hòng để tráo đổi (sự lựa chọn) xem bên nào sẽ được giữ lại"
+msgstr "Sử dụng với phương pháp giao cắt (boolean) lấy hiệu, hòng để tráo đổi (sự lựa chọn) xem bên nào sẽ được giữ lại"
 
 #. :src: bpy.types.MESH_OT_knife_project
 msgctxt "Operator"
@@ -107887,7 +107887,7 @@ msgstr "Độ Sắc Nhọn"
 #. :src: bpy.types.MESH_OT_select_similar.type:'EDGE_FREESTYLE'
 msgctxt "Mesh"
 msgid "Freestyle Edge Marks"
-msgstr "Chỉ Dấu Cạnh Freestyle"
+msgstr "Dấu Cạnh Freestyle"
 
 #. :src: bpy.types.MESH_OT_select_similar.type:'FACE_MATERIAL'
 #. :src: bpy.types.UV_OT_select_similar.type:'MATERIAL'
@@ -107926,7 +107926,7 @@ msgstr "Bằng Phẳng/Mịn"
 #. :src: bpy.types.MESH_OT_select_similar.type:'FACE_FREESTYLE'
 msgctxt "Mesh"
 msgid "Freestyle Face Marks"
-msgstr "Dấu Chỉ Bề Mặt Freestyle"
+msgstr "Dấu Mặt Freestyle"
 
 #. :src: bpy.types.MESH_OT_select_similar_region
 msgctxt "Operator"
@@ -114102,7 +114102,7 @@ msgstr "Xóa Trọng Số các Hình Mẫu"
 
 #. :src: bpy.types.OBJECT_OT_shape_key_clear
 msgid "Reset the weights of all shape keys to 0 or to the closest value respecting the limits"
-msgstr "Đặt lại trọng lượng của tất cả các hình mẫu về 0 hoặc về giá trị gần nhất theo giới hạn"
+msgstr "Đặt lại trọng số của tất cả các hình mẫu về 0 hoặc về giá trị gần nhất theo giới hạn"
 
 #. :src: bpy.types.OBJECT_OT_shape_key_copy
 msgctxt "Operator"
@@ -115433,7 +115433,7 @@ msgstr "Cục Bộ Hóa"
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'REMAP'
 #. :src: bpy.types.OUTLINER_OT_object_operation.type:'REMAP'
 msgid "Remap Users"
-msgstr "Kết Nối Lại Người Dùng"
+msgstr "Tái Ánh Xạ Người Dùng"
 
 #. :src: bpy.types.OUTLINER_OT_id_operation.type:'REMAP'
 msgid "Make all users of selected data-blocks to use instead current (clicked) one"
@@ -127085,15 +127085,15 @@ msgstr "Ánh xạ UV lấy vị trí điểm đỉnh sau khi bộ điều chỉn
 
 #. :src: bpy.types.UV_OT_unwrap.use_weights
 msgid "Importance Weights"
-msgstr "Trọng Lượng Tầm Quan Trọng"
+msgstr "Trọng Số Tầm Quan Trọng"
 
 #. :src: bpy.types.UV_OT_unwrap.use_weights
 msgid "Whether to take into account per-vertex importance weights"
-msgstr "Có nên cân nhắc đến trọng lượng tầm quan trọng của từng điểm đỉnh hay không"
+msgstr "Có nên cân nhắc đến trọng số tầm quan trọng của từng điểm đỉnh hay không"
 
 #. :src: bpy.types.UV_OT_unwrap.weight_factor
 msgid "Weight Factor"
-msgstr "Hệ Số Trọng Lượng"
+msgstr "Hệ Số Trọng Số"
 
 #. :src: bpy.types.UV_OT_unwrap.weight_factor
 msgid "How much influence the weightmap has for weighted parameterization, 0 being no influence"
@@ -127101,11 +127101,11 @@ msgstr "Mức độ ảnh hưởng của biểu đồ trọng lượng (weightma
 
 #. :src: bpy.types.UV_OT_unwrap.weight_group
 msgid "Weight Group"
-msgstr "Nhóm Trọng Lượng"
+msgstr "Nhóm Trọng Số"
 
 #. :src: bpy.types.UV_OT_unwrap.weight_group
 msgid "Vertex group name for importance weights (modulating the deform)"
-msgstr "Tên nhóm điểm đỉnh cho các trọng lượng tầm quan trọng (điều biến sự biến dạng)"
+msgstr "Tên nhóm điểm đỉnh cho các trọng số tầm quan trọng (điều biến sự biến dạng)"
 
 #. :src: bpy.types.UV_OT_weld
 msgctxt "Operator"
@@ -131104,11 +131104,11 @@ msgstr "Cố gắng nhập khẩu nguyên vật liệu 'các kiểu mục đích
 
 #. :src: bpy.types.WM_OT_usd_import.mtl_purpose:'MTL_PREVIEW'
 msgid "Attempt to import 'preview' materials. Load 'allPurpose' materials as a fallback"
-msgstr "Cố gắng nhập khẩu nguyên vật liệu 'duyệt trước'. Nạp nguyên vật liệu Đa Dụng 'allPurpose' làm phương án dự phòng"
+msgstr "Cố gắng nhập khẩu nguyên vật liệu 'preview' [duyệt trước]. Nạp nguyên vật liệu 'allPurpose' [Đa Dụng] làm phương án dự phòng"
 
 #. :src: bpy.types.WM_OT_usd_import.mtl_purpose:'MTL_FULL'
 msgid "Attempt to import 'full' materials. Load 'allPurpose' or 'preview' materials, in that order, as a fallback"
-msgstr "Cố gắng nhập khẩu nguyên vật liệu 'toàn phần' (full). Nạp nguyên vật liệu 'allPurpose' (đa dụng) hoặc 'preview' (duyệt trước), theo thứ tự ấy, như một phương án dự phòng"
+msgstr "Cố gắng nhập khẩu nguyên vật liệu 'full' [toàn phần]. Nạp nguyên vật liệu 'allPurpose' [Đa Dụng] hoặc 'preview' [duyệt trước], theo thứ tự ấy, như một phương án dự phòng"
 
 #. :src: bpy.types.WM_OT_usd_import.prim_path_mask
 msgid "Path Mask"
@@ -134433,7 +134433,7 @@ msgstr "Lăn"
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_ARMATURE', 'builtin.bone_size'
 msgctxt "Operator"
 msgid "B-Bone Size"
-msgstr "Kích Thước B-Bone"
+msgstr "Kích Thước Xương-Dẻo"
 
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'EDIT_ARMATURE', 'builtin.bone_envelope'
 msgctxt "Operator"
@@ -141770,11 +141770,11 @@ msgstr "Xem xét sự đóng góp của các nguồn sáng nhìn thấy trực t
 
 #. :src: bpy.types.CyclesRenderSettings.use_guiding_mis_weights
 msgid "Use MIS Weights"
-msgstr "Sử Dụng Trọng Lượng MIS"
+msgstr "Sử Dụng Trọng Số MIS"
 
 #. :src: bpy.types.CyclesRenderSettings.use_guiding_mis_weights
 msgid "Use the MIS weight to weight the contribution of directly visible light sources during guiding"
-msgstr "Sử dụng trọng lượng (MIS: Multiple Importance Sampling) để cân trọng sự đóng góp của nguồn sáng nhìn thấy trực tiếp trong quá trình hướng dẫn"
+msgstr "Sử dụng trọng số (MIS: Multiple Importance Sampling) để cân trọng sự đóng góp của nguồn sáng nhìn thấy trực tiếp trong quá trình hướng dẫn"
 
 #. :src: bpy.types.CyclesRenderSettings.use_layer_samples
 msgid "Layer Samples"
@@ -151824,7 +151824,7 @@ msgstr "Hòa Trộn Gamma"
 
 #. :src: bpy.types.GaussianBlurStrip
 msgid "Gaussian Blur Strip"
-msgstr "Dải Nhòe Mờ Gaus"
+msgstr "Dải Nhòe Mờ Gauss"
 
 #. :src: bpy.types.GaussianBlurStrip
 msgid "Sequence strip creating a gaussian blur"
@@ -155998,7 +155998,7 @@ msgstr "Thêm dữ liệu trọng số vào các nét vẽ mới"
 
 #. :src: bpy.types.ToolSettings.use_gpencil_weight_data_add
 msgid "Weight data for new strokes is added according to the current vertex group and weight. If no vertex group selected, weight is not added."
-msgstr "Dữ liệu trọng lượng cho các nét vẽ mới được thêm vào chiểu theo nhóm điểm đỉnh và trọng lượng hiện tại. Nếu không có nhóm điểm đỉnh nào được chọn cả thì trọng lượng sẽ không được thêm vào."
+msgstr "Dữ liệu trọng số cho các nét vẽ mới được thêm vào chiểu theo nhóm điểm đỉnh và trọng số hiện tại. Nếu không có nhóm điểm đỉnh nào được chọn cả thì trọng số sẽ không được thêm vào."
 
 #. :src: bpy.types.ToolSettings.use_grease_pencil_multi_frame_editing
 msgid "Multi-frame Editing"
@@ -157054,7 +157054,7 @@ msgstr "Dịch chuyển của khung lưới đồ thị khung vẽ"
 
 #. :src: bpy.types.View3DOverlay.gpencil_grid_opacity
 msgid "Canvas grid opacity"
-msgstr "Độ đục của khung lưới đồ thị khung tranh"
+msgstr "Độ đục của khung lưới đồ thị khung vẽ"
 
 #. :src: bpy.types.View3DOverlay.gpencil_grid_scale
 msgid "Canvas grid scale"
@@ -158490,7 +158490,7 @@ msgstr "Kiểu dữ liệu của những giá trị thể tích tử"
 #. :src: bpy.types.VolumeGrid.data_type:'BOOLEAN'
 msgctxt "Volume"
 msgid "Boolean"
-msgstr "Bool"
+msgstr "Boolean"
 
 #. :src: bpy.types.VolumeGrid.data_type:'FLOAT'
 msgctxt "Volume"
@@ -160770,32 +160770,32 @@ msgstr "Sơn Trọng Số"
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Paint Weight, Gradient"
-msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Lượng, Dốc Màu"
+msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Số, Dốc Màu"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Paint Weight, Gradient (fallback)"
-msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Lượng, Dốc Màu (dự phòng)"
+msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Số, Dốc Màu (dự phòng)"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Paint Weight, Sample Weight"
-msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Lượng, Lấy Mẫu Trọng Lượng"
+msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Số, Lấy Mẫu Trọng Số"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Paint Weight, Sample Weight (fallback)"
-msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Lượng, Lấy Mẫu Trọng Lượng (dự phòng)"
+msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Số, Lấy Mẫu Trọng Số (dự phòng)"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Paint Weight, Sample Vertex Group"
-msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Lượng, Lấy Mẫu Nhóm Điểm Đỉnh"
+msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Số, Lấy Mẫu Nhóm Điểm Đỉnh"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Paint Weight, Sample Vertex Group (fallback)"
-msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Lượng, Lấy Mẫu Nhóm Điểm Đỉnh (dự phòng)"
+msgstr "Công Cụ Góc Nhìn 3D: Sơn Trọng Số, Lấy Mẫu Nhóm Điểm Đỉnh (dự phòng)"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY
 msgctxt "WindowManager"
@@ -161983,7 +161983,7 @@ msgstr "Thêm Đánh Dấu"
 
 #. :src: KM_HIERARCHY.VIEW_3D.EMPTY:'ADD_MARKER'
 msgid "Add Marker from current capture"
-msgstr "Thêm Điểm Đánh Dấu từ khung hình hiện tại"
+msgstr "Thêm Đánh Dấu từ ảnh chụp hiện tại"
 
 #. :src: KM_HIERARCHY.VIEW_3D.VIEW_3D
 msgctxt "WindowManager"
@@ -162662,12 +162662,12 @@ msgstr "Chế Độ Biên Soạn Bút Chì Dầu"
 #. :src: KM_HIERARCHY.EMPTY.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Edit Grease Pencil, Pen"
-msgstr "Công Cụ Góc Nhìn 3D: Chỉnh sửa Bút chì Grease, Bút"
+msgstr "Công Cụ Góc Nhìn 3D: Chỉnh sửa Bút Chì Dầu, Bút"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Edit Grease Pencil, Pen (fallback)"
-msgstr "Công Cụ Góc Nhìn 3D: Chỉnh sửa Bút chì Grease, Bút (dự phòng)"
+msgstr "Công Cụ Góc Nhìn 3D: Chỉnh sửa Bút Chì Dầu, Bút (dự phòng)"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY.VIEW_3D
 msgctxt "WindowManager"
@@ -162682,17 +162682,17 @@ msgstr "Công Cụ Góc Nhìn 3D: Uốn cong (phương án dự phòng)"
 #. :src: KM_HIERARCHY.EMPTY.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Edit Grease Pencil, Interpolate"
-msgstr "Công Cụ Góc Nhìn 3D: Chỉnh sửa bút chì Grease, Nội suy"
+msgstr "Công Cụ Góc Nhìn 3D: Chỉnh sửa Bút Chì Dầu, Nội suy"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Edit Grease Pencil, Interpolate (fallback)"
-msgstr "Công Cụ Góc Nhìn 3D: Chỉnh sửa Bút chì Grease, Nội suy (phương án dự phòng)"
+msgstr "Công Cụ Góc Nhìn 3D: Chỉnh sửa Bút Chì Dầu, Nội suy (phương án dự phòng)"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY.VIEW_3D
 msgctxt "WindowManager"
 msgid "3D View Tool: Edit Grease Pencil, Gradient"
-msgstr "Công Cụ Góc Nhìn 3D: Chỉnh sửa Bút chì Grease, Dốc Màu"
+msgstr "Công Cụ Góc Nhìn 3D: Chỉnh sửa Bút Chì Dầu, Dốc Màu"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY.VIEW_3D
 msgctxt "WindowManager"
@@ -162707,7 +162707,7 @@ msgstr "Chế Độ Điêu Khắc Bút Chì Dầu"
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
 msgid "Grease Pencil Weight Paint"
-msgstr "Sơn Trọng Lượng Bút Chì Dầu"
+msgstr "Sơn Trọng Số Bút Chì Dầu"
 
 #. :src: KM_HIERARCHY.EMPTY.EMPTY
 msgctxt "WindowManager"
@@ -163273,7 +163273,7 @@ msgstr "Kiểm Tra Cập Nhật Trình Mở Rộng"
 
 #: scripts/addons_core/bl_pkg/bl_extension_ops.py:64
 msgid "Enable Add-on"
-msgstr "Bật Tiện Ích Bổ Sung"
+msgstr "Bật Trình Bổ Sung"
 
 #: scripts/addons_core/bl_pkg/bl_extension_ops.py:65
 msgid "Set Current Theme"
@@ -165322,7 +165322,7 @@ msgstr "Tái Nạp Hình Ảnh"
 
 #: scripts/addons_core/node_wrangler/preferences.py:360
 msgid "Lazy Mix"
-msgstr "Pha Trộn Lười Biếng"
+msgstr "Hòa Trộn Lười Biếng"
 
 #: scripts/addons_core/node_wrangler/preferences.py:362
 msgid "Lazy Connect"
@@ -172927,7 +172927,7 @@ msgstr "Thêm hình cầu vào khung lưới một cách tương tác"
 #: scripts/startup/bl_ui/space_toolsystem_toolbar.py:2204
 #, python-brace-format
 msgid "Weight: {:.3f}"
-msgstr "Trọng Lượng: {:.3f}"
+msgstr "Trọng Số: {:.3f}"
 
 #: scripts/startup/bl_ui/space_topbar.py:139
 msgctxt "Operator"
@@ -180519,7 +180519,7 @@ msgstr "Nướng Mỹ Thuật Đường Nét cho toàn bộ các đối tượng
 
 #: source/blender/editors/grease_pencil/intern/grease_pencil_lineart.cc:541
 msgid "Clear all strokes in all Grease Pencil object"
-msgstr "Xóa tất cả các nét vẽ trong tất cả các đối tượng Grease Pencil"
+msgstr "Xóa tất cả các nét vẽ trong tất cả các đối tượng Bút Chì Dầu"
 
 #: source/blender/editors/grease_pencil/intern/grease_pencil_lineart.cc:494
 msgid "All Line Art objects are now cleared of bakes"
@@ -185958,7 +185958,7 @@ msgstr "Không có tầng lớp Bút Chì Dầu nào có thể biên soạn đư
 
 #: source/blender/editors/sculpt_paint/grease_pencil/draw_ops.cc:495
 msgid "No Grease Pencil frame to draw weight on"
-msgstr "Không có khung hình Bút Chì Dầu nào để vẽ trọng lượng lên cả"
+msgstr "Không có khung hình Bút Chì Dầu nào để vẽ trọng số lên cả"
 
 #: source/blender/editors/sculpt_paint/grease_pencil/draw_ops.cc:501
 #: source/blender/editors/sculpt_paint/mesh/paint_vertex_weight_ops.cc:715
@@ -191864,12 +191864,12 @@ msgstr "%s: Kích thước phần tử của trọng lượng khớp xương và
 #: source/blender/io/usd/intern/usd_skel_convert.cc:1088
 #, python-format
 msgid "%s: Joint weights and joint indices size mismatch for prim %s"
-msgstr "%s: Kích thước trọng lượng khớp nối và chỉ số khớp nối không xứng khớp với nhau đối với cấu trúc cơ bản %s"
+msgstr "%s: Kích thước trọng số khớp nối và chỉ số khớp nối không xứng khớp với nhau đối với cấu trúc cơ bản %s"
 
 #: source/blender/io/usd/intern/usd_skel_convert.cc:1102
 #, python-format
 msgid "%s: Unexpected joint weights interpolation type %s for prim %s"
-msgstr "%s: Kiểu nội suy trọng lượng khớp nối ngoài mong đợi %s đối với cấu trúc cơ bản %s"
+msgstr "%s: Kiểu nội suy trọng số khớp nối ngoài mong đợi %s đối với cấu trúc cơ bản %s"
 
 #: source/blender/io/usd/intern/usd_skel_convert.cc:1115
 #, python-format
@@ -191879,7 +191879,7 @@ msgstr "%s: Trọng số khớp nối có kích thước không mong muốn tron
 #: source/blender/io/usd/intern/usd_skel_convert.cc:1124
 #, python-format
 msgid "%s: Joint weights of unexpected size for constant interpolation for prim %s"
-msgstr "%s: Trọng lượng khớp nối có kích thước không mong muốn trong phép nội suy bất biến đối với cấu trúc cơ bản %s"
+msgstr "%s: Trọng số khớp nối có kích thước không mong muốn trong phép nội suy bất biến đối với cấu trúc cơ bản %s"
 
 #: source/blender/io/usd/intern/usd_skel_convert.cc:1150
 #, python-format
@@ -197361,7 +197361,7 @@ msgstr "Số lần làm nhòe mờ các giá trị cho tất cả các phần t�
 #. :src: Socket description from node group Smooth Geometry, file geometry_nodes_essentials.blend
 #: source/blender/nodes/geometry/nodes/node_geo_blur_attribute.cc:59
 msgid "Relative mix weight of neighboring elements"
-msgstr "Trọng lượng hòa trộn tương đối của các phần tử lân cận"
+msgstr "Trọng số hòa trộn tương đối của các phần tử lân cận"
 
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:36
 #: source/blender/nodes/geometry/nodes/node_geo_bone_info.cc:64
@@ -199301,7 +199301,7 @@ msgstr "Phương Trên của Dẫn Hướng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_interpolate_curves.cc:30
 msgid "Guide Group ID"
-msgstr "ID Nhóm của Hướng Dẫn"
+msgstr "ID Nhóm Đường Cong Dẫn Hướng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_interpolate_curves.cc:38
 msgid "Point Up"
@@ -200626,7 +200626,7 @@ msgstr "Đường cong để thay đổi bậc"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_nurbs_weight.cc:19
 msgid "Curves to set the weight on"
-msgstr "Các đường cong để đặt trọng lượng lên"
+msgstr "Các đường cong để đặt trọng số lên"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_point_radius.cc:18
 msgid "Points to set the radius of"
@@ -200686,7 +200686,7 @@ msgstr "Sự kết hợp của phạm vi và thể loại hình học này chưa
 #: source/blender/nodes/geometry/nodes/node_geo_sort_list.cc:57
 #: source/blender/nodes/geometry/nodes/node_geo_sort_list.cc:86
 msgid "Sort Weight"
-msgstr "Trọng Lượng Sắp Xếp"
+msgstr "Trọng Số Sắp Xếp"
 
 #: source/blender/nodes/geometry/nodes/node_geo_sort_elements.cc:30
 msgid "Geometry to sort the elements of"
@@ -200926,7 +200926,7 @@ msgstr "Mã Định Danh Góc Mục Tiêu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:39
 msgid "Target Curve ID"
-msgstr "Mã Đường Cong Mục Tiêu"
+msgstr "ID Đường Cong Đích"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:40
 msgid "Target Instance ID"
@@ -200950,7 +200950,7 @@ msgstr "ID Góc Nguồn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:55
 msgid "Source Curve ID"
-msgstr "Mã Định Danh Đường Cong Nguồn"
+msgstr "ID Đường Cong Nguồn"
 
 #: source/blender/nodes/geometry/nodes/node_geo_transfer_attributes.cc:56
 msgid "Source Instance ID"
@@ -201805,7 +201805,7 @@ msgstr "Độ Thô Ráp của Khuếch Tán"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:115
 msgid "Subsurface Weight"
-msgstr "Trọng Lượng của Lớp Dưới Bề Mặt"
+msgstr "Trọng Số của Lớp Dưới Bề Mặt"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:125
 msgid "Subsurface Radius"
@@ -201829,7 +201829,7 @@ msgstr "Xoay Chiều Dị Hướng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:218
 msgid "Transmission Weight"
-msgstr "Trọng Lượng Truyền Xạ"
+msgstr "Trọng Số Truyền Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:226
 msgid "Transmission Dispersion Scale"
@@ -201841,7 +201841,7 @@ msgstr "Số Abbe Phân Tán của Truyền Xạ"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:243
 msgid "Coat Weight"
-msgstr "Trọng Lượng của Lớp Tráng"
+msgstr "Trọng Số của Lớp Tráng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:253
 msgid "Coat Roughness"
@@ -201857,7 +201857,7 @@ msgstr "Pháp Tuyến của Lớp Tráng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:284
 msgid "Sheen Weight"
-msgstr "Trọng Lượng của Ánh Bóng Loáng"
+msgstr "Trọng Số của Ánh Bóng Loáng"
 
 #: source/blender/nodes/shader/nodes/node_shader_bsdf_principled.cc:293
 msgid "Sheen Roughness"
@@ -202395,7 +202395,7 @@ msgstr "Màu2"
 
 #: source/blender/nodes/shader/nodes/node_shader_mix_shader.cc:21
 msgid "Blend weight to use for mixing two shaders. At zero it uses the first shader entirely and at one the second shader"
-msgstr "Trọng lượng pha trộn sử dụng để hòa trộn hai bộ tô bóng với nhau. Ở mức 0, nó dùng hoàn toàn bộ tô bóng đầu tiên, và ở mức 1, sử dụng bộ tô bóng thứ hai"
+msgstr "Trọng số pha trộn sử dụng để hòa trộn hai bộ tô bóng với nhau. Ở mức 0, nó dùng hoàn toàn bộ tô bóng đầu tiên, và ở mức 1, sử dụng bộ tô bóng thứ hai"
 
 #: source/blender/nodes/shader/nodes/node_shader_normal.cc:30
 msgid "Dot"
@@ -205341,7 +205341,7 @@ msgstr "Sơn Điểm Đỉnh Khung Lưới"
 
 #. :src: Asset catalog from blender_assets.cats.txt
 msgid "Mesh Weight Paint"
-msgstr "Sơn Trọng Lượng Khung Lưới"
+msgstr "Sơn Trọng Số Khung Lưới"
 
 #. :src: Asset catalog from blender_assets.cats.txt
 msgid "Pixel Art"
@@ -208959,7 +208959,7 @@ msgstr "Khóa vị trí đầu ngọn khi làm mịn"
 
 #. :src: Socket description from node group Smooth Hair Curves, file procedural_hair_node_assets.blend
 msgid "Weight used for smoothing"
-msgstr "Trọng lượng dùng để làm mịn"
+msgstr "Trọng số dùng để làm mịn"
 
 #. :src: Asset name from file procedural_hair_node_assets.blend
 msgid "Straighten Hair Curves"
