@@ -31353,7 +31353,7 @@ msgstr "Hiển thị các tài sản vừa được lưu trữ trực tuyến (c
 #. :src: bpy.types.FileAssetSelectParams.asset_access:'ONLY_ONLINE'
 #. :src: bpy.types.PreferencesView.asset_access:'ONLY_ONLINE'
 msgid "Online Only"
-msgstr "Chỉ Trực Tuyến"
+msgstr "Duy Trực Tuyến"
 
 #. :src: bpy.types.FileAssetSelectParams.asset_access:'ONLY_ONLINE'
 #. :src: bpy.types.PreferencesView.asset_access:'ONLY_ONLINE'
@@ -31363,7 +31363,7 @@ msgstr "Chỉ hiển thị các tài sản cần tải xuống (yêu cầu kết
 #. :src: bpy.types.FileAssetSelectParams.asset_access:'ONLY_OFFLINE'
 #. :src: bpy.types.PreferencesView.asset_access:'ONLY_OFFLINE'
 msgid "Offline Only"
-msgstr "Chỉ Ngoại Tuyến"
+msgstr "Duy Ngoại Tuyến"
 
 #. :src: bpy.types.FileAssetSelectParams.asset_access:'ONLY_OFFLINE'
 #. :src: bpy.types.PreferencesView.asset_access:'ONLY_OFFLINE'
@@ -209019,3 +209019,11 @@ msgstr "Khoảng cách từ mặt phẳng nền"
 msgctxt "Sequence"
 msgid "Hard Split"
 msgstr "Cắt Thẳng"
+
+#: source/blender/editors/asset/intern/asset_shelf_asset_view.cc:477
+msgid "\"Online Only\" filter is enabled."
+msgstr "Bộ lọc \"Duy Trực Tuyến\" đang được bật."
+
+#: source/blender/editors/asset/intern/asset_shelf_asset_view.cc:480
+msgid "\"Offline Only\" filter is enabled."
+msgstr "Bộ lọc \"Duy Ngoại Tuyến\" đang được bật."
