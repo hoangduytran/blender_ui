@@ -68210,7 +68210,7 @@ msgstr "Chỉnh sửa cho vùng điểm nhấn. (Đã lỗi thời: Hãy sử d�
 
 #. :src: bpy.types.CompositorNodeColorBalance.gamma
 msgid "Correction for midtones. (Deprecated: Use Gamma input instead.)"
-msgstr "Chỉnh sửa cho vùng trung độ. (Đã lỗi thời: Hãy sử dụng đầu vào Gamma thay vì tính chất này.)"
+msgstr "Chỉnh sửa cho vùng trung sắc. (Đã lỗi thời: Hãy sử dụng đầu vào Gamma thay vì tính chất này.)"
 
 #. :src: bpy.types.CompositorNodeColorBalance.input_temperature
 msgid "Input Temperature"
@@ -68282,7 +68282,7 @@ msgstr "Lũy Thừa"
 
 #. :src: bpy.types.CompositorNodeColorBalance.power
 msgid "Correction for midtones. (Deprecated: Use Power input instead.)"
-msgstr "Hiệu chỉnh cho các vùng trung sắc. (Đã lỗi thời: Hãy sử dụng đầu vào Lũy Thừa thay vì tính chất này.)"
+msgstr "Hiệu chỉnh cho vùng trung sắc. (Đã lỗi thời: Hãy sử dụng đầu vào Lũy Thừa thay vì tính chất này.)"
 
 #. :src: bpy.types.CompositorNodeColorBalance.slope
 #. :src: bpy.types.StripColorBalanceData.slope
@@ -68304,7 +68304,7 @@ msgstr "Chỉnh Sửa Màu"
 
 #. :src: bpy.types.CompositorNodeColorCorrection
 msgid "Adjust the color of an image, separately in several tonal ranges (highlights, midtones and shadows)"
-msgstr "Điều chỉnh màu sắc của hình ảnh, phân tách ra thành nhiều phạm vi sắc độ (vùng điểm nhấn, trung sắc và vùng bóng tối)"
+msgstr "Điều chỉnh màu sắc của hình ảnh, phân tách ra thành nhiều phạm vi sắc độ (vùng điểm nhấn, vùng trung sắc và vùng bóng tối)"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.blue
 msgid "Blue channel active. (Deprecated: Use Apply On Blue input instead.)"
@@ -68396,11 +68396,11 @@ msgstr "Độ bão hòa (độ tươi của màu) chính. (Đã lỗi thời: H�
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_contrast
 msgid "Midtones Contrast"
-msgstr "Độ Tương Phản của Sắc Thái Trung Độ"
+msgstr "Độ Tương Phản Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_contrast
 msgid "Midtones contrast. (Deprecated: Use Midtones Contrast input instead.)"
-msgstr "Độ tương phản của sắc thái trung độ. (Đã lỗi thời: Hãy sử dụng đầu vào Độ Tương Phản của Sắc Thái Trung Độ thay vì tính chất này.)"
+msgstr "Độ tương phản của vùng trung sắc. (Đã lỗi thời: Hãy sử dụng đầu vào Độ Tương Phản Trung Sắc thay vì tính chất này.)"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_end
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:174
@@ -68409,39 +68409,39 @@ msgstr "Điểm Cuối Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_end
 msgid "End of midtones. (Deprecated: Use Midtones End input instead.)"
-msgstr "Điểm kết thúc của sắc thái trung độ. (Đã lỗi thời: Hãy sử dụng đầu vào Điểm Cuối Trung Sắc thay vì tính chất này.)"
+msgstr "Điểm kết thúc của vùng trung sắc. (Đã lỗi thời: Hãy sử dụng đầu vào Điểm Cuối Trung Sắc thay vì tính chất này.)"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gain
 msgid "Midtones Gain"
-msgstr "Khuếch Đại Trung Độ"
+msgstr "Độ Khuếch Đại Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gain
 msgid "Midtones gain. (Deprecated: Use Midtones Gain input instead.)"
-msgstr "Khuếch đại của sắc thái trung độ. (Đã lỗi thời: Hãy sử dụng đầu vào Khuếch Đại Trung Độ thay vì tính chất này.)"
+msgstr "Độ khuếch đại của vùng trung sắc. (Đã lỗi thời: Hãy sử dụng đầu vào Độ Khuếch Đại Trung Sắc thay vì tính chất này.)"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gamma
 msgid "Midtones Gamma"
-msgstr "Gamma Trung Độ"
+msgstr "Gamma Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gamma
 msgid "Midtones gamma. (Deprecated: Use Midtones Gamma input instead.)"
-msgstr "Gamma của sắc thái trung độ. (Đã lỗi thời: Hãy sử dụng đầu vào Gamma Trung Độ thay vì tính chất này.)"
+msgstr "Gamma của vùng trung sắc. (Đã lỗi thời: Hãy sử dụng đầu vào Gamma Trung Sắc thay vì tính chất này.)"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_lift
 msgid "Midtones Lift"
-msgstr "Nâng Trung Độ"
+msgstr "Độ Nâng Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_lift
 msgid "Midtones lift. (Deprecated: Use Midtones Lift input instead.)"
-msgstr "Nâng sắc thái trung độ. (Đã lỗi thời: Hãy sử dụng đầu vào Nâng Trung Độ thay vì tính chất này.)"
+msgstr "Độ nâng của vùng trung sắc. (Đã lỗi thời: Hãy sử dụng đầu vào Độ Nâng Trung Sắc thay vì tính chất này.)"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_saturation
 msgid "Midtones Saturation"
-msgstr "Bão Hòa Trung Độ"
+msgstr "Độ Bão Hòa Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_saturation
 msgid "Midtones saturation. (Deprecated: Use Midtones Saturation input instead.)"
-msgstr "Độ bão hòa (độ tươi) của sắc thái trung độ. (Đã lỗi thời: Hãy sử dụng đầu vào Bão Hòa Trung Độ thay vì tính chất này.)"
+msgstr "Độ bão hòa (độ tươi) của vùng trung sắc. (Đã lỗi thời: Hãy sử dụng đầu vào Độ Bão Hòa Trung Sắc thay vì tính chất này.)"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_start
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:167
@@ -68450,7 +68450,7 @@ msgstr "Điểm Đầu Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_start
 msgid "Start of midtones. (Deprecated: Use Midtones Start input instead.)"
-msgstr "Điểm khởi đầu của sắc thái trung độ. (Đã lỗi thời: Hãy sử dụng đầu vào Điểm Đầu Trung Sắc thay vì tính chất này.)"
+msgstr "Điểm khởi đầu của vùng trung sắc. (Đã lỗi thời: Hãy sử dụng đầu vào Điểm Đầu Trung Sắc thay vì tính chất này.)"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.red
 msgid "Red channel active. (Deprecated: Use Apply On Red input instead.)"
@@ -143585,7 +143585,7 @@ msgstr "Chỉnh sửa đối với toàn khoảng sắc thái"
 #: source/blender/nodes/composite/nodes/node_composite_colorbalance.cc:100
 #: source/blender/nodes/composite/nodes/node_composite_colorbalance.cc:103
 msgid "Correction for midtones"
-msgstr "Hiệu chỉnh cho các vùng trung sắc"
+msgstr "Hiệu chỉnh cho vùng trung sắc"
 
 #. :src: bpy.types.StripColorBalanceData.slope
 #: source/blender/nodes/composite/nodes/node_composite_colorbalance.cc:81
@@ -181527,23 +181527,23 @@ msgstr "Điều khiển độ nâng của các điểm nổi bật"
 
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:108
 msgid "Controls the saturation of the midtones"
-msgstr "Điều khiển độ bão hòa của tông trung gian"
+msgstr "Điều khiển độ bão hòa của vùng trung sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:114
 msgid "Controls the contrast of the midtones"
-msgstr "Điều khiển độ tương phản của tông trung gian"
+msgstr "Điều khiển độ tương phản của vùng trung sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:120
 msgid "Controls the gamma of the midtones"
-msgstr "Điều khiển gamma của tông trung gian"
+msgstr "Điều khiển gamma của vùng trung sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:126
 msgid "Controls the gain of the midtones"
-msgstr "Điều khiển mức gia tăng của tông trung gian"
+msgstr "Điều khiển độ khuếch đại của vùng trung sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:132
 msgid "Controls the lift of the midtones"
-msgstr "Điều khiển độ nâng của tông trung gian"
+msgstr "Điều khiển độ nâng của vùng trung sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:140
 msgid "Controls the saturation of the shadows"
@@ -181597,7 +181597,7 @@ msgstr "Các Điểm Nhấn"
 
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:102
 msgid "Midtones"
-msgstr "Trung Độ"
+msgstr "Trung Sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:166
 msgid "Tonal Range"
@@ -185578,7 +185578,7 @@ msgid ""
 "Gamma controls the relative intensity of the mid-tones compared to the full black and full white"
 msgstr ""
 "Giá trị hiệu chỉnh gamma, được áp dụng như color^gamma (màu sắc^gamma).\n"
-"Gamma kiểm soát cường độ tương đối của tông màu trung bình so với màu đen hoàn toàn và màu trắng hoàn toàn"
+"Gamma kiểm soát cường độ tương đối của vùng trung sắc so với màu đen hoàn toàn và màu trắng hoàn toàn"
 
 #: source/blender/nodes/shader/nodes/node_shader_geometry.cc:14
 msgid "Incoming"

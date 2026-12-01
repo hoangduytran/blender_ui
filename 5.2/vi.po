@@ -72384,7 +72384,7 @@ msgstr "Chỉnh Sửa Màu"
 
 #. :src: bpy.types.CompositorNodeColorCorrection
 msgid "Adjust the color of an image, separately in several tonal ranges (highlights, midtones and shadows)"
-msgstr "Điều chỉnh màu sắc của hình ảnh, phân tách ra thành nhiều phạm vi sắc độ (vùng điểm nhấn, trung sắc và vùng bóng tối)"
+msgstr "Điều chỉnh màu sắc của hình ảnh, phân tách ra thành nhiều phạm vi sắc độ (vùng điểm nhấn, vùng trung sắc và vùng bóng tối)"
 
 #. :src: bpy.types.CompositorNodeColorMatte
 msgid "Color Key"
@@ -150557,7 +150557,7 @@ msgstr "Lũy Thừa"
 #: source/blender/nodes/composite/nodes/node_composite_color_balance.cc:117
 #: source/blender/nodes/composite/nodes/node_composite_color_balance.cc:121
 msgid "Correction for midtones"
-msgstr "Hiệu chỉnh cho các vùng trung sắc"
+msgstr "Hiệu chỉnh cho vùng trung sắc"
 
 #. :src: bpy.types.StripColorBalanceData.slope
 #: source/blender/nodes/composite/nodes/node_composite_color_balance.cc:122
@@ -192505,23 +192505,23 @@ msgstr "Điều khiển độ nâng của các điểm nổi bật"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:103
 msgid "Controls the saturation of the midtones"
-msgstr "Điều khiển độ bão hòa của tông trung gian"
+msgstr "Điều khiển độ bão hòa của vùng trung sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:109
 msgid "Controls the contrast of the midtones"
-msgstr "Điều khiển độ tương phản của tông trung gian"
+msgstr "Điều khiển độ tương phản của vùng trung sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:115
 msgid "Controls the gamma of the midtones"
-msgstr "Điều khiển gamma của tông trung gian"
+msgstr "Điều khiển gamma của vùng trung sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:121
 msgid "Controls the gain of the midtones"
-msgstr "Điều khiển mức gia tăng của tông trung gian"
+msgstr "Điều khiển độ khuếch đại của vùng trung sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:127
 msgid "Controls the offset of the midtones"
-msgstr "Điều khiển độ nâng của tông trung gian"
+msgstr "Điều khiển độ dịch chuyển của vùng trung sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:135
 msgid "Controls the saturation of the shadows"
@@ -192545,11 +192545,11 @@ msgstr "Điều khiển độ nâng của bóng tối"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:168
 msgid "Specifies the luminance at which the midtones of the image start and the shadows end"
-msgstr "Chỉ định độ sáng mà tại đó các tông trung gian của hình ảnh bắt đầu và các bóng tối kết thúc"
+msgstr "Chỉ định độ sáng mà tại đó vùng trung sắc của hình ảnh bắt đầu và các bóng tối kết thúc"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:175
 msgid "Specifies the luminance at which the midtones of the image end and the highlights start"
-msgstr "Chỉ định độ sáng mà tại đó các tông trung gian của hình ảnh kết thúc và các điểm nổi bật bắt đầu"
+msgstr "Chỉ định độ sáng mà tại đó vùng trung sắc của hình ảnh kết thúc và các điểm nổi bật bắt đầu"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:182
 msgid "If true, the correction will be applied on the red channel"
@@ -192576,7 +192576,7 @@ msgstr "Các Điểm Nhấn"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:97
 msgid "Midtones"
-msgstr "Trung Độ"
+msgstr "Trung Sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_color_correction.cc:162
 msgid "Tonal Range"
@@ -198876,7 +198876,7 @@ msgid ""
 "Gamma controls the relative intensity of the mid-tones compared to the full black and full white"
 msgstr ""
 "Giá trị hiệu chỉnh gamma, được áp dụng như color^gamma (màu sắc^gamma).\n"
-"Gamma kiểm soát cường độ tương đối của tông màu trung bình so với màu đen hoàn toàn và màu trắng hoàn toàn"
+"Gamma kiểm soát cường độ tương đối của vùng trung sắc so với màu đen hoàn toàn và màu trắng hoàn toàn"
 
 #: source/blender/nodes/shader/nodes/node_shader_geometry.cc:16
 msgid "Incoming"
@@ -202216,7 +202216,7 @@ msgstr "Điện Ảnh Độc Lập 16 mm"
 
 #. :src: Menu item description from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "Overall soft, but with dense, punchy grain, textured midtones"
-msgstr "Tổng thể mềm mại, nhưng có hạt dày đặc và nổi bật, cùng các tông màu trung bình có kết cấu"
+msgstr "Tổng thể mềm mại, nhưng có hạt dày đặc và nổi bật, cùng vùng trung sắc có kết cấu"
 
 #. :src: Menu item name from node group Film Grain, file compositing_nodes_essentials.blend
 msgid "35 mm"

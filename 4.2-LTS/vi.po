@@ -67836,7 +67836,7 @@ msgstr "Hiệu chỉnh cho các vùng sáng"
 #. :src: bpy.types.CompositorNodeColorBalance.power
 #. :src: bpy.types.SequenceColorBalanceData.power
 msgid "Correction for midtones"
-msgstr "Hiệu chỉnh cho các vùng trung sắc"
+msgstr "Hiệu chỉnh cho vùng trung sắc"
 
 #. :src: bpy.types.CompositorNodeColorBalance.lift
 msgid "Correction for shadows"
@@ -67869,7 +67869,7 @@ msgstr "Chỉnh Sửa Màu"
 
 #. :src: bpy.types.CompositorNodeColorCorrection
 msgid "Adjust the color of an image, separately in several tonal ranges (highlights, midtones and shadows)"
-msgstr "Điều chỉnh màu sắc của hình ảnh, phân tách ra thành nhiều phạm vi sắc độ (vùng điểm nhấn, trung sắc và vùng bóng tối)"
+msgstr "Điều chỉnh màu sắc của hình ảnh, phân tách ra thành nhiều phạm vi sắc độ (vùng điểm nhấn, vùng trung sắc và vùng bóng tối)"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.blue
 msgid "Blue channel active"
@@ -67961,11 +67961,11 @@ msgstr "Độ bão hòa (độ tươi của màu) chính"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_contrast
 msgid "Midtones Contrast"
-msgstr "Độ Tương Phản của Sắc Thái Trung Độ"
+msgstr "Độ Tương Phản Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_contrast
 msgid "Midtones contrast"
-msgstr "Độ tương phản của sắc thái trung độ"
+msgstr "Độ tương phản của vùng trung sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_end
 msgid "Midtones End"
@@ -67973,39 +67973,39 @@ msgstr "Điểm Cuối Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_end
 msgid "End of midtones"
-msgstr "Điểm kết thúc của sắc thái trung độ"
+msgstr "Điểm kết thúc của vùng trung sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gain
 msgid "Midtones Gain"
-msgstr "Khuếch Đại Trung Độ"
+msgstr "Độ Khuếch Đại Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gain
 msgid "Midtones gain"
-msgstr "Khuếch đại của sắc thái trung độ"
+msgstr "Độ khuếch đại của vùng trung sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gamma
 msgid "Midtones Gamma"
-msgstr "Gamma Trung Độ"
+msgstr "Gamma Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_gamma
 msgid "Midtones gamma"
-msgstr "Gamma của sắc thái trung độ"
+msgstr "Gamma của vùng trung sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_lift
 msgid "Midtones Lift"
-msgstr "Nâng Trung Độ"
+msgstr "Độ Nâng Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_lift
 msgid "Midtones lift"
-msgstr "Nâng sắc thái trung độ"
+msgstr "Độ nâng của vùng trung sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_saturation
 msgid "Midtones Saturation"
-msgstr "Bão Hòa Trung Độ"
+msgstr "Độ Bão Hòa Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_saturation
 msgid "Midtones saturation"
-msgstr "Độ bão hòa (độ tươi) của sắc thái trung độ"
+msgstr "Độ bão hòa (độ tươi) của vùng trung sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_start
 msgid "Midtones Start"
@@ -68013,7 +68013,7 @@ msgstr "Điểm Đầu Trung Sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.midtones_start
 msgid "Start of midtones"
-msgstr "Điểm khởi đầu của sắc thái trung độ"
+msgstr "Điểm khởi đầu của vùng trung sắc"
 
 #. :src: bpy.types.CompositorNodeColorCorrection.red
 msgid "Red channel active"
@@ -177229,7 +177229,7 @@ msgstr "Các Điểm Nhấn"
 
 #: source/blender/nodes/composite/nodes/node_composite_colorcorrection.cc:116
 msgid "Midtones"
-msgstr "Trung Độ"
+msgstr "Trung Sắc"
 
 #: source/blender/nodes/composite/nodes/node_composite_cornerpin.cc:30
 msgid "Upper Left"
@@ -180115,7 +180115,7 @@ msgid ""
 "Gamma controls the relative intensity of the mid-tones compared to the full black and full white"
 msgstr ""
 "Giá trị hiệu chỉnh gamma\n"
-"Gamma kiểm soát cường độ tương đối của tông màu trung bình so với màu đen hoàn toàn và màu trắng hoàn toàn"
+"Gamma kiểm soát cường độ tương đối của vùng trung sắc so với màu đen hoàn toàn và màu trắng hoàn toàn"
 
 #: source/blender/nodes/shader/nodes/node_shader_geometry.cc:13
 msgid "True Normal"
