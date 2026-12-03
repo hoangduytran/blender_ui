@@ -21019,7 +21019,7 @@ msgstr "Hướng về phía mục tiêu bằng cách xoay quanh với góc độ
 #. :src: bpy.types.BONE_PT_inverse_kinematics
 #. :src: bpy.types.DATA_PT_iksolver_itasc
 msgid "Inverse Kinematics"
-msgstr "Động Học Ngược (IK)"
+msgstr "Động Học Ngược"
 
 #. :src: bpy.types.Constraint.type:'IK'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'IK'
@@ -21255,7 +21255,7 @@ msgstr "Khung hình đầu tiên của Hành Động để sử dụng"
 
 #. :src: bpy.types.ActionConstraint.last_slot_identifier
 msgid "The identifier of the most recently assigned action slot. The slot identifies which sub-set of the Action is considered to be for this constraint, and its identifier is used to find the right slot when assigning an Action."
-msgstr "ID của khe hành động được ấn định gần đây nhất. ID này xác định tập con nào của Hành Động sẽ được coi là dành cho ràng buộc này, và ID của nó được sử dụng để tìm đúng khe khi ấn định Hành Động."
+msgstr "Mã định danh của khe hành động được ấn định gần đây nhất. Khe này xác định tập con nào của Hành Động được dùng cho ràng buộc này. Mã định danh của khe được dùng để tìm đúng khe khi ấn định Hành Động."
 
 #. :src: bpy.types.ActionConstraint.max
 #. :src: bpy.types.FluidDomainSettings.flame_max_temp
@@ -39412,7 +39412,7 @@ msgstr "Suy Giảm Dần của Mô Phỏng"
 
 #. :src: bpy.types.Brush.cloth_sim_falloff
 msgid "Area to apply deformation falloff to the effects of the simulation"
-msgstr "Khu vực áp dụng sự suy giảm biến dạng dần dần của hiệu ứng đang mô phỏng"
+msgstr "Khu vực áp dụng sự suy giảm dần biến dạng của hiệu ứng đang mô phỏng"
 
 #. :src: bpy.types.Brush.cloth_sim_limit
 msgid "Simulation Limit"
@@ -50691,11 +50691,11 @@ msgstr "Nhân chiều dài của đường với tốc độ hạt"
 
 #. :src: bpy.types.ParticleSettings.use_whole_collection
 msgid "Whole Collection"
-msgstr "Toàn Bộ Bộ Sưu Tập"
+msgstr "Cả Bộ Sưu Tập"
 
 #. :src: bpy.types.ParticleSettings.use_whole_collection
 msgid "Use whole collection at once"
-msgstr "Sử dụng toàn bộ bộ sưu tập cùng một lúc"
+msgstr "Sử dụng cả bộ sưu tập cùng một lúc"
 
 #. :src: bpy.types.ParticleSettings.userjit
 #: scripts/startup/bl_ui/properties_particle.py:346
@@ -65033,7 +65033,7 @@ msgstr "Sắp Đặt"
 
 #. :src: bpy.types.CorrectiveSmoothModifier
 msgid "Corrective Smooth Modifier"
-msgstr "Bộ Điều Chỉnh Chỉnh Sửa Bằng Mịn Hóa"
+msgstr "Bộ Điều Chỉnh Làm Mịn Hiệu Chỉnh"
 
 #. :src: bpy.types.CorrectiveSmoothModifier
 msgid "Correct distortion caused by deformation"
@@ -73576,7 +73576,7 @@ msgstr "Lượng đóng góp của dải vào kết quả hiện tại"
 
 #. :src: bpy.types.NlaStrip.last_slot_identifier
 msgid "The identifier of the most recently assigned action slot. The slot identifies which sub-set of the Action is considered to be for this strip, and its identifier is used to find the right slot when assigning an Action."
-msgstr "ID của khe hành động được ấn định gần đây nhất. ID khe này xác định tập con nào của Hành Động sẽ được coi là dành cho dải này và ID của nó được sử dụng để tìm đúng khe khi ấn định Hành Động."
+msgstr "Mã định danh của khe hành động được ấn định gần đây nhất. Khe này xác định tập con nào của Hành Động được dùng cho dải này. Mã định danh của khe được dùng để tìm đúng khe khi ấn định Hành Động."
 
 #. :src: bpy.types.NlaStrip.modifiers
 msgid "Modifiers affecting all the F-Curves in the referenced Action"
@@ -76523,7 +76523,7 @@ msgstr "Xuất kết quả hình học ra tương đối với dịch chuyển c
 
 #. :src: bpy.types.GeometryNodeCollectionInfo.transform_space:'RELATIVE'
 msgid "Bring the input collection geometry into the modified object, maintaining the relative position between the objects in the scene"
-msgstr "Đưa hình học của bộ sưu tập đầu vào vào trong đối tượng được điều chỉnh, duy trì vị trí tương đối giữa các đối tượng trong cảnh"
+msgstr "Đưa hình học của bộ sưu tập đầu vào sang đối tượng được điều chỉnh, duy trì vị trí tương đối giữa các đối tượng trong cảnh"
 
 #. :src: bpy.types.GeometryNodeCombineList
 msgid "Combine List"
@@ -84791,8 +84791,8 @@ msgstr ""
 "\n"
 ">>> layout.context_pointer_set(\"animated_id\", animated_id)\n"
 "\n"
-"Khi ID đã được ấn định cho một khe rồi thì khe mới sẽ được tạo ra\n"
-"và đặt tên theo nó (đảm bảo tính độc nhất bằng con số hậu tố), đồng thời mọi\n"
+"Nếu ID đã có một khe được ấn định thì khe mới sẽ được\n"
+"đặt tên theo khe hiện có (đảm bảo tính độc nhất bằng con số hậu tố), đồng thời mọi\n"
 "dữ liệu hoạt họa của khe, vốn đã được ấn định, đều sẽ được sao chép sang khe mới."
 
 #. :src: bpy.types.ANIM_OT_slot_new_for_id
@@ -84834,7 +84834,7 @@ msgid ""
 msgstr ""
 "Hủy ấn định Khe Hành Động khỏi một ID.\n"
 "\n"
-"Lưu ý rằng _which_ ID (ID nào) sẽ bị hủy ấn định khe này phải được thiết lập trong\n"
+"Lưu ý rằng phải xác định ID _nào_ cần được hủy ấn định khe này trong\n"
 "con trỏ ngữ cảnh \"animated_id\", bằng cách sử dụng:\n"
 "\n"
 ">>> layout.context_pointer_set(\"animated_id\", animated_id)"
@@ -90499,7 +90499,7 @@ msgstr "Hành Động Thay Thế"
 
 #. :src: bpy.types.ANIM_OT_replace_action.new_session_uid
 msgid "The replacement Action's session uid to remap all selected Action's users to"
-msgstr "UID phiên của Hành Động thay thế để ánh xạ lại toàn bộ người dùng của Hành Động đã chọn"
+msgstr "UID phiên của Hành Động thay thế để ánh xạ lại toàn bộ các khối dữ liệu đang sử dụng Hành Động đã chọn sang Hành Động thay thế"
 
 #. :src: bpy.types.ANIM_OT_replace_action.old_session_uid
 #. :src: bpy.types.ANIM_OT_replace_action_duplicate.old_session_uid
@@ -109875,7 +109875,7 @@ msgstr "Đánh Dấu Bo Vát"
 #. :src: bpy.types.MESH_OT_shortest_path_pick.edge_mode:'FREESTYLE'
 #. :src: bpy.types.MESH_OT_shortest_path_select.edge_mode:'FREESTYLE'
 msgid "Tag Freestyle Edge Mark"
-msgstr "Đánh Dấu Dấu Cạnh Freestyle"
+msgstr "Đánh Dấu Cạnh Freestyle"
 
 #. :src: bpy.types.MESH_OT_shortest_path_pick.use_face_step
 #. :src: bpy.types.MESH_OT_shortest_path_select.use_face_step
@@ -134055,7 +134055,7 @@ msgstr "Hiển Thị các Nút BVH"
 
 #. :src: bpy.types.Paint.show_bvh_nodes
 msgid "Show the underlying BVH nodes as differently colored faces"
-msgstr "Hiển thị các nút BVH bên dưới dưới dạng các mặt có màu khác nhau"
+msgstr "Hiển thị các nút BVH bên dưới ở dạng các mặt có màu khác nhau"
 
 #. :src: bpy.types.Paint.show_hardness_curve
 msgid "Show Hardness Curve"
@@ -139501,8 +139501,8 @@ msgstr ""
 "Xác định định dạng cụ thể của các đối số mà trình soạn thảo văn bản dùng để mở các tập tin. Các đối số mở rộng hiện được hỗ trợ như sau:\n"
 "\n"
 "$filepath Đường dẫn tuyệt đối của tập tin.\n"
-"$line Dòng để mở tại đó (Không Bắt Buộc).\n"
-"$column Cột để mở tại đó, tính từ đầu dòng (Không Bắt Buộc).\n"
+"$line Dòng để mở tại đó (Không bắt buộc).\n"
+"$column Cột để mở tại đó, tính từ đầu dòng (Không bắt buộc).\n"
 "$line0 & column0 bắt đầu từ số 0 nhé.\n"
 "Ví dụ: -f $filepath -l $line -c $column"
 
@@ -146585,7 +146585,7 @@ msgstr "Định Dạng Phim"
 
 #. :src: bpy.types.RenderSettings.is_movie_format
 msgid "When true the format is a movie"
-msgstr "Khi giá trị là ĐÚNG thì định dạng là phim"
+msgstr "Khi giá trị là Đúng, định dạng là phim"
 
 #. :src: bpy.types.RenderSettings.line_thickness
 msgid "Line thickness in pixels"
@@ -156893,7 +156893,7 @@ msgstr "Mức Phân Hóa Khung Lưới Đồ Thị"
 
 #. :src: bpy.types.ThemeNodeEditor.grid_levels
 msgid "Number of subdivisions for the dot grid displayed in the background"
-msgstr "Lượng phân hóa cho khung lưới đồ thị chấm chấm hiển thị ở nền sau"
+msgstr "Số cấp phân hóa cho khung lưới đồ thị chấm chấm hiển thị ở nền sau"
 
 #. :src: bpy.types.ThemeNodeEditor.group_node
 #. :src: bpy.types.ViewerPathElem.type:'GROUP_NODE'
@@ -158429,7 +158429,7 @@ msgstr "Khóa Hóa Nhận Biết Tính Tuần Hoàn"
 
 #. :src: bpy.types.ToolSettings.use_keyframe_cycle_aware
 msgid "For channels with cyclic extrapolation, keyframe insertion is automatically remapped inside the cycle time range, and keeps ends in sync. Curves newly added to actions with a Manual Frame Range and Cyclic Animation are automatically made cyclic."
-msgstr "Đối với các kênh có ngoại suy tuần hoàn, việc chèn khung khóa sẽ tự động tái ánh xạ trong phạm vi thời gian chu kỳ, và duy trì các đầu (đầu/đít) đồng bộ hóa. Các đường cong mới được thêm vào các hành động có Phạm Vi Khung Hình Thủ Công và Hoạt Họa Tuần Hoàn sẽ được biến thành tuần hoàn."
+msgstr "Đối với các kênh có ngoại suy tuần hoàn, việc chèn khung khóa sẽ tự động tái ánh xạ trong phạm vi thời gian chu kỳ, và giữ hai đầu đồng bộ. Các đường cong mới được thêm vào các hành động có Phạm Vi Khung Hình Thủ Công và Hoạt Họa Tuần Hoàn sẽ được biến thành tuần hoàn."
 
 #. :src: bpy.types.ToolSettings.use_keyframe_insert_auto
 msgid "Automatically insert keyframes on modified properties"
@@ -166650,7 +166650,7 @@ msgstr "với trình điều khiển Windows phiên bản %s hoặc mới hơn"
 
 #: scripts/addons_core/cycles/properties.py:2028
 msgid "  - intel-level-zero-gpu or intel-compute-runtime version"
-msgstr "  - phiên bản intel-level-zero-gpu (\"trình điều khiển GPU Intel Level Zero\") hoặc intel-compute-runtime (\"môi trường thời gian chạy tính toán Intel\")"
+msgstr "  - phiên bản intel-level-zero-gpu (\"trình điều khiển gpu intel level zero\") hoặc intel-compute-runtime (\"môi trường thời gian chạy tính toán Intel\")"
 
 #: scripts/addons_core/cycles/properties.py:2036
 msgid "  - oneAPI Level-Zero Loader"
@@ -170690,7 +170690,7 @@ msgstr "Góc Độ Khởi Đầu Hợp Nhất về Cực"
 
 #: scripts/startup/bl_ui/properties_data_camera.py:279
 msgid "Panoramic Depth of Field is not supported yet"
-msgstr "Chế độ độ sâu trường ảnh toàn cảnh hiện chưa được hỗ trợ"
+msgstr "Chế độ độ sâu trường ảnh toàn cảnh hiện nay chưa được hỗ trợ"
 
 #: scripts/startup/bl_ui/properties_data_camera.py:286
 msgid "Focus on Bone"
@@ -173801,7 +173801,7 @@ msgstr "Phóng Chiếu UV Thông Minh..."
 #: scripts/startup/bl_ui/space_image.py:422
 msgctxt "Operator"
 msgid "Lightmap Pack..."
-msgstr "Đóng Gói UV cho Bản Đồ Ánh Sáng..."
+msgstr "Đóng Gói Ánh Xạ Ánh Sáng..."
 
 #: scripts/startup/bl_ui/space_image.py:423
 msgctxt "Operator"
@@ -195648,7 +195648,7 @@ msgstr "Tên hiển thị của khe hành động thì không được để tr�
 
 #: source/blender/makesrna/intern/rna_action.cc:341
 msgid "Action slot identifiers should be at least three characters"
-msgstr "ID của khe hành động phải có ít nhất là ba ký tự"
+msgstr "Các định danh của khe hành động phải có ít nhất ba ký tự"
 
 #: source/blender/makesrna/intern/rna_action.cc:352
 #, python-format
@@ -202965,7 +202965,7 @@ msgstr "Ô"
 
 #: source/blender/nodes/geometry/nodes/node_geo_instance_on_points.cc:152
 msgid "Realized geometry is not used when pick instances is true"
-msgstr "Hình học hiện thực hóa sẽ không được sử dụng khi tùy chọn chọn thực thể được bật"
+msgstr "Hình học hiện thực hóa sẽ không được sử dụng khi tùy chọn chọn thực thể được bật lên"
 
 #. :src: Socket name from node group Instance on Elements, file geometry_nodes_essentials.blend
 #. :src: Socket name from node group Scatter on Surface, file geometry_nodes_essentials.blend
