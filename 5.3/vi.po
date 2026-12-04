@@ -142603,7 +142603,7 @@ msgstr "Ảnh Hưởng Môi Dưới"
 
 #. :src: bpy.types.RigifyParameters.jaw_mouth_influence
 msgid "Influence of the jaw on the bottom lip chains"
-msgstr "Ảnh hưởng của hàm đến các chuỗi môi dưới"
+msgstr "Ảnh hưởng của hàm đến các dây chuyền môi dưới"
 
 #. :src: bpy.types.RigifyParameters.jaw_secondary_influence
 msgid "Secondary Influence Falloff"
@@ -142922,7 +142922,7 @@ msgstr "Điều Khiển Đỉnh Đầu Trực Tiếp"
 
 #. :src: bpy.types.RigifyParameters.sik_stretch_control:'DIRECT_TIP'
 msgid "The last bone of the chain is directly controlled, like the hand in an IK arm, and the middle stretches to reach it"
-msgstr "Xương cuối cùng của chuỗi sẽ được điều khiển trực tiếp, giống như bàn tay trong cánh tay IK, và phần giữa được kéo giãn ra để chạm tới nó"
+msgstr "Xương cuối cùng của dây chuyền sẽ được điều khiển trực tiếp, giống như bàn tay trong cánh tay IK, và phần giữa được kéo giãn ra để chạm tới nó"
 
 #. :src: bpy.types.RigifyParameters.sik_stretch_control:'MANUAL_STRETCH'
 msgid "Manual Squash & Stretch"
@@ -142946,7 +142946,7 @@ msgstr "Kết Nối các Đầu Xứng Khớp"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_connect_ends
 msgid "Create a smooth B-Bone transition if an end of the chain meets another chain going in the same direction"
-msgstr "Tạo chuyển tiếp Xương-Dẻo mượt mà nếu một đầu của chuỗi gặp một chuỗi khác đi theo cùng chiều hướng"
+msgstr "Tạo chuyển tiếp Xương-Dẻo mượt mà nếu một đầu của dây chuyền gặp một dây chuyền khác đi theo cùng chiều hướng"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_connect_mirror
 msgid "Connect With Mirror"
@@ -142954,7 +142954,7 @@ msgstr "Kết Nối Với Đối Xứng"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_connect_mirror
 msgid "Create a smooth B-Bone transition if an end of the chain meets its mirror"
-msgstr "Tạo sự chuyển tiếp Xương-Dẻo mượt mà nếu một đầu của chuỗi gặp phần đối xứng của nó"
+msgstr "Tạo sự chuyển tiếp Xương-Dẻo mượt mà nếu một đầu của dây chuyền gặp phần đối xứng của nó"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_connect_sharp_angle
 msgid "Sharpen Corner"
@@ -142978,7 +142978,7 @@ msgstr "Suy Giảm Dần Dọc theo Đường Cong Dây Chuyền"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_length
 msgid "Falloff is computed along the curve of the chain, instead of projecting on the axis connecting the start and end points"
-msgstr "Suy giảm dần được tính toán dọc theo đường cong của chuỗi, thay vì phóng chiếu lên trục kết nối điểm khởi đầu và điểm kết thúc"
+msgstr "Suy giảm dần được tính toán dọc theo đường cong của dây chuyền, thay vì phóng chiếu lên trục kết nối điểm khởi đầu và điểm kết thúc"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_scale
 msgid "Propagate Scale"
@@ -142986,7 +142986,7 @@ msgstr "Lan Truyền Tỷ Lệ"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_scale
 msgid "Propagate scale from main controls throughout the chain"
-msgstr "Lan truyền tỷ lệ từ các điều khiển chính xuyên suốt toàn bộ chuỗi"
+msgstr "Lan truyền tỷ lệ từ các điều khiển chính xuyên suốt toàn bộ dây chuyền"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_spherical
 msgid "Spherical Falloff"
@@ -143002,7 +143002,7 @@ msgstr "Lan Truyền đến các Điều Khiển"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_to_controls
 msgid "Expose scale and/or twist propagated to tweak controls to be seen as parent motion by glue or other chains using Merge Parent Rotation And Scale. Otherwise it is only propagated internally within this chain"
-msgstr "Bộc lộ tỷ lệ và/hoặc độ xoắn lan truyền tới các điều khiển tinh chỉnh, để có thể được xem như chuyển động của đối tượng phụ huynh bởi dính vào hoặc các chuỗi khác sử dụng Hội Nhập Xoay Chiều Và Tỷ Lệ của Phụ Huynh. Nếu không thì nó chỉ được lan truyền nội bộ trong chuỗi này mà thôi"
+msgstr "Bộc lộ tỷ lệ và/hoặc độ xoắn lan truyền tới các điều khiển tinh chỉnh, để có thể được xem như chuyển động của đối tượng phụ huynh bởi dính vào hoặc các dây chuyền khác sử dụng Hội Nhập Xoay Chiều Và Tỷ Lệ của Phụ Huynh. Nếu không thì nó chỉ được lan truyền nội bộ trong dây chuyền này mà thôi"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_twist
 msgid "Propagate Twist"
@@ -143010,7 +143010,7 @@ msgstr "Lan Truyền Độ Xoắn"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_twist
 msgid "Propagate twist from main controls throughout the chain"
-msgstr "Lan truyền độ xoắn từ các điều khiển chính xuyên suốt toàn bộ chuỗi"
+msgstr "Lan truyền độ xoắn từ các điều khiển chính xuyên suốt toàn bộ dây chuyền"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_pivot_pos
 msgid "Middle Control Position"
@@ -143022,11 +143022,11 @@ msgstr "Vị trí của điều khiển ở giữa, bị tắt đi nếu bằng 
 
 #. :src: bpy.types.RigifyParameters.skin_chain_priority
 msgid "Chain Priority"
-msgstr "Quyền Ưu Tiên của Chuỗi"
+msgstr "Mức Ưu Tiên của Dây Chuyền"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_priority
 msgid "When merging controls, chains with higher priority always win"
-msgstr "Khi hợp nhất các điều khiển, các chuỗi có mức độ ưu tiên cao hơn sẽ luôn luôn thắng"
+msgstr "Khi hợp nhất các điều khiển, các dây chuyền có mức độ ưu tiên cao hơn sẽ luôn luôn thắng"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_use_reparent
 msgid "Merge Parent Rotation And Scale"
@@ -143034,7 +143034,7 @@ msgstr "Hội Nhập Xoay Chiều và Tỷ Lệ của Phụ Huynh"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_use_reparent
 msgid "When controls are merged into ones owned by other chains, include parent-induced rotation/scale difference into handle motion. Otherwise only local motion of the control bone is used"
-msgstr "Khi các điều khiển được hợp nhất vào các điều khiển do các chuỗi khác sở hữu thì bao gồm sự khác biệt về tỷ lệ/xoay chiều do phụ huynh tạo ra vào chuyển động của tay cầm. Nếu không thì chỉ sử dụng chuyển động cục bộ của xương điều khiển mà thôi"
+msgstr "Khi các điều khiển được hợp nhất vào các điều khiển do các dây chuyền khác sở hữu thì bao gồm sự khác biệt về tỷ lệ/xoay chiều do phụ huynh tạo ra vào chuyển động của tay cầm. Nếu không thì chỉ sử dụng chuyển động cục bộ của xương điều khiển mà thôi"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_use_scale
 msgid "Use Handle Scale"
@@ -143126,7 +143126,7 @@ msgstr "Cầu Nối Biến Dạng"
 
 #. :src: bpy.types.RigifyParameters.skin_glue_head_mode:'BRIDGE'
 msgid "Other than adding glue constraints to the control, the rig acts as a one segment basic deform chain"
-msgstr "Ngoài việc thêm các ràng buộc dính vào điều khiển, giàn điều khiển hoạt động như một chuỗi biến dạng cơ bản đơn phân đoạn"
+msgstr "Ngoài việc thêm các ràng buộc dính vào điều khiển, giàn điều khiển hoạt động như một dây chuyền biến dạng cơ bản đơn phân đoạn"
 
 #. :src: bpy.types.RigifyParameters.skin_glue_tail_reparent
 msgid "Target Local With Parents"
