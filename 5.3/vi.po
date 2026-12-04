@@ -56035,7 +56035,7 @@ msgstr "Tự động chọn kiểu chuyển tiếp dựa trên kiểu nội suy 
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_IN'
 #. :src: bpy.types.GRAPH_OT_easing_type.type:'EASE_IN'
 msgid "Ease In"
-msgstr "Chuyển Tiếp Đầu/Nắn Mềm Đầu"
+msgstr "Chuyển Tiếp Đầu"
 
 #. :src: bpy.types.Keyframe.easing:'EASE_IN'
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_IN'
@@ -56048,7 +56048,7 @@ msgstr "Chỉ ở đầu gần nhất với khung khóa tiếp theo mà thôi"
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_OUT'
 #. :src: bpy.types.GRAPH_OT_easing_type.type:'EASE_OUT'
 msgid "Ease Out"
-msgstr "Chuyển Tiếp Đuôi/Nắn Mềm Đuôi"
+msgstr "Chuyển Tiếp Đuôi"
 
 #. :src: bpy.types.Keyframe.easing:'EASE_OUT'
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_OUT'
@@ -99811,7 +99811,7 @@ msgstr "Pha trộn các khung khóa từ trạng thái hiện tại sang đườ
 
 #. :src: bpy.types.GRAPH_OT_blend_to_ease.factor
 msgid "Favor either original data or ease curve"
-msgstr "Ưu tiên dữ liệu gốc hoặc đường cong chậm rãi"
+msgstr "Ưu tiên dữ liệu gốc hoặc đường cong gia giảm tốc"
 
 #. :src: bpy.types.GRAPH_OT_blend_to_neighbor
 #. :src: bpy.types.POSE_OT_blend_to_neighbor
@@ -100004,7 +100004,7 @@ msgstr "Gia Giảm Tốc các Khung Khóa"
 
 #. :src: bpy.types.GRAPH_OT_ease
 msgid "Align keyframes on a ease-in or ease-out curve"
-msgstr "Căn chỉnh các khung khóa trên đường cong chậm rãi-vào hoặc chậm rãi-ra"
+msgstr "Căn chỉnh các khung khóa trên đường cong gia tốc hoặc giảm tốc"
 
 #. :src: bpy.types.GRAPH_OT_ease.factor
 msgid "Curve Bend"
@@ -100012,7 +100012,7 @@ msgstr "Độ Uốn của Đường Cong"
 
 #. :src: bpy.types.GRAPH_OT_ease.factor
 msgid "Defines if the keys should be aligned on an ease-in or ease-out curve"
-msgstr "Xác định xem các khóa có nên được căn chỉnh theo đường cong chậm rãi-vào hoặc chậm rãi-ra hay không"
+msgstr "Xác định xem các khóa có nên được căn chỉnh theo đường cong gia tốc hoặc giảm tốc hay không"
 
 #. :src: bpy.types.GRAPH_OT_ease.sharpness
 msgid "Higher values make the change more abrupt"
@@ -101409,7 +101409,7 @@ msgstr "Kiểu Chuyển Tiếp"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.easing
 msgid "Which ends of the segment between the preceding and following Grease Pencil frames easing interpolation is applied to"
-msgstr "Đầu nào của phân đoạn giữa các khung hình Bút Chì Dầu đứng trước và đứng sau sẽ được nội suy chậm rãi"
+msgstr "Đầu nào của phân đoạn giữa các khung hình Bút Chì Dầu đứng trước và đứng sau sẽ được áp dụng kiểu chuyển tiếp của nội suy"
 
 #. :src: bpy.types.GREASE_PENCIL_OT_interpolate_sequence.easing:'AUTO'
 msgctxt "GPencil"
