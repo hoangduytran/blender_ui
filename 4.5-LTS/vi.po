@@ -33641,7 +33641,7 @@ msgstr "Rigify Tên Giàn Điều Khiển"
 
 #. :src: bpy.types.Armature.rigify_rig_basename
 msgid "Optional. If specified, this name will be used for the newly generated rig, widget collection and script. Otherwise, a name is generated based on the name of the metarig object by replacing 'metarig' with 'rig', 'META' with 'RIG', or prefixing with 'RIG-'. When updating an already generated rig its name is never changed"
-msgstr "Tùy chọn không bắt buộc. Nếu được chỉ định thì tên này sẽ được sử dụng cho giàn điều khiển, bộ sưu tập thành tố điều khiển và tập lệnh mới sinh tạo. Nếu không thì tên sẽ được sinh tạo ra dựa trên tên của đối tượng giàn siêu (metarig) bằng cách thay thế chữ ‘metarig' bằng 'rig', 'META' bằng 'RIG’, hoặc cho thêm tiền tố 'RIG-' vào. Khi cập nhật một giàn điều khiển vốn đã sinh tạo rồi thì tên của nó sẽ không bao giờ thay đổi cả"
+msgstr "Tùy chọn không bắt buộc. Nếu được chỉ định thì tên này sẽ được sử dụng cho giàn điều khiển, bộ sưu tập thành tố điều khiển và tập lệnh mới sinh tạo. Nếu không thì tên sẽ được sinh tạo ra dựa trên tên của đối tượng giàn điều khiển mẫu (metarig) bằng cách thay thế chữ ‘metarig' bằng 'rig', 'META' bằng 'RIG’, hoặc cho thêm tiền tố 'RIG-' vào. Khi cập nhật một giàn điều khiển vốn đã sinh tạo rồi thì tên của nó sẽ không bao giờ thay đổi cả"
 
 #. :src: bpy.types.Armature.rigify_rig_ui
 msgid "Rigify Target Rig UI"
@@ -33657,7 +33657,7 @@ msgstr "Rigify Giàn Điều Khiển Mục Tiêu"
 
 #. :src: bpy.types.Armature.rigify_target_rig
 msgid "Defines which rig to overwrite. If unset, a new one will be created with name based on the Rig Name option or the name of the metarig"
-msgstr "Xác định giàn điều khiển nào sẽ viết đè lên. Nếu không đặt thì một giàn điều khiển mới sẽ được tạo ra với cái tên dựa trên tùy chọn Tên Giàn Điều Khiển hoặc tên của giàn siêu (metarig)"
+msgstr "Xác định giàn điều khiển nào sẽ viết đè lên. Nếu không đặt thì một giàn điều khiển mới sẽ được tạo ra với cái tên dựa trên tùy chọn Tên Giàn Điều Khiển hoặc tên của giàn điều khiển mẫu (metarig)"
 
 #. :src: bpy.types.Armature.rigify_theme_to_add
 #. :src: bpy.types.ARMATURE_OT_rigify_color_set_add_theme.theme
@@ -55413,11 +55413,11 @@ msgstr "Bộ Sưu Tập Xương Đặc Biệt"
 
 #. :src: bpy.types.ARMATURE_MT_rigify_metarigs
 msgid "Add -> Armature -> Rigify Meta-Rigs."
-msgstr "Thêm -> Khung Rối -> Rigify Giàn Điều Khiển Siêu."
+msgstr "Thêm -> Khung Rối -> Rigify các Giàn Điều Khiển Mẫu."
 
 #. :src: bpy.types.ARMATURE_MT_rigify_metarigs
 msgid "Rigify Meta-Rigs"
-msgstr "Rigify các Giàn Điều Khiển Siêu"
+msgstr "Rigify các Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.ASSETBROWSER_MT_catalog
 #. :src: bpy.types.BRUSH_OT_asset_edit_metadata.catalog_path
@@ -79333,12 +79333,12 @@ msgstr "Sao Chép Màu sang cái Đã Chọn"
 
 #. :src: bpy.types.ARMATURE_OT_metarig_sample_add
 msgid "Create a sample metarig to be modified before generating the final rig"
-msgstr "Tạo một giàn siêu mẫu để sửa đổi trước khi sinh tạo giàn điều khiển cuối cùng"
+msgstr "Tạo một bản mẫu của giàn điều khiển mẫu để sửa đổi trước khi sinh tạo giàn điều khiển cuối cùng"
 
 #. :src: bpy.types.ARMATURE_OT_metarig_sample_add
 msgctxt "Operator"
 msgid "Add Metarig Sample"
-msgstr "Thêm Giàn Siêu Mẫu"
+msgstr "Thêm Bản Mẫu của Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_add_color_sets
 msgctxt "Operator"
@@ -79388,30 +79388,30 @@ msgstr "Rigify Xóa Toàn Bộ các Bộ Màu"
 #. :src: bpy.types.ARMATURE_OT_rigify_encode_metarig
 #. :src: bpy.types.MESH_OT_rigify_encode_mesh_widget
 msgid "Create Python code that will generate the selected metarig"
-msgstr "Tạo mã Python để sinh tạo ra giàn siêu (metarig) đã chọn"
+msgstr "Tạo mã Python để sinh tạo ra giàn điều khiển mẫu (metarig) đã chọn"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_encode_metarig
 msgctxt "Operator"
 msgid "Rigify Encode Metarig"
-msgstr "Rigify Mã Hóa Giàn Siêu"
+msgstr "Rigify Mã Hóa Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_encode_metarig_sample
 msgid "Create Python code that will generate the selected metarig as a sample"
-msgstr "Tạo mã Python để sinh tạo giàn siêu (metarig) đã chọn làm một bản mẫu"
+msgstr "Tạo mã Python để sinh tạo giàn điều khiển mẫu (metarig) đã chọn làm một bản mẫu"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_encode_metarig_sample
 msgctxt "Operator"
 msgid "Rigify Encode Metarig Sample"
-msgstr "Rigify Mã Hóa Giàn Siêu Mẫu"
+msgstr "Rigify Mã Hóa Bản Mẫu của Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_upgrade_layers
 msgid "Upgrades the metarig from bone layers to bone collections"
-msgstr "Nâng cấp giàn siêu từ các tầng lớp xương thành các bộ sưu tập xương"
+msgstr "Nâng cấp giàn điều khiển mẫu từ các tầng lớp xương thành các bộ sưu tập xương"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_upgrade_layers
 msgctxt "Operator"
 msgid "Rigify Upgrade Metarig Layers"
-msgstr "Rigify Nâng Cấp Tầng Lớp Giàn Siêu"
+msgstr "Rigify Nâng Cấp Tầng Lớp Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_use_standard_colors
 msgctxt "Operator"
@@ -80524,42 +80524,42 @@ msgstr "Biến Hóa Hoạt Họa sang Delta"
 #. :src: bpy.types.OBJECT_OT_armature_basic_human_metarig_add
 msgctxt "Operator"
 msgid "Add Basic human (metarig)"
-msgstr "Thêm giàn xương người Cơ Bản (giàn siêu)"
+msgstr "Thêm giàn xương người Cơ Bản (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_basic_quadruped_metarig_add
 msgctxt "Operator"
 msgid "Add Basic quadruped (metarig)"
-msgstr "Thêm giàn tứ chi Cơ Bản (giàn siêu)"
+msgstr "Thêm giàn tứ chi Cơ Bản (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_bird_metarig_add
 msgctxt "Operator"
 msgid "Add Bird (metarig)"
-msgstr "Thêm Giàn Chim (giàn siêu)"
+msgstr "Thêm Giàn Chim (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_cat_metarig_add
 msgctxt "Operator"
 msgid "Add Cat (metarig)"
-msgstr "Thêm Giàn Xương Mèo (giàn siêu)"
+msgstr "Thêm Giàn Xương Mèo (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_horse_metarig_add
 msgctxt "Operator"
 msgid "Add Horse (metarig)"
-msgstr "Thêm Giàn Xương Ngựa (giàn siêu)"
+msgstr "Thêm Giàn Xương Ngựa (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_human_metarig_add
 msgctxt "Operator"
 msgid "Add Human (metarig)"
-msgstr "Thêm Giàn Xương Người (giàn siêu)"
+msgstr "Thêm Giàn Xương Người (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_shark_metarig_add
 msgctxt "Operator"
 msgid "Add Shark (metarig)"
-msgstr "Thêm Giàn Xương Cá Mập (giàn siêu)"
+msgstr "Thêm Giàn Xương Cá Mập (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_wolf_metarig_add
 msgctxt "Operator"
 msgid "Add Wolf (metarig)"
-msgstr "Thêm Giàn Xương Chó Sói (giàn siêu)"
+msgstr "Thêm Giàn Xương Chó Sói (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_assign_property_defaults
 msgid "Assign the current values of custom properties as their defaults, for use as part of the rest pose state in NLA track mixing"
@@ -80888,7 +80888,7 @@ msgstr "Nâng Cấp Giàn Điều Khiển Mặt"
 #. :src: bpy.types.POSE_OT_rigify_upgrade_types
 msgctxt "Operator"
 msgid "Rigify Upgrade Metarig Types"
-msgstr "Rigify Nâng Cấp các loại Giàn Siêu"
+msgstr "Rigify Nâng Cấp các Thể Loại Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.POSE_OT_selection_set_add
 msgctxt "Operator"
@@ -85468,7 +85468,7 @@ msgstr "Kích hoạt bộ sưu tập này"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_upgrade_layers
 msgid "Upgrade the metarig from bone layers to bone collections"
-msgstr "Nâng cấp giàn siêu từ các tầng lớp xương lên các bộ sưu tập xương"
+msgstr "Nâng cấp giàn điều khiển mẫu từ các tầng lớp xương lên các bộ sưu tập xương"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_validate_layers
 msgid ""
@@ -85476,7 +85476,7 @@ msgid ""
 "Always run this both before and after joining two metarig armature objects into one to avoid glitches"
 msgstr ""
 "Xác nhận các tham chiếu từ những cài đặt thành phần giàn điều khiển đến các bộ sưu tập xương.\n"
-"Luôn luôn chạy cái này trước và sau khi ghép nối hai đối tượng khung rối giàn siêu thành một để tránh trục trặc"
+"Luôn luôn chạy cái này trước và sau khi ghép nối hai đối tượng khung rối của giàn điều khiển mẫu thành một để tránh trục trặc"
 
 #. :src: bpy.types.ARMATURE_OT_roll_clear
 msgctxt "Operator"
@@ -111800,7 +111800,7 @@ msgstr "Tên Mô-Đun"
 
 #. :src: bpy.types.POSE_OT_rigify_generate
 msgid "Generate a rig from the active metarig armature"
-msgstr "Sinh tạo một giàn điều khiển từ khung rối giàn siêu đang hoạt động"
+msgstr "Sinh tạo một giàn điều khiển từ khung rối của giàn điều khiển mẫu đang hoạt động"
 
 #. :src: bpy.types.POSE_OT_rigify_upgrade_face
 msgid "Upgrades the legacy super_face rig type to the new modular face. This preserves compatibility with existing weight painting, but not animation"
@@ -111808,7 +111808,7 @@ msgstr "Nâng cấp loại giàn super_face (mặt_cao cấp) cũ lên mặt mô
 
 #. :src: bpy.types.POSE_OT_rigify_upgrade_types
 msgid "Upgrade the Rigify types on the active metarig armature"
-msgstr "Nâng cấp các kiểu giàn Điều Khiển trên khung rối giàn siêu đang hoạt động"
+msgstr "Nâng cấp các thể loại giàn điều khiển Rigify trên khung rối của giàn điều khiển mẫu đang hoạt động"
 
 #. :src: bpy.types.POSE_OT_rot_clear
 msgctxt "Operator"
@@ -123118,11 +123118,11 @@ msgstr "Tái nạp tập tin đã lưu"
 
 #. :src: bpy.types.WM_OT_rigify_add_feature_set
 msgid "Add external feature set (rigs, metarigs, ui templates)"
-msgstr "Thêm bộ chức năng ở bên ngoài (các giàn điều khiển, giàn siêu, mẫu giao diện người dùng)"
+msgstr "Thêm bộ chức năng ở bên ngoài (các giàn điều khiển, giàn điều khiển mẫu, mẫu giao diện người dùng)"
 
 #. :src: bpy.types.WM_OT_rigify_remove_feature_set
 msgid "Remove external feature set (rigs, metarigs, ui templates)"
-msgstr "Xóa bộ tính năng bên ngoài (các giàn điều khiển, giàn siêu, mẫu giao diện người dùng)"
+msgstr "Xóa bộ tính năng bên ngoài (các giàn điều khiển, giàn điều khiển mẫu, mẫu giao diện người dùng)"
 
 #. :src: bpy.types.WM_OT_save_as_mainfile
 msgid "Save the current file in the desired location"
@@ -132278,7 +132278,7 @@ msgstr "Hành động áp dụng cho giàn điều khiển thông qua các ràng
 
 #. :src: bpy.types.ActionSlot.enabled
 msgid "Create constraints for this action on the generated rig"
-msgstr "Tạo ràng buộc cho hành động này trên giàn điều khiển đã sinh tạo"
+msgstr "Tạo ràng buộc cho hành động này trên giàn điều khiển sinh tạo"
 
 #. :src: bpy.types.ActionSlot.frame_end
 msgid "Last frame of the action's timeline"
@@ -132307,7 +132307,7 @@ msgstr "Xương Điều Khiển"
 
 #. :src: bpy.types.ActionSlot.subtarget
 msgid "Select a bone on the generated rig which will drive this action"
-msgstr "Chọn một xương trên giàn sinh tạo, tức cái sẽ điều vận hành động này"
+msgstr "Chọn một xương trên giàn điều khiển sinh tạo, tức cái sẽ điều vận hành động này"
 
 #. :src: bpy.types.ActionSlot.symmetrical
 msgid "Symmetrical"
@@ -155287,7 +155287,7 @@ msgstr "Kho lưu trữ bộ tính năng phải có chứa một thư mục cơ s
 
 #: scripts/addons_core/rigify/feature_set_list.py:271
 msgid "The feature set archive has no rigs or metarigs, or is missing __init__.py"
-msgstr "Kho lưu trữ bộ tính năng không có giàn điều khiển hoặc giàn siêu nào, hoặc thiếu tập tin __init__.py"
+msgstr "Kho lưu trữ bộ tính năng không có giàn điều khiển hoặc giàn điều khiển mẫu nào, hoặc thiếu tập tin __init__.py"
 
 #: scripts/addons_core/rigify/feature_set_list.py:258
 #, python-brace-format
@@ -155596,23 +155596,23 @@ msgstr "Kiểu Giàn Điều Khiển"
 
 #: scripts/addons_core/rigify/ui.py:103
 msgid "This metarig requires upgrading to Bone Collections"
-msgstr "Giàn siêu này đòi hỏi phải được nâng cấp lên dùng Các Bộ Sưu Tập Xương (Bone Collections)"
+msgstr "Giàn điều khiển mẫu này đòi hỏi phải được nâng cấp lên dùng các Bộ Sưu Tập Xương (Bone Collections)"
 
 #: scripts/addons_core/rigify/ui.py:104
 #: scripts/addons_core/rigify/ui.py:156
 msgctxt "Operator"
 msgid "Upgrade Metarig"
-msgstr "Nâng Cấp Giàn Siêu"
+msgstr "Nâng Cấp Giàn Điều Khiển Mẫu"
 
 #: scripts/addons_core/rigify/ui.py:147
 msgid "WARNING: This metarig contains deprecated Rigify rig-types and cannot be upgraded automatically."
-msgstr "CẢNH BÁO: Giàn siêu này chứa các loại giàn điều khiển Rigify đã lỗi thời, và không thể tự động nâng cấp được."
+msgstr "CẢNH BÁO: Giàn điều khiển mẫu này chứa các loại giàn điều khiển Rigify đã lỗi thời, và không thể tự động nâng cấp được."
 
 #: scripts/addons_core/rigify/ui.py:169
 #: scripts/addons_core/rigify/ui.py:1269
 msgctxt "Operator"
 msgid "Re-Generate Rig"
-msgstr "Tái Sinh Tạo Giàn Điều Khiển"
+msgstr "Tái Tạo Giàn Điều Khiển"
 
 #: scripts/addons_core/rigify/ui.py:170
 #: scripts/addons_core/rigify/ui.py:1270
@@ -155677,16 +155677,16 @@ msgstr "Bạn phải chọn kiểu giàn điều khiển để tạo một bản
 #: scripts/addons_core/rigify/ui.py:1278
 msgctxt "Operator"
 msgid "Encode Metarig"
-msgstr "Mã Hóa Giàn Siêu"
+msgstr "Mã Hóa Giàn Điều Khiển Mẫu"
 
 #: scripts/addons_core/rigify/ui.py:1279
 msgctxt "Operator"
 msgid "Encode Metarig Sample"
-msgstr "Mã Hóa Mẫu Giàn Siêu"
+msgstr "Mã Hóa Bản Mẫu của Giàn Điều Khiển Mẫu"
 
 #: scripts/addons_core/rigify/ui.py:152
 msgid "This metarig contains old rig-types that can be automatically upgraded to benefit from new rigify features."
-msgstr "Giàn siêu này chứa các thể loại giàn điều khiển cũ, và có thể nâng cấp tự động lên, để hưởng lợi ích từ các tính năng rigify mới."
+msgstr "Giàn điều khiển mẫu này chứa các thể loại giàn điều khiển cũ, và có thể nâng cấp tự động lên, để hưởng lợi ích từ các tính năng rigify mới."
 
 #: scripts/addons_core/rigify/ui.py:424
 msgid "Click to assign the button here:"
@@ -155695,7 +155695,7 @@ msgstr "Nhấp chuột để ấn định nút ở đây:"
 #: scripts/addons_core/rigify/ui.py:949
 msgctxt "Operator"
 msgid "Encode Metarig to Python"
-msgstr "Mã hóa Giàn Siêu sang Python"
+msgstr "Mã Hóa Giàn Điều Khiển Mẫu sang Python"
 
 #: scripts/addons_core/rigify/ui.py:951
 msgctxt "Operator"
@@ -155720,12 +155720,12 @@ msgstr "Hủy Hành Động FK"
 #: scripts/addons_core/rigify/ui.py:1221
 #, python-brace-format
 msgid "Metarig written to text datablock {:s}"
-msgstr "Giàn siêu đã được viết thành khối dữ liệu văn bản {:s}"
+msgstr "Giàn điều khiển mẫu đã được viết thành khối dữ liệu văn bản {:s}"
 
 #: scripts/addons_core/rigify/ui.py:1250
 #, python-brace-format
 msgid "Metarig Sample written to text datablock {:s}"
-msgstr "Mẫu Giàn Siêu đã được viết thành khối dữ liệu văn bản {:s}"
+msgstr "Bản mẫu của giàn điều khiển mẫu đã được viết thành khối dữ liệu văn bản {:s}"
 
 #: scripts/addons_core/rigify/ui.py:149
 #: scripts/addons_core/rigify/ui.py:154
@@ -155735,7 +155735,7 @@ msgstr "({:s} trên xương {:s})"
 
 #: scripts/addons_core/rigify/ui.py:158
 msgid "This metarig uses the old face rig."
-msgstr "Giàn siêu này sử dụng giàn điều khiển mặt cũ."
+msgstr "Giàn điều khiển mẫu này sử dụng giàn điều khiển mặt cũ."
 
 #: scripts/addons_core/rigify/ui.py:361
 #, python-brace-format
@@ -157465,11 +157465,11 @@ msgstr "Kích Thước Hiển Thị X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:147
 msgid "Curve In X"
-msgstr "Cong Vào X"
+msgstr "Độ Cong Đầu X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:151
 msgid "Curve Out X"
-msgstr "Cong Ra X"
+msgstr "Độ Cong Đuôi X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:156
 #: scripts/startup/bl_ui/properties_data_bone.py:167
