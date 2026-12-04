@@ -12107,7 +12107,7 @@ msgstr "Tỷ Lệ của Tay Cầm Kết Thúc"
 #. :src: bpy.types.Bone.bbone_handle_use_scale_end
 #. :src: bpy.types.EditBone.bbone_handle_use_scale_end
 msgid "Multiply B-Bone Scale Out channels by the local scale values of the end handle. This is done after the Scale Easing option and isn't affected by it."
-msgstr "Nhân các kênh Tỷ Lệ Đầu Ra của Xương-Dẻo với các giá trị tỷ lệ cục bộ của tay cầm cuối. Cái này sẽ được thực hiện sau tùy chọn Đổi Tỷ Lệ Chậm Rãi và sẽ không bị ảnh hưởng bởi nó."
+msgstr "Nhân các kênh Đổi Tỷ Lệ Đuôi của Xương-Dẻo với các giá trị tỷ lệ cục bộ của tay cầm đuôi. Cái này sẽ được thực hiện sau tùy chọn Đổi Tỷ Lệ Nắn Mềm và sẽ không bị ảnh hưởng bởi nó."
 
 #. :src: bpy.types.Bone.bbone_handle_use_scale_start
 #. :src: bpy.types.EditBone.bbone_handle_use_scale_start
@@ -12117,7 +12117,7 @@ msgstr "Tỷ Lệ của Tay Cầm Khởi Đầu"
 #. :src: bpy.types.Bone.bbone_handle_use_scale_start
 #. :src: bpy.types.EditBone.bbone_handle_use_scale_start
 msgid "Multiply B-Bone Scale In channels by the local scale values of the start handle. This is done after the Scale Easing option and isn't affected by it."
-msgstr "Nhân các kênh Tỷ Lệ Đầu Vào của Xương-Dẻo với các giá trị tỷ lệ cục bộ của tay cầm đầu. Cái này được làm sau tùy chọn Đổi Tỷ Lệ Chậm Rãi và sẽ không bị ảnh hưởng bởi nó."
+msgstr "Nhân các kênh Đổi Tỷ Lệ Đầu của Xương-Dẻo với các giá trị tỷ lệ cục bộ của tay cầm đầu. Cái này được làm sau tùy chọn Đổi Tỷ Lệ Nắn Mềm và sẽ không bị ảnh hưởng bởi nó."
 
 #. :src: bpy.types.Bone.bbone_mapping_mode
 #. :src: bpy.types.EditBone.bbone_mapping_mode
@@ -12162,7 +12162,7 @@ msgstr "Ánh xạ chậm hơn cho biến dạng tốt hơn đối với Xương-
 #. :src: bpy.types.PoseBone.bbone_rollin
 #: scripts/startup/bl_ui/properties_data_bone.py:156
 msgid "Roll In"
-msgstr "Lăn Đầu Vào"
+msgstr "Lăn Đầu"
 
 #. :src: bpy.types.Bone.bbone_rollin
 #. :src: bpy.types.EditBone.bbone_rollin
@@ -12174,7 +12174,7 @@ msgstr "Dịch chuyển về độ lăn cho đầu Xương-Dẻo, chỉnh độ 
 #. :src: bpy.types.EditBone.bbone_rollout
 #. :src: bpy.types.PoseBone.bbone_rollout
 msgid "Roll Out"
-msgstr "Lăn Đầu Ra"
+msgstr "Lăn Đuôi"
 
 #. :src: bpy.types.Bone.bbone_rollout
 #. :src: bpy.types.EditBone.bbone_rollout
@@ -12187,7 +12187,7 @@ msgstr "Dịch chuyển về độ lăn cho đoạn cuối của Xương-Dẻo, 
 #. :src: bpy.types.PoseBone.bbone_scalein
 #: scripts/startup/bl_ui/properties_data_bone.py:161
 msgid "Scale In"
-msgstr "Đổi Tỷ Lệ Vào"
+msgstr "Đổi Tỷ Lệ Đầu"
 
 #. :src: bpy.types.Bone.bbone_scalein
 #. :src: bpy.types.EditBone.bbone_scalein
@@ -12200,7 +12200,7 @@ msgstr "Hệ số tỷ lệ cho đầu Xương-Dẻo, nhằm điều chỉnh đ�
 #. :src: bpy.types.PoseBone.bbone_scaleout
 #: scripts/startup/bl_ui/properties_data_bone.py:164
 msgid "Scale Out"
-msgstr "Đổi Tỷ Lệ Ra"
+msgstr "Đổi Tỷ Lệ Đuôi"
 
 #. :src: bpy.types.Bone.bbone_scaleout
 #. :src: bpy.types.EditBone.bbone_scaleout
@@ -12757,7 +12757,7 @@ msgstr "Thừa Kế Độ Lăn ở Đuôi"
 #. :src: bpy.types.Bone.use_endroll_as_inroll
 #. :src: bpy.types.EditBone.use_endroll_as_inroll
 msgid "Add Roll Out of the Start Handle bone to the Roll In value"
-msgstr "Thêm Độ Lăn Đầu Ra của xương Tay Cầm Khởi Đầu vào giá trị Độ Lăn ở Đầu Vào"
+msgstr "Thêm Độ Lăn Đuôi của xương Tay Cầm Khởi Đầu vào giá trị Độ Lăn Đầu"
 
 #. :src: bpy.types.Bone.use_envelope_multiply
 #. :src: bpy.types.EditBone.use_envelope_multiply
@@ -12807,7 +12807,7 @@ msgstr "Đổi Tỷ Lệ Nắn Mềm"
 #. :src: bpy.types.Bone.use_scale_easing
 #. :src: bpy.types.EditBone.use_scale_easing
 msgid "Multiply the final easing values by the Scale In/Out Y factors"
-msgstr "Nhân các giá trị nắn mềm kết quả với hệ số Đổi Tỷ Lệ Vào/Ra Y"
+msgstr "Nhân các giá trị nắn mềm kết quả với hệ số Đổi Tỷ Lệ Đầu/Đuôi Y"
 
 #. :src: bpy.types.BoneCollection
 msgid "Bone collection in an Armature data-block"
