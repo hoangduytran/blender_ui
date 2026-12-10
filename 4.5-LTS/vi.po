@@ -30591,7 +30591,7 @@ msgstr "Bộ Sưu Tập"
 #: source/blender/nodes/geometry/nodes/node_geo_combine_bundle.cc:37
 #: source/blender/nodes/geometry/nodes/node_geo_separate_bundle.cc:25
 msgid "Bundle"
-msgstr "Bộ Điểm"
+msgstr "Gói Dữ Liệu"
 
 #. :src: bpy.types.ForeachGeometryElementGenerationItem.socket_type:'CLOSURE'
 #. :src: bpy.types.ForeachGeometryElementInputItem.socket_type:'CLOSURE'
@@ -72427,7 +72427,7 @@ msgstr "Đưa hình học của bộ sưu tập đầu vào vào trong đối t�
 
 #. :src: bpy.types.GeometryNodeCombineBundle
 msgid "Combine Bundle"
-msgstr "Kết Hợp Bó"
+msgstr "Kết Hợp Gói Dữ Liệu"
 
 #. :src: bpy.types.GeometryNodeCombineBundle
 msgid "Combine multiple socket values into one."
@@ -74287,11 +74287,11 @@ msgstr "Trích xuất đối tượng chứa bộ điều chỉnh nút hình h�
 
 #. :src: bpy.types.GeometryNodeSeparateBundle
 msgid "Separate Bundle"
-msgstr "Tách Phân Bó Ra"
+msgstr "Tách Phân Gói Dữ Liệu Ra"
 
 #. :src: bpy.types.GeometryNodeSeparateBundle
 msgid "Split a bundle into multiple sockets."
-msgstr "Tách phân một bó ra thành nhiều ổ cắm."
+msgstr "Tách phân một gói dữ liệu ra thành nhiều ổ cắm."
 
 #. :src: bpy.types.GeometryNodeSeparateComponents
 msgid "Separate Components"
@@ -77487,11 +77487,11 @@ msgstr "Các Mục Đầu Ra của Hàm Bao"
 
 #. :src: bpy.types.NodeGeometryCombineBundleItem
 msgid "Combine Bundle Item"
-msgstr "Mục Kết Hợp Bó"
+msgstr "Mục Kết Hợp Gói Dữ Liệu"
 
 #. :src: bpy.types.NodeGeometryCombineBundleItems
 msgid "Collection of combine bundle items"
-msgstr "Bộ sưu tập các mục kết hợp bó"
+msgstr "Bộ sưu tập các mục kết hợp gói dữ liệu"
 
 #. :src: bpy.types.NodeGeometryEvaluateClosureInputItem
 msgid "Input Item"
@@ -77527,11 +77527,11 @@ msgstr "Bộ sưu tập các chỉ mục lặp lại"
 
 #. :src: bpy.types.NodeGeometrySeparateBundleItem
 msgid "Separate Bundle Item"
-msgstr "Mục Tách Phân Bó Ra"
+msgstr "Mục Tách Phân Gói Dữ Liệu Ra"
 
 #. :src: bpy.types.NodeGeometrySeparateBundleItems
 msgid "Collection of separate bundle items"
-msgstr "Bộ sưu tập các mục tách phân bó ra"
+msgstr "Bộ sưu tập các mục tách phân gói dữ liệu ra"
 
 #. :src: bpy.types.NodeGeometrySimulationOutputItems
 msgid "Collection of simulation items"
@@ -77965,12 +77965,12 @@ msgstr "Giá Trị Mặc Định"
 
 #. :src: bpy.types.NodeSocketBundle
 msgid "Bundle Node Socket"
-msgstr "Ổ Cắm Nút Bó"
+msgstr "Ổ Cắm Nút Gói Dữ Liệu"
 
 #. :src: bpy.types.NodeSocketBundle
 #. :src: bpy.types.NodeTreeInterfaceSocketBundle
 msgid "Bundle socket of a node"
-msgstr "Ổ cắm bó của một nút"
+msgstr "Ổ cắm gói dữ liệu của một nút"
 
 #. :src: bpy.types.NodeSocketClosure
 msgid "Closure Node Socket"
@@ -78516,7 +78516,7 @@ msgstr "Giao Diện Ổ Cắm Nút Bool"
 
 #. :src: bpy.types.NodeTreeInterfaceSocketBundle
 msgid "Bundle Node Socket Interface"
-msgstr "Giao Diện Ổ Cắm Nút Bó"
+msgstr "Giao Diện Ổ Cắm Nút Gói Dữ Liệu"
 
 #. :src: bpy.types.NodeTreeInterfaceSocketClosure
 msgid "Closure Node Socket Interface"
@@ -129549,11 +129549,11 @@ msgstr "Thay vì ghi dữ liệu theo định dạng \"CustomData\" cũ nhằm �
 
 #. :src: bpy.types.PreferencesExperimental.use_bundle_and_closure_nodes
 msgid "Bundle and Closure Nodes"
-msgstr "Các Nút Bó và Hàm Bao"
+msgstr "Các Nút Gói Dữ Liệu và Hàm Bao"
 
 #. :src: bpy.types.PreferencesExperimental.use_bundle_and_closure_nodes
 msgid "Enables bundle and closure nodes in Geometry Nodes"
-msgstr "Cho phép các nút bó và nút hàm bao trong Nút Hình Học"
+msgstr "Cho phép các nút gói dữ liệu và nút hàm bao trong Nút Hình Học"
 
 #. :src: bpy.types.PreferencesExperimental.use_cycles_debug
 msgid "Cycles Debug"
@@ -175171,11 +175171,11 @@ msgstr "Được Hỗ Trợ: "
 
 #: source/blender/editors/space_node/node_draw.cc:1839
 msgid "Empty Bundle"
-msgstr "Bó Trống"
+msgstr "Gói Dữ Liệu Trống"
 
 #: source/blender/editors/space_node/node_draw.cc:1842
 msgid "Bundle values:"
-msgstr "Các giá trị của bó:"
+msgstr "Các giá trị của gói dữ liệu:"
 
 #: source/blender/editors/space_node/node_draw.cc:1855
 msgid "Empty Closure"
@@ -182870,7 +182870,7 @@ msgstr "Hoàn lại sự biến hóa của mọi thực thể con cái trong đ�
 #: source/blender/nodes/geometry/nodes/node_geo_combine_bundle.cc:72
 #: source/blender/nodes/geometry/nodes/node_geo_separate_bundle.cc:76
 msgid "Bundle Items"
-msgstr "Các Mục của Bó"
+msgstr "Các Mục của Gói Dữ Liệu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_convex_hull.cc:274
 msgid "Disabled, Blender was compiled without Bullet"

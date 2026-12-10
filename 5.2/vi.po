@@ -77610,7 +77610,7 @@ msgstr "Kết hợp nhiều giá trị ổ cắm thành một."
 #. :src: bpy.types.NodeCombineBundle.define_signature
 #. :src: bpy.types.NodeSeparateBundle.define_signature
 msgid "This node defines a bundle signature that should be used by other nodes"
-msgstr "Nút này định nghĩa một chữ ký gói mà các nút khác nên sử dụng"
+msgstr "Nút này định nghĩa một chữ ký gói dữ liệu mà các nút khác nên sử dụng"
 
 #. :src: bpy.types.NodeEnableOutput
 msgid "Enable Output"
@@ -77683,7 +77683,7 @@ msgstr "Lấy các Đường Dẫn Gói Dữ Liệu Lồng Nhau"
 
 #. :src: bpy.types.NodeGetNestedBundlePaths
 msgid "Get paths to items in a nested bundle with a filter"
-msgstr "Lấy các đường dẫn đến các mục trong một gói lồng nhau với bộ lọc"
+msgstr "Lấy các đường dẫn đến các mục trong một gói dữ liệu lồng nhau với bộ lọc"
 
 #. :src: bpy.types.NodeGroupInput
 #: scripts/startup/bl_operators/geometry_nodes.py:33
@@ -77762,7 +77762,7 @@ msgstr "Lưu Trữ Mục của Gói Dữ Liệu"
 
 #. :src: bpy.types.NodeStoreBundleItem
 msgid "Store a bundle item by path and data type."
-msgstr "Lưu trữ một mục trong gói theo đường dẫn và kiểu dữ liệu."
+msgstr "Lưu trữ một mục trong gói dữ liệu theo đường dẫn và kiểu dữ liệu."
 
 #. :src: bpy.types.ShaderNode
 #. :src: bpy.types.ThemeNodeEditor.shader_node
@@ -83896,7 +83896,7 @@ msgstr "Hoán Đổi Nút"
 #. :src: bpy.types.NODE_OT_swap_typed_bundle
 msgctxt "Operator"
 msgid "Swap Typed Bundle"
-msgstr "Hoán Đổi Gói Dữ Liệu Định Thể Loại"
+msgstr "Hoán Đổi Gói Dữ Liệu có Thể Loại"
 
 #. :src: bpy.types.NODE_OT_swap_zone
 msgctxt "Operator"
@@ -108151,7 +108151,7 @@ msgstr "Thêm một nút đổi tuyến"
 
 #. :src: bpy.types.NODE_OT_add_typed_bundle
 msgid "Add a Combine Bundle node with a type input"
-msgstr "Thêm một nút Kết Hợp Gói Dữ Liệu với một đầu vào phân thể loại"
+msgstr "Thêm một nút Kết Hợp Gói Dữ Liệu với một đầu vào thể loại"
 
 #. :src: bpy.types.NODE_OT_add_zone.add_default_geometry_link
 #. :src: bpy.types.NODE_OT_swap_zone.add_default_geometry_link
@@ -109890,7 +109890,7 @@ msgstr "Hoán đổi các nút đã chọn với tài sản nhóm nút chỉ đ�
 
 #. :src: bpy.types.NODE_OT_swap_typed_bundle
 msgid "Swap existing node with a Combine Bundle node with a type input"
-msgstr "Hoán đổi nút hiện có với một nút Kết Hợp Gói Dữ Liệu có đầu vào phân thể loại"
+msgstr "Hoán đổi nút hiện có với một nút Kết Hợp Gói Dữ Liệu có đầu vào thể loại"
 
 #. :src: bpy.types.NODE_OT_test_inlining_shader_nodes
 msgctxt "Operator"
@@ -165373,7 +165373,7 @@ msgstr "Đối Với Mỗi Phần Tử"
 
 #: scripts/startup/bl_ui/node_add_menu_geometry.py:835
 msgid "Typed Bundle"
-msgstr "Gói Dữ Liệu phân Thể Loại"
+msgstr "Gói Dữ Liệu có Thể Loại"
 
 #: scripts/startup/bl_ui/properties_animviz.py:29
 msgid "Calculation Range"
@@ -195456,15 +195456,15 @@ msgstr "Lọc theo Phạm Vi"
 #: source/blender/nodes/geometry/nodes/node_geo_get_bundle_item.cc:103
 #: source/blender/nodes/geometry/nodes/node_geo_separate_bundle.cc:160
 msgid "Cannot get internal value from bundle"
-msgstr "Không thể lấy giá trị nội bộ từ gói ra được"
+msgstr "Không thể lấy giá trị nội bộ từ gói dữ liệu ra được"
 
 #: source/blender/nodes/geometry/nodes/node_geo_get_geometry_bundle.cc:16
 msgid "Geometry to get the bundle of"
-msgstr "Hình học để lấy gói ra"
+msgstr "Hình học để lấy gói dữ liệu ra"
 
 #: source/blender/nodes/geometry/nodes/node_geo_get_geometry_bundle.cc:21
 msgid "Removing the bundle from the geometry can be beneficial to avoid unnecessary data copies"
-msgstr "Việc loại bỏ gói khỏi hình học có thể giúp tránh việc sao chép dữ liệu không cần thiết"
+msgstr "Việc loại bỏ gói dữ liệu khỏi hình học có thể giúp tránh việc sao chép dữ liệu không cần thiết"
 
 #: source/blender/nodes/geometry/nodes/node_geo_get_geometry_component.cc:18
 msgid "The input geometry with optionally the selected component removed"
@@ -195485,7 +195485,7 @@ msgstr "Thể Loại Gói Dữ Liệu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_get_nested_bundle_paths.cc:29
 msgid "Find paths to bundles of a specific type"
-msgstr "Tìm các đường dẫn đến các gói thuộc một loại cụ thể"
+msgstr "Tìm các đường dẫn đến các gói dữ liệu thuộc một loại cụ thể"
 
 #: source/blender/nodes/geometry/nodes/node_geo_get_nested_bundle_paths.cc:34
 msgid "Find paths to values of a specific data type"
@@ -196209,7 +196209,7 @@ msgstr "Khóa trùng lặp"
 
 #: source/blender/nodes/geometry/nodes/node_geo_join_bundle.cc:20
 msgid "Bundles to join together on the top level for each bundle. When there are duplicates, only the first occurrence is used"
-msgstr "Các gói sẽ được hội nhập lại với nhau ở cấp cao nhất, từng gói một. Khi có các bản trùng lặp thì duy bản xuất hiện đầu tiên là được sử dụng mà thôi"
+msgstr "Các gói dữ liệu sẽ được hội nhập lại với nhau ở cấp cao nhất, từng gói dữ liệu một. Khi có các bản trùng lặp thì duy bản xuất hiện đầu tiên là được sử dụng mà thôi"
 
 #: source/blender/nodes/geometry/nodes/node_geo_join_geometry.cc:16
 msgid "Geometries to merge together by concatenating their elements"
@@ -197272,15 +197272,15 @@ msgstr "Khoảng cách trong không gian đối tượng để dịch chuyển b
 #: source/blender/nodes/geometry/nodes/node_geo_separate_bundle.cc:153
 #, python-brace-format
 msgid "Value not found in bundle: \"{}\""
-msgstr "Không tìm thấy giá trị trong gói: \"{}\""
+msgstr "Không tìm thấy giá trị trong gói dữ liệu: \"{}\""
 
 #: source/blender/nodes/geometry/nodes/node_geo_separate_bundle.cc:173
 msgid "Implicit type conversion when separating bundle"
-msgstr "Chuyển đổi kiểu một cách ngầm định khi tách biệt gói"
+msgstr "Chuyển đổi kiểu một cách ngầm định khi tách biệt gói dữ liệu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_separate_bundle.cc:182
 msgid "Conversion not supported when separating bundle"
-msgstr "Không hỗ trợ chuyển đổi khi tách biệt gói"
+msgstr "Không hỗ trợ chuyển đổi khi tách biệt gói dữ liệu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_separate_components.cc:11
 msgid "Geometry to split into separate components"
@@ -197324,7 +197324,7 @@ msgstr "Các đường cong để điều chỉnh độ nghiêng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_geometry_bundle.cc:15
 msgid "Geometry to override the bundle of"
-msgstr "Hình học để vượt quyền gói"
+msgstr "Hình học để vượt quyền gói dữ liệu"
 
 #: source/blender/nodes/geometry/nodes/node_geo_set_geometry_name.cc:12
 msgid "Geometry to override the name of"
@@ -198026,7 +198026,7 @@ msgstr "Lọc các tập hợp hình học cần xử lý dựa trên các thẻ
 
 #: source/blender/nodes/geometry/nodes/node_geo_xpbd_solver.cc:138
 msgid "Optional output path in the world bundle for solver data"
-msgstr "Đường dẫn xuất ra tùy chọn trong gói thế giới dành cho dữ liệu bộ giải"
+msgstr "Đường dẫn xuất ra tùy chọn trong gói dữ liệu thế giới dành cho dữ liệu bộ giải"
 
 #: source/blender/nodes/geometry/nodes/node_geo_xpbd_solver.cc:141
 msgid "Interpolation Range"
@@ -198264,7 +198264,7 @@ msgstr "Xóa toàn bộ các thuộc tính xứng khớp với mẫu biểu th�
 
 #: source/blender/nodes/intern/sync_sockets.cc:583
 msgid "Update based on linked bundle signature"
-msgstr "Cập nhật dựa trên cấu trúc gói liên kết"
+msgstr "Cập nhật dựa trên cấu trúc gói dữ liệu liên kết"
 
 #: source/blender/nodes/intern/sync_sockets.cc:647
 msgid "Add Inputs"
@@ -198305,12 +198305,12 @@ msgstr "Cập nhật dựa trên giao diện hàm bao liên kết"
 #: source/blender/nodes/intern/sync_sockets.cc:272
 #: source/blender/nodes/intern/sync_sockets.cc:313
 msgid "No bundle signature found"
-msgstr "Không tìm thấy chữ ký gói"
+msgstr "Không tìm thấy chữ ký gói dữ liệu"
 
 #: source/blender/nodes/intern/sync_sockets.cc:275
 #: source/blender/nodes/intern/sync_sockets.cc:316
 msgid "Found conflicting bundle signatures"
-msgstr "Phát hiện chữ ký gói mâu thuẫn"
+msgstr "Phát hiện chữ ký gói dữ liệu mâu thuẫn"
 
 #: source/blender/nodes/intern/sync_sockets.cc:355
 #: source/blender/nodes/intern/sync_sockets.cc:415
@@ -203031,7 +203031,7 @@ msgstr "Tạo hiệu ứng tùy chỉnh trên hình học trong quá trình mô 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Custom Force, file geometry_nodes_dynamics_assets.blend
 msgid "A bundle containing all information about this effector."
-msgstr "Một gói chứa toàn bộ thông tin về bộ tác động này."
+msgstr "Một gói dữ liệu chứa toàn bộ thông tin về bộ tác động này."
 
 #. :src: Socket description from node group Custom Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Comma-separated list of tags this effector should apply to."
@@ -203344,7 +203344,7 @@ msgstr "Gói dữ liệu chứa một hoặc nhiều bộ tác động."
 
 #. :src: Socket description from node group Set Effector, file geometry_nodes_dynamics_assets.blend
 msgid "Name of the effector in the geometry bundle."
-msgstr "Tên của bộ tác động trong gói hình học."
+msgstr "Tên của bộ tác động trong gói dữ liệu hình học."
 
 #. :src: Asset description from file geometry_nodes_essentials.blend
 msgid "Create copies of the geometry with different methods of cumulative offset"
