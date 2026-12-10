@@ -3016,7 +3016,7 @@ msgstr "Màu RGBA có độ chính xác 8 bit"
 #. :src: bpy.types.VolumeGrid.data_type:'STRING'
 #: source/blender/blenkernel/intern/customdata.c:1580
 msgid "String"
-msgstr "Chuỗi Ký Tự/String"
+msgstr "Chuỗi Ký Tự"
 
 #. :src: bpy.types.Attribute.data_type:'STRING'
 #. :src: bpy.types.GeometryNodeAttributeClamp.data_type:'STRING'
@@ -11364,7 +11364,7 @@ msgstr "Đặt phép nội suy giữa các mốc dừng màu"
 #. :src: bpy.types.Spline.tilt_interpolation:'EASE'
 #. :src: bpy.types.Spline.type:'NURBS'
 msgid "Ease"
-msgstr "Chậm Rãi"
+msgstr "Gia Giảm Tốc/Mượt Dần"
 
 #. :src: bpy.types.ColorRamp.interpolation:'CARDINAL'
 #. :src: bpy.types.Lattice.interpolation_type_u:'KEY_CARDINAL'
@@ -17871,7 +17871,7 @@ msgstr "Số nhân cho ảnh hưởng sóng của đầu bút này"
 #. :src: bpy.types.DynamicPaintBrushSettings.wave_type
 #. :src: bpy.types.ShaderNodeTexWave.wave_type
 msgid "Wave Type"
-msgstr "Loại Sóng"
+msgstr "Thể Loại Sóng"
 
 #. :src: bpy.types.DynamicPaintBrushSettings.wave_type:'CHANGE'
 msgid "Depth Change"
@@ -20328,7 +20328,7 @@ msgstr "Kiểu dịch chuyển chu kỳ trên đường cong"
 #. :src: bpy.types.FieldSettings.texture_mode:'CURL'
 #. :src: bpy.types.ParticleSettings.kink:'CURL'
 msgid "Curl"
-msgstr "Uốn Quăn"
+msgstr "Độ Xoáy"
 
 #. :src: bpy.types.FieldSettings.guide_kink_type:'RADIAL'
 #. :src: bpy.types.GPencilSculptGuide.type:'RADIAL'
@@ -28554,7 +28554,7 @@ msgstr "Hiển thị xương như các đường 2D đơn giản với các dấ
 
 #. :src: bpy.types.Armature.display_type:'BBONE'
 msgid "B-Bone"
-msgstr "Xương-Dẻo"
+msgstr "Xương Dẻo"
 
 #. :src: bpy.types.Armature.display_type:'BBONE'
 msgid "Display bones as boxes, showing subdivision and B-Splines"
@@ -30624,7 +30624,7 @@ msgstr "Áp lực của bút làm giảm ảnh hưởng của chất liệu"
 #. :src: bpy.types.LineStyleColorModifier_Material.use_ramp
 #. :src: bpy.types.PHYSICS_PT_dp_brush_velocity_color_ramp
 msgid "Ramp"
-msgstr "Nâng/Dốc Màu"
+msgstr "Dốc"
 
 #. :src: bpy.types.Brush.use_pressure_masking:'CUTOFF'
 #. :src: bpy.types.BevelModifier.vmesh_method:'CUTOFF'
@@ -32179,7 +32179,7 @@ msgstr "Góc 2D tối thiểu để tách phân các dây chuyền"
 
 #. :src: bpy.types.FreestyleLineStyle.caps
 msgid "Caps"
-msgstr "Nắp Đậy"
+msgstr "Nắp Đậy/Đầu Nét"
 
 #. :src: bpy.types.FreestyleLineStyle.caps
 msgid "Select the shape of both ends of strokes"
@@ -32407,7 +32407,7 @@ msgstr "Giá trị tính cho dây chuyền là giá trị tối đa của các g
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:99
 #: scripts/startup/bl_ui/properties_texture.py:615
 msgid "First"
-msgstr "Đầu Tiên/Thứ Nhất"
+msgstr "Đầu Tiên"
 
 #. :src: bpy.types.FreestyleLineStyle.integration_type:'FIRST'
 msgid "The value computed for the chain is the value obtained for the first chain vertex"
@@ -34346,7 +34346,7 @@ msgstr "Hình Chữ Nhật"
 
 #. :src: bpy.types.AreaLight.shape:'DISK'
 msgid "Disk"
-msgstr "Hình Đĩa"
+msgstr "Hình Đĩa/Ổ Đĩa"
 
 #. :src: bpy.types.AreaLight.shape:'ELLIPSE'
 msgid "Ellipse"
@@ -38133,7 +38133,7 @@ msgstr "Tính toán xoay chiều của hạt"
 
 #. :src: bpy.types.ParticleSettings.use_roughness_curve
 msgid "Use Roughness Curve"
-msgstr "Sử Dụng Đường Cong cho Độ Thô Ráp"
+msgstr "Dùng Đường Cong cho Độ Thô Ráp"
 
 #. :src: bpy.types.ParticleSettings.use_roughness_curve
 msgid "Use a curve to define roughness"
@@ -41525,7 +41525,7 @@ msgstr "Ấn định phím do người dùng đặt"
 
 #. :src: bpy.types.KeyMap.keymap_items
 msgid "Items"
-msgstr "Mục/Phần Tử"
+msgstr "Phần Tử"
 
 #. :src: bpy.types.KeyMap.keymap_items
 msgid "Items in the keymap, linking an operator to an input event"
@@ -56997,7 +56997,7 @@ msgstr "1 nếu (A == B) nội trong khoảng dung sai C nếu không thì bằn
 #. :src: bpy.types.ShaderNodeMath.operation:'SMOOTH_MIN'
 #. :src: bpy.types.TextureNodeMath.operation:'SMOOTH_MIN'
 msgid "Smooth Minimum"
-msgstr "Làm Mượt dùng Tối Thiểu"
+msgstr "Tối Thiểu Mịn"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'SMOOTH_MIN'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'SMOOTH_MIN'
@@ -57011,7 +57011,7 @@ msgstr "Tối thiểu từ A và B, với độ làm mịn C"
 #. :src: bpy.types.ShaderNodeMath.operation:'SMOOTH_MAX'
 #. :src: bpy.types.TextureNodeMath.operation:'SMOOTH_MAX'
 msgid "Smooth Maximum"
-msgstr "Làm Mượt dùng Tối Đa"
+msgstr "Tối Đa Mịn"
 
 #. :src: bpy.types.CompositorNodeMath.operation:'SMOOTH_MAX'
 #. :src: bpy.types.GeometryNodeAttributeMath.operation:'SMOOTH_MAX'
@@ -67184,7 +67184,7 @@ msgstr "Hoàn lại chiều dài nguyên thủy của xương đối với Ràng
 #: scripts/startup/bl_ui/space_view3d.py:5054
 msgctxt "Operator"
 msgid "Toggle Cyclic"
-msgstr "Bật/Tắt Tuần Hoàn"
+msgstr "Bật/Tắt Tính Tuần Hoàn"
 
 #. :src: bpy.types.CURVE_OT_cyclic_toggle
 msgid "Make active spline closed/opened loop"
@@ -67344,7 +67344,7 @@ msgstr "Thu Nhỏ/Phình To"
 #. :src: bpy.types.PreferencesInput.ndof_view_rotate_method:'TRACKBALL'
 #. :src: bpy.types.PreferencesInput.view_rotate_method:'TRACKBALL'
 msgid "Trackball"
-msgstr "Trackball (Chuột Bi Lăn)"
+msgstr "Chuột Bi Lăn"
 
 #. :src: bpy.types.CURVE_OT_extrude.mode:'PUSHPULL'
 #. :src: bpy.types.GRAPH_OT_duplicate.mode:'PUSHPULL'
@@ -78339,7 +78339,7 @@ msgstr "Phẳng Bẹt/Mịn Màng"
 
 #. :src: bpy.types.MESH_OT_select_similar.type:'FREESTYLE_FACE'
 msgid "Freestyle Face Marks"
-msgstr "Dấu Chỉ Bề Mặt Freestyle"
+msgstr "Dấu Mặt Freestyle"
 
 #. :src: bpy.types.MESH_OT_select_similar_region
 msgctxt "Operator"
@@ -90002,7 +90002,7 @@ msgstr "Thay thế các bộ điều chỉnh ở đích"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_modifier_copy.type:'APPEND'
 msgid "Append"
-msgstr "Bổ Sung"
+msgstr "Bổ Sung Thêm"
 
 #. :src: bpy.types.SEQUENCER_OT_strip_modifier_copy.type:'APPEND'
 msgid "Append active modifiers to selected strips"
@@ -91305,7 +91305,7 @@ msgstr "Di chuyển các phần tử được chọn ra phía ngoài, trong khun
 #. :src: bpy.types.TRANSFORM_OT_trackball
 msgctxt "Operator"
 msgid "Trackball"
-msgstr "Trackball (Chuột Bi Lăn)"
+msgstr "Chuột Bi Lăn"
 
 #. :src: bpy.types.TRANSFORM_OT_trackball
 msgid "Trackball style rotation of selected items"
@@ -94153,7 +94153,7 @@ msgstr "Kiểm tra dữ liệu không hợp lệ trong các đối tượng khun
 #. :src: bpy.types.WM_OT_append
 msgctxt "Operator"
 msgid "Append"
-msgstr "Bổ Sung"
+msgstr "Bổ Sung Thêm"
 
 #. :src: bpy.types.WM_OT_append
 msgid "Append from a Library .blend file"
@@ -98116,7 +98116,7 @@ msgstr "Cường Độ"
 
 #. :src: bpy.types.PHYSICS_PT_softbody_solver_diagnostics
 msgid "Diagnostics"
-msgstr "Điều Tra/Kiểm Nghiệm"
+msgstr "Chẩn Đoán"
 
 #. :src: bpy.types.PHYSICS_PT_softbody_solver_helpers
 msgid "Helpers"
@@ -98802,7 +98802,7 @@ msgstr "Sắp Đặt về SSAO"
 
 #. :src: bpy.types.VIEW3D_PT_stencil_projectpaint
 msgid "Stencil Mask"
-msgstr "Khuôn In Chắn Lọc"
+msgstr "Màn Chắn Lọc Khuôn In"
 
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'OBJECT', 'builtin.scale_cage'
 #. :src: bpy.types.VIEW3D_PT_tools_active Tools: 'POSE', 'builtin.scale_cage'
@@ -112325,7 +112325,7 @@ msgstr "Dữ liệu trình biên soạn UV cho không gian của trình biên so
 
 #. :src: bpy.types.SpaceUVEditor.display_stretch_type
 msgid "Display Stretch Type"
-msgstr "Hiển Thị Thể Loại Kéo Giãn"
+msgstr "Thể Loại Kéo Giãn Hiển Thị"
 
 #. :src: bpy.types.SpaceUVEditor.display_stretch_type
 msgid "Type of stretch to display"
@@ -114947,7 +114947,7 @@ msgstr "Sắp đặt kiểu mẫu cho các bộ màu của thành tố điều k
 #: source/blender/editors/mesh/editmesh_bevel.c:966
 #: source/blender/modifiers/intern/MOD_bevel.c:364
 msgid "Inner"
-msgstr "Bên Trong/Nội Tại"
+msgstr "Bên Trong"
 
 #. :src: bpy.types.ThemeWidgetColors.inner_sel
 msgid "Inner Selected"
@@ -125346,7 +125346,7 @@ msgstr "Đảo Ngược Khóa"
 #: scripts/startup/bl_ui/space_view3d.py:5092
 msgctxt "Operator"
 msgid "Normalize All"
-msgstr "Bình Thường Hóa Toàn Bộ"
+msgstr "Chuẩn Hóa Toàn Bộ"
 
 #: scripts/startup/bl_ui/space_view3d.py:2979
 #: scripts/startup/bl_ui/space_view3d.py:5093
@@ -125878,7 +125878,7 @@ msgstr "Tùy Ứng"
 #: scripts/startup/bl_ui/space_view3d.py:7126
 msgctxt "Operator"
 msgid "Trim"
-msgstr "Cắt Xén"
+msgstr "Xén"
 
 #: scripts/startup/bl_ui/space_view3d.py:5045
 #: scripts/startup/bl_ui/space_view3d.py:7138
@@ -136516,7 +136516,7 @@ msgstr "Làm Tươi Lại"
 
 #: source/blender/modifiers/intern/MOD_hook.c:495
 msgid "Recenter"
-msgstr "Tái Trung Tâm Hóa"
+msgstr "Đặt Lại về Trung Tâm"
 
 #: source/blender/modifiers/intern/MOD_mirror.c:144
 msgid "Bisect"
