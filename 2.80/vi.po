@@ -5055,7 +5055,7 @@ msgstr "Xương dùng để làm tay cầm khởi đầu cho đường cong Xư�
 #. :src: bpy.types.PoseBone.bbone_easein
 #: scripts/startup/bl_ui/properties_data_bone.py:171
 msgid "Ease In"
-msgstr "Chậm Rãi Vào"
+msgstr "Chuyển Tiếp Đầu"
 
 #. :src: bpy.types.Bone.bbone_easein
 #. :src: bpy.types.EditBone.bbone_easein
@@ -5070,7 +5070,7 @@ msgstr "Độ dài của Tay Cầm Bezier thứ nhất (chỉ dành cho Xương-
 #. :src: bpy.types.GRAPH_OT_easing_type.type:'EASE_OUT'
 #. :src: bpy.types.PoseBone.bbone_easeout
 msgid "Ease Out"
-msgstr "Chậm Rãi Ra"
+msgstr "Chuyển Tiếp Đuôi"
 
 #. :src: bpy.types.Bone.bbone_easeout
 #. :src: bpy.types.EditBone.bbone_easeout
@@ -5188,7 +5188,7 @@ msgstr "Chọn phương pháp mà tay cầm cho đầu của Xương-Dẻo sẽ 
 #. :src: bpy.types.PoseBone.bbone_rollin
 #: scripts/startup/bl_ui/properties_data_bone.py:158
 msgid "Roll In"
-msgstr "Lăn Đầu Vào"
+msgstr "Lăn Đầu"
 
 #. :src: bpy.types.Bone.bbone_rollin
 #. :src: bpy.types.EditBone.bbone_rollin
@@ -5200,7 +5200,7 @@ msgstr "Dịch chuyển về độ lăn cho đầu Xương-Dẻo, chỉnh độ 
 #. :src: bpy.types.EditBone.bbone_rollout
 #. :src: bpy.types.PoseBone.bbone_rollout
 msgid "Roll Out"
-msgstr "Lăn Đầu Ra"
+msgstr "Lăn Đuôi"
 
 #. :src: bpy.types.Bone.bbone_rollout
 #. :src: bpy.types.EditBone.bbone_rollout
@@ -5530,7 +5530,7 @@ msgstr "Thừa Kế Độ Lăn ở Đuôi"
 #. :src: bpy.types.Bone.use_endroll_as_inroll
 #. :src: bpy.types.EditBone.use_endroll_as_inroll
 msgid "Add Roll Out of the Start Handle bone to the Roll In value"
-msgstr "Thêm Độ Lăn Đầu Ra của xương Tay Cầm Khởi Đầu vào giá trị Độ Lăn ở Đầu Vào"
+msgstr "Thêm Độ Lăn Đuôi của xương Tay Cầm Khởi Đầu vào giá trị Độ Lăn Đầu"
 
 #. :src: bpy.types.Bone.use_envelope_multiply
 #. :src: bpy.types.EditBone.use_envelope_multiply
@@ -9827,7 +9827,7 @@ msgstr "Hướng về phía mục tiêu bằng cách xoay quanh với góc độ
 #. :src: bpy.types.BONE_PT_inverse_kinematics
 #. :src: bpy.types.DATA_PT_iksolver_itasc
 msgid "Inverse Kinematics"
-msgstr "Động Học Ngược (IK)"
+msgstr "Động Học Ngược"
 
 #. :src: bpy.types.Constraint.type:'IK'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'IK'
@@ -32636,11 +32636,11 @@ msgstr "Nhân chiều dài của đường với tốc độ hạt"
 
 #. :src: bpy.types.ParticleSettings.use_whole_collection
 msgid "Whole Collection"
-msgstr "Toàn Bộ Bộ Sưu Tập"
+msgstr "Cả Bộ Sưu Tập"
 
 #. :src: bpy.types.ParticleSettings.use_whole_collection
 msgid "Use whole collection at once"
-msgstr "Sử dụng toàn bộ bộ sưu tập cùng một lúc"
+msgstr "Sử dụng cả bộ sưu tập cùng một lúc"
 
 #. :src: bpy.types.ParticleSettings.userjit
 msgid "P/F"
@@ -42828,7 +42828,7 @@ msgstr "Sắp Đặt"
 
 #. :src: bpy.types.CorrectiveSmoothModifier
 msgid "Corrective Smooth Modifier"
-msgstr "Bộ Điều Chỉnh Làm Mịn để Sửa Sai"
+msgstr "Bộ Điều Chỉnh Làm Mịn Hiệu Chỉnh"
 
 #. :src: bpy.types.CorrectiveSmoothModifier
 msgid "Correct distortion caused by deformation"
@@ -60796,7 +60796,7 @@ msgstr "Kiểu chữ thường hay chữ hoa"
 
 #. :src: bpy.types.FONT_OT_case_set.case:'LOWER'
 msgid "Lower"
-msgstr "Thường/Dưới"
+msgstr "Dưới"
 
 #. :src: bpy.types.FONT_OT_case_set.case:'UPPER'
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:175
@@ -60809,7 +60809,7 @@ msgstr "Thường/Dưới"
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:258
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:266
 msgid "Upper"
-msgstr "Chữ Hoa/Bên Trên"
+msgstr "Trên"
 
 #. :src: bpy.types.FONT_OT_case_toggle
 msgctxt "Operator"
@@ -67328,7 +67328,7 @@ msgstr "Nhãn Bo Vát"
 #. :src: bpy.types.MESH_OT_shortest_path_pick.edge_mode:'FREESTYLE'
 #. :src: bpy.types.MESH_OT_shortest_path_select.edge_mode:'FREESTYLE'
 msgid "Tag Freestyle Edge Mark"
-msgstr "Nhãn Dấu Cạnh Freestyle"
+msgstr "Đánh Dấu Cạnh Freestyle"
 
 #. :src: bpy.types.MESH_OT_shortest_path_pick.use_face_step
 #. :src: bpy.types.MESH_OT_shortest_path_select.use_face_step
@@ -85978,7 +85978,7 @@ msgstr "Tham số cho giải nghiệm IK"
 
 #. :src: bpy.types.Pose.ik_solver
 msgid "Selection of IK solver for IK chain"
-msgstr "Lựa chọn giải nghiệm IK cho chuỗi IK"
+msgstr "Lựa chọn giải nghiệm IK cho dây chuyền IK"
 
 #. :src: bpy.types.Pose.use_auto_ik
 msgid "Auto IK"
@@ -86146,7 +86146,7 @@ msgstr "Có IK"
 
 #. :src: bpy.types.PoseBone.is_in_ik_chain
 msgid "Is part of an IK chain"
-msgstr "Là một phần của chuỗi IK"
+msgstr "Là một phần của dây chuyền IK"
 
 #. :src: bpy.types.PoseBone.lock_ik_x
 msgid "IK X Lock"
@@ -87296,7 +87296,7 @@ msgstr "Mốt sử dụng để thay đổi tỷ lệ cổng nhìn"
 
 #. :src: bpy.types.PreferencesInput.view_zoom_method:'CONTINUE'
 msgid "Continue"
-msgstr "Tiếp/Liên Tục"
+msgstr "Liên Tục"
 
 #. :src: bpy.types.PreferencesInput.view_zoom_method:'CONTINUE'
 msgid "Old style zoom, continues while moving mouse up or down"
@@ -90764,7 +90764,7 @@ msgstr "Định Dạng Phim"
 
 #. :src: bpy.types.RenderSettings.is_movie_format
 msgid "When true the format is a movie"
-msgstr "Khi giá trị là ĐÚNG thì định dạng là phim"
+msgstr "Khi giá trị là Đúng, định dạng là phim"
 
 #. :src: bpy.types.RenderSettings.line_thickness
 msgid "Line Thickness"
@@ -104269,11 +104269,11 @@ msgstr "Số Bước Tối Thiểu"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:150
 msgid "Curve In X"
-msgstr "Cong Vào X"
+msgstr "Độ Cong Đầu X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:154
 msgid "Curve Out X"
-msgstr "Cong Ra X"
+msgstr "Độ Cong Đuôi X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:175
 msgid "Start Handle"

@@ -7064,7 +7064,7 @@ msgstr "Xương dùng để làm tay cầm khởi đầu cho đường cong Xư�
 #. :src: bpy.types.PoseBone.bbone_easein
 #: scripts/startup/bl_ui/properties_data_bone.py:159
 msgid "Ease In"
-msgstr "Chuyển Tiếp Đầu/Nắn Mềm Đầu"
+msgstr "Chuyển Tiếp Đầu"
 
 #. :src: bpy.types.Bone.bbone_easein
 #. :src: bpy.types.EditBone.bbone_easein
@@ -7079,7 +7079,7 @@ msgstr "Độ dài của Tay Cầm Bezier thứ nhất (chỉ dành cho Xương-
 #. :src: bpy.types.GRAPH_OT_easing_type.type:'EASE_OUT'
 #. :src: bpy.types.PoseBone.bbone_easeout
 msgid "Ease Out"
-msgstr "Chuyển Tiếp Đuôi/Nắn Mềm Đuôi"
+msgstr "Chuyển Tiếp Đuôi"
 
 #. :src: bpy.types.Bone.bbone_easeout
 #. :src: bpy.types.EditBone.bbone_easeout
@@ -7254,7 +7254,7 @@ msgstr "Nhân các kênh Đổi Tỷ Lệ Vào của Xương-Dẻo với các gi
 #. :src: bpy.types.PoseBone.bbone_rollin
 #: scripts/startup/bl_ui/properties_data_bone.py:148
 msgid "Roll In"
-msgstr "Lăn Đầu Vào"
+msgstr "Lăn Đầu"
 
 #. :src: bpy.types.Bone.bbone_rollin
 #. :src: bpy.types.EditBone.bbone_rollin
@@ -7266,7 +7266,7 @@ msgstr "Dịch chuyển về độ lăn cho đầu Xương-Dẻo, chỉnh độ 
 #. :src: bpy.types.EditBone.bbone_rollout
 #. :src: bpy.types.PoseBone.bbone_rollout
 msgid "Roll Out"
-msgstr "Lăn Đầu Ra"
+msgstr "Lăn Đuôi"
 
 #. :src: bpy.types.Bone.bbone_rollout
 #. :src: bpy.types.EditBone.bbone_rollout
@@ -7279,7 +7279,7 @@ msgstr "Dịch chuyển về độ lăn cho đoạn cuối của Xương-Dẻo, 
 #. :src: bpy.types.PoseBone.bbone_scalein
 #: scripts/startup/bl_ui/properties_data_bone.py:153
 msgid "Scale In"
-msgstr "Đổi Tỷ Lệ Vào"
+msgstr "Đổi Tỷ Lệ Đầu"
 
 #. :src: bpy.types.Bone.bbone_scalein
 #. :src: bpy.types.EditBone.bbone_scalein
@@ -7292,7 +7292,7 @@ msgstr "Hệ số tỷ lệ cho đầu Xương Dẻo, nhằm điều chỉnh đ�
 #. :src: bpy.types.PoseBone.bbone_scaleout
 #: scripts/startup/bl_ui/properties_data_bone.py:156
 msgid "Scale Out"
-msgstr "Đổi Tỷ Lệ Ra"
+msgstr "Đổi Tỷ Lệ Đuôi"
 
 #. :src: bpy.types.Bone.bbone_scaleout
 #. :src: bpy.types.EditBone.bbone_scaleout
@@ -7698,7 +7698,7 @@ msgstr "Thừa Kế Độ Lăn ở Đuôi"
 #. :src: bpy.types.Bone.use_endroll_as_inroll
 #. :src: bpy.types.EditBone.use_endroll_as_inroll
 msgid "Add Roll Out of the Start Handle bone to the Roll In value"
-msgstr "Thêm Độ Lăn Đầu Ra của xương Tay Cầm Khởi Đầu vào giá trị Độ Lăn ở Đầu Vào"
+msgstr "Thêm Độ Lăn Đuôi của xương Tay Cầm Khởi Đầu vào giá trị Độ Lăn Đầu"
 
 #. :src: bpy.types.Bone.use_envelope_multiply
 #. :src: bpy.types.EditBone.use_envelope_multiply
@@ -7753,7 +7753,7 @@ msgstr "Đổi Tỷ Lệ Nắn Mềm"
 #. :src: bpy.types.Bone.use_scale_easing
 #. :src: bpy.types.EditBone.use_scale_easing
 msgid "Multiply the final easing values by the Scale In/Out Y factors"
-msgstr "Nhân các giá trị nắn mềm kết quả với hệ số Đổi Tỷ Lệ Vào/Ra Y"
+msgstr "Nhân các giá trị nắn mềm kết quả với hệ số Đổi Tỷ Lệ Đầu/Đuôi Y"
 
 #. :src: bpy.types.BoneGroup
 #. :src: bpy.types.PoseBone.bone_group
@@ -13757,7 +13757,7 @@ msgstr "Hướng về phía mục tiêu bằng cách xoay quanh với góc độ
 #. :src: bpy.types.BONE_PT_inverse_kinematics
 #. :src: bpy.types.DATA_PT_iksolver_itasc
 msgid "Inverse Kinematics"
-msgstr "Động Học Ngược (IK)"
+msgstr "Động Học Ngược"
 
 #. :src: bpy.types.Constraint.type:'IK'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'IK'
@@ -33085,7 +33085,7 @@ msgstr "Suy Giảm Dần của Mô Phỏng"
 
 #. :src: bpy.types.Brush.cloth_sim_falloff
 msgid "Area to apply deformation falloff to the effects of the simulation"
-msgstr "Khu vực áp dụng sự suy giảm biến dạng dần dần của hiệu ứng đang mô phỏng"
+msgstr "Khu vực áp dụng sự suy giảm dần biến dạng của hiệu ứng đang mô phỏng"
 
 #. :src: bpy.types.Brush.cloth_sim_limit
 msgid "Simulation Limit"
@@ -34587,7 +34587,7 @@ msgstr "Duy Trì Điểm Neo Chốt"
 
 #. :src: bpy.types.Brush.use_pose_ik_anchored
 msgid "Keep the position of the last segment in the IK chain fixed"
-msgstr "Giữ cho vị trí của phân đoạn cuối trong chuỗi IK cố định"
+msgstr "Giữ cho vị trí của phân đoạn cuối trong dây chuyền IK cố định"
 
 #. :src: bpy.types.Brush.use_pose_lock_rotation
 msgid "Lock Rotation When Scaling"
@@ -42533,11 +42533,11 @@ msgstr "Nhân chiều dài của đường với tốc độ hạt"
 
 #. :src: bpy.types.ParticleSettings.use_whole_collection
 msgid "Whole Collection"
-msgstr "Toàn Bộ Bộ Sưu Tập"
+msgstr "Cả Bộ Sưu Tập"
 
 #. :src: bpy.types.ParticleSettings.use_whole_collection
 msgid "Use whole collection at once"
-msgstr "Sử dụng toàn bộ bộ sưu tập cùng một lúc"
+msgstr "Sử dụng cả bộ sưu tập cùng một lúc"
 
 #. :src: bpy.types.ParticleSettings.userjit
 #: scripts/startup/bl_ui/properties_particle.py:319
@@ -54239,7 +54239,7 @@ msgstr "Sắp Đặt"
 
 #. :src: bpy.types.CorrectiveSmoothModifier
 msgid "Corrective Smooth Modifier"
-msgstr "Bộ Điều Chỉnh Chỉnh Sửa Bằng Mịn Hóa"
+msgstr "Bộ Điều Chỉnh Làm Mịn Hiệu Chỉnh"
 
 #. :src: bpy.types.CorrectiveSmoothModifier
 msgid "Correct distortion caused by deformation"
@@ -63368,7 +63368,7 @@ msgstr "Xuất kết quả hình học ra tương đối với dịch chuyển c
 
 #. :src: bpy.types.GeometryNodeCollectionInfo.transform_space:'RELATIVE'
 msgid "Bring the input collection geometry into the modified object, maintaining the relative position between the objects in the scene"
-msgstr "Đưa hình học của bộ sưu tập đầu vào vào trong đối tượng được điều chỉnh, duy trì vị trí tương đối giữa các đối tượng trong cảnh"
+msgstr "Đưa hình học của bộ sưu tập đầu vào sang đối tượng được điều chỉnh, duy trì vị trí tương đối giữa các đối tượng trong cảnh"
 
 #. :src: bpy.types.GeometryNodeConvexHull
 #. :src: bpy.types.RIGIDBODY_OT_shape_change.type:'CONVEX_HULL'
@@ -78613,7 +78613,7 @@ msgstr "Kiểu chữ thường hay chữ hoa"
 #. :src: bpy.types.FONT_OT_case_set.case:'LOWER'
 #: scripts/startup/bl_ui/properties_physics_fluid.py:814
 msgid "Lower"
-msgstr "Thường/Dưới"
+msgstr "Dưới"
 
 #. :src: bpy.types.FONT_OT_case_set.case:'UPPER'
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:157
@@ -78626,7 +78626,7 @@ msgstr "Thường/Dưới"
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:240
 #: scripts/startup/bl_ui/properties_physics_rigidbody_constraint.py:248
 msgid "Upper"
-msgstr "Chữ Hoa/Bên Trên"
+msgstr "Trên"
 
 #. :src: bpy.types.FONT_OT_case_toggle
 msgctxt "Operator"
@@ -87066,7 +87066,7 @@ msgstr "Đánh Dấu Bo Vát"
 #. :src: bpy.types.MESH_OT_shortest_path_pick.edge_mode:'FREESTYLE'
 #. :src: bpy.types.MESH_OT_shortest_path_select.edge_mode:'FREESTYLE'
 msgid "Tag Freestyle Edge Mark"
-msgstr "Đánh Dấu Dấu Cạnh Freestyle"
+msgstr "Đánh Dấu Cạnh Freestyle"
 
 #. :src: bpy.types.MESH_OT_shortest_path_pick.use_face_step
 #. :src: bpy.types.MESH_OT_shortest_path_select.use_face_step
@@ -111092,7 +111092,7 @@ msgstr "Tham số cho giải nghiệm IK"
 
 #. :src: bpy.types.Pose.ik_solver
 msgid "Selection of IK solver for IK chain"
-msgstr "Lựa chọn giải nghiệm IK cho chuỗi IK"
+msgstr "Lựa chọn giải nghiệm IK cho dây chuyền IK"
 
 #. :src: bpy.types.Pose.use_auto_ik
 msgid "Auto IK"
@@ -111278,7 +111278,7 @@ msgstr "Có IK"
 
 #. :src: bpy.types.PoseBone.is_in_ik_chain
 msgid "Is part of an IK chain"
-msgstr "Là một phần của chuỗi IK"
+msgstr "Là một phần của dây chuyền IK"
 
 #. :src: bpy.types.PoseBone.lock_ik_x
 msgid "IK X Lock"
@@ -112659,7 +112659,7 @@ msgstr "Phong cách sử dụng để thay đổi tỷ lệ cổng nhìn"
 
 #. :src: bpy.types.PreferencesInput.view_zoom_method:'CONTINUE'
 msgid "Continue"
-msgstr "Tiếp/Liên Tục"
+msgstr "Liên Tục"
 
 #. :src: bpy.types.PreferencesInput.view_zoom_method:'CONTINUE'
 msgid "Continuous zooming. The zoom direction and speed depends on how far along the set Zoom Axis the mouse has moved"
@@ -116495,7 +116495,7 @@ msgstr "Định Dạng Phim"
 
 #. :src: bpy.types.RenderSettings.is_movie_format
 msgid "When true the format is a movie"
-msgstr "Khi giá trị là ĐÚNG thì định dạng là phim"
+msgstr "Khi giá trị là Đúng, định dạng là phim"
 
 #. :src: bpy.types.RenderSettings.line_thickness
 msgid "Line thickness in pixels"
@@ -125496,7 +125496,7 @@ msgstr "Mức Phân Hóa Khung Lưới Đồ Thị"
 
 #. :src: bpy.types.ThemeNodeEditor.grid_levels
 msgid "Number of subdivisions for the dot grid displayed in the background"
-msgstr "Lượng phân hóa cho khung lưới đồ thị chấm chấm hiển thị ở nền sau"
+msgstr "Số cấp phân hóa cho khung lưới đồ thị chấm chấm hiển thị ở nền sau"
 
 #. :src: bpy.types.ThemeNodeEditor.group_node
 msgid "Group Node"
@@ -133782,11 +133782,11 @@ msgstr "Kích Thước Hiển Thị X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:140
 msgid "Curve In X"
-msgstr "Cong Vào X"
+msgstr "Độ Cong Đầu X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:144
 msgid "Curve Out X"
-msgstr "Cong Ra X"
+msgstr "Độ Cong Đuôi X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:164
 #: source/blender/nodes/geometry/nodes/node_geo_curve_primitive_bezier_segment.cc:25
@@ -153499,7 +153499,7 @@ msgstr "Tổng Chi Phí"
 
 #: source/blender/nodes/geometry/nodes/node_geo_instance_on_points.cc:154
 msgid "Realized geometry is not used when pick instances is true"
-msgstr "Hình học hiện thực hóa sẽ không được sử dụng khi tùy chọn chọn thực thể được bật"
+msgstr "Hình học hiện thực hóa sẽ không được sử dụng khi tùy chọn chọn thực thể được bật lên"
 
 #: source/blender/nodes/geometry/nodes/node_geo_instance_on_points.cc:18
 msgid "Points to instance on"

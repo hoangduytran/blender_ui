@@ -9288,7 +9288,7 @@ msgstr "Ánh xạ chậm hơn cho biến dạng tốt hơn đối với Xương-
 #. :src: bpy.types.PoseBone.bbone_rollin
 #: scripts/startup/bl_ui/properties_data_bone.py:155
 msgid "Roll In"
-msgstr "Lăn Đầu Vào"
+msgstr "Lăn Đầu"
 
 #. :src: bpy.types.Bone.bbone_rollin
 #. :src: bpy.types.EditBone.bbone_rollin
@@ -9300,7 +9300,7 @@ msgstr "Dịch chuyển về độ lăn cho đầu Xương-Dẻo, chỉnh độ 
 #. :src: bpy.types.EditBone.bbone_rollout
 #. :src: bpy.types.PoseBone.bbone_rollout
 msgid "Roll Out"
-msgstr "Lăn Đầu Ra"
+msgstr "Lăn Đuôi"
 
 #. :src: bpy.types.Bone.bbone_rollout
 #. :src: bpy.types.EditBone.bbone_rollout
@@ -9313,7 +9313,7 @@ msgstr "Dịch chuyển về độ lăn cho đoạn cuối của Xương-Dẻo, 
 #. :src: bpy.types.PoseBone.bbone_scalein
 #: scripts/startup/bl_ui/properties_data_bone.py:160
 msgid "Scale In"
-msgstr "Đổi Tỷ Lệ Vào"
+msgstr "Đổi Tỷ Lệ Đầu"
 
 #. :src: bpy.types.Bone.bbone_scalein
 #. :src: bpy.types.EditBone.bbone_scalein
@@ -9326,7 +9326,7 @@ msgstr "Hệ số tỷ lệ cho đầu Xương Dẻo, nhằm điều chỉnh đ�
 #. :src: bpy.types.PoseBone.bbone_scaleout
 #: scripts/startup/bl_ui/properties_data_bone.py:163
 msgid "Scale Out"
-msgstr "Đổi Tỷ Lệ Ra"
+msgstr "Đổi Tỷ Lệ Đuôi"
 
 #. :src: bpy.types.Bone.bbone_scaleout
 #. :src: bpy.types.EditBone.bbone_scaleout
@@ -9736,7 +9736,7 @@ msgstr "Thừa Kế Độ Lăn ở Đuôi"
 #. :src: bpy.types.Bone.use_endroll_as_inroll
 #. :src: bpy.types.EditBone.use_endroll_as_inroll
 msgid "Add Roll Out of the Start Handle bone to the Roll In value"
-msgstr "Thêm Độ Lăn Đầu Ra của xương Tay Cầm Khởi Đầu vào giá trị Độ Lăn ở Đầu Vào"
+msgstr "Thêm Độ Lăn Đuôi của xương Tay Cầm Khởi Đầu vào giá trị Độ Lăn Đầu"
 
 #. :src: bpy.types.Bone.use_envelope_multiply
 #. :src: bpy.types.EditBone.use_envelope_multiply
@@ -9786,7 +9786,7 @@ msgstr "Đổi Tỷ Lệ Nắn Mềm"
 #. :src: bpy.types.Bone.use_scale_easing
 #. :src: bpy.types.EditBone.use_scale_easing
 msgid "Multiply the final easing values by the Scale In/Out Y factors"
-msgstr "Nhân các giá trị nắn mềm kết quả với hệ số Đổi Tỷ Lệ Vào/Ra Y"
+msgstr "Nhân các giá trị nắn mềm kết quả với hệ số Đổi Tỷ Lệ Đầu/Đuôi Y"
 
 #. :src: bpy.types.BoneCollection
 msgid "Bone collection in an Armature data-block"
@@ -16644,7 +16644,7 @@ msgstr "Hướng về phía mục tiêu bằng cách xoay quanh với góc độ
 #. :src: bpy.types.BONE_PT_inverse_kinematics
 #. :src: bpy.types.DATA_PT_iksolver_itasc
 msgid "Inverse Kinematics"
-msgstr "Động Học Ngược (IK)"
+msgstr "Động Học Ngược"
 
 #. :src: bpy.types.Constraint.type:'IK'
 #. :src: bpy.types.POSE_OT_constraint_add.type:'IK'
@@ -37746,7 +37746,7 @@ msgstr "Suy Giảm Dần của Mô Phỏng"
 
 #. :src: bpy.types.Brush.cloth_sim_falloff
 msgid "Area to apply deformation falloff to the effects of the simulation"
-msgstr "Khu vực áp dụng sự suy giảm biến dạng dần dần của hiệu ứng đang mô phỏng"
+msgstr "Khu vực áp dụng sự suy giảm dần biến dạng của hiệu ứng đang mô phỏng"
 
 #. :src: bpy.types.Brush.cloth_sim_limit
 msgid "Simulation Limit"
@@ -39503,7 +39503,7 @@ msgstr "Duy Trì Điểm Neo Chốt"
 
 #. :src: bpy.types.Brush.use_pose_ik_anchored
 msgid "Keep the position of the last segment in the IK chain fixed"
-msgstr "Giữ cho vị trí của phân đoạn cuối trong chuỗi IK cố định"
+msgstr "Giữ cho vị trí của phân đoạn cuối trong dây chuyền IK cố định"
 
 #. :src: bpy.types.Brush.use_pose_lock_rotation
 msgid "Lock Rotation When Scaling"
@@ -48335,11 +48335,11 @@ msgstr "Nhân chiều dài của đường với tốc độ hạt"
 
 #. :src: bpy.types.ParticleSettings.use_whole_collection
 msgid "Whole Collection"
-msgstr "Toàn Bộ Bộ Sưu Tập"
+msgstr "Cả Bộ Sưu Tập"
 
 #. :src: bpy.types.ParticleSettings.use_whole_collection
 msgid "Use whole collection at once"
-msgstr "Sử dụng toàn bộ bộ sưu tập cùng một lúc"
+msgstr "Sử dụng cả bộ sưu tập cùng một lúc"
 
 #. :src: bpy.types.ParticleSettings.userjit
 #: scripts/startup/bl_ui/properties_particle.py:352
@@ -54139,7 +54139,7 @@ msgstr "Tự động chọn kiểu chuyển tiếp dựa trên kiểu nội suy 
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_IN'
 #. :src: bpy.types.GRAPH_OT_easing_type.type:'EASE_IN'
 msgid "Ease In"
-msgstr "Chuyển Tiếp Đầu/Nắn Mềm Đầu"
+msgstr "Chuyển Tiếp Đầu"
 
 #. :src: bpy.types.Keyframe.easing:'EASE_IN'
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_IN'
@@ -54152,7 +54152,7 @@ msgstr "Chỉ ở đầu gần nhất với khung khóa tiếp theo mà thôi"
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_OUT'
 #. :src: bpy.types.GRAPH_OT_easing_type.type:'EASE_OUT'
 msgid "Ease Out"
-msgstr "Chuyển Tiếp Đuôi/Nắn Mềm Đuôi"
+msgstr "Chuyển Tiếp Đuôi"
 
 #. :src: bpy.types.Keyframe.easing:'EASE_OUT'
 #. :src: bpy.types.ACTION_OT_easing_type.type:'EASE_OUT'
@@ -57403,11 +57403,11 @@ msgstr "Bộ Sưu Tập Xương"
 
 #. :src: bpy.types.ARMATURE_MT_rigify_metarigs
 msgid "Add -> Armature -> Rigify Meta-Rigs."
-msgstr "Thêm -> Khung Rối -> Rigify Giàn Điều Khiển Siêu."
+msgstr "Thêm -> Khung Rối -> Rigify các Giàn Điều Khiển Mẫu."
 
 #. :src: bpy.types.ARMATURE_MT_rigify_metarigs
 msgid "Rigify Meta-Rigs"
-msgstr "Rigify các Giàn Điều Khiển Siêu"
+msgstr "Rigify các Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.ASSETBROWSER_MT_asset
 #. :src: bpy.types.VIEW3D_MT_object_asset
@@ -60836,7 +60836,7 @@ msgstr "Sắp Đặt"
 
 #. :src: bpy.types.CorrectiveSmoothModifier
 msgid "Corrective Smooth Modifier"
-msgstr "Bộ Điều Chỉnh Chỉnh Sửa Bằng Mịn Hóa"
+msgstr "Bộ Điều Chỉnh Làm Mịn Hiệu Chỉnh"
 
 #. :src: bpy.types.CorrectiveSmoothModifier
 msgid "Correct distortion caused by deformation"
@@ -71350,7 +71350,7 @@ msgstr "Xuất kết quả hình học ra tương đối với dịch chuyển c
 
 #. :src: bpy.types.GeometryNodeCollectionInfo.transform_space:'RELATIVE'
 msgid "Bring the input collection geometry into the modified object, maintaining the relative position between the objects in the scene"
-msgstr "Đưa hình học của bộ sưu tập đầu vào vào trong đối tượng được điều chỉnh, duy trì vị trí tương đối giữa các đối tượng trong cảnh"
+msgstr "Đưa hình học của bộ sưu tập đầu vào sang đối tượng được điều chỉnh, duy trì vị trí tương đối giữa các đối tượng trong cảnh"
 
 #. :src: bpy.types.GeometryNodeConvexHull
 #. :src: bpy.types.RIGIDBODY_OT_shape_change.type:'CONVEX_HULL'
@@ -80005,11 +80005,11 @@ msgstr "Ẩn giấu những cái chưa chọn, thay vì những cái đã chọn
 #. :src: bpy.types.ARMATURE_OT_metarig_sample_add
 msgctxt "Operator"
 msgid "Add Metarig Sample"
-msgstr "Thêm Giàn Siêu Mẫu"
+msgstr "Thêm Bản Mẫu của Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.ARMATURE_OT_metarig_sample_add
 msgid "Create a sample metarig to be modified before generating the final rig"
-msgstr "Tạo một giàn siêu mẫu để sửa đổi trước khi sinh tạo giàn điều khiển cuối cùng"
+msgstr "Tạo một bản mẫu của giàn điều khiển mẫu để sửa đổi trước khi sinh tạo giàn điều khiển cuối cùng"
 
 #. :src: bpy.types.ARMATURE_OT_metarig_sample_add.metarig_type
 msgid "Name of the rig type to generate a sample of"
@@ -80239,30 +80239,30 @@ msgstr "Rigify Xóa Toàn Bộ các Bộ Màu"
 #. :src: bpy.types.ARMATURE_OT_rigify_encode_metarig
 msgctxt "Operator"
 msgid "Rigify Encode Metarig"
-msgstr "Rigify Mã Hóa Giàn Siêu"
+msgstr "Rigify Mã Hóa Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_encode_metarig
 #. :src: bpy.types.MESH_OT_rigify_encode_mesh_widget
 msgid "Create Python code that will generate the selected metarig"
-msgstr "Tạo mã Python để sinh tạo ra giàn siêu (metarig) đã chọn"
+msgstr "Tạo mã Python để sinh tạo ra giàn điều khiển mẫu (metarig) đã chọn"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_encode_metarig_sample
 msgctxt "Operator"
 msgid "Rigify Encode Metarig Sample"
-msgstr "Rigify Mã Hóa Giàn Siêu Mẫu"
+msgstr "Rigify Mã Hóa Bản Mẫu của Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_encode_metarig_sample
 msgid "Create Python code that will generate the selected metarig as a sample"
-msgstr "Tạo mã Python để sinh tạo giàn siêu (metarig) đã chọn làm một bản mẫu"
+msgstr "Tạo mã Python để sinh tạo giàn điều khiển mẫu (metarig) đã chọn làm một bản mẫu"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_upgrade_layers
 msgctxt "Operator"
 msgid "Rigify Upgrade Metarig Layers"
-msgstr "Rigify Nâng Cấp Tầng Lớp Giàn Siêu"
+msgstr "Rigify Nâng Cấp Tầng Lớp Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_upgrade_layers
 msgid "Upgrade the metarig from bone layers to bone collections"
-msgstr "Nâng cấp giàn siêu từ các tầng lớp xương lên các bộ sưu tập xương"
+msgstr "Nâng cấp giàn điều khiển mẫu từ các tầng lớp xương lên các bộ sưu tập xương"
 
 #. :src: bpy.types.ARMATURE_OT_rigify_use_standard_colors
 msgctxt "Operator"
@@ -92932,7 +92932,7 @@ msgstr "Pha trộn các khung khóa từ trạng thái hiện tại sang đườ
 
 #. :src: bpy.types.GRAPH_OT_blend_to_ease.factor
 msgid "Favor either original data or ease curve"
-msgstr "Ưu tiên dữ liệu gốc hoặc đường cong chậm rãi"
+msgstr "Ưu tiên dữ liệu gốc hoặc đường cong gia giảm tốc"
 
 #. :src: bpy.types.GRAPH_OT_blend_to_neighbor
 #. :src: bpy.types.POSE_OT_blend_to_neighbor
@@ -93128,7 +93128,7 @@ msgstr "Gia Giảm Tốc các Khung Khóa"
 
 #. :src: bpy.types.GRAPH_OT_ease
 msgid "Align keyframes on a ease-in or ease-out curve"
-msgstr "Căn chỉnh các khung khóa trên đường cong chậm rãi-vào hoặc chậm rãi-ra"
+msgstr "Căn chỉnh các khung khóa trên đường cong gia tốc hoặc giảm tốc"
 
 #. :src: bpy.types.GRAPH_OT_ease.factor
 msgid "Curve Bend"
@@ -93136,7 +93136,7 @@ msgstr "Độ Uốn của Đường Cong"
 
 #. :src: bpy.types.GRAPH_OT_ease.factor
 msgid "Defines if the keys should be aligned on an ease-in or ease-out curve"
-msgstr "Xác định xem các khóa có nên được căn chỉnh theo đường cong chậm rãi-vào hoặc chậm rãi-ra hay không"
+msgstr "Xác định xem các khóa có nên được căn chỉnh theo đường cong gia tốc hoặc giảm tốc hay không"
 
 #. :src: bpy.types.GRAPH_OT_ease.sharpness
 msgid "Higher values make the change more abrupt"
@@ -99078,7 +99078,7 @@ msgstr "Đánh Dấu Bo Vát"
 #. :src: bpy.types.MESH_OT_shortest_path_pick.edge_mode:'FREESTYLE'
 #. :src: bpy.types.MESH_OT_shortest_path_select.edge_mode:'FREESTYLE'
 msgid "Tag Freestyle Edge Mark"
-msgstr "Đánh Dấu Dấu Cạnh Freestyle"
+msgstr "Đánh Dấu Cạnh Freestyle"
 
 #. :src: bpy.types.MESH_OT_shortest_path_pick.use_face_step
 #. :src: bpy.types.MESH_OT_shortest_path_select.use_face_step
@@ -102111,42 +102111,42 @@ msgstr "Thêm đối tượng khung rối vào cảnh"
 #. :src: bpy.types.OBJECT_OT_armature_basic_human_metarig_add
 msgctxt "Operator"
 msgid "Add Basic human (metarig)"
-msgstr "Thêm giàn xương người Cơ Bản (giàn siêu)"
+msgstr "Thêm giàn xương người Cơ Bản (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_basic_quadruped_metarig_add
 msgctxt "Operator"
 msgid "Add Basic quadruped (metarig)"
-msgstr "Thêm giàn tứ chi Cơ Bản (giàn siêu)"
+msgstr "Thêm giàn tứ chi Cơ Bản (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_bird_metarig_add
 msgctxt "Operator"
 msgid "Add Bird (metarig)"
-msgstr "Thêm Giàn Chim (giàn siêu)"
+msgstr "Thêm Giàn Chim (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_cat_metarig_add
 msgctxt "Operator"
 msgid "Add Cat (metarig)"
-msgstr "Thêm Giàn Xương Mèo (giàn siêu)"
+msgstr "Thêm Giàn Xương Mèo (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_horse_metarig_add
 msgctxt "Operator"
 msgid "Add Horse (metarig)"
-msgstr "Thêm Giàn Xương Ngựa (giàn siêu)"
+msgstr "Thêm Giàn Xương Ngựa (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_human_metarig_add
 msgctxt "Operator"
 msgid "Add Human (metarig)"
-msgstr "Thêm Giàn Xương Người (giàn siêu)"
+msgstr "Thêm Giàn Xương Người (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_shark_metarig_add
 msgctxt "Operator"
 msgid "Add Shark (metarig)"
-msgstr "Thêm Giàn Xương Cá Mập (giàn siêu)"
+msgstr "Thêm Giàn Xương Cá Mập (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_armature_wolf_metarig_add
 msgctxt "Operator"
 msgid "Add Wolf (metarig)"
-msgstr "Thêm Giàn Xương Chó Sói (giàn siêu)"
+msgstr "Thêm Giàn Xương Chó Sói (giàn điều khiển mẫu)"
 
 #. :src: bpy.types.OBJECT_OT_assign_property_defaults
 msgctxt "Operator"
@@ -108646,7 +108646,7 @@ msgstr "Rigify Sinh Tạo Giàn Điều Khiển"
 
 #. :src: bpy.types.POSE_OT_rigify_generate
 msgid "Generate a rig from the active metarig armature"
-msgstr "Tạo ra một giàn điều khiển từ khung rối giàn siêu đang hoạt động"
+msgstr "Sinh tạo một giàn điều khiển từ khung rối của giàn điều khiển mẫu đang hoạt động"
 
 #. :src: bpy.types.POSE_OT_rigify_mirror_parameters
 msgctxt "Operator"
@@ -108669,11 +108669,11 @@ msgstr "Nâng cấp loại giàn super_face (mặt_cao cấp) cũ lên mặt mô
 #. :src: bpy.types.POSE_OT_rigify_upgrade_types
 msgctxt "Operator"
 msgid "Rigify Upgrade Metarig Types"
-msgstr "Rigify Nâng Cấp các loại Giàn Siêu"
+msgstr "Rigify Nâng Cấp các Thể Loại Giàn Điều Khiển Mẫu"
 
 #. :src: bpy.types.POSE_OT_rigify_upgrade_types
 msgid "Upgrade the Rigify types on the active metarig armature"
-msgstr "Nâng cấp các kiểu giàn Điều Khiển trên khung rối giàn siêu đang hoạt động"
+msgstr "Nâng cấp các thể loại giàn điều khiển Rigify trên khung rối của giàn điều khiển mẫu đang hoạt động"
 
 #. :src: bpy.types.POSE_OT_rot_clear
 msgctxt "Operator"
@@ -109945,7 +109945,7 @@ msgstr "Chuyển Đổi Cực - Xoay Chiều"
 
 #. :src: bpy.types.RIGIFY_OT_rotation_pole
 msgid "Toggles IK chain between rotation and pole target"
-msgstr "Bật/tắt chuỗi IK giữa xoay chiều và sử dụng cực mục tiêu"
+msgstr "Bật/tắt dây chuyền IK giữa xoay chiều và sử dụng cực mục tiêu"
 
 #. :src: bpy.types.RIGIFY_OT_transfer_fk_to_ik
 msgctxt "Operator"
@@ -120441,7 +120441,7 @@ msgstr "Thêm Bộ Tính Năng Bên Ngoài"
 
 #. :src: bpy.types.WM_OT_rigify_add_feature_set
 msgid "Add external feature set (rigs, metarigs, ui templates)"
-msgstr "Thêm bộ chức năng ở bên ngoài (các giàn điều khiển, giàn siêu, mẫu giao diện người dùng)"
+msgstr "Thêm bộ chức năng ở bên ngoài (các giàn điều khiển, giàn điều khiển mẫu, mẫu giao diện người dùng)"
 
 #. :src: bpy.types.WM_OT_rigify_remove_feature_set
 msgctxt "Operator"
@@ -120450,7 +120450,7 @@ msgstr "Xóa Bộ Tính Năng Bên Ngoài"
 
 #. :src: bpy.types.WM_OT_rigify_remove_feature_set
 msgid "Remove external feature set (rigs, metarigs, ui templates)"
-msgstr "Xóa bộ tính năng bên ngoài (các giàn điều khiển, giàn siêu, mẫu giao diện người dùng)"
+msgstr "Xóa bộ tính năng bên ngoài (các giàn điều khiển, giàn điều khiển mẫu, mẫu giao diện người dùng)"
 
 #. :src: bpy.types.WM_OT_save_as_mainfile
 msgid "Save the current file in the desired location"
@@ -125859,7 +125859,7 @@ msgstr "Tham số cho giải nghiệm IK"
 
 #. :src: bpy.types.Pose.ik_solver
 msgid "Selection of IK solver for IK chain"
-msgstr "Lựa chọn giải nghiệm IK cho chuỗi IK"
+msgstr "Lựa chọn giải nghiệm IK cho dây chuyền IK"
 
 #. :src: bpy.types.Pose.use_auto_ik
 msgid "Auto IK"
@@ -126041,7 +126041,7 @@ msgstr "Có IK"
 
 #. :src: bpy.types.PoseBone.is_in_ik_chain
 msgid "Is part of an IK chain"
-msgstr "Là một phần của chuỗi IK"
+msgstr "Là một phần của dây chuyền IK"
 
 #. :src: bpy.types.PoseBone.lock_ik_x
 msgid "IK X Lock"
@@ -127158,14 +127158,7 @@ msgid ""
 "$column The column to open from the beginning of the line (Optional).\n"
 "$line0 & column0 start at zero.\n"
 "Example: -f $filepath -l $line -c $column"
-msgstr ""
-"Xác định định dạng cụ thể của các đối số mà trình soạn thảo văn bản dùng để mở các tập tin. Các đối số mở rộng hiện được hỗ trợ như sau:\n"
-"\n"
-"$filepath Đường dẫn tuyệt đối của tập tin.\n"
-"$line Dòng để mở tại đó (không bắt buộc).\n"
-"$column Cột để mở tại đó, tính từ đầu dòng (không bắt buộc).\n"
-"$line0 & column0 bắt đầu từ số 0 nhé.\n"
-"Ví dụ: -f $filepath -l $line -c $column"
+msgstr "Xác định định dạng cụ thể của các đối số mà trình soạn thảo văn bản dùng để mở các tập tin. Các đối số mở rộng hiện được hỗ trợ như sau:\n\n$filepath Đường dẫn tuyệt đối của tập tin.\n$line Dòng để mở tại đó (Không bắt buộc).\n$column Cột để mở tại đó, tính từ đầu dòng (Không bắt buộc).\n$line0 & column0 bắt đầu từ số 0 nhé.\nVí dụ: -f $filepath -l $line -c $column"
 
 #. :src: bpy.types.PreferencesFilePaths.texture_directory
 msgid "The default directory to search for textures"
@@ -129266,7 +129259,7 @@ msgstr "Hành động áp dụng cho giàn điều khiển thông qua các ràng
 
 #. :src: bpy.types.ActionSlot.enabled
 msgid "Create constraints for this action on the generated rig"
-msgstr "Tạo ràng buộc cho hành động này trên giàn điều khiển đã sinh tạo"
+msgstr "Tạo ràng buộc cho hành động này trên giàn điều khiển sinh tạo"
 
 #. :src: bpy.types.ActionSlot.frame_end
 msgid "Last frame of the action's timeline"
@@ -129295,7 +129288,7 @@ msgstr "Xương Điều Khiển"
 
 #. :src: bpy.types.ActionSlot.subtarget
 msgid "Select a bone on the generated rig which will drive this action"
-msgstr "Chọn một xương trên giàn sinh tạo, tức cái sẽ điều vận hành động này"
+msgstr "Chọn một xương trên giàn điều khiển sinh tạo, tức cái sẽ điều vận hành động này"
 
 #. :src: bpy.types.ActionSlot.symmetrical
 msgid "Symmetrical"
@@ -131253,11 +131246,11 @@ msgstr "Phân cụm các điều khiển ở cùng một vị trí"
 
 #. :src: bpy.types.RigifyParameters.connect_chain
 msgid "Connect chain"
-msgstr "Kết nối chuỗi"
+msgstr "Kết nối dây chuyền"
 
 #. :src: bpy.types.RigifyParameters.connect_chain
 msgid "Connect the B-Bone chain to the parent rig"
-msgstr "Kết nối chuỗi Xương-Dẻo với giàn phụ huynh"
+msgstr "Kết nối dây chuyền Xương-Dẻo với giàn phụ huynh"
 
 #. :src: bpy.types.RigifyParameters.conv_bone
 msgid "Convergence bone"
@@ -131389,7 +131382,7 @@ msgstr "Ảnh Hưởng Môi Dưới"
 
 #. :src: bpy.types.RigifyParameters.jaw_mouth_influence
 msgid "Influence of the jaw on the bottom lip chains"
-msgstr "Ảnh hưởng của hàm đến các chuỗi môi dưới"
+msgstr "Ảnh hưởng của hàm đến các dây chuyền môi dưới"
 
 #. :src: bpy.types.RigifyParameters.jaw_secondary_influence
 msgid "Secondary Influence Falloff"
@@ -131482,7 +131475,7 @@ msgstr "Các Điều Khiển FK"
 
 #. :src: bpy.types.RigifyParameters.make_fk_controls
 msgid "Generate an FK control chain"
-msgstr "Tạo một chuỗi các điều khiển FK"
+msgstr "Tạo một dây chuyền các điều khiển FK"
 
 #. :src: bpy.types.RigifyParameters.make_ik_wrist_pivot
 msgid "IK Wrist Pivot"
@@ -131648,7 +131641,7 @@ msgstr "Số điểm điều khiển chốt trục bổ sung được gắn vào
 
 #. :src: bpy.types.RigifyParameters.sik_fk_controls
 msgid "Generate an FK control chain for the tentacle"
-msgstr "Sinh tạo chuỗi điều khiển FK cho xúc tu"
+msgstr "Sinh tạo dây chuyền điều khiển FK cho xúc tu"
 
 #. :src: bpy.types.RigifyParameters.sik_max_radius
 msgid "Maximum Radius"
@@ -131704,7 +131697,7 @@ msgstr "Điều Khiển Đỉnh Đầu Trực Tiếp"
 
 #. :src: bpy.types.RigifyParameters.sik_stretch_control:'DIRECT_TIP'
 msgid "The last bone of the chain is directly controlled, like the hand in an IK arm, and the middle stretches to reach it"
-msgstr "Xương cuối cùng của chuỗi sẽ được điều khiển trực tiếp, giống như bàn tay trong cánh tay IK, và phần giữa được kéo giãn ra để chạm tới nó"
+msgstr "Xương cuối cùng của dây chuyền sẽ được điều khiển trực tiếp, giống như bàn tay trong cánh tay IK, và phần giữa được kéo giãn ra để chạm tới nó"
 
 #. :src: bpy.types.RigifyParameters.sik_stretch_control:'MANUAL_STRETCH'
 msgid "Manual Squash & Stretch"
@@ -131728,7 +131721,7 @@ msgstr "Kết Nối các Đầu Xứng Khớp"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_connect_ends
 msgid "Create a smooth B-Bone transition if an end of the chain meets another chain going in the same direction"
-msgstr "Tạo chuyển tiếp Xương-Dẻo mượt mà nếu một đầu của chuỗi gặp một chuỗi khác đi theo cùng chiều hướng"
+msgstr "Tạo chuyển tiếp Xương-Dẻo mượt mà nếu một đầu của dây chuyền gặp một dây chuyền khác đi theo cùng chiều hướng"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_connect_mirror
 msgid "Connect With Mirror"
@@ -131736,7 +131729,7 @@ msgstr "Kết Nối Với Đối Xứng"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_connect_mirror
 msgid "Create a smooth B-Bone transition if an end of the chain meets its mirror"
-msgstr "Tạo sự chuyển tiếp Xương-Dẻo mượt mà nếu một đầu của chuỗi gặp phần đối xứng của nó"
+msgstr "Tạo sự chuyển tiếp Xương-Dẻo mượt mà nếu một đầu của dây chuyền gặp phần đối xứng của nó"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_connect_sharp_angle
 msgid "Sharpen Corner"
@@ -131760,7 +131753,7 @@ msgstr "Suy Giảm Dần Dọc theo Đường Cong Dây Chuyền"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_length
 msgid "Falloff is computed along the curve of the chain, instead of projecting on the axis connecting the start and end points"
-msgstr "Suy giảm dần được tính toán dọc theo đường cong của chuỗi, thay vì phóng chiếu lên trục kết nối điểm khởi đầu và điểm kết thúc"
+msgstr "Suy giảm dần được tính toán dọc theo đường cong của dây chuyền, thay vì phóng chiếu lên trục kết nối điểm khởi đầu và điểm kết thúc"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_scale
 msgid "Propagate Scale"
@@ -131768,7 +131761,7 @@ msgstr "Lan Truyền Tỷ Lệ"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_scale
 msgid "Propagate scale from main controls throughout the chain"
-msgstr "Lan truyền tỷ lệ từ các điều khiển chính xuyên suốt toàn bộ chuỗi"
+msgstr "Lan truyền tỷ lệ từ các điều khiển chính xuyên suốt toàn bộ dây chuyền"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_spherical
 msgid "Spherical Falloff"
@@ -131784,7 +131777,7 @@ msgstr "Lan Truyền đến các Điều Khiển"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_to_controls
 msgid "Expose scale and/or twist propagated to tweak controls to be seen as parent motion by glue or other chains using Merge Parent Rotation And Scale. Otherwise it is only propagated internally within this chain"
-msgstr "Bộc lộ tỷ lệ và/hoặc độ xoắn lan truyền tới các điều khiển tinh chỉnh, để có thể được xem như chuyển động của đối tượng phụ huynh bởi dính vào hoặc các chuỗi khác sử dụng Hội Nhập Xoay Chiều và Tỷ Lệ của Phụ Huynh. Nếu không thì nó chỉ được lan truyền nội bộ trong chuỗi này mà thôi"
+msgstr "Bộc lộ tỷ lệ và/hoặc độ xoắn lan truyền tới các điều khiển tinh chỉnh, để có thể được xem như chuyển động của đối tượng phụ huynh bởi dính vào hoặc các dây chuyền khác sử dụng Hội Nhập Xoay Chiều Và Tỷ Lệ của Phụ Huynh. Nếu không thì nó chỉ được lan truyền nội bộ trong dây chuyền này mà thôi"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_twist
 msgid "Propagate Twist"
@@ -131792,7 +131785,7 @@ msgstr "Lan Truyền Độ Xoắn"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_falloff_twist
 msgid "Propagate twist from main controls throughout the chain"
-msgstr "Lan truyền độ xoắn từ các điều khiển chính xuyên suốt toàn bộ chuỗi"
+msgstr "Lan truyền độ xoắn từ các điều khiển chính xuyên suốt toàn bộ dây chuyền"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_pivot_pos
 msgid "Middle Control Position"
@@ -131804,11 +131797,11 @@ msgstr "Vị trí của điều khiển ở giữa, bị tắt đi nếu bằng 
 
 #. :src: bpy.types.RigifyParameters.skin_chain_priority
 msgid "Chain Priority"
-msgstr "Quyền Ưu tiên của Chuỗi"
+msgstr "Mức Ưu Tiên của Dây Chuyền"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_priority
 msgid "When merging controls, chains with higher priority always win"
-msgstr "Khi hợp nhất các điều khiển, các chuỗi có mức độ ưu tiên cao hơn sẽ luôn luôn thắng"
+msgstr "Khi hợp nhất các điều khiển, các dây chuyền có mức độ ưu tiên cao hơn sẽ luôn luôn thắng"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_use_reparent
 msgid "Merge Parent Rotation And Scale"
@@ -131816,7 +131809,7 @@ msgstr "Hội Nhập Xoay Chiều và Tỷ Lệ của Phụ Huynh"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_use_reparent
 msgid "When controls are merged into ones owned by other chains, include parent-induced rotation/scale difference into handle motion. Otherwise only local motion of the control bone is used"
-msgstr "Khi các điều khiển được hợp nhất vào các điều khiển do các chuỗi khác sở hữu thì bao gồm sự khác biệt về tỷ lệ/xoay chiều do phụ huynh tạo ra vào chuyển động của tay cầm. Nếu không thì chỉ sử dụng chuyển động cục bộ của xương điều khiển mà thôi"
+msgstr "Khi các điều khiển được hợp nhất vào các điều khiển do các dây chuyền khác sở hữu thì bao gồm sự khác biệt về tỷ lệ/xoay chiều do phụ huynh tạo ra vào chuyển động của tay cầm. Nếu không thì chỉ sử dụng chuyển động cục bộ của xương điều khiển mà thôi"
 
 #. :src: bpy.types.RigifyParameters.skin_chain_use_scale
 msgid "Use Handle Scale"
@@ -131908,7 +131901,7 @@ msgstr "Cầu Nối Biến Dạng"
 
 #. :src: bpy.types.RigifyParameters.skin_glue_head_mode:'BRIDGE'
 msgid "Other than adding glue constraints to the control, the rig acts as a one segment basic deform chain"
-msgstr "Ngoài việc thêm các ràng buộc dính vào điều khiển, giàn điều khiển hoạt động như một chuỗi biến dạng cơ bản đơn phân đoạn"
+msgstr "Ngoài việc thêm các ràng buộc dính vào điều khiển, giàn điều khiển hoạt động như một dây chuyền biến dạng cơ bản đơn phân đoạn"
 
 #. :src: bpy.types.RigifyParameters.skin_glue_tail_reparent
 msgid "Target Local With Parents"
@@ -132841,7 +132834,7 @@ msgstr "Định Dạng Phim"
 
 #. :src: bpy.types.RenderSettings.is_movie_format
 msgid "When true the format is a movie"
-msgstr "Khi giá trị là ĐÚNG thì định dạng là phim"
+msgstr "Khi giá trị là Đúng, định dạng là phim"
 
 #. :src: bpy.types.RenderSettings.line_thickness
 msgid "Line thickness in pixels"
@@ -142533,7 +142526,7 @@ msgstr "Mức Phân Hóa Khung Lưới Đồ Thị"
 
 #. :src: bpy.types.ThemeNodeEditor.grid_levels
 msgid "Number of subdivisions for the dot grid displayed in the background"
-msgstr "Lượng phân hóa cho khung lưới đồ thị chấm chấm hiển thị ở nền sau"
+msgstr "Số cấp phân hóa cho khung lưới đồ thị chấm chấm hiển thị ở nền sau"
 
 #. :src: bpy.types.ThemeNodeEditor.group_node
 #. :src: bpy.types.ViewerPathElem.type:'GROUP_NODE'
@@ -147212,7 +147205,7 @@ msgstr "Điều Hướng Biến Hóa bằng phím Alt"
 
 #. :src: bpy.types.Prefs.use_alt_navigation
 msgid "During transformations, use Alt to navigate in the 3D View. Note that if disabled, hotkeys for Proportional Editing, Automatic Constraints, and Auto IK Chain Length will require holding Alt"
-msgstr "Trong quá trình biến hóa, hãy sử dụng Alt để điều hướng trong Góc Nhìn 3D. Hãy lưu ý rằng nếu bị tắt đi thì các phím nóng để Biên Soạn Cân Đối, Ràng Buộc Tự Động và Độ Dài Chuỗi IK Tự Động sẽ đòi hỏi phải giữ Alt xuống đấy nhé"
+msgstr "Trong quá trình biến hóa, hãy sử dụng Alt để điều hướng trong Góc Nhìn 3D. Hãy lưu ý rằng nếu bị tắt đi thì các phím nóng để Biên Soạn Cân Đối, Ràng Buộc Tự Động và Chiều Dài Dây Chuyền IK Tự Động sẽ đòi hỏi phải giữ Alt xuống đấy nhé"
 
 #. :src: bpy.types.Prefs.use_alt_tool
 msgid "Alt Tool Access"
@@ -150682,7 +150675,7 @@ msgstr "Đòi hỏi GPU Intel với kiến trúc Xe-HPG và"
 
 #: scripts/addons_core/cycles/properties.py:1773
 msgid "  - intel-level-zero-gpu or intel-compute-runtime version"
-msgstr "  - phiên bản intel-level-zero-gpu (\"trình điều khiển GPU Intel Level Zero\") hoặc intel-compute-runtime (\"môi trường thời gian chạy tính toán Intel\")"
+msgstr "  - phiên bản intel-level-zero-gpu (\"trình điều khiển gpu intel level zero\") hoặc intel-compute-runtime (\"môi trường thời gian chạy tính toán Intel\")"
 
 #: scripts/addons_core/cycles/properties.py:1777
 msgid "  - oneAPI Level-Zero Loader"
@@ -151806,7 +151799,7 @@ msgstr "Kho lưu trữ bộ tính năng phải có chứa một thư mục cơ s
 
 #: scripts/addons_core/rigify/feature_set_list.py:271
 msgid "The feature set archive has no rigs or metarigs, or is missing __init__.py"
-msgstr "Kho lưu trữ bộ tính năng không có giàn điều khiển hoặc giàn siêu nào, hoặc thiếu tập tin __init__.py"
+msgstr "Kho lưu trữ bộ tính năng không có giàn điều khiển hoặc giàn điều khiển mẫu nào, hoặc thiếu tập tin __init__.py"
 
 #: scripts/addons_core/rigify/feature_set_list.py:258
 #, python-brace-format
@@ -152116,17 +152109,17 @@ msgstr "Kiểu Giàn Điều Khiển"
 
 #: scripts/addons_core/rigify/ui.py:103
 msgid "This metarig requires upgrading to Bone Collections"
-msgstr "Giàn siêu này đòi hỏi phải được nâng cấp lên dùng Các Bộ Sưu Tập Xương (Bone Collections)"
+msgstr "Giàn điều khiển mẫu này đòi hỏi phải được nâng cấp lên dùng các Bộ Sưu Tập Xương (Bone Collections)"
 
 #: scripts/addons_core/rigify/ui.py:104
 #: scripts/addons_core/rigify/ui.py:156
 msgctxt "Operator"
 msgid "Upgrade Metarig"
-msgstr "Nâng Cấp Giàn Siêu"
+msgstr "Nâng Cấp Giàn Điều Khiển Mẫu"
 
 #: scripts/addons_core/rigify/ui.py:147
 msgid "WARNING: This metarig contains deprecated Rigify rig-types and cannot be upgraded automatically."
-msgstr "CẢNH BÁO: Giàn siêu này chứa các loại giàn điều khiển Rigify đã lỗi thời, và không thể tự động nâng cấp được."
+msgstr "CẢNH BÁO: Giàn điều khiển mẫu này chứa các loại giàn điều khiển Rigify đã lỗi thời, và không thể tự động nâng cấp được."
 
 #: scripts/addons_core/rigify/ui.py:169
 #: scripts/addons_core/rigify/ui.py:1266
@@ -152138,7 +152131,7 @@ msgstr "Tái Tạo Giàn Điều Khiển"
 #: scripts/addons_core/rigify/ui.py:1267
 msgctxt "Operator"
 msgid "Generate Rig"
-msgstr "Tạo Giàn Điều Khiển"
+msgstr "Sinh Tạo Giàn Điều Khiển"
 
 #: scripts/addons_core/rigify/ui.py:413
 msgid "Click a button to select a collection:"
@@ -152197,16 +152190,16 @@ msgstr "Bạn phải chọn kiểu giàn điều khiển để tạo một bản
 #: scripts/addons_core/rigify/ui.py:1275
 msgctxt "Operator"
 msgid "Encode Metarig"
-msgstr "Mã Hóa Giàn Siêu"
+msgstr "Mã Hóa Giàn Điều Khiển Mẫu"
 
 #: scripts/addons_core/rigify/ui.py:1276
 msgctxt "Operator"
 msgid "Encode Metarig Sample"
-msgstr "Mã Hóa Mẫu Giàn Siêu"
+msgstr "Mã Hóa Bản Mẫu của Giàn Điều Khiển Mẫu"
 
 #: scripts/addons_core/rigify/ui.py:152
 msgid "This metarig contains old rig-types that can be automatically upgraded to benefit from new rigify features."
-msgstr "Giàn siêu này chứa các thể loại giàn điều khiển cũ, và có thể nâng cấp tự động lên, để hưởng lợi ích từ các tính năng rigify mới."
+msgstr "Giàn điều khiển mẫu này chứa các thể loại giàn điều khiển cũ, và có thể nâng cấp tự động lên, để hưởng lợi ích từ các tính năng rigify mới."
 
 #: scripts/addons_core/rigify/ui.py:423
 msgid "Click to assign the button here:"
@@ -152215,7 +152208,7 @@ msgstr "Nhấp chuột để ấn định nút ở đây:"
 #: scripts/addons_core/rigify/ui.py:948
 msgctxt "Operator"
 msgid "Encode Metarig to Python"
-msgstr "Mã hóa Giàn Siêu sang Python"
+msgstr "Mã Hóa Giàn Điều Khiển Mẫu sang Python"
 
 #: scripts/addons_core/rigify/ui.py:950
 msgctxt "Operator"
@@ -152240,12 +152233,12 @@ msgstr "Hủy Hành Động FK"
 #: scripts/addons_core/rigify/ui.py:1218
 #, python-brace-format
 msgid "Metarig written to text datablock {:s}"
-msgstr "Giàn siêu đã được viết thành khối dữ liệu văn bản {:s}"
+msgstr "Giàn điều khiển mẫu đã được viết thành khối dữ liệu văn bản {:s}"
 
 #: scripts/addons_core/rigify/ui.py:1247
 #, python-brace-format
 msgid "Metarig Sample written to text datablock {:s}"
-msgstr "Mẫu Giàn Siêu đã được viết thành khối dữ liệu văn bản {:s}"
+msgstr "Bản mẫu của giàn điều khiển mẫu đã được viết thành khối dữ liệu văn bản {:s}"
 
 #: scripts/addons_core/rigify/ui.py:149
 #: scripts/addons_core/rigify/ui.py:154
@@ -152255,7 +152248,7 @@ msgstr "({:s} trên xương {:s})"
 
 #: scripts/addons_core/rigify/ui.py:158
 msgid "This metarig uses the old face rig."
-msgstr "Giàn siêu này sử dụng giàn điều khiển mặt cũ."
+msgstr "Giàn điều khiển mẫu này sử dụng giàn điều khiển mặt cũ."
 
 #: scripts/addons_core/rigify/ui.py:360
 #, python-brace-format
@@ -153961,11 +153954,11 @@ msgstr "Kích Thước Hiển Thị X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:147
 msgid "Curve In X"
-msgstr "Cong Vào X"
+msgstr "Độ Cong Đầu X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:151
 msgid "Curve Out X"
-msgstr "Cong Ra X"
+msgstr "Độ Cong Đuôi X"
 
 #: scripts/startup/bl_ui/properties_data_bone.py:156
 #: scripts/startup/bl_ui/properties_data_bone.py:167
@@ -178637,7 +178630,7 @@ msgstr "Nút tiếp tuyến"
 
 #: source/blender/nodes/geometry/nodes/node_geo_instance_on_points.cc:148
 msgid "Realized geometry is not used when pick instances is true"
-msgstr "Hình học hiện thực hóa sẽ không được sử dụng khi tùy chọn chọn thực thể được bật"
+msgstr "Hình học hiện thực hóa sẽ không được sử dụng khi tùy chọn chọn thực thể được bật lên"
 
 #: source/blender/nodes/geometry/nodes/node_geo_instance_on_points.cc:23
 msgid "Pick Instance"
