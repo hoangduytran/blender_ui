@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Alpha (b'275419f6fd4c')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00:00\n"
-"PO-Revision-Date: 2026-12-11 21:06+0000\n"
+"PO-Revision-Date: 2026-12-11 21:09+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language-Team: London, UK\n"
 "Language: vi\n"
@@ -2460,10 +2460,10 @@ msgid "Add Roll Out of the Start Handle bone to the Roll In value"
 msgstr "Cộng Lăn Ra của Tay Cầm Bắt Đầu với giá trị Lăn Vào"
 
 msgid "Multiply Vertex Group with Envelope"
-msgstr "Nhân Nhóm Đỉnh Với Bao Bì"
+msgstr "Nhân Nhóm Điểm Đỉnh Với Bao Bì"
 
 msgid "When deforming bone, multiply effects of Vertex Group weights with Envelope influence"
-msgstr "Khi méo hóa xương, nhân hiệu ứng quyền lượng của Nhóm Đỉnh với ảnh hưởng của Bao Bì"
+msgstr "Khi méo hóa xương, nhân hiệu ứng quyền lượng của Nhóm Điểm Đỉnh với ảnh hưởng của Bao Bì"
 
 msgid "Inherit Rotation"
 msgstr "Thừa Kế Xoay"
@@ -2607,7 +2607,7 @@ msgid "Has Topology Rake"
 msgstr "Có Cây Cào Hình Dạng Học"
 
 msgid "Vertex Paint Capabilities"
-msgstr "Khả Năng Sơn Đỉnh"
+msgstr "Khả Năng Sơn Điểm Đỉnh"
 
 msgid "Weight Paint Capabilities"
 msgstr "Khả Năng Sơn Quyền Lượng"
@@ -2706,10 +2706,10 @@ msgid "Use always material mode"
 msgstr "Lần nào cũng dùng chế độ vật liệu"
 
 msgid "Vertex Color"
-msgstr "Màu Đỉnh"
+msgstr "Màu Điểm Đỉnh"
 
 msgid "Use always Vertex Color mode"
-msgstr "Lần nào cũng dùng chế độ Màu Đỉnh"
+msgstr "Lần nào cũng dùng chế độ Màu Điểm Đỉnh"
 
 msgid "Caps Type"
 msgstr "Loại Nắp"
@@ -3174,10 +3174,10 @@ msgid "Random factor for auto-generated UV rotation"
 msgstr "Hệ số ngẫu nhiên cho xoay UV tự động chế tạo"
 
 msgid "Vertex Color Factor"
-msgstr "Hệ Số Màu Đỉnh"
+msgstr "Hệ Số Màu Điểm Đỉnh"
 
 msgid "Factor used to mix vertex color to get final color"
-msgstr "Hệ số sử dụng để pha trộn màu đỉnh cho được màu cuối"
+msgstr "Hệ số sử dụng để pha trộn màu điểm đỉnh cho được màu cuối"
 
 msgid "Mode Type"
 msgstr "Loại Chế Độ"
@@ -3186,10 +3186,10 @@ msgid "Defines how vertex color affect to the strokes"
 msgstr "Chỉ định phương pháp màu được ảnh hưởng các nét"
 
 msgid "Vertex Color affects to Stroke only"
-msgstr "Màu Đỉnh chỉ được ảnh hưởng Nét"
+msgstr "Màu Điểm Đỉnh chỉ được ảnh hưởng Nét"
 
 msgid "Vertex Color affects to Fill only"
-msgstr "Màu Đỉnh chỉ được ảnh hưởng Tô Đầy"
+msgstr "Màu Điểm Đỉnh chỉ được ảnh hưởng Tô Đầy"
 
 msgid "Stroke & Fill"
 msgstr "Nẹt & Tô"
@@ -3576,13 +3576,13 @@ msgid "Enable self collisions"
 msgstr "Bật tự va chạm"
 
 msgid "Collision Vertex Group"
-msgstr "Nhóm Đỉnh Va Chạm"
+msgstr "Nhóm Điểm Đỉnh Va Chạm"
 
 msgid "Triangles with all vertices in this group are not used during object collisions"
 msgstr "Các tam giác có tất cả đỉnh trong nhóm này không được sử dụng trong va chạm vật thể"
 
 msgid "Selfcollision Vertex Group"
-msgstr "Nhóm Đỉnh Tự Va Chạm"
+msgstr "Nhóm Điểm Đỉnh Tự Va Chạm"
 
 msgid "Triangles with all vertices in this group are not used during self collisions"
 msgstr "Các tam giác có tất cả đỉnh trong nhóm này không được sử dụng trong va chạm với một mình"
@@ -3681,31 +3681,31 @@ msgid "Goal Default"
 msgstr "Mặc Định Mục Đích"
 
 msgid "Default Goal (vertex target position) value, when no Vertex Group used"
-msgstr "Giá trị mục đích mặc định (vị trí đỉnh mục tiêu) khi không dùng Nhóm Đỉnh"
+msgstr "Giá trị mục đích mặc định (vị trí điểm đỉnh mục tiêu) khi không dùng Nhóm Điểm Đỉnh"
 
 msgid "Goal Damping"
 msgstr "Tắt Dần Mục Đích"
 
 msgid "Goal (vertex target position) friction"
-msgstr "Ma sát của mục đích (vị trí đỉnh mục tiêu)"
+msgstr "Ma sát của mục đích (vị trí điểm đỉnh mục tiêu)"
 
 msgid "Goal Maximum"
 msgstr "Cực Đại Mục Đích"
 
 msgid "Goal maximum, vertex group weights are scaled to match this range"
-msgstr "Cực đại mục đích, quyền lượng của nhóm đỉnh được phóng to để ở trong phạm vi này"
+msgstr "Cực đại mục đích, quyền lượng của nhóm điểm đỉnh được phóng to để ở trong phạm vi này"
 
 msgid "Goal Minimum"
 msgstr "Cực Tiểu Mục Đích"
 
 msgid "Goal minimum, vertex group weights are scaled to match this range"
-msgstr "Cực tiểu mục đích, quyền lượng của nhóm đỉnh được phóng to để ở trong phạm vi này"
+msgstr "Cực tiểu mục đích, quyền lượng của nhóm điểm đỉnh được phóng to để ở trong phạm vi này"
 
 msgid "Goal Stiffness"
 msgstr "Độ Cứng Mục Đích"
 
 msgid "Goal (vertex target position) spring stiffness"
-msgstr "Độ cứng lò xo của mục đích (vị trí đỉnh mục tiêu)"
+msgstr "Độ cứng lò xo của mục đích (vị trí điểm đỉnh mục tiêu)"
 
 msgid "Gravity"
 msgstr "Hấp Dẫn"
@@ -3720,7 +3720,7 @@ msgid "Internal Spring Max Diversion"
 msgstr "Lò Xo Nội Bộ Trệch Đi Cực Đại"
 
 msgid "How much the rays used to connect the internal points can diverge from the vertex normal"
-msgstr "Mức cho các tia được trệch đi từ đỉnh để kết nối các điểm nội bộ"
+msgstr "Mức cho các tia được trệch đi từ điểm đỉnh để kết nối các điểm nội bộ"
 
 msgid "Internal Spring Max Length"
 msgstr "Lò Xo Nội Bộ Bề Dài Cực Đại"
@@ -3747,16 +3747,16 @@ msgid "Maximum tension stiffness value"
 msgstr "Giá trị cực đại của độ cứng áp lực"
 
 msgid "Vertex Mass"
-msgstr "Khối Lượng Đỉnh"
+msgstr "Khối Lượng Điểm Đỉnh"
 
 msgid "The mass of each vertex on the cloth material"
-msgstr "Khối lượng của mỗi đỉnh trên vật liệu vải"
+msgstr "Khối lượng của mỗi điểm đỉnh trên vật liệu vải"
 
 msgid "Pin Stiffness"
 msgstr "Độ Cứng Đóng Đinh"
 
 msgid "Pin (vertex target position) spring stiffness"
-msgstr "Dộ cứng lò xo đóng đinh (vị trí đỉnh mục tiêu)"
+msgstr "Dộ cứng lò xo đóng đinh (vị trí điểm đỉnh mục tiêu)"
 
 msgid "Pressure Scale"
 msgstr "Hệ Số Áp Suất"
@@ -3864,43 +3864,43 @@ msgid "Bending Stiffness Vertex Group"
 msgstr "Nhóm Định Độ Cứng Uốn Cong"
 
 msgid "Vertex group for fine control over bending stiffness"
-msgstr "Đỉnh nhóm cho điều khiển chính xác độ cứng uốn cong"
+msgstr "Điểm Đỉnh nhóm cho điều khiển chính xác độ cứng uốn cong"
 
 msgid "Internal Springs Vertex Group"
-msgstr "Nhóm Đỉnh Lò Xo Nội Bộ"
+msgstr "Nhóm Điểm Đỉnh Lò Xo Nội Bộ"
 
 msgid "Vertex group for fine control over the internal spring stiffness"
-msgstr "Đỉnh nhóm cho điều khiển chính xác độ cứng lò xo nội bộ"
+msgstr "Điểm Đỉnh nhóm cho điều khiển chính xác độ cứng lò xo nội bộ"
 
 msgid "Mass Vertex Group"
-msgstr "Nhóm Đỉnh Khối Lượng"
+msgstr "Nhóm Điểm Đỉnh Khối Lượng"
 
 msgid "Vertex Group for pinning of vertices"
-msgstr "Nhóm Đỉnh cho đóng đinh đỉnh"
+msgstr "Nhóm Điểm Đỉnh cho đóng đinh Điểm Đỉnh"
 
 msgid "Pressure Vertex Group"
-msgstr "Dùng Nhóm Đỉnh Áp Suất"
+msgstr "Dùng Nhóm Điểm Đỉnh Áp Suất"
 
 msgid "Vertex Group for where to apply pressure. Zero weight means no pressure while a weight of one means full pressure. Faces with a vertex that has zero weight will be excluded from the volume calculation"
-msgstr "Nhóm cho áp suất tác dụng. Quyền lượng bằng không nghĩa là không có áp suất, quyền lượng bằng một nghĩa là áp suất toàn bộ. Mặt nào không có đỉnh không có quyền lượng sẽ bị trừ loại từ tính toán thể tích"
+msgstr "Nhóm cho áp suất tác dụng. Quyền lượng bằng không nghĩa là không có áp suất, quyền lượng bằng một nghĩa là áp suất toàn bộ. Mặt nào không có Điểm Đỉnh không có quyền lượng sẽ bị trừ loại từ tính toán thể tích"
 
 msgid "Shear Stiffness Vertex Group"
 msgstr "Nhóm Định Độ Cứng Méo Mó"
 
 msgid "Vertex group for fine control over shear stiffness"
-msgstr "Nhóm đỉnh cho điều khiển chính xác độ cứng méo mó"
+msgstr "Nhóm Điểm Đỉnh cho điều khiển chính xác độ cứng méo mó"
 
 msgid "Shrink Vertex Group"
-msgstr "Nhóm Đỉnh Thu Nhỏ"
+msgstr "Nhóm Điểm Đỉnh Thu Nhỏ"
 
 msgid "Vertex Group for shrinking cloth"
-msgstr "Nhóm Đỉnh cho thu nhỏ vải"
+msgstr "Nhóm Điểm Đỉnh cho thu nhỏ vải"
 
 msgid "Structural Stiffness Vertex Group"
-msgstr "Nhóm Đỉnh Độ Cứng Cấu Trúc"
+msgstr "Nhóm Điểm Đỉnh Độ Cứng Cấu Trúc"
 
 msgid "Vertex group for fine control over structural stiffness"
-msgstr "Nhóm đỉnh cho điều khiển chính xác độ cứng cấu trúc"
+msgstr "Nhóm Điểm Đỉnh cho điều khiển chính xác độ cứng cấu trúc"
 
 msgid "Voxel Grid Cell Size"
 msgstr "Kích Cỡ Tế Bào Đồ Thị Thể Tích Tử"
@@ -4441,7 +4441,7 @@ msgid "Custom Space"
 msgstr "Không Gian Tùy Chọn"
 
 msgid "The constraint is applied in local space of a custom object/bone/vertex group"
-msgstr "Ràng buộc được áp dụng trong không gian địa phương của một nhóm vật thể/xương/đỉnh tùy chọn"
+msgstr "Ràng buộc được áp dụng trong không gian địa phương của một nhóm vật thể/xương/điểm đỉnh tùy chọn"
 
 msgid "Pose Space"
 msgstr "Không Gian Dạng Đứng"
@@ -4483,7 +4483,7 @@ msgid "The transformation of the target is evaluated relative to the world coord
 msgstr "Biến hóa của mục tiêu sẽ được tính toán tương đối với tọa độ thế giới"
 
 msgid "The transformation of the target is evaluated relative to a custom object/bone/vertex group"
-msgstr "Tính toán biến hóa của mục tiểu tương đối với một nhóm vật thể/xương/đỉnh tùy chọn"
+msgstr "Tính toán biến hóa của mục tiểu tương đối với một nhóm vật thể/xương/điểm đỉnh tùy chọn"
 
 msgid "The transformation of the target is only evaluated in the Pose Space, the target armature object transformation is ignored"
 msgstr "Biến hóa của mục tiêu chỉ tính toán trong không gian Dạng Đứng, nó không quan tâm biến hóa vật thể cốt của mục tiêu"
@@ -4792,7 +4792,7 @@ msgid "Use Envelopes"
 msgstr "Sử Dụng Bao Bì"
 
 msgid "Multiply weights by envelope for all bones, instead of acting like Vertex Group based blending. The specified weights are still used, and only the listed bones are considered"
-msgstr "Nhân quyền lượng với bao bì cho tất cả xương, thay thế làm như uốn cong cơ sở Nhóm Đỉnh. Quyển lượng xác định vẫn được sử dụng, nhưng chỉ áp dụng cho xương trong danh sách"
+msgstr "Nhân quyền lượng với bao bì cho tất cả xương, thay thế làm như uốn cong cơ sở Nhóm Điểm Đỉnh. Quyển lượng xác định vẫn được sử dụng, nhưng chỉ áp dụng cho xương trong danh sách"
 
 msgid "Use Current Location"
 msgstr "Sử Dụng Vị Trí Hiện Tại"
@@ -5710,16 +5710,16 @@ msgid "Shrink the location to the nearest target surface along a given axis"
 msgstr "Thu xiết vị trí đến mặt mục tiêu gần nhất theo một trục xác định"
 
 msgid "Nearest Vertex"
-msgstr "Đỉnh Gần Nhất"
+msgstr "Điểm Đỉnh Gần Nhất"
 
 msgid "Shrink the location to the nearest target vertex"
-msgstr "Thu xiết vị trí đến đỉnh mục tiêu gần nhất"
+msgstr "Thu xiết vị trí đến điểm đỉnh mục tiêu gần nhất"
 
 msgid "Target Normal Project"
 msgstr "Chiếu Pháp Tuyến Mục Tiêu"
 
 msgid "Shrink the location to the nearest target surface along the interpolated vertex normals of the target"
-msgstr "Thu xiết vị trí đến bề mặt gần nhất cùng hướng với pháp tuyến đỉnh được suy nội của mục tiêu"
+msgstr "Thu xiết vị trí đến bề mặt gần nhất cùng hướng với pháp tuyến điểm đỉnh được suy nội của mục tiêu"
 
 msgid "Target Mesh object"
 msgstr "Vật thể Mạng Lưới Mục Tiêu"
@@ -7603,7 +7603,7 @@ msgid "Surface Format"
 msgstr "Định Dạng Bề Mặt"
 
 msgid "Vertex"
-msgstr "Đỉnh"
+msgstr "Điểm Đỉnh"
 
 msgid "Image Sequence"
 msgstr "Trình Tự Ảnh"
@@ -10658,10 +10658,10 @@ msgid "Density"
 msgstr "Tỉ Trọng"
 
 msgid "Vertex Group"
-msgstr "Nhóm Đỉnh"
+msgstr "Nhóm Điểm Đỉnh"
 
 msgid "Name of vertex group which determines surface emission rate"
-msgstr "Tên của nhóm đỉnh được xác định lượng khói phát từ bề mặt"
+msgstr "Tên của nhóm điểm đỉnh được xác định lượng khói phát từ bề mặt"
 
 msgid "Flow Behavior"
 msgstr "Hành Vi Lưu"
@@ -11201,7 +11201,7 @@ msgid "Internal UV factor for dot mode"
 msgstr "Hệ số UV nội bộ cho chế độ chấm"
 
 msgid "Vertex color of the grease pencil stroke point"
-msgstr "Màu đỉnh của điểm nét bút sáp"
+msgstr "Màu Điểm Đỉnh của điểm nét bút sáp"
 
 msgid "Grease Pencil Frame"
 msgstr "Bức Ảnh Bút Sáp"
@@ -11510,10 +11510,10 @@ msgid "Include the mask layers when rendering the view-layer"
 msgstr "Gồm các lớp mặt nạ khi kết xuất lớp hiển thị"
 
 msgid "Vertex Paint Opacity"
-msgstr "Độ Đục Sơn Đỉnh"
+msgstr "Độ Đục Sơn Điểm Đỉnh"
 
 msgid "Vertex Paint mix factor"
-msgstr "Hệ số pha trộn Sơn Đỉnh"
+msgstr "Hệ số pha trộn Sơn Điểm Đỉnh"
 
 msgid "ViewLayer"
 msgstr "LớpMànChiếu"
@@ -11792,7 +11792,7 @@ msgid "Translation of default UV position"
 msgstr "Các dịch của vị trí mặc định của UV"
 
 msgid "Vertex Fill Color"
-msgstr "Màu Đỉnh Tô Đầy"
+msgstr "Màu Điểm Đỉnh Tô Đầy"
 
 msgid "Color used to mix with fill color to get final color"
 msgstr "Màu để pha trộn với màu tô đầy cho được màu cuối cùng"
@@ -11840,13 +11840,13 @@ msgid "Triangulation data for Grease Pencil fills"
 msgstr "Dữ liệu tam giác hóa cho tô đầy Bút Sáp"
 
 msgid "First triangle vertex index"
-msgstr "Chỉ số của đỉnh thứ nhất của tam giác"
+msgstr "Chỉ số của điểm đỉnh thứ nhất của tam giác"
 
 msgid "Second triangle vertex index"
-msgstr "Chỉ số của đỉnh thứ hai của tam giác"
+msgstr "Chỉ số của điểm đỉnh thứ hai của tam giác"
 
 msgid "Third triangle vertex index"
-msgstr "Chỉ số của đỉnh thứ ba của tam giác"
+msgstr "Chỉ số của điểm đỉnh thứ ba của tam giác"
 
 msgctxt "Operator"
 msgid "Gizmo"
@@ -12121,16 +12121,16 @@ msgid "Offset keyframes"
 msgstr "Dịch bức ảnh mẫu"
 
 msgid "Vertex Weight Angle"
-msgstr "Góc Quyền Lượng Đỉnh"
+msgstr "Góc Quyền Lượng Điểm Đỉnh"
 
 msgid "Generate Vertex Weights base on stroke angle"
-msgstr "Chế tạo Quyền Lượng Đỉnh tùy góc nét"
+msgstr "Chế tạo Quyền Lượng Điểm Đỉnh tùy góc nét"
 
 msgid "Vertex Weight Proximity"
-msgstr "Cách Gần Quyền Lượng Đỉnh"
+msgstr "Cách Gần Quyền Lượng Điểm Đỉnh"
 
 msgid "Generate Vertex Weights base on distance to object"
-msgstr "Chế tạo Quyền Lượng Đỉnh tùy khoảng cách đến vật thể"
+msgstr "Chế tạo Quyền Lượng Điểm Đỉnh tùy khoảng cách đến vật thể"
 
 msgid "Array"
 msgstr "Mảng"
@@ -12235,7 +12235,7 @@ msgid "Change stroke using armature to deform modifier"
 msgstr "Đổi nét bằng sử dụng cốt để méo hóa cụ sửa đổi"
 
 msgid "Invert vertex group influence"
-msgstr "Đảo ngược sự ảnh hưởng của nhóm đỉnh"
+msgstr "Đảo ngược sự ảnh hưởng của nhóm điểm đỉnh"
 
 msgid "Armature object to deform with"
 msgstr "Vật thể cốt dùng làm méo hóa"
@@ -12247,13 +12247,13 @@ msgid "Bind Bone envelopes to armature modifier"
 msgstr "Trói bao bì xương với cụ sửa đổi cốt"
 
 msgid "Use Vertex Groups"
-msgstr "Dùng Nhóm Đỉnh"
+msgstr "Dùng Nhóm Điểm Đỉnh"
 
 msgid "Bind vertex groups to armature modifier"
-msgstr "Trói nhóm đỉnh với cụ sửa đổi cốt"
+msgstr "Trói nhóm điểm đỉnh với cụ sửa đổi cốt"
 
 msgid "Name of Vertex Group which determines influence of modifier per point"
-msgstr "Tên của Nhóm Đỉnh thì được xác định sự ảnh hưởng của cụ sửa đổi tại mỗi điểm"
+msgstr "Tên của Nhóm Điểm Đỉnh thì được xác định sự ảnh hưởng của cụ sửa đổi tại mỗi điểm"
 
 msgid "Instance Modifier"
 msgstr "Cụ Sửa Đổi Thực Thể"
@@ -12427,7 +12427,7 @@ msgid "Number of frames after each GP keyframe before the modifier has any effec
 msgstr "Số lượng bức ảnh sau mỗi bức ảnh bút sáp trước cụ sửa đổi được ảnh hưởng"
 
 msgid "Output Vertex group"
-msgstr "Nhóm Đỉnh Ngõ Ra"
+msgstr "Nhóm Điểm Đỉnh Ngõ Ra"
 
 msgid "Transition"
 msgstr "Chuyển Tiếp"
@@ -12523,7 +12523,7 @@ msgid "Envelope stroke effect modifier"
 msgstr "Cụ sửa đổi hiệu ứng nét bao bì"
 
 msgid "Inverse VertexGroup"
-msgstr "Đảo Nghịch Nhóm Đỉnh"
+msgstr "Đảo Nghịch Nhóm Điểm Đỉnh"
 
 msgid "The material to use for the new strokes"
 msgstr "Vật liệu để dùng cho nét mới"
@@ -12562,7 +12562,7 @@ msgid "Multiplier for the thickness of the new strokes"
 msgstr "Hệ số nhân cho chiều rộng của nét mới"
 
 msgid "Vertex group name for modulating the deform"
-msgstr "Tên nhóm đỉnh cho biến đổi dạng làn sóng"
+msgstr "Tên nhóm Điểm Đỉnh cho biến đổi dạng làn sóng"
 
 msgid "Hook Modifier"
 msgstr "Cụ Sửa Đổi Móc"
@@ -12623,7 +12623,7 @@ msgid "Constant"
 msgstr "Hằng Số"
 
 msgid "Inverse Vertex Group"
-msgstr "Đảo Nghịch Nhóm Đỉnh"
+msgstr "Đảo Nghịch Nhóm Điểm Đỉnh"
 
 msgid "Matrix"
 msgstr "Ma Trận"
@@ -12767,10 +12767,10 @@ msgid "Crease Threshold"
 msgstr "Ngưỡng Nhăn"
 
 msgid "Invert Vertex Group"
-msgstr "Đảo Nghịch Nhóm Đỉnh"
+msgstr "Đảo Nghịch Nhóm Điểm Đỉnh"
 
 msgid "Invert source vertex group values"
-msgstr "Đảo nghịch giá trị của nhóm đỉnh nguồn"
+msgstr "Đảo nghịch giá trị của nhóm điểm đỉnh nguồn"
 
 msgid "Is Baked"
 msgstr "Đã Nướng"
@@ -12827,10 +12827,10 @@ msgid "Line art stroke source type"
 msgstr "Loại nguồn của nghệ thuất đường nét"
 
 msgid "Source Vertex Group"
-msgstr "Nhóm Đỉnh Nguồn"
+msgstr "Nhóm Điểm Đỉnh Nguồn"
 
 msgid "Match the beginning of vertex group names from mesh objects, match all when left empty"
-msgstr "Tìm kiếm tên giống của nhóm đỉnh từ vật thể mạng lưới, giống hết khi bỏ trống rỗng"
+msgstr "Tìm kiếm tên giống của nhóm điểm đỉnh từ vật thể mạng lưới, giống hết khi bỏ trống rỗng"
 
 msgid "Angle Splitting"
 msgstr "Chẻ Góc"
@@ -13031,7 +13031,7 @@ msgid "Instanced Objects"
 msgstr "Vật Thể Được Thực Thể Hóa"
 
 msgid "Support particle objects and face/vertex instances to show in line art"
-msgstr "Hỗ trợ vật thể hạt và thực thể mặt.đỉnh để hiện nghệ thuật đường nét"
+msgstr "Hỗ trợ vật thể hạt và thực thể mặt.điểm đỉnh để hiện nghệ thuật đường nét"
 
 msgid "Offset Towards Custom Camera"
 msgstr "Nới Đến Máy Quay Phim Được Chọn"
@@ -13043,7 +13043,7 @@ msgid "Match Output"
 msgstr "Giống Ngõ Ra"
 
 msgid "Match output vertex group based on name"
-msgstr "Tìm kiếm nhóm đỉnh ngõ ra tùy tên"
+msgstr "Tìm kiếm nhóm điểm đỉnh ngõ ra tùy tên"
 
 msgid "Overlapping Edge Types"
 msgstr "Loại Cạnh Lấn Trên"
@@ -13052,7 +13052,7 @@ msgid "Allow an edge to have multiple overlapping types. This will create a sepa
 msgstr "Cho một cạnh được có nhiều loại lấn trên nhau. Cái này sẽ tạo một nét riêng tự cho mỗi loại lấn trên"
 
 msgid "Vertex group name for selected strokes"
-msgstr "Tên nhóm đỉnh của các nét được chọn"
+msgstr "Tên nhóm Điểm Đỉnh của các nét được chọn"
 
 msgid "Mirror Modifier"
 msgstr "Cụ Sửa Đổi Gương"
@@ -13247,10 +13247,10 @@ msgid "Shrink the mesh to the nearest target surface along a given axis"
 msgstr "Thu nhỏ lưới đến mục tiêu mặt gần nhất theo hướng một trục được xác định"
 
 msgid "Shrink the mesh to the nearest target vertex"
-msgstr "Thu nhỏ mạng lưới đến đỉnh gần nhất"
+msgstr "Thu nhỏ mạng lưới đến điểm đỉnh gần nhất"
 
 msgid "Shrink the mesh to the nearest target surface along the interpolated vertex normals of the target"
-msgstr "Thu nhỏ mạng lưới đến bề mặt mục tiêu gần nhất theo pháp tuyến đỉnh được suy nội của mục tiêu"
+msgstr "Thu nhỏ mạng lưới đến bề mặt mục tiêu gần nhất theo pháp tuyến điểm đỉnh được suy nội của mục tiêu"
 
 msgid "Select how vertices are constrained to the target surface"
 msgstr "Chọn phương pháp đỉnh được ràng buộc đến bề mặt của mục tiêu"
@@ -13520,7 +13520,7 @@ msgid "Select type of tinting algorithm"
 msgstr "Chọn giải thuật nhiễm màu"
 
 msgid "Use a custom curve to define vertex color effect along the strokes"
-msgstr "Dùng một đường cong tùy chọn cho chỉ định hiệu ứng màu đỉnh trên các nét"
+msgstr "Dùng một đường cong tùy chọn cho chỉ định hiệu ứng màu điểm đỉnh trên các nét"
 
 msgid "Weight Modifier Angle"
 msgstr "Góc Cụ Sửa Đổi Quyền Lượng"
@@ -13529,7 +13529,7 @@ msgid "Calculate Vertex Weight dynamically"
 msgstr "Tính Quyền Lượng kiểu động lý"
 
 msgid "Minimum value for vertex weight"
-msgstr "Giá trị cực tiểu cho quyền lượng đỉnh"
+msgstr "Giá trị cực tiểu cho quyền lượng điểm đỉnh"
 
 msgid "Space"
 msgstr "Không Gian"
@@ -13544,7 +13544,7 @@ msgid "Multiply Weights"
 msgstr "Nhân Quyền Lượng"
 
 msgid "Multiply the calculated weights with the existing values in the vertex group"
-msgstr "Nhân các quyền lượng được tính với các giá trị đang tồn tại trong nhóm đỉnh"
+msgstr "Nhân các quyền lượng được tính với các giá trị đang tồn tại trong nhóm điểm đỉnh"
 
 msgid "Weight Modifier Proximity"
 msgstr "Cụ Sửa Đổi Quyền Lượng Khoảng Cách"
@@ -13568,16 +13568,16 @@ msgid "Object used as distance reference"
 msgstr "Vật thể được dùng cho đo khoảng cách"
 
 msgid "Vertex Group Element"
-msgstr "Phần Tử Nhó Đỉnh"
+msgstr "Phần Tử Nhó Điểm Đỉnh"
 
 msgid "Weight value of a vertex in a vertex group"
-msgstr "Quyền lượng của một đỉnh trong một nhóm đỉnh"
+msgstr "Quyền lượng của một điểm đỉnh trong một nhóm điểm đỉnh"
 
 msgid "Group Index"
 msgstr "Chỉ Số Nhóm"
 
 msgid "Vertex Weight"
-msgstr "Quyền Lượng Đỉnh"
+msgstr "Quyền Lượng Điểm Đỉnh"
 
 msgid "Grid and Canvas Settings"
 msgstr "Cài Đặt Đồ Thị và Mặt Sơn"
@@ -14403,13 +14403,13 @@ msgid "The brush is of type used for tinting strokes"
 msgstr "Bút là loại sử dụng cho nhiễm màu nét"
 
 msgid "Grease Pencil Vertex Paint Tool"
-msgstr "Dụng Cụ Sơn Đỉnh Bút Sáp"
+msgstr "Dụng Cụ Sơn Điểm Đỉnh Bút Sáp"
 
 msgid "Grease Pencil Weight Paint Tool"
 msgstr "Dụng Cụ Sơn Quyền Lượng Bút Sáp"
 
 msgid "Weight Paint for Vertex Groups"
-msgstr "Sơn Quyền Lượng cho Nhóm Đỉnh"
+msgstr "Sơn Quyền Lượng cho Nhóm Điểm Đỉnh"
 
 msgid "Gradient Spacing"
 msgstr "Khoảng Cách Dốc Màu"
@@ -14556,7 +14556,7 @@ msgid "Plane Trim"
 msgstr "Cắt Mặt Phẳng"
 
 msgid "If a vertex is further away from offset plane than this, then it is not affected"
-msgstr "Các một đỉnh xa hơn dịch mặt phẳng này, nó không được ảnh hưởng"
+msgstr "Các một điểm đỉnh xa hơn dịch mặt phẳng này, nó không được ảnh hưởng"
 
 msgid "Rotate/Twist"
 msgstr "Xoay/Xoắn"
@@ -14607,7 +14607,7 @@ msgid "Smooth Iterations"
 msgstr "Lặp Lại Mịn Hóa"
 
 msgid "Smooth iterations applied after calculating the pose factor of each vertex"
-msgstr "Lặp lại mịn hóa được áp dụng sau tính hệ số dạng đứng của mỗi đỉnh"
+msgstr "Lặp lại mịn hóa được áp dụng sau tính hệ số dạng đứng của mỗi điểm đỉnh"
 
 msgid "Rake"
 msgstr "Càu"
@@ -14799,10 +14799,10 @@ msgid "Define the stroke curve with a bezier curve (dabs are separated according
 msgstr "Chỉ định nét bằng một cong Bezier (chấm nước sơn cách nhau tùy khoảng cách)"
 
 msgid "Per Vertex Displacement"
-msgstr "Dịch Từng Đỉnh"
+msgstr "Dịch Từng Điểm Đỉnh"
 
 msgid "How much the position of each individual vertex influences the final result"
-msgstr "Mức vị trí của mỗi đỉnh được ảnh hưởng kết qủa kết qủa cuối"
+msgstr "Mức vị trí của mỗi điểm đỉnh được ảnh hưởng kết qủa kết qủa cuối"
 
 msgid "Number of smoothing iterations per brush step"
 msgstr "Số lần lặp lại mịn hóa từng bước bút"
@@ -14889,13 +14889,13 @@ msgid "Face Sets Auto-Masking"
 msgstr "Tự Động Đặt Mặt Nạ Cho Tập Hợp Mặt"
 
 msgid "Affect only vertices that share Face Sets with the active vertex"
-msgstr "Chỉ ảnh hưởng các đỉnh được chia sẻ Tập Hợp Mặt với đỉnh hoạt động"
+msgstr "Chỉ ảnh hưởng các điểm đỉnh được chia sẻ Tập Hợp Mặt với điểm đỉnh hoạt động"
 
 msgid "Topology Auto-Masking"
 msgstr "Tự Động Đặt Mặt Nạ Cho Hình Dạng Học"
 
 msgid "Affect only vertices connected to the active vertex under the brush"
-msgstr "Chỉ ảnh hưởng các đỉnh được kết nối với đỉnh hoạt động ở dưới bút"
+msgstr "Chỉ ảnh hưởng các điểm đỉnh được kết nối với điểm đỉnh hoạt động ở dưới bút"
 
 msgid "Collide with objects during the simulation"
 msgstr "Va chạm với vật thể trong mô phỏng"
@@ -14964,10 +14964,10 @@ msgid "Blend brush influence by how much they face the front"
 msgstr "Pha trộn sự ảnh hưởng của bút tùy góc mặt chỉ đến phía trước"
 
 msgid "Grab Active Vertex"
-msgstr "Bắt Đỉnh Hoạt Động"
+msgstr "Bắt Điểm Đỉnh Hoạt Động"
 
 msgid "Apply the maximum grab strength to the active vertex instead of the cursor location"
-msgstr "Áp dụng sức bắt cực đại với đỉnh hoạt động thay thế con trỏ"
+msgstr "Áp dụng sức bắt cực đại với điểm đỉnh hoạt động thay thế con trỏ"
 
 msgid "Grab Silhouette"
 msgstr "Bắt Hình Bóng"
@@ -15048,10 +15048,10 @@ msgid "Use this brush in UV sculpt mode"
 msgstr "Dùng bút này trong chế độ khắc UV"
 
 msgid "Use Vertex"
-msgstr "Sử Dụng Đỉnh"
+msgstr "Sử Dụng Điểm Đỉnh"
 
 msgid "Use this brush in vertex paint mode"
-msgstr "Sử dụng bút lông này trong chế độ sơn đỉnh"
+msgstr "Sử dụng bút lông này trong chế độ sơn điểm đỉnh"
 
 msgid "Use Weight"
 msgstr "Sử Dụng Quyền Lượng"
@@ -15159,7 +15159,7 @@ msgid "Automatically adjust strength to give consistent results for different sp
 msgstr "Tự động chỉnh sức cho được kết qủa đều giống cho khoảng cách khác nhau"
 
 msgid "Use this brush in grease pencil vertex color mode"
-msgstr "Dùng bút này trong chế độ sơn đỉnh bút sáp"
+msgstr "Dùng bút này trong chế độ sơn điểm đỉnh bút sáp"
 
 msgid "Use Pressure for Wet Mix"
 msgstr "Dùng Áp Suất Cho Pha Trọng Ướt"
@@ -15186,10 +15186,10 @@ msgid "Pinch UVs"
 msgstr "Ngắc UV"
 
 msgid "Vertex Paint Tool"
-msgstr "Dụng Cụ Sơn Đỉnh"
+msgstr "Dụng Cụ Sơn Điểm Đỉnh"
 
 msgid "Vertex weight when brush is applied"
-msgstr "Quyền lượng đỉnh khi áp dụng bút"
+msgstr "Quyền lượng Điểm Đỉnh khi áp dụng bút"
 
 msgid "Weight Paint Tool"
 msgstr "Dụng Cụ Sơn Quyền Lượng"
@@ -15963,7 +15963,7 @@ msgid "Object Font"
 msgstr "Phông Vật Thể"
 
 msgid "Use objects as font characters (give font objects a common name followed by the character they represent, eg. 'family-a', 'family-b', etc, set this setting to 'family-', and turn on Vertex Instancing)"
-msgstr "Dùng vật thể làm vật thể ký tự phông (cho các vật thể phông một tên chung được kèm đuôi ký tự cho làm biểu diển cho họ, ví dụ 'tên-a' 'tên-b', v.v., đặt cài đặt này bằng 'tên_' và bật Thực Thể Hóa Đỉnh)"
+msgstr "Dùng vật thể làm vật thể ký tự phông (cho các vật thể phông một tên chung được kèm đuôi ký tự cho làm biểu diển cho họ, ví dụ 'tên-a' 'tên-b', v.v., đặt cài đặt này bằng 'tên_' và bật Thực Thể Hóa Điểm Đỉnh)"
 
 msgid "Text on Curve"
 msgstr "Văn Bản Trên Đường Cong"
@@ -16245,13 +16245,13 @@ msgid "First"
 msgstr "Đầu"
 
 msgid "The value computed for the chain is the value obtained for the first chain vertex"
-msgstr "Giá trị được tính cho chuỗi là giá trị của từ đỉnh đầu chuỗi"
+msgstr "Giá trị được tính cho chuỗi là giá trị của từ điểm đỉnh đầu chuỗi"
 
 msgid "Last"
 msgstr "Cuối Cùng"
 
 msgid "The value computed for the chain is the value obtained for the last chain vertex"
-msgstr "Giá trị được tính cho chuỗi là giá trị từ đỉnh cuối chuỗi"
+msgstr "Giá trị được tính cho chuỗi là giá trị từ điểm đỉnh cuối chuỗi"
 
 msgid "Max 2D Length"
 msgstr "Bề Dài 2D Cực Đại"
@@ -16395,16 +16395,16 @@ msgid "Use the linestyle's base color"
 msgstr "Dùng màu cơ sở của phong cách nét"
 
 msgid "First Vertex"
-msgstr "Đỉnh Đầu Tiên"
+msgstr "Điểm Đỉnh Đầu Tiên"
 
 msgid "Use the color of a stroke's first vertex"
-msgstr "Dùng màu của đỉnh đầu tiên của một nét"
+msgstr "Dùng màu của điểm đỉnh đầu tiên của một nét"
 
 msgid "Final Vertex"
-msgstr "Đỉnh Cuối Cùng"
+msgstr "Điểm Đỉnh Cuối Cùng"
 
 msgid "Use the color of a stroke's final vertex"
-msgstr "Dùng màu của đỉnh cuối cùng của một nét"
+msgstr "Dùng màu của điểm đỉnh cuối cùng của một nét"
 
 msgid "Texture slots defining the mapping and influence of textures"
 msgstr "Khe họa tiết đang chỉ định ánh xạ và sự ảnh hưởng của họa tiết "
@@ -16590,10 +16590,10 @@ msgid "Sculpt Grease Pencil strokes instead of viewport data"
 msgstr "Khắc nét Bút Sáp thay thế dữ liệu màn chiếu"
 
 msgid "Stroke Vertex Paint Mode"
-msgstr "Chế Độ Sơn Đỉnh Nét"
+msgstr "Chế Độ Sơn Điểm Đỉnh Nét"
 
 msgid "Grease Pencil vertex paint"
-msgstr "Sơn đỉnh Bút Sáp"
+msgstr "Sơn điểm đỉnh Bút Sáp"
 
 msgid "Stroke Weight Paint Mode"
 msgstr "Chế Độ Sơn Nét Quyền Lượng"
@@ -17160,7 +17160,7 @@ msgid "Only display and take into account the outer vertices"
 msgstr "Chỉ hiển thị và quan âm đến các đỉnh ngoài"
 
 msgid "Vertex group to apply the influence of the lattice"
-msgstr "Áp dụng sự ảnh hưởng của rào lưới với nhóm đỉnh nào"
+msgstr "Áp dụng sự ảnh hưởng của rào lưới với nhóm Điểm Đỉnh nào"
 
 msgid "External .blend file from which data is linked"
 msgstr "Tập tin .blend ngoài thì có dữ liệu được kết nối"
@@ -17901,7 +17901,7 @@ msgid "Size of the voxel in object space used for volume evaluation. Lower value
 msgstr "Kích cỡ của thể tích tử trong không gian vật thể được sử dụng cho tính toán thể tích. Giá trị thấp giữ lại chi tiết nhỏ nhiều hơn"
 
 msgid "Sculpt Vertex Colors"
-msgstr "Màu Đỉnh Khắc"
+msgstr "Màu Điểm Đỉnh Khắc"
 
 msgid "Skin Vertices"
 msgstr "Đỉnh Da"
@@ -17925,7 +17925,7 @@ msgid "Texture Mesh"
 msgstr "Họa Tiết Mạng Lưới"
 
 msgid "Use another mesh for texture indices (vertex indices must be aligned)"
-msgstr "Dùng mạng lưới khác để cung cấp chỉ số họa tiết (đỉnh cần có cùng hướng và vị trí)"
+msgstr "Dùng mạng lưới khác để cung cấp chỉ số họa tiết (điểm đỉnh cần có cùng hướng và vị trí)"
 
 msgid "Selected Edge Total"
 msgstr "Tổng Số Cạnh Được Chọn"
@@ -17940,10 +17940,10 @@ msgid "Selected face count in editmode"
 msgstr "Tổng số lượng mặt được chọn trong chế độ biên tập"
 
 msgid "Selected Vertex Total"
-msgstr "Tổng Số Đỉnh Được Chọn"
+msgstr "Tổng Số Điểm Đỉnh Được Chọn"
 
 msgid "Selected vertex count in editmode"
-msgstr "Tổng số lượng đỉnh được chọn trong chế độ biên tập"
+msgstr "Tổng số lượng điểm đỉnh được chọn trong chế độ biên tập"
 
 msgid "Auto Smooth"
 msgstr "Tự Động Mịn Hóa"
@@ -17958,10 +17958,10 @@ msgid "Store Edge Crease"
 msgstr "Chứa Nhăn Cạnh"
 
 msgid "Store Vertex Bevel Weight"
-msgstr "Chứa Quyền Lượng Đỉnh Xiên"
+msgstr "Chứa Quyền Lượng Điểm Đỉnh Xiên"
 
 msgid "Store Vertex Crease"
-msgstr "Chứa Nhăn Đỉnh"
+msgstr "Chứa Nhăn Điểm Đỉnh"
 
 msgid "Topology Mirror"
 msgstr "Gương Hình Dạng Học"
@@ -17970,10 +17970,10 @@ msgid "Use topology based mirroring (for when both sides of mesh have matching, 
 msgstr "Dùng gương cơ sở hình dạng học (cho khi cả hai mặt của mạng lưới có hình dạng giống, độc đáo)"
 
 msgid "Mirror Vertex Groups"
-msgstr "Nhóm Đỉnh Gương"
+msgstr "Nhóm Điểm Đỉnh Gương"
 
 msgid "Mirror the left/right vertex groups when painting. The symmetry axis is determined by the symmetry settings"
-msgstr "Gương hóa các nhóm đỉnh trái/phải khi đang sơn. Trục đối xứng được quyết định bởi cài đặt đối xứng"
+msgstr "Gương hóa các nhóm điểm đỉnh trái/phải khi đang sơn. Trục đối xứng được quyết định bởi cài đặt đối xứng"
 
 msgid "Paint Mask"
 msgstr "Mặt Nạ Sơn"
@@ -17982,10 +17982,10 @@ msgid "Face selection masking for painting"
 msgstr "Mặt nạ sự lựa chọn mặt cho sơn"
 
 msgid "Vertex Selection"
-msgstr "Sự Lựa Chọn Đỉnh"
+msgstr "Sự Lựa Chọn Điểm Đỉnh"
 
 msgid "Vertex selection masking for painting"
-msgstr "Mặt nạ để lựa chọn đỉnh cho sơn"
+msgstr "Mặt nạ để lựa chọn Điểm Đỉnh cho sơn"
 
 msgid "Fix Poles"
 msgstr "Sửa Cực"
@@ -18006,7 +18006,7 @@ msgid "Keep the current Face Sets on the new mesh"
 msgstr "Giữ lại tập hợp mặt hiện tại trên mạng lưới mới"
 
 msgid "Preserve Vertex Colors"
-msgstr "Giữ Nguyên Màu Đỉnh"
+msgstr "Giữ Nguyên Màu Điểm Đỉnh"
 
 msgid "Keep the current vertex colors on the new mesh"
 msgstr "Giữ lại màu định hiện tại trên mạng lưới mới"
@@ -18045,25 +18045,25 @@ msgid "All UV loop layers"
 msgstr "Hết Lớp Vòng Lặp UV"
 
 msgid "Vertex Colors"
-msgstr "Màu Đỉnh"
+msgstr "Màu Điểm Đỉnh"
 
 msgid "Vertex Creases"
-msgstr "Nhăn Đỉnh"
+msgstr "Nhăn Điểm Đỉnh"
 
 msgid "Sharpness of the vertices"
 msgstr "Độ nhọn của các đỉnh"
 
 msgid "Vertex Normals"
-msgstr "Pháp Tuyến Đỉnh"
+msgstr "Pháp Tuyến Điểm Đỉnh"
 
 msgid "The normal direction of each vertex, defined as the average of the surrounding face normals"
-msgstr "Hướng pháp tuyến từng đỉnh, được chỉ định bởi giá trị trung bình của pháp tuyến của các mặt xung quanh"
+msgstr "Hướng pháp tuyến từng điểm đỉnh, được chỉ định bởi giá trị trung bình của pháp tuyến của các mặt xung quanh"
 
 msgid "Vertex Paint Mask"
-msgstr "Mặt Nạ Sơn Đỉnh"
+msgstr "Mặt Nạ Sơn Điểm Đỉnh"
 
 msgid "Vertex paint mask"
-msgstr "Mặt nạ sơn đỉnh"
+msgstr "Mặt nạ sơn Điểm Đỉnh"
 
 msgid "Vertices"
 msgstr "Đỉnh"
@@ -18722,7 +18722,7 @@ msgid "Sculpt Mode"
 msgstr "Chế Độ Khắc"
 
 msgid "Vertex Paint"
-msgstr "Sơn Đỉnh"
+msgstr "Sơn Điểm Đỉnh"
 
 msgid "Weight Paint"
 msgstr "Sơn Quyền Lượng"
@@ -18749,7 +18749,7 @@ msgid "Grease Pencil Weight Paint Strokes"
 msgstr "Nét Sơn Quyền Lượng Bút Sáp"
 
 msgid "Grease Pencil Vertex Paint Strokes"
-msgstr "Nét Sơn Đỉnh Bút Sáp"
+msgstr "Nét Sơn Điểm Đỉnh Bút Sáp"
 
 msgid "Modifiers affecting the geometric data of the object"
 msgstr "Cụ sửa đổi được ảnh hưởng dữ liệu hình dạng của vật thể"
@@ -18767,7 +18767,7 @@ msgid "The object is parented to a lattice"
 msgstr "Phụ huynh của vật thể là lưới rào"
 
 msgid "The object is parented to a vertex"
-msgstr "Phụ huynh của vật thể là đỉnh"
+msgstr "Phụ huynh của vật thể là điểm đỉnh"
 
 msgid "3 Vertices"
 msgstr "3 Đỉnh"
@@ -18779,7 +18779,7 @@ msgid "Parent Vertices"
 msgstr "Đỉnh Phụ Huynh"
 
 msgid "Indices of vertices in case of a vertex parenting relation"
-msgstr "Chỉ số của các đỉnh cho trường hợp có liên hệ phụ huynh"
+msgstr "Chỉ số của các điểm đỉnh cho trường hợp có liên hệ phụ huynh"
 
 msgid "Index number for the \"Object Index\" render pass"
 msgstr "Chỉ số cho vòng kết xuất \"Chỉ Số Vật Liệu\""
@@ -18944,7 +18944,7 @@ msgid "Settings for soft body simulation"
 msgstr "Cài đặt cho mô phỏng thân mềm"
 
 msgid "Axis that points in the 'forward' direction (applies to Instance Vertices when Align to Vertex Normal is enabled)"
-msgstr "Trục cho chỉ hướng 'phía trước' (áp dụng cho Đỉnh Thực Thể khi bật Sắp Xếp đến Pháp Tuyến Đỉnh)"
+msgstr "Trục cho chỉ hướng 'phía trước' (áp dụng cho Điểm Đỉnh Thực Thể khi bật Sắp Xếp đến Pháp Tuyến Điểm Đỉnh)"
 
 msgctxt "ID"
 msgid "Type"
@@ -18966,7 +18966,7 @@ msgid "Empty"
 msgstr "Vật Thể Rỗng"
 
 msgid "Axis that points in the upward direction (applies to Instance Vertices when Align to Vertex Normal is enabled)"
-msgstr "Trục cho chỉ hướng phía trên (áp dụng cho Đỉnh Thực Thể khi bật Sắp Xếp đến Pháp Tuyến Đỉnh)"
+msgstr "Trục cho chỉ hướng phía trên (áp dụng cho Điểm Đỉnh Thực Thể khi bật Sắp Xếp đến Pháp Tuyến Điểm Đỉnh)"
 
 msgid "Camera Parent Lock"
 msgstr "Khóa Phụ Huynh Máy Quay Phim"
@@ -18996,7 +18996,7 @@ msgid "Orient with Normals"
 msgstr "Định ướng vơi Pháp Tuyến"
 
 msgid "Rotate instance according to vertex normal"
-msgstr "Xoay thực thể tùy pháp tuyến của đỉnh"
+msgstr "Xoay thực thể tùy pháp tuyến của điểm đỉnh"
 
 msgid "Enable mesh symmetry in the X axis"
 msgstr "Bật đối xứng mạng lưới cho trục X"
@@ -19014,10 +19014,10 @@ msgid "Apply shape keys in edit mode (for meshes only)"
 msgstr "Áp dụng mẫu dạng trong chế độ biên tập (chỉ cho mạng lưới)"
 
 msgid "Vertex Groups"
-msgstr "Nhóm Đỉnh"
+msgstr "Nhóm Điểm Đỉnh"
 
 msgid "Vertex groups of the object"
-msgstr "Các nhóm đỉnh của vật thể"
+msgstr "Các nhóm Điểm Đỉnh của vật thể"
 
 msgid "Camera Visibility"
 msgstr "Sự Hiển Thị Máy Quay Phim"
@@ -21353,7 +21353,7 @@ msgid "Grease Pencil Draw"
 msgstr "Vẽ Bút Sáp"
 
 msgid "Grease Pencil Vertex Paint"
-msgstr "Sơn Đỉnh Bút Sáp"
+msgstr "Sơn Điểm Đỉnh Bút Sáp"
 
 msgid "Grease Pencil Weight Paint"
 msgstr "Quyền Lượng Bút Sáp"
@@ -23641,7 +23641,7 @@ msgid "Deformed Location"
 msgstr "Vị Trí Được Méo Hóa"
 
 msgid "Weights for the vertex groups this point is member of"
-msgstr "Quyền lượng của nhóm đỉnh thì điểm này là nhân viên"
+msgstr "Quyền lượng của nhóm điểm đỉnh thì điểm này là nhân viên"
 
 msgid "Point selected"
 msgstr "Điểm được chọn"
@@ -24307,19 +24307,19 @@ msgid "Loop Colors"
 msgstr "Lặp Vòng Màu"
 
 msgid "Collection of vertex colors"
-msgstr "Sưu tập màu đỉnh"
+msgstr "Sưu tập màu điểm đỉnh"
 
 msgid "Active Vertex Color Layer"
-msgstr "Lớp Màu Đỉnh Hoạt Động"
+msgstr "Lớp Màu Điểm Đỉnh Hoạt Động"
 
 msgid "Active vertex color layer"
-msgstr "Lớp màu đỉnh hoạt động"
+msgstr "Lớp màu điểm đỉnh hoạt động"
 
 msgid "Active Vertex Color Index"
-msgstr "Chỉ Số Màu Đỉnh Hoạt Động"
+msgstr "Chỉ Số Màu Điểm Đỉnh Hoạt Động"
 
 msgid "Active vertex color index"
-msgstr "Chỉ số màu đỉnh hoạt động"
+msgstr "Chỉ số màu điểm đỉnh hoạt động"
 
 msgid "Mask Layer"
 msgstr "Lớp Mặt Nạ"
@@ -24804,7 +24804,7 @@ msgid "Files Context Menu"
 msgstr "Danh Bạ Bối Cảnh Tập Tin"
 
 msgid "Grease Pencil Vertex Groups"
-msgstr "Nhóm Đỉnh Bút Sáp"
+msgstr "Nhóm Điểm Đỉnh Bút Sáp"
 
 msgid "Change Active Layer"
 msgstr "Đổi Lớp Hoạt Động"
@@ -24865,7 +24865,7 @@ msgid "Shape Key Specials"
 msgstr "Đồ Đặc Biệt Mẫu Dạng"
 
 msgid "Vertex Group Specials"
-msgstr "Đồ Đặc Biệt Nhóm Đỉnh"
+msgstr "Đồ Đặc Biệt Nhóm Điểm Đỉnh"
 
 msgid "NLA Channel Context Menu"
 msgstr "Danh Bạ Bối Cảnh Kênh NLA"
@@ -25155,7 +25155,7 @@ msgid "Rigid Body"
 msgstr "Thân Rắn"
 
 msgid "Vertex Group Locks"
-msgstr "Ổ Khóa Nhóm Đỉnh"
+msgstr "Ổ Khóa Nhóm Điểm Đỉnh"
 
 msgid "Particle Context Menu"
 msgstr "Danh Bạ Bối Cảnh Hạt"
@@ -25272,7 +25272,7 @@ msgid "Seam edge for UV unwrapping"
 msgstr "Cạnh vết sẹo cho gở gói UV"
 
 msgid "Vertex indices"
-msgstr "Chỉ số đỉnh"
+msgstr "Chỉ số Điểm Đỉnh"
 
 msgid "Mesh Edges"
 msgstr "Cạnh Mạng Lưới"
@@ -25311,13 +25311,13 @@ msgid "Bitangent"
 msgstr "Nhị Tiếp Tuyến"
 
 msgid "Bitangent vector of this vertex for this polygon (must be computed beforehand using calc_tangents, use it only if really needed, slower access than bitangent_sign)"
-msgstr "Vectơ nhị tiếp tuyến của đỉnh của đa giác này (yêu cầu tính trước bằng cacl_tangents, chỉ dùng nó nếu cần thiết, được đến chậm hơn bitangent_sign)"
+msgstr "Vectơ nhị tiếp tuyến của điểm đỉnh của đa giác này (yêu cầu tính trước bằng cacl_tangents, chỉ dùng nó nếu cần thiết, được đến chậm hơn bitangent_sign)"
 
 msgid "Bitangent Sign"
 msgstr "Dấu Nhị Tiếp Tuyến"
 
 msgid "Sign of the bitangent vector of this vertex for this polygon (must be computed beforehand using calc_tangents, bitangent = bitangent_sign * cross(normal, tangent))"
-msgstr "Dấu của vectơ nhị tiếp tuyến của đỉnh cho đa giác này (yêu cầu tính trước bằng calc_tangents, nhị tiếp tuyến = dấu nhị tiếp tuyến * tíchCóHướng(pháp tuyến, tiếp tuyến))"
+msgstr "Dấu của vectơ nhị tiếp tuyến của điểm đỉnh cho đa giác này (yêu cầu tính trước bằng calc_tangents, nhị tiếp tuyến = dấu nhị tiếp tuyến * tíchCóHướng(pháp tuyến, tiếp tuyến))"
 
 msgid "Edge index"
 msgstr "Chỉ số cạnh"
@@ -25326,25 +25326,25 @@ msgid "Index of this loop"
 msgstr "Chỉ số của vòng này"
 
 msgid "Local space unit length split normal vector of this vertex for this polygon (must be computed beforehand using calc_normals_split or calc_tangents)"
-msgstr "Độ dài của pháp tuyến chẻ được đơn vị hóa trong không gian địa phương của đỉnh này trong đa giác này (yêu cầu tính trước bằng calc_normals_split hay calc_tangents)"
+msgstr "Độ dài của pháp tuyến chẻ được đơn vị hóa trong không gian địa phương của điểm đỉnh này trong đa giác này (yêu cầu tính trước bằng calc_normals_split hay calc_tangents)"
 
 msgid "Local space unit length tangent vector of this vertex for this polygon (must be computed beforehand using calc_tangents)"
-msgstr "Tiếp tuyến đơn vị hóa trong không gian địa phương của đỉnh này cho đa giác này (yêu cầu tính trước bằng calc_tangents)"
+msgstr "Tiếp tuyến đơn vị hóa trong không gian địa phương của điểm đỉnh này cho đa giác này (yêu cầu tính trước bằng calc_tangents)"
 
 msgid "Vertex index"
-msgstr "Chỉ số đỉnh"
+msgstr "Chỉ số Điểm Đỉnh"
 
 msgid "Mesh Vertex Color"
-msgstr "Màu Đỉnh Lưới"
+msgstr "Màu Điểm Đỉnh Lưới"
 
 msgid "Vertex loop colors in a Mesh"
-msgstr "Màu vòng đỉnh trong một Mạng Lưới"
+msgstr "Màu vòng Điểm Đỉnh trong một Mạng Lưới"
 
 msgid "Mesh Vertex Color Layer"
-msgstr "Lớp Màu Đỉnh Lưới"
+msgstr "Lớp Màu Điểm Đỉnh Lưới"
 
 msgid "Layer of vertex colors in a Mesh data-block"
-msgstr "Lớp của màu đỉnh trong một cục dữ liệu Mạng Lưới"
+msgstr "Lớp của màu điểm đỉnh trong một cục dữ liệu Mạng Lưới"
 
 msgid "Sets the layer as active for display and editing"
 msgstr "Đặt lớp là hoạt động cho hiển thị và biên tập"
@@ -25356,7 +25356,7 @@ msgid "Sets the layer as active for rendering"
 msgstr "Đặt lớp là hoạt động cho kết xuất"
 
 msgid "Name of Vertex color layer"
-msgstr "Tên của lớp màu Đỉnh"
+msgstr "Tên của lớp màu Điểm Đỉnh"
 
 msgid "Mesh Loop Triangle"
 msgstr "Tam Giác Vòng Mạng Lưới"
@@ -25419,7 +25419,7 @@ msgid "Mesh Paint Mask Layer"
 msgstr "Lớp Mặt Nạ Sơn Lưới"
 
 msgid "Per-vertex paint mask data"
-msgstr "Dữ liệu mặt nạ sơn từng đỉnh"
+msgstr "Dữ liệu mặt nạ sơn từng điểm đỉnh"
 
 msgid "Mesh Paint Mask Property"
 msgstr "Đặc Tính Mặt Nạ Sơn Mạng Lưới"
@@ -25524,22 +25524,22 @@ msgid "The active polygon for this mesh"
 msgstr "Đa giác hoạt động cho mạng lưới này"
 
 msgid "Skin Vertex"
-msgstr "Đỉnh Da"
+msgstr "Điểm Đỉnh Da"
 
 msgid "Per-vertex skin data for use with the Skin modifier"
-msgstr "Dữ liệu da từng đỉnh cho dùng với cụ sửa đổi Da"
+msgstr "Dữ liệu da từng điểm đỉnh cho dùng với cụ sửa đổi Da"
 
 msgid "Radius of the skin"
 msgstr "Bán kính của da"
 
 msgid "If vertex has multiple adjacent edges, it is hulled to them directly"
-msgstr "Nếu đỉnh có nhiều cạnh kề, nó được vỏ hóa với chúng nó trực tiếp"
+msgstr "Nếu điểm đỉnh có nhiều cạnh kề, nó được vỏ hóa với chúng nó trực tiếp"
 
 msgid "Vertex is a root for rotation calculations and armature generation, setting this flag does not clear other roots in the same mesh island"
-msgstr "Đỉnh là rể cho tính toán xoay và chế tạo cốt, đặt cờ này không xóa rể khác trong cùng đảo mạng lưới"
+msgstr "Điểm Đỉnh là rể cho tính toán xoay và chế tạo cốt, đặt cờ này không xóa rể khác trong cùng đảo mạng lưới"
 
 msgid "Mesh Skin Vertex Layer"
-msgstr "Lớp Đỉnh Da Mạn Lưới"
+msgstr "Lớp Điểm Đỉnh Da Mạn Lưới"
 
 msgid "Name of skin layer"
 msgstr "Tên của lớp da"
@@ -25617,76 +25617,76 @@ msgid "Name of UV map"
 msgstr "Tên của bản đồ UV"
 
 msgid "Mesh Sculpt Vertex Color"
-msgstr "Màu Đỉnh Khắc Mạng Lưới"
+msgstr "Màu Điểm Đỉnh Khắc Mạng Lưới"
 
 msgid "Vertex colors in a Mesh"
-msgstr "Các màu đỉnh trong một Mạng Lưới"
+msgstr "Các màu Điểm Đỉnh trong một Mạng Lưới"
 
 msgid "Mesh Sculpt Vertex Color Layer"
-msgstr "Lớp Màu Đỉnh Khắc Mạng Lưới"
+msgstr "Lớp Màu Điểm Đỉnh Khắc Mạng Lưới"
 
 msgid "Layer of sculpt vertex colors in a Mesh data-block"
-msgstr "Lớp của màu đỉnh khắc trong một cục dữ liệu Mạng Lưới"
+msgstr "Lớp của màu điểm đỉnh khắc trong một cục dữ liệu Mạng Lưới"
 
 msgid "Sets the sculpt vertex color layer as active for display and editing"
-msgstr "Đặt lớp màu đỉnh khắc là hoạt động cho hiển thị và biên tập"
+msgstr "Đặt lớp màu điểm đỉnh khắc là hoạt động cho hiển thị và biên tập"
 
 msgid "Sets the sculpt vertex color layer as active for rendering"
-msgstr "Đặt lớp màu đỉnh khắc là hoạt động cho kết xuất"
+msgstr "Đặt lớp màu điểm đỉnh khắc là hoạt động cho kết xuất"
 
 msgid "Name of Sculpt Vertex color layer"
-msgstr "Tên của lớp màu Đỉnh Khắc"
+msgstr "Tên của lớp màu Điểm Đỉnh Khắc"
 
 msgid "Mesh Vertex"
-msgstr "Đỉnh Mạng Lưới"
+msgstr "Điểm Đỉnh Mạng Lưới"
 
 msgid "Vertex in a Mesh data-block"
-msgstr "Đỉnh trong một cục dữ liệu mạng Lưới"
+msgstr "Điểm Đỉnh trong một cục dữ liệu mạng Lưới"
 
 msgid "Weight used by the Bevel modifier 'Only Vertices' option"
 msgstr "Quyền lượng cụ sửa đổi Xiên được dùng cho tùy chọn 'Chỉ Đỉnh'"
 
 msgid "Weights for the vertex groups this vertex is member of"
-msgstr "Quyền lượng của các nhóm đỉnh thì đỉnh này được làm nhân viên"
+msgstr "Quyền lượng của các nhóm điểm đỉnh thì điểm đỉnh này được làm nhân viên"
 
 msgid "Index of this vertex"
-msgstr "Chỉ số của đỉnh này"
+msgstr "Chỉ số của điểm đỉnh này"
 
 msgid "Vertex Normal"
-msgstr "Pháp Tuyến Đỉnh"
+msgstr "Pháp Tuyến Điểm Đỉnh"
 
 msgid "Undeformed Location"
 msgstr "Vị Trí Không Bị Méo Hóa"
 
 msgid "For meshes with modifiers applied, the coordinate of the vertex with no deforming modifiers applied, as used for generated texture coordinates"
-msgstr "Cho mạng lưới có cụ sửa đổi được áp dụng, tọa độ của đỉnh chưa áp dụng cụ sửa đổi méo hóa nào, được dùng cho chế táo tọa độ họa tiết"
+msgstr "Cho mạng lưới có cụ sửa đổi được áp dụng, tọa độ của điểm đỉnh chưa áp dụng cụ sửa đổi méo hóa nào, được dùng cho chế táo tọa độ họa tiết"
 
 msgid "Float Property"
 msgstr "Đặc Tính Số Thật"
 
 msgid "Mesh Vertex Crease Layer"
-msgstr "Lớp Nhăn Đỉnh Mạng Lưới"
+msgstr "Lớp Nhăn Điểm Đỉnh Mạng Lưới"
 
 msgid "Per-vertex crease"
-msgstr "Nhăn Từng Đỉnh"
+msgstr "Nhăn Từng điểm đỉnh"
 
 msgid "Mesh Vertex Float Property"
-msgstr "Đặc Tính Số Thật Đỉnh Mạng Lưới"
+msgstr "Đặc Tính Số Thật Điểm Đỉnh Mạng Lưới"
 
 msgid "Mesh Vertex Float Property Layer"
-msgstr "Lớp Đặc Tính Số Thặt Đỉnh Mạng Lưới"
+msgstr "Lớp Đặc Tính Số Thặt Điểm Đỉnh Mạng Lưới"
 
 msgid "Mesh Vertex Int Property"
-msgstr "Đặc Tính Số Nguyên Đỉnh Mạng Lưới"
+msgstr "Đặc Tính Số Nguyên Điểm Đỉnh Mạng Lưới"
 
 msgid "Mesh Vertex Int Property Layer"
-msgstr "Lớp Đặc Tính Số Nguyên Đỉnh Mạng Lưới"
+msgstr "Lớp Đặc Tính Số Nguyên Điểm Đỉnh Mạng Lưới"
 
 msgid "Mesh Vertex String Property"
-msgstr "Đặc Tính Xâu Đỉnh Mạng Lưới"
+msgstr "Đặc Tính Xâu Điểm Đỉnh Mạng Lưới"
 
 msgid "Mesh Vertex String Property Layer"
-msgstr "Lớp Đặc Tính Xâu Đỉnh Mạng Lưới"
+msgstr "Lớp Đặc Tính Xâu Điểm Đỉnh Mạng Lưới"
 
 msgid "Mesh Vertices"
 msgstr "Đỉnh Mạng Lưới"
@@ -25767,13 +25767,13 @@ msgid "Data Transfer"
 msgstr "Truyền Dữ Liệu"
 
 msgid "Transfer several types of data (vertex groups, UV maps, vertex colors, custom normals) from one mesh to another"
-msgstr "Truyền vài loại dư liệu (nhóm đỉnh, bản đồ UV, màu đỉnh, pháp tuyến tùy chọn) từ một mạng lưới đến một mạng lưới khác"
+msgstr "Truyền vài loại dư liệu (nhóm điểm đỉnh, bản đồ UV, màu điểm đỉnh, pháp tuyến tùy chọn) từ một mạng lưới đến một mạng lưới khác"
 
 msgid "Mesh Cache"
 msgstr "Đệm Chứa Mạng Lưới"
 
 msgid "Deform the mesh using an external frame-by-frame vertex transform cache"
-msgstr "Méo hóa mạng lưới bằng dùng một dệm chứa ở ngoài, biến hóa đỉnh từng bức ảnh"
+msgstr "Méo hóa mạng lưới bằng dùng một dệm chứa ở ngoài, biến hóa điểm đỉnh từng bức ảnh"
 
 msgid "Mesh Sequence Cache"
 msgstr "Đệm Chứa Trình Tự Mạng Lưới"
@@ -25806,19 +25806,19 @@ msgid "Transform the UV map using the difference between two objects"
 msgstr "Biến hóa bản đồ UV bằng dùng sự khác biệt giữa hai vật thể"
 
 msgid "Vertex Weight Edit"
-msgstr "Biên Tập Quyền Lượnng Đỉnh"
+msgstr "Biên Tập Quyền Lượnng Điểm Đỉnh"
 
 msgid "Modify of the weights of a vertex group"
-msgstr "Biến đổi quyền lượng của một nhóm đỉnh"
+msgstr "Biến đổi quyền lượng của một nhóm điểm đỉnh"
 
 msgid "Vertex Weight Mix"
-msgstr "Pha Trộn Quyền Lượng Đỉnh"
+msgstr "Pha Trộn Quyền Lượng Điểm Đỉnh"
 
 msgid "Mix the weights of two vertex groups"
-msgstr "Pha trộn quyền lượng của hai nhóm đỉnh"
+msgstr "Pha trộn quyền lượng của hai nhóm điểm đỉnh"
 
 msgid "Set the vertex group weights based on the distance to another target object"
-msgstr "Đặt quyền lượng của nhóm đỉnh tùy khoảng cách đến một vật thể mục tiêu khác"
+msgstr "Đặt quyền lượng của nhóm điểm đỉnh tùy khoảng cách đến một vật thể mục tiêu khác"
 
 msgid "Create copies of the shape with offsets"
 msgstr "Chế tạo bàn sao của hình dạng mà có dịch"
@@ -25851,7 +25851,7 @@ msgid "Geometry Nodes"
 msgstr "Giao Điểm Hình Dạng"
 
 msgid "Dynamically hide vertices based on a vertex group or armature"
-msgstr "Ản đỉnh kiểu động lý tùy một nhóm đỉnh hay cốt"
+msgstr "Ản điểm đỉnh kiểu động lý tùy một nhóm điểm đỉnh hay cốt"
 
 msgid "Mirror along the local X, Y and/or Z axes, over the object origin"
 msgstr "Gương qua trục X, Y, và/hay Z địa phương, trên góc tọa độ của vật thể"
@@ -25881,7 +25881,7 @@ msgid "Skin"
 msgstr "Da"
 
 msgid "Create a solid shape from vertices and edges, using the vertex radius to define the thickness"
-msgstr "Chế tạo một hình dạng rắn từ đỉnh và cạnh, dùng bán kính đỉnh để chỉ định bề dày"
+msgstr "Chế tạo một hình dạng rắn từ điểm đỉnh và cạnh, dùng bán kính điểm đỉnh để chỉ định bề dày"
 
 msgid "Solidify"
 msgstr "Rắn Hóa"
@@ -26190,7 +26190,7 @@ msgid "Use bevel weights to determine how much bevel is applied in edge mode"
 msgstr "Dùng quyền lượng xiên để tính nên áp dụng mức xiên trong chế độ cạnh"
 
 msgid "Use vertex group weights to select whether vertex or edge is beveled"
-msgstr "Dùng quyền lượng nhóm đỉnh cho quyết định xiên đỉnh hay cạnh"
+msgstr "Dùng quyền lượng nhóm điểm đỉnh cho quyết định xiên điểm đỉnh hay cạnh"
 
 msgid "Loop Slide"
 msgstr "Trượt Lặp Vòng"
@@ -26301,10 +26301,10 @@ msgid "Clamp the width to avoid overlap"
 msgstr "Kẹp lại bề rộng cho tránh lấn trên"
 
 msgid "Vertex group name"
-msgstr "Tên nhóm đỉnh"
+msgstr "Tên nhóm Điểm Đỉnh"
 
 msgid "Vertex Mesh Method"
-msgstr "Phương Pháp Đỉnh Mạng Lưới"
+msgstr "Phương Pháp Điểm Đỉnh Mạng Lưới"
 
 msgid "The method to use to create the mesh at intersections"
 msgstr "Phương pháp đề dùng khi chế tạo mạng lưới tại chỗ cắt nhau"
@@ -26505,13 +26505,13 @@ msgid "Original Coords"
 msgstr "Tọa Độ Ban Đầu"
 
 msgid "Use base mesh vertex coords as the rest position"
-msgstr "Dùng tọa độ đỉnh cơ sở của mạng lưới cho làm vị trí nghỉ ngơi"
+msgstr "Dùng tọa độ điểm đỉnh cơ sở của mạng lưới cho làm vị trí nghỉ ngơi"
 
 msgid "Bind Coords"
 msgstr "Trói Tọa Độ"
 
 msgid "Use bind vertex coords for rest position"
-msgstr "Dùng tọa độ đỉnh trói cho làm vị trí nghỉ ngơi"
+msgstr "Dùng tọa độ điểm đỉnh trói cho làm vị trí nghỉ ngơi"
 
 msgid "Compensate for scale applied by other modifiers"
 msgstr "Bù lại cho phóng to được áp dụng bởi cụ sửa đổi khác"
@@ -26628,13 +26628,13 @@ msgid "Transfer Freestyle face mark"
 msgstr "Truyền ký dấu mặt Phong Cách Tự Do"
 
 msgid "Vertex Data Types"
-msgstr "Kiểu Dữ Liệu Đỉnh"
+msgstr "Kiểu Dữ Liệu Điểm Đỉnh"
 
 msgid "Which vertex data layers to transfer"
-msgstr "Truyền lớp dữ liệu đỉnh nào"
+msgstr "Truyền lớp dữ liệu điểm đỉnh nào"
 
 msgid "Transfer active or all vertex groups"
-msgstr "Truyền nhóm đỉnh hoạt động hay hết nhóm đỉnh"
+msgstr "Truyền nhóm điểm đỉnh hoạt động hay hết nhóm điểm đỉnh"
 
 msgid "Edge Mapping"
 msgstr "Ánh Xạ Cạnh"
@@ -26715,13 +26715,13 @@ msgid "Selected Pose Bones"
 msgstr "Xương Dạng Đứng Được Chọn"
 
 msgid "Transfer all vertex groups used by selected pose bones"
-msgstr "Truyền hết nhóm đỉnh được xương dạng đứng được chọn đang sử dụng"
+msgstr "Truyền hết nhóm điểm đỉnh được xương dạng đứng được chọn đang sử dụng"
 
 msgid "Deform Pose Bones"
 msgstr "Méo Hóa Xương Dạng Đứng"
 
 msgid "Transfer all vertex groups used by deform bones"
-msgstr "Truyền hết nhóm đỉnh được xương mẹo hóa được sử dụng"
+msgstr "Truyền hết nhóm điểm đỉnh được xương mẹo hóa được sử dụng"
 
 msgid "Face Corner Mapping"
 msgstr "Ánh Xạ Góc Giác Mặt"
@@ -26766,7 +26766,7 @@ msgid "Maximum allowed distance between source and destination element, for non-
 msgstr "Khoảng cách cực đại giữa phần tử nguồn và đích, cho ánh xạ kiểu không hình dạng học"
 
 msgid "Factor to use when applying data to destination (exact behavior depends on mix mode, multiplied with weights from vertex group when defined)"
-msgstr "Hệ số dùng khi áp dụng dữ liệu đến đích (hành vi tùy chế độ pha trộn, nhân với quyền lượng từ nhóm đỉnh khi được chỉ định)"
+msgstr "Hệ số dùng khi áp dụng dữ liệu đến đích (hành vi tùy chế độ pha trộn, nhân với quyền lượng từ nhóm điểm đỉnh khi được chỉ định)"
 
 msgid "How to affect destination elements with source values"
 msgstr "Làm sao ảnh hưởng phần tử đích với giá trị nguồn"
@@ -26859,25 +26859,25 @@ msgid "Enable face data transfer"
 msgstr "Bật truyền dữ liệu mặt"
 
 msgid "Vertex Data"
-msgstr "Dữ Liệu Đỉnh"
+msgstr "Dữ Liệu Điểm Đỉnh"
 
 msgid "Enable vertex data transfer"
-msgstr "Bật truyền dữ liệu đỉnh"
+msgstr "Bật truyền dữ liệu điểm đỉnh"
 
 msgid "Vertex Mapping"
-msgstr "Ánh Xạ Đỉnh"
+msgstr "Ánh Xạ Điểm Đỉnh"
 
 msgid "Method used to map source vertices to destination ones"
 msgstr "Phương pháp cho ánh xạ đỉnh nguồn đến đỉnh đích"
 
 msgid "Copy from closest vertex"
-msgstr "Chép từ đỉnh gần nhất"
+msgstr "Chép từ điểm đỉnh gần nhất"
 
 msgid "Nearest Edge Vertex"
-msgstr "Đỉnh Cạnh Gần Nhất"
+msgstr "Điểm Đỉnh Cạnh Gần Nhất"
 
 msgid "Copy from closest vertex of closest edge"
-msgstr "Chép từ đỉnh gần nhất của cạnh gần nhất"
+msgstr "Chép từ điểm đỉnh gần nhất của cạnh gần nhất"
 
 msgid "Nearest Edge Interpolated"
 msgstr "Cạnh Gần Nhất Được Nội Suy"
@@ -26886,10 +26886,10 @@ msgid "Copy from interpolated values of vertices from closest point on closest e
 msgstr "Chép từ giá trị suy nội của các đỉnh từ điểm gần nhất trên cạnh gần nhất"
 
 msgid "Nearest Face Vertex"
-msgstr "Đỉnh Mặt Gần Nhất"
+msgstr "Điểm Đỉnh Mặt Gần Nhất"
 
 msgid "Copy from closest vertex of closest face"
-msgstr "Chép từ đỉnh gần nhất của mật gần nhất"
+msgstr "Chép từ điểm đỉnh gần nhất của mật gần nhất"
 
 msgid "Copy from interpolated values of vertices from closest point on closest face"
 msgstr "Chép từ giá trị suy nội của các đỉnh từ điểm gần nhất của mặt gần nhất"
@@ -26898,7 +26898,7 @@ msgid "Copy from interpolated values of vertices from point on closest face hit 
 msgstr "Chép từ giá trị suy nội của các đỉnh từ điểm gần nhất trên mặt gần nhất bị trúng bởi phép chiếu của pháp tuyến"
 
 msgid "Vertex group name for selecting the affected areas"
-msgstr "Tên nhóm đỉnh để chọn vùng được ảnh hướng"
+msgstr "Tên nhóm Điểm Đỉnh để chọn vùng được ảnh hướng"
 
 msgid "Decimate Modifier"
 msgstr "Cụ Sửa Đổi Chẻ Cắt"
@@ -26985,10 +26985,10 @@ msgid "Maintain symmetry on an axis"
 msgstr "Giữ lại đối xứng trên một trục"
 
 msgid "Vertex group name (collapse only)"
-msgstr "Tên nhóm đỉnh (chỉ cho tóp)"
+msgstr "Tên nhóm Điểm Đỉnh (chỉ cho tóp)"
 
 msgid "Vertex group strength"
-msgstr "Sức nhóm đỉnh"
+msgstr "Sức nhóm Điểm Đỉnh"
 
 msgid "Displace Modifier"
 msgstr "Cụ Sửa Đổi Dịch"
@@ -27006,13 +27006,13 @@ msgid "Use the texture's intensity value to displace in the Z direction"
 msgstr "Dùng giá trị cường độ họa tiết cho dịch hướng Z"
 
 msgid "Use the texture's intensity value to displace along the vertex normal"
-msgstr "Dùng giá trị cường độ họa tiết cho dịch theo hướng pháp tuyến đỉnh"
+msgstr "Dùng giá trị cường độ họa tiết cho dịch theo hướng pháp tuyến điểm đỉnh"
 
 msgid "Custom Normal"
 msgstr "Pháp Tuyến Tùy Chọn"
 
 msgid "Use the texture's intensity value to displace along the (averaged) custom normal (falls back to vertex)"
-msgstr "Dùng giá trị cường độ của họa tiết cho dịch theo hướng pháp tuyến tùy chọn (tính trung bình), (nếu không có sẽ dùng đỉnh)"
+msgstr "Dùng giá trị cường độ của họa tiết cho dịch theo hướng pháp tuyến tùy chọn (tính trung bình), (nếu không có sẽ dùng điểm đỉnh)"
 
 msgid "RGB to XYZ"
 msgstr "RGB sang XYZ"
@@ -27111,7 +27111,7 @@ msgid "Protect"
 msgstr "Bảo Vệ"
 
 msgid "Clean vertex group edges"
-msgstr "Làm sạch cạnh nhóm đỉnh"
+msgstr "Làm sạch cạnh nhóm điểm đỉnh"
 
 msgid "Alive"
 msgstr "Sống"
@@ -27156,7 +27156,7 @@ msgid "Custom falloff curve"
 msgstr "Đường cong sự giảm tùy chọn"
 
 msgid "Vertex Indices"
-msgstr "Chỉ Số Đỉnh"
+msgstr "Chỉ Số Điểm Đỉnh"
 
 msgid "Indices of vertices bound to the modifier. For bezier curves, handles count as additional vertices"
 msgstr "Chỉ số đỉnh được hạn chế bởi cụ sửa đổi. Cho cong Bezier, tay cầm cũng là đỉnh được đếm"
@@ -27177,7 +27177,7 @@ msgid "Anchor Weights"
 msgstr "Quyền Lượng Neo"
 
 msgid "Name of Vertex Group which determines Anchors"
-msgstr "Tên của Nhóm Đỉnh được xác định Các Neo"
+msgstr "Tên của Nhóm Điểm Đỉnh được xác định Các Neo"
 
 msgid "Laplacian Smooth Modifier"
 msgstr "Cụ Sửa Đổi Mịn Hoá Laplace"
@@ -27228,7 +27228,7 @@ msgid "Weights over this threshold remain"
 msgstr "Quyền lượng hơn ngưỡng này vẫn còn"
 
 msgid "Use vertex group weights to cut faces at the weight contour"
-msgstr "Dùng quyền lượng nhóm đỉnh để cắt mặt tại đường quyền đồng mức"
+msgstr "Dùng quyền lượng nhóm điểm đỉnh để cắt mặt tại đường quyền đồng mức"
 
 msgid "Cache Modifier"
 msgstr "Cụ Sửa Đổi Đệm Chứa"
@@ -27249,7 +27249,7 @@ msgid "Overwrite"
 msgstr "Ghi Lên Trên"
 
 msgid "Replace vertex coords with cached values"
-msgstr "Thay thế tọa độ đỉnh với giá trị trong đệm chứa"
+msgstr "Thay thế tọa độ điểm đỉnh với giá trị trong đệm chứa"
 
 msgid "Integrate"
 msgstr "Tích Phân"
@@ -27300,7 +27300,7 @@ msgid "Control playback using a value between 0 and 1"
 msgstr "Điều khiển hát lại bằng dùng một giá trị giữa 0 và 1"
 
 msgid "Name of the Vertex Group which determines the influence of the modifier per point"
-msgstr "Tên của Nhóm Đỉnh thì được quyết định sự ảnh hưởng của cụ sửa đổi từng điểm"
+msgstr "Tên của Nhóm Điểm Đỉnh thì được quyết định sự ảnh hưởng của cụ sửa đổi từng điểm"
 
 msgid "MeshDeform Modifier"
 msgstr "Cụ Sửa Đổi MéoHóaMạngLưới"
@@ -27330,10 +27330,10 @@ msgid "Data to read from the cache"
 msgstr "Dữ liệu để đọc từ đệm chứa"
 
 msgid "Vertex Interpolation"
-msgstr "Suy Nội Đỉnh"
+msgstr "Suy Nội Điểm Đỉnh"
 
 msgid "Allow interpolation of vertex positions"
-msgstr "Cho suy nội vị trí của đỉnh"
+msgstr "Cho suy nội vị trí của điểm đỉnh"
 
 msgid "Multiplier used to control the magnitude of the velocity vectors for time effects"
 msgstr "Hệ số để kiểm soát độ lớn của vectơ vận tốc cho hiệu ứng thời gian"
@@ -27462,7 +27462,7 @@ msgid "Mirror the V texture coordinate around the flip offset point"
 msgstr "Gương hóa tọa độ họa tiết V quanh điểm dịch lật"
 
 msgid "Mirror vertex groups (e.g. .R->.L)"
-msgstr "Nhóm đỉnh gương (ví dụ .P->.T)"
+msgstr "Nhóm điểm đỉnh gương (ví dụ .P->.T)"
 
 msgid "Multires Modifier"
 msgstr "Cụ Sửa Đổi Đa Phân Giải"
@@ -27495,7 +27495,7 @@ msgid "Number of subdivisions to use in the viewport"
 msgstr "Số lượng phân hóa cho dùng trong màn chiếu"
 
 msgid "Accuracy of vertex positions, lower value is faster but less precise"
-msgstr "Độ chính xác của vị trí đỉnh, giá trị càng thấp càng nhanh nhưng giảm độ chính xác"
+msgstr "Độ chính xác của vị trí điểm đỉnh, giá trị càng thấp càng nhanh nhưng giảm độ chính xác"
 
 msgid "Render Levels"
 msgstr "Mức Độ Kết Xuất"
@@ -27627,7 +27627,7 @@ msgid "Lock Polygon Normals"
 msgstr "Khóa Pháp Tuyến Đa Giác"
 
 msgid "Do not flip polygons when their normals are not consistent with their newly computed custom vertex normals"
-msgstr "Không lật đa giác khi pháp tuyến của chúng nó không đồng bộ với pháp tuyến đỉnh tùy chọn mới được tính"
+msgstr "Không lật đa giác khi pháp tuyến của chúng nó không đồng bộ với pháp tuyến điểm đỉnh tùy chọn mới được tính"
 
 msgid "Offset from object's center"
 msgstr "Dịch từ trung tâm của vật thể"
@@ -27642,7 +27642,7 @@ msgid "Use same direction for all normals, from origin to target's center (Direc
 msgstr "Dùng cùng hướng cho hết pháp tuyến, từ gốc tọa độ đến trung tâm mục tiêu (chỉ cho chế độ Tùy Hướng)"
 
 msgid "Vertex group name for selecting/weighting the affected areas"
-msgstr "Tên nhóm đỉnh cho chọn/đặt quyền lượng của khu vực bị ảnh hướng"
+msgstr "Tên nhóm Điểm Đỉnh cho chọn/đặt quyền lượng của khu vực bị ảnh hướng"
 
 msgid "Ocean Modifier"
 msgstr "Cụ Sửa Đổi Đại Dương"
@@ -27690,7 +27690,7 @@ msgid "Foam Layer Name"
 msgstr "Tên Lớp Bọt"
 
 msgid "Name of the vertex color layer used for foam"
-msgstr "Tên của lớp màu đỉnh dùng cho bọt"
+msgstr "Tên của lớp màu điểm đỉnh dùng cho bọt"
 
 msgid "Bake End"
 msgstr "Kết Thúc Nướng"
@@ -27795,7 +27795,7 @@ msgid "Spray Map"
 msgstr "Bản Đồ Xịt"
 
 msgid "Name of the vertex color layer used for the spray direction map"
-msgstr "Tên của lớp màu đỉnh dùng cho bản đồ đựnh hướng xịt"
+msgstr "Tên của lớp màu điểm đỉnh dùng cho bản đồ đựnh hướng xịt"
 
 msgid "Current time of the simulation"
 msgstr "Thời gian hiện tại của mô phỏng"
@@ -27804,7 +27804,7 @@ msgid "Generate Foam"
 msgstr "Chế Tạo Bọt"
 
 msgid "Generate foam mask as a vertex color channel"
-msgstr "Chế tạo mặt nạ bọt làm một kênh màu đỉnh"
+msgstr "Chế tạo mặt nạ bọt làm một kênh màu điểm đỉnh"
 
 msgid "Generate Normals"
 msgstr "Chế Tạo Pháp Tuyến"
@@ -27816,7 +27816,7 @@ msgid "Generate Spray Map"
 msgstr "Chế Tạo Bản Đồ Xịt"
 
 msgid "Generate map of spray direction as a vertex color channel"
-msgstr "Chế tạo bản đồ đựnh hướng xịt làm một kênh màu đỉnh"
+msgstr "Chế tạo bản đồ đựnh hướng xịt làm một kênh màu điểm đỉnh"
 
 msgid "Viewport Resolution"
 msgstr "Độ Phân Giải Màn Chiếu"
@@ -28171,7 +28171,7 @@ msgid "Assign a crease to the edges making up the rim"
 msgstr "Chỉ định một nhăn cho các cạnh hình thành mép"
 
 msgid "Vertex Group Invert"
-msgstr "Đảo Nghịch Nhóm Đỉnh"
+msgstr "Đảo Nghịch Nhóm Điểm Đỉnh"
 
 msgid "Invert the vertex group influence"
 msgstr "Đảo nghịch sự ảnh hưởng của định nhóm"
@@ -28228,16 +28228,16 @@ msgid "Offset the thickness from the center"
 msgstr "Dịch bề dày từ trung tâm"
 
 msgid "Rim Vertex Group"
-msgstr "Nhóm Đỉnh Rìa"
+msgstr "Nhóm Điểm Đỉnh Rìa"
 
 msgid "Vertex group that the generated rim geometry will be weighted to"
-msgstr "Qường lượng đến nhóm đỉnh được sáng chế hình dạng rìa nào"
+msgstr "Qường lượng đến nhóm Điểm Đỉnh được sáng chế hình dạng rìa nào"
 
 msgid "Shell Vertex Group"
-msgstr "Nhóm Đỉnh Vỏ"
+msgstr "Nhóm Điểm Đỉnh Vỏ"
 
 msgid "Vertex group that the generated shell geometry will be weighted to"
-msgstr "Qường lượng đến nhóm đỉnh được sáng chế hình dạng vỏ nào"
+msgstr "Qường lượng đến nhóm Điểm Đỉnh được sáng chế hình dạng vỏ nào"
 
 msgid "Selects the used algorithm"
 msgstr "Để chọn giải thuật được sử dụng"
@@ -28258,10 +28258,10 @@ msgid "Offset clamp based on geometry scale"
 msgstr "Kẹp lại dịch tùy phóng to hình dạng"
 
 msgid "Vertex Group Factor"
-msgstr "Hệ Số Nhóm Đỉnh"
+msgstr "Hệ Số Nhóm Điểm Đỉnh"
 
 msgid "Thickness factor to use for zero vertex group influence"
-msgstr "Hệ số bề dày để dùng cho không có sự ảnh hưởng của nhóm đỉnh "
+msgstr "Hệ số bề dày để dùng cho không có sự ảnh hưởng của nhóm điểm đỉnh "
 
 msgid "Even Thickness"
 msgstr "Bề Dày Đều"
@@ -28273,7 +28273,7 @@ msgid "Flat Faces"
 msgstr "Mặt Bằng Phẳng"
 
 msgid "Make faces use the minimal vertex weight assigned to their vertices(ensures new faces remain parallel to their original ones, slow, disable when not needed)"
-msgstr "Bắt buộc mặt dùng quyền lượng đỉnh cực tiểu được chỉ định đến các đỉnh (giúp đỡ giữ mặt mới còn song song với mặt ban đầu. Chậm chạp, nên tắt nếu không cần dùng)"
+msgstr "Bắt buộc mặt dùng quyền lượng điểm đỉnh cực tiểu được chỉ định đến các điểm đỉnh (giúp đỡ giữ mặt mới còn song song với mặt ban đầu. Chậm chạp, nên tắt nếu không cần dùng)"
 
 msgid "Flip Normals"
 msgstr "Lật Pháp Tuyến"
@@ -28345,7 +28345,7 @@ msgid "Sparse Bind"
 msgstr "Gói Lại Loãng"
 
 msgid "Only record binding data for vertices matching the vertex group at the time of bind"
-msgstr "Chỉ ghi dữ liệu gói lại cho các đỉnh giống nhóm đỉnh tại thời gói lại"
+msgstr "Chỉ ghi dữ liệu gói lại cho các điểm đỉnh giống nhóm điểm đỉnh tại thời gói lại"
 
 msgid "Surface Modifier"
 msgstr "Cụ Sửa Đổi Mặt"
@@ -28373,7 +28373,7 @@ msgid "Minimum Vertices"
 msgstr "Đỉnh Cực tiểu"
 
 msgid "Triangulate only polygons with vertex count greater than or equal to this number"
-msgstr "Chỉ tam giác hóa các đa giác có số lượng đỉnh bằng số này trở lên"
+msgstr "Chỉ tam giác hóa các đa giác có số lượng điểm đỉnh bằng số này trở lên"
 
 msgid "N-gon Method"
 msgstr "Phương Pháp Đa Giác"
@@ -28514,13 +28514,13 @@ msgid "Add Threshold"
 msgstr "Ngưỡng Nhập"
 
 msgid "Lower bound for a vertex's weight to be added to the vgroup"
-msgstr "Ngưỡng cực tiểu cho quyền lượng của nhóm được nhập vào nhóm đỉnh"
+msgstr "Ngưỡng cực tiểu cho quyền lượng của nhóm được nhập vào nhóm điểm đỉnh"
 
 msgid "Default Weight"
 msgstr "Quyền Lượng Mặc Định"
 
 msgid "Default weight a vertex will have if it is not in the vgroup"
-msgstr "Quyền lượng mặc định cho một đỉnh nếu không ở trong nhóm đỉnh"
+msgstr "Quyền lượng mặc định cho một điểm đỉnh nếu không ở trong nhóm điểm đỉnh"
 
 msgid "How weights are mapped to their new values"
 msgstr "Làm quyền lượng được ánh xạ đến giá trị mới"
@@ -28550,7 +28550,7 @@ msgid "Invert the resulting falloff weight"
 msgstr "Đảo nghịch quyền lượng của sự giảm kết qủa"
 
 msgid "Invert vertex group mask influence"
-msgstr "Đảo ngược sự ảnh hưởng của mặt nạ nhóm đỉnh"
+msgstr "Đảo ngược sự ảnh hưởng của mặt nạ nhóm điểm đỉnh"
 
 msgid "Mapping Curve"
 msgstr "Đường Cong Ánh Xạ"
@@ -28592,10 +28592,10 @@ msgid "Masking texture"
 msgstr "Họa tiết mặt nạ"
 
 msgid "Mask Vertex Group"
-msgstr "Nhóm Đỉnh Mặt Nạ"
+msgstr "Nhóm Điểm Đỉnh Mặt Nạ"
 
 msgid "Masking vertex group name"
-msgstr "Tên nhóm đỉnh mặt nạ"
+msgstr "Tên nhóm điểm đỉnh mặt nạ"
 
 msgid "Normalize Weights"
 msgstr "Đơn Vị Hóa Quyền Lượng"
@@ -28607,7 +28607,7 @@ msgid "Remove Threshold"
 msgstr "Ngưỡng Xóa"
 
 msgid "Upper bound for a vertex's weight to be removed from the vgroup"
-msgstr "Ngưỡng cực đại cho quyền lượng của nhóm được xóa khỏi nhóm đỉnh"
+msgstr "Ngưỡng cực đại cho quyền lượng của nhóm được xóa khỏi nhóm điểm đỉnh"
 
 msgid "Group Add"
 msgstr "Nhập Nhóm"
@@ -28628,25 +28628,25 @@ msgid "Default Weight A"
 msgstr "Quyền Lượng A Mặc Định"
 
 msgid "Default weight a vertex will have if it is not in the first A vgroup"
-msgstr "Quyền lượng mặc định cho các đỉnh không ở trong nhóm đỉnh A thứ nhất"
+msgstr "Quyền lượng mặc định cho các điểm đỉnh không ở trong nhóm điểm đỉnh A thứ nhất"
 
 msgid "Default Weight B"
 msgstr "Quyền Lượng B Mặc Định"
 
 msgid "Default weight a vertex will have if it is not in the second B vgroup"
-msgstr "Quyền lượng mặc định cho các đỉnh không ở trong nhóm đỉnh B thứ hai"
+msgstr "Quyền lượng mặc định cho các điểm đỉnh không ở trong nhóm điểm đỉnh B thứ hai"
 
 msgid "Invert Weights A"
 msgstr "Đảo Nghịch Quyền Lượng A"
 
 msgid "Invert the influence of vertex group A"
-msgstr "Đảo nghịch sự ảnh hưởng của nhóm đỉnh A"
+msgstr "Đảo nghịch sự ảnh hưởng của nhóm điểm đỉnh A"
 
 msgid "Invert Weights B"
 msgstr "Đảo Nghịch Quyền Lượng B"
 
 msgid "Invert the influence of vertex group B"
-msgstr "Đảo nghịch sự ảnh hưởng của nhóm đỉnh B"
+msgstr "Đảo nghịch sự ảnh hưởng của nhóm điểm đỉnh B"
 
 msgid "How weights from vgroup B affect weights of vgroup A"
 msgstr "Làm sao quyền lượng từ nhóm đỉnh B được ảnh hưởng quyền lượng của nhóm đỉnh A"
@@ -28679,7 +28679,7 @@ msgid "Maximum of VGroup A's and VGroup B's weights"
 msgstr "Cực đại của quyền lượng của NhómĐỉnh A và NhómĐỉnh B"
 
 msgid "Vertex Set"
-msgstr "Tập Hợp Đỉnh"
+msgstr "Tập Hợp Điểm Đỉnh"
 
 msgid "Which vertices should be affected"
 msgstr "Nên ảnh hưởng đỉnh nào"
@@ -28712,16 +28712,16 @@ msgid "Affect vertices in both groups"
 msgstr "Ảnh hưởng đỉnh trong cả hai nhóm"
 
 msgid "Vertex Group A"
-msgstr "Nhóm Đỉnh A"
+msgstr "Nhóm Điểm Đỉnh A"
 
 msgid "First vertex group name"
-msgstr "Tên của nhóm đỉnh thứ nhất"
+msgstr "Tên của nhóm điểm đỉnh thứ nhất"
 
 msgid "Vertex Group B"
-msgstr "Nhóm Đỉnh B"
+msgstr "Nhóm Điểm Đỉnh B"
 
 msgid "Second vertex group name"
-msgstr "Tên của nhóm đỉnh thứ hai"
+msgstr "Tên của nhóm điểm đỉnh thứ hai"
 
 msgid "WeightVG Proximity Modifier"
 msgstr "Cụ Sửa Đổi Khoảng Cách Quyền Lượng Nhóm Đỉnh"
@@ -28742,7 +28742,7 @@ msgid "Use the shortest computed distance to target object's geometry as weight"
 msgstr "Dùng khoảng cách được tính cách ngắn nhất đến hình dạng của vật thể mục tiêu cho làm quyền lượng"
 
 msgid "Compute distance to nearest vertex"
-msgstr "Tính khoảng cách đến đỉnh gần nhất"
+msgstr "Tính khoảng cách đến điểm đỉnh gần nhất"
 
 msgid "Compute distance to nearest edge"
 msgstr "Tính khoảng cách đến cạnh gần nhất"
@@ -28913,7 +28913,7 @@ msgid "Y axis motion"
 msgstr "Chuyển động Y"
 
 msgid "Vertex group name for modulating the wave"
-msgstr "Tên nhóm đỉnh cho biến đổi làn sóng"
+msgstr "Tên nhóm Điểm Đỉnh cho biến đổi làn sóng"
 
 msgid "Distance between the waves"
 msgstr "Khoảng cách giữa các sóng"
@@ -28925,13 +28925,13 @@ msgid "Keep Sharp"
 msgstr "Giữ Bén"
 
 msgid "Keep sharp edges as computed for default split normals, instead of setting a single weighted normal for each vertex"
-msgstr "Giữ cạnh bén giống được tính cho pháp tuyến chẻ mặc định, thay thế đặt một pháp tuyến có quyền lượng cho mỗi đỉnh"
+msgstr "Giữ cạnh bén giống được tính cho pháp tuyến chẻ mặc định, thay thế đặt một pháp tuyến có quyền lượng cho mỗi điểm đỉnh"
 
 msgid "Weighting Mode"
 msgstr "Chế Độ Quyền Lượng"
 
 msgid "Weighted vertex normal mode to use"
-msgstr "Dùng chế độ pháp tuyến đỉnh có quyền lượng nào"
+msgstr "Dùng chế độ pháp tuyến điểm đỉnh có quyền lượng nào"
 
 msgid "Face Area"
 msgstr "Diện Tích Mặt"
@@ -28958,7 +28958,7 @@ msgid "Use influence of face for weighting"
 msgstr "Sử dụng sự ảnh hưởng mặt cho đặt quyền lượng"
 
 msgid "Vertex group name for modifying the selected areas"
-msgstr "Tên nhóm đỉnh để chỉnh sửa khu vực được chọn"
+msgstr "Tên nhóm Điểm Đỉnh để chỉnh sửa khu vực được chọn"
 
 msgid "Corrective factor applied to faces' weights, 50 is neutral, lower values increase weight of weak faces, higher values increase weight of strong faces"
 msgstr "Hệ số chỉnh sửa được áp dụng cho quyền lượng của các mặt, 50 là không ảnh hưởng, giá tr nhỏ hơn tăng quyền lượng của mặt yếu, giá lớn hơn tăng quyền lượng của mặt khỏe"
@@ -32415,7 +32415,7 @@ msgid "Mesh Island"
 msgstr "Hòn Đảo Mạng Lưới"
 
 msgid "Vertex Neighbors"
-msgstr "Đỉnh Kề"
+msgstr "Điểm Đỉnh Kề"
 
 msgid "Named Attribute"
 msgstr "Đặc Điểm Có Tên"
@@ -32487,7 +32487,7 @@ msgid "Specify the distance between vertices"
 msgstr "Chỉ định khoảng cách giữa đỉnh"
 
 msgid "Specify the offset from one vertex to the next"
-msgstr "Chỉ định dịch từ một đỉnh đến đỉnh kế tiếp"
+msgstr "Chỉ định dịch từ một điểm đỉnh đến điểm đỉnh kế tiếp"
 
 msgid "End Points"
 msgstr "Điểm Cùng"
@@ -32502,7 +32502,7 @@ msgid "Mesh to Points"
 msgstr "Mạng Lưới sang Điểm"
 
 msgid "Create a point in the point cloud for each selected vertex"
-msgstr "Chế tạo một điểm trong mây điểm cho mỗi đỉnh được chọn"
+msgstr "Chế tạo một điểm trong mây điểm cho mỗi điểm đỉnh được chọn"
 
 msgid "Create a point in the point cloud for each selected edge"
 msgstr "Chế tạo một điểm trong mây điểm cho mỗi cạnh được chọn"
@@ -32860,7 +32860,7 @@ msgid "General type of the attribute"
 msgstr "Loại tổng quát của đặc điểm"
 
 msgid "The attribute is associated with the object geometry, and its value varies from vertex to vertex, or within the object volume"
-msgstr "Đặc điểm có liên quan với hình dạng vật thể, và giá trị của nó được biến đổi từ đỉnh đến đỉnh, hay phía trong thể tích vật thể"
+msgstr "Đặc điểm có liên quan với hình dạng vật thể, và giá trị của nó được biến đổi từ điểm đỉnh đến điểm đỉnh, hay phía trong thể tích vật thể"
 
 msgid "The attribute is associated with the object or mesh data-block itself, and its value is uniform"
 msgstr "Đặc điểm có liên quan với vật thể hay cục dữ liệu mạng lưới trực tiếp, và giá trị của nó đều đặn"
@@ -33415,10 +33415,10 @@ msgid "Vertex attribute to use for color"
 msgstr "Đặc điểm đỉnh để dùng cho tô màu"
 
 msgid "Vertex color layer"
-msgstr "Lớp màu đỉnh"
+msgstr "Lớp màu Điểm Đỉnh"
 
 msgid "Vertex group weight"
-msgstr "Quyền lượng nhóm đỉnh"
+msgstr "Quyền lượng nhóm Điểm Đỉnh"
 
 msgid "XYZ normal vector mapped to RGB colors"
 msgstr "Ánh xạ pháp tuyến XYZ sang màu RGB"
@@ -36070,7 +36070,7 @@ msgid "Move layer in the list, layers further down the list will overwrite data 
 msgstr "Di chuyển lớp trong danh sách, các lớp dưới trong danh sách sẽ thay thế dữ liệu từ các lớp cao hơn"
 
 msgid "Direction to move the active vertex group towards"
-msgstr "Hướng di chuyển đến cho nhóm đỉnh đang hoạt động"
+msgstr "Hướng di chuyển đến cho nhóm điểm đỉnh đang hoạt động"
 
 msgid "Remove an override layer to the archive"
 msgstr "Xóa một lớp thay thế vào kho chứa"
@@ -36167,7 +36167,7 @@ msgid "3D Markers to Mesh"
 msgstr "Ký Hiệu 3D Trên Mạng Lưới"
 
 msgid "Create vertex cloud using coordinates of reconstructed tracks"
-msgstr "Chế tạo mây đỉnh bằng tọa độ của các đường vết được xây dựng lại"
+msgstr "Chế tạo mây điểm đỉnh bằng tọa độ của các đường vết được xây dựng lại"
 
 msgid "Add or remove a Tracking Camera Intrinsics Preset"
 msgstr "Thêm hay xóa một Đặt Sẵn Bản Chất Máy Quay Phim Đuổi Theo"
@@ -37483,7 +37483,7 @@ msgid "Push/Pull"
 msgstr "Đẩy/Kéo"
 
 msgid "Vertex Crease"
-msgstr "Nhăn Đỉnh"
+msgstr "Nhăn Điểm Đỉnh"
 
 msgid "Bone Size"
 msgstr "Kích Cỡ Xương"
@@ -37929,7 +37929,7 @@ msgid "Add a new control point (linked to only selected end-curve one, if any)"
 msgstr "Thêm một điểm kiểm soát mới (chỉ được liên kết với điểm cuối đường cong được chọn, nếu có)"
 
 msgid "Location to add new vertex at"
-msgstr "Vị trí cho chế tạo đỉnh mới"
+msgstr "Vị trí cho chế tạo điểm đỉnh mới"
 
 msgctxt "Operator"
 msgid "Denoise Animation"
@@ -38237,7 +38237,7 @@ msgid "Export using ASCII file format, otherwise use binary"
 msgstr "Xuất dùng định dạng ASCII, nếu không dùng nhị phận"
 
 msgid "Export the active vertex color layer"
-msgstr "Xuất lớp màu đỉnh hoạt động"
+msgstr "Xuất lớp màu điểm đỉnh hoạt động"
 
 msgid "Apply Modifiers"
 msgstr "Áp Dụng Cụ Sửa Đổi"
@@ -38246,7 +38246,7 @@ msgid "Apply Modifiers to the exported mesh"
 msgstr "Áp dụng cuự sửa đổi với mạng lưới xuất"
 
 msgid "Export vertex normals"
-msgstr "Xuất pháp tuyến đỉnh"
+msgstr "Xuất pháp tuyến điểm đỉnh"
 
 msgid "Selection Only"
 msgstr "Chỉ Vật Chọn"
@@ -38600,7 +38600,7 @@ msgid "Include All Bone Influences"
 msgstr "Gồm Tất Cả Sự Ảnh Hưởng Của Xương"
 
 msgid "Allow >4 joint vertex influences. Models may appear incorrectly in many viewers"
-msgstr "Cho hơn 4 sự ảnh hưởng của đỉnh khớp. Mô hình có thể hiện không đúng trong nhiều phần mềm hiển thị"
+msgstr "Cho hơn 4 sự ảnh hưởng của điểm đỉnh khớp. Mô hình có thể hiện không đúng trong nhiều phần mềm hiển thị"
 
 msgid "Exports active actions and NLA tracks as glTF animations"
 msgstr "Xuất hành động hoạt động va làn NLH kiểu hoạt hình glTF"
@@ -38612,7 +38612,7 @@ msgid "Export cameras"
 msgstr "Xuất máy quay phim"
 
 msgid "Export vertex colors with meshes"
-msgstr "Xuất màu đỉnh với mạng lưới"
+msgstr "Xuất màu điểm đỉnh với mạng lưới"
 
 msgid "Copyright"
 msgstr "Bản Quyền"
@@ -38756,13 +38756,13 @@ msgid "Shape Key Normals"
 msgstr "Pháp Tuyến Mẫu Dạng"
 
 msgid "Export vertex normals with shape keys (morph targets)"
-msgstr "Xuất pháp tuyến đỉnh với dạng mẫu (mục đích biến dạng)"
+msgstr "Xuất pháp tuyến điểm đỉnh với dạng mẫu (mục đích biến dạng)"
 
 msgid "Shape Key Tangents"
 msgstr "Tiếp Tuyến Mẫu Dạng"
 
 msgid "Export vertex tangents with shape keys (morph targets)"
-msgstr "Xuất tiếp tuyến đỉnh với dạng mẫu (mục đích biến dạng)"
+msgstr "Xuất tiếp tuyến điểm đỉnh với dạng mẫu (mục đích biến dạng)"
 
 msgid "Group by NLA Track"
 msgstr "Nhom Hóa từng Lằn NLA"
@@ -38771,7 +38771,7 @@ msgid "When on, multiple actions become part of the same glTF animation if they'
 msgstr "Khi bật, nhiều hành động được gồm vào cùng hoạt hình glTF nếu được đẩy vào lằn NLA có cùng tên. Khi tắt, tất cả hành động hiện tại đang được chỉ định hiện tại được trở thành một hoạt hình glTF"
 
 msgid "Export vertex normals with meshes"
-msgstr "Xuất pháp tuyến đỉnh với mạng lưới"
+msgstr "Xuất pháp tuyến điểm đỉnh với mạng lưới"
 
 msgid "Skinning"
 msgstr "Da"
@@ -38783,7 +38783,7 @@ msgid "Tangents"
 msgstr "Tiếp Tuyến"
 
 msgid "Export vertex tangents with meshes"
-msgstr "Xuất tiếp tiếp đỉnh với mạng lưới"
+msgstr "Xuất tiếp tiếp điểm đỉnh với mạng lưới"
 
 msgid "Export UVs (texture coordinates) with meshes"
 msgstr "Xuất UV (tọa độ họa tiết) với mạn lưới"
@@ -38871,7 +38871,7 @@ msgid "Export Blender objects as OBJ groups"
 msgstr "Xuất vật thể Blender bằng nhóm OBJ"
 
 msgid "Keep Vertex Order"
-msgstr "Giữ Thứ Tự Đỉnh"
+msgstr "Giữ Thứ Tự Điểm Đỉnh"
 
 msgid "Write out an OBJ for each frame"
 msgstr "Lưu một tập tin OBJ cho mỗi bức ảnh"
@@ -38898,7 +38898,7 @@ msgid "Write Normals"
 msgstr "Lưu Pháp Tuyến"
 
 msgid "Export one normal per vertex and per face, to represent flat faces and sharp edges"
-msgstr "Xuất một pháp tuyến cho mỗi đỉnh và mặt, cho biểu diễn mặt bằng phẳng và cạnh bén"
+msgstr "Xuất một pháp tuyến cho mỗi điểm đỉnh và mặt, cho biểu diễn mặt bằng phẳng và cạnh bén"
 
 msgid "Write Nurbs"
 msgstr "Lưu NURBS"
@@ -38972,7 +38972,7 @@ msgid "Export MDD"
 msgstr "Xuất MD"
 
 msgid "Animated mesh to MDD vertex keyframe file"
-msgstr "Mạng Lưới hoạt hình thành tập tin MDD bức ảnh mẫu vật đỉnh"
+msgstr "Mạng Lưới hoạt hình thành tập tin MDD bức ảnh mẫu vật điểm đỉnh"
 
 msgid "Frames Per Second"
 msgstr "Bức Ảnh/Giây"
@@ -40135,10 +40135,10 @@ msgstr "Trở lại chế độ trước"
 
 msgctxt "Operator"
 msgid "Extract Palette from Vertex Color"
-msgstr "Rút Bảng Màu từ Màu Đỉnh"
+msgstr "Rút Bảng Màu từ Màu Điểm Đỉnh"
 
 msgid "Extract all colors used in Grease Pencil Vertex and create a Palette"
-msgstr "Rút ra tất cả màu được dùng trong Đỉnh Bút Sáp và tạo một Bảng Màu"
+msgstr "Rút ra tất cả màu được dùng trong Điểm Đỉnh Bút Sáp và tạo một Bảng Màu"
 
 msgid "Convert only selected strokes"
 msgstr "Biến đổi các nét cũ được chọn"
@@ -40626,10 +40626,10 @@ msgstr "Đặt vật liệu hoạt động"
 
 msgctxt "Operator"
 msgid "Convert Stroke Materials to Vertex Color"
-msgstr "Biến Đổi Vật Liệu Nét thành Màu Đỉnh"
+msgstr "Biến Đổi Vật Liệu Nét thành Màu Điểm Đỉnh"
 
 msgid "Replace materials in strokes with Vertex Color"
-msgstr "Thay thế vật liệu trong các nét bằng Màu Đỉnh"
+msgstr "Thay thế vật liệu trong các nét bằng Màu Điểm Đỉnh"
 
 msgid "Create Palette"
 msgstr "Chế Tạo Bảng Màu"
@@ -40827,7 +40827,7 @@ msgid "Entire Strokes"
 msgstr "Nét Toàn Bộ"
 
 msgid "Select entire strokes instead of just the nearest stroke vertex"
-msgstr "Chọn toàn bộ nét thay thế chỉ chọn đỉnh nét gần nhất"
+msgstr "Chọn toàn bộ nét thay thế chỉ chọn điểm đỉnh nét gần nhất"
 
 msgid "Mouse location"
 msgstr "Vị trí chuột"
@@ -40924,10 +40924,10 @@ msgstr "Ngẫu nhiên chọn những điểm cho các nét chưa chọn"
 
 msgctxt "Operator"
 msgid "Select Vertex Color"
-msgstr "Chọn Màu Đỉnh"
+msgstr "Chọn Màu Điểm Đỉnh"
 
 msgid "Select all points with similar vertex color of current selected"
-msgstr "Chọn hết điểm có cùng màu đỉnh với được chọn hiện tại"
+msgstr "Chọn hết điểm có cùng màu điểm đỉnh với được chọn hiện tại"
 
 msgid "Tolerance of the selection. Higher values select a wider range of similar colors"
 msgstr "Sự chênh lệch của sự lửa chọn. Giá trị càng cao được chọn phạm vi màu càng rộng"
@@ -41178,16 +41178,16 @@ msgstr "Đơn vị hóa độ đục của nét bằng cho hết điểm cùng g
 
 msgctxt "Operator"
 msgid "Reset Vertex Color"
-msgstr "Đặt Lại Màu Đỉnh"
+msgstr "Đặt Lại Màu Điểm Đỉnh"
 
 msgid "Reset vertex color for all or selected strokes"
-msgstr "Đặt lại màu đỉnh cho hết nét hoặc các nét đơực chọn"
+msgstr "Đặt lại màu điểm đỉnh cho hết nét hoặc các nét đơực chọn"
 
 msgid "Reset Vertex Color to Stroke only"
-msgstr "Đặt Lại Màu Đỉnh thành chỉ Nét"
+msgstr "Đặt Lại Màu Điểm Đỉnh thành chỉ Nét"
 
 msgid "Reset Vertex Color to Fill only"
-msgstr "Đặt Lại Màu Đỉnh thành chỉ Tô Đầy"
+msgstr "Đặt Lại Màu Điểm Đỉnh thành chỉ Tô Đầy"
 
 msgid "Reset Vertex Color to Stroke and Fill"
 msgstr "Đặt Lại Màu Đỉh thành chỉ Nét và Tô Đầy"
@@ -41368,31 +41368,31 @@ msgstr "Mở khóa hết lớp Bút Sáp cho có thể chỉnh sửa chúng nó"
 
 msgctxt "Operator"
 msgid "Vertex Paint Brightness/Contrast"
-msgstr "Độ Sáng/Chênh Lệch Nước Sơn Đỉnh"
+msgstr "Độ Sáng/Chênh Lệch Nước Sơn Điểm Đỉnh"
 
 msgid "Adjust vertex color brightness/contrast"
-msgstr "Chỉnh độ sáng/chênh lệch màu đỉnh"
+msgstr "Chỉnh độ sáng/chênh lệch màu điểm đỉnh"
 
 msgctxt "Operator"
 msgid "Vertex Paint Hue Saturation Value"
-msgstr "Giá Trị Độ Tươi Màu Sắc Sơn Đỉnh"
+msgstr "Giá Trị Độ Tươi Màu Sắc Sơn Điểm Đỉnh"
 
 msgid "Adjust vertex color HSV values"
-msgstr "Chỉnh giá trị đỉnh màu HSV"
+msgstr "Chỉnh giá trị điểm đỉnh màu HSV"
 
 msgctxt "Operator"
 msgid "Vertex Paint Invert"
-msgstr "Đảo Nghịch Sơn Đỉnh"
+msgstr "Đảo Nghịch Sơn Điểm Đỉnh"
 
 msgid "Invert RGB values"
 msgstr "Đảo nghịch giá trị RGB"
 
 msgctxt "Operator"
 msgid "Vertex Paint Levels"
-msgstr "Mức Sơn Đỉnh"
+msgstr "Mức Sơn Điểm Đỉnh"
 
 msgid "Adjust levels of vertex colors"
-msgstr "Chỉnh mức của màu đỉnh"
+msgstr "Chỉnh mức của màu điểm đỉnh"
 
 msgid "Value to multiply colors by"
 msgstr "Giá trị cho nhân với màu"
@@ -41402,45 +41402,45 @@ msgstr "Giá trị cho cộng với màu"
 
 msgctxt "Operator"
 msgid "Vertex Paint Set Color"
-msgstr "Đặt Màu Sơn Đỉnh"
+msgstr "Đặt Màu Sơn Điểm Đỉnh"
 
 msgid "Set active color to all selected vertex"
-msgstr "Đặt màu hoạt động đến hết đỉnh được chọn"
+msgstr "Đặt màu hoạt động đến hết điểm đỉnh được chọn"
 
 msgctxt "Operator"
 msgid "Assign to Vertex Group"
-msgstr "Chỉ Đỉnh Vào Nhóm Đỉnh"
+msgstr "Chỉ Điểm Đỉnh Vào Nhóm Điểm Đỉnh"
 
 msgid "Assign the selected vertices to the active vertex group"
-msgstr "Chỉ định các đỉnh được chọn vào nhóm đỉnh hoạt động"
+msgstr "Chỉ định các điểm đỉnh được chọn vào nhóm điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Deselect Vertex Group"
-msgstr "Thả Nhóm Đỉnh"
+msgstr "Thả Nhóm Điểm Đỉnh"
 
 msgid "Deselect all selected vertices assigned to the active vertex group"
-msgstr "Thả hết đỉnh được chọn mà được chỉ định đến nhóm đỉnh hoạt động"
+msgstr "Thả hết điểm đỉnh được chọn mà được chỉ định đến nhóm điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Invert Vertex Group"
-msgstr "Đảo Nghịch Nhóm Đỉnh"
+msgstr "Đảo Nghịch Nhóm Điểm Đỉnh"
 
 msgid "Invert weights to the active vertex group"
-msgstr "Đảo nghịch quyền lượng đến nhóm đỉnh hoạt động"
+msgstr "Đảo nghịch quyền lượng đến nhóm điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Normalize Vertex Group"
-msgstr "Đơn Vị Hóa Nhóm Đỉnh"
+msgstr "Đơn Vị Hóa Nhóm Điểm Đỉnh"
 
 msgid "Normalize weights to the active vertex group"
-msgstr "Đơn vị hóa quyền lượng đến nhóm đỉnh hoạt động"
+msgstr "Đơn vị hóa quyền lượng đến nhóm điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Normalize All Vertex Group"
-msgstr "Đơn Vị Hóa Hết Nhóm Đỉnh"
+msgstr "Đơn Vị Hóa Hết Nhóm Điểm Đỉnh"
 
 msgid "Normalize all weights of all vertex groups, so that for each vertex, the sum of all weights is 1.0"
-msgstr "Đơn vị hóa hết quyền lượng của hết nhóm đỉnh; cho mỗi đỉnh, tổng cộng hết quyền lượng = 1.0"
+msgstr "Đơn vị hóa hết quyền lượng của hết nhóm điểm đỉnh; cho mỗi điểm đỉnh, tổng cộng hết quyền lượng = 1.0"
 
 msgid "Lock Active"
 msgstr "Khóa Hoạt Động"
@@ -41450,38 +41450,38 @@ msgstr "Giữ các giá trị của nhóm đang hoạt động khi đơn vị h�
 
 msgctxt "Operator"
 msgid "Remove from Vertex Group"
-msgstr "Xóa từ Nhóm Đỉnh"
+msgstr "Xóa từ Nhóm Điểm Đỉnh"
 
 msgid "Remove the selected vertices from active or all vertex group(s)"
-msgstr "Xóa các đỉnh được chọn từ nhóm đỉnh hoạt động hay hết nhóm đỉnh"
+msgstr "Xóa các điểm đỉnh được chọn từ nhóm điểm đỉnh hoạt động hay hết nhóm điểm đỉnh"
 
 msgctxt "Operator"
 msgid "Select Vertex Group"
-msgstr "Chọn Nhóm Đỉnh"
+msgstr "Chọn Nhóm Điểm Đỉnh"
 
 msgid "Select all the vertices assigned to the active vertex group"
-msgstr "Chọn hết đỉnh chỉ định vào nhóm đỉnh hoạt động"
+msgstr "Chọn hết điểm đỉnh chỉ định vào nhóm điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Smooth Vertex Group"
-msgstr "Mịn Hóa Nhóm Đỉnh"
+msgstr "Mịn Hóa Nhóm Điểm Đỉnh"
 
 msgid "Smooth weights to the active vertex group"
-msgstr "Mịn hóa quyền lượng đến nhóm đỉnh hoạt động"
+msgstr "Mịn hóa quyền lượng đến nhóm điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Stroke Vertex Paint"
-msgstr "Sơn Đỉnh Nét"
+msgstr "Sơn Điểm Đỉnh Nét"
 
 msgid "Paint stroke points with a color"
 msgstr "Sơn nét điểm bằng một màu"
 
 msgctxt "Operator"
 msgid "Strokes Vertex Mode Toggle"
-msgstr "Bật/Tắt Chế Đồ Đỉnh Nét"
+msgstr "Bật/Tắt Chế Đồ Điểm Đỉnh Nét"
 
 msgid "Enter/Exit vertex paint mode for Grease Pencil strokes"
-msgstr "Vào/Thoát chế độ sơn đỉnh cho các nét Bút Sáp"
+msgstr "Vào/Thoát chế độ sơn điểm đỉnh cho các nét Bút Sáp"
 
 msgctxt "Operator"
 msgid "Stroke Weight Paint"
@@ -42633,7 +42633,7 @@ msgid "Log Level"
 msgstr "Mức Log"
 
 msgid "The glTF format requires discontinuous normals, UVs, and other vertex attributes to be stored as separate vertices, as required for rendering on typical graphics hardware. This option attempts to combine co-located vertices where possible. Currently cannot combine verts with different normals"
-msgstr "Định dạng glTF yêu cầu những pháp tuyến không liên tiếp, tọa độ UV, và đặc trưng điểm khác được chứa bởi đỉnh riêng biệt, theo như cầu của phần cứng đồ họa bình thường. Tùy chọn này thử gồm lại đỉnh ở cùng chỗ. Hiện tại chưa được gồm đỉnh có pháp tuyến khác nhau"
+msgstr "Định dạng glTF yêu cầu những pháp tuyến không liên tiếp, tọa độ UV, và đặc trưng điểm khác được chứa bởi điểm đỉnh riêng biệt, theo như cầu của phần cứng đồ họa bình thường. Tùy chọn này thử gồm lại điểm đỉnh ở cùng chỗ. Hiện tại chưa được gồm điểm đỉnh có pháp tuyến khác nhau"
 
 msgctxt "Operator"
 msgid "Import OBJ"
@@ -42655,7 +42655,7 @@ msgid "Keep Vert Order"
 msgstr "Giữ thứ tự đỉnh"
 
 msgid "Keep vertex order from file"
-msgstr "Giữ thứ tự đỉnh từ tập tin"
+msgstr "Giữ thứ tự điểm đỉnh từ tập tin"
 
 msgid "Import lines and faces with 2 verts as edge"
 msgstr "Nhập các đường và mặt có 2 đỉnh làm cạnh"
@@ -42664,7 +42664,7 @@ msgid "Poly Groups"
 msgstr "Nhóm Đa Giác"
 
 msgid "Import OBJ groups as vertex groups"
-msgstr "Nhập nhóm OBJ thành nhóm đỉnh"
+msgstr "Nhập nhóm OBJ thành nhóm điểm đỉnh"
 
 msgid "Search subdirs for any associated images (Warning, may be slow)"
 msgstr "Tìm ảnh liên quan trong thư mục phụ (Cảnh báo, có thể rất chậm)"
@@ -42690,7 +42690,7 @@ msgid "Import MDD"
 msgstr "Nhập MDD"
 
 msgid "Import MDD vertex keyframe file to shape keys"
-msgstr "Nhập tập tin bức ảnh mẫu đỉnh MDD vào mẫu dạng"
+msgstr "Nhập tập tin bức ảnh mẫu điểm đỉnh MDD vào mẫu dạng"
 
 msgid "Start frame for inserting animation"
 msgstr "Sô bức ảnh cho chèn họạt hình"
@@ -42778,7 +42778,7 @@ msgid "Select mirrored lattice points"
 msgstr "Chọn điểm rào lưới được gương lại"
 
 msgid "Select vertex directly linked to already selected ones"
-msgstr "Chọn đỉnh được kết nối trực tiếp với các đỉnh được chọn"
+msgstr "Chọn điểm đỉnh được kết nối trực tiếp với các điểm đỉnh được chọn"
 
 msgid "Randomly select UVW control points"
 msgstr "Ngẫu nhiên chọn điểm kiểm soát UVW"
@@ -42875,23 +42875,23 @@ msgstr "Chọn ký hiện tại và phía trái/phải của bức ảnh hiện 
 
 msgctxt "Operator"
 msgid "Add Feather Vertex"
-msgstr "Thêm Đỉnh Phe Phẩy"
+msgstr "Thêm Điểm Đỉnh Phe Phẩy"
 
 msgid "Add vertex to feather"
-msgstr "Thêm đỉnh cho phe phẩy"
+msgstr "Thêm điểm đỉnh cho phe phẩy"
 
 msgid "Location of vertex in normalized space"
-msgstr "Vị trí của đỉnh trong không gian đơn vị hóa"
+msgstr "Vị trí của điểm đỉnh trong không gian đơn vị hóa"
 
 msgctxt "Operator"
 msgid "Add Feather Vertex and Slide"
-msgstr "Thêm Đỉnh Phe Phẩy Và Trượt"
+msgstr "Thêm Điểm Đỉnh Phe Phẩy Và Trượt"
 
 msgid "Add new vertex to feather and slide it"
-msgstr "Thêm đỉnh mới cho phe phẩy và trượt nó"
+msgstr "Thêm điểm đỉnh mới cho phe phẩy và trượt nó"
 
 msgid "Add Feather Vertex"
-msgstr "Thêm Đỉnh Phe Phẩy"
+msgstr "Thêm Điểm Đỉnh Phe Phẩy"
 
 msgid "Slide Point"
 msgstr "Điểm Trượt"
@@ -42901,20 +42901,20 @@ msgstr "Điểm kiểm soát trượt"
 
 msgctxt "Operator"
 msgid "Add Vertex"
-msgstr "Thêm Đỉnh"
+msgstr "Thêm Điểm Đỉnh"
 
 msgid "Add vertex to active spline"
-msgstr "Thêm đỉnh cho mẫu cong hoạt động"
+msgstr "Thêm điểm đỉnh cho mẫu cong hoạt động"
 
 msgctxt "Operator"
 msgid "Add Vertex and Slide"
-msgstr "Thêm Đỉnh Và Trượt"
+msgstr "Thêm Điểm Đỉnh Và Trượt"
 
 msgid "Add new vertex and slide it"
-msgstr "Thêm đỉnh mới và trượt nó"
+msgstr "Thêm điểm đỉnh mới và trượt nó"
 
 msgid "Add Vertex"
-msgstr "Thêm Đỉnh"
+msgstr "Thêm Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Copy Splines"
@@ -43089,13 +43089,13 @@ msgid "Slide New Point"
 msgstr "Trược Điểm Mới"
 
 msgid "Newly created vertex is being slid"
-msgstr "Đỉnh mới được chế tạo đang trượt"
+msgstr "Điểm đỉnh mới được chế tạo đang trượt"
 
 msgid "Slide Feather"
 msgstr "Trược Phe Phẩy"
 
 msgid "First try to slide feather instead of vertex"
-msgstr "Trước thử trượt phe phẩy thay thế đỉnh"
+msgstr "Trước thử trượt phe phẩy thay thế điểm đỉnh"
 
 msgctxt "Operator"
 msgid "Slide Spline Curvature"
@@ -43202,13 +43202,13 @@ msgid "Averaging method"
 msgstr "Phương Pháp Tính Trung Bình"
 
 msgid "Take average of vertex normals"
-msgstr "Tính trung bình của pháp tuyến đỉnh"
+msgstr "Tính trung bình của pháp tuyến điểm đỉnh"
 
 msgid "Set all vertex normals by face area"
-msgstr "Đặt hết pháp tuyến đỉnh bằng diện tích mặt"
+msgstr "Đặt hết pháp tuyến điểm đỉnh bằng diện tích mặt"
 
 msgid "Set all vertex normals by corner angle"
-msgstr "Đặt hết pháp tuyến đỉnh bằng góc của góc giác"
+msgstr "Đặt hết pháp tuyến điểm đỉnh bằng góc của góc giác"
 
 msgid "Weight applied per face"
 msgstr "Quyền lượng được áp dụng mỗi mặt"
@@ -43383,7 +43383,7 @@ msgid "Reverse Colors"
 msgstr "Đảo Nghịch Màu"
 
 msgid "Flip direction of vertex colors inside faces"
-msgstr "Lật ngược hướng của màu đỉnh trong các mặt"
+msgstr "Lật ngược hướng của màu điểm đỉnh trong các mặt"
 
 msgctxt "Operator"
 msgid "Rotate Colors"
@@ -43472,21 +43472,21 @@ msgid "Clear Sculpt Mask Data"
 msgstr "Xóa Dữ Liệu Mặt Nạ Khắc"
 
 msgid "Clear vertex sculpt masking data from the mesh"
-msgstr "Xóa dữ liệu mặt nạ khắc đỉnh từ mạng lưới"
+msgstr "Xóa dữ liệu mặt nạ khắc điểm đỉnh từ mạng lưới"
 
 msgctxt "Operator"
 msgid "Add Skin Data"
 msgstr "Thêm Dữ Liệu Da"
 
 msgid "Add a vertex skin layer"
-msgstr "Thêm một lớp da đỉnh"
+msgstr "Thêm một lớp da điểm đỉnh"
 
 msgctxt "Operator"
 msgid "Clear Skin Data"
 msgstr "Xóa Dữ Liệu Da"
 
 msgid "Clear vertex skin layer"
-msgstr "Xóa lớp da đỉnh"
+msgstr "Xóa lớp da điểm đỉnh"
 
 msgctxt "Operator"
 msgid "Decimate Geometry"
@@ -43496,7 +43496,7 @@ msgid "Simplify geometry by collapsing edges"
 msgstr "Đơn vị hóa hình dạng bằng tóp cạnh"
 
 msgid "Use active vertex group as an influence"
-msgstr "Cho nhóm đỉnh hoạt động để ảnh hưởng"
+msgstr "Cho nhóm điểm đỉnh hoạt động để ảnh hưởng"
 
 msgid "Delete selected vertices, edges or faces"
 msgstr "Xoá đỉnh, cạnh, hay mặt được chọn"
@@ -43859,7 +43859,7 @@ msgid "Display faces flat"
 msgstr "Hiển thị các mặt bằng phẳng"
 
 msgid "Display faces smooth (using vertex normals)"
-msgstr "Hiển thị mặt kiểu mịn (dùng pháp tuyến đỉnh)"
+msgstr "Hiển thị mặt kiểu mịn (dùng pháp tuyến điểm đỉnh)"
 
 msgctxt "Operator"
 msgid "Fill"
@@ -44244,7 +44244,7 @@ msgid "Recalculate Normals"
 msgstr "Tính Lại Pháp Tuyến"
 
 msgid "Make face and vertex normals point either outside or inside the mesh"
-msgstr "Làm pháp tuyến của mặt và đỉnh chỉ ra ngaòi hay chỉ vào trong mạng lưới"
+msgstr "Làm pháp tuyến của mặt và điểm đỉnh chỉ ra ngaòi hay chỉ vào trong mạng lưới"
 
 msgctxt "Operator"
 msgid "Normals Vector Tools"
@@ -44323,7 +44323,7 @@ msgid "Create a new mesh object from the current paint mask"
 msgstr "Chế tạo một vật thể mạng lưới từ mặt nạ hiện tại"
 
 msgid "Minimum mask value to consider the vertex valid to extract a face from the original mesh"
-msgstr "Giá trị mặt nạ cực tiểu để chấp nhận đỉnh là hợp lệ cho rút được một mặt từ mạng lưới ban đầu"
+msgstr "Giá trị mặt nạ cực tiểu để chấp nhận điểm đỉnh là hợp lệ cho rút được một mặt từ mạng lưới ban đầu"
 
 msgctxt "Operator"
 msgid "Mask Slice"
@@ -44806,7 +44806,7 @@ msgid "Rip"
 msgstr "Xé"
 
 msgid "Disconnect vertex or edges from connected geometry"
-msgstr "Ngắt kết nối đỉnh hay cạnh từ hình dạng kết nối"
+msgstr "Ngắt kết nối điểm đỉnh hay cạnh từ hình dạng kết nối"
 
 msgid "Fill the ripped region"
 msgstr "Đầy lại vùng được xé"
@@ -44842,17 +44842,17 @@ msgstr "Lần Quay"
 
 msgctxt "Operator"
 msgid "Add Sculpt Vertex Color"
-msgstr "Thêm Màu Đỉnh Khắc"
+msgstr "Thêm Màu Điểm Đỉnh Khắc"
 
 msgid "Add vertex color layer"
-msgstr "Thêm lớp màu đỉnh"
+msgstr "Thêm lớp màu điểm đỉnh"
 
 msgctxt "Operator"
 msgid "Remove Sculpt Vertex Color"
-msgstr "Xóa Màu Đỉnh Khắc"
+msgstr "Xóa Màu Điểm Đỉnh Khắc"
 
 msgid "Remove vertex color layer"
-msgstr "Xóa lớp màu đỉnh"
+msgstr "Xóa lớp màu điểm đỉnh"
 
 msgid "(De)select all vertices, edges or faces"
 msgstr "Thả/chọn hết đỉnh, cạnh, hay mặt"
@@ -44865,7 +44865,7 @@ msgid "Select all data in the mesh on a single axis"
 msgstr "Chọn hết dữ liệu trong mạng lưới trên một trục"
 
 msgid "Select the axis to compare each vertex on"
-msgstr "Chọn trục để so sánh các đỉnh với nó"
+msgstr "Chọn trục để so sánh các điểm đỉnh với nó"
 
 msgid "Axis Mode"
 msgstr "Chế Độ Trục"
@@ -44974,7 +44974,7 @@ msgid "Change selection mode"
 msgstr "Đổi chế độ sự lựa chọn"
 
 msgid "Vertex selection mode"
-msgstr "Chế độ sự lựa chọn đỉnh"
+msgstr "Chế độ sự lựa chọn Điểm Đỉnh"
 
 msgid "Edge selection mode"
 msgstr "Chế độ sự lựa chọn cạnh"
@@ -45021,7 +45021,7 @@ msgid "Wire edges"
 msgstr "Cạnh sợi dây"
 
 msgid "Deselect every Nth element starting from the active vertex, edge or face"
-msgstr "Thả mỗi phần tử thứ N bắt đầu từ đỉnh, cạnh, hay mặt hoạt động"
+msgstr "Thả mỗi phần tử thứ N bắt đầu từ điểm đỉnh, cạnh, hay mặt hoạt động"
 
 msgctxt "Operator"
 msgid "Select Previous Element"
@@ -45100,7 +45100,7 @@ msgid "Shape Propagate"
 msgstr "Truyền Dẫn Mẫu Dạng"
 
 msgid "Apply selected vertex locations to all other shape keys"
-msgstr "Áp dụng vị trí của đỉnh được chọn đến tất cả mẫu dạng khác"
+msgstr "Áp dụng vị trí của điểm đỉnh được chọn đến tất cả mẫu dạng khác"
 
 msgid "Edge Tag"
 msgstr "Nhãn Cạnh"
@@ -45153,7 +45153,7 @@ msgid "Smooth Normals Vectors"
 msgstr "Mịn Hóa Vectơ Pháp Tuyến"
 
 msgid "Smooth custom normals based on adjacent vertex normals"
-msgstr "Mịn hóa pháp tuyến tùy chọn tùy pháp tuyến của đỉnh kề bên"
+msgstr "Mịn hóa pháp tuyến tùy chọn tùy pháp tuyến của điểm đỉnh kề bên"
 
 msgid "Specifies weight of smooth vs original normal"
 msgstr "Cho xác định quyền lượng của pháp tuyến mịn hoá đối với pháp tuyến ban đầu"
@@ -45312,7 +45312,7 @@ msgid "Snap to Symmetry"
 msgstr "Hút Dính Đến Đối Xứng"
 
 msgid "Snap vertex pairs to their mirrored locations"
-msgstr "Hút dính đỉnh đôi đến vị trí gương lại"
+msgstr "Hút dính điểm đỉnh đôi đến vị trí gương lại"
 
 msgid "Mix factor of the locations of the vertices"
 msgstr "Hệ số pha trộn vị trí của các đỉnh"
@@ -45370,7 +45370,7 @@ msgstr "Quay tọa độ UV ở trong mặt"
 
 msgctxt "Operator"
 msgid "Vertex Connect"
-msgstr "Kết Nối Đỉnh"
+msgstr "Kết Nối Điểm Đỉnh"
 
 msgid "Connect selected vertices of faces, splitting the face"
 msgstr "Kết nối các đỉnh được chọn của mặt, cho chẻ mặt"
@@ -45391,18 +45391,18 @@ msgstr "Chia các mặt không mặt phẳng hơn ngưỡng góc được xác �
 
 msgctxt "Operator"
 msgid "Vertex Connect Path"
-msgstr "Đường Kết Nối Đỉnh"
+msgstr "Đường Kết Nối Điểm Đỉnh"
 
 msgid "Connect vertices by their selection order, creating edges, splitting faces"
 msgstr "Nối 2 đỉnh của mặt bằng thứ tự được chọn, chế tạo cạnh, và chẻ mặt"
 
 msgctxt "Operator"
 msgid "Add Vertex Color"
-msgstr "Thêm Màu Đỉnh"
+msgstr "Thêm Màu Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Remove Vertex Color"
-msgstr "Xóa Màu Đỉnh"
+msgstr "Xóa Màu Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Smooth Vertices"
@@ -46621,7 +46621,7 @@ msgid "Merge UV's"
 msgstr "Gồm UV"
 
 msgid "Merge UV coordinates that share a vertex to account for imprecision in some modifiers"
-msgstr "Gồm những tọa độ UV đang chia sẻ cùng đỉnh để ứng phó cho thiếu chính xác của vài cụ sửa đổi"
+msgstr "Gồm những tọa độ UV đang chia sẻ cùng điểm đỉnh để ứng phó cho thiếu chính xác của vài cụ sửa đổi"
 
 msgid "Type of object to convert to"
 msgstr "Biến đổi thành loại vật nào"
@@ -46678,7 +46678,7 @@ msgid "Which data to transfer"
 msgstr "Truyền dữ liệu nào"
 
 msgid "Vertex Group(s)"
-msgstr "(Các) Nhóm Đỉnh"
+msgstr "(Các) Nhóm Điểm Đỉnh"
 
 msgid "Subdivision Crease"
 msgstr "Nhăn Phân Hóa"
@@ -47550,7 +47550,7 @@ msgid "Multires Reshape"
 msgstr "Đa Phân Giải Dạng Lại"
 
 msgid "Copy vertex coordinates from other object"
-msgstr "Chép tọa độ đỉnh từ vật thể khác"
+msgstr "Chép tọa độ điểm đỉnh từ vật thể khác"
 
 msgctxt "Operator"
 msgid "Multires Subdivide"
@@ -47706,13 +47706,13 @@ msgid "Lattice Deform"
 msgstr "Méo Hóa Lưới Rào"
 
 msgid "Vertex (Triangle)"
-msgstr "Đỉnh (Tam Giác)"
+msgstr "Điểm Đỉnh (Tam Giác)"
 
 msgid "X Mirror"
 msgstr "Gương X"
 
 msgid "Apply weights symmetrically along X axis, for Envelope/Automatic vertex groups creation"
-msgstr "Áp dụng quyền lượng dùng đối xứng qua trục X, cho chế tạo nhóm đỉnh Bao Bì/Tự Động"
+msgstr "Áp dụng quyền lượng dùng đối xứng qua trục X, cho chế tạo nhóm điểm đỉnh Bao Bì/Tự Động"
 
 msgctxt "Operator"
 msgid "Add Particle System Slot"
@@ -48120,7 +48120,7 @@ msgid "Render and display faces uniform, using Face Normals"
 msgstr "Kết xuất và hiển thị các mặt đều, bằng sử dụng Pháp Tuyến Mặt"
 
 msgid "Render and display faces smooth, using interpolated Vertex Normals"
-msgstr "Kết xuất và hiển thị các mặt mịn, suy nội Pháp Tuyến Đỉnh"
+msgstr "Kết xuất và hiển thị các mặt mịn, suy nội Pháp Tuyến Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Add Effect"
@@ -48316,7 +48316,7 @@ msgid "Clamp Offset"
 msgstr "Kẹp Lại Dịch"
 
 msgid "Clamp the transformation to the distance each vertex moves in the original shape"
-msgstr "Kẹp lại biến hóa trong khoảng cách mỗi đỉnh có thể di chuyển trong dạng ban đầu"
+msgstr "Kẹp lại biến hóa trong khoảng cách mỗi điểm đỉnh có thể di chuyển trong dạng ban đầu"
 
 msgctxt "Operator"
 msgid "Skin Armature Create"
@@ -48442,7 +48442,7 @@ msgid "Apply Properties"
 msgstr "Áp Dụng Đặc Tính"
 
 msgid "Modify properties such as curve vertex radius, font size and bone envelope"
-msgstr "Chỉnh đặc tính như bán kính của đỉnh đường cong, kích thước phông, và bao bì xương"
+msgstr "Chỉnh đặc tính như bán kính của điểm đỉnh đường cong, kích thước phông, và bao bì xương"
 
 msgctxt "Operator"
 msgid "Interactive Light Track to Cursor"
@@ -48491,24 +48491,24 @@ msgstr "Xoá giá trị biến hóa sau đổi sang lệch lạc"
 
 msgctxt "Operator"
 msgid "Add Vertex Group"
-msgstr "Thêm Nhóm Đỉnh"
+msgstr "Thêm Nhóm Điểm Đỉnh"
 
 msgid "Add a new vertex group to the active object"
-msgstr "Thêm một nhóm đỉnh cho vật thể hoạt động"
+msgstr "Thêm một nhóm điểm đỉnh cho vật thể hoạt động"
 
 msgctxt "Operator"
 msgid "Assign to New Group"
 msgstr "Chỉ Định đến Nhóm Đỉnh Mới"
 
 msgid "Assign the selected vertices to a new vertex group"
-msgstr "Chỉ định các đỉnh được chọn thành lập một nhóm đỉnh mới"
+msgstr "Chỉ định các điểm đỉnh được chọn thành lập một nhóm điểm đỉnh mới"
 
 msgctxt "Operator"
 msgid "Clean Vertex Group Weights"
-msgstr "Lạm Sạch Quyền Lượng Nhóm Đỉnh"
+msgstr "Lạm Sạch Quyền Lượng Nhóm Điểm Đỉnh"
 
 msgid "Remove vertex group assignments which are not required"
-msgstr "Xóa chỉ định nhóm đỉnh thì không cần thiết"
+msgstr "Xóa chỉ định nhóm điểm đỉnh thì không cần thiết"
 
 msgid "Subset"
 msgstr "Tập Phụ"
@@ -48527,21 +48527,21 @@ msgstr "Xóa các đỉnh có quyền lượng thấp hơn hay bằng giới h�
 
 msgctxt "Operator"
 msgid "Copy Vertex Group"
-msgstr "Chép Nhóm Đỉnh"
+msgstr "Chép Nhóm Điểm Đỉnh"
 
 msgid "Make a copy of the active vertex group"
-msgstr "Chép lại nhóm đỉnh hoạt động"
+msgstr "Chép lại nhóm điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Copy Vertex Group to Selected"
-msgstr "Chép Nhóm Đỉnh Đến Được Chọn"
+msgstr "Chép Nhóm Điểm Đỉnh Đến Được Chọn"
 
 msgid "Replace vertex groups of selected objects by vertex groups of active object"
-msgstr "Thay thế cho các nhóm đỉnh của vật thể được chọn bằng nhóm đỉnh của vật thể hoạt động"
+msgstr "Thay thế cho các nhóm điểm đỉnh của vật thể được chọn bằng nhóm điểm đỉnh của vật thể hoạt động"
 
 msgctxt "Operator"
 msgid "Fix Vertex Group Deform"
-msgstr "Chỉnh Méo Hóa Nhóm Đỉnh"
+msgstr "Chỉnh Méo Hóa Nhóm Điểm Đỉnh"
 
 msgid "Modify the position of selected vertices by changing only their respective groups' weights (this tool may be slow for many vertices)"
 msgstr "Chỉnh vị trí của các đỉnh được chọn bằng chỉ đổi quyền lượng nhóm của chúng nó (có lẽ dụng cụ này chậm nếu có nhiều đỉnh)"
@@ -48559,7 +48559,7 @@ msgid "The distance moved can be changed by this multiplier"
 msgstr "Khoảng cách di chuyển có thể được đổi bằng số nhân này"
 
 msgid "Invert active vertex group's weights"
-msgstr "Đảo nghịch quyền lượng của nhóm đỉnh hoạt động"
+msgstr "Đảo nghịch quyền lượng của nhóm điểm đỉnh hoạt động"
 
 msgid "Add Weights"
 msgstr "Thêm Quyền Lượng"
@@ -48575,10 +48575,10 @@ msgstr "Xóa đỉnh từ các nhóm có quyền lượng bằng không sau đ�
 
 msgctxt "Operator"
 msgid "Vertex Group Levels"
-msgstr "Tầng Nhóm Đỉnh"
+msgstr "Tầng Nhóm Điểm Đỉnh"
 
 msgid "Add some offset and multiply with some gain the weights of the active vertex group"
-msgstr "Cộng chút dịch và nhân với chút tăng lượng cho quyền lượng của nhóm đỉnh hoạt động"
+msgstr "Cộng chút dịch và nhân với chút tăng lượng cho quyền lượng của nhóm điểm đỉnh hoạt động"
 
 msgid "Value to multiply weights by"
 msgstr "Giá trị để nhân quyền lượng"
@@ -48588,47 +48588,47 @@ msgstr "Giá trị để cộng với quyền lượng"
 
 msgctxt "Operator"
 msgid "Limit Number of Weights per Vertex"
-msgstr "Hạn chế Số Lượng Quyền cho mỗi Đỉnh"
+msgstr "Hạn chế Số Lượng Quyền cho mỗi Điểm Đỉnh"
 
 msgid "Limit deform weights associated with a vertex to a specified number by removing lowest weights"
-msgstr "Hạn chế quyền lượng méo hóa liên quan với một đỉnh "
+msgstr "Hạn chế quyền lượng méo hóa liên quan với một điểm đỉnh "
 
 msgid "Maximum number of deform weights"
 msgstr "Số lượng quyền lượng méo hóa tối đa"
 
 msgctxt "Operator"
 msgid "Change the Lock On Vertex Groups"
-msgstr "Đổi Khóa Của Nhóm Đỉnh"
+msgstr "Đổi Khóa Của Nhóm Điểm Đỉnh"
 
 msgid "Change the lock state of all or some vertex groups of active object"
-msgstr "Đổi trạng thái khóa cho hết hoặc vài nhóm đỉnh của vật thể hoạt động"
+msgstr "Đổi trạng thái khóa cho hết hoặc vài nhóm điểm đỉnh của vật thể hoạt động"
 
 msgid "Lock action to execute on vertex groups"
-msgstr "Khóa hành động chỉ thực hành cho nhóm đỉnh"
+msgstr "Khóa hành động chỉ thực hành cho nhóm điểm đỉnh"
 
 msgid "Unlock all vertex groups if there is at least one locked group, lock all in other case"
-msgstr "Mở khóa cho hết nhóm đỉnh nếu có ít nhất một nhóm bị khóa, khóa hết trong các trường hợp khác"
+msgstr "Mở khóa cho hết nhóm điểm đỉnh nếu có ít nhất một nhóm bị khóa, khóa hết trong các trường hợp khác"
 
 msgid "Lock all vertex groups"
-msgstr "Khóa hết nhóm đỉnh"
+msgstr "Khóa hết nhóm điểm đỉnh"
 
 msgid "Unlock all vertex groups"
-msgstr "Mở khóa hết nhóm đỉnh"
+msgstr "Mở khóa hết nhóm điểm đỉnh"
 
 msgid "Invert the lock state of all vertex groups"
-msgstr "Đảo nghịch trạng thái khóa của hết nhóm đỉnh"
+msgstr "Đảo nghịch trạng thái khóa của hết nhóm điểm đỉnh"
 
 msgid "Apply the action based on vertex group selection"
-msgstr "Áp dụng hành động tùy sự lựa chọn của nhóm đỉnh"
+msgstr "Áp dụng hành động tùy sự lựa chọn của nhóm điểm đỉnh"
 
 msgid "Apply action to all vertex groups"
-msgstr "Áp dụng hành động đến hết nhóm đỉnh"
+msgstr "Áp dụng hành động đến hết nhóm điểm đỉnh"
 
 msgid "Apply to selected vertex groups"
-msgstr "Áp dụng đến các nhóm đỉnh được chọn"
+msgstr "Áp dụng đến các nhóm điểm đỉnh được chọn"
 
 msgid "Apply to unselected vertex groups"
-msgstr "Áp dụng đến các nhóm đỉnh không được chọn"
+msgstr "Áp dụng đến các nhóm điểm đỉnh không được chọn"
 
 msgid "Invert Unselected"
 msgstr "Đảo Nghịch Được Chọn"
@@ -48638,22 +48638,22 @@ msgstr "Áp dụng nghịch Khóa/Mở Khóa đến các nhóm không được c
 
 msgctxt "Operator"
 msgid "Mirror Vertex Group"
-msgstr "Gương Nhóm Đỉnh"
+msgstr "Gương Nhóm Điểm Đỉnh"
 
 msgid "Mirror vertex group, flip weights and/or names, editing only selected vertices, flipping when both sides are selected otherwise copy from unselected"
-msgstr "Gương lại nhóm đỉnh, lật quyền lượng và/hay tên, chỉ biên tập các đỉnh được chọn, lật khi cả hai bên được chọn; nếu không, chép lại từ các đỉnh chưa chọn"
+msgstr "Gương lại nhóm điểm đỉnh, lật quyền lượng và/hay tên, chỉ biên tập các điểm đỉnh được chọn, lật khi cả hai bên được chọn; nếu không, chép lại từ các điểm đỉnh chưa chọn"
 
 msgid "All Groups"
 msgstr "Hết Nhóm"
 
 msgid "Mirror all vertex groups weights"
-msgstr "Gương hết quyền lượng nhóm đỉnh"
+msgstr "Gương hết quyền lượng nhóm điểm đỉnh"
 
 msgid "Flip Group Names"
 msgstr "Lật Tên Nhóm"
 
 msgid "Flip vertex group names"
-msgstr "Lật tên nhóm đỉnh"
+msgstr "Lật tên nhóm điểm đỉnh"
 
 msgid "Mirror Weights"
 msgstr "Gương Quyền Lượng"
@@ -48663,21 +48663,21 @@ msgstr "Gương quyền lượng"
 
 msgctxt "Operator"
 msgid "Move Vertex Group"
-msgstr "Di Chuyển Nhóm Đỉnh"
+msgstr "Di Chuyển Nhóm Điểm Đỉnh"
 
 msgid "Move the active vertex group up/down in the list"
-msgstr "Di chuyển nhóm đỉnh đang hoạt động lên/xuống trong danh sách"
+msgstr "Di chuyển nhóm điểm đỉnh đang hoạt động lên/xuống trong danh sách"
 
 msgid "Normalize weights of the active vertex group, so that the highest ones are now 1.0"
-msgstr "Đơn vị hóa quyền lượng của nhóm đỉnh đang hoạt động, cho giá trị lớn nhất bằng 1.0"
+msgstr "Đơn vị hóa quyền lượng của nhóm điểm đỉnh đang hoạt động, cho giá trị lớn nhất bằng 1.0"
 
 msgctxt "Operator"
 msgid "Normalize All Vertex Groups"
-msgstr "Đơn Vị Hóa Hết Nhóm Đỉnh"
+msgstr "Đơn Vị Hóa Hết Nhóm Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Quantize Vertex Weights"
-msgstr "Bước Hóa Quyền Lượng Nhóm Đỉnh"
+msgstr "Bước Hóa Quyền Lượng Nhóm Điểm Đỉnh"
 
 msgid "Set weights to a fixed number of steps"
 msgstr "Đặt quyền lượng vào một số lượng bước"
@@ -48687,19 +48687,19 @@ msgstr "Số lượng bước giữa 0 và 1"
 
 msgctxt "Operator"
 msgid "Remove Vertex Group"
-msgstr "Xóa Nhóm Đỉnh"
+msgstr "Xóa Nhóm Điểm Đỉnh"
 
 msgid "Delete the active or all vertex groups from the active object"
-msgstr "Xóa nhóm đỉnh hoạt động hay hết nhóm đỉnh từ vật thể đang hoạt động"
+msgstr "Xóa nhóm điểm đỉnh hoạt động hay hết nhóm điểm đỉnh từ vật thể đang hoạt động"
 
 msgid "Remove all vertex groups"
-msgstr "Xóa hết nhóm đỉnh"
+msgstr "Xóa hết nhóm điểm đỉnh"
 
 msgid "All Unlocked"
 msgstr "Hết Bị Khóa"
 
 msgid "Remove all unlocked vertex groups"
-msgstr "Xóa hết nhóm đỉnh được mở khóa"
+msgstr "Xóa hết nhóm điểm đỉnh được mở khóa"
 
 msgid "Remove from all groups"
 msgstr "Xóa từ hết nhóm đỉnh"
@@ -48712,17 +48712,17 @@ msgstr "Xóa nhóm hoạt động"
 
 msgctxt "Operator"
 msgid "Set Active Vertex Group"
-msgstr "Đặt Nhóm Đỉnh Hoạt Động"
+msgstr "Đặt Nhóm Điểm Đỉnh Hoạt Động"
 
 msgid "Set the active vertex group"
-msgstr "Đặt nhóm đỉnh hoạt động"
+msgstr "Đặt nhóm điểm đỉnh hoạt động"
 
 msgid "Vertex group to set as active"
-msgstr "Đặt nhóm đỉnh nào là hoạt động"
+msgstr "Đặt nhóm Điểm Đỉnh nào là hoạt động"
 
 msgctxt "Operator"
 msgid "Smooth Vertex Weights"
-msgstr "Mịn Hóa Quyền Lượng Đỉnh"
+msgstr "Mịn Hóa Quyền Lượng Điểm Đỉnh"
 
 msgid "Smooth weights for selected vertices"
 msgstr "Mịn hóa quyền lượng cho đỉnh được chọn"
@@ -48735,10 +48735,10 @@ msgstr "Nở ra /rút nhỏ quyền lượng"
 
 msgctxt "Operator"
 msgid "Sort Vertex Groups"
-msgstr "Sắp Xếp Nhóm Đỉnh"
+msgstr "Sắp Xếp Nhóm Điểm Đỉnh"
 
 msgid "Sort vertex groups"
-msgstr "Sắp xếp thứ tự các nhóm đỉnh"
+msgstr "Sắp xếp thứ tự các nhóm điểm đỉnh"
 
 msgid "Sort Type"
 msgstr "Loại Sắp Xếp"
@@ -48751,7 +48751,7 @@ msgstr "Tầng Bậc Xương"
 
 msgctxt "Operator"
 msgid "Make Vertex Parent"
-msgstr "Làm Phụ Huynh Đỉnh"
+msgstr "Làm Phụ Huynh Điểm Đỉnh"
 
 msgid "Parent selected objects to the selected vertices"
 msgstr "Phụ huynh các vật thể được chọn với các đỉnh được chọn"
@@ -48768,34 +48768,34 @@ msgid "Delete Weight"
 msgstr "Xóa Quyền Lượng"
 
 msgid "Delete this weight from the vertex (disabled if vertex group is locked)"
-msgstr "Xóa quyền lượng này từ đỉnh (bị tắt nếu nhóm đỉnh bị khóa)"
+msgstr "Xóa quyền lượng này từ điểm đỉnh (bị tắt nếu nhóm điểm đỉnh bị khóa)"
 
 msgid "Weight Index"
 msgstr "Chỉ Số Quyền Lượng"
 
 msgid "Index of source weight in active vertex group"
-msgstr "Chỉ số của quyền lượng nguồn trong nhóm đỉnh hoạt động"
+msgstr "Chỉ số của quyền lượng nguồn trong nhóm điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Normalize Active"
 msgstr "Đơn Vị Hóa Hoạt Động"
 
 msgid "Normalize active vertex's weights"
-msgstr "Đơn vị hóa quyền lượng của đỉnh hoạt động"
+msgstr "Đơn vị hóa quyền lượng của điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Paste Weight to Selected"
 msgstr "Dán Quyền Lượng Đến Được Chọn"
 
 msgid "Copy this group's weight to other selected vertices (disabled if vertex group is locked)"
-msgstr "Chép quyền lượng của vật thể này đến các đỉnh khác đã chọn (bị tắt nếu nhóm đỉnh bị khóa)"
+msgstr "Chép quyền lượng của vật thể này đến các điểm đỉnh khác đã chọn (bị tắt nếu nhóm điểm đỉnh bị khóa)"
 
 msgctxt "Operator"
 msgid "Set Active Group"
 msgstr "Đặt Nhóm Hoạt Động"
 
 msgid "Set as active vertex group"
-msgstr "Đặt làm nhóm đỉnh hoạt động"
+msgstr "Đặt làm nhóm điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Apply Visual Transform"
@@ -49485,7 +49485,7 @@ msgid "Add New Paint Curve Point"
 msgstr "Thêm Điểm Đường Cong Sơn Mới"
 
 msgid "Location of vertex in area space"
-msgstr "Vị trí của đỉnh trong không gian khu vực"
+msgstr "Vị trí của điểm đỉnh trong không gian khu vực"
 
 msgctxt "Operator"
 msgid "Add Curve Point and Slide"
@@ -49762,7 +49762,7 @@ msgstr "Đổi sự lựa chọn cho tất cả đỉnh"
 
 msgctxt "Operator"
 msgid "Dirty Vertex Colors"
-msgstr "Màu Đỉnh Dơ"
+msgstr "Màu Điểm Đỉnh Dơ"
 
 msgid "Generate a dirt map gradient based on cavity"
 msgstr "Chế tạo một Dốc Màu bản đồ đất tùy "
@@ -49799,35 +49799,35 @@ msgstr "Đơn vị hóa màu, tăng lên chênh lệch"
 
 msgctxt "Operator"
 msgid "Vertex Color from Weight"
-msgstr "Màu Đỉnh từ Quyền Lượng"
+msgstr "Màu Điểm Đỉnh từ Quyền Lượng"
 
 msgid "Convert active weight into gray scale vertex colors"
-msgstr "Đổi quyền lượng hoạt động sang màu độ xám cho các đỉnh"
+msgstr "Đổi quyền lượng hoạt động sang màu độ xám cho các điểm đỉnh"
 
 msgctxt "Operator"
 msgid "Set Vertex Colors"
-msgstr "Đặt Màu Đỉnh"
+msgstr "Đặt Màu Điểm Đỉnh"
 
 msgid "Fill the active vertex color layer with the current paint color"
-msgstr "Tô đầy lớp màu đỉnh hoạt động bằng màu sơn hiện tại"
+msgstr "Tô đầy lớp màu điểm đỉnh hoạt động bằng màu sơn hiện tại"
 
 msgctxt "Operator"
 msgid "Smooth Vertex Colors"
-msgstr "Mịn Hóa Màu Đỉnh"
+msgstr "Mịn Hóa Màu Điểm Đỉnh"
 
 msgid "Smooth colors across vertices"
 msgstr "Mịn hóa màu qua các đỉnh"
 
 msgctxt "Operator"
 msgid "Vertex Paint"
-msgstr "Sơn Đỉnh"
+msgstr "Sơn Điểm Đỉnh"
 
 msgid "Paint a stroke in the active color attribute layer"
 msgstr "Sơn một nét trong lớp đặc điểm màu hoạt động"
 
 msgctxt "Operator"
 msgid "Vertex Paint Mode"
-msgstr "Chế Độ Sơn Đỉnh"
+msgstr "Chế Độ Sơn Điểm Đỉnh"
 
 msgid "Toggle the vertex paint mode in 3D view"
 msgstr "Bật/tắt chế độ sơn quyền lượng trong Góc Nhìn 3D"
@@ -49863,7 +49863,7 @@ msgid "Weight Paint"
 msgstr "Sơn Quyền Lượng"
 
 msgid "Paint a stroke in the current vertex group's weights"
-msgstr "Sơn một nét trong quyền lượng của nhóm đỉnh hiện tại"
+msgstr "Sơn một nét trong quyền lượng của nhóm điểm đỉnh hiện tại"
 
 msgctxt "Operator"
 msgid "Weight Paint Mode"
@@ -49884,14 +49884,14 @@ msgid "Weight Paint Sample Group"
 msgstr "Nhóm Mẫu Vật Quyền Lượng Sơn"
 
 msgid "Select one of the vertex groups available under current mouse position"
-msgstr "Chọn một nhóm đỉnh thì có thể chọn ở dưới vị trí con trỏ chuột"
+msgstr "Chọn một nhóm điểm đỉnh thì có thể chọn ở dưới vị trí con trỏ chuột"
 
 msgctxt "Operator"
 msgid "Set Weight"
 msgstr "Đặt Quyền Lượng"
 
 msgid "Fill the active vertex group with the current paint weight"
-msgstr "Tô nhóm đỉnh hoạt động với quyền lượng sơn hiện tại"
+msgstr "Tô nhóm điểm đỉnh hoạt động với quyền lượng sơn hiện tại"
 
 msgctxt "Operator"
 msgid "New Palette Color"
@@ -52325,7 +52325,7 @@ msgid "Invert the expand active elements"
 msgstr "Đảo nghịch mở rộng các phần tử hoạt động"
 
 msgid "Max Vertex Count for Geodesic Move Preview"
-msgstr "Số Lượng Đỉnh Tối Cao cho Dự Khán của Di Chuyển Dường Trắc Địa"
+msgstr "Số Lượng Điểm Đỉnh Tối Cao cho Dự Khán của Di Chuyển Dường Trắc Địa"
 
 msgid "Maximum number of vertices in the mesh for using geodesic falloff when moving the origin of expand. If the total number of vertices is greater than this value, the falloff will be set to spherical when moving"
 msgstr "Số lượng đỉnh tối đa trong mạng lưới cho dùng độ giảm của đường trắc địa khi di chuyển gộc của mở rộng. Nếu tổng đỉnh hơn giá trị này, đặc độ giảm là hình cầu khi di chuyển"
@@ -52418,13 +52418,13 @@ msgid "Fair Positions"
 msgstr "Vị Trí Mịn"
 
 msgid "Creates a smooth as possible geometry patch from the Face Set minimizing changes in vertex positions"
-msgstr "Chế tạo một miếng vá mịn nhất có thể từ Tập Hợp Mặt mà hạn chế cực tiểu sự thay đổi vị trí của đỉnh"
+msgstr "Chế tạo một miếng vá mịn nhất có thể từ Tập Hợp Mặt mà hạn chế cực tiểu sự thay đổi vị trí của điểm đỉnh"
 
 msgid "Fair Tangency"
 msgstr "Tiếp Tuyến Mịn"
 
 msgid "Creates a smooth as possible geometry patch from the Face Set minimizing changes in vertex tangents"
-msgstr "Chế tạo một miếng vá mịn nhật có thể từ Tập Hợp Mặt mà hạn chế cực tiểu sự thay đổi tiếp tuyến của đỉnh"
+msgstr "Chế tạo một miếng vá mịn nhật có thể từ Tập Hợp Mặt mà hạn chế cực tiểu sự thay đổi tiếp tuyến của điểm đỉnh"
 
 msgid "Modify Hidden"
 msgstr "Sửa Đổi Được Ẩn"
@@ -52543,10 +52543,10 @@ msgstr "Chế tạo một tập hợp màu ngẫu nhiên để kết xuất các
 
 msgctxt "Operator"
 msgid "Vertex Color to Sculpt Vertex Color"
-msgstr "Màu Đỉnh thành Màu Đỉnh Khắc"
+msgstr "Màu Điểm Đỉnh thành Màu Điểm Đỉnh Khắc"
 
 msgid "Copy the active loop color layer to the vertex color"
-msgstr "Chép lớp của màu vòng hoạt động đến màu đỉnh"
+msgstr "Chép lớp của màu vòng hoạt động đến màu điểm đỉnh"
 
 msgctxt "Operator"
 msgid "Mask by Color"
@@ -52575,7 +52575,7 @@ msgid "Mask Expand"
 msgstr "Mở Rộng Mặt Nạ"
 
 msgid "Expands a mask from the initial active vertex under the cursor"
-msgstr "Mở mộng một mặt nạ khởi động từ đỉnh hoạt động ở dưới con trỏ"
+msgstr "Mở mộng một mặt nạ khởi động từ điểm đỉnh hoạt động ở dưới con trỏ"
 
 msgid "Expand Face Mask"
 msgstr "Mở Rộng Mặt Nạ Mặt"
@@ -52682,7 +52682,7 @@ msgid "Creates a new mask for the entire mesh"
 msgstr "Chế tạo một mặt nạ cho toàn bộ mạng lưới"
 
 msgid "Random per Vertex"
-msgstr "Ngẫu nhiên từng Đỉnh"
+msgstr "Ngẫu nhiên từng Điểm Đỉnh"
 
 msgid "Random per Face Set"
 msgstr "Ngẫu nhiên từng Tập Hợp Mặt"
@@ -52752,7 +52752,7 @@ msgid "Morph into sphere"
 msgstr "Biến hóa thành hình cầu"
 
 msgid "Randomize vertex positions"
-msgstr "Ngẫu nhiên hóa vị trí đỉnh"
+msgstr "Ngẫu nhiên hóa vị trí điểm đỉnh"
 
 msgid "Relax mesh"
 msgstr "Giãn mạng lưới"
@@ -52802,7 +52802,7 @@ msgid "Project the geometry onto a plane defined by a line"
 msgstr "Chiếu hình dạng trên một mặt phẳng được chỉ định bởi một đường"
 
 msgid "Sample the vertex color of the active vertex"
-msgstr "Lấy mẫu từ màu đỉnh của đỉnh hoạt động"
+msgstr "Lấy mẫu từ màu điểm đỉnh của điểm đỉnh hoạt động"
 
 msgctxt "Operator"
 msgid "Sample Detail Size"
@@ -52873,10 +52873,10 @@ msgid "Sets the pivot position to the center of the border of the mask"
 msgstr "Cho đặt vị trí điểm tựa đến trung tâm của ranh giới mặt nạ"
 
 msgid "Active Vertex"
-msgstr "Đỉnh Hoạt Động"
+msgstr "Điểm Đỉnh Hoạt Động"
 
 msgid "Sets the pivot position to the active vertex position"
-msgstr "Cho đặt vị trí điểm tựa đến vị trí đỉnh hoạt động"
+msgstr "Cho đặt vị trí điểm tựa đến vị trí điểm đỉnh hoạt động"
 
 msgid "Sets the pivot position to the surface under the cursor"
 msgstr "Cho đặt vị trí điểm tực đến bề mặt ở dưới con trỏ"
@@ -52949,10 +52949,10 @@ msgstr "Trao đổi bút lông đến chế độ giãn ra cho vẽ nét"
 
 msgctxt "Operator"
 msgid "Sculpt Vertex Color to Vertex Color"
-msgstr "Khắc Màu Đỉnh đến Màu Đỉnh"
+msgstr "Khắc Màu Điểm Đỉnh đến Màu Điểm Đỉnh"
 
 msgid "Copy the Sculpt Vertex Color to a regular color layer"
-msgstr "Chép Màu Đỉnh Khắc đến một lớp màu bình thường"
+msgstr "Chép Màu Điểm Đỉnh Khắc đến một lớp màu bình thường"
 
 msgctxt "Operator"
 msgid "Change Effect Input"
@@ -54551,17 +54551,17 @@ msgstr "Ép buộc sử dụng Tự Động Gồm và Chẻ"
 
 msgctxt "Operator"
 msgid "Vertex Crease"
-msgstr "Nhăn Đỉnh"
+msgstr "Nhăn Điểm Đỉnh"
 
 msgid "Change the crease of vertices"
 msgstr "Đổi nhăn của các đỉnh"
 
 msgctxt "Operator"
 msgid "Vertex Slide"
-msgstr "Trược Đỉnh"
+msgstr "Trược Điểm Đỉnh"
 
 msgid "Slide a vertex along a mesh"
-msgstr "Trượt một đỉnh theo một mạng lưới"
+msgstr "Trượt một điểm đỉnh theo một mạng lưới"
 
 msgctxt "Operator"
 msgid "Randomize"
@@ -55625,7 +55625,7 @@ msgid "Operation Mode"
 msgstr "Chế Độ Thao Tác"
 
 msgid "Use vertex or edge stitching"
-msgstr "Sử dụng mai đỉnh hay cạnh"
+msgstr "Sử dụng mai điểm đỉnh hay cạnh"
 
 msgid "Objects Selection Count"
 msgstr "Số Lượng Vật Thể Được Chọn"
@@ -55665,7 +55665,7 @@ msgid "Use Subdivision Surface"
 msgstr "Dùng Phân Hóa Bề Mặt"
 
 msgid "Map UVs taking vertex position after Subdivision Surface modifier has been applied"
-msgstr "Ánh xá tọa độ UV dùng vị trí đỉnh sau cụ sửa đổi Phân Hóa Mặt được áp dụng"
+msgstr "Ánh xá tọa độ UV dùng vị trí điểm đỉnh sau cụ sửa đổi Phân Hóa Mặt được áp dụng"
 
 msgctxt "Operator"
 msgid "Weld"
@@ -57088,7 +57088,7 @@ msgid "Context Int Cycle"
 msgstr "Chu Trình Lặp Lặi Bối Cảnh"
 
 msgid "Set a context value (useful for cycling active material, vertex keys, groups, etc.)"
-msgstr "Đặt một giá trị bối cạnh (sử dụng cho chu trình vật liệu hoạt động, mẫu đỉnh, nhóm, v.v.)"
+msgstr "Đặt một giá trị bối cạnh (sử dụng cho chu trình vật liệu hoạt động, mẫu điểm đỉnh, nhóm, v.v.)"
 
 msgctxt "Operator"
 msgid "Context Enum Menu"
@@ -57500,10 +57500,10 @@ msgid "All ngons with four or more vertices will be triangulated. Meshes in the 
 msgstr "Hết n-giác có bốn đỉnh trở lên sẽ được tam giác hóa. Các mạng lưới trong cảnh sẽ bị ảnh hưởng. Hành vi như Cụ Sửa Đổi Tam Giác Hóa sử dụng phương pháp n-giác: \"Đẹp\", phương-pháp-tư-giác: \"Đường Chéo Ngắn Nhất\", đỉnh cực tiểu: 4"
 
 msgid "Export Vertex Groups"
-msgstr "Xuất Nhóm Đỉnh"
+msgstr "Xuất Nhóm Điểm Đỉnh"
 
 msgid "Export the name of the vertex group of a face. It is approximated by choosing the vertex group with the most members among the vertices of a face"
-msgstr "Xuất tên của nhóm đỉnh của một mặt. Nó được xấp xỉ bởi chọn nhóm đỉnh có số lượng nhiều nhất trong các đỉnh của mặt"
+msgstr "Xuất tên của nhóm điểm đỉnh của một mặt. Nó được xấp xỉ bởi chọn nhóm điểm đỉnh có số lượng nhiều nhất trong các điểm đỉnh của mặt"
 
 msgid "Positive X axis"
 msgstr "Trục X dương"
@@ -59041,7 +59041,7 @@ msgid "UV Sculpting"
 msgstr "Khắc UV"
 
 msgid "Properties of vertex and weight paint mode"
-msgstr "Đặc tính của chế độ đỉnh và sơn quyền lượng"
+msgstr "Đặc tính của chế độ điểm đỉnh và sơn quyền lượng"
 
 msgid "Restrict"
 msgstr "Hạn Chế"
@@ -60022,7 +60022,7 @@ msgid "Sculpt Context Menu"
 msgstr "Danh Bạ Bối Cảnh Khắc"
 
 msgid "Vertex Paint Context Menu"
-msgstr "Danh Bạ Bối Cảnh Sơn Đỉnh"
+msgstr "Danh Bạ Bối Cảnh Sơn Điểm Đỉnh"
 
 msgid "Weight Paint Context Menu"
 msgstr "Danh Bạ Bối Sơn Quyền Lượng"
@@ -60310,7 +60310,7 @@ msgstr "Mẫu Vật Quyền Lượng"
 
 msgctxt "Operator"
 msgid "Sample Vertex Group"
-msgstr "Mẫu Vật Nhóm Đỉnh"
+msgstr "Mẫu Vật Nhóm Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Erase"
@@ -60745,82 +60745,82 @@ msgid "Particle system has multiple point caches"
 msgstr "Hệ thống hạt có nhiều đệm chứa điểm"
 
 msgid "Vertex Group Clump Negate"
-msgstr "Vô Hiệu Ứng Bó Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Bó Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the clump vertex group"
-msgstr "Vô hiệu ứng của nhóm đỉnh bó"
+msgstr "Vô hiệu ứng của nhóm điểm đỉnh bó"
 
 msgid "Vertex Group Density Negate"
-msgstr "Vô Hiệu Ứng Tỉ Trọng Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Tỉ Trọng Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the density vertex group"
-msgstr "Vô hiệu ứng của tỉ trọng nhóm đỉnh"
+msgstr "Vô hiệu ứng của tỉ trọng nhóm điểm đỉnh"
 
 msgid "Vertex Group Field Negate"
-msgstr "Vô Hiệu Ứng Trường Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Trường Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the field vertex group"
-msgstr "Vô hiệu ứng của trường nhóm đỉnh"
+msgstr "Vô hiệu ứng của trường nhóm điểm đỉnh"
 
 msgid "Vertex Group Kink Negate"
-msgstr "Vô Hiệu Ứng Thắt Nút Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Thắt Nút Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the kink vertex group"
-msgstr "Vô hiệu ứng của thắt nút nhóm đỉnh"
+msgstr "Vô hiệu ứng của thắt nút nhóm điểm đỉnh"
 
 msgid "Vertex Group Length Negate"
-msgstr "Vô Hiệu Ứng Bề Dài Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Bề Dài Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the length vertex group"
-msgstr "Vô hiệu ứng của bề dài nhóm đỉnh"
+msgstr "Vô hiệu ứng của bề dài nhóm điểm đỉnh"
 
 msgid "Vertex Group Rotation Negate"
-msgstr "Vô Hiệu Ứng Xoay Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Xoay Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the rotation vertex group"
-msgstr "Vô hiệu ứng của xoay nhóm đỉnh"
+msgstr "Vô hiệu ứng của xoay nhóm điểm đỉnh"
 
 msgid "Vertex Group Roughness 1 Negate"
-msgstr "Vô Hiệu Ứng Nhóm Đỉnh Độ Nhám 1"
+msgstr "Vô Hiệu Ứng Nhóm Điểm Đỉnh Độ Nhám 1"
 
 msgid "Negate the effect of the roughness 1 vertex group"
 msgstr "Vô hiệu ứng độ nhám của nhóm định 1"
 
 msgid "Vertex Group Roughness 2 Negate"
-msgstr "Vô Hiệu Ứng Nhóm Đỉnh Độ Nhám 2"
+msgstr "Vô Hiệu Ứng Nhóm Điểm Đỉnh Độ Nhám 2"
 
 msgid "Negate the effect of the roughness 2 vertex group"
 msgstr "Vô hiệu ứng độ nhám của nhóm định 2"
 
 msgid "Vertex Group Roughness End Negate"
-msgstr "Vô Hiệu Ứng Kết Thúc Nhám Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Kết Thúc Nhám Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the roughness end vertex group"
-msgstr "Vô hiệu ứng của kết thúc nhám nhóm đỉnh"
+msgstr "Vô hiệu ứng của kết thúc nhám nhóm điểm đỉnh"
 
 msgid "Vertex Group Size Negate"
-msgstr "Vô Hiệu Ứng Kích Cỡ Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Kích Cỡ Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the size vertex group"
-msgstr "Vô hiệu ứng của kích cỡ nhóm đỉnh"
+msgstr "Vô hiệu ứng của kích cỡ nhóm điểm đỉnh"
 
 msgid "Vertex Group Tangent Negate"
-msgstr "Vô Hiệu Ứng Tiếp Tuyến Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Tiếp Tuyến Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the tangent vertex group"
 msgstr "Vô hiệu ứng của tiếp tuyến nhóm định"
 
 msgid "Vertex Group Twist Negate"
-msgstr "Vô Hiệu Ứng Xoắn Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Xoắn Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the twist vertex group"
-msgstr "Vô hiệu ứng xoắn của nhóm đỉnh"
+msgstr "Vô hiệu ứng xoắn của nhóm điểm đỉnh"
 
 msgid "Vertex Group Velocity Negate"
-msgstr "Vô Hiệu Ứng Vận Tốc Nhóm Đỉnh"
+msgstr "Vô Hiệu Ứng Vận Tốc Nhóm Điểm Đỉnh"
 
 msgid "Negate the effect of the velocity vertex group"
-msgstr "Vô hiệu ứng vận tốc của nhóm đỉnh"
+msgstr "Vô hiệu ứng vận tốc của nhóm điểm đỉnh"
 
 msgid "Particle system can be edited in particle mode"
 msgstr "Có thể chỉnh sửa hệ thống hạt trong chế độ hạt"
@@ -60877,82 +60877,82 @@ msgid "Use key times"
 msgstr "Dùng thời gian bức ảnh mẫu"
 
 msgid "Vertex Group Clump"
-msgstr "Bó Nhóm Đỉnh"
+msgstr "Bó Nhóm Điểm Đỉnh"
 
 msgid "Vertex group to control clump"
-msgstr "Nhóm đỉnh cho điều khiển bó"
+msgstr "Nhóm Điểm Đỉnh cho điều khiển bó"
 
 msgid "Vertex Group Density"
-msgstr "Nhóm Đỉnh Tỉ Trọng"
+msgstr "Nhóm Điểm Đỉnh Tỉ Trọng"
 
 msgid "Vertex group to control density"
-msgstr "Nhóm đỉnh để điền khiểu tỉ trọng"
+msgstr "Nhóm Điểm Đỉnh để điền khiểu tỉ trọng"
 
 msgid "Vertex Group Field"
-msgstr "Nhóm Đỉnh Trường"
+msgstr "Nhóm Điểm Đỉnh Trường"
 
 msgid "Vertex group to control field"
-msgstr "Nhóm đỉnh để điền khiểu trường"
+msgstr "Nhóm Điểm Đỉnh để điền khiểu trường"
 
 msgid "Vertex Group Kink"
-msgstr "Thắt Nút Nhóm Đỉnh"
+msgstr "Thắt Nút Nhóm Điểm Đỉnh"
 
 msgid "Vertex group to control kink"
-msgstr "Nhóm đỉnh cho điều khiển thắt nút"
+msgstr "Nhóm Điểm Đỉnh cho điều khiển thắt nút"
 
 msgid "Vertex Group Length"
-msgstr "Bề Dài Nhóm Đỉnh"
+msgstr "Bề Dài Nhóm Điểm Đỉnh"
 
 msgid "Vertex group to control length"
-msgstr "Nhóm đỉnh để điều khiển bề dài"
+msgstr "Nhóm Điểm Đỉnh để điều khiển bề dài"
 
 msgid "Vertex Group Rotation"
-msgstr "Nhóm Đỉnh Xoay"
+msgstr "Nhóm Điểm Đỉnh Xoay"
 
 msgid "Vertex group to control rotation"
-msgstr "Nhóm đỉnh để điều khiển xoay"
+msgstr "Nhóm Điểm Đỉnh để điều khiển xoay"
 
 msgid "Vertex Group Roughness 1"
-msgstr "Nhóm Đỉnh Độ Nhám 1"
+msgstr "Nhóm Điểm Đỉnh Độ Nhám 1"
 
 msgid "Vertex group to control roughness 1"
-msgstr "Nhóm đỉnh để điều khiển độ nhám 1"
+msgstr "Nhóm Điểm Đỉnh để điều khiển độ nhám 1"
 
 msgid "Vertex Group Roughness 2"
-msgstr "Nhóm Đỉnh Độ Nhám 2"
+msgstr "Nhóm Điểm Đỉnh Độ Nhám 2"
 
 msgid "Vertex group to control roughness 2"
-msgstr "Nhóm đỉnh để điều khiển độ nhám 2"
+msgstr "Nhóm Điểm Đỉnh để điều khiển độ nhám 2"
 
 msgid "Vertex Group Roughness End"
-msgstr "Độ Nhám Đỉnh Nhóm Đỉnh"
+msgstr "Độ Nhám Điểm Đỉnh Nhóm Điểm Đỉnh"
 
 msgid "Vertex group to control roughness end"
-msgstr "Nhóm đỉnh để điều khiển độ nhám đỉnh"
+msgstr "Nhóm Điểm Đỉnh để điều khiển độ nhám Điểm Đỉnh"
 
 msgid "Vertex Group Size"
-msgstr "Kích Cỡ Nhóm Đỉnh"
+msgstr "Kích Cỡ Nhóm Điểm Đỉnh"
 
 msgid "Vertex group to control size"
-msgstr "Nhóm đỉnh để điều khiển kích cỡ"
+msgstr "Nhóm Điểm Đỉnh để điều khiển kích cỡ"
 
 msgid "Vertex Group Tangent"
-msgstr "Tiếp Tuyến Nhóm Đỉnh"
+msgstr "Tiếp Tuyến Nhóm Điểm Đỉnh"
 
 msgid "Vertex group to control tangent"
-msgstr "Nhóm đỉnh để điều khiển tiếp tuyến"
+msgstr "Nhóm Điểm Đỉnh để điều khiển tiếp tuyến"
 
 msgid "Vertex Group Twist"
-msgstr "Xoắn Nhóm Đỉnh"
+msgstr "Xoắn Nhóm Điểm Đỉnh"
 
 msgid "Vertex group to control twist"
-msgstr "Nhóm đỉnh để điều khiển xoắn"
+msgstr "Nhóm Điểm Đỉnh để điều khiển xoắn"
 
 msgid "Vertex Group Velocity"
-msgstr "Vận Tốc Nhóm Đỉnh"
+msgstr "Vận Tốc Nhóm Điểm Đỉnh"
 
 msgid "Vertex group to control velocity"
-msgstr "Nhóm đỉnh để điều khiển vận tóc"
+msgstr "Nhóm Điểm Đỉnh để điều khiển vận tóc"
 
 msgid "Collection of particle systems"
 msgstr "Sưu tập của hệ thống hạt"
@@ -62664,13 +62664,13 @@ msgid "VBO Collection Rate"
 msgstr "Tốc Độ Gồm Rác Vật Thể Đệm Đỉnh"
 
 msgid "Number of seconds between each run of the GL Vertex buffer object garbage collector"
-msgstr "Số lượng giây giữa mỗi lần được chạy bộ gồm rác Vật Thể Đệm Đỉnh GL"
+msgstr "Số lượng giây giữa mỗi lần được chạy bộ gồm rác Vật Thể Đệm Điểm Đỉnh GL"
 
 msgid "VBO Time Out"
 msgstr "Hết Thời Hạn Vật Thể Đệm Đỉnh"
 
 msgid "Time since last access of a GL Vertex buffer object in seconds after which it is freed (set to 0 to keep vbo allocated)"
-msgstr "Thời gian từ lần cuối được dùng một Vật Thể Đệm Đỉnh GL sau nó được thả (đơn vị giây, đặc = 0 cho giữ Vật Thể Đệm Đỉnh)"
+msgstr "Thời gian từ lần cuối được dùng một Vật Thể Đệm Điểm Đỉnh GL sau nó được thả (đơn vị giây, đặc = 0 cho giữ Vật Thể Đệm Điểm Đỉnh)"
 
 msgid "Viewport Anti-Aliasing"
 msgstr "Khử Răng Cưa Màn Chiếu"
@@ -64548,7 +64548,7 @@ msgid "Split at Invisible"
 msgstr "Chẻ tại Vô Hình"
 
 msgid "Split the stroke at an invisible vertex"
-msgstr "Chẻ nét tại một đỉnh vô hình"
+msgstr "Chẻ nét tại một điểm đỉnh vô hình"
 
 msgid "SVG Export"
 msgstr "Xuất SVG"
@@ -64596,7 +64596,7 @@ msgid "Data Layers"
 msgstr "Lớp Dữ Liệu"
 
 msgid "Export normals, UVs, vertex colors and materials for formats that support it significantly increasing file size"
-msgstr "Xuất pháp tuyến, UV, màu đỉnh và vật liệu cho các định dạng có hỗ trợ nó nhưng tăng cỡ thước tập tinh nhiều"
+msgstr "Xuất pháp tuyến, UV, màu điểm đỉnh và vật liệu cho các định dạng có hỗ trợ nó nhưng tăng cỡ thước tập tinh nhiều"
 
 msgid "Copy Textures"
 msgstr "Chép Họa Tiết"
@@ -67969,7 +67969,7 @@ msgid "Value of shape key at the current frame"
 msgstr "Giá trị của mẫu dạng tại bức ảnh hiện tại"
 
 msgid "Vertex weight group, to blend with basis shape"
-msgstr "Nhóm quyền lượng đỉnh, cho pha trộn với mẫu dạng cơ sở"
+msgstr "Nhóm quyền lượng Điểm Đỉnh, cho pha trộn với mẫu dạng cơ sở"
 
 msgid "Shape Key Bezier Point"
 msgstr "Mẫu Dạng Điểm Bezier"
@@ -68086,13 +68086,13 @@ msgid "Fuzziness while on collision, high values make collision handling faster 
 msgstr "Độ mờ khi va chạm, giá trị càng cao làm thực hành va chạm nhanh hơn mà càng bất ổn định"
 
 msgid "Default Goal (vertex target position) value"
-msgstr "Giá trị Mục Đích Mặc Định (vị trí đỉnh mục tiêu)"
+msgstr "Giá trị Mục Đích Mặc Định (vị trí điểm đỉnh mục tiêu)"
 
 msgid "Goal maximum, vertex weights are scaled to match this range"
-msgstr "Cực đại của mục tiêu, phóng to quyền lượng đỉnh cho nằm ở trong phạm vi này"
+msgstr "Cực đại của mục tiêu, phóng to quyền lượng điểm đỉnh cho nằm ở trong phạm vi này"
 
 msgid "Goal minimum, vertex weights are scaled to match this range"
-msgstr "Cực tiểu của mục tiêu, phóng to quyền lượng đỉnh cho nầm ở trong phạm vi này"
+msgstr "Cực tiểu của mục tiêu, phóng to quyền lượng điểm đỉnh cho nầm ở trong phạm vi này"
 
 msgid "Gravitation"
 msgstr "Hấp Dẫn"
@@ -68185,7 +68185,7 @@ msgid "Define forces for vertices to stick to animated position"
 msgstr "Chỉ định lực cho đỉnh dính với vị trí hoạt hình"
 
 msgid "Enable naive vertex ball self collision"
-msgstr "Bật tự va chạm mình của trại banh đỉnh kiểu khờ"
+msgstr "Bật tự va chạm mình của trại banh điểm đỉnh kiểu khờ"
 
 msgid "Stiff Quads"
 msgstr "Tư Giác Cứng"
@@ -68194,7 +68194,7 @@ msgid "Add diagonal springs on 4-gons"
 msgstr "Thêm lò xo chéo cho tư giác"
 
 msgid "Goal Vertex Group"
-msgstr "Nhóm Đỉnh Mục Tiêu"
+msgstr "Nhóm Điểm Đỉnh Mục Tiêu"
 
 msgid "Control point weight values"
 msgstr "Quyền lượng của điểm kiểm soát"
@@ -68203,7 +68203,7 @@ msgid "Control point mass values"
 msgstr "Giá trị khối lượng cho điểm kiểm soát"
 
 msgid "Spring Vertex Group"
-msgstr "Nhóm Đỉnh Lò Xo"
+msgstr "Nhóm Điểm Đỉnh Lò Xo"
 
 msgid "Control point spring strength values"
 msgstr "Các giá trí sức lò xo của điểm kiểm soát"
@@ -70696,13 +70696,13 @@ msgid "Free Handle Selected"
 msgstr "Đã Chọn Tay Cầm Tự Do"
 
 msgid "Handle Vertex"
-msgstr "Đỉnh Tay Cầm"
+msgstr "Điểm Đỉnh Tay Cầm"
 
 msgid "Handle Vertex Select"
-msgstr "Chọn Đỉnh Tay Cầm"
+msgstr "Chọn Điểm Đỉnh Tay Cầm"
 
 msgid "Handle Vertex Size"
-msgstr "Kích Cỡ Đỉnh Tay Cầm"
+msgstr "Kích Cỡ Điểm Đỉnh Tay Cầm"
 
 msgid "Locked Marker"
 msgstr "Ký Hiệu Bị Khóa"
@@ -71017,16 +71017,16 @@ msgid "Last Selected Point"
 msgstr "Điểm Cuối Đã Chọn"
 
 msgid "Vertex Bevel"
-msgstr "Xiên Đỉnh"
+msgstr "Xiên Điểm Đỉnh"
 
 msgid "Vertex Select"
-msgstr "Chọn Đỉnh"
+msgstr "Chọn Điểm Đỉnh"
 
 msgid "Vertex Size"
-msgstr "Kích Cỡ Đỉnh"
+msgstr "Kích Cỡ Điểm Đỉnh"
 
 msgid "Vertex Group Unreferenced"
-msgstr "Nhóm Đỉnh Không Đươc Tham Chiếu"
+msgstr "Nhóm Điểm Đỉnh Không Đươc Tham Chiếu"
 
 msgid "Window Sliders"
 msgstr "Trơn Trượt Cửa Sổ"
@@ -71041,7 +71041,7 @@ msgid "Edge Select"
 msgstr "Chọn Cạnh"
 
 msgid "Active Vertex/Edge/Face"
-msgstr "Đỉnh/Cạnh/Mặt Hoạt Động"
+msgstr "Điểm Đỉnh/Cạnh/Mặt Hoạt Động"
 
 msgid "Face Orientation Back"
 msgstr "Định Hướng Mặt Phía Sau"
@@ -71080,7 +71080,7 @@ msgid "Stitch Preview Unstitchable"
 msgstr "Khâu Dự Khán Đồ Không Thế Khâu"
 
 msgid "Stitch Preview Vertex"
-msgstr "Khâu Dự khán Đỉnh"
+msgstr "Khâu Dự khán Điểm Đỉnh"
 
 msgid "Scope Region Background"
 msgstr "Nền Vùng Biểu Đồ"
@@ -71767,13 +71767,13 @@ msgid "Face Area Text"
 msgstr "Văn Bản Diện Tích Mặt"
 
 msgid "Grease Pencil Vertex"
-msgstr "Đỉnh Bút Sáp"
+msgstr "Điểm Đỉnh Bút Sáp"
 
 msgid "Grease Pencil Vertex Select"
-msgstr "Chọn Đỉnh Bút Sáp"
+msgstr "Chọn Điểm Đỉnh Bút Sáp"
 
 msgid "Grease Pencil Vertex Size"
-msgstr "Kích Cỡ Đỉnh Bút Sáp"
+msgstr "Kích Cỡ Điểm Đỉnh Bút Sáp"
 
 msgid "Face Normal"
 msgstr "Pháp Tuyến Mặt"
@@ -72176,7 +72176,7 @@ msgid "Add weight data for new strokes"
 msgstr "Thêm dữ liệu quyền lượng cho nét mời"
 
 msgid "When creating new strokes, the weight data is added according to the current vertex group and weight, if no vertex group selected, weight is not added"
-msgstr "Khi chế tạo nét mới, dữ liệu quyền lượng được cộng tùy theo nhóm đỉnh và quyền lượng hiện tại, nếu không có nhóm đỉnh được chọn, sẽ không cộng quyền lượng"
+msgstr "Khi chế tạo nét mới, dữ liệu quyền lượng được cộng tùy theo nhóm điểm đỉnh và quyền lượng hiện tại, nếu không có nhóm điểm đỉnh được chọn, sẽ không cộng quyền lượng"
 
 msgid "Cycle-Aware Keying"
 msgstr "Lặp Lại Bức Ảnh Mẫu Trong Chu Trình"
@@ -72326,7 +72326,7 @@ msgid "Keep Connected"
 msgstr "Giữ Được Kết Nối"
 
 msgid "During the Face Attributes correction, merge attributes connected to the same vertex"
-msgstr "Khi chỉnh sửa Đặc Điểm Mặt, gồm đặc điểm đang kết nối đến cùng đỉnh "
+msgstr "Khi chỉnh sửa Đặc Điểm Mặt, gồm đặc điểm đang kết nối đến cùng điểm đỉnh "
 
 msgid "Transform Origins"
 msgstr "Biến Hóa Góc Tọa Độ"
@@ -72392,34 +72392,34 @@ msgid "Sticky Selection Mode"
 msgstr "Chế Độ Sự Lựa Chọn Dính"
 
 msgid "Method for extending UV vertex selection"
-msgstr "Phương pháp cho mở rộng sự lựa chọn đỉnh UV"
+msgstr "Phương pháp cho mở rộng sự lựa chọn điểm đỉnh UV"
 
 msgid "Sticky vertex selection disabled"
-msgstr "Tắt sự lựa chọn đỉnh dính"
+msgstr "Tắt sự lựa chọn điểm đỉnh dính"
 
 msgid "Shared Location"
 msgstr "Vị Trí Chia Sẻ"
 
 msgid "Select UVs that are at the same location and share a mesh vertex"
-msgstr "Chọn UV tại cùng vị trí và có cùng một đỉnh mạng lưới"
+msgstr "Chọn UV tại cùng vị trí và có cùng một điểm đỉnh mạng lưới"
 
 msgid "Shared Vertex"
-msgstr "Đỉnh Chia Sẻ"
+msgstr "Điểm Đỉnh Chia Sẻ"
 
 msgid "Select UVs that share a mesh vertex, whether or not they are at the same location"
-msgstr "Chọn các đỉnh UV có chia sẻ một đỉnh mạng lưới, mặc dù không ở tại cùng vị trí"
+msgstr "Chọn các điểm đỉnh UV có chia sẻ một điểm đỉnh mạng lưới, mặc dù không ở tại cùng vị trí"
 
 msgid "Filter Vertex groups for Display"
-msgstr "Lọc nhóm Đỉnh cho Chiếu"
+msgstr "Lọc nhóm Điểm Đỉnh cho Chiếu"
 
 msgid "All Vertex Groups"
-msgstr "Hết Nhóm Đỉnh"
+msgstr "Hết Nhóm Điểm Đỉnh"
 
 msgid "Vertex Groups assigned to Deform Bones"
-msgstr "Nhóm Đỉnh được chỉ định cho Xương Méo"
+msgstr "Nhóm Điểm Đỉnh được chỉ định cho Xương Méo"
 
 msgid "Vertex Groups assigned to non Deform Bones"
-msgstr "Nhóm Đỉnh được chỉ định cho Xương Không Méo"
+msgstr "Nhóm Điểm Đỉnh được chỉ định cho Xương Không Méo"
 
 msgid "Mask Non-Group Vertices"
 msgstr "Mặt Nạ Đỉnh Không Thuộc Nhóm Nào"
@@ -72434,10 +72434,10 @@ msgid "Show vertices with no weights in any group"
 msgstr "Hiến đỉnh không có quyền lượng trong bắt cứ nhóm nào"
 
 msgid "Vertex Group Weight"
-msgstr "Quyền Lượng Nhóm Đỉnh"
+msgstr "Quyền Lượng Nhóm Điểm Đỉnh"
 
 msgid "Weight to assign in vertex groups"
-msgstr "Quyền lượng để chỉ định trong nhóm đỉnh"
+msgstr "Quyền lượng để chỉ định trong nhóm điểm đỉnh"
 
 msgid "Action when dragging in the viewport"
 msgstr "Hành động khi kéo màn chiếu"
@@ -72692,49 +72692,49 @@ msgid "Vert Colors"
 msgstr "Màu Đỉnh"
 
 msgid "Collection of sculpt vertex colors"
-msgstr "Sưu tập của màu đỉnh khắc"
+msgstr "Sưu tập của màu điểm đỉnh khắc"
 
 msgid "Active Sculpt Vertex Color Layer"
-msgstr "Lớp Màu Đỉnh Khắc Hoạt Động"
+msgstr "Lớp Màu Điểm Đỉnh Khắc Hoạt Động"
 
 msgid "Active sculpt vertex color layer"
-msgstr "Lớp của màu đỉnh khắc hoạt động"
+msgstr "Lớp của màu điểm đỉnh khắc hoạt động"
 
 msgid "Active Sculpt Vertex Color Index"
-msgstr "Chỉ Số Màu Đỉnh Khắc Hoạt Động"
+msgstr "Chỉ Số Màu Điểm Đỉnh Khắc Hoạt Động"
 
 msgid "Active sculpt vertex color index"
-msgstr "Chỉ số của màu đỉnh khắc hoạt động"
+msgstr "Chỉ số của màu điểm đỉnh khắc hoạt động"
 
 msgid "Vertex Float Properties"
-msgstr "Đặc Tính Số Thật Đỉnh"
+msgstr "Đặc Tính Số Thật Điểm Đỉnh"
 
 msgid "Group of vertices, used for armature deform and other purposes"
 msgstr "Nhom đỉnh dùng cho méo hóa cốt và hoạt động khác"
 
 msgid "Index number of the vertex group"
-msgstr "Chỉ số của nhóm đỉnh"
+msgstr "Chỉ số của nhóm điểm đỉnh"
 
 msgid "Maintain the relative weights for the group"
 msgstr "Giữ nguyên quyền lượng tương đối của nhóm"
 
 msgid "Collection of vertex groups"
-msgstr "Sưu tập nhóm đỉnh"
+msgstr "Sưu tập nhóm điểm đỉnh"
 
 msgid "Active Vertex Group"
-msgstr "Nhóm Đỉnh Hoạt Động"
+msgstr "Nhóm Điểm Đỉnh Hoạt Động"
 
 msgid "Active Vertex Group Index"
-msgstr "Chỉ Số Nhóm Đỉnh Hoạt Động"
+msgstr "Chỉ Số Nhóm Điểm Đỉnh Hoạt Động"
 
 msgid "Active index in vertex group array"
-msgstr "Chỉ số hoạt động trong mảng nhóm đỉnh"
+msgstr "Chỉ số hoạt động trong mảng nhóm điểm đỉnh"
 
 msgid "Vertex Int Properties"
-msgstr "Đặc Tính Số Nguyên Đỉnh"
+msgstr "Đặc Tính Số Nguyên Điểm Đỉnh"
 
 msgid "Vertex String Properties"
-msgstr "Đặc Tính Xâu Đỉnh"
+msgstr "Đặc Tính Xâu Điểm Đỉnh"
 
 msgid "Scroll and zoom for a 2D region"
 msgstr "Cuộn và phóng vào cho một vùng 2D"
@@ -73013,7 +73013,7 @@ msgid "Display Split Normals"
 msgstr "Hiển Thị Pháp Tuyến Chẻ"
 
 msgid "Display vertex-per-face normals as lines"
-msgstr "Hiển thị pháp tuyến đỉnh mỗi mặt bằng đường"
+msgstr "Hiển thị pháp tuyến điểm đỉnh mỗi mặt bằng đường"
 
 msgid "Display scene statistics overlay text"
 msgstr "Hiện văn bản thống kê của cảnh che trên"
@@ -73031,10 +73031,10 @@ msgid "Display overlay text"
 msgstr "Hiển thị văn bản lớp che"
 
 msgid "Display Vertex Normals"
-msgstr "Hiển Thị Pháp Tuyến Đỉnh"
+msgstr "Hiển Thị Pháp Tuyến Điểm Đỉnh"
 
 msgid "Display vertex normals as lines"
-msgstr "Hiển thị pháp tuyến đỉnh bằng đường"
+msgstr "Hiển thị pháp tuyến điểm đỉnh bằng đường"
 
 msgid "Show Weights"
 msgstr "Hiện Quyền Lượng"
@@ -73124,7 +73124,7 @@ msgid "Keep size of normals constant in relation to 3D view"
 msgstr "Giữ kích cỡ của pháp tuyến hằng số tương đối với Góc Nhìn 3D"
 
 msgid "Vertex Opacity"
-msgstr "Độ Đục Đỉnh"
+msgstr "Độ Đục Điểm Đỉnh"
 
 msgid "Opacity for edit vertices"
 msgstr "Độ đục cho biên tập đỉnh"
@@ -74718,7 +74718,7 @@ msgstr "Dạng Đứng"
 
 msgctxt "WindowManager"
 msgid "Vertex Paint"
-msgstr "Sơn Đỉnh"
+msgstr "Sơn Điểm Đỉnh"
 
 msgctxt "WindowManager"
 msgid "Weight Paint"
@@ -74726,11 +74726,11 @@ msgstr "Sơn Quyền Lượng"
 
 msgctxt "WindowManager"
 msgid "Paint Vertex Selection (Weight, Vertex)"
-msgstr "Sơn Đỉnh Được Chọn (Quyền Lượng, Đỉnh)"
+msgstr "Sơn Điểm Đỉnh Được Chọn (Quyền Lượng, Điểm Đỉnh)"
 
 msgctxt "WindowManager"
 msgid "Paint Face Mask (Weight, Vertex, Texture)"
-msgstr "Sơm Mặt Nạ Mặt (Quyền Lượng, Đỉnh, Họa Tiết)"
+msgstr "Sơm Mặt Nạ Mặt (Quyền Lượng, Điểm Đỉnh, Họa Tiết)"
 
 msgctxt "WindowManager"
 msgid "Image Paint"
@@ -75118,27 +75118,27 @@ msgstr "Quyền Lượng Nét Bút Sáp (Vẽ)"
 
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Vertex Mode"
-msgstr "Chế Độ Đỉnh Nét Bút Sáp"
+msgstr "Chế Độ Điểm Đỉnh Nét Bút Sáp"
 
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Vertex (Draw)"
-msgstr "Đỉnh Nét Bút Sáp (Vẽ)"
+msgstr "Điểm Đỉnh Nét Bút Sáp (Vẽ)"
 
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Vertex (Blur)"
-msgstr "Đỉnh Nét Bút Sáp (Mờ Hóa)"
+msgstr "Điểm Đỉnh Nét Bút Sáp (Mờ Hóa)"
 
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Vertex (Average)"
-msgstr "Đỉnh Nét Bút Sáp (Trung Bình)"
+msgstr "Điểm Đỉnh Nét Bút Sáp (Trung Bình)"
 
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Vertex (Smear)"
-msgstr "Đỉnh Nét Bút Sáp (Bẩn)"
+msgstr "Điểm Đỉnh Nét Bút Sáp (Bẩn)"
 
 msgctxt "WindowManager"
 msgid "Grease Pencil Stroke Vertex (Replace)"
-msgstr "Đỉnh Nét Bút Sáp (Thay Thế)"
+msgstr "Điểm Đỉnh Nét Bút Sáp (Thay Thế)"
 
 msgctxt "WindowManager"
 msgid "Mask Editing"
@@ -76000,7 +76000,7 @@ msgstr "Bỏ qua '%s', không phải là mạng lưới"
 
 #, python-format
 msgid "Skipping '%s', vertex count differs"
-msgstr "Bỏ qua '%s', đếm số lượng đỉnh không giống"
+msgstr "Bỏ qua '%s', đếm số lượng điểm đỉnh không giống"
 
 msgid "Expected one other selected mesh object to copy from"
 msgstr "Định có một mạng lưới khác được chọn để chép từ nó"
@@ -76724,7 +76724,7 @@ msgid "Store"
 msgstr "Kho Chứa"
 
 msgid "Vertex Bevel Weight"
-msgstr "Quyền Lượng Đỉnh Xiên"
+msgstr "Quyền Lượng Điểm Đỉnh Xiên"
 
 msgid "Edge Bevel Weight"
 msgstr "Quyền Lượng Xiên Cạnh"
@@ -76746,7 +76746,7 @@ msgstr "Sắp Xếp tùy Tầng Bậc Xương"
 
 msgctxt "Operator"
 msgid "Mirror Vertex Group (Topology)"
-msgstr "Nhóm Đỉnh Gương (Hình Dạng Học)"
+msgstr "Nhóm Điểm Đỉnh Gương (Hình Dạng Học)"
 
 msgctxt "Operator"
 msgid "Remove from All Groups"
@@ -77065,7 +77065,7 @@ msgid "All Edges"
 msgstr "Hết Cạnh"
 
 msgid "Align to Vertex Normal"
-msgstr "Sắp Xếp đến Pháp Tuyến Đỉnh"
+msgstr "Sắp Xếp đến Pháp Tuyến Điểm Đỉnh"
 
 msgid "Show Instancer"
 msgstr "Hiện Bộ Thực Thể"
@@ -78497,7 +78497,7 @@ msgstr "Xóa Vết Sẹo"
 
 msgctxt "Operator"
 msgid "Vertex"
-msgstr "Đỉnh"
+msgstr "Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Edge"
@@ -80407,7 +80407,7 @@ msgstr "Điểm Tựa đến Ranh Giới Mặt Nạ"
 
 msgctxt "Operator"
 msgid "Pivot to Active Vertex"
-msgstr "Điểm Tựa đến Đỉnh Hoạt Động"
+msgstr "Điểm Tựa đến Điểm Đỉnh Hoạt Động"
 
 msgctxt "Operator"
 msgid "Pivot to Surface Under Cursor"
@@ -80451,7 +80451,7 @@ msgstr "Bằng Bản Đồ Mặt"
 
 msgctxt "Operator"
 msgid "Per Vertex"
-msgstr "Từng Đỉnh"
+msgstr "Từng Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Per Face Set"
@@ -80518,11 +80518,11 @@ msgstr "Cạnh/Mặt Mới tử Các Đỉnh"
 
 msgctxt "Operator"
 msgid "Connect Vertex Path"
-msgstr "Kết Nối Đường Đỉnh"
+msgstr "Kết Nối Đường Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Connect Vertex Pairs"
-msgstr "Kết Nối Đỉnh Đôi"
+msgstr "Kết Nối Điểm Đỉnh Đôi"
 
 msgctxt "Operator"
 msgid "Rip Vertices"
@@ -80723,7 +80723,7 @@ msgid "Seams"
 msgstr "Vết Sẹo"
 
 msgid "Vertex Group Weights"
-msgstr "Quyền Lượng Nhóm Đỉnh"
+msgstr "Quyền Lượng Nhóm Điểm Đỉnh"
 
 msgid "Mesh Analysis"
 msgstr "Phân Tích Mạng Lưới"
@@ -80741,7 +80741,7 @@ msgid "Snap To"
 msgstr "Hút Dính Đến"
 
 msgid "PAINT_GPENCILEDIT_GPENCILSCULPT_GPENCILWEIGHT_GPENCILVERTEX_GPENCILOBJECTDraw Grease PencilEdit Grease PencilSculpt Grease PencilWeight Grease PencilVertex Grease PencilGrease Pencil"
-msgstr "SƠN_BIÊNTẬPBÚTSÁP_KHẮCBUTSÁP_QUYỀNLƯỜNGBÚTSÁP_ĐỈNHBÚTSÁP_VẬTTHỂBÚTSÁPVẽ BiênTậpBútSáp KhắcBútSáp QuyềnLượngBútSáp ĐỉnhSápBút BútSáp"
+msgstr "SƠN_BIÊNTẬPBÚTSÁP_KHẮCBUTSÁP_QUYỀNLƯỜNGBÚTSÁP_ĐIỂM ĐỈNHBÚTSÁP_VẬTTHỂBÚTSÁPVẽ BiênTậpBútSáp KhắcBútSáp QuyềnLượngBútSáp Điểm ĐỉnhSápBút BútSáp"
 
 msgctxt "Operator"
 msgid "Move Texture Space"
@@ -80848,7 +80848,7 @@ msgstr "Hình Dạng Hiện Đến Mạng Lưới"
 
 msgctxt "Operator"
 msgid "Limit Total Vertex Groups"
-msgstr "Hạn Chế Tổng Nhóm Đỉnh"
+msgstr "Hạn Chế Tổng Nhóm Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Particle System"
@@ -80907,7 +80907,7 @@ msgid "Paste X-Flipped Pose"
 msgstr "Dán Dạng Đứng Lật Hướng X"
 
 msgid "Vertex Context Menu"
-msgstr "Danh Bạ Bối Cảnh Đỉnh"
+msgstr "Danh Bạ Bối Cảnh Điểm Đỉnh"
 
 msgctxt "Operator"
 msgid "Smooth Laplacian"
@@ -81547,11 +81547,11 @@ msgstr "Biến hóa không gian khùng điện chỉ được sử dụng cho v�
 
 #, python-format
 msgid "Invalid vertex index %d (expected to be within 0 to %d range)"
-msgstr "Chỉ số đỉnh không hợp lệ %d (định ở trong phạm vi 0 đến %d)"
+msgstr "Chỉ số điểm đỉnh không hợp lệ %d (định ở trong phạm vi 0 đến %d)"
 
 #, python-format
 msgid "Invalid vertex index %d (expected to be within 0 to %d range))"
-msgstr "Chỉ số đỉnh không hợp lệ %d (định ở trong phạm vi 0 đến %d)"
+msgstr "Chỉ số điểm đỉnh không hợp lệ %d (định ở trong phạm vi 0 đến %d)"
 
 msgid "At least two points required"
 msgstr "Phải có hai điểm trở lên"
@@ -81589,7 +81589,7 @@ msgid "NGon Face"
 msgstr "Mặt Đa Giác"
 
 msgid "NGon Face-Vertex"
-msgstr "Đỉnh-Mặt Đa Giác"
+msgstr "Điểm Đỉnh-Mặt Đa Giác"
 
 msgid "ShapeKey"
 msgstr "Mẫu Dạng"
@@ -81625,7 +81625,7 @@ msgid "Source mesh doesn't have any faces, None of the 'Face' mappings can be us
 msgstr "Mạng lưới nguồn không có mặt nào, cho trường hợp này không thể áp dụng các ánh xạ 'Mặt'"
 
 msgid "Source or destination meshes do not have any vertices, cannot transfer vertex data"
-msgstr "Mạng lưới nguồn và đích không có đỉnh nào, không thể truyền dữ liệu đỉnh"
+msgstr "Mạng lưới nguồn và đích không có điểm đỉnh nào, không thể truyền dữ liệu điểm đỉnh"
 
 msgid "Source and destination meshes do not have the same amount of edges, 'Topology' mapping cannot be used in this case"
 msgstr "Mạng lưới nguồn và đích không có cùng số lượng cạnh, không thể dùng ánh xạ 'Hình Dạng Học' cho trường hợp này"
@@ -82989,7 +82989,7 @@ msgid "Could not separate selected curve(s)"
 msgstr "Không thể chẻ các đường cong được chọn"
 
 msgid "Cannot separate curves with vertex keys"
-msgstr "Không thể chẻ riêng đường cong có bức ảnh mẫu đỉnh"
+msgstr "Không thể chẻ riêng đường cong có bức ảnh mẫu điểm đỉnh"
 
 msgid "Cannot separate current selection"
 msgstr "Không thể chẻ riêng sự lựa chọn hiện tại"
@@ -83128,7 +83128,7 @@ msgid "Cannot convert to the selected type"
 msgstr "Không thể biến đổi thành loại được chọn"
 
 msgid "Annotation Create Poly: LMB click to place next stroke vertex | ESC/Enter to end  (or click outside this area)"
-msgstr "Lời Ghi Chú Chế Tạo Đa Giác: bấm NCT để dán đỉnh nét tiếp theo | ESC/Enter để kết thúc (hay bấm ra ngoài khu vực này)"
+msgstr "Lời Ghi Chú Chế Tạo Đa Giác: bấm NCT để dán điểm đỉnh nét tiếp theo | ESC/Enter để kết thúc (hay bấm ra ngoài khu vực này)"
 
 msgid "Annotation Eraser: Hold and drag LMB or RMB to erase | ESC/Enter to end  (or click outside this area)"
 msgstr "Lời Ghi Chú Cục Gôm: Bấm giữ và kéo NCT hay NCP để bôi | ESC/Enter để kết thúc (hay bấm ra ngoài khu vực này)"
@@ -83197,7 +83197,7 @@ msgid "No layers to flatten"
 msgstr "Không có lớp để gồm"
 
 msgid "Current Vertex Group is locked"
-msgstr "Nhóm Đỉnh Hiện Tại bị khóa"
+msgstr "Nhóm Điểm Đỉnh Hiện Tại bị khóa"
 
 msgid "Apply all rotations before join objects"
 msgstr "Áp dụng hết xoay trước nối lại vật thể"
@@ -83398,7 +83398,7 @@ msgid "Cannot sculpt while animation is playing"
 msgstr "Không thể khắc khi đang hát hoạt hình"
 
 msgid "Select before some Vertex to use as a filter color"
-msgstr "Chọn vài Đỉnh trước để dùng một bộ lọc màu"
+msgstr "Chọn vài Điểm Đỉnh trước để dùng một bộ lọc màu"
 
 msgid "Trace"
 msgstr "Chép Trên"
@@ -83420,7 +83420,7 @@ msgid "Unable to find Vertex Information to create palette"
 msgstr "Không thể tìm được Thông Tin dữ liệu cho chế tạo bảng màu"
 
 msgid "GPencil Vertex Paint: LMB to paint | RMB/Escape to Exit | Ctrl to Invert Action"
-msgstr "Sơn Đỉnh Bút Sáp: NCT cho sơn | NCP/Escape để thoát | Ctrl để Đảo Nghịch Hành Động"
+msgstr "Sơn Điểm Đỉnh Bút Sáp: NCT cho sơn | NCP/Escape để thoát | Ctrl để Đảo Nghịch Hành Động"
 
 msgid "Cannot Paint while play animation"
 msgstr "Không Thể Sơn khi đang hát lại hoạt hình"
@@ -84233,7 +84233,7 @@ msgid "Mesh Data"
 msgstr "Mạng Lưới Dữ Liệu"
 
 msgid "No weights/vertex groups on object(s)"
-msgstr "Chưa có quyền lượng/nhóm đỉnh trên các vật thể"
+msgstr "Chưa có quyền lượng/nhóm điểm đỉnh trên các vật thể"
 
 msgctxt "Mesh"
 msgid "Plane"
@@ -84348,7 +84348,7 @@ msgid "Rip failed"
 msgstr "Xé bị thất bại"
 
 msgid "Vertex select - Shift-Click for multiple modes, Ctrl-Click contracts selection"
-msgstr "Lựa chọn đỉnh - Shift-Bấm cho nhiều chế độ, Ctrl-Bấm rút sự lựa chọn nhỏ"
+msgstr "Lựa chọn Điểm Đỉnh - Shift-Bấm cho nhiều chế độ, Ctrl-Bấm rút sự lựa chọn nhỏ"
 
 msgid "Edge select - Shift-Click for multiple modes, Ctrl-Click expands/contracts selection depending on the current mode"
 msgstr "Lựa chọn cạnh - Shift-Bấm cho nhiều chế độ, Ctrl-Bấm để mở rộng/rút nhỏ sự lựa chọn tùy chế đồ hiện tại"
@@ -84363,19 +84363,19 @@ msgid "No matching face regions found"
 msgstr "Không tìm được vùng mặt giống"
 
 msgid "Mesh object(s) have no active vertex/edge/face"
-msgstr "Vật thể thì không có đỉnh/cạnh/mặt hoạt động"
+msgstr "Vật thể thì không có điểm đỉnh/cạnh/mặt hoạt động"
 
 msgid "Does not work in face selection mode"
 msgstr "Không hoạt động trong chế độ sự lựa chọn mặt"
 
 msgid "This operator requires an active vertex (last selected)"
-msgstr "Thao tác này yêu cầu một đỉnh hoạt động (được chọn cuối)"
+msgstr "Thao tác này yêu cầu một điểm đỉnh hoạt động (được chọn cuối)"
 
 msgid "Must be in vertex selection mode"
 msgstr "Phải ở trong chế độ sự lựa chọn"
 
 msgid "No weights/vertex groups on object"
-msgstr "Chưa có quyền lượng/nhóm đỉnh trong vật thể"
+msgstr "Chưa có quyền lượng/nhóm điểm đỉnh trong vật thể"
 
 msgid "No face selected"
 msgstr "Chưa chọn mặt nào"
@@ -84384,10 +84384,10 @@ msgid "No edge selected"
 msgstr "Chưa chọn cạnh nào"
 
 msgid "No vertex selected"
-msgstr "Chưa chọn đỉnh nào"
+msgstr "Chưa chọn điểm đỉnh nào"
 
 msgid "No vertex group among the selected vertices"
-msgstr "Không có nhóm đỉnh nào trong các đỉnh được chọn"
+msgstr "Không có nhóm điểm đỉnh nào trong các điểm đỉnh được chọn"
 
 #, python-format
 msgid "%s: confirm, %s: cancel, %s: point to mouse (%s), %s: point to Pivot, %s: point to object origin, %s: reset normals, %s: set & point to 3D cursor, %s: select & point to mesh item, %s: invert normals (%s), %s: spherize (%s), %s: align (%s)"
@@ -84403,7 +84403,7 @@ msgid "Could not find any selected edges that can be rotated"
 msgstr "Không thể tìm mặt được chọn mà có thể xoay"
 
 msgid "No selected vertex"
-msgstr "Chưa chọn đỉnh nào"
+msgstr "Chưa chọn điểm đỉnh nào"
 
 msgid "Mesh(es) do not have shape keys"
 msgstr "Các mạng lưới không có mẫu dạng"
@@ -84427,7 +84427,7 @@ msgid "No faces filled"
 msgstr "Không làm đầy được mặt"
 
 msgid "No active vertex group"
-msgstr "Không có nhóm đỉnh hoạt động"
+msgstr "Không có nhóm điểm đỉnh hoạt động"
 
 msgid "View not found, cannot sort by view axis"
 msgstr "Không tìm được màn chiếu, không thể sắp thự tự bằng trục màn"
@@ -84436,7 +84436,7 @@ msgid "Does not support Individual Origin as pivot"
 msgstr "Không hỗ trợ Gốc Tọa Đồ Riêng được làm điểm tựa"
 
 msgid "Can only copy one custom normal, vertex normal or face normal"
-msgstr "Chỉ có thể chép lại một pháp tuyến tùy chọn, pháp tuyến đỉnh, hay pháp tuyến mặt"
+msgstr "Chỉ có thể chép lại một pháp tuyến tùy chọn, pháp tuyến điểm đỉnh, hay pháp tuyến mặt"
 
 #, python-format
 msgid "Removed: %d vertices, %d edges, %d faces"
@@ -84504,11 +84504,11 @@ msgstr "Không thể thêm hơn %i bản đồ UV"
 
 #, python-format
 msgid "Cannot add more than %i vertex color layers"
-msgstr "Không thể thêm hơn %i lớp màu sắc đỉnh"
+msgstr "Không thể thêm hơn %i lớp màu sắc điểm đỉnh"
 
 #, python-format
 msgid "Cannot add more than %i sculpt vertex color layers"
-msgstr "Không thể thêm hơn %i lớp màu sắc đỉnh khắc"
+msgstr "Không thể thêm hơn %i lớp màu sắc điểm đỉnh khắc"
 
 #, python-format
 msgid "%d %s mirrored, %d failed"
@@ -84531,7 +84531,7 @@ msgid "Selected meshes must have equal numbers of vertices"
 msgstr "Mạng lưới được chọn phải có số lượng đỉnh bằng nhau"
 
 msgid "No additional selected meshes with equal vertex count to join"
-msgstr "Không còn thêm mạng lưới được chọn có số lượng đỉnh bằng nhau để kết nối"
+msgstr "Không còn thêm mạng lưới được chọn có số lượng điểm đỉnh bằng nhau để kết nối"
 
 #, python-format
 msgid "Joining results in %d vertices, limit is %ld"
@@ -84972,7 +84972,7 @@ msgid "No supported objects were selected"
 msgstr "Chưa được chọn vật thể nào được hỗ trợ"
 
 msgid "Requires selected vertices or active vertex group"
-msgstr "Cần có các đỉnh được chọn hay nhóm đỉnh hoạt động"
+msgstr "Cần có các điểm đỉnh được chọn hay nhóm điểm đỉnh hoạt động"
 
 msgid "Armature has no active object bone"
 msgstr "Cốt không có xương vật thể hoạt động"
@@ -85078,7 +85078,7 @@ msgstr "%d tầng mới được xây dựng lại"
 
 #, python-format
 msgid "Mesh '%s' has no skin vertex data"
-msgstr "Mạng lưới '%s' không có dữ liệu đỉnh da"
+msgstr "Mạng lưới '%s' không có dữ liệu điểm đỉnh da"
 
 msgid "This modifier operation is not allowed from Edit mode"
 msgstr "Không cho dùng thao tác cụ sửa đổi này trong Chế Độ Biên Tập"
@@ -85122,7 +85122,7 @@ msgid "No active bone"
 msgstr "Không có xương hoạt động"
 
 msgid "Not enough vertices for vertex-parent"
-msgstr "Không đủ đỉnh cho phụ huynh-đỉnh"
+msgstr "Không đủ điểm đỉnh cho phụ huynh-điểm đỉnh"
 
 msgid "Operation cannot be performed in edit mode"
 msgstr "Thao tác không thể thực hành trong chế độ biên tập"
@@ -85277,7 +85277,7 @@ msgid "%s %s vertex groups of the active object"
 msgstr "%s %s nhóm điểm của vật thể hoạt động"
 
 msgid "No vertex groups to operate on"
-msgstr "Không có nhóm đỉnh để tác dụng"
+msgstr "Không có nhóm điểm đỉnh để tác dụng"
 
 msgid "All groups are locked"
 msgstr "Hết nhóm được khóa"
@@ -85289,40 +85289,40 @@ msgid "Editmode lattice is not supported yet"
 msgstr "Chưa hỗ trợ chế độ biên tập lưới rào"
 
 msgid "Invalid vertex group index"
-msgstr "Chỉ số nhóm đỉnh không hợp lệ"
+msgstr "Chỉ số nhóm điểm đỉnh không hợp lệ"
 
 msgid "Vertex group is locked"
-msgstr "Nhóm đỉnh bị khóa"
+msgstr "Nhóm Điểm Đỉnh bị khóa"
 
 #, python-format
 msgid "%d vertex weights limited"
-msgstr "Được hạn chế %d quyền lượng đỉnh"
+msgstr "Được hạn chế %d quyền lượng điểm đỉnh"
 
 #, python-format
 msgid "Copy vertex groups to selected: %d done, %d failed (object data must support vertex groups and have matching indices)"
-msgstr "Chép nhóm đỉnh đến được chọn: %d xong, %d thất bại (dữ liệu vật thể phải hỗ trợ nhóm đỉnh và có chỉ số giống)"
+msgstr "Chép nhóm điểm đỉnh đến được chọn: %d xong, %d thất bại (dữ liệu vật thể phải hỗ trợ nhóm điểm đỉnh và có chỉ số giống)"
 
 msgid "No active editable object"
 msgstr "Không có vật thể có thể biên tập"
 
 msgid "Object type does not support vertex groups"
-msgstr "Loại vật thể không hỗ trợ nhóm đỉnh"
+msgstr "Loại vật thể không hỗ trợ nhóm điểm đỉnh"
 
 #, python-format
 msgid "Object type \"%s\" does not have editable data"
 msgstr "Loại vật thể \"%s\" không có dữ liệu có thể biên tập"
 
 msgid "Object has no vertex groups"
-msgstr "Vật thể không có nhóm đỉnh"
+msgstr "Vật thể không có nhóm điểm đỉnh"
 
 msgid "Only mesh objects are supported"
 msgstr "Chỉ vật thể mạng lưới được hỗ trợ"
 
 msgid "The active mesh object has no vertex group data"
-msgstr "Vật thể mạng lưới hoạt động không có dữ liệu nhóm đỉnh"
+msgstr "Vật thể mạng lưới hoạt động không có dữ liệu nhóm điểm đỉnh"
 
 msgid "Vertex select needs to be enabled in weight paint mode"
-msgstr "Cần bật chọn đỉnh trong chế độ sơn quyền lượng"
+msgstr "Cần bật chọn Điểm Đỉnh trong chế độ sơn quyền lượng"
 
 #, python-format
 msgid "Volume \"%s\" failed to load: %s"
@@ -85845,7 +85845,7 @@ msgid "The modifier used does not support deformed locations"
 msgstr "Cụ sửa đổi đang dùng không hỗ trợ vị trí bị méo hóa"
 
 msgid "No active vertex group for painting, aborting"
-msgstr "Không có nhóm đỉnh hoạt động để sơn, đang hủy"
+msgstr "Không có nhóm điểm đỉnh hoạt động để sơn, đang hủy"
 
 msgid "Not supported in dynamic topology mode"
 msgstr "Không hỗ trợ trong chế độ tô pô động lý"
@@ -85866,10 +85866,10 @@ msgid "OK"
 msgstr "Được"
 
 msgid "Vertex Data Detected!"
-msgstr "Được Phát Hiện Dữ Liệu Đỉnh!"
+msgstr "Được Phát Hiện Dữ Liệu Điểm Đỉnh!"
 
 msgid "Dyntopo will not preserve vertex colors, UVs, or other customdata"
-msgstr "Hình dạng học động lý sẽ không giữ nguyên màu đỉnh, UV, hay dữ liệu khác tùy chọn"
+msgstr "Hình dạng học động lý sẽ không giữ nguyên màu điểm đỉnh, UV, hay dữ liệu khác tùy chọn"
 
 msgid "Generative Modifiers Detected!"
 msgstr "Được Phát Hiện Cụ Sửa Đổi Chế Tạo!"
@@ -85884,7 +85884,7 @@ msgid "Texture mapping not set to 3D, results may be unpredictable"
 msgstr "Ánh xạ họa tiết chưa được đặt 2D, có lẽ kết qủa không thể dự đoán"
 
 msgid "Move the mouse to expand the mask from the active vertex. LMB: confirm mask, ESC/RMB: cancel"
-msgstr "Di chuyển chuột để mở rộng mặt nạ từ đỉnh hoạt động. NCT: chấp nhận mặt nạ, ESC/NCP: hủy"
+msgstr "Di chuyển chuột để mở rộng mặt nạ từ điểm đỉnh hoạt động. NCT: chấp nhận mặt nạ, ESC/NCP: hủy"
 
 msgid "non-triangle face"
 msgstr "mặt vô tam giác"
@@ -85893,7 +85893,7 @@ msgid "multi-res modifier"
 msgstr "Cụ sửa đổi đa phân giải"
 
 msgid "vertex data"
-msgstr "dữ liệu đỉnh"
+msgstr "dữ liệu điểm đỉnh"
 
 msgid "edge data"
 msgstr "dữ liệu cạnh"
@@ -87517,7 +87517,7 @@ msgid "Control Point:"
 msgstr "Điểm Kiểm Soát:"
 
 msgid "Vertex:"
-msgstr "Đỉnh:"
+msgstr "Điểm Đỉnh:"
 
 msgid "Median:"
 msgstr "Trung Vị:"
@@ -87529,7 +87529,7 @@ msgid "W:"
 msgstr "Quyền Lượng:"
 
 msgid "Vertex Data:"
-msgstr "Dữ Liệu Đỉnh:"
+msgstr "Dữ Liệu Điểm Đỉnh:"
 
 msgid "Vertices Data:"
 msgstr "Dữ Liệu Đỉnh:"
@@ -87541,7 +87541,7 @@ msgid "Mean Bevel Weight:"
 msgstr "Quyền Lượng Xiên Trung Bình:"
 
 msgid "Vertex Crease:"
-msgstr "Nhăn Đỉnh:"
+msgstr "Nhăn Điểm Đỉnh:"
 
 msgid "Mean Vertex Crease:"
 msgstr "Nhăn Trung Bình:"
@@ -87610,7 +87610,7 @@ msgid "Displays local values"
 msgstr "Hiển thị giá trị địa phương"
 
 msgid "Vertex weight used by Bevel modifier"
-msgstr "Quyền lượng đỉnh của cụ sửa đổi Xiên"
+msgstr "Quyền lượng Điểm Đỉnh của cụ sửa đổi Xiên"
 
 msgid "Weight used by the Subdivision Surface modifier"
 msgstr "Quyền lượng của cụ sửa đổi Phân Hóa Bề Mặt"
@@ -87634,13 +87634,13 @@ msgid "Tilt of curve control points"
 msgstr "Nghiêng của điểm kiểm soát đường cong"
 
 msgid "Normalize weights of active vertex (if affected groups are unlocked)"
-msgstr "Đơn vị hóa quyền lượng của đỉnh hoạt động (nếu nhóm được ảnh hưởng không bị khóa)"
+msgstr "Đơn vị hóa quyền lượng của điểm đỉnh hoạt động (nếu nhóm được ảnh hưởng không bị khóa)"
 
 msgid "Copy active vertex to other selected vertices (if affected groups are unlocked)"
-msgstr "Chép đỉnh hoạt động đến các đỉnh khác được chọn (nếu nhóm được ảnh hưởng không bị khóa)"
+msgstr "Chép điểm đỉnh hoạt động đến các điểm đỉnh khác được chọn (nếu nhóm được ảnh hưởng không bị khóa)"
 
 msgid "Vertex Weights"
-msgstr "Quyền Lượng Đỉnh"
+msgstr "Quyền Lượng Điểm Đỉnh"
 
 msgid "No active object found"
 msgstr "Không tìm được vật thể hoạt động"
@@ -88114,7 +88114,7 @@ msgid "Use 'Time_Translate' transform mode instead of 'Translation' mode for tra
 msgstr "Dùng chế độ biến hóa 'Dịch_ThờiGian' thay thế chế độ 'Dịch' cho dịch bức ảnh mẫu trong Bộ Biên Tập Bảng Hoạt Hình"
 
 msgid "Vertex Slide: "
-msgstr "Trượt Đỉnh: "
+msgstr "Trượt Điểm Đỉnh: "
 
 msgid "Create Orientation's 'use' parameter only valid in a 3DView context"
 msgstr "Tham số 'sử dụng' của Chế Tạo Định Hướng chỉ hợp lệ trong một bối cảnh Màn 3D"
@@ -88154,7 +88154,7 @@ msgid "Cannot use zero-length curve"
 msgstr "Không thể dùng đường cong có bề dài = 0"
 
 msgid "Cannot use vertex with zero-length normal"
-msgstr "Không thể dùng đỉnh có pháp tuyến độ dài = 0"
+msgstr "Không thể dùng điểm đỉnh có pháp tuyến độ dài = 0"
 
 msgid "Cannot use zero-length edge"
 msgstr "Không thể dùng cạnh có bề dài = 0"
@@ -88230,13 +88230,13 @@ msgid "Numeric input evaluation"
 msgstr "Tính toán ngõ vào số"
 
 msgid "UV Vertex"
-msgstr "Đỉnh UV"
+msgstr "Điểm Đỉnh UV"
 
 msgid "Cannot split selection when sync selection is enabled"
 msgstr "Không thể chẻ sự lưạ chọn khi bật sự lựa chọn đồng bộ"
 
 msgid "Pinned vertices can be selected in Vertex Mode only"
-msgstr "Đỉnh được đinh ghim chỉ được chọn trong Chế Độ Đỉnh"
+msgstr "Điểm Đỉnh được đinh ghim chỉ được chọn trong Chế Độ Điểm Đỉnh"
 
 #, python-format
 msgid "Mode(TAB) %s, (S)nap %s, (M)idpoints %s, (L)imit %.2f (Alt Wheel adjust) %s, Switch (I)sland, shift select vertices"
@@ -88809,11 +88809,11 @@ msgstr "Sai lầm xóa bản đồ mặt"
 
 #, python-format
 msgid "Vertex color '%s' not found"
-msgstr "Không tìm được màu đỉnh '%s'"
+msgstr "Không tìm được màu Điểm Đỉnh '%s'"
 
 #, python-format
 msgid "Sculpt vertex color '%s' not found"
-msgstr "Không tìm được màu đỉnh khắc '%s'"
+msgstr "Không tìm được màu điểm đỉnh khắc '%s'"
 
 #, python-format
 msgid "Texture layer '%s' not found"
@@ -88832,11 +88832,11 @@ msgid "Metaball '%s' does not contain spline given"
 msgstr "Siêu cầu '%s; không có mẫu cong được xác định"
 
 msgid "Negative vertex index in vertex_indices_set"
-msgstr "Chỉ số đỉnh có giá trị âm trong tập_chỉ_số_đỉnh"
+msgstr "Chỉ số điểm đỉnh có giá trị âm trong tập_chỉ_số_điểm đỉnh"
 
 #, python-format
 msgid "Duplicate index %d in vertex_indices_set"
-msgstr "Sao chép chỉ số %d trong tập_chỉ_số_đỉnh"
+msgstr "Sao chép chỉ số %d trong tập_chỉ_số_điểm đỉnh"
 
 msgid "Unable to create new strip"
 msgstr "Không thể chế tạo một đoạn mới"
@@ -88925,14 +88925,14 @@ msgid "VertexGroup.remove(): cannot be called while object is in edit mode"
 msgstr "VertexGroup.remove(): không thể dùng khi vật thể trong chế độ biên tập"
 
 msgid "Vertex not in group"
-msgstr "Đỉnh không ở trong nhóm"
+msgstr "Điểm Đỉnh không ở trong nhóm"
 
 msgid "FaceMap.add(): cannot be called while object is in edit mode"
 msgstr "FaceMap.add(): không thể dùng khi vật thể đang ở trong chế độ biên tập"
 
 #, python-format
 msgid "VertexGroup '%s' not found in object '%s'"
-msgstr "Không tìm được nhóm đỉnh '%s' trong vật thể '%s'"
+msgstr "Không tìm được nhóm Điểm Đỉnh '%s' trong vật thể '%s'"
 
 #, python-format
 msgid "Constraint '%s' not found in object '%s'"
@@ -88977,13 +88977,13 @@ msgid "Object should be of mesh type"
 msgstr "Vật thể nên là loại mạng lưới"
 
 msgid "No vertex groups assigned to mesh"
-msgstr "Chưa chỉ định nhóm đỉnh nào cho mạng lưới"
+msgstr "Chưa chỉ định nhóm điểm đỉnh nào cho mạng lưới"
 
 msgid "Bad assignment mode"
 msgstr "Chế độ chỉ định không tốt"
 
 msgid "Bad vertex index in list"
-msgstr "Có chỉ số đỉnh không tốt trong danh sách"
+msgstr "Có chỉ số điểm đỉnh không tốt trong danh sách"
 
 #, python-format
 msgid "Object '%s' can't be selected because it is not in View Layer '%s'!"
@@ -90009,28 +90009,28 @@ msgid "The number of faces that use each edge as one of their sides"
 msgstr "Số lượng mặt sử dụng mỗi cạnh để làm một cạnh của chúng nó"
 
 msgid "Vertex Index 1"
-msgstr "Chỉ số đỉnh 1"
+msgstr "Chỉ số Điểm Đỉnh 1"
 
 msgid "The index of the first vertex in the edge"
-msgstr "Chỉ số của đỉnh thứ nhất trong cạnh"
+msgstr "Chỉ số của điểm đỉnh thứ nhất trong cạnh"
 
 msgid "Vertex Index 2"
-msgstr "Chỉ số đỉnh 2"
+msgstr "Chỉ số Điểm Đỉnh 2"
 
 msgid "The index of the second vertex in the edge"
-msgstr "Chỉ số của đỉnh thứ hai trong cạnh"
+msgstr "Chỉ số của điểm đỉnh thứ hai trong cạnh"
 
 msgid "Position 1"
 msgstr "Vị Trí 1"
 
 msgid "The position of the first vertex in the edge"
-msgstr "Vị trí của đỉnh thứ nhất trong cạnh"
+msgstr "Vị trí của điểm đỉnh thứ nhất trong cạnh"
 
 msgid "Position 2"
 msgstr "Vị Trí 2"
 
 msgid "The position of the second vertex in the edge"
-msgstr "Vị trí của đỉnh thứ hai trong cạnh"
+msgstr "Vị trí của điểm đỉnh thứ hai trong cạnh"
 
 msgid "The surface area of each of the mesh's faces"
 msgstr "Diện tích bề mặt từng mặt của mạng lưới"
@@ -90039,7 +90039,7 @@ msgid "The distance a point can be from the surface before the face is no longer
 msgstr "Khoảng cách xa của một điểm từ bề mặt để chấp nhận mặt không phải là mặt phẳng"
 
 msgid "Vertex Count"
-msgstr "Số Lượng Đỉnh"
+msgstr "Số Lượng Điểm Đỉnh"
 
 msgid "Number of edges or points in the face"
 msgstr "Số lượng cạnh hay điểm trong bề mặt"
@@ -90051,7 +90051,7 @@ msgid "Island Index"
 msgstr "Chỉ Số Hòn Đảo"
 
 msgid "The index of the each vertex's island. Indices are based on the lowest vertex index contained in each island"
-msgstr "Chỉ số hòn đảo của mỗi đỉnh. Chỉ số tùy chỉ số thấp nhất được chứa trong mỗi hòn đảo"
+msgstr "Chỉ số hòn đảo của mỗi điểm đỉnh. Chỉ số tùy chỉ số thấp nhất được chứa trong mỗi hòn đảo"
 
 msgid "Island Count"
 msgstr "Số Lượng Hòn Đảo"
@@ -90060,10 +90060,10 @@ msgid "The total number of mesh islands"
 msgstr "Tổng số hòn đảo mạng lưới"
 
 msgid "The number of vertices connected to this vertex with an edge, equal to the number of connected edges"
-msgstr "Số lượng đỉnh được kết nối với một cảnh, bằng số lượng cạnh được kết nối"
+msgstr "Số lượng điểm đỉnh được kết nối với một cảnh, bằng số lượng cạnh được kết nối"
 
 msgid "Number of faces that contain the vertex"
-msgstr "Số lượng mặt chứa đỉnh"
+msgstr "Số lượng mặt chứa điểm đỉnh"
 
 msgid "Realized geometry is not used when pick instances is true"
 msgstr "Hình dạng đã hình thành không được dùng khi chọn thực thể là đúng"
@@ -90207,10 +90207,10 @@ msgid "Length of each individual edge"
 msgstr "Chiều dài của mỗi cạnh"
 
 msgid "Position of the first vertex"
-msgstr "Vị trí của đỉnh đầu"
+msgstr "Vị trí của điểm đỉnh đầu"
 
 msgid "In offset mode, the distance between each socket on each axis. In end points mode, the position of the final vertex"
-msgstr "Trong chế độ nới, khoảng cách giữa mỗi ổ cằm từng trục. Trong chế độ điểm kết thúc, vị trí của đỉnh cuối"
+msgstr "Trong chế độ nới, khoảng cách giữa mỗi ổ cằm từng trục. Trong chế độ điểm kết thúc, vị trí của điểm đỉnh cuối"
 
 msgid "Segments must be at least 3"
 msgstr "Khúc phải là  3 trở lên"

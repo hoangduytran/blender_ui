@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 5.4.0 Alpha (b'62e45a516c66')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 08:37+0000\n"
-"PO-Revision-Date: 2026-12-11 20:48+0000\n"
+"PO-Revision-Date: 2026-12-11 21:09+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language-Team: London, UK\n"
 "Language: vi\n"
@@ -181980,7 +181980,7 @@ msgstr "%d xương được căn chỉnh với xương '%s'"
 #: source/blender/editors/armature/armature_naming.cc:276
 #, python-format
 msgid "New bone name collides with an existing vertex group name, vertex group names are unchanged. (%s::%s)"
-msgstr "Tên xương mới trùng với tên nhóm đỉnh hiện có, cho nên tên các nhóm điểm đỉnh sẽ không đổi, vẫn được giữ nguyên như cũ. (%s::%s)"
+msgstr "Tên xương mới trùng với tên nhóm điểm đỉnh hiện có, cho nên tên các nhóm điểm đỉnh sẽ không đổi, vẫn được giữ nguyên như cũ. (%s::%s)"
 
 #: source/blender/editors/armature/armature_relations.cc:357
 msgid "Active object is not a selected armature"
@@ -195288,7 +195288,7 @@ msgstr "%s: Kiểu nội suy trọng số khớp nối ngoài mong đợi %s đ�
 #: source/blender/io/usd/intern/usd_skel_convert.cc:1117
 #, python-format
 msgid "%s: Joint weights of unexpected size for vertex interpolation for prim %s"
-msgstr "%s: Trọng số khớp nối có kích thước không mong muốn trong phép nội suy đỉnh đối với cấu trúc cơ bản %s"
+msgstr "%s: Trọng số khớp nối có kích thước không mong muốn trong phép nội suy điểm đỉnh đối với cấu trúc cơ bản %s"
 
 #: source/blender/io/usd/intern/usd_skel_convert.cc:1126
 #, python-format
@@ -198625,15 +198625,15 @@ msgstr "Ảnh Hưởng Toàn Cầu:"
 
 #: source/blender/modifiers/intern/MOD_weightvgedit.cc:399
 msgid "VertexWeightEdit"
-msgstr "BiênSoạnTrọngLượngĐiểmĐỉnh"
+msgstr "BiênSoạnTrọngLượngĐiểmĐiểm Đỉnh"
 
 #: source/blender/modifiers/intern/MOD_weightvgmix.cc:488
 msgid "VertexWeightMix"
-msgstr "HòaTrộnTrọngLượngĐiểmĐỉnh"
+msgstr "HòaTrộnTrọngLượngĐiểmĐiểm Đỉnh"
 
 #: source/blender/modifiers/intern/MOD_weightvgproximity.cc:692
 msgid "VertexWeightProximity"
-msgstr "MứcLânCậnTrọngLượngĐiểmĐỉnh"
+msgstr "MứcLânCậnTrọngLượngĐiểmĐiểm Đỉnh"
 
 #. :src: Socket name from node group Geometry Input, file geometry_nodes_essentials.blend
 #: source/blender/modifiers/intern/MOD_wireframe.cc:112
@@ -202800,7 +202800,7 @@ msgstr "Chỉ số của điểm đỉnh thứ hai trong cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_edge_vertices.cc:20
 msgid "The position of the first vertex in the edge"
-msgstr "Vị trí của đỉnh đầu tiên trong cạnh"
+msgstr "Vị trí của điểm đỉnh đầu tiên trong cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_edge_vertices.cc:23
 msgid "The position of the second vertex in the edge"
@@ -202876,7 +202876,7 @@ msgstr "Số Hải Đảo"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_island.cc:17
 msgid "The index of the each vertex's island. Indices are based on the lowest vertex index contained in each island"
-msgstr "Chỉ số mỗi hải đảo của điểm đỉnh. Các chỉ số dựa trên chỉ số đỉnh thấp nhất nằm trong mỗi hải đảo"
+msgstr "Chỉ số mỗi hải đảo của điểm đỉnh. Các chỉ số dựa trên chỉ số điểm đỉnh thấp nhất nằm trong mỗi hải đảo"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_island.cc:22
 msgid "The total number of mesh islands"
@@ -203216,7 +203216,7 @@ msgstr "Thông số 'lan tỏa' cho từng góc đối với các góc vát hìn
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:96
 msgid "How many pieces is an edge beveled into, or, for vertex bevels, how many segments on the arcs between the edges."
-msgstr "Một cạnh được vát thành bao nhiêu phần, hoặc, đối với các cạnh vát tại đỉnh, các cung nối giữa các cạnh được chia thành bao nhiêu đoạn."
+msgstr "Một cạnh được vát thành bao nhiêu phần, hoặc, đối với các cạnh vát tại điểm đỉnh, các cung nối giữa các cạnh được chia thành bao nhiêu đoạn."
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_bevel.cc:104
 msgid "Superellipse shape parameter, used when there is no Profile, and also used for Arc and Patch miters"
@@ -203429,7 +203429,7 @@ msgstr "Vị trí của điểm đỉnh đầu tiên"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:43
 msgid "In offset mode, the distance between each socket on each axis. In end points mode, the position of the final vertex"
-msgstr "Trong chế độ dịch chuyển thì là khoảng cách giữa mỗi ổ cắm trên mỗi trục. Trong chế độ điểm cuối thì là vị trí của đỉnh cuối cùng"
+msgstr "Trong chế độ dịch chuyển thì là khoảng cách giữa mỗi ổ cắm trên mỗi trục. Trong chế độ điểm cuối thì là vị trí của điểm đỉnh cuối cùng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_uv_sphere.cc:39
 msgid "Segments must be at least 3"
@@ -210073,7 +210073,7 @@ msgstr "Bán Kính Va Chạm"
 
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 msgid "Collision radius for each vertex."
-msgstr "Bán kính va chạm cho mỗi đỉnh."
+msgstr "Bán kính va chạm cho mỗi điểm đỉnh."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
@@ -210124,7 +210124,7 @@ msgstr "Danh sách các thuộc tính tùy chỉnh được phân tách bằng d
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket description from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend
 msgid "Friction coefficient for each vertex."
-msgstr "Hệ số ma sát cho từng đỉnh."
+msgstr "Hệ số ma sát cho từng điểm đỉnh."
 
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 msgid "Add gravity to the simulation."
@@ -210153,11 +210153,11 @@ msgstr "Độ giảm chấn giúp tăng độ ổn định của mô phỏng đ�
 
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 msgid "Mass assigned to each vertex in the solver."
-msgstr "Khối lượng được ấn định cho từng đỉnh trong bộ giải."
+msgstr "Khối lượng được ấn định cho từng điểm đỉnh trong bộ giải."
 
 #. :src: Socket description from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 msgid "How strong each vertex is pinned to its input position."
-msgstr "Mức độ cố định của mỗi đỉnh so với vị trí đầu vào của nó."
+msgstr "Mức độ cố định của mỗi điểm đỉnh so với vị trí đầu vào của nó."
 
 #. :src: Socket name from node group Cloth Dynamics (Experimental), file geometry_nodes_dynamics_assets.blend
 #. :src: Socket name from node group Hair Dynamics, file geometry_nodes_dynamics_assets.blend

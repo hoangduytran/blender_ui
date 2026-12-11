@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 2.93.0 Beta (b'3c7b80ae2ca6')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-12-11 20:48+0000\n"
+"PO-Revision-Date: 2026-12-11 21:09+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -4205,7 +4205,7 @@ msgstr "Màu Điểm Đỉnh"
 #. :src: bpy.types.BakeSettings.target:'VERTEX_COLORS'
 #. :src: bpy.types.OBJECT_OT_bake.target:'VERTEX_COLORS'
 msgid "Bake to active vertex color layer on meshes"
-msgstr "Nướng vào tầng lớp màu đỉnh đang hoạt động trên mạng lưới"
+msgstr "Nướng vào tầng lớp màu điểm đỉnh đang hoạt động trên mạng lưới"
 
 #. :src: bpy.types.BakeSettings.use_automatic_name
 #. :src: bpy.types.OBJECT_OT_bake.use_automatic_name
@@ -35328,7 +35328,7 @@ msgstr "Giữ lại tập hợp mặt hiện tại trên khung lưới mới"
 
 #. :src: bpy.types.Mesh.use_remesh_preserve_vertex_colors
 msgid "Preserve Vertex Colors"
-msgstr "Giữ Nguyên Màu Đỉnh"
+msgstr "Giữ Nguyên Màu Điểm Đỉnh"
 
 #. :src: bpy.types.Mesh.use_remesh_preserve_vertex_colors
 msgid "Keep the current vertex colors on the new mesh"
@@ -88235,7 +88235,7 @@ msgstr "Làm Mịn Vị Trí"
 
 #. :src: bpy.types.SCULPT_OT_face_set_edit.mode:'FAIR_POSITIONS'
 msgid "Creates a smooth as possible geometry patch from the Face Set minimizing changes in vertex positions"
-msgstr "Chế tạo một miếng vá mịn nhất có thể từ Tập Hợp Mặt mà hạn chế cực tiểu sự thay đổi vị trí của đỉnh"
+msgstr "Chế tạo một miếng vá mịn nhất có thể từ Tập Hợp Mặt mà hạn chế cực tiểu sự thay đổi vị trí của điểm đỉnh"
 
 #. :src: bpy.types.SCULPT_OT_face_set_edit.mode:'FAIR_TANGENCY'
 msgid "Fair Tangency"
@@ -88744,7 +88744,7 @@ msgstr "Phóng chiếu hình học lên một bình diện được định ngh�
 
 #. :src: bpy.types.SCULPT_OT_sample_color
 msgid "Sample the vertex color of the active vertex"
-msgstr "Lấy mẫu từ màu đỉnh của đỉnh hoạt động"
+msgstr "Lấy mẫu từ màu điểm đỉnh của điểm đỉnh hoạt động"
 
 #. :src: bpy.types.SCULPT_OT_sample_detail_size
 msgctxt "Operator"
@@ -115623,7 +115623,7 @@ msgstr "Chỉnh Sửa các Thuộc Tính của Mặt"
 
 #. :src: bpy.types.ToolSettings.use_transform_correct_face_attributes
 msgid "Correct data such as UV's and vertex colors when transforming"
-msgstr "Sửa dữ liệu như UV và màu đỉnh khi đang biến hóa"
+msgstr "Sửa dữ liệu như UV và màu điểm đỉnh khi đang biến hóa"
 
 #. :src: bpy.types.ToolSettings.use_transform_correct_keep_connected
 msgid "Keep Connected"
@@ -119549,7 +119549,7 @@ msgstr "Bỏ qua '%s', không phải là khung lưới"
 #: scripts/startup/bl_operators/object.py:390
 #, python-format
 msgid "Skipping '%s', vertex count differs"
-msgstr "Bỏ qua '%s', đếm số lượng đỉnh không giống"
+msgstr "Bỏ qua '%s', đếm số lượng điểm đỉnh không giống"
 
 #: scripts/startup/bl_operators/object.py:490
 msgid "Expected one other selected mesh object to copy from"
@@ -120481,12 +120481,12 @@ msgstr "Đảo Nghịch Khóa Toàn Bộ"
 #: scripts/startup/bl_ui/properties_data_mesh.py:498
 msgctxt "Operator"
 msgid "Store Sculpt Vertex Color"
-msgstr "Chứa Màu Đỉnh Khắc"
+msgstr "Chứa Màu Điểm Đỉnh Khắc"
 
 #: scripts/startup/bl_ui/properties_data_mesh.py:499
 msgctxt "Operator"
 msgid "Load Sculpt Vertex Color"
-msgstr "Nhập Màu Đỉnh Khắc"
+msgstr "Nhập Màu Điểm Đỉnh Khắc"
 
 #: scripts/startup/bl_ui/properties_data_mesh.py:556
 msgid "Store"
@@ -130774,7 +130774,7 @@ msgstr "Không tìm thấy các mặt nào trong đối tượng \"%s\" cả"
 #: source/blender/editors/object/object_bake_api.c:457
 #, python-format
 msgid "No vertex colors layer found in the object \"%s\""
-msgstr "Không tìm được tầng lớp màu đỉnh nào trong đối tượng \"%s\""
+msgstr "Không tìm được tầng lớp màu điểm đỉnh nào trong đối tượng \"%s\""
 
 #: source/blender/editors/object/object_bake_api.c:466
 #, python-format
@@ -131532,7 +131532,7 @@ msgstr "Chỉ đối tượng mạng lưới được hỗ trợ"
 
 #: source/blender/editors/object/object_vgroup.c:2739
 msgid "The active mesh object has no vertex group data"
-msgstr "Đối tượng mạng lưới hoạt động không có dữ liệu nhóm đỉnh"
+msgstr "Đối tượng mạng lưới hoạt động không có dữ liệu nhóm điểm đỉnh"
 
 #: source/blender/editors/object/object_vgroup.c:2780
 msgid "Vertex select needs to be enabled in weight paint mode"
@@ -135805,7 +135805,7 @@ msgstr "Không tìm thấy màu điểm đỉnh '%s'"
 #: source/blender/makesrna/intern/rna_mesh.c:1519
 #, python-format
 msgid "Sculpt vertex color '%s' not found"
-msgstr "Không tìm được màu đỉnh khắc '%s'"
+msgstr "Không tìm được màu điểm đỉnh khắc '%s'"
 
 #: source/blender/makesrna/intern/rna_mesh.c:1574
 #, python-format

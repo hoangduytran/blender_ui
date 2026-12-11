@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Blender 4.5.0 Release Candidate (b'08ec4602a2f7')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-14 09:15+0000\n"
-"PO-Revision-Date: 2026-12-11 20:48+0000\n"
+"PO-Revision-Date: 2026-12-11 21:09+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language: vi\n"
 "Language-Team: London, UK\n"
@@ -172167,11 +172167,11 @@ msgstr "Khóa các nhóm điểm đỉnh đã chọn của đối tượng đang
 
 #: source/blender/editors/object/object_vgroup.cc:3269
 msgid "Lock unselected vertex groups of the active object"
-msgstr "Khóa các nhóm đỉnh chưa được chọn của đối tượng đang hoạt động lại"
+msgstr "Khóa các nhóm điểm đỉnh chưa được chọn của đối tượng đang hoạt động lại"
 
 #: source/blender/editors/object/object_vgroup.cc:3271
 msgid "Lock selected and unlock unselected vertex groups of the active object"
-msgstr "Khóa các nhóm đỉnh đã được chọn và mở khóa các nhóm đỉnh chưa được chọn của đối tượng đang hoạt động"
+msgstr "Khóa các nhóm điểm đỉnh đã được chọn và mở khóa các nhóm điểm đỉnh chưa được chọn của đối tượng đang hoạt động"
 
 #: source/blender/editors/object/object_vgroup.cc:3277
 msgid "Unlock all vertex groups of the active object"
@@ -172179,7 +172179,7 @@ msgstr "Mở khóa toàn bộ các nhóm điểm đỉnh của đối tượng �
 
 #: source/blender/editors/object/object_vgroup.cc:3279
 msgid "Unlock selected vertex groups of the active object"
-msgstr "Mở khóa các nhóm đỉnh đã chọn của đối tượng hoạt động"
+msgstr "Mở khóa các nhóm điểm đỉnh đã chọn của đối tượng hoạt động"
 
 #: source/blender/editors/object/object_vgroup.cc:3281
 msgid "Unlock unselected vertex groups of the active object"
@@ -172203,7 +172203,7 @@ msgstr "Bật/tắt khóa các nhóm điểm đỉnh chưa chọn của đối t
 
 #: source/blender/editors/object/object_vgroup.cc:3295
 msgid "Toggle locks of all and invert unselected vertex groups of the active object"
-msgstr "Bật/tắt khóa toàn bộ và đảo ngược các nhóm đỉnh không được chọn của đối tượng đang hoạt động"
+msgstr "Bật/tắt khóa toàn bộ và đảo ngược các nhóm điểm đỉnh không được chọn của đối tượng đang hoạt động"
 
 #: source/blender/editors/object/object_vgroup.cc:3302
 msgid "Invert locks of all vertex groups of the active object"
@@ -172215,7 +172215,7 @@ msgstr "Đảo ngược khóa các nhóm điểm đỉnh đã chọn của đố
 
 #: source/blender/editors/object/object_vgroup.cc:3307
 msgid "Invert locks of unselected vertex groups of the active object"
-msgstr "Đảo ngược khóa các nhóm đỉnh chưa chọn của đối tượng đang hoạt động"
+msgstr "Đảo ngược khóa các nhóm điểm đỉnh chưa chọn của đối tượng đang hoạt động"
 
 #: source/blender/editors/object/object_vgroup.cc:1407
 msgid "All groups are locked"
@@ -178142,7 +178142,7 @@ msgstr "%s: Kiểu nội suy trọng lượng khớp nối ngoài mong đợi %s
 #: source/blender/io/usd/intern/usd_skel_convert.cc:1060
 #, python-format
 msgid "%s: Joint weights of unexpected size for vertex interpolation for prim %s"
-msgstr "%s: Trọng số khớp nối có kích thước không mong muốn trong phép nội suy đỉnh đối với cấu trúc cơ bản %s"
+msgstr "%s: Trọng số khớp nối có kích thước không mong muốn trong phép nội suy điểm đỉnh đối với cấu trúc cơ bản %s"
 
 #: source/blender/io/usd/intern/usd_skel_convert.cc:1069
 #, python-format
@@ -181242,15 +181242,15 @@ msgstr "Ảnh Hưởng Toàn Cầu:"
 
 #: source/blender/modifiers/intern/MOD_weightvgedit.cc:391
 msgid "VertexWeightEdit"
-msgstr "BiênSoạnTrọngLượngĐiểmĐỉnh"
+msgstr "BiênSoạnTrọngLượngĐiểmĐiểm Đỉnh"
 
 #: source/blender/modifiers/intern/MOD_weightvgmix.cc:490
 msgid "VertexWeightMix"
-msgstr "HòaTrộnTrọngLượngĐiểmĐỉnh"
+msgstr "HòaTrộnTrọngLượngĐiểmĐiểm Đỉnh"
 
 #: source/blender/modifiers/intern/MOD_weightvgproximity.cc:719
 msgid "VertexWeightProximity"
-msgstr "MứcLânCậnTrọngLượngĐiểmĐỉnh"
+msgstr "MứcLânCậnTrọngLượngĐiểmĐiểm Đỉnh"
 
 #: source/blender/modifiers/intern/MOD_wireframe.cc:115
 msgid "Replace Original"
@@ -183783,7 +183783,7 @@ msgstr "Chỉ số của điểm đỉnh thứ hai trong cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_edge_vertices.cc:20
 msgid "The position of the first vertex in the edge"
-msgstr "Vị trí của đỉnh đầu tiên trong cạnh"
+msgstr "Vị trí của điểm đỉnh đầu tiên trong cạnh"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_edge_vertices.cc:23
 msgid "The position of the second vertex in the edge"
@@ -183858,7 +183858,7 @@ msgstr "Số Hải Đảo"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_island.cc:17
 msgid "The index of the each vertex's island. Indices are based on the lowest vertex index contained in each island"
-msgstr "Chỉ số mỗi hải đảo của điểm đỉnh. Các chỉ số dựa trên chỉ số đỉnh thấp nhất nằm trong mỗi hải đảo"
+msgstr "Chỉ số mỗi hải đảo của điểm đỉnh. Các chỉ số dựa trên chỉ số điểm đỉnh thấp nhất nằm trong mỗi hải đảo"
 
 #: source/blender/nodes/geometry/nodes/node_geo_input_mesh_island.cc:22
 msgid "The total number of mesh islands"
@@ -184209,7 +184209,7 @@ msgstr "Vị trí của điểm đỉnh đầu tiên"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_line.cc:40
 msgid "In offset mode, the distance between each socket on each axis. In end points mode, the position of the final vertex"
-msgstr "Trong chế độ dịch chuyển thì là khoảng cách giữa mỗi ổ cắm trên mỗi trục. Trong chế độ điểm cuối thì là vị trí của đỉnh cuối cùng"
+msgstr "Trong chế độ dịch chuyển thì là khoảng cách giữa mỗi ổ cắm trên mỗi trục. Trong chế độ điểm cuối thì là vị trí của điểm đỉnh cuối cùng"
 
 #: source/blender/nodes/geometry/nodes/node_geo_mesh_primitive_uv_sphere.cc:36
 msgid "Segments must be at least 3"
