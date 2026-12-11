@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Blender 3.3.0 Alpha (b'275419f6fd4c')\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-01 00:00:00\n"
-"PO-Revision-Date: 2026-12-11 21:20+0000\n"
+"PO-Revision-Date: 2026-12-11 21:23+0000\n"
 "Last-Translator: Hoang Duy Tran <hoangduytran1960@gmail.com>\n"
 "Language-Team: London, UK\n"
 "Language: vi\n"
@@ -180,22 +180,22 @@ msgid "Collection of action groups"
 msgstr "Sưu tập nhóm hành động"
 
 msgid "Action Pose Markers"
-msgstr "Ký Hiệu Dạng Đứng Hành Động"
+msgstr "Ký Hiệu Tư Thế Hành Động"
 
 msgid "Collection of timeline markers"
 msgstr "Sưu tập ký hiệu thời biểu"
 
 msgid "Active Pose Marker"
-msgstr "Ký Hiệu Dạng Đứng Hoạt Động"
+msgstr "Ký Hiệu Tư Thế Hoạt Động"
 
 msgid "Active pose marker for this action"
-msgstr "Ký hiệu dạng đứng hoạt động cho hành động này"
+msgstr "Ký hiệu tư thế hoạt động cho hành động này"
 
 msgid "Active Pose Marker Index"
-msgstr "Chỉ Số Ký Hiệu Dạng Đứng Hoạt Động"
+msgstr "Chỉ Số Ký Hiệu Tư Thế Hoạt Động"
 
 msgid "Index of active pose marker"
-msgstr "Chỉ số của ký hiệu dạng đứng hoạt động"
+msgstr "Chỉ số của ký hiệu tư thế hoạt động"
 
 msgid "Add-on"
 msgstr "Đồ Kèm"
@@ -2220,7 +2220,7 @@ msgid "Relative"
 msgstr "Tương Đối"
 
 msgid "Use the offset of the specified bone from rest pose to compute the handle"
-msgstr "Sử dụng dịch của xương được xác định từ dạng đứng nghỉ để tính tay cầm"
+msgstr "Sử dụng dịch của xương được xác định từ tư thế nghỉ để tính tay cầm"
 
 msgid "Use the orientation of the specified bone to compute the handle, ignoring the location"
 msgstr "Sử dụng định hướng của xương được xác định để tính tay cầm, không quan tâm vị trí"
@@ -2334,7 +2334,7 @@ msgid "Radius of head of bone (for Envelope deform only)"
 msgstr "Bán kính của đầu xương (chỉ cho méo hóa Bao Bì)"
 
 msgid "Bone is not visible when it is not in Edit Mode (i.e. in Object or Pose Modes)"
-msgstr "Xương không hiện khi không ở trong Chế Độ Biên Tập (ví dụ trong Chế Độ Vật Thể hay Dạng Đứng)"
+msgstr "Xương không hiện khi không ở trong Chế Độ Biên Tập (ví dụ trong Chế Độ Vật Thể hay Tư Thế)"
 
 msgid "Selectable"
 msgstr "Có Thể Chọn"
@@ -2496,7 +2496,7 @@ msgid "Bone Group"
 msgstr "Nhóm Xương"
 
 msgid "Groups of Pose Channels (Bones)"
-msgstr "Nhóm của Các Kênh Dạng Đứng (Xương)"
+msgstr "Nhóm của Các Kênh Tư Thế (Xương)"
 
 msgid "Bone Groups"
 msgstr "Nhóm Xương"
@@ -2508,7 +2508,7 @@ msgid "Active Bone Group"
 msgstr "Nhóm Xương Hoạt Đông"
 
 msgid "Active bone group for this pose"
-msgstr "Nhóm xương hoạt động cho dạng đứng này"
+msgstr "Nhóm xương hoạt động cho tư thế này"
 
 msgid "Active Bone Group Index"
 msgstr "Chỉ Số Nhóm Xương Hoạt Động"
@@ -4444,16 +4444,16 @@ msgid "The constraint is applied in local space of a custom object/bone/vertex g
 msgstr "Ràng buộc được áp dụng trong không gian địa phương của một nhóm vật thể/xương/điểm đỉnh tùy chọn"
 
 msgid "Pose Space"
-msgstr "Không Gian Dạng Đứng"
+msgstr "Không Gian Tư Thế"
 
 msgid "The constraint is applied in Pose Space, the object transformation is ignored"
-msgstr "Áp dụng ranh buộc trong Không Gian Dạng Đứng, không quan tâm biến hóa vật thể"
+msgstr "Áp dụng ranh buộc trong Không Gian Tư Thế, không quan tâm biến hóa vật thể"
 
 msgid "Local With Parent"
 msgstr "Địa Phương Với Phụ Huynh"
 
 msgid "The constraint is applied relative to the rest pose local coordinate system of the bone, thus including the parent-induced transformation"
-msgstr "Áp dụng ràng buộc tương đối với hệ thống tọa độ địa phương của dạng đứng nghỉ ngơi của xương, và được gồm biến hóa từ phụ huynh"
+msgstr "Áp dụng ràng buộc tương đối với hệ thống tọa độ địa phương của tư thế nghỉ ngơi của xương, và được gồm biến hóa từ phụ huynh"
 
 msgid "Local Space"
 msgstr "Không Gian Địa Phương"
@@ -4486,10 +4486,10 @@ msgid "The transformation of the target is evaluated relative to a custom object
 msgstr "Tính toán biến hóa của mục tiểu tương đối với một nhóm vật thể/xương/điểm đỉnh tùy chọn"
 
 msgid "The transformation of the target is only evaluated in the Pose Space, the target armature object transformation is ignored"
-msgstr "Biến hóa của mục tiêu chỉ tính toán trong không gian Dạng Đứng, nó không quan tâm biến hóa vật thể khung rối của mục tiêu"
+msgstr "Biến hóa của mục tiêu chỉ tính toán trong không gian Tư Thế, nó không quan tâm biến hóa vật thể khung rối của mục tiêu"
 
 msgid "The transformation of the target bone is evaluated relative to its rest pose local coordinate system, thus including the parent-induced transformation"
-msgstr "Biến hóa của xương mục tiếu được tính toán tương đối với hệ thống tọa độ địa phương của dạng đứng nghỉ ngơi, và được gồm biến hóa từ phụ huynh"
+msgstr "Biến hóa của xương mục tiếu được tính toán tương đối với hệ thống tọa độ địa phương của tư thế nghỉ ngơi, và được gồm biến hóa từ phụ huynh"
 
 msgid "The transformation of the target is evaluated relative to its local coordinate system"
 msgstr "Tính toán biến hóa của mục tiếu tương đối với hệ tọa độ tương đối"
@@ -4498,7 +4498,7 @@ msgid "Local Space (Owner Orientation)"
 msgstr "Không Gian Địa Phương (Định Hướng Chủ)"
 
 msgid "The transformation of the target bone is evaluated relative to its local coordinate system, followed by a correction for the difference in target and owner rest pose orientations. When applied as local transform to the owner produces the same global motion as the target if the parents are still in rest pose"
-msgstr "Biến hóa của xương mục tiêu được tính toán tương đối với hệ thống tọa độ địa phương cửa nó, sau được điều chỉnh bởi sư chênh lệch giữa định hướng của dạng đứng nghỉ của mục tiêu và chủ. Khi áp dụng làm biến hóa địa phương cho chủ, nó có chuyển động toàn cầu giống như mục tiêu nếu phụ huynh vẫn đang sử dụng dạng đứng nghỉ"
+msgstr "Biến hóa của xương mục tiêu được tính toán tương đối với hệ thống tọa độ địa phương cửa nó, sau được điều chỉnh bởi sư chênh lệch giữa định hướng của tư thế nghỉ của mục tiêu và chủ. Khi áp dụng làm biến hóa địa phương cho chủ, nó có chuyển động toàn cầu giống như mục tiêu nếu phụ huynh vẫn đang sử dụng tư thế nghỉ"
 
 msgid "Camera Solver"
 msgstr "Bộ Giải Nghiệm Máy Quay Phim"
@@ -5293,7 +5293,7 @@ msgid "IK Type"
 msgstr "Loại IK"
 
 msgid "Copy Pose"
-msgstr "Chép Dạng Đứng"
+msgstr "Chép Tư Thế"
 
 msgid "Maximum number of solving iterations"
 msgstr "Số lượng lặp lại tối đa"
@@ -11237,7 +11237,7 @@ msgid "Breakdown"
 msgstr "Bức Ảnh Mẫu Phụ"
 
 msgid "A breakdown pose - e.g. for transitions between key poses"
-msgstr "Một dạng đứng phụ - ví dụ cho chuyển tiếp giữa hai đạng đứng mẫu"
+msgstr "Một tư thế phụ - ví dụ cho chuyển tiếp giữa hai đạng đứng mẫu"
 
 msgid "Moving Hold"
 msgstr "Di Chuyển Giữ Nguyên"
@@ -11249,7 +11249,7 @@ msgid "Extreme"
 msgstr "Cực Kỳ"
 
 msgid "An 'extreme' pose, or some other purpose as needed"
-msgstr "Dạng đứng 'cực kỳ', hay cho cộng việc khác theo sự cần thiết"
+msgstr "Tư thế 'cực kỳ', hay cho cộng việc khác theo sự cần thiết"
 
 msgid "A filler or baked keyframe for keying on ones, or some other purpose as needed"
 msgstr "Cho làm bức ảnh biểu viên hay nướng cho làm bức ảnh mẫu mỗi bức ảnh, hay cho lý do khác tùy theo sự cần thiết"
@@ -12067,7 +12067,7 @@ msgid "VR Landmark Indicators"
 msgstr "Đồ Biểu Lộ Mốc Bờ Của Sự Thật Ảo"
 
 msgid "VR Viewer Pose Indicator"
-msgstr "Đồ Biểu Lộ Dạng Đứng Của Hiển Thị Sự Thật Ảo"
+msgstr "Đồ Biểu Lộ Tư Thế Của Hiển Thị Sự Thật Ảo"
 
 msgid "Gizmo Group Properties"
 msgstr "Đặc Tính Nhóm Đồ Đạc"
@@ -13803,7 +13803,7 @@ msgid "Type of ID block that action can be used on - DO NOT CHANGE UNLESS YOU KN
 msgstr "Loại cục ID hành động có thể dùng - ĐỪNG ĐỔI TRỪ KHI BẠN ĐANG BIẾT LÀM CÁI GÌ"
 
 msgid "Pose Markers"
-msgstr "Ký Hiệu Dạng Đứng"
+msgstr "Ký Hiệu Tư Thế"
 
 msgid "Markers specific to this action, for labeling poses"
 msgstr "Ký hiệu riêng biệt cho hành động này, cho nhãn dạng đứng"
@@ -13884,10 +13884,10 @@ msgid "Protected layers in Proxy Instances are restored to Proxy settings on fil
 msgstr "Lớp bảo vệ trong Thực Thể Đại Lý được hoàn lại về đcài đặt khi nhập lại tập tin và huỷ bước"
 
 msgid "Pose Position"
-msgstr "Vị Trí Dạng Đứng"
+msgstr "Vị Trí Tư Thế"
 
 msgid "Show armature in binding pose or final posed state"
-msgstr "Hiện khung rối trong dạng đứng trói hay dạng đứng cuối cùng"
+msgstr "Hiện khung rối trong tư thế trói hay tư thế cuối cùng"
 
 msgid "Show armature in posed state"
 msgstr "Hiện khung rối trạng thái dạng đứng"
@@ -13896,7 +13896,7 @@ msgid "Rest Position"
 msgstr "Dạng Đứng Nghỉ Ngơi"
 
 msgid "Show Armature in binding pose state (no posing possible)"
-msgstr "Hiện Cối trong dạng đứng trói (không thể đặt được dạng đứng)"
+msgstr "Hiện Cối trong tư thế trói (không thể đặt được tư thế)"
 
 msgid "Display Axes"
 msgstr "Hiển Thị Trục"
@@ -14568,16 +14568,16 @@ msgid "Squash & Stretch"
 msgstr "Nhẹp & Kéo Dài"
 
 msgid "Pose IK Segments"
-msgstr "Khúc IK Dạng Đứng"
+msgstr "Khúc IK Tư Thế"
 
 msgid "Number of segments of the inverse kinematics chain that will deform the mesh"
 msgstr "Số lượng khúc của chuỗi động lý đảo nghịch sẽ méo hóa mạng lưới"
 
 msgid "Pose Origin Offset"
-msgstr "Dịch Gốc Tọa Độ Dạng Đứng"
+msgstr "Dịch Gốc Tọa Độ Tư Thế"
 
 msgid "Offset of the pose origin in relation to the brush radius"
-msgstr "Dịch của góc tọa độ dạng đứng tương đối với bán kính bút"
+msgstr "Dịch của góc tọa độ tư thế tương đối với bán kính bút"
 
 msgid "Rotation Origins"
 msgstr "Xoay Gốc Tọa Độ"
@@ -14595,7 +14595,7 @@ msgid "Face Sets"
 msgstr "Tập Mặt"
 
 msgid "Creates a pose segment per face sets, starting from the active face set"
-msgstr "Chế tạo một khúc dạng đứng từng tập hợp mặt, bắt đầu từ tập hợp mặt hoạt động"
+msgstr "Chế tạo một khúc tư thế từng tập hợp mặt, bắt đầu từ tập hợp mặt hoạt động"
 
 msgid "Face Sets FK"
 msgstr "Tập Mặt FK"
@@ -14607,7 +14607,7 @@ msgid "Smooth Iterations"
 msgstr "Lặp Lại Mịn Hóa"
 
 msgid "Smooth iterations applied after calculating the pose factor of each vertex"
-msgstr "Lặp lại mịn hóa được áp dụng sau tính hệ số dạng đứng của mỗi điểm đỉnh"
+msgstr "Lặp lại mịn hóa được áp dụng sau tính hệ số tư thế của mỗi điểm đỉnh"
 
 msgid "Rake"
 msgstr "Càu"
@@ -14673,7 +14673,7 @@ msgid "Thumb"
 msgstr "Ngon Tay Cái"
 
 msgid "Pose"
-msgstr "Dạng Đứng"
+msgstr "Tư Thế"
 
 msgid "Nudge"
 msgstr "Dời Chút"
@@ -18716,7 +18716,7 @@ msgid "Object Mode"
 msgstr "Chế Độ Vật Thể"
 
 msgid "Pose Mode"
-msgstr "Chế Độ Dạng Đứng"
+msgstr "Chế Độ Tư Thế"
 
 msgid "Sculpt Mode"
 msgstr "Chế Độ Khắc"
@@ -18785,10 +18785,10 @@ msgid "Index number for the \"Object Index\" render pass"
 msgstr "Chỉ số cho vòng kết xuất \"Chỉ Số Vật Liệu\""
 
 msgid "Current pose for armatures"
-msgstr "Dạng đứng hiện tại cho khung rối"
+msgstr "Tư thế hiện tại cho khung rối"
 
 msgid "Pose Library"
-msgstr "Thư Viện Dạng Đứng"
+msgstr "Thư Viện Tư Thế"
 
 msgid "Deprecated, will be removed in Blender 3.3. Action used as a pose library for armatures"
 msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Hành động được dùng làm một thư viện cho các khung rối"
@@ -21305,7 +21305,7 @@ msgid "Operator registry"
 msgstr "Sổ Hộ Khẩu Thao Tác"
 
 msgid "Flip Pose"
-msgstr "Lật Dạng Đứng"
+msgstr "Lật Tư Thế"
 
 msgid "Preset Name"
 msgstr "Tên Đặt Sẵn"
@@ -21332,10 +21332,10 @@ msgid "Workspace data-block, defining the working environment for the user"
 msgstr "Cục dữ liệu công trường, chỉ định môi trường công trường cho người dùng"
 
 msgid "Active Pose Asset"
-msgstr "Tích Sản Dạng Đứng Hoạt Động"
+msgstr "Tích Sản Tư Thế Hoạt Động"
 
 msgid "Per workspace index of the active pose asset"
-msgstr "Chỉ số từng công trình không gian của tích sản dạng đứng hoạt động"
+msgstr "Chỉ số từng công trình không gian của tích sản tư thế hoạt động"
 
 msgid "Active asset library to show in the UI, not used by the Asset Browser (which has its own active asset library)"
 msgstr "Thư viện tích sản hoạt động cho hiạn trong Gia Diện, nhưng Trình Duyệt Tích Sản không dùng (nó có thư viện tích sản riêng)"
@@ -21590,7 +21590,7 @@ msgid "Animation"
 msgstr "Hoạt Hình"
 
 msgid "Stateless solver computing pose starting from current action and non-IK constraints"
-msgstr "Bộ giải nghiệm không trạng thái thì đang tính dạng đứng bắt đầu từ hành động hiện tại và ràng buộc vô IK"
+msgstr "Bộ giải nghiệm không trạng thái thì đang tính tư thế bắt đầu từ hành động hiện tại và ràng buộc vô IK"
 
 msgid "State-full solver running in real-time context and ignoring actions and non-IK constraints"
 msgstr "Bộ giải nghiệm toàn trạng thái chạy trong bối cảnh thời gian thực và không quan tâm hành động và ràng buộc vô IK"
@@ -21605,7 +21605,7 @@ msgid "Defines if the solver is allowed to reiterate (converge until precision i
 msgstr "Xác địh nếu cho đồ giải nghiệm lặp lại (tính hội tụ đến chuẩn chính xác đã đạt) cho không bức ảnh nào, bức ảnh đầu tiên hay tất cả bưc ảnh"
 
 msgid "The solver does not reiterate, not even on first frame (starts from rest pose)"
-msgstr "Bộ giải nghiệm không lặp lại, cũng một lặp lại bức ảnh đầu (bắt đầu từ dạng đứng nghỉ ngơi)"
+msgstr "Bộ giải nghiệm không lặp lại, cũng một lặp lại bức ảnh đầu (bắt đầu từ tư thế nghỉ ngơi)"
 
 msgid "The solver reiterates (converges) on the first frame but not on subsequent frame"
 msgstr "Bộ giải nghiệm lặp lại (tính hội tụ) cho bức ảnh đầu tiên nhưng không lặp lại cho bức ảnh tiếp"
@@ -23365,10 +23365,10 @@ msgid "Normal keyframe, e.g. for key poses"
 msgstr "Bức ảnh mẫu bình thường, ví dụ cho dạng đứng mẫu"
 
 msgid "A breakdown pose, e.g. for transitions between key poses"
-msgstr "Một dạng đứng phụ, ví dụ cho chuyển tiếp giữa hai đạng đứng mẫu"
+msgstr "Một tư thế phụ, ví dụ cho chuyển tiếp giữa hai đạng đứng mẫu"
 
 msgid "An \"extreme\" pose, or some other purpose as needed"
-msgstr "Một dạng đứng \"cực kỳ\", hay cho cộng việc khác theo sự cần thiết"
+msgstr "Một tư thế \"cực kỳ\", hay cho cộng việc khác theo sự cần thiết"
 
 msgid "Keying Set"
 msgstr "Tập Bức Ảnh Mẫu"
@@ -25161,7 +25161,7 @@ msgid "Particle Context Menu"
 msgstr "Danh Bạ Bối Cảnh Hạt"
 
 msgid "Pose Context Menu"
-msgstr "Danh Bạ Bối Cảnh Dạng Đứng"
+msgstr "Danh Bạ Bối Cảnh Tư Thế"
 
 msgid "Propagate"
 msgstr "Truyền Dẫn"
@@ -26712,13 +26712,13 @@ msgid "Transfer all data layers"
 msgstr "Truyên hết lớp dữ liệu"
 
 msgid "Selected Pose Bones"
-msgstr "Xương Dạng Đứng Được Chọn"
+msgstr "Xương Tư Thế Được Chọn"
 
 msgid "Transfer all vertex groups used by selected pose bones"
-msgstr "Truyền hết nhóm điểm đỉnh được xương dạng đứng được chọn đang sử dụng"
+msgstr "Truyền hết nhóm điểm đỉnh được xương tư thế được chọn đang sử dụng"
 
 msgid "Deform Pose Bones"
-msgstr "Méo Hóa Xương Dạng Đứng"
+msgstr "Méo Hóa Xương Tư Thế"
 
 msgid "Transfer all vertex groups used by deform bones"
 msgstr "Truyền hết nhóm điểm đỉnh được xương mẹo hóa được sử dụng"
@@ -34496,7 +34496,7 @@ msgid "Make Markers Local"
 msgstr "Làm Ký Hiệu Địa Phương"
 
 msgid "Move selected scene markers to the active Action as local 'pose' markers"
-msgstr "Di chuyển ký hiệu cảnh được chọn đến Hành Động hoạt động thành ký hiệu 'dạng đứng' địa phương"
+msgstr "Di chuyển ký hiệu cảnh được chọn đến Hành Động hoạt động thành ký hiệu 'tư thế' địa phương"
 
 msgctxt "Operator"
 msgid "Mirror Keys"
@@ -35640,7 +35640,7 @@ msgid "Assign Action"
 msgstr "Chỉ Định Hành Động"
 
 msgid "Set this pose Action as active Action on the active Object"
-msgstr "Đặt Hành Động dạng đứng này làm Hành Động hoạt động trên Vật Thể hoạt động"
+msgstr "Đặt Hành Động tư thế này làm Hành Động hoạt động trên Vật Thể hoạt động"
 
 msgctxt "Operator"
 msgid "Copy to Asset Library"
@@ -42609,10 +42609,10 @@ msgid "Might look better than Temperance, but also might have errors. A bone wit
 msgstr "Có lẽ đẹp hơn Giữ Gìn, nhưng có thể có sai lầm. Một xương có một con cái đã có đỉnh tại rể của con cái. Phóng to không đều có thể bị hư, cẩn thận"
 
 msgid "Guess Original Bind Pose"
-msgstr "Đoán Dạng Đứng Gói Lại Ban Đầu"
+msgstr "Đoán Tư Thế Gói Lại Ban Đầu"
 
 msgid "Try to guess the original bind pose for skinned meshes from the inverse bind matrices. When off, use default/rest pose as bind pose"
-msgstr "Thử đoán dạng đứng gói lại ban đầu cho mạng lưới có da từ các ma trận gói lại đảo nghịch. Khi tắt, dùng dạng đứng mặc định/nghỉ cho làm dạng đứng gói lại"
+msgstr "Thử đoán tư thế gói lại ban đầu cho mạng lưới có da từ các ma trận gói lại đảo nghịch. Khi tắt, dùng tư thế mặc định/nghỉ cho làm tư thế gói lại"
 
 msgid "Pack Images"
 msgstr "Gói Các Ảnh"
@@ -44880,7 +44880,7 @@ msgid "Align the transformation axes to the selected objects' local space"
 msgstr "Sắp xếp các trục biến hóa đến không gian địa phương của vật thể được chọn"
 
 msgid "Align the transformation axes to average normal of selected elements (bone Y axis for pose mode)"
-msgstr "Sắp xếp các trục biến hóa đến pháp tuyến trung bình của phần tử được chọn (trục Y của xương cho chế độ dạng đứng)"
+msgstr "Sắp xếp các trục biến hóa đến pháp tuyến trung bình của phần tử được chọn (trục Y của xương cho chế độ tư thế)"
 
 msgid "Gimbal"
 msgstr "Các Đăng"
@@ -45538,7 +45538,7 @@ msgid "Only Selected Bones"
 msgstr "Chỉ Các Xương Được Chọn"
 
 msgid "Only key selected bones (Pose baking only)"
-msgstr "Chỉ xương được chọn bằng bức ảnh mẫu (Chỉ cho nướng Dạng Đứng)"
+msgstr "Chỉ xương được chọn bằng bức ảnh mẫu (Chỉ cho nướng Tư Thế)"
 
 msgid "Overwrite Current Action"
 msgstr "Ghi Lên Hành Động Hiện Tại"
@@ -46472,7 +46472,7 @@ msgid "Assign Custom Property Values as Default"
 msgstr "Chỉ Định Giá Trị Đặc Tính Tùy Chọn cho làm Mặc Định"
 
 msgid "Assign the current values of custom properties as their defaults, for use as part of the rest pose state in NLA track mixing"
-msgstr "Chỉ định giá trị hiện tại để làm giá tri mặc định cho đặc tính tùy chọn, cho làm phần của dạng đứng nghỉ ngơi trong pha trộn lằn NLA"
+msgstr "Chỉ định giá trị hiện tại để làm giá tri mặc định cho đặc tính tùy chọn, cho làm phần của tư thế nghỉ ngơi trong pha trộn lằn NLA"
 
 msgid "Process bone properties"
 msgstr "Đặc tính qúa trình xương"
@@ -46637,14 +46637,14 @@ msgid "Copy Global Transform"
 msgstr "Chép Biến Hóa Toàn Cầu"
 
 msgid "Copies the matrix of the currently active object or pose bone to the clipboard. Uses world-space matrices"
-msgstr "Chép ma trận của vật thể hoạt động hiện tại hay xương dạng đứng vào bảng dán. Nó dùng ma trận không gian thế giới"
+msgstr "Chép ma trận của vật thể hoạt động hiện tại hay xương tư thế vào bảng dán. Nó dùng ma trận không gian thế giới"
 
 msgctxt "Operator"
 msgid "Corrective Smooth Bind"
 msgstr "Trói Chỉnh Mịn"
 
 msgid "Bind base pose in Corrective Smooth modifier"
-msgstr "Trói dạng đứng cơ sở trong cụ sửa đổi Mịn Sửa"
+msgstr "Trói tư thế cơ sở trong cụ sửa đổi Mịn Sửa"
 
 msgctxt "Operator"
 msgid "Add Empty Curves"
@@ -47733,7 +47733,7 @@ msgid "Paste Global Transform"
 msgstr "Dán Biến Hóa Toàn Cầu"
 
 msgid "Pastes the matrix from the clipboard to the currently active pose bone or object. Uses world-space matrices"
-msgstr "Dán ma trận từ bảng dán đến vật thể hay xương dạng đứng đang hoạt động hiện tại"
+msgstr "Dán ma trận từ bảng dán đến vật thể hay xương tư thế đang hoạt động hiện tại"
 
 msgid "Only used for baking. Step=1 creates a key on every frame, step=2 bakes on 2s, etc"
 msgstr "Chỉ dùng cho nướng. Bước=1 chế tạo mốt bức ảnh mẫu mỗi bức ảnh, bước=2 nướng xen kẽ, v.v."
@@ -47805,7 +47805,7 @@ msgstr "Thêm một vật thể mây điểm vào cảnh"
 
 msgctxt "Operator"
 msgid "Toggle Pose Mode"
-msgstr "Bật/Tắt Chế Độ Dạng Đứng"
+msgstr "Bật/Tắt Chế Độ Tư Thế"
 
 msgid "Enable or disable posing/selecting bones"
 msgstr "Bật hay tắt đặt dạng đứng/chọn xương "
@@ -50223,87 +50223,87 @@ msgstr "Hệ số suy nội giữa trọng số bút hiện tại, và trọng s
 
 msgctxt "Operator"
 msgid "Sanitize Legacy Pose Library Action"
-msgstr "Làm Sạch Hành Động Thư Viện Dạng Đứng Lỗi Thời"
+msgstr "Làm Sạch Hành Động Thư Viện Tư Thế Lỗi Thời"
 
 msgid "Deprecated, will be removed in Blender 3.3. Make action suitable for use as a Legacy Pose Library"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Làm hành động phụ hợp cho làm một Thư Viện Dạng Đứng Lỗi Thời"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Làm hành động phụ hợp cho làm một Thư Viện Tư Thế Lỗi Thời"
 
 msgctxt "Operator"
 msgid "Apply Legacy Pose Library Pose"
-msgstr "Áp Dụng Dạng Đứng Từ Thư Viện Dạng Đứng Lỗi Thời"
+msgstr "Áp Dụng Tư Thế Từ Thư Viện Tư Thế Lỗi Thời"
 
 msgid "Deprecated, will be removed in Blender 3.3. Apply specified Legacy Pose Library pose to the rig"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Áp dụng dạng đứng Thư Viện Dạng Đứng Lỗi Thời được chỉ định"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Áp dụng Tư Thế Thư Viện tư thế Lỗi Thời được chỉ định"
 
 msgid "Index of the pose to apply (-2 for no change to pose, -1 for poselib active pose)"
-msgstr "Chỉ số của dạng đứng để áp dụng (-2 cho không đổi dạng đứng, -1 cho đạng đứng hoạt động từ thư viện dạng đứng)"
+msgstr "Chỉ số của tư thế để áp dụng (-2 cho không đổi tư thế, -1 cho đạng đứng hoạt động từ thư viện tư thế)"
 
 msgctxt "Operator"
 msgid "Apply Pose Asset"
-msgstr "Áp Dụng Tích Sản Dạng Đứng"
+msgstr "Áp Dụng Tích Sản Tư Thế"
 
 msgid "Apply the given Pose Action to the rig"
-msgstr "Áp dụng Hành Động Dạng Đứng đươc giao cho giàn"
+msgstr "Áp dụng Hành Động Tư Thế đươc giao cho giàn"
 
 msgid "Amount that the pose is applied on top of the existing poses"
-msgstr "Mức độ dạng đứng được áp dụng trên các dạng đứng đang tồn tại"
+msgstr "Mức độ tư thế được áp dụng trên các tư thế đang tồn tại"
 
 msgid "Apply Flipped"
 msgstr "Áp Dụng Lật"
 
 msgid "When enabled, applies the pose flipped over the X-axis"
-msgstr "Khi được bật, áp dụng dạng đứng lật qua trục X"
+msgstr "Khi được bật, áp dụng tư thế lật qua trục X"
 
 msgctxt "Operator"
 msgid "Blend Pose Asset"
-msgstr "Pha Trộn Tích Sản Dạng Đứng"
+msgstr "Pha Trộn Tích Sản Tư Thế"
 
 msgid "Blend the given Pose Action to the rig"
-msgstr "Pha trộn Hành Động Dạng Đứng được giao cho giàn"
+msgstr "Pha trộn Hành Động Tư Thế được giao cho giàn"
 
 msgctxt "Operator"
 msgid "Legacy PoseLib Browse Poses"
 msgstr "Dạng Đứng Của Thư Viện Dạng Đứng Lỗi Thời"
 
 msgid "Deprecated, will be removed in Blender 3.3. Interactively browse Legacy Pose Library poses in 3D-View"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Trình Duyệt kiểu tương tác các dạng đứng tong Thư Viện Dạng Đứng Lỗi Thời trong Màn 3D"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Trình Duyệt kiểu tương tác các Tư Thế tong Thư Viện Tư Thế Lỗi Thời trong Màn 3D"
 
 msgctxt "Operator"
 msgid "Convert Legacy Pose Library"
-msgstr "Biến Đổi Thư Viện Dạng Đứng Lỗi Thời"
+msgstr "Biến Đổi Thư Viện Tư Thế Lỗi Thời"
 
 msgid "Create a pose asset for each pose marker in this legacy pose library data-block"
-msgstr "Chế tạo một tích sản dạng đứng từng ký hiệu dạng đứng trong cục dữ liệu của thư viện dạng đứng lỗi thời"
+msgstr "Chế tạo một tích sản tư thế từng ký hiệu tư thế trong cục dữ liệu của thư viện tư thế lỗi thời"
 
 msgid "Create a pose asset for each pose marker in the current action"
-msgstr "Chế tạo một tích sản dạng đứng cho mỗi cái dấu trong hành động hiện tại"
+msgstr "Chế tạo một tích sản tư thế cho mỗi cái dấu trong hành động hiện tại"
 
 msgctxt "Operator"
 msgid "Copy Pose As Asset"
-msgstr "Chép Dạng Đứng Cho Làm Tích Sản"
+msgstr "Chép Tư Thế Cho Làm Tích Sản"
 
 msgid "Create a new pose asset on the clipboard, to be pasted into an Asset Browser"
-msgstr "Chế tạo một tích sản dạng đứng mới trên bảng dán, để dán trong một Trình Duyệt Tích Sản"
+msgstr "Chế tạo một tích sản tư thế mới trên bảng dán, để dán trong một Trình Duyệt Tích Sản"
 
 msgctxt "Operator"
 msgid "Create Pose Asset"
-msgstr "Chế Tạo Tích Sản Dạng Đứng"
+msgstr "Chế Tạo Tích Sản Tư Thế"
 
 msgid "Create a new Action that contains the pose of the selected bones, and mark it as Asset. The asset will be stored in the current blend file"
-msgstr "Chế tạo một Hành Động đang chứa dạng đứng của các xương được chọn, và ghi dấu nó là Tích Sản. Tích sản sẽ được chứa trong tập tin .blend hiện tại"
+msgstr "Chế tạo một Hành Động đang chứa tư thế của các xương được chọn, và ghi dấu nó là Tích Sản. Tích sản sẽ được chứa trong tập tin .blend hiện tại"
 
 msgid "Activate New Action"
 msgstr "Kích Động Hoạt Động Mới"
 
 msgid "Pose Name"
-msgstr "Tên Dạng Đứng"
+msgstr "Tên Tư Thế"
 
 msgctxt "Operator"
 msgid "New Legacy Pose Library"
 msgstr "Thư Viện Dạng Lỗi Thời Đứng Mới"
 
 msgid "Deprecated, will be removed in Blender 3.3. Add New Legacy Pose Library to active Object"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Thêm Thư Viện Dạng Đứng Lỗi Thời Mới cho Vật Thể hoạt động"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Thêm Thư Viện Tư Thế Lỗi Thời Mới cho Vật Thể hoạt động"
 
 msgctxt "Operator"
 msgid "Paste As New Asset"
@@ -50314,13 +50314,13 @@ msgstr "Dán Tích Sản được chép trước đây bởi Chép Làm Tích S�
 
 msgctxt "Operator"
 msgid "Legacy PoseLib Add Pose"
-msgstr "Thư Viện Dạng Đứng Lỗi Thời - Thêm Dạng Đứng"
+msgstr "Thư Viện Tư Thế Lỗi Thời - Thêm Tư Thế"
 
 msgid "Deprecated, will be removed in Blender 3.3. Add the current Pose to the active Legacy Pose Library"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Thêm Dạng Đứng hiện tại vào Thư Viện Dạng Đứng hoạt động"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Thêm Tư Thế hiện tại vào Thư Viện Tư Thế hoạt động"
 
 msgid "Frame to store pose on"
-msgstr "Bức ảnh cho chứa dạng đứng"
+msgstr "Bức ảnh cho chứa tư thế"
 
 msgid "Name of newly added Pose"
 msgstr "Tên của Đạng Đứng mới "
@@ -50330,67 +50330,67 @@ msgid "Select Bones"
 msgstr "Chọn Xương"
 
 msgid "Select those bones that are used in this pose"
-msgstr "Chọn các xương được dùng trong dạng đứng này"
+msgstr "Chọn các xương được dùng trong tư thế này"
 
 msgctxt "Operator"
 msgid "Legacy PoseLib Move Pose"
-msgstr "Thư Viện Dạng Đứng Lỗi Thời - Di Chuyển Dạng Đứng"
+msgstr "Thư Viện Tư Thế Lỗi Thời - Di Chuyển Tư Thế"
 
 msgid "Deprecated, will be removed in Blender 3.3. Move the pose up or down in the active Legacy Pose Library"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Di chuyển dạng đứng lên hay xuống trong Thư Viện Dạng Đứng Lỗi Thời hoạt động"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Di chuyển tư thế lên hay xuống trong Thư Viện Tư Thế Lỗi Thời hoạt động"
 
 msgid "Direction to move the chosen pose towards"
-msgstr "Hướng để di chuyển dạng đứng được chọn"
+msgstr "Hướng để di chuyển tư thế được chọn"
 
 msgid "The pose to move"
-msgstr "Dạng đứng để di chuyển"
+msgstr "Tư thế để di chuyển"
 
 msgctxt "Operator"
 msgid "Legacy PoseLib Remove Pose"
-msgstr "Thư Viện Dạng Đứng Lỗi Thời - Xóa Dạng Đứng"
+msgstr "Thư Viện Tư Thế Lỗi Thời - Xóa Tư Thế"
 
 msgid "Deprecated, will be removed in Blender 3.3. Remove nth pose from the active Legacy Pose Library"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Xóa dạng đứng thứ n từ Thư Viện Dạng Đứng Lỗi Thời hoạt động"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Xóa tư thế thứ n từ Thư Viện Tư Thế Lỗi Thời hoạt động"
 
 msgid "The pose to remove"
-msgstr "Dạng đứng để xóa"
+msgstr "Tư thế để xóa"
 
 msgctxt "Operator"
 msgid "Legacy PoseLib Rename Pose"
-msgstr "Thư Viện Dạng Đứng Lỗi Thời - Đổi Tên Của Dạng Đứng"
+msgstr "Thư Viện Tư Thế Lỗi Thời - Đổi Tên Của Tư Thế"
 
 msgid "Deprecated, will be removed in Blender 3.3. Rename specified pose from the active Legacy Pose Library"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Đổi tên của dạng đứng chỉ định từ Thư Viện Dạng Đứng Lỗi Thời hoạt động"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Đổi tên của tư thế chỉ định từ Thư Viện Tư Thế Lỗi Thời hoạt động"
 
 msgid "New Pose Name"
-msgstr "Tên Dạng Đứng Mới"
+msgstr "Tên Tư Thế Mới"
 
 msgid "New name for pose"
-msgstr "Tên mới cho dạng đứng"
+msgstr "Tên mới cho tư thế"
 
 msgid "The pose to rename"
-msgstr "Dạng đứng cho đổi tên"
+msgstr "Tư thế cho đổi tên"
 
 msgctxt "Operator"
 msgid "Restore Previous Action"
 msgstr "Hoàn Lại Hành Động Trước"
 
 msgid "Switch back to the previous Action, after creating a pose asset"
-msgstr "Trở lại đến Hành Động trước, sau được chế tạo một tích sản dạng đứng"
+msgstr "Trở lại đến Hành Động trước, sau được chế tạo một tích sản tư thế"
 
 msgctxt "Operator"
 msgid "Unlink Legacy Pose Library"
-msgstr "Gỡ Liên Kết Thư Viện Dạng Đứng Lỗi Thời"
+msgstr "Gỡ Liên Kết Thư Viện Tư Thế Lỗi Thời"
 
 msgid "Deprecated, will be removed in Blender 3.3. Remove Legacy Pose Library from active Object"
-msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Xóa Thư Viện Dạng Đứng Lỗi Thời từ Vật Thể hoạt động"
+msgstr "Lỗi thời, sẽ bị bỏ trong Blender 3.3. Xóa Thư Viện Tư Thế Lỗi Thời từ Vật Thể hoạt động"
 
 msgctxt "Operator"
 msgid "Apply Pose as Rest Pose"
-msgstr "Áp Dụng Dạng Đứng Làm Dạng Đứng Nghỉ"
+msgstr "Áp Dụng Tư Thế Làm Tư Thế Nghỉ"
 
 msgid "Apply the current pose as the new rest pose"
-msgstr "Áp dụng dạng đứng hiện tại làm dạng đứng nghỉ mới"
+msgstr "Áp dụng tư thế hiện tại làm tư thế nghỉ mới"
 
 msgid "Selected Only"
 msgstr "Chỉ Được Chọn"
@@ -50463,10 +50463,10 @@ msgstr "Số lượng bức ảnh lập tức trước bức ảnh hiện tại"
 
 msgctxt "Operator"
 msgid "Pose Breakdowner"
-msgstr "Dạng Đứng Giữa"
+msgstr "Tư Thế Giữa"
 
 msgid "Create a suitable breakdown pose on the current frame"
-msgstr "Chế tạo một dạng đứng giữa cho bức ảnh hiện tại"
+msgstr "Chế tạo một tư thế giữa cho bức ảnh hiện tại"
 
 msgid "Add a constraint to the active bone"
 msgstr "Thêm một ràng buộc cho xương hoạt động"
@@ -50476,7 +50476,7 @@ msgstr "Thêm ràng buộc cho xương hoạt động, với mục tiêu (khi đ
 
 msgctxt "Operator"
 msgid "Clear Pose Constraints"
-msgstr "Xóa Ràng Buộc Dạng Đứng"
+msgstr "Xóa Ràng Buộc Tư Thế"
 
 msgid "Clear all the constraints for the selected bones"
 msgstr "Xóa hết ràng buộc cho xương được chọn"
@@ -50490,10 +50490,10 @@ msgstr "Chép ràng buộc đến các xương khác được chọn"
 
 msgctxt "Operator"
 msgid "Copy Pose"
-msgstr "Chép Dạng Đứng"
+msgstr "Chép Tư Thế"
 
 msgid "Copies the current pose of the selected bones to copy/paste buffer"
-msgstr "Chép dạng đứng hiện tại của xương được chọn vào đệm chép/dán"
+msgstr "Chép tư thế hiện tại của xương được chọn vào đệm chép/dán"
 
 msgctxt "Operator"
 msgid "Add Bone Group"
@@ -50558,7 +50558,7 @@ msgid "Remove selected bones from all bone groups"
 msgstr "Xóa xương được chọn từ hết nhóm xương"
 
 msgid "Tag selected bones to not be visible in Pose Mode"
-msgstr "Nhãn xương được chọn cho không hiển thị trong Chế Độ Dạng Đứng"
+msgstr "Nhãn xương được chọn cho không hiển thị trong Chế Độ Tư Thế"
 
 msgctxt "Operator"
 msgid "Add IK to Bone"
@@ -50582,29 +50582,29 @@ msgstr "Xóa hết Ràng Buột IK từ xương được chọn"
 
 msgctxt "Operator"
 msgid "Clear Pose Location"
-msgstr "Xóa Vị Trí Dạng Đứng"
+msgstr "Xóa Vị Trí Tư Thế"
 
 msgid "Reset locations of selected bones to their default values"
 msgstr "Đặt lại vị trí của xương được chọn đến vị trí mặc định"
 
 msgctxt "Operator"
 msgid "Paste Pose"
-msgstr "Dán Dạng Đứng"
+msgstr "Dán Tư Thế"
 
 msgid "Paste the stored pose on to the current pose"
-msgstr "Dán dạng đứng được chứa cho dạng đứng hiện tại"
+msgstr "Dán tư thế được chứa cho tư thế hiện tại"
 
 msgid "Flipped on X-Axis"
 msgstr "Lật Trục X"
 
 msgid "Paste the stored pose flipped on to current pose"
-msgstr "Dán dạng đứng được chứa kiểu lật cho dạng đứng hiện tại"
+msgstr "Dán tư thế được chứa kiểu lật cho tư thế hiện tại"
 
 msgid "On Selected Only"
 msgstr "Chỉ Cho Được Chọn"
 
 msgid "Only paste the stored pose on to selected bones in the current pose"
-msgstr "Chỉ dán dạng đứng được chứa cho xương được chọn trong dạng đứng hiện tại"
+msgstr "Chỉ dán tư thế được chứa cho xương được chọn trong tư thế hiện tại"
 
 msgctxt "Operator"
 msgid "Calculate Bone Paths"
@@ -50642,10 +50642,10 @@ msgstr "Tính lại đường đi cho các xương đã có đường đi"
 
 msgctxt "Operator"
 msgid "Propagate Pose"
-msgstr "Truyền Dẫn Dạng Đứng"
+msgstr "Truyền Dẫn Tư Thế"
 
 msgid "Copy selected aspects of the current pose to subsequent poses already keyframed"
-msgstr "Chép phần được chọn của dạng đứng hiện tại đến đạng ứng tiếp tục đã làm bức ảnh mẫu rồi"
+msgstr "Chép phần được chọn của tư thế hiện tại đến đạng ứng tiếp tục đã làm bức ảnh mẫu rồi"
 
 msgid "Frame to stop propagating frames to (for 'Before Frame' mode)"
 msgstr "Bức ảnh cho nghỉ truyền dẫn bức ảnh đến (cho chế độ 'Trước Bức Ảnh')"
@@ -50654,57 +50654,57 @@ msgid "Terminate Mode"
 msgstr "Chế Độ Kết Thúc"
 
 msgid "Method used to determine when to stop propagating pose to keyframes"
-msgstr "Phương pháp dùng cho biết khi ngừng truyền dẫn dạng đứng bức ảnh mẫu"
+msgstr "Phương pháp dùng cho biết khi ngừng truyền dẫn tư thế bức ảnh mẫu"
 
 msgid "While Held"
 msgstr "Khi Giữ"
 
 msgid "Propagate pose to all keyframes after current frame that don't change (Default behavior)"
-msgstr "Truyền dẫn dạng đứng cho hết bức ảnh mẫu sau bức ảnh hiện tại mà không thay đổi (Hành vi mặc định)"
+msgstr "Truyền dẫn tư thế cho hết bức ảnh mẫu sau bức ảnh hiện tại mà không thay đổi (Hành vi mặc định)"
 
 msgid "To Next Keyframe"
 msgstr "Đến Bức Ảnh Mẫu Tiếp"
 
 msgid "Propagate pose to first keyframe following the current frame only"
-msgstr "Truyền dẫn dạng đứng chỉ đến bức ảnh mẫu đầu tiên sau bức ảnh hiện tại"
+msgstr "Truyền dẫn tư thế chỉ đến bức ảnh mẫu đầu tiên sau bức ảnh hiện tại"
 
 msgid "To Last Keyframe"
 msgstr "Đến Bức Ảnh Mẫu Cuối"
 
 msgid "Propagate pose to the last keyframe only (i.e. making action cyclic)"
-msgstr "Truyền dẫn dạng đứng chỉ đến bức ảnh mẫu cuối (cho làm hành động chu trình)"
+msgstr "Truyền dẫn tư thế chỉ đến bức ảnh mẫu cuối (cho làm hành động chu trình)"
 
 msgid "Before Frame"
 msgstr "Trước Bức Ảnh"
 
 msgid "Propagate pose to all keyframes between current frame and 'Frame' property"
-msgstr "Truyền dẫn dạng đứng đến hết bức ảnh mẫu giữa bức ảnh hiện tại và đặc tính 'Bức Ảnh'"
+msgstr "Truyền dẫn tư thế đến hết bức ảnh mẫu giữa bức ảnh hiện tại và đặc tính 'Bức Ảnh'"
 
 msgid "Before Last Keyframe"
 msgstr "Trước Bức Ảnh Mẫu Cuối"
 
 msgid "Propagate pose to all keyframes from current frame until no more are found"
-msgstr "Truyền dẫn dạng đứng đến hết bức ảnh mẫu từ bức ảnh hiện tại tới không cỏn nữa"
+msgstr "Truyền dẫn tư thế đến hết bức ảnh mẫu từ bức ảnh hiện tại tới không cỏn nữa"
 
 msgid "Propagate pose to all selected keyframes"
-msgstr "Truyền dẫn dạng đứng đến hết bức ảnh mẫu vật được chọn"
+msgstr "Truyền dẫn tư thế đến hết bức ảnh mẫu vật được chọn"
 
 msgid "Propagate pose to all keyframes occurring on frames with Scene Markers after the current frame"
-msgstr "Truyền dạng đứng đến hết bức ảnh mẫu trên bức ảnh có Ký Hiệu Cảnh sau bức ảnh hiện tại"
+msgstr "Truyền tư thế đến hết bức ảnh mẫu trên bức ảnh có Ký Hiệu Cảnh sau bức ảnh hiện tại"
 
 msgctxt "Operator"
 msgid "Push Pose from Breakdown"
-msgstr "Đẩy Dạng Đứng Từ Bức Ảnh Phụ"
+msgstr "Đẩy Tư Thế Từ Bức Ảnh Phụ"
 
 msgid "Exaggerate the current pose in regards to the breakdown pose"
-msgstr "Làm qúa mức dạng đứng hiện tại so với dạng đứng bức ảnh phụ"
+msgstr "Làm qúa mức tư thế hiện tại so với tư thế bức ảnh phụ"
 
 msgctxt "Operator"
 msgid "Push Pose from Rest Pose"
-msgstr "Đẩy Dạng Đứng Từ Dạng Đứng Nghỉ Ngơi"
+msgstr "Đẩy Tư Thế Từ Tư Thế Nghỉ Ngơi"
 
 msgid "Push the current pose further away from the rest pose"
-msgstr "Đẩy dạng đứng hiện tại xa hơn từ dạng đứng nghỉ ngơi"
+msgstr "Đẩy tư thế hiện tại xa hơn từ tư thế nghỉ ngơi"
 
 msgctxt "Operator"
 msgid "Flip Quats"
@@ -50715,28 +50715,28 @@ msgstr "Lật giá trị quaternion để được xoay theo ý, nhưng vẫn c�
 
 msgctxt "Operator"
 msgid "Relax Pose to Breakdown"
-msgstr "Giãn Dạng Đứng Đến Bức Ảnh Phụ"
+msgstr "Giãn Tư Thế Đến Bức Ảnh Phụ"
 
 msgid "Make the current pose more similar to its breakdown pose"
-msgstr "Làm dạng đứng hiện tại giống hơn với dạng đứng của bức ảnh mẫu phụ của nó"
+msgstr "Làm tư thế hiện tại giống hơn với tư thế của bức ảnh mẫu phụ của nó"
 
 msgctxt "Operator"
 msgid "Relax Pose to Rest Pose"
-msgstr "Giãn Dạng Đứng Đến Dạng Đứng Nghỉ Ngơi"
+msgstr "Giãn Tư Thế Đến Tư Thế Nghỉ Ngơi"
 
 msgid "Make the current pose more similar to the rest pose"
-msgstr "Làm dạng đứng hiện tại giống hơn với dạng đứng nghỉ ngơi"
+msgstr "Làm tư thế hiện tại giống hơn với tư thế nghỉ ngơi"
 
 msgctxt "Operator"
 msgid "Reveal Selected"
 msgstr "Hiện Được Chọn "
 
 msgid "Reveal all bones hidden in Pose Mode"
-msgstr "Hiện hết xương đang giấu trong Chế Độ Dạng Đứng"
+msgstr "Hiện hết xương đang giấu trong Chế Độ Tư Thế"
 
 msgctxt "Operator"
 msgid "Clear Pose Rotation"
-msgstr "Xóa Xoay Dạng Đứng"
+msgstr "Xóa Xoay Tư Thế"
 
 msgid "Reset rotations of selected bones to their default values"
 msgstr "Đặt lại xoay của xương được chọn trở lại giá trị mặc định"
@@ -50750,7 +50750,7 @@ msgstr "Đặc biển diễn xoay để dùng cho xương được chọn dùng"
 
 msgctxt "Operator"
 msgid "Clear Pose Scale"
-msgstr "Xóa Phóng To Dạng Đứng"
+msgstr "Xóa Phóng To Tư Thế"
 
 msgid "Reset scaling of selected bones to their default values"
 msgstr "Đặt lại phóng to của xương được chọn trở lại giá trị mặc định"
@@ -50787,7 +50787,7 @@ msgstr "Chọn các xương làm phụ huynh của các xượng được chọn
 
 msgctxt "Operator"
 msgid "Clear Pose Transforms"
-msgstr "Xóa Biến Hóa Dạng Đứng"
+msgstr "Xóa Biến Hóa Tư Thế"
 
 msgid "Reset location, rotation, and scaling of selected bones to their default values"
 msgstr "Đặt lại vị trí, xoay, và phóng to của xương được chọn đến giá trị mặc định"
@@ -50797,17 +50797,17 @@ msgid "Clear User Transforms"
 msgstr "Xóa Biến Hóa Người Dùng"
 
 msgid "Reset pose bone transforms to keyframed state"
-msgstr "Đặt lại biến hóa xương dạng đứng đến trạng thái bức ảnh mẫu"
+msgstr "Đặt lại biến hóa xương tư thế đến trạng thái bức ảnh mẫu"
 
 msgid "Only visible/selected bones"
 msgstr "Chỉ xương hiển thị/được chọn"
 
 msgctxt "Operator"
 msgid "Apply Visual Transform to Pose"
-msgstr "Áp Dụng Thị Giác Biến Hóa Với Dạng Đứng"
+msgstr "Áp Dụng Thị Giác Biến Hóa Với Tư Thế"
 
 msgid "Apply final constrained position of pose bones to their transform"
-msgstr "Áp dụng vị trí ràng buộc cuối cùng của xương dạng đứng đến biến hóa của chúng nó"
+msgstr "Áp dụng vị trí ràng buộc cuối cùng của xương tư thế đến biến hóa của chúng nó"
 
 msgctxt "Operator"
 msgid "Disable Add-on"
@@ -56446,7 +56446,7 @@ msgid "Add Camera and VR Landmark from Session"
 msgstr "Thêm Máy Quay Phim và Môc Bờ VR từ Phiên Chạy"
 
 msgid "Create a new Camera and VR Landmark from the viewer pose of the running VR session and select it"
-msgstr "Thêm một Máy Quay Phim và mốc bờ VR từ dạng đứng đồ nhìn của phiên chạy VR đang chạy vào danh sách và chọn nó"
+msgstr "Thêm một Máy Quay Phim và mốc bờ VR từ tư thế đồ nhìn của phiên chạy VR đang chạy vào danh sách và chọn nó"
 
 msgctxt "Operator"
 msgid "Activate VR Landmark"
@@ -56474,7 +56474,7 @@ msgid "Add VR Landmark from Session"
 msgstr "Thêm Môc Bờ VR từ Phiên Chạy"
 
 msgid "Add VR landmark from the viewer pose of the running VR session to the list and select it"
-msgstr "Thêm mốc bờ từ dạng đứng đồ nhìn của phiên chạy sự thật ảo đang chạy vào danh sách và chọn mốc bờ mời đó"
+msgstr "Thêm mốc bờ từ tư thế đồ nhìn của phiên chạy sự thật ảo đang chạy vào danh sách và chọn mốc bờ mời đó"
 
 msgctxt "Operator"
 msgid "Remove VR Landmark"
@@ -58576,7 +58576,7 @@ msgid "XR Navigation Reset"
 msgstr "Đặt Lại Chuyển Hướng XR"
 
 msgid "Reset VR navigation deltas relative to session base pose"
-msgstr "Đặt lại chênh lệch chuyển hướng tương đối dạng đứng cơ sở của phiên chạy"
+msgstr "Đặt lại chênh lệch chuyển hướng tương đối tư thế cơ sở của phiên chạy"
 
 msgid "Reset location deltas"
 msgstr "Đặt lại chênh lệch vị trí"
@@ -59312,7 +59312,7 @@ msgid "Path Animation"
 msgstr "Đường Dẫn Hoạt Hình"
 
 msgid "Pose Library (Legacy)"
-msgstr "Thư Viện Dạng Đứng (Lỗi Thời)"
+msgstr "Thư Viện Tư Thế (Lỗi Thời)"
 
 msgid "Effects"
 msgstr "Hiệu Ứng"
@@ -59330,7 +59330,7 @@ msgid "OpenVDB File"
 msgstr "Tập Tin OpenVDB"
 
 msgid "Create Pose Asset"
-msgstr "Chế Tạo Tích Sản Dạng Đứng"
+msgstr "Chế Tạo Tích Sản Tư Thế"
 
 msgid "Filters"
 msgstr "Bộ Lọc"
@@ -60206,7 +60206,7 @@ msgstr "Ngon Tay Cái"
 
 msgctxt "Operator"
 msgid "Pose"
-msgstr "Dạng Đứng"
+msgstr "Tư Thế"
 
 msgctxt "Operator"
 msgid "Nudge"
@@ -60397,7 +60397,7 @@ msgid "Cut Particles to Shape"
 msgstr "Cắt Hái tùy Hình Dạng"
 
 msgid "Pose Options"
-msgstr "Tùy Chọn Dạng Đứng"
+msgstr "Tùy Chọn Tư Thế"
 
 msgid "Transform Orientations"
 msgstr "Định Hướng Biến Hóa"
@@ -61126,16 +61126,16 @@ msgid "Collection of string properties"
 msgstr "Sưu tập đặc tính xâu ký tự"
 
 msgid "A collection of pose channels, including settings for animating bones"
-msgstr "Một tập kênh dạng đứng, gồm cài đặt cho họat hình xương"
+msgstr "Một tập kênh tư thế, gồm cài đặt cho họat hình xương"
 
 msgid "Groups of the bones"
 msgstr "Nhóm xương"
 
 msgid "Pose Bones"
-msgstr "Xương Dạng Đứng"
+msgstr "Xương Tư Thế"
 
 msgid "Individual pose bones for the armature"
-msgstr "Các xương dạng đứng riêng cho khung rối"
+msgstr "Các xương tư thế riêng cho khung rối"
 
 msgid "IK Param"
 msgstr "Tham Số IK"
@@ -61150,7 +61150,7 @@ msgid "Auto IK"
 msgstr "IK Tự Động"
 
 msgid "Add temporary IK constraints while grabbing bones in Pose Mode"
-msgstr "Thêm ràng buộc IK tạm thời khi đang cầm xương trong Chế Độ Dạng Đứng"
+msgstr "Thêm ràng buộc IK tạm thời khi đang cầm xương trong Chế Độ Tư Thế"
 
 msgid "Relative Mirror"
 msgstr "Gương Tương Đối"
@@ -61159,25 +61159,25 @@ msgid "Apply relative transformations in X-mirror mode (not supported with Auto 
 msgstr "Áp dụng biến hóa tương đối trong chế độ gương-X (không được hỗ trợ với IK tự động)"
 
 msgid "Pose Bone"
-msgstr "Xương Dạng Đứng"
+msgstr "Xương Tư Thế"
 
 msgid "Channel defining pose data for a bone in a Pose"
-msgstr "Kênh chỉ định dữ liệu dạng đứng cho một xương trong một Dạng Đứng"
+msgstr "Kênh chỉ định dữ liệu tư thế cho một xương trong một Tư Thế"
 
 msgid "Bone associated with this PoseBone"
 msgstr "Xương liên quan với XươngDạngĐứng này"
 
 msgid "Bone group this pose channel belongs to"
-msgstr "Nhóm xương sở hữu kênh dạng đứng này"
+msgstr "Nhóm xương sở hữu kênh tư thế này"
 
 msgid "Bone group this pose channel belongs to (0 means no group)"
-msgstr "Nhóm xương sở hữu kênh dạng đứng này (0 nghĩa là không có nhóm)"
+msgstr "Nhóm xương sở hữu kênh tư thế này (0 nghĩa là không có nhóm)"
 
 msgid "Child of this pose bone"
-msgstr "Con cái của xương dạng đứng này"
+msgstr "Con cái của xương tư thế này"
 
 msgid "Constraints that act on this pose channel"
-msgstr "Các ràng buộc được thực hành trong kênh dạng đứng này"
+msgstr "Các ràng buộc được thực hành trong kênh tư thế này"
 
 msgid "Custom Object"
 msgstr "Vật Thể Tùy Chọn"
@@ -61210,7 +61210,7 @@ msgid "Adjust the location of the custom shape"
 msgstr "Chỉnh vị trí của hình dạng tùy chọn"
 
 msgid "Pose Head Position"
-msgstr "Vị Trí Đầu Dạng Đứng"
+msgstr "Vị Trí Đầu Tư Thế"
 
 msgid "Location of head of the channel's bone"
 msgstr "Vị trí của đầu xương của kênh"
@@ -61300,7 +61300,7 @@ msgid "Disallow movement around the Z axis"
 msgstr "Không cho chuyển động quanh trục Z"
 
 msgid "Pose Matrix"
-msgstr "Ma Trận Dạng Đứng"
+msgstr "Ma Trận Tư Thế"
 
 msgid "Final 4x4 matrix after constraints and drivers are applied (object space)"
 msgstr "Ma trận 4x4 cuối cùng sau áp dụng ràng buộc và đồ dắt (không gian vật thể)"
@@ -61315,10 +61315,10 @@ msgid "4x4 matrix, before constraints"
 msgstr "Ma trận 4x4, trước ràng buộc"
 
 msgid "Parent of this pose bone"
-msgstr "Phụ huynh của xương dạng đứng này"
+msgstr "Phụ huynh của xương tư thế này"
 
 msgid "Pose Tail Position"
-msgstr "Vị Trí Đuôi Dạng Đứng"
+msgstr "Vị Trí Đuôi Tư Thế"
 
 msgid "Location of tail of the channel's bone"
 msgstr "Vị trí cho đuôi của xương của kênh"
@@ -61363,7 +61363,7 @@ msgid "PoseBone Constraints"
 msgstr "Ràng Buộc Xương Dạng Đứng"
 
 msgid "Collection of pose bone constraints"
-msgstr "Sưu tập ràng buộc xương dạng đứng"
+msgstr "Sưu tập ràng buộc xương tư thế"
 
 msgid "Active PoseChannel constraint"
 msgstr "Ràng Buộc Kênh Dạng Đứng Hoạt Động"
@@ -64614,10 +64614,10 @@ msgid "Face Index"
 msgstr "Chỉ Số Mặt"
 
 msgid "Base Pose Angle"
-msgstr "Góc Dạng Đứng Cơ Sở"
+msgstr "Góc Tư Thế Cơ Sở"
 
 msgid "Base Pose Location"
-msgstr "Vị Trí Dạng Đứng Cơ Sở"
+msgstr "Vị Trí Tư Thế Cơ Sở"
 
 msgid "Base Scale"
 msgstr "Phóng To Cơ Sở"
@@ -64638,10 +64638,10 @@ msgid "Use an existing object to define the VR view base location and rotation"
 msgstr "Dùng một vật thể đang tồn tại để xác định vị trí và xoay của cơ sở người nhìn VR"
 
 msgid "Custom Pose"
-msgstr "Dạng Đứng Tùy Chọn"
+msgstr "Tư Thế Tùy Chọn"
 
 msgid "Allow a manually defined position and rotation to be used as the VR view base pose"
-msgstr "Cho một vị trí và xoay được chọn bằng tay để dùng cho dạng đứng cơ sở đồ nhìn của sự thật ảo"
+msgstr "Cho một vị trí và xoay được chọn bằng tay để dùng cho tư thế cơ sở đồ nhìn của sự thật ảo"
 
 msgid "ID Property"
 msgstr "Đặc Tính ID (tên)"
@@ -68616,7 +68616,7 @@ msgid "If any exists, show markers in a separate row at the bottom of the editor
 msgstr "Nếu có cái nào, hiện các ký hiệu trong một hàng ở phía dưới bộ biên tập"
 
 msgid "Show Pose Markers"
-msgstr "Hiện Ký Hiệu Dạng Đứng"
+msgstr "Hiện Ký Hiệu Tư Thế"
 
 msgid "Show markers belonging to the active action instead of Scene markers (Action and Shape Key Editors only)"
 msgstr "Hiện ký hiệu của hành động hoạt động thay thế ký hiệu Cảnh (chỉ cho Bộ Biên Tập Hành Động và Mẫu Dạng)"
@@ -71722,10 +71722,10 @@ msgid "Shade for bones corresponding to a locked weight group during painting"
 msgstr "Khi đang sơn, màu cho các xương của một nhóm trọng số được khóa"
 
 msgid "Bone Pose"
-msgstr "Dạng Đứng Xương"
+msgstr "Tư Thế Xương"
 
 msgid "Bone Pose Active"
-msgstr "Dạng Đứng Xương Hoạt Động"
+msgstr "Tư Thế Xương Hoạt Động"
 
 msgid "Bone Solid"
 msgstr "Xương Rắn"
@@ -73763,7 +73763,7 @@ msgid "XR Action Map"
 msgstr "Ánh Xạ Hành Động XR"
 
 msgid "Items in the action map, mapping an XR event to an operator, pose, or haptic output"
-msgstr "Những mặt hành trong ánh xạ bản đồ, ánh xạ một sự kiện XR đến một thao tác, dạng đứng, hay ngõ ra khác"
+msgstr "Những mặt hành trong ánh xạ bản đồ, ánh xạ một sự kiện XR đến một thao tác, tư thế, hay ngõ ra khác"
 
 msgid "Name of the action map"
 msgstr "Tên của ánh xạ hành động"
@@ -73808,10 +73808,10 @@ msgid "Name of the action map binding"
 msgstr "Tên của sự trói lại ánh xạ của hảnh động"
 
 msgid "Pose Location Offset"
-msgstr "Nới Vị Trí Dạng Đứng"
+msgstr "Nới Vị Trí Tư Thế"
 
 msgid "Pose Rotation Offset"
-msgstr "ới Xoay Dạng Đứng"
+msgstr "ới Xoay Tư Thế"
 
 msgid "OpenXR interaction profile path"
 msgstr "Đường dẫn trình bày cho tương tác của OpenXR"
@@ -73949,7 +73949,7 @@ msgid "2D float vector action, representing a thumbstick or trackpad"
 msgstr "Hành động vectơ số thật 2D, đại diện cho một cây ngón tay cái hay bàn di chuột"
 
 msgid "3D pose action, representing a controller's location and rotation"
-msgstr "Hành động dạng đứng 3D, đại diện cho vị trí và xoay của một đồ điều khiển"
+msgstr "Hành động tư thế 3D, đại diện cho vị trí và xoay của một đồ điều khiển"
 
 msgid "Vibration"
 msgstr "Rung Động"
@@ -74051,25 +74051,25 @@ msgid "Coordinates to apply translation deltas from the VR headset to"
 msgstr "Tọa độ nào để áp dụng chênh lệch từ bộ ống nghe sự thật ảo"
 
 msgid "Base Pose Object"
-msgstr "Vật Thể Dạng Đứng Cơ Sở"
+msgstr "Vật Thể Tư Thế Cơ Sở"
 
 msgid "Object to take the location and rotation to which translation and rotation deltas from the VR headset will be applied to"
 msgstr "Lấy vị trí và xoay của vật thể nào để áp dụng chênh lệch từ bộ ống nghe sự thật ảo"
 
 msgid "Base Pose Type"
-msgstr "Loại Dạng Đứng Cơ Sở"
+msgstr "Loại Tư Thế Cơ Sở"
 
 msgid "Define where the location and rotation for the VR view come from, to which translation and rotation deltas from the VR headset will be applied to"
 msgstr "Chỉ định chỗ nào để lấy vị trí và xoay cho màn sự thật ảo, để áp dụng chênh lệch dịch và xoay nào từ bộ ống nghe sự thật ảo"
 
 msgid "Follow the active scene camera to define the VR view's base pose"
-msgstr "Đi theo máy quay phim hoạt động của cảnh để xác định dạng đứng cơ sở của màn sự thật ảo"
+msgstr "Đi theo máy quay phim hoạt động của cảnh để xác định tư thế cơ sở của màn sự thật ảo"
 
 msgid "Follow the transformation of an object to define the VR view's base pose"
-msgstr "Đi theo biến hóa của một vật thể để xác định dạng đứng cơ sở của màn sự thật ảo"
+msgstr "Đi theo biến hóa của một vật thể để xác định tư thế cơ sở của màn sự thật ảo"
 
 msgid "Follow a custom transformation to define the VR view's base pose"
-msgstr "Đi theo một biến hóa mới để xác định dạng đứng cơ sở của màn sự thật ảo"
+msgstr "Đi theo một biến hóa mới để xác định tư thế cơ sở của màn sự thật ảo"
 
 msgid "Uniform scale to apply to VR view"
 msgstr "Phóng to đều để áp dụng cho màn VR"
@@ -74171,16 +74171,16 @@ msgid "Selected Action Map"
 msgstr "Ánh Xạ Hành Động Được Chọn"
 
 msgid "Viewer Pose Location"
-msgstr "Vị Trí Dạng Đứng Của Người Nhìn"
+msgstr "Vị Trí Tư Thế Của Người Nhìn"
 
 msgid "Last known location of the viewer pose (center between the eyes) in world space"
-msgstr "Vị trí cuối được biết về dạng đứng người nhìn (trung tâm giữa hai con mắt) trong không gian thế giới"
+msgstr "Vị trí cuối được biết về tư thế người nhìn (trung tâm giữa hai con mắt) trong không gian thế giới"
 
 msgid "Viewer Pose Rotation"
-msgstr "Xoay Dạng Đứng Của Người Nhìn"
+msgstr "Xoay Tư Thế Của Người Nhìn"
 
 msgid "Last known rotation of the viewer pose (center between the eyes) in world space"
-msgstr "Xoay cuối được biết về dạng đứng người nhìn (trung tâm giữa hai con mắt) trong không gian thế giới"
+msgstr "Xoay cuối được biết về tư thế người nhìn (trung tâm giữa hai con mắt) trong không gian thế giới"
 
 msgid "XR User Path"
 msgstr "Đường Dẫn Người Dùng XR"
@@ -74714,7 +74714,7 @@ msgstr "Phông"
 
 msgctxt "WindowManager"
 msgid "Pose"
-msgstr "Dạng Đứng"
+msgstr "Tư Thế"
 
 msgctxt "WindowManager"
 msgid "Vertex Paint"
@@ -75604,19 +75604,19 @@ msgstr "Chọn các vật thể để rải ra và một vật thể mục đíc
 
 msgctxt "Operator"
 msgid "Apply Pose"
-msgstr "Áp Dụng Dạng Đứng"
+msgstr "Áp Dụng Tư Thế"
 
 msgctxt "Operator"
 msgid "Blend Pose"
-msgstr "Pha Trộn Dạng Đứng"
+msgstr "Pha Trộn Tư Thế"
 
 msgctxt "Operator"
 msgid "Select Pose Bones"
-msgstr "Chọn Xương Dạng Đứng"
+msgstr "Chọn Xương Tư Thế"
 
 msgctxt "Operator"
 msgid "Deselect Pose Bones"
-msgstr "Thả Xương Dạng Đứng"
+msgstr "Thả Xương Tư Thế"
 
 msgctxt "Operator"
 msgid "Apply"
@@ -75634,7 +75634,7 @@ msgid "Action %s marked Fake User to prevent loss"
 msgstr "Hành động %s được ghi dấu Người Dùng Giả để tránh bị xóa"
 
 msgid "Pose Asset copied, use Paste As New Asset in any Asset Browser to paste"
-msgstr "Được chép Tích Sản Dạng Đứng, dùng Dán Như Tích Sản trong bắt cứ Trình Duyệt nào để dán"
+msgstr "Được chép Tích Sản Tư Thế, dùng Dán Như Tích Sản trong bắt cứ Trình Duyệt nào để dán"
 
 #, python-format
 msgid "Pasted %d assets"
@@ -75645,7 +75645,7 @@ msgstr " xương từ "
 
 #, python-format
 msgid "Converted %d poses to pose assets"
-msgstr "Đã biến đổi %d dạng đứng thành tích sản dạng đứng"
+msgstr "Đã biến đổi %d tư thế thành tích sản tư thế"
 
 msgid "No keyframes were found for this pose"
 msgstr "Không tìm được bức ảnh mẫu cho hình dạng này"
@@ -75666,7 +75666,7 @@ msgid "Selected asset  is not an Action"
 msgstr "Tích sản  được chọn không phải là Hành Động"
 
 msgid "Unable to convert to pose assets"
-msgstr "Không thể biến đổi tích sản dạng đứng"
+msgstr "Không thể biến đổi tích sản tư thế"
 
 msgid "Demo Mode:"
 msgstr "Chế Độ Ví Dụ:"
@@ -76470,7 +76470,7 @@ msgid "Remove"
 msgstr "Xóa"
 
 msgid "This panel is a remainder of the old pose library,"
-msgstr "Bàng này là một thành phần của thư viện dạng đứng cũ,"
+msgstr "Bàng này là một thành phần của thư viện tư thế cũ,"
 
 msgid "which was replaced by the Asset Browser"
 msgstr "bị thay thế bởi Bộ Trình Duyệt Tích Sản"
@@ -76481,13 +76481,13 @@ msgstr "Thông Tin Thêm"
 
 msgctxt "Operator"
 msgid "Convert to Pose Assets"
-msgstr "Biến Đổi sang Tích Sản Dạng Đứng"
+msgstr "Biến Đổi sang Tích Sản Tư Thế"
 
 msgid "Enable the Pose Library add-on to convert"
-msgstr "Bật đồ kèm Thư Viện Dạng Đứng để biến đổi"
+msgstr "Bật đồ kèm Thư Viện Tư Thế để biến đổi"
 
 msgid "this legacy pose library to pose assets"
-msgstr "thư viện dạng đứng lỗi thời này sang tích sản dạng đứng"
+msgstr "thư viện tư thế lỗi thời này sang tích sản tư thế"
 
 msgid "Error: Potentially corrupt library, run 'Sanitize' operator to fix"
 msgstr "Sai lầm: Có thể có thư viện bị hư, chạy thao tác 'Sanitize' (Làm Sạch) để sửa lại"
@@ -80868,7 +80868,7 @@ msgstr "Truyền Trọng Số"
 
 msgctxt "Operator"
 msgid "Paste Pose Flipped"
-msgstr "Dán Dạng Đứng Được Lật"
+msgstr "Dán Tư Thế Được Lật"
 
 msgctxt "Operator"
 msgid "To Next Keyframe"
@@ -80900,11 +80900,11 @@ msgstr "Tự Động Đặt Tên Trên/Dưới"
 
 msgctxt "Operator"
 msgid "Apply Selected as Rest Pose"
-msgstr "Áp Dụng Dạng Đứng Làm Dạng Đứng Nghỉ"
+msgstr "Áp Dụng Tư Thế Làm Tư Thế Nghỉ"
 
 msgctxt "Operator"
 msgid "Paste X-Flipped Pose"
-msgstr "Dán Dạng Đứng Lật Hướng X"
+msgstr "Dán Tư Thế Lật Hướng X"
 
 msgid "Vertex Context Menu"
 msgstr "Danh Bạ Bối Cảnh Điểm Đỉnh"
@@ -82758,7 +82758,7 @@ msgid "Bone Heat Weighting: failed to find solution for one or more bones"
 msgstr "Trọng Số Nhiệt Xương: Tìm nghiệm cho một hay trở lên xương đã thất bại"
 
 msgid "Cannot pose libdata"
-msgstr "Không đặt được dạng đứng của dữ liệu thư viện"
+msgstr "Không đặt được tư thế của dữ liệu thư viện"
 
 msgid "Cannot edit bone groups for library overrides"
 msgstr "Không thể biên tập nhóm xương cho đồ thay thế cho thư viện"
@@ -82773,62 +82773,62 @@ msgid "Replace Existing..."
 msgstr "Thay Thế Tồn Tại..."
 
 msgid "PoseLib Previewing Pose: [Showing Original Pose]"
-msgstr "ThưViệnDạngĐứng Dự Khán Dạng Đứng: [Đang Hiện Dạng Đứng Ban Đầu]"
+msgstr "ThưViệnDạngĐứng Dự Khán Tư Thế: [Đang Hiện Tư Thế Ban Đầu]"
 
 msgid "Use Tab to start previewing poses again"
 msgstr "Dùng Tab cho bắt đầu xem dự khán dạng đứng nữa"
 
 #, python-format
 msgid "PoseLib Previewing Pose: Filter - [%s] | Current Pose - \"%s\""
-msgstr "ThưViệnDạngĐứng Dự Khán Dạng Đứng: Lọc - [%s] | Dạng Đựng Hiện Tại - \"%s\""
+msgstr "ThưViệnDạngĐứng Dự Khán Tư Thế: Lọc - [%s] | Dạng Đựng Hiện Tại - \"%s\""
 
 msgid "Use ScrollWheel or PageUp/Down to change pose"
-msgstr "Dùng Nút Cuộn hay nút TrangLên/Xuống để đổi dạng đứng"
+msgstr "Dùng Nút Cuộn hay nút TrangLên/Xuống để đổi tư thế"
 
 #, python-format
 msgid "PoseLib Previewing Pose: \"%s\""
-msgstr "ThưViệnDạngĐứng Dự Khán Dạng Đứng: \"%s\""
+msgstr "ThưViệnDạngĐứng Dự Khán Tư Thế: \"%s\""
 
 msgid "No action to validate"
 msgstr "Không có hành động để kiểm tra"
 
 msgid "Object does not have pose lib data"
-msgstr "Vật thể không có đữ liệu thư viện dạng đứng"
+msgstr "Vật thể không có đữ liệu thư viện tư thế"
 
 msgid "Invalid index for pose"
-msgstr "Chỉ số không phù hợp cho dạng đứng"
+msgstr "Chỉ số không phù hợp cho tư thế"
 
 msgid "Pose lib is only for armatures in pose mode"
-msgstr "Thư viện dạng đứng chỉ cho khung rối trong chế độ dạng đứng"
+msgstr "Thư viện Tư Thế chỉ cho khung rối trong chế độ tư thế"
 
 msgid "Object does not have a valid pose lib"
-msgstr "Vật thể không có thư viện dạng đứng hợp lệ"
+msgstr "Vật thể không có thư viện tư thế hợp lệ"
 
 msgid "Pose lib had no active pose"
-msgstr "Thư viện dạng đứng không có dạng đứng hoạt động"
+msgstr "Thư viện Tư Thế không có tư thế hoạt động"
 
 msgid "Pose lib has no poses to preview/apply"
-msgstr "Thư viện dạng đứng không có dạng đứng cho dự khán/áp dụng"
+msgstr "Thư viện Tư Thế không có Tư Thế cho dự khán/áp dụng"
 
 #, python-format
 msgid "Invalid pose specified %d"
-msgstr "Đã xác định dạng đứng không hợp lệ %d"
+msgstr "Đã xác định tư thế không hợp lệ %d"
 
 #, python-format
 msgid "PoseLib blending: \"%s\" at %3.0f%%"
 msgstr "ThưViệnDạngĐứng đang pha trộn: \"%s\" tại %3.0f%%"
 
 msgid "Tab: show original pose; Horizontal mouse movement: change blend percentage"
-msgstr "Tab: hiện dạng đứng ban đầu; chuyển động chuột ngang: đổi phần trăm pha trộn"
+msgstr "Tab: hiện tư thế ban đầu; chuyển động chuột ngang: đổi phần trăm pha trộn"
 
 msgid "PoseLib showing original pose"
-msgstr "ThưViệnDạngĐứng đang hiện dạng đứng ban đầu"
+msgstr "ThưViệnDạngĐứng đang hiện tư thế ban đầu"
 
 msgid "Tab: show blended pose"
-msgstr "Tab: hiện dạng đứng được pha trộn"
+msgstr "Tab: hiện tư thế được pha trộn"
 
 msgid "Internal pose library error, canceling operator"
-msgstr "Lỗi lầm thư viện dạng đứng nội bộ, đang hủy thao tác"
+msgstr "Lỗi lầm thư viện tư thế nội bộ, đang hủy thao tác"
 
 msgid "No active Keying Set to use"
 msgstr "Không có Tập Bức Ảnh Mẫu Hoạt Động để dùng"
@@ -82840,10 +82840,10 @@ msgid "Keying Set does not contain any paths"
 msgstr "Tập Bức Ảnh Mẫu không chứa đường nào"
 
 msgid "Push Pose"
-msgstr "Đẩy Dạng Đứng"
+msgstr "Đẩy Tư Thế"
 
 msgid "Relax Pose"
-msgstr "Thả Dạng Đứng"
+msgstr "Thả Tư Thế"
 
 msgid "Blend to Neighbor"
 msgstr "Pha Trộn đến Kề"
@@ -82896,16 +82896,16 @@ msgid "No keyframed poses to propagate to"
 msgstr "Không có dạng đứng có bức ảnh mẫu được truyền dẫn đến"
 
 msgid "Cannot apply pose to lib-linked armature"
-msgstr "Không áp dụng được dạng đứng với khung rối có thư viện liên kết"
+msgstr "Không áp dụng được tư thế với khung rối có thư viện liên kết"
 
 msgid "Actions on this armature will be destroyed by this new rest pose as the transforms stored are relative to the old rest pose"
-msgstr "Hành động của khung rối này sẽ bị phá bởi dạng đứng nghỉ mới này vì biến hóa của nó được chứa tương đối với dạng đứng nghỉ cũ"
+msgstr "Hành động của khung rối này sẽ bị phá bởi tư thế nghỉ mới này vì biến hóa của nó được chứa tương đối với tư thế nghỉ cũ"
 
 msgid "No pose to copy"
-msgstr "Không có dạng đứng để chép"
+msgstr "Không có tư thế để chép"
 
 msgid "Copied pose to buffer"
-msgstr "Đã chép dạng đứng vào đệm"
+msgstr "Đã chép tư thế vào đệm"
 
 msgid "Copy buffer is empty"
 msgstr "Đệm chép đang trống rỗng"
@@ -82914,7 +82914,7 @@ msgid "Copy buffer is not from pose mode"
 msgstr "Đệm chép không có dữ liệu từ chế độ dạng dứng"
 
 msgid "Copy buffer has no pose"
-msgstr "Đệm chép không có dạng đứng"
+msgstr "Đệm chép không có tư thế"
 
 msgid "Programming error: missing clear transform function or keying set name"
 msgstr "Sai lầm lập trinh: thiếu hàm số biến hóa xóa hay tên tập bức ảnh mẫu rõ ràng"
@@ -85744,7 +85744,7 @@ msgid "expected a view3d region & editmesh"
 msgstr "định có vùng màn 3D & biên tập mạng lưới"
 
 msgid "No object, or not exclusively in pose mode"
-msgstr "Không có vật thể, hoặc không riêng tư trong chế độ dạng đứng"
+msgstr "Không có vật thể, hoặc không riêng tư trong chế độ tư thế"
 
 msgid "Object is a local library override"
 msgstr "Vật thể là một đồ thay thế thư viện địa phương"
@@ -87213,7 +87213,7 @@ msgid "Deleted %d data-block(s)"
 msgstr "Đã xóa %d cục dữ liệu"
 
 msgid "Cannot pose non-editable data"
-msgstr "Không thể đặt dạng đứng cho dữ liệu không thể biên tập"
+msgstr "Không thể đặt tư thế cho dữ liệu không thể biên tập"
 
 msgid "Not yet implemented"
 msgstr "Chưa được thực hành"
@@ -87833,7 +87833,7 @@ msgid " along %s Z axis"
 msgstr "hướng %s trục Z"
 
 msgid "Cannot change Pose when 'Rest Position' is enabled"
-msgstr "Không thể đổi Dạng Đứng khi bật 'Dạng Đứng Nghỉ'"
+msgstr "Không thể đổi Tư Thế khi bật 'Tư Thế Nghỉ'"
 
 msgid "Bone selection count error"
 msgstr "Sai lầm đém xương sự lựa chọn"
@@ -88999,11 +88999,11 @@ msgstr "Vật thể %s không ở trong lớp hiển thị %s"
 
 #, python-format
 msgid "'from_space' '%s' is invalid when no pose bone is given!"
-msgstr "'from_space' '%s' không hợp lệ khi chưa xác định xương dạng đứng nào!"
+msgstr "'from_space' '%s' không hợp lệ khi chưa xác định xương tư thế nào!"
 
 #, python-format
 msgid "'to_space' '%s' is invalid when no pose bone is given!"
-msgstr "'to_space' '%s' không hợp lệ khi chưa xác định xương dạng đứng nào!"
+msgstr "'to_space' '%s' không hợp lệ khi chưa xác định xương tư thế nào!"
 
 #, python-format
 msgid "'from_space' '%s' is invalid when no custom space is given!"
@@ -89058,7 +89058,7 @@ msgstr "Không tìm được nhóm xương '%s' trong vật thể này"
 
 #, python-format
 msgid "Constraint '%s' not found in pose bone '%s'"
-msgstr "Không tìm được ràng buộc '%s' trong xương dạng đứng '%s'"
+msgstr "Không tìm được ràng buộc '%s' trong xương tư thế '%s'"
 
 #, python-format
 msgid "Bone '%s' is not a B-Bone!"
